@@ -1,0 +1,1344 @@
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\emergencystretch=2em
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ch}{\chi}
+\newcommand{\tn}[1]{\texttt{#1}}
+\newcommand{\jac}[2]{\left(\frac{#1}{#2}\right)}
+
+\begin{document}
+
+\title[Variants of Williams numbers]{Variants of Williams numbers: order two, rigid Carmichael
+numbers and Frobenius congruences with Jacobi symbol $-1$}
+
+\author{Vincent Mele}
+\email{math@mele.law}
+\thanks{E-mail: \href{mailto:math@mele.law}{math@mele.law}. ORCID: \url{https://orcid.org/0009-0003-1099-9225}.}
+\date{Preprint, version of 25 December 2026; not peer reviewed. DOI: \href{https://doi.org/10.5281/zenodo.25622092}{10.5281/zenodo.25622092}}
+
+\subjclass[2020]{Primary 11A51; Secondary 11N25, 11Y11, 11B39}
+\keywords{Williams numbers, Carmichael numbers of higher order, rigid Carmichael numbers,
+super-Carmichael numbers, Frobenius pseudoprimes, Lucas sequences}
+
+\begin{abstract}
+A Williams number is an odd squarefree composite $n$ with $p-1\mid n-1$ and $p+1\mid n+1$ for every
+prime $p\mid n$. No Williams number is known; Shunia has given, in an unrefereed preprint whose analytic
+inputs are recent announced theorems, a lower bound $T^{c}$ for the number of them up to $T$. We prove
+some unconditional facts about Williams numbers and their relatives, and some conditional counts. A
+Williams number $n$ satisfies $n\equiv p$ or $n\equiv p+(p^2-1)/2\pmod{p^2-1}$ at each prime factor, and
+it is a Carmichael number of order two in Howe's sense exactly when the first case holds at every prime
+factor; consequently it is never of order two when it has an even number of prime factors, and always when
+$n\equiv3$ or $5\pmod 8$. An integer $n\ge2$ is prime or a Carmichael number of order two if and only
+if the characteristic polynomials of $A^n$ and $A$ agree modulo $n$ for every $2\times2$ integer matrix
+$A$, and also if and only if their traces agree. We record inclusions and separating examples between
+Williams numbers, Howe's rigid Carmichael numbers of order two, McIntosh's super-Carmichael numbers and
+integers with $p^2-1\mid n^2-1$ at every prime factor, and we prove a Frobenius congruence for integers with
+$p^2-1\mid n-p$ at every prime factor and discriminants that are non-residues at every prime factor.
+Assuming the conclusion of Shunia's Theorem~1.1, the conclusion of his Proposition~6.3, the existence of
+the data that, on our reading, his proof constructs, or the existence of a variant of those data with one
+auxiliary prime in another class, which is established nowhere on paper, we obtain lower bounds $T^{c}$ for
+the numbers up to $T$ of: Carmichael numbers with $p^2-1\mid n^2-1$ at every prime factor; integers passing
+Grantham's Frobenius test with Jacobi symbol $-1$ for every quadratic of a given discriminant, for the
+discriminants that are non-residues at every prime of one of the residue classes of his Proposition~6.3; rigid Carmichael
+numbers of order two, hence super-Carmichael numbers; and Williams numbers that are not Carmichael numbers of
+order two. All twenty formal statements of these results have been proved in Lean and accepted
+by the verifier of the Prove2Me platform; the formal counts carry no hypothesis only because their proofs
+import the platform's formal theorems stating Shunia's results, or the formal statement of the last hypothesis
+(A23), which rest on unrefereed formal proofs of the generalised and extended Riemann hypotheses.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{Williams numbers and their relatives}
+
+In 1977 H.~C. Williams \cite{Wil} asked whether a Carmichael number can satisfy a Lucas congruence for a
+discriminant of Jacobi symbol $-1$, and showed that such a number must have an odd number of prime factors
+and satisfy $p-1\mid n-1$ and $p+1\mid n+1$ for every prime $p\mid n$ (we follow Shunia's account
+\cite[Section~1]{Shu}). Following McIntosh and Dipra \cite[Section~1]{MD}, after Echi's
+``1-Williams numbers'', and Shunia \cite[Section~1]{Shu}, we call an odd squarefree composite $n$ with
+\begin{equation}\label{eq:williams}
+p-1\mid n-1,\qquad p+1\mid n+1\qquad\text{for every prime }p\mid n
+\end{equation}
+a \emph{Williams number}. McIntosh and Dipra \cite[Abstract]{MD} report that there are none below $2^{64}$,
+Vakil \cite{Vak} reports that none of the $308\,279\,939$ Carmichael numbers below $10^{24}$ is one, and no
+Williams number is known. Shunia \cite[Theorem~1.1]{Shu} proves that for some absolute $c>0$ and all
+large $T$ at least $T^{c}$ squarefree composites $n\le T$ have every prime factor $p\equiv11\pmod{24}$ and
+\begin{equation}\label{eq:S}
+p^2-1\mid n-p\qquad\text{for every prime }p\mid n,
+\end{equation}
+and that these are Williams numbers. His proof uses, as theorems, an extended Riemann hypothesis announced
+by OpenAI and a comparison theorem of Hughes (Section~\ref{ss:rests}). Ivanov \cite[Theorem~1]{Iva}
+announces, with a Lean formalisation that we have not examined, infinitely many Williams numbers without
+any analytic hypothesis and without a count. In an unrefereed preprint Cappello \cite{Cap}, assuming the generalised
+Riemann hypothesis, obtains for almost every weight $a$ up to $(\tau\log X/\log\log X)^{1/\tau}$ (with
+$0<\tau<1$ fixed) $X^{1-\tau+o(1)}$ squarefree composites $n\le X$, all of whose prime factors exceed $a$, with
+$p^2-a^2\mid n-p$ at every prime $p\mid n$; his argument does not prescribe a single weight, so it gives nothing
+for $a=1$, the case of \eqref{eq:S}.
+
+Howe \cite{How} defined a \emph{Carmichael number of order $m$}: a positive composite $n$ such that
+$x\mapsto x^n$ is an endomorphism of every $\Z/n\Z$-algebra generated as a $\Z/n\Z$-module by $m$
+elements; he called such an $n$ \emph{rigid} if $n\equiv1\pmod{p^r-1}$ for every prime $p\mid n$ and
+every $1\le r\le m$, and wrote \cite[p.~1712]{How}: ``We would like to replace the heuristic arguments of
+this paper with actual proofs, but that seems to be difficult.'' Shunia's integers satisfy $n\equiv
+p\pmod{p^2-1}$ at every prime factor and are Carmichael numbers of order two \cite[Corollary~1.3]{Shu};
+they are never rigid. McIntosh \cite{McI} called an (odd) squarefree composite $N$ with $p\pm1\mid N-1$
+at every prime factor a \emph{super-Carmichael number}, and McIntosh and Dipra \cite[Section~5]{MD} write:
+``It is unknown if there are infinitely many sC numbers.'' M\"uller \cite[pp.~254--255, 260]{Mu1} already
+called the existence of Williams numbers (the strong $1$-Dickson pseudoprimes of type~II of \cite{Mu1}) an open
+problem.
+
+This paper collects what can be said about Williams numbers of the two local \emph{types} at a prime
+(Lemma~\ref{lem:residues}), about their relation to Howe's order two, and about four relatives:
+\emph{S-numbers} (squarefree composites with \eqref{eq:S}), rigid Carmichael numbers of order two,
+super-Carmichael numbers, and \emph{Q2-numbers} (squarefree composites with $p^2-1\mid n^2-1$ at every
+prime factor; at $d=2$ these are the ``rigid Carmichael numbers of order $d$'' of Bae, Hu and Sha
+\cite[p.~14]{BHS}, which are not Howe's rigid numbers). Nothing here exhibits a Williams number, an
+S-number or a rigid Carmichael number of order two of a new kind; several of our unconditional results are
+statements about objects of which no instance is known.
+
+\subsection{Results}\label{ss:results}
+
+The unconditional results are these.
+\begin{enumerate}[label=(\Alph*)]
+\item \emph{Local types and order two} (Sections~\ref{sec:elem}--\ref{sec:types}). At a prime $p$ of a
+Williams number $n$, either $n\equiv p$ (type~S) or $n\equiv p+(p^2-1)/2\pmod{p^2-1}$ (type~T); the type
+is decided by a $2$-adic rule due to Shunia (Proposition~\ref{prop:typerule}); the set of primes of type~S
+is empty or is the set of primes $p$ of the highest $2$-adic level $v_2(p-s)$, where $n\equiv s\pmod 4$
+(Theorem~\ref{thm:patterns}). A Williams
+number is a Carmichael number of order two if and only if every prime factor is of type~S; this never
+happens when the number of prime factors is even, and always happens when $n\equiv 3,5\pmod 8$
+(Theorem~\ref{thm:classif}).
+\item \emph{Matrices} (Section~\ref{sec:matrix}). For $n\ge2$: $\ch_{A^n}\equiv\ch_A\pmod n$ for every
+$A\in M_2(\Z)$ if and only if $n$ is prime or a Carmichael number of order two; the same holds with the
+trace alone (Theorems~\ref{thm:matrix} and~\ref{thm:trace}).
+\item \emph{Inclusions, examples, sign patterns} (Section~\ref{sec:elem}): Propositions~\ref{prop:snum},
+\ref{prop:incl}, \ref{prop:examples} and~\ref{prop:signs}.
+\item \emph{Quadratic rings} (Section~\ref{sec:quad}). A squarefree composite $n$ is a Q2-number if and only
+if $\alpha^{n^2}=\alpha$ in $(\Z/n\Z)[x]/(x^2-Px+Q)$ for all $P,Q$ with $P^2-4Q$ prime to $n$
+(Theorem~\ref{thm:quadorders}); and an S-number satisfies $x^n\equiv P-x\pmod{n,\,x^2-Px+Q}$ whenever
+$P^2-4Q$ is a non-residue at every prime factor (Theorem~\ref{thm:frobinert}).
+\end{enumerate}
+The counts are conditional, on hypotheses stated in Section~\ref{ss:rests}:
+\begin{enumerate}[label=(\Alph*),resume]
+\item at least $T^{c}$ Carmichael numbers up to $T$ that are Q2-numbers (Theorem~\ref{thm:carmq2});
+\item for every discriminant $D$ that is a non-residue at all primes of one of Shunia's classes, at least
+$T^{c}$ S-numbers up to $T$ that pass Grantham's Frobenius test, with Jacobi symbol $-1$, for every monic
+quadratic of discriminant $D$ (Theorem~\ref{thm:frobcount}, Corollary~\ref{cor:grantham}), among them
+Grantham's polynomial $x^2+5x+5$;
+\item at least $T^{c}$ rigid Carmichael numbers of order two up to $T$, all with prime factors
+$\equiv11\pmod{24}$, hence super-Carmichael numbers (Theorem~\ref{thm:rigidcount},
+Corollary~\ref{cor:rigidcons});
+\item at least $T^{c}$ Williams numbers up to $T$ that are \emph{not} Carmichael numbers of order two
+(Theorem~\ref{thm:rootcount}, Corollary~\ref{cor:notorder2}).
+\end{enumerate}
+
+\subsection{What each count rests on}\label{ss:rests}
+
+Each count is proved here as an implication from one of four hypotheses, which we state precisely in
+Sections~\ref{sec:counts} and~\ref{sec:assembly}:
+\begin{itemize}
+\item (W1), the conclusion of Shunia's Theorem~1.1 \cite{Shu}, for result (E);
+\item (W2), the conclusion of his Proposition~6.3 \cite{Shu}, for (F);
+\item (A11), the existence for all large $X$ of the data that Shunia's proof constructs in his
+Sections~6.1--6.4 before his assembly (Definition~\ref{def:datum}), for (G);
+\item (A23), the same with the auxiliary ``root'' prime in the class $23$ instead of $11$ modulo $24$ and
+two congruences weakened accordingly, for (H).
+\end{itemize}
+(A11) is not a numbered statement of \cite{Shu}: on our reading of his text, field by field, it is what his
+proof of Theorem~1.1 establishes on the way (Remark~\ref{rem:A11}). (A23) is established neither in \cite{Shu} nor here, although its formal statement is proved on the
+Prove2Me platform by a formal proof that rests on unrefereed formal proofs, Section~\ref{sec:formal}:
+Remark~\ref{rem:A23} explains
+why Shunia's argument, with one congruence changed, should give it, and where the root's class enters;
+that is not a proof.
+
+Shunia's paper is a preprint and has not been refereed. Its two recent analytic inputs are, in his
+description \cite[Section~1.4]{Shu}, Hughes's comparison theorem for one shifted prime
+\cite[Theorem~3]{Hug} and the extended Riemann hypothesis for Dedekind zeta functions with its Dirichlet
+consequence, announced by OpenAI (see \cite[ref.~18]{Shu}); he uses them ``as theorems from the cited
+releases''. Proofs of the generalised Riemann hypothesis
+for Dirichlet $L$-functions formalised in the Lean proof assistant were announced in November 2026 by
+Alp\"oge \cite{Alp} and in December 2026 by OpenAI (see \cite[ref.~18]{Shu}). None of these has been
+refereed, and we do not use them: no count of this paper assumes GRH directly, and none is unconditional.
+The formal statements of the counts (Section~\ref{sec:formal}) carry no hypothesis only because their
+formal proofs import public theorems of the Prove2Me platform that state (W1), (W2) and (A11) without
+hypothesis, and a theorem of this project that states (A23) without hypothesis; the formal proofs of the
+first three rest, in turn, on the platform's formal proofs of
+the generalised and extended Riemann hypotheses (Section~\ref{sec:formal}), and so does the formal proof of the
+fourth, which was completed on 25 December 2026. It is a proof of a formal statement, not a hand proof of (A23)
+(Remark~\ref{rem:A23}).
+In particular the infinitude of rigid Carmichael numbers of order two, for which Howe gave only a
+heuristic, and the question of McIntosh and Dipra (infinitude of super-Carmichael numbers) are answered
+here only under (A11), and we do not call them settled. (The infinitude of Carmichael numbers of order
+two, without rigidity, is Shunia's Corollary~1.3, on his inputs.) Guy \cite[A13, p.~51]{Guy} writes that Alford,
+Granville and Pomerance proved that there are infinitely many Carmichael numbers $n$ with $p^2-1\mid n-1$ for every
+$p\mid n$ (these are the rigid Carmichael numbers of order two); no reference is attached to the sentence, we found no
+such statement in Alford, Granville and Pomerance's Annals paper \cite{AGP} (their remark on p.~708 concerns $p-a\mid n-1$ for one fixed $a$), and Howe
+\cite[p.~1712]{How} writes that he has been unable to adapt their argument to higher-order Carmichael numbers. We therefore do not count it as a
+result. (The case $p+1\mid n-1$ alone is Zheng's \cite{Zhe}.)
+
+\subsection{What is due to whom}\label{ss:credit}
+
+Carmichael numbers of order $m$, rigid numbers and the criterion Theorem~\ref{thm:howe} are Howe's
+\cite{How}; Pinch's rigid number in Proposition~\ref{prop:examples} is recorded by Howe
+\cite[p.~1712]{How}. Super-Carmichael numbers, the congruence $N\equiv1\pmod{12}$ for them, and the
+super-Carmichael number $41\cdot53\cdot79\cdot103\cdot239\cdot271\cdot509$ (listed by McIntosh
+\cite[Section~3]{McI}, who attributes the first three numbers of his list to Pinch) are McIntosh's. The
+bound $p\ge5$ and the residues modulo $12$ of a Williams number and its prime factors
+(Proposition~\ref{prop:basic}(b)) are due to McIntosh and Dipra \cite[Section~2]{MD}, and are also in
+Shunia's proof of his Proposition~B.1 \cite{Shu}. The divisibility $(p^2-1)/2\mid n/p-1$, which is
+equivalent to Lemma~\ref{lem:residues}(a), is McIntosh and Dipra's (2.1) \cite[Section~2]{MD}; the two
+residues of Lemma~\ref{lem:residues} are in Shunia \cite[Section~1 and proof of Proposition~B.1]{Shu}:
+``those two reductions recover only $(p^2-1)/2\mid n-p$''. The $2$-adic type rule
+(Proposition~\ref{prop:typerule}) is Shunia's Proposition~B.1, whose second sentence also gives the odd
+number of prime factors in Theorem~\ref{thm:patterns}(e) (which also follows from McIntosh and Dipra's
+remark \cite[Section~2]{MD} that all prime factors are $\equiv1\pmod{12}$ when their number is even) and
+whose proof gives
+the $2$-adic content of Theorem~\ref{thm:classif}(c). The direction ``S-number $\Rightarrow$ order two'' of
+Theorem~\ref{thm:classif}(a) is in Shunia's Corollary~1.3 for his integers. Theorem~\ref{thm:classif}(a) is, through
+Proposition~\ref{prop:typerule}, M\"uller's Theorem~4.2 \cite{Mu1}: for a Williams number (a strong $1$-Dickson
+pseudoprime of type~II in the terms of \cite{Mu1}) the superstrong property, that is order two, holds if and only if
+$v_2(p-1)=v_2(n-1)$ and $v_2(p+1)=v_2(n+1)$ at every $p\mid n$, and its proof passes through $p^2-1\mid n-p$.
+The characterisation of
+Theorem~\ref{thm:quadorders} is Bae, Hu and Sha's Theorem~3.2 \cite{BHS} for quadratic fields, written for
+quadratic polynomials; they attribute related statements to Steele, whose paper we have not read. Howe
+\cite[p.~1711]{How} remarks that a Carmichael number of order $m$ satisfies $\tr(\alpha^n)\equiv
+\tr(\alpha)\pmod n$ for algebraic integers of degree at most $m$ and passes the Frobenius step of Grantham's
+test; Theorems~\ref{thm:matrix} and~\ref{thm:trace} are a matrix form of that remark together with its
+converse at $m=2$. In Lucas form ($n$ odd and $Q$ prime to $n$) the converse at $m=2$ is M\"uller's
+characterisation of superstrong Dickson pseudoprimes \cite[p.~251]{Mu1} (Section~\ref{sec:matrix}). The congruence of Theorem~\ref{thm:frobinert} is the hypothesis of Grantham's
+Theorem~7.1 \cite{Gra}. For Shunia's integers the congruence $z^n\equiv\bar z\pmod{n\Z[i]}$ (the case
+$D=-4$), and for those of his Theorem~1.5 the congruence $(1+\sqrt5)^n\equiv1-\sqrt5\pmod{n}$ in
+$\Z[\sqrt5]$, are proved in a revision of his paper \cite{Shu2} that is not the version cited elsewhere
+here. The counts are
+obtained from Shunia's theorems and construction; the assembly of Proposition~\ref{prop:assembly}
+and the count of Lemma~\ref{lem:count} follow his Sections~6.5 and~6.6, with Lemma~\ref{lem:discard} his
+Lemma~4.2. What we add to his construction is the target $1$ in place of $-1$ (no root prime in the
+product) for rigid numbers, and the other $2$-adic class of the root for Williams numbers of mixed type.
+
+We have not found in the literature: Theorems~\ref{thm:patterns}(b)--(d) and~\ref{thm:classif}(b); the conditional counts
+(G) and (H), and the formulations (E) and (F) (for every quadratic of one discriminant at once, with the
+Jacobi symbols; the cases $D=-4$ and $D=5$ of (F) are in \cite{Shu2}, its congruence is implicit in
+\cite[Corollary~1.3]{Shu}, and (E) follows at once from that corollary and Proposition~\ref{prop:incl}(d));
+in particular any statement, conditional or not, that there are infinitely many rigid Carmichael
+numbers of order two over $\Z$, infinitely many super-Carmichael numbers, or that a Williams number that is not
+a Carmichael number of order two exists. The search behind this sentence was limited: a literature check made on 24 December 2026 by a model session, consisting of the
+papers cited here, generic searches of arXiv (recent listings in number theory and keyword queries), of the Hexagon preprint
+server (every record from 15 to 24 December 2026, filtered by keywords in titles, abstracts and tags) and
+of the web, and the works that one citation index lists as citing Howe \cite{How} and Fiori and Shallue
+\cite{FS}. The citing works of Bae, Hu and Sha could not be retrieved, Steele's paper was not read, and a
+result stated only inside a proof would not have been found. It is not a systematic review of the
+literature. Several of the results above are short consequences of the statements of \cite{How},
+\cite{BHS}, \cite{Gra} and \cite{Shu}.
+
+\subsection{Plan of the paper}
+
+Section~\ref{sec:elem} gives definitions and the elementary structure, Section~\ref{sec:types} the
+$2$-adic types and the classification of Williams numbers of order two, Section~\ref{sec:matrix} the matrix
+form, Section~\ref{sec:quad} quadratic rings and the Frobenius congruence, Section~\ref{sec:counts} the
+counts from Shunia's statements, Section~\ref{sec:assembly} the counts from his construction, and
+Section~\ref{sec:formal} the formal verification. The numerical and local claims of the text are checked by the
+PARI/GP script \texttt{checks.gp} (PARI/GP 2.19.1), which accompanies this paper together with its output
+\texttt{checks.log}; it has ten groups, of which Groups 1, 2 and 4 to 8 are cited below.
+
+\subsection*{Notation} The letters $p,q,r,\ell$ denote primes unless said otherwise. $\omega(n)$ is the
+number of distinct prime factors of $n$. $v_2$ is the $2$-adic valuation. For a polynomial
+$f\in\Z[x]$ and a prime $p$, $\bar f$ is its reduction modulo $p$. $\jac{D}{n}$ is the Jacobi symbol, for
+odd positive $n$. $\ch_A$ is the characteristic polynomial of a square matrix $A$. For a finite set $U$ of
+integers, $\prod U$ is the product of its elements ($\prod\emptyset=1$). ``For all large $T$'' means ``for
+all $T\ge T_0$'' for some $T_0$.
+
+\section{Definitions and elementary structure}\label{sec:elem}
+
+\begin{definition}\label{def:main}
+Let $n>1$ be a squarefree integer that is not prime.
+\begin{enumerate}[label=(\roman*)]
+\item $n$ is a \emph{Williams number} if it is odd and \eqref{eq:williams} holds.
+\item $n$ is an \emph{S-number} if \eqref{eq:S} holds.
+\item $n$ is \emph{rigid of order two} if $p^2-1\mid n-1$ for every prime $p\mid n$.
+\item $n$ is \emph{super-Carmichael} if $p-1\mid n-1$ and $p+1\mid n-1$ for every prime $p\mid n$.
+\item $n$ is a \emph{Q2-number} if $p^2-1\mid n^2-1$ for every prime $p\mid n$.
+\item For integers $e_1,e_2$, $n$ has the \emph{sign pattern} $(e_1,e_2)$ if $p-1\mid n-e_1$ and
+$p+1\mid n-e_2$ (divisibility in $\Z$) for every prime $p\mid n$.
+\end{enumerate}
+$n$ is a \emph{Carmichael number} if $a^n\equiv a\pmod n$ for every integer $a$.
+\end{definition}
+
+Oddness is not required in (ii)--(vi); it is a consequence in (ii)--(v), and in (vi) when
+$e_1,e_2\in\{1,-1\}$ (Propositions~\ref{prop:basic},
+\ref{prop:snum}, \ref{prop:incl}, \ref{prop:signs}), and it is part of (i) only to agree with \cite{Shu}.
+Korselt's criterion \cite{Kor} says that a squarefree composite $n$ with $p-1\mid n-1$ at every prime
+factor is a Carmichael number; we use only this direction, whose proof is one line ($a^{n}\equiv a\pmod p$
+for $p\mid a$, and $a^{n}=a\cdot(a^{p-1})^{(n-1)/(p-1)}\equiv a$ otherwise), and the fact that a
+Carmichael number is squarefree (if $p^2\mid n$, then $p^n\equiv p\pmod{p^2}$ fails for $n\ge2$).
+
+\begin{definition}[Howe \cite{How}]\label{def:howe}
+A \emph{Carmichael number of order $m$} is a positive composite integer $n$ such that $x\mapsto x^n$ is an
+endomorphism of every commutative unital $\Z/n\Z$-algebra that can be generated as a $\Z/n\Z$-module by
+$m$ elements.
+\end{definition}
+
+\begin{theorem}[Howe {\cite[Theorem~1]{How}}]\label{thm:howe}
+Let $m,n$ be positive integers with $n$ composite. Then $n$ is a Carmichael number of order $m$ if and only
+if $n$ is squarefree and for every prime $p\mid n$ and every $1\le r\le m$ there is $i\ge0$ with $n\equiv
+p^{i}\pmod{p^r-1}$.
+\end{theorem}
+
+At $m=2$, since $p^2\equiv1\pmod{p^2-1}$, the condition at $r=2$ reads $n\equiv1$ or $n\equiv p
+\pmod{p^2-1}$, and it implies the condition at $r=1$. In particular a rigid number of order two in the
+sense of Definition~\ref{def:main}(iii) is exactly a rigid Carmichael number of order two in Howe's sense.
+
+\begin{proposition}\label{prop:basic}
+\begin{enumerate}[label=(\alph*)]
+\item Let $n>1$ be squarefree, not prime, with \eqref{eq:williams}. Then $n$ is odd, so it is a Williams
+number.
+\item Let $n$ be a Williams number. Then $3\nmid n$, and every prime $p\mid n$ satisfies $p\ge5$ and
+$p\equiv n\pmod{12}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) If $n$ were even, then $n=2m$ with $m>1$ odd (as $n$ is squarefree and not prime), so an odd prime
+$q\mid n$ exists, and the even number $q-1$ would divide the odd number $n-1$.
+(b) If $3\mid n$, then $n=3m$ with $m>1$ odd and prime to $3$, so a prime $q\ge5$ divides $n$; as
+$3\mid q^2-1$, $3$ divides $q-1$ or $q+1$, hence $n-1$ or $n+1$, which contradicts $3\mid n$. So every
+prime factor is at least $5$. For such $p$, $4$ divides $p-1$ or $p+1$, and accordingly $n\equiv1\equiv p$
+or $n\equiv-1\equiv p\pmod 4$; likewise $3$ divides $p-1$ or $p+1$, and $n\equiv p\pmod 3$. Hence
+$n\equiv p\pmod{12}$.
+\end{proof}
+
+\begin{lemma}[two residues]\label{lem:residues}
+Let $n\ge1$ and let $p\mid n$ be an odd prime with $p-1\mid n-1$ and $p+1\mid n+1$. Then
+\begin{enumerate}[label=(\alph*)]
+\item $(p^2-1)/2\mid n-p$;
+\item $p^2-1\mid n-p$ if and only if $n\bmod (p^2-1)=p$ (we say $p$ is of \emph{type S});
+\item $p^2-1\nmid n-p$ if and only if $n\bmod(p^2-1)=p+(p^2-1)/2$ (\emph{type T}).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Since $p\equiv1\pmod{p-1}$ and $p\equiv-1\pmod{p+1}$, both $p-1$ and $p+1$ divide $n-p\ge0$; their
+greatest common divisor is $2$, so their least common multiple $L=(p^2-1)/2$ divides $n-p$. As $p\ge3$,
+$p<p+L<2L=p^2-1$. If $2L\mid n-p$, the remainder of $n$ modulo $2L$ is $p$; otherwise $n-p\equiv L
+\pmod{2L}$ and the remainder is $p+L$. The two cases exclude each other.
+\end{proof}
+
+The lemma does not assume $n$ squarefree or composite; for instance $(n,p)=(65,5)$ is of type~T
+($65\equiv17=5+12\pmod{24}$), while $(125,5)$ and $(679,7)=(7\cdot97,7)$ are of type~S
+(\texttt{checks.gp}, Group~2).
+
+\begin{proposition}\label{prop:snum}
+Let $n$ be an S-number. Then $n$ is a Williams number, a Carmichael number, a Carmichael number of order two
+and a Q2-number, and $\omega(n)$ is odd.
+\end{proposition}
+
+\begin{proof}
+If $n$ were even, an odd prime $q\mid n$ would exist (as in Proposition~\ref{prop:basic}(a)), and the even
+number $q^2-1$ would divide the odd number $n-q$. So $n$ is odd. For $p\mid n$, $p-1$ and $p+1$ divide
+$p^2-1\mid n-p$, hence $p-1\mid (n-p)+(p-1)=n-1$ and $p+1\mid(n-p)+(p+1)=n+1$: $n$ is a Williams number,
+and a Carmichael number by Korselt's criterion. As $n\equiv p^1\pmod{p^2-1}$, Theorem~\ref{thm:howe} gives
+order two, and $n^2\equiv p^2\equiv1\pmod{p^2-1}$ gives Q2.
+
+For the parity, let $s\in\{1,-1\}$ with $n\equiv s\pmod 4$. By Proposition~\ref{prop:basic}(b) every prime
+$p\mid n$ has $p\equiv s\pmod4$, so $v_2(p+s)=1$ and $v_2(p^2-1)=e_p+1$ with $e_p:=v_2(p-s)\ge2$. Since
+$2^{e_p+1}\mid n-p$ and $v_2(p-s)=e_p$, the identity $n-s=(n-p)+(p-s)$ gives $v_2(n-s)=e_p$ (note
+$n\ne s$). So all $e_p$ equal $f:=v_2(n-s)$, and $x_p:=sp\equiv1+2^{f}\pmod{2^{f+1}}$ for every $p$. Let
+$k=\omega(n)$. Then $\prod_p x_p=s^kn$. Modulo $4$ each $x_p\equiv1$ and $n\equiv s$, so $s^{k+1}\equiv1
+\pmod 4$, that is $s^k=s$. Modulo $2^{f+1}$, $(1+2^f)^2\equiv1$, so $sn=\prod_px_p\equiv1+k2^f$, while
+$v_2(sn-1)=v_2(n-s)=f$ gives $sn\equiv1+2^f$. Hence $k$ is odd.
+\end{proof}
+
+\begin{proposition}\label{prop:incl}
+\begin{enumerate}[label=(\alph*)]
+\item A rigid number of order two is super-Carmichael, a Carmichael number, a Carmichael number of order
+two, odd, and a Q2-number.
+\item A super-Carmichael number is a Carmichael number, odd, and $\equiv1\pmod{12}$.
+\item A Williams number is a Q2-number.
+\item A Carmichael number of order two is a Q2-number.
+\item A Q2-number $n$ is odd, and $\gcd(n,p^2-1)=1$ for every prime $p\mid n$.
+\item No Williams number is super-Carmichael.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Let $w$ be rigid of order two and $p\mid w$. Then $p-1$ and $p+1$ divide $p^2-1\mid w-1$, which gives super-Carmichael and, by Korselt, Carmichael;
+$w\equiv p^0$ modulo $p-1$ and $p^2-1$ gives order two by Theorem~\ref{thm:howe}; $w^2\equiv1$ gives Q2. If
+$w$ were even, an odd prime $q\mid w$ would give an even $q^2-1$ dividing the odd $w-1$.
+(b) Carmichael by Korselt. If $N$ were even, an odd prime $q\mid N$ would give $q-1\mid N-1$ odd. So every
+$p\mid N$ is odd, $4$ divides $p-1$ or $p+1$, both of which divide $N-1$: $N\equiv1\pmod4$. If $3\mid N$,
+some prime $q\ge5$ divides $N$ (as in Proposition~\ref{prop:basic}(b)), and $3\mid q\pm1\mid N-1$, a
+contradiction; so $3\nmid N$, some prime $q\ge5$ divides $N$, and $3\mid N-1$.
+(c) $(p-1)(p+1)\mid(n-1)(n+1)$.
+(d) By Theorem~\ref{thm:howe}, $n$ is squarefree and $n\equiv p^{i}\pmod{p^2-1}$, so $n^2\equiv
+p^{2i}\equiv1$.
+(e) If $n$ were even, an odd prime $q\mid n$ would give an even $q^2-1$ dividing the odd $n^2-1$. A prime
+dividing $n$ and $p^2-1$ would divide $n^2-1$ and $n^2$.
+(f) At any prime $p\mid n$, $p+1$ would divide $n+1$ and $n-1$, hence $2$; impossible.
+\end{proof}
+
+\begin{proposition}[separating examples]\label{prop:examples}
+\begin{enumerate}[label=(\alph*)]
+\item $8569=11\cdot19\cdot41$ is a Q2-number and not a Carmichael number.
+\item $N=582920080863121=41\cdot53\cdot79\cdot103\cdot239\cdot271\cdot509$ is super-Carmichael and not
+rigid of order two.
+\item $w=443372888629441=17\cdot31\cdot41\cdot43\cdot89\cdot97\cdot167\cdot331$ is rigid of order two.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) $8569^2-1=73427760$ is divisible by $11^2-1=120$, $19^2-1=360$ and $41^2-1=1680$; but $10\nmid8568$,
+and indeed $2^{8569}\equiv2^{9}\equiv6\not\equiv2\pmod{11}$. (b) $p-1$ and $p+1$ divide $N-1$ for each of
+the seven primes, while $N-1\equiv3120\pmod{79^2-1=6240}$ (also $239^2-1$ and $271^2-1$ do not divide
+$N-1$). (c) $p^2-1\mid w-1$ for each of the eight primes. All of this is verified in \texttt{checks.gp},
+Group~1.
+\end{proof}
+
+So Q2 does not imply Carmichael (and $8569$ is neither a Williams number nor of order two), and
+super-Carmichael does not imply rigid (by Theorem~\ref{thm:howe}, $N$ is not even of order two). An S-number
+is never rigid, since $n\equiv p\not\equiv1\pmod{p^2-1}$.
+
+\begin{proposition}[sign patterns]\label{prop:signs}
+Let $n>1$ be squarefree and not prime.
+\begin{enumerate}[label=(\alph*)]
+\item $n$ has the sign pattern $(1,-1)$ if and only if it is a Williams number.
+\item $n$ has the sign pattern $(1,1)$ if and only if it is super-Carmichael.
+\item If $n$ has the sign pattern $(-1,1)$, then $n$ is odd, $n\equiv1\pmod{12}$, $\omega(n)$ is even, and
+every prime $p\mid n$ has $p\equiv11\pmod{12}$.
+\item If $n$ has the sign pattern $(-1,-1)$, then $n$ is odd and $n\equiv11\pmod{12}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) and (b): divisibility of non-negative integers is the same in $\Z$ and in $\mathbb N$, and oddness in
+(a) is Proposition~\ref{prop:basic}(a). In (c) and (d), if $n$ were even an odd prime $q\mid n$ would give
+an even $q-1$ dividing the odd $n+1$; so all $p\mid n$ are odd. If $3\mid n$, a prime $q\ge5$ divides $n$
+and $3\mid q\pm1$, which divides $n+1$ or $n-1$; this contradicts $3\mid n$. So $3\nmid n$ and all $p\ge5$.
+(c) If $4\mid p-1$ then $4\mid n+1$; if $4\mid p+1$ then $4\mid n-1$. So all $p$ lie in one class modulo
+$4$. If all $p\equiv1\pmod4$, then $n\equiv1$ and $n\equiv3\pmod 4$, which is absurd; so all
+$p\equiv3\pmod4$, $n\equiv1\pmod4$, and $n\equiv(-1)^{\omega(n)}\pmod4$ makes $\omega(n)$ even. In the same
+way, $3\mid p-1$ gives $n\equiv-1$ and $3\mid p+1$ gives $n\equiv1\pmod 3$; all $p\equiv1\pmod3$ would give
+$n\equiv1$ and $n\equiv-1$; so all $p\equiv2\pmod3$ and $n\equiv1\pmod 3$.
+(d) $4$ divides $p-1$ or $p+1$, both of which divide $n+1$: $n\equiv3\pmod4$; and $3\mid p\pm1\mid n+1$
+for any prime $p\ge5$ dividing $n$: $n\equiv2\pmod3$.
+\end{proof}
+
+In (d) nothing is claimed about the individual primes, and both parities of $\omega(n)$ are locally
+possible: \texttt{checks.gp}, Group~4, finds multisets of unit classes modulo $48$ of both lengths that
+satisfy the $(-1,-1)$ conditions modulo $48$. Nothing in this paper bears on the existence of integers
+with the patterns $(-1,1)$ or $(-1,-1)$. Integers with the pattern $(-1,-1)$ exist: M\"uller \cite[Table~3]{Mu1} lists
+three, with $13$, $13$ and $14$ prime factors (the strong $1$-Dickson pseudoprimes of type~III of \cite{Mu1}).
+
+\section{Two-adic types and the classification at order two}\label{sec:types}
+
+For a Williams number $n$ let $s=s(n)\in\{1,-1\}$ with $n\equiv s\pmod4$, and put
+\[
+e_p:=v_2(p-s)\quad(p\mid n),\qquad f:=v_2(n-s).
+\]
+By Proposition~\ref{prop:basic}(b), $p\equiv s\pmod 4$ for every $p\mid n$, so $e_p\ge2$ and $v_2(p+s)=1$;
+also $n\ne s$, so $f$ is finite.
+
+\begin{proposition}[Shunia {\cite[Proposition~B.1]{Shu}}]\label{prop:typerule}
+Let $n$ be a Williams number and $p\mid n$, and put $k_p=(n-s)/(p-s)$. Then $k_p$ is an integer and
+\[
+p^2-1\mid n-p\iff k_p\text{ is odd}\iff e_p=f.
+\]
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:residues}(a), $(p^2-1)/2=(p-s)\cdot(p+s)/2\mid n-p$, so $p-s\mid n-p$, $p-s\mid n-s$, and
+$n-p=(p-s)(k_p-1)$. The odd parts of $p^2-1$ and $(p^2-1)/2$ agree, and $v_2(p^2-1)=e_p+1$; so $p^2-1\mid
+n-p$ if and only if $2^{e_p+1}\mid(p-s)(k_p-1)$, that is, $k_p$ odd. Finally $n-s=(p-s)k_p$, so $k_p$ is odd
+if and only if $f=e_p$.
+\end{proof}
+
+\begin{theorem}[type patterns]\label{thm:patterns}
+Let $n$ be a Williams number, $k=\omega(n)$.
+\begin{enumerate}[label=(\alph*)]
+\item $2\le e_p\le f$ for every $p\mid n$.
+\item If $p\mid n$ is of type S, then for every $q\mid n$: $e_q\le e_p$, and $q$ is of type S if and only
+if $e_q=e_p$.
+\item If all $e_p$ are equal, then every prime factor is of type S if and only if $k$ is odd, and every
+prime factor is of type T if and only if $k$ is even.
+\item If $e_0\in\mathbb N$ satisfies $e_0\le e_p$ for all $p\mid n$ and $e_0<e_q$ for some $q\mid n$, then
+the number of $p\mid n$ with $e_p=e_0$ is even.
+\item If $n\equiv3\pmod4$ or $n\equiv2\pmod3$, then $k$ is odd.
+\end{enumerate}
+\end{theorem}
+
+So the primes of type~S are either none or exactly those of the highest level, and when the levels differ
+the lowest level is occupied an even number of times.
+
+\begin{proof}
+(a) $p-s\mid n-s\ne0$. (b) By Proposition~\ref{prop:typerule}, $e_p=f\ge e_q$, and $q$ is of type S iff
+$e_q=f=e_p$. For (c)--(e) put $x_p=sp$; then $x_p\equiv1\pmod 4$, $x_p\equiv1+2^{e_p}\pmod{2^{e_p+1}}$ and
+$\prod_px_p=s^kn$. Modulo $4$, $s^{k+1}\equiv1$, so $s^k=s$ and $\prod_px_p=sn$; and $v_2(sn-1)=f$.
+(c) Let all $e_p=e$. Modulo $2^{e+1}$, $sn=\prod_px_p\equiv(1+2^e)^k\equiv1+k2^e$, since $(1+2^e)^2\equiv1$.
+So $f=e$ if $k$ is odd and $f>e$ if $k$ is even. By Proposition~\ref{prop:typerule} all primes are of type S
+in the first case and all of type T in the second, and $k\ge2$ so neither statement is empty.
+(d) If $e_0\le1$ no prime has level $e_0$ and the count is $0$. Otherwise $f\ge e_q\ge e_0+1$ by (a), so
+$sn\equiv1\pmod{2^{e_0+1}}$; modulo $2^{e_0+1}$ the $x_p$ with $e_p>e_0$ are $\equiv1$ and the $c$ others are
+$\equiv1+2^{e_0}$, so $1\equiv sn\equiv1+c2^{e_0}$ and $c$ is even.
+(e) If $s=-1$, $s^k=s$ forces $k$ odd. If $n\equiv2\pmod3$, every $p\equiv2\pmod 3$ by
+Proposition~\ref{prop:basic}(b), and $2^k\equiv2\pmod 3$ forces $k$ odd.
+\end{proof}
+
+\begin{theorem}[order two]\label{thm:classif}
+Let $n$ be a Williams number.
+\begin{enumerate}[label=(\alph*)]
+\item $n$ is a Carmichael number of order two if and only if every prime factor is of type S, that is, if
+and only if $n$ is an S-number.
+\item If $\omega(n)$ is even, $n$ is not a Carmichael number of order two.
+\item If $n\equiv3$ or $5\pmod 8$, $n$ is a Carmichael number of order two.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) By Theorem~\ref{thm:howe} and the remark after it, $n$ is of order two iff $n\equiv1$ or $n\equiv
+p\pmod{p^2-1}$ at every $p\mid n$. $n\equiv1\pmod{p^2-1}$ is impossible: it would give $p+1\mid n-1$, and
+with $p+1\mid n+1$ also $p+1\mid2$. So the condition is $n\equiv p\pmod{p^2-1}$ at every $p$.
+(b) If $n$ were of order two it would be an S-number by (a), and $\omega(n)$ would be odd by
+Proposition~\ref{prop:snum}.
+(c) For $n\equiv3\pmod8$, $s=-1$ and $n+1\equiv4\pmod8$; for $n\equiv5\pmod 8$, $s=1$ and $n-1\equiv4
+\pmod8$. In both cases $f=2$, so $e_p=2=f$ for every $p$ by Theorem~\ref{thm:patterns}(a), and every prime
+is of type S by Proposition~\ref{prop:typerule}; apply (a).
+\end{proof}
+
+By Theorem~\ref{thm:classif}(c), since a Williams number is odd, a Williams number that is not of order two is
+$\equiv\pm1\pmod8$. Since no Williams number is known, none of Theorems~\ref{thm:patterns}
+and~\ref{thm:classif} can be tested on an instance; \texttt{checks.gp}, Group~5, checks
+Proposition~\ref{prop:typerule} and Theorems~\ref{thm:patterns}(a)--(d), \ref{thm:classif}(c) on all
+tuples of odd residues modulo $2^7$ (up to four of them, with levels at most $5$) that satisfy the $2$-adic
+part of \eqref{eq:williams}. Whether every Williams number is a Carmichael number of order two remains
+open; Corollary~\ref{cor:notorder2} answers no under (A23), which is not established by hand
+(Section~\ref{sec:formal} for its formal statement).
+
+\section{The matrix form of order two}\label{sec:matrix}
+
+\begin{theorem}\label{thm:matrix}
+Let $n\ge2$. Then $\ch_{A^n}\equiv\ch_A\pmod n$ (coefficientwise) for every $A\in M_2(\Z)$ if and only if
+$n$ is prime or a Carmichael number of order two.
+\end{theorem}
+
+\begin{theorem}\label{thm:trace}
+Let $n\ge2$. Then $\tr(A^n)\equiv\tr(A)\pmod n$ for every $A\in M_2(\Z)$ if and only if $n$ is prime or a
+Carmichael number of order two.
+\end{theorem}
+
+Since $\ch_B=x^2-\tr(B)x+\det B$, the condition of Theorem~\ref{thm:matrix} implies that of
+Theorem~\ref{thm:trace}; so both theorems follow from Lemmas~\ref{lem:tracenec} and~\ref{lem:suff} below.
+The weaker condition $A^n\equiv A$ is not equivalent: it fails at every prime $n$ for $A=\left(
+\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$. \texttt{checks.gp}, Group~6, confirms both theorems
+for every $A\in M_2(\Z/n\Z)$ and $2\le n\le21$.
+
+The prime case of these two theorems is classical: for a prime $p$ and every integral square matrix $A$,
+$\tr(A^p)\equiv\tr(A)\pmod p$ (the case $m=1$ of \cite[Theorem~3.2]{MP}, which is the congruence that Arnold
+conjectured in a stronger form for prime powers; the authors cite earlier papers, some from the 1920s), and for
+$A\in M_2(\Z)$ also $\det(A^p)=(\det A)^p\equiv\det A\pmod p$. The matrix form here is not to be confused with
+the Carmichael numbers for $\mathrm{GL}(m)$ of Karolinsky and Seliutin \cite{KS}, a different notion: a composite
+$n$ is $m$-Carmichael there if $A^{K_m(n)}=I$ for every $A\in\mathrm{GL}(m,\Z/n\Z)$, where $K_m(n)$ extends to all
+$n$ the exponent of $\mathrm{GL}(m,\F_p)$.
+
+At size two, $\tr(A^n)$ is the Lucas sequence $V_n(P,Q)$ with $P=\tr A$ and $Q=\det A$, and every pair
+$(P,Q)$ occurs (for a companion matrix), so the condition of Theorem~\ref{thm:trace} is that $n$ pass the test
+$V_n(P,Q)\equiv P\pmod n$ for all integers $P$ and $Q$. The composite integers that pass it have been
+characterised before. M\"uller \cite[Definition~2.1]{Mu1} calls an odd composite $n$ with $V_n(P,Q)\equiv P\pmod n$ for
+all integers $P$ and a fixed $Q$ prime to $n$ a \emph{strong $Q$-Dickson pseudoprime}, and, after W.~B. M\"uller and
+Oswald \cite[ref.~38]{Mu1}, a \emph{superstrong Dickson pseudoprime} if this holds for every $Q$ prime to $n$. The
+remark on p.~251 of \cite{Mu1} states, as a consequence of a characterisation of strong $Q$-Dickson pseudoprimes that it
+bases on Kowol (Proposition~2.3 and ref.~19 there), that $n$ is a superstrong Dickson pseudoprime if and only if $n$ is
+squarefree and $n\equiv1$ or $n\equiv p\pmod{p^2-1}$ for every prime $p\mid n$. (We have not read the papers of Kowol
+and of W.~B. M\"uller and Oswald.) By Theorem~\ref{thm:howe}, the superstrong Dickson pseudoprimes are therefore exactly
+the Carmichael numbers of order two, and Theorem~\ref{thm:trace} is M\"uller's statement written for matrices: the
+restrictions to odd $n$ and to $Q$ prime to $n$ change nothing, by Lemma~\ref{lem:suff} and since a Carmichael number of
+order two is odd. Neither \cite{Mu1} nor \cite{Mu2} mentions Carmichael numbers of order two, which they precede, and we
+have not seen the identification stated elsewhere; the characteristic-polynomial form (Theorem~\ref{thm:matrix}) and
+the proof below from Howe's criterion are not in \cite{Mu1,Mu2}. M\"uller gives Pinch's number $443372888629441$ of
+Proposition~\ref{prop:examples}(c) as the least composite integer that passes the test \cite[Abstract and
+p.~252]{Mu1}; and the test on the other Lucas sequence has no composite exceptions: no composite $n$ satisfies
+$U_{n-(D/n)}(P,Q)\equiv0\pmod n$ for all $P$ and $Q$ with $\gcd(n,2QD)=1$, where $D=P^2-4Q$ \cite[Corollary~2.2]{Mu2}.
+The case
+$\det A=1$ is the test $T_n(a)\equiv a\pmod n$ for the Chebyshev polynomials of the first kind: Jacobs, Rayes
+and Trevisan \cite[Theorem~3]{JRT} characterise the odd squarefree $n$ that pass it ($n\equiv\pm1$ modulo $p-1$
+and modulo $p+1$ for every prime $p\mid n$, the signs independent), and observe \cite[Corollary~2]{JRT} that
+Carmichael numbers of order two pass it.
+
+\begin{lemma}[local necessity]\label{lem:localnec}
+Let $p$ be prime and $n\ge1$. If $\tr(M^n)=\tr(M)$ for every $M\in M_2(\F_p)$, then $n\equiv p^{i}\pmod
+{p^2-1}$ for some $i\in\{0,1\}$.
+\end{lemma}
+
+\begin{proof}
+For $a\in\F_p$, $M=\operatorname{diag}(a,0)$ gives $a^n=a$. Hence also $\det(M^n)=(\det M)^n=\det M$ for
+every $M$, so $\ch_{M^n}=\ch_M$. Let $\gamma$ generate $\F_{p^2}^\times$; it has order $p^2-1>p-1$, so
+$\gamma\notin\F_p$ and its minimal polynomial $x^2-bx+c$ over $\F_p$ has the distinct roots $\gamma,
+\gamma^p$. Let $M$ be its companion matrix. Over $\F_{p^2}$, $M$ is diagonalisable with eigenvalues
+$\gamma,\gamma^p$, so $M^n$ has eigenvalues $\gamma^n,\gamma^{pn}$. From $\ch_{M^n}=\ch_M$ we get
+$\{\gamma^n,\gamma^{pn}\}=\{\gamma,\gamma^p\}$, so $\gamma^n=\gamma$ or $\gamma^n=\gamma^p$, that is
+$n\equiv1$ or $n\equiv p\pmod{p^2-1}$.
+\end{proof}
+
+\begin{lemma}[local sufficiency]\label{lem:localfrob}
+Let $p$ be prime, $n\ge1$, and suppose $n\equiv p^{i}\pmod{p^2-1}$ for some $i\ge0$. Then
+$\ch_{M^n}=\ch_M$ for every $M\in M_2(\F_p)$.
+\end{lemma}
+
+\begin{proof}
+The roots $\lambda,\mu$ of $\ch_M$ lie in $\F_{p^2}$, and over $\F_{p^2}$, $M$ is conjugate to an upper
+triangular matrix with diagonal $(\lambda,\mu)$; so $\ch_{M^n}=(x-\lambda^n)(x-\mu^n)$. Let
+$\sigma(y)=y^p$. For $y\in\F_{p^2}^\times$, $y^{p^2-1}=1$ gives $y^n=y^{p^{i}}=\sigma^{i}(y)$; for $y=0$
+both sides vanish ($n\ge1$). Since $\ch_M$ has coefficients in $\F_p$, applying $\sigma^{i}$ to the
+coefficients of $(x-\lambda)(x-\mu)$ gives $(x-\sigma^i\lambda)(x-\sigma^i\mu)=\ch_M$. Hence
+$\ch_{M^n}=\ch_M$.
+\end{proof}
+
+\begin{lemma}\label{lem:tracenec}
+Let $n\ge2$ with $\tr(A^n)\equiv\tr(A)\pmod n$ for every $A\in M_2(\Z)$. Then $n$ is prime or a Carmichael
+number of order two.
+\end{lemma}
+
+\begin{proof}
+With $A=\operatorname{diag}(a,0)$, $a^n\equiv a\pmod n$ for every integer $a$; so $n$ is squarefree (take
+$a=p$ for $p^2\mid n$). Suppose $n$ is not prime and let $p\mid n$. Every $M\in M_2(\F_p)$ is the reduction
+of some $A\in M_2(\Z)$, and reduction commutes with powers and traces, so Lemma~\ref{lem:localnec} gives
+$n\equiv p^{i}\pmod{p^2-1}$, and then also modulo $p-1$. By Theorem~\ref{thm:howe}, $n$ is a Carmichael
+number of order two.
+\end{proof}
+
+\begin{lemma}\label{lem:suff}
+Let $n\ge2$ be prime or a Carmichael number of order two. Then $\ch_{A^n}\equiv\ch_A\pmod n$ for every
+$A\in M_2(\Z)$.
+\end{lemma}
+
+\begin{proof}
+If $n$ is prime, apply Lemma~\ref{lem:localfrob} with $p=n$, $i=1$ to the reduction of $A$. Otherwise $n$
+is squarefree and, at each $p\mid n$, $n\equiv p^{i}\pmod{p^2-1}$ for some $i$ (Theorem~\ref{thm:howe});
+Lemma~\ref{lem:localfrob} gives the congruence of coefficients modulo each $p\mid n$, hence modulo $n$.
+\end{proof}
+
+\section{Quadratic rings and the Frobenius congruence}\label{sec:quad}
+
+For an integer $n\ge2$ and $P,Q\in\Z$ put $f_{P,Q}=x^2-Px+Q$ and $R_{P,Q}(n)=(\Z/n\Z)[x]/(f_{P,Q})$, a free
+$\Z/n\Z$-module of rank two. We use repeatedly: \emph{if $n$ is squarefree and $g\in(\Z/n\Z)[x]$, then the
+monic $f_{P,Q}$ divides $g$ in $(\Z/n\Z)[x]$ if and only if $\bar f_{P,Q}$ divides $\bar g$ in $\F_p[x]$
+for every $p\mid n$}, since the remainder of $g$ on division by the monic $f_{P,Q}$ reduces to the remainder
+modulo each $p$, and a polynomial over $\Z/n\Z$ whose coefficients vanish modulo every $p\mid n$ is zero.
+
+\begin{theorem}\label{thm:quadorders}
+Let $n>1$ be squarefree and not prime. Then $n$ is a Q2-number if and only if $\alpha^{n^2}=\alpha$ for
+every $\alpha\in R_{P,Q}(n)$, for all integers $P,Q$ with $P^2-4Q$ prime to $n$.
+\end{theorem}
+
+\begin{proof}
+($\Rightarrow$) Let $\alpha$ be the class of $g\in(\Z/n\Z)[x]$ and $p\mid n$. Since $P^2-4Q\not\equiv0
+\pmod p$, $\bar f=\bar f_{P,Q}$ has two distinct roots $z_1,z_2$ in an algebraic closure of $\F_p$ (their
+difference squared is $P^2-4Q$); they lie in $\F_{p^2}$. For $y\in\F_{p^2}$, $y^{p^2}=y$, and since
+$p^2-1\mid n^2-1$ also $y^{n^2}=y$. Hence $\bar g(z_j)^{n^2}=\bar g(z_j)$, so $\bar g^{n^2}-\bar g$ vanishes at
+both roots of $\bar f$ and is divisible by it. By the remark above, $f\mid g^{n^2}-g$.
+($\Leftarrow$) Let $p\mid n$, $n=pm$ with $\gcd(p,m)=1$. Let $\theta$ generate $\F_{p^2}^\times$; then
+$\theta\notin\F_p$, its minimal polynomial over $\F_p$ is $x^2-\bar Px+\bar Q$ with $\bar P=\theta+
+\theta^p$, $\bar Q=\theta^{p+1}$, and its discriminant $(\theta-\theta^p)^2$ is non-zero. Choose integers
+$P\equiv\bar P$, $Q\equiv\bar Q\pmod p$ and $P\equiv1$, $Q\equiv0\pmod m$. Then $P^2-4Q$ is prime to $p$
+and $\equiv1\pmod m$, hence prime to $n$. The hypothesis for $\alpha=x$ gives $f_{P,Q}\mid x^{n^2}-x$, so
+$\theta^{n^2}=\theta$ and the order $p^2-1$ of $\theta$ divides $n^2-1$.
+\end{proof}
+
+\begin{remark}\label{rem:bhs}
+If $f_{P,Q}$ is irreducible over $\Q$ with root $\theta$ and $\gcd(n,P^2-4Q)=1$, then $\Z[\theta]/n\Z[\theta]
+\cong R_{P,Q}(n)$, so Theorem~\ref{thm:quadorders} says that $n$ is a Q2-number if and only if it is a
+``Carmichael number'' in every such quadratic order, in the sense $\alpha^{|R|}=\alpha$ of Bae, Hu and Sha
+\cite[Definition~1.3]{BHS}. (Restricting Theorem~\ref{thm:quadorders} to irreducible $f_{P,Q}$ changes nothing: given
+$P,Q$ and a prime $\ell\nmid n$, the Chinese remainder theorem gives $P',Q'$ with $P'\equiv P$, $Q'\equiv Q\pmod n$,
+$P'\equiv0\pmod\ell$ and $Q'\equiv\ell\pmod{\ell^2}$; then $f_{P',Q'}$ is Eisenstein at $\ell$, hence irreducible over
+$\Q$, while $R_{P',Q'}(n)=R_{P,Q}(n)$ and $P'^2-4Q'\equiv P^2-4Q\pmod n$.) For rings of integers $\mathcal O_L$ of quadratic fields $L$ with
+$(n,\operatorname{disc}L)=1$ this is their Theorem~3.2 \cite{BHS} with $K=\Q$, $d=2$: $n\mathcal O_L$ is
+Carmichael if and only if $p^{f}-1\mid n^2-1$ for every $p\mid n$, $f$ the residue degree. Theorem~\ref{thm:quadorders}
+quantifies over polynomials, reducible ones included. Bae, Hu and Sha write \cite[p.~14]{BHS} that ``it is
+conjectured that there are infinitely many rigid Carmichael numbers of order $d$ for any $d\ge2$'', with
+their definition $p^i-1\mid n^d-1$, $1\le i\le d$; at $d=2$ this is the Q2 condition.
+\end{remark}
+
+\begin{theorem}\label{thm:frobinert}
+Let $n$ be an S-number and $P,Q\in\Z$ with $D=P^2-4Q$ satisfying $\jac{D}{p}=-1$ for every prime $p\mid n$.
+Then
+\begin{enumerate}[label=(\alph*)]
+\item $f_{P,Q}$ divides $x^n-(P-x)$ in $(\Z/n\Z)[x]$;
+\item $\jac{D}{n}=-1$;
+\item $\gcd(n,2QD)=1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By Proposition~\ref{prop:snum}, $n$ is odd and $\omega(n)$ is odd. Let $p\mid n$; $p$ is odd and $D$ is a
+non-residue modulo $p$. Then $\bar f=\bar f_{P,Q}$ has no root in $\F_p$ (a root $z$ would give
+$D\equiv(2z-P)^2$), so it is irreducible, with roots $z,z'$ in $\F_{p^2}\setminus\F_p$. Frobenius permutes
+the roots and does not fix $z$, so $z^p=z'=P-z$, and likewise $z'^p=z$. Also $z\ne0$ (else $\bar Q=0$ and
+$D\equiv P^2$ would be a square). As $n\equiv p\pmod{p^2-1}$ and $z^{p^2-1}=1$, $z^n=z^p=P-z$ and
+$z'^n=z'^p=z=P-z'$. So $x^n-(P-x)$ vanishes at the two distinct roots of $\bar f$, and $\bar f$ divides it;
+this holds at every $p\mid n$, which gives (a). (b) Since $n$ is squarefree, $\jac Dn=\prod_{p\mid n}\jac
+Dp=(-1)^{\omega(n)}=-1$. (c) A prime $r\mid n$ is odd; $r\mid D$ would give $\jac Dr=0$, and $r\mid Q$ would
+make $D\equiv P^2$ a square modulo $r$.
+\end{proof}
+
+The hypothesis that $n$ is squarefree matters: for $n=27$, $(P,Q)=(1,-1)$ one has $8\mid 27-3$ and
+$\jac53=-1$, but $x^{27}\equiv20x+1\not\equiv1-x\pmod{27,\,x^2-x-1}$ (\texttt{checks.gp}, Group~7).
+
+\begin{corollary}\label{cor:grantham}
+In the situation of Theorem~\ref{thm:frobinert}, $n$ is a Frobenius pseudoprime with respect to $f_{P,Q}$
+in the sense of Grantham \cite[Section~3]{Gra}.
+\end{corollary}
+
+\begin{proof}
+In Grantham's notation $f(x)=x^2-bx-c$ with $b=P$, $c=-Q$, $\Delta=b^2+4c=D$ and $f(0)=Q$. His
+Theorem~7.1 \cite{Gra} states: if $(n,2f(0)\Delta)=1$, $\jac{\Delta}{n}=-1$ and $x^n\equiv b-x
+\pmod{n,f(x)}$, then $n$ is a Frobenius probable prime with respect to $f$. Theorem~\ref{thm:frobinert}
+gives the three hypotheses, and $n$ is composite.
+\end{proof}
+
+Corollary~\ref{cor:grantham} rests on Grantham's published theorem and has no formal counterpart: the
+formal statements stop at the congruence of Theorem~\ref{thm:frobinert}.
+
+\begin{lemma}\label{lem:instances}
+\begin{enumerate}[label=(\alph*)]
+\item For every prime $p\equiv35\pmod{48}$: $\jac{-4}p=\jac8p=\jac{-3}p=\jac{24}p=-1$.
+\item Let $r\equiv5\pmod 8$ be prime and $t$ a natural number with $r\mid t^2+1$. Then $\jac rp=-1$ for every
+prime $p$ with $p\equiv35\pmod{48}$ and $p\equiv t\pmod r$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $p\equiv3\pmod8$ and $p\equiv2\pmod3$. So $\jac{-1}p=-1$, $\jac2p=-1$, $\jac p3=-1$; by reciprocity
+$\jac3p=-\jac p3=1$ (both $\equiv3\pmod 4$) and $\jac{-3}p=\jac{-1}p\jac3p=-1$. Then $\jac{-4}p=\jac{-1}p$,
+$\jac8p=\jac2p$ and $\jac{24}p=\jac2p\jac3p$ are all $-1$.
+(b) As $r\equiv1\pmod4$, $\jac rp=\jac pr=\jac tr$. Since $t^2\equiv-1$, $t\not\equiv0$ and, by Euler's
+criterion, $\jac tr\equiv t^{(r-1)/2}=(t^2)^{(r-1)/4}=(-1)^{(r-1)/4}=-1$, as $(r-1)/4$ is odd.
+\end{proof}
+
+\section{Counts from Shunia's theorems}\label{sec:counts}
+
+\begin{hypothesis}\label{hyp:W}
+\begin{itemize}
+\item[(W1)] (the conclusion of \cite[Theorem~1.1]{Shu}) There is $c>0$ such that for all large $T$ at
+least $T^c$ squarefree composites $n\le T$ have $p\equiv11\pmod{24}$ and $p^2-1\mid n-p$ for every prime
+$p\mid n$.
+\item[(W2)] (the conclusion of \cite[Proposition~6.3]{Shu}) There is $c>0$ such that for every odd $m>1$
+and every natural number $t$ with $m\mid t^2+1$, for all large $T$ (depending on $m$ and $t$) at least $T^c$ of the integers of (W1)
+up to $T$ have every prime factor $p\equiv35\pmod{48}$ and $p\equiv t\pmod m$.
+\end{itemize}
+\end{hypothesis}
+
+Shunia proves (W1) with $c=4^{-2\cdot10^{15}}$, and (W2) with the same $c$ \cite[Theorem~1.1,
+Proposition~6.3]{Shu}, on the inputs described in Section~\ref{ss:rests}.
+
+\begin{theorem}\label{thm:carmq2}
+Assume (W1). There is $c>0$ such that for all large $T$ at least $T^c$ integers $n\le T$ are Carmichael
+numbers and Q2-numbers.
+\end{theorem}
+
+\begin{proof}
+The integers of (W1) are S-numbers, hence Carmichael numbers and Q2-numbers by
+Proposition~\ref{prop:snum}.
+\end{proof}
+
+By Remark~\ref{rem:bhs}, each such $n$ satisfies $\alpha^{n^2}=\alpha$ in every quadratic ring
+$R_{P,Q}(n)$ with $P^2-4Q$ prime to $n$; this is Bae, Hu and Sha's conjectured statement at $d=2$, under
+(W1). Infinitude alone would also follow from any infinite family of Williams numbers
+(Proposition~\ref{prop:incl}(c)), for instance from Ivanov's \cite[Theorem~1]{Iva} if it is correct.
+
+\begin{theorem}\label{thm:frobcount}
+Assume (W2). There is $c>0$ such that the following holds for all natural numbers $m,t$ and integers $D$
+with $m>1$ odd,
+$m\mid t^2+1$, $D\equiv0$ or $1\pmod4$, and $\jac Dp=-1$ for every prime $p\equiv35\pmod{48}$ with
+$p\equiv t\pmod m$: for all large $T$ (depending on $m,t,D$) at least $T^c$ integers $n\le T$ are S-numbers
+and Carmichael numbers, have $\jac Dp=-1$ for every prime $p\mid n$ and $\jac Dn=-1$, and satisfy
+$x^2-Px+Q\mid x^n-(P-x)$ in $(\Z/n\Z)[x]$ for all integers $P,Q$ with $P^2-4Q=D$.
+\end{theorem}
+
+\begin{proof}
+Take $c$ from (W2). The integers $n$ of (W2) for $(m,t)$ are S-numbers, hence Carmichael numbers
+(Proposition~\ref{prop:snum}), and their prime factors lie in the class of the hypothesis on $D$, so
+$\jac Dp=-1$ at every $p\mid n$. Theorem~\ref{thm:frobinert} applied to any $(P,Q)$ with $P^2-4Q=D$ gives
+the divisibility and $\jac Dn=-1$; such pairs exist, $(0,-D/4)$ or $(1,(1-D)/4)$.
+\end{proof}
+
+By Lemma~\ref{lem:instances}, the hypothesis on $D$ holds for $D\in\{-4,8,-3,24\}$ with every admissible
+$(m,t)$, and for $D=r$ a prime $\equiv5\pmod 8$ with $m=r$. The classes $p\equiv35\pmod{48}$ split in
+$\Q(\sqrt{-2})$, $\Q(\sqrt3)$, $\Q(\sqrt{-6})$ (\texttt{checks.gp}, Group~8), so these fields are not reached,
+and the statement of Theorem~\ref{thm:frobcount} prescribes no residue class for the counted $n$: $m$, $t$
+and $35\bmod48$ enter only through the hypothesis on $D$. Fiori and Shallue \cite[p.~19]{FS} state as open the existence of
+infinitely many Frobenius--Carmichael numbers relative to a quadratic field $K$ with $(n\mid\delta_K)=-1$;
+that notion quantifies over all polynomials with roots in $K$, and Theorem~\ref{thm:frobcount} does not give
+it.
+
+\begin{corollary}\label{cor:grantham5}
+Assume (W2). There is $c>0$ such that for all large $T$ there are at least $T^c$ integers $n\le T$ with $n\equiv2$ or $3\pmod 5$ that
+are Frobenius pseudoprimes with respect to $x^2+5x+5$ in the sense of Grantham.
+\end{corollary}
+
+\begin{proof}
+$x^2+5x+5=f_{-5,5}$ has discriminant $5$. Take $m=5$, $t=2$, $D=5$ in Theorem~\ref{thm:frobcount}; the
+hypothesis on $D$ is Lemma~\ref{lem:instances}(b). Corollary~\ref{cor:grantham} applies to each counted $n$,
+and $\jac5n=\jac n5=-1$ means $n\equiv2,3\pmod 5$.
+\end{proof}
+
+Grantham \cite[Section~8]{Gra} offered a prize for one such number, and Fiori and Shallue
+\cite[pp.~2--3]{FS} call these numbers Grantham challenge pseudoprimes and describe the infinitude of
+$\mathrm{Frob}_2^-(f)$ as a conjecture. No such number is known, and Corollary~\ref{cor:grantham5} exhibits
+none. The same conclusion follows from Shunia's Theorem~1.5, whose prime factors are $\equiv83\pmod{240}$,
+that is $\equiv35\pmod{48}$ and $\equiv3\pmod5$ with $3^2\equiv-1\pmod 5$.
+
+\section{Counts from Shunia's construction}\label{sec:assembly}
+
+\subsection{The data}
+
+\begin{definition}\label{def:datum}
+Let $C>0$, $X\ge2$ and $\kappa\in\{11,23\}$, and put $\delta_{11}(N)=N$, $\delta_{23}(N)=N/2$. An
+\emph{assembly datum of root class $\kappa$ at scale $X$ with constant $C$} consists of a prime $p_0$, with
+$M:=p_0^2-1$ and $G:=(\Z/M\Z)^\times$; a finite set $\cP$ of positive integers (the \emph{pool}); a
+sequence $p_1,\dots,p_s$ of distinct positive integers (the \emph{correction list}); a function $q$ on
+$\{p_1,\dots,p_s\}$; for each $j\le s$ a finite set $\cW_j$ of pairs $(U,V)$ of finite sets of positive
+integers; and a subgroup $D\le G$; such that, with $\cB$ the union of all $U\cup V$, $(U,V)\in\cW_j$,
+$j\le s$ (the \emph{block primes}), and $d_p:=(p^2-1)/q(p)$:
+\begin{enumerate}[label=(D\arabic*)]
+\item $|\cP|=\lfloor X^6\rfloor$, $[G:D]\le X^{0.6}$, $\log f\le C\log X$ for $f\in\cP$, and
+$\log p_0+\sum_{j\le s}\log p_j+\sum_{r\in\cB}\log r\le CX^3\log X$;
+\item $p_0\equiv\kappa\pmod{24}$, and every $f\in\cP\cup\cB$ is a prime $\equiv11\pmod{24}$ with
+$f^2-1\mid M$ and $p_0\equiv f\pmod{\delta_\kappa(f^2-1)}$;
+\item every $p=p_j$ is a prime $\equiv11\pmod{24}$; $q(p)$ is $1$ or a prime; $q(p)\mid p+1$;
+$\gcd(q(p),d_p)=1$; $d_p\mid M$; and $p_0\equiv p\pmod{\delta_\kappa(d_p)}$;
+\item $p_0\notin\cP\cup\{p_1,\dots,p_s\}\cup\cB$; the sets $\cP$, $\{p_1,\dots,p_s\}$ and $\cB$ are
+pairwise disjoint; $U\cap V=\emptyset$ for every pair; and $U\cup V$ and $U'\cup V'$ are disjoint for
+any two different entries $(j,(U,V))\ne(j',(U',V'))$;
+\item every element of $\cP\cup\{p_1,\dots,p_s\}\cup\cB$ is prime to $M$, and every element of
+$\{p_0\}\cup\cP\cup\{p_1,\dots,p_s\}\cup\cB$ is prime to $q(p_i)$ for every $i\le s$;
+\item every $g\in D$ is the class modulo $M$ of $\prod T$ for some $T\subseteq\{p_1,\dots,p_s\}$;
+\item for every $j\le s$ and $(U,V)\in\cW_j$: $\prod U\equiv\prod V\pmod{M\prod_{i<j}q(p_i)}$;
+\item for every $j\le s$, every $E\subseteq\cW_j$ with $|E|\le X^{0.6}$ and every non-zero $a\in\Z/q(p_j)\Z$
+there is $T\subseteq\cW_j\setminus E$ with $\prod_{(U,V)\in T}\prod U\cdot(\prod V)^{-1}\equiv a
+\pmod{q(p_j)}$.
+\end{enumerate}
+\end{definition}
+
+In (D8) the inverses exist by (D5), and for $q(p_j)=1$ the condition is empty. In (D3), $q(p)\ne2$, since
+$(p^2-1)/2$ is even; so $d_p$ has the $2$-part of $p^2-1$, which is $8$, and $\delta_{23}(d_p)=d_p/2$ is an
+integer prime to $q(p)$.
+
+\begin{hypothesis}\label{hyp:A}
+(A$\kappa$), for $\kappa\in\{11,23\}$: there are $C>0$ and $X_0$ such that for every real $X\ge X_0$ an
+assembly datum of root class $\kappa$ at scale $X$ with constant $C$ exists.
+\end{hypothesis}
+
+\begin{remark}[what Shunia's proof gives]\label{rem:A11}
+Shunia's Sections~6.1--6.4 \cite{Shu} construct, for every large $X$, objects with the properties
+(D1)--(D8) for $\kappa=11$: the primes $f$ of his list $F$ (with $q_f=1$) and the correction primes $p$ of his
+list $P$ with their $q_p$ ((6.1) and Section~6.2); the class $g$ of (6.2), with $g\equiv11\pmod{24}$,
+$g^2\equiv1\pmod{L^*}$ and $g\equiv u\pmod{d_u}$; the root $p_0\equiv g\pmod{L^*}$ from his Corollary~2.2,
+with $M=p_0^2-1$ divisible by $L^*$, and the deletions of primes dividing $M$ (Section~6.3); the subgroup
+$D_0=\langle S\rangle$ of his Proposition~4.1 with $[G:D_0]\le X^{0.6}$, (6.8), and the drawn correction list
+covering $D_0$; the pairs $U_{ji}\equiv V_{ji}\pmod{M_j}$ of Section~6.4, whose ratios cover $\F_{q_j}^\times$
+after deletion of at most $X^{0.6}$ pairs (his Proposition~5.1 and the bullets ending Section~6.4); the pool
+of $\lfloor X^6\rfloor$ unused primes of $F$; and the size bounds of Section~6.6. His assembly
+(Section~6.5) and count (Section~6.6) are the case $\kappa=11$, $b=p_0$, $\varepsilon=-1$ of
+Proposition~\ref{prop:assembly} and Lemma~\ref{lem:count} below. The correspondence is a reading of his
+text, field by field; (A11) is not a numbered statement of \cite{Shu}, and it rests on his proof of
+Theorem~1.1, with all its inputs.
+\end{remark}
+
+\subsection{The assembly and the count}
+
+\begin{lemma}[Shunia {\cite[Lemma~4.2]{Shu}}]\label{lem:discard}
+Let $G$ be a finite abelian group, $D\le G$ a subgroup and $\ell$ a finite list of elements of $G$. Then
+$\ell$ has a sublist $\ell'$ with product in $D$ and $|\ell|<|\ell'|+[G:D]$.
+\end{lemma}
+
+\begin{proof}
+In $G/D$ choose a sublist $\ell'$ of $\ell$ of maximal length with product $1$ (the empty sublist
+qualifies). If the remaining entries, in their order, numbered at least $[G:D]$, two of their prefix
+products in $G/D$ (the empty one included) would coincide, and the block of remaining entries between them
+would have product $1$ in $G/D$; adding it to $\ell'$ would contradict maximality.
+\end{proof}
+
+\begin{proposition}[assembly]\label{prop:assembly}
+Let an assembly datum (of either root class) at scale $X\ge2$ be given, let $b$ be a positive integer prime
+to every $q(p_j)$ and $\varepsilon\in\{1,-1\}$, and put $h=\lfloor X^3\rfloor$. For every $H\subseteq\cP$
+with $|H|=h$ there is a squarefree integer $w$ whose prime factors lie in $H\cup\{p_1,\dots,p_s\}\cup\cB$,
+such that
+\begin{enumerate}[label=(\alph*)]
+\item $w\equiv1\pmod M$ and $bw\equiv\varepsilon\pmod{q(p_j)}$ for every $j\le s$;
+\item the set $H'$ of prime factors of $w$ in $\cP$ satisfies $H'\subseteq H$ and $|H|<|H'|+X^{0.6}$;
+\item $\log w\le\sum_{f\in H}\log f+\sum_{j\le s}\log p_j+\sum_{r\in\cB}\log r$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1 (discarding).} Form the list of units of $G$ consisting of the classes of the elements of $H$
+and, for every $j\le s$ and $(U,V)\in\cW_j$, the class of $\prod V$ (units by (D5)). By
+Lemma~\ref{lem:discard} and (D1) we may discard fewer than $[G:D]\le X^{0.6}$ entries so that the product of
+the retained entries lies in $D$. Let $H'\subseteq H$ be the retained elements of $H$, and $E_j\subseteq\cW_j$
+the pairs whose entry $\prod V$ was discarded; so $|H\setminus H'|<X^{0.6}$ and $|E_j|<X^{0.6}$. Let
+$v=\prod H'\cdot\prod_{j}\prod_{(U,V)\in\cW_j\setminus E_j}\prod V$, an integer whose class lies in $D$.
+
+\emph{Step 2 (the common modulus).} By (D6) applied to $v^{-1}\in D$ choose $T_0\subseteq\{p_1,\dots,p_s\}$
+with $\prod T_0\equiv v^{-1}\pmod M$, and put $w_0=v\prod T_0\equiv1\pmod M$. By (D4) the factors of $w_0$
+are distinct primes, so $w_0$ is squarefree; for every $j$ and every $(U,V)\in\cW_j\setminus E_j$,
+$\prod V$ divides $w_0$, while every prime of every $U$ is prime to $w_0$ (it is a block prime, so not in
+$\cP$ or in the correction list, and it lies in no $V$ by (D4)).
+
+\emph{Step 3 (the rows).} For $j=1,\dots,s$ in turn we construct $w_j$ from $w_{j-1}$ keeping:
+$w_j$ is squarefree with prime factors in $H'\cup T_0\cup\cB$; $w_j\equiv1\pmod M$; $bw_j\equiv\varepsilon
+\pmod{q(p_i)}$ for $i\le j$; and for rows $k>j$ and $(U,V)\in\cW_k\setminus E_k$, $\prod V\mid w_j$ while $U$
+is prime to $w_j$. These hold for $j=0$ by Step~2. If $q(p_j)=1$ put $w_j=w_{j-1}$. Otherwise $q=q(p_j)$ is
+a prime, and $bw_{j-1}$ is prime to $q$ by (D5). By (D8) with $E=E_j$ and $a\equiv\varepsilon
+(bw_{j-1})^{-1}\pmod q$ there is $T_j\subseteq\cW_j\setminus E_j$ with $\prod_{(U,V)\in T_j}\prod U(\prod
+V)^{-1}\equiv a\pmod q$. Put
+\[
+w_j=w_{j-1}\cdot\prod_{(U,V)\in T_j}\prod U\Big/\prod_{(U,V)\in T_j}\prod V.
+\]
+The sets $V$ for $(U,V)\in T_j$ are pairwise disjoint and each $\prod V$ divides the squarefree $w_{j-1}$, so
+their product divides it; the sets $U$ are pairwise disjoint, disjoint from the $V$'s, and prime to
+$w_{j-1}$; so $w_j$ is a squarefree integer with prime factors in $H'\cup T_0\cup\cB$. From
+$w_j\prod V=w_{j-1}\prod U$ (products over $T_j$), (D7), and the fact that $\prod V$ is prime to
+$M\prod_{i<j}q(p_i)$ by (D5), we get $w_j\equiv w_{j-1}\pmod{M\prod_{i<j}q(p_i)}$: the congruences modulo
+$M$ and modulo $q(p_i)$, $i<j$, are kept. Modulo $q$, $bw_j\equiv bw_{j-1}a\equiv\varepsilon$. The pairs of
+later rows are disjoint from those of row $j$ by (D4), so their invariants are kept.
+
+\emph{Step 4.} Put $w=w_s$. (a) holds by construction. Block primes and correction primes are not in $\cP$
+by (D4), so the prime factors of $w$ in $\cP$ are exactly $H'$, which gives (b). Since $w$ is squarefree with
+prime factors in $H\cup\{p_1,\dots,p_s\}\cup\cB$, (c) holds.
+\end{proof}
+
+\begin{lemma}[count]\label{lem:count}
+Let $\mathcal A$ be a set of positive integers, $C'>0$ and $X_0$, and suppose that for every real
+$X\ge X_0$ there is a set $\cP$ of $N=\lfloor X^6\rfloor$ natural numbers such that every $H\subseteq\cP$
+with $|H|=h=\lfloor X^3\rfloor$ admits $n_H\in\mathcal A$ with $\log n_H\le C'X^3\log X$, whose prime factors
+in $\cP$ form a set $H_0\subseteq H$ with $|H|<|H_0|+X^{0.6}$. Then for all large $T$, $\#\{n\le T:n\in
+\mathcal A\}\ge T^{2/C'}$.
+\end{lemma}
+
+\begin{proof}
+Fix $X\ge\max(X_0,4)$ and $\cP$. If $n_H=n_{H^*}=n$, then $H$ and $H^*$ both contain the set $H_0$ of prime
+factors of $n$ in $\cP$, and exceed it by fewer than $X^{0.6}$ elements; so at most $\sum_{j\le k}N^{j}\le
+(k+1)N^{k}$ sets $H$ give the same $n$, with $k=\lfloor X^{0.6}\rfloor$. There are $\binom Nh\ge(N/h)^h$
+sets $H$ (each factor $(N-i)/(h-i)$, $i<h$, is at least $N/h$, as $h\le N$). As $N\ge X^6/2$, $h\le X^3$ and
+$h\ge X^3-1$, the number of distinct $n_H$ is at least $\exp(L)$ with
+\[
+L=(X^3-1)(3\log X-\log2)-\log(X^{0.6}+1)-6X^{0.6}\log X.
+\]
+For $X\ge4$, $\log X-\log2\ge\frac12\log X$ and $\log(X^{0.6}+1)\le X^{0.6}\log X$, so $L-2X^3\log X\ge
+\frac12X^3\log X-(3+7X^{0.6})\log X\ge(\frac12X^3-10X^{0.6})\log X\ge0$, as $X^{2.4}\ge20$. So at least
+$\exp(2X^3\log X)$ distinct elements of $\mathcal A$ satisfy $\log n\le C'X^3\log X$. Given $T$, let $X>1$
+solve $C'X^3\log X=\log T$; for $T$ large, $X\ge\max(X_0,4)$, every $n_H\le T$, and their number is at least
+$\exp(2X^3\log X)=T^{2/C'}$.
+\end{proof}
+
+\subsection{Rigid Carmichael numbers of order two}
+
+\begin{theorem}\label{thm:rigidpool}
+Assume (A11). There are $C'>0$ and $X_0$ such that for every real $X\ge X_0$ there is a set $\cP$ of
+$\lfloor X^6\rfloor$ natural numbers such that for every $H\subseteq\cP$ with $|H|=\lfloor X^3\rfloor$ some
+$w$ is rigid of order two, has every prime factor $\equiv11\pmod{24}$, satisfies $\log w\le C'X^3\log X$, and
+its prime factors in $\cP$ form a subset $H'$ of $H$ with $|H|<|H'|+X^{0.6}$.
+\end{theorem}
+
+\begin{proof}
+Let $C,X_0$ be as in (A11), with $X_0\ge2$, and take an assembly datum at scale $X\ge X_0$; let $w$ be given
+by Proposition~\ref{prop:assembly} with $b=1$, $\varepsilon=1$. Every prime factor of $w$ is $\equiv11
+\pmod{24}$ by (D2), (D3). At $f\in H'\cup\cB$, $f^2-1\mid M\mid w-1$ by (D2). At a correction prime
+$p=p_j\mid w$, $d_p\mid M\mid w-1$ by (D3) and $q(p)\mid w-1$ by (a); as $\gcd(q(p),d_p)=1$, $p^2-1=q(p)d_p$
+divides $w-1$. $w$ is squarefree, and $|H'|>\lfloor X^3\rfloor-X^{0.6}\ge2$, so $w$ is composite: it is rigid
+of order two. By (c) and (D1), $\log w\le hC\log X+CX^3\log X\le2CX^3\log X$; take $C'=2C$.
+\end{proof}
+
+\begin{theorem}\label{thm:rigidcount}
+Assume (A11). There is $c>0$ such that for all large $T$ at least $T^c$ integers $w\le T$ are rigid of
+order two with every prime factor $\equiv11\pmod{24}$.
+\end{theorem}
+
+\begin{proof}
+Theorem~\ref{thm:rigidpool} and Lemma~\ref{lem:count}, with $c=2/C'$.
+\end{proof}
+
+\begin{corollary}\label{cor:rigidcons}
+\begin{enumerate}[label=(\alph*)]
+\item If $w$ is rigid of order two with every prime factor $\equiv11\pmod{24}$, then $w\equiv1\pmod{24}$ and
+$\omega(w)$ is even.
+\item Assume (A11). There is $c>0$ such that for all large $T$ at least $T^c$ integers $N\le T$ are
+super-Carmichael.
+\item Assume (A11). There are infinitely many rigid Carmichael numbers of order two and infinitely many
+super-Carmichael numbers.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(a) $24\mid p^2-1\mid w-1$, and $w\equiv11^{\omega(w)}\pmod{24}$, which is $1$ only for $\omega(w)$ even.
+(b) Theorem~\ref{thm:rigidcount} and Proposition~\ref{prop:incl}(a). (c) The counts tend to infinity.
+\end{proof}
+
+Under (A11), then, the infinitude of rigid numbers of order two (for which Howe gave a heuristic) and the question of McIntosh and Dipra
+have the answer yes. The numbers of Shunia's Theorem~1.1 do not give this: an S-number is never rigid, and
+in his Case~II the cofactor $n/p_0$ fails rigidity at every included correction prime with $q_p>1$, because
+it is $\equiv-p_0^{-1}\not\equiv1\pmod{q_p}$ (his Section~6.3 discards every $p$ with $q_p\mid M$).
+
+\subsection{Williams numbers that are not of order two}
+
+\begin{lemma}\label{lem:rootconc}
+Let $n$ be squarefree, $p_0\mid n$ a prime with $p_0\equiv23\pmod{24}$, $n\ne p_0$, $n\equiv p_0
+\pmod{p_0^2-1}$, and suppose every prime $p\mid n$ other than $p_0$ has $p\equiv11\pmod{24}$ and
+$(p^2-1)/2\mid n-p$. Then $n$ is a Williams number, $n\equiv23\pmod{24}$, $\omega(n)$ is odd, $p_0$ is of
+type S, and every other prime factor is of type T.
+\end{lemma}
+
+\begin{proof}
+$v_2(p_0^2-1)\ge4$ and $3\mid p_0^2-1$, so $n\equiv p_0\pmod{48}$: $n\equiv23\pmod{24}$ and $n\equiv7
+\pmod8$. At $p_0$: $p_0^2-1\mid n-p_0$ gives \eqref{eq:williams} (as in Proposition~\ref{prop:snum}) and type
+S. At $p\ne p_0$: $(p^2-1)/2=\lcm(p-1,p+1)\mid n-p$ gives \eqref{eq:williams}; and $8\mid p^2-1$, so type S
+would give $n\equiv p\equiv3\pmod 8$, against $n\equiv7$: $p$ is of type T. $n$ is odd, squarefree, and
+composite since $p_0\mid n\ne p_0$. Finally $23\equiv n\equiv23\cdot11^{\omega(n)-1}\pmod{24}$, so
+$\omega(n)-1$ is even.
+\end{proof}
+
+\begin{theorem}\label{thm:rootcount}
+Assume (A23). There is $c>0$ such that for all large $T$ at least $T^c$ integers $n\le T$ are Williams
+numbers with $n\equiv23\pmod{24}$ and $\omega(n)$ odd, having a prime factor $p_0\equiv23\pmod{24}$ of type S
+such that every other prime factor is $\equiv11\pmod{24}$ and of type T.
+\end{theorem}
+
+\begin{proof}
+Let $C,X_0\ge2$ be as in (A23) and take a datum at scale $X\ge X_0$. Apply Proposition~\ref{prop:assembly}
+with $b=p_0$ (prime to every $q(p_j)$ by (D5)) and $\varepsilon=-1$, and put $n=p_0w$. By (D4), $p_0\nmid w$,
+so $n$ is squarefree; $w>1$ by (b), so $n\ne p_0$; and $n\equiv p_0\pmod M$. At $f\in H'\cup\cB$: $f^2-1\mid
+M$, so $n\equiv p_0\equiv f\pmod{(f^2-1)/2}$ by (D2). At a correction prime $p=p_j\mid n$: $d_p\mid M$
+gives $n\equiv p_0\equiv p\pmod{d_p/2}$ by (D3), and $n\equiv-1\equiv p\pmod{q(p)}$ by (a) and $q(p)\mid
+p+1$; as $q(p)$ and $d_p/2$ are coprime with product $(p^2-1)/2$, $(p^2-1)/2\mid n-p$. All these primes are
+$\equiv11\pmod{24}$. Lemma~\ref{lem:rootconc} applies. By (c) and (D1), $\log n\le\log p_0+\log w\le
+2CX^3\log X$. The prime factors of $n$ in $\cP$ are those of $w$. Lemma~\ref{lem:count} with $C'=2C$
+completes the proof.
+\end{proof}
+
+\begin{corollary}\label{cor:notorder2}
+Assume (A23). There is $c>0$ such that for all large $T$ at least $T^c$ Williams numbers $n\le T$ are not
+Carmichael numbers of order two.
+\end{corollary}
+
+\begin{proof}
+The integers of Theorem~\ref{thm:rootcount} have a prime factor of type T (they are composite and
+squarefree, so they have a prime factor other than $p_0$); apply Theorem~\ref{thm:classif}(a).
+\end{proof}
+
+As Theorem~\ref{thm:classif}(c) requires, these numbers are $\equiv\pm1\pmod 8$ (indeed $\equiv7$). They have exactly one
+prime factor of type S; Theorem~\ref{thm:patterns} allows other patterns (for example all primes of type T
+with $\omega(n)$ even, possible only when $n\equiv1\pmod{12}$), which this construction does not reach.
+
+\subsection{Where (A23) comes from}
+
+\begin{lemma}[the root class]\label{lem:rootclass}
+Let $U$ be a finite non-empty set of primes $\equiv11\pmod{24}$, and for $u\in U$ let $q_u$ be $1$ or a
+prime $>3$ with $q_u\mid u+1$ and $q_u^2\nmid u+1$; suppose that no odd prime divides $u-1$ and $v+1$ for
+any $u,v\in U$. Put $d_u=(u^2-1)/q_u$ and $L=\lcm_{u\in U}d_u$. Then there is an integer $g$, prime to $L$,
+with $g\equiv23\pmod{24}$, $g^2\equiv1\pmod L$ and $g\equiv u\pmod{d_u/2}$ for every $u\in U$.
+\end{lemma}
+
+\begin{proof}
+For $u\equiv11\pmod{24}$, $v_2(u-1)=1$, $v_2(u+1)=2$, $3\mid u+1$; as $q_u$ is odd and prime to $6$,
+$v_2(d_u)=3$ and $3\mid d_u$, so $v_2(L)=3$ and $3\mid L$. Every odd prime $\ell\mid L$ divides some $d_u$,
+hence $u-1$ or $u+1$ (not both, as $\gcd(u-1,u+1)=2$); by hypothesis the side is the same for all $u$ that
+$\ell$ divides. Put $\epsilon_\ell=1$ if $\ell$ divides some $u-1$ and $\epsilon_\ell=-1$ otherwise; then
+$\epsilon_3=-1$. By the Chinese remainder theorem take $g\equiv7\pmod8$ and $g\equiv\epsilon_\ell
+\pmod{\ell^{a}}$ for $\ell^{a}\parallel L$. Then $g^2\equiv1$ modulo $8$ and every $\ell^a$, so modulo $L$;
+$g\equiv23\pmod{24}$; $g$ is prime to $L$. For $u\in U$, $d_u/2$ is $4$ times an odd number; modulo $4$,
+$g\equiv3\equiv u$; and for $\ell^{b}\parallel d_u$ with $\ell$ odd, $\ell^b$ divides $u-\epsilon_\ell$ and
+$g\equiv\epsilon_\ell\pmod{\ell^b}$. So $g\equiv u\pmod{d_u/2}$. (The hypothesis $q_u^2\nmid u+1$ is not used in
+this proof; it is kept because it is part of (6.1) of \cite{Shu}.)
+\end{proof}
+
+\begin{remark}[how Shunia's argument should give (A23)]\label{rem:A23}
+In Shunia's construction the class of the root enters at one choice only: ``Take the class $g$ equal to $3$
+mod $8$'' \cite[Section~6, before (6.2)]{Shu}, which gives $g\equiv11\pmod{24}$ and $g\equiv u\pmod{d_u}$;
+Lemma~\ref{lem:rootclass} replaces it by $g\equiv7\pmod8$, which gives $g\equiv23\pmod{24}$ and only
+$g\equiv u\pmod{d_u/2}$ (the hypotheses of the lemma are those of his (6.1) and of his sign Lemma~6.1). A
+prime $p_0\equiv g\pmod{L}$ from his Corollary~2.2 then satisfies (D2) and (D3) with $\kappa=23$, and
+$L\mid p_0^2-1$. We have read his Sections~6.1--6.4 for every other use of $p_0$: as far as we see, they use
+only $M=p_0^2-1$, the divisibility $L\mid M$, the deletion of primes dividing $M$, and the bound $\log
+M\ll\log(LZ)$ of Corollary~2.2, none of which depends on the class of $g$; his final check (``It matches
+$p_0$ modulo $p_0^2-1$ and hence matches each included $f$ modulo $f^2-1$, by (6.2)'', Section~6.5) is
+replaced by Lemma~\ref{lem:rootconc}. This reading is not a proof of (A23), and nothing here establishes
+(A23); Corollary~\ref{cor:notorder2} is stated under it for that reason. The formal statement of (A23) has
+been proved on the platform, by a formal proof that rests on the platform's formal theorems behind (A11)
+(Section~\ref{sec:formal}); that is not a hand proof either.
+\end{remark}
+
+\section{Formal verification}\label{sec:formal}
+
+The results of this paper were stated in Lean~4 (version~4.33.1, with Mathlib) as twenty theorems of a
+project on the Prove2Me platform, in the namespace \tn{WilliamsVariants}, together with a definition file
+(S-numbers, rigid numbers of order two, super-Carmichael numbers, Q2-numbers, sign patterns, the $2$-adic
+level, and $x^2-Px+Q$ over $\Z/n\Z$). The project reuses the definitions of Williams numbers, Carmichael
+numbers, Carmichael numbers of order $m$ (Howe's definition by algebras, Definition~\ref{def:howe}) and of
+the condition (1.2) of \cite{Shu} from a public project of the platform formalising \cite{Shu}, and it
+cites seven public theorems of the platform, all proved (the prefix \tn{ShuniaWilliams.} is omitted
+except in the third):
+\begin{itemize}
+\item Howe's Theorem~1 at $m=2$, \tn{howe\_criterion\_order\_two};
+\item Shunia's Proposition~B.1, \tn{last\_factor\_of\_two};
+\item McIntosh and Dipra's divisibility $(p^2-1)/2\mid n/p-1$:\newline
+\tn{WilliamsNumbers.cofactor\_divisibility};
+\item Shunia's Lemma~4.2, \tn{discard\_lemma};
+\item three statements without hypothesis:\newline
+(W1), \tn{infinitely\_many\_williams\_numbers};\newline
+(W2), \tn{prescribed\_class\_count}; and (A11), \tn{assembly\_inputs}, whose definition of the data is
+Definition~\ref{def:datum} with $\kappa=11$.
+\end{itemize}
+The project and its auxiliary theorems were made
+public on the platform on 25 December 2026.
+
+\emph{As of 25 December 2026 (status read at 02:18 UTC), all twenty theorems of the project are proved on the
+platform,} and so are all twenty-six auxiliary theorems of the project (internal labels, as the caption of
+Table~\ref{tab:formal} says). The last auxiliary theorem to be proved is the formal statement of (A23)
+(\tn{p211w\_root\_inputs}); its proof, which is one long proof cut into twelve segments that
+each fit the platform's limits (\tn{p211w\_top\_head} and eleven others), was accepted by the verifier through a reduction to
+the twelve. A review by a model session that took no part in the project found that each segment is the
+text of the cut proof between its cut lines, with a call of the next segment added, and that the cut proof
+differs from the uncut one only in a comment and in six proof fields moved into separate steps. With it, the formal statements of
+Theorem~\ref{thm:rootcount} and Corollary~\ref{cor:notorder2} are proved. The step from the formal (A23) to
+these two formal statements is proved without any use of GRH; the formal (A23) itself is a
+statement proved on the platform, not a hypothesis, and its formal proof adapts the platform's formal proof
+of (A11), a formalisation of the construction of Shunia's paper, to the root prime in the class $23$ instead of
+$11$ modulo $24$ with two congruences halved. The sessions that wrote the proofs report that Shunia's own Lean was not read;
+this has not been checked independently. It rests, as the formal proofs of (A11) and (W2) do, on
+the platform's theorems \tn{ShuniaWilliams.prime\_in\_progression\_uniform} and
+\tn{ShuniaWilliams.proposition\_4\_1\_repaired}, whose accepted proofs reach the platform's formal proof of GRH,
+\tn{OAI.NumberTheory.GRH.}\allowbreak\tn{generalized\_riemann\_hypothesis}, and its development on smooth shifted primes,
+none of which has been refereed. This is not a hand proof of (A23): no such proof is given here or exists in our
+files, no Williams number is exhibited, and Theorem~\ref{thm:rootcount} and Corollary~\ref{cor:notorder2} remain
+stated in the text as implications from (A23). Read through the formal proofs, they are statements about
+Williams numbers resting on the unrefereed formal proofs named above.
+
+The formal statements were written from the hand proofs, compared with those proofs and with the sources by
+model sessions that had not written them (see the disclosure below), and fixed on the platform before any
+proof was written; the proofs changed none of them. The formal statements and their proofs were written by
+the AI systems named in the disclosure, at the author's direction. The proofs also rest on Mathlib and on
+public theorems of other projects of the platform, some of them written by others. For the project's own
+statements this is a machine check of the mathematics by systems that also wrote it, not a reading by other
+people.
+
+\emph{What the proved statements rest on.} The formal proofs of the statements corresponding to
+Sections~\ref{sec:elem}--\ref{sec:quad} import, besides Mathlib, only theorems of this project and the
+public theorems \tn{howe\_criterion\_order\_two} and \tn{last\_factor\_of\_two}, as reported by the sessions
+that wrote them. A review by a model session that took no part in the project followed, through the
+platform's records, the dependencies of the seven cited public theorems: those of Howe's criterion,
+Proposition~B.1, the divisibility of McIntosh and Dipra and Lemma~4.2 contain only definitions; those of
+the theorems stating (W1), (W2) and (A11) contain the platform's formal proofs of the generalised and the
+extended Riemann hypotheses. That review did not find a formalisation of Hughes's theorem in these
+dependencies, but its walk was limited in depth, so its absence is not established. So the formal counts
+of Theorems~\ref{thm:carmq2}, \ref{thm:frobcount} and~\ref{thm:rigidcount} and of
+Corollary~\ref{cor:rigidcons} rest on those formal proofs of GRH and ERH, which have not been
+refereed, and so do those of Theorem~\ref{thm:rootcount} and Corollary~\ref{cor:notorder2}, through the
+formal (A23). Two reviews by model sessions that took no part in the project followed, through the platform's records, the
+dependencies of its theorems as far as the first public theorems outside the project, and found every theorem
+reached to be proved; the full closures of the theorems that reach the platform's formal proof of GRH (some four
+thousand theorems each) were taken from a second source and not checked by them. The
+sessions that wrote the proofs report local compiles against the statements they import, with no axioms
+beyond the standard ones and those statements; this has not been checked independently. Of the
+forty-six theorems of the project (twenty and twenty-six), twenty-two are self-standing and have been built
+outside the platform, with no axiom beyond \tn{propext}, \tn{Classical.choice} and \tn{Quot.sound}; the other
+twenty-four, among them all those proved after that build, have the platform's formal proof of GRH in their
+closures and have not been built outside the platform. The project's page on the platform is \url{https://prove2.me/missions/13d3352c-b187-4882-a406-11cb86e9a00d}. The Lean files of these statements and proofs are
+in the public repository \url{https://github.com/vincentmele/math-proofs} (folders \texttt{lean/} and
+\texttt{prove2me/williams-variants/}): for the twenty-two with every platform theorem and definition they rest on,
+for the other twenty-four their statements and accepted proofs only.
+
+\emph{Routes of the formal proofs.} The formal proofs follow the proofs of this paper, with these
+differences. The parity of $\omega(n)$ in Proposition~\ref{prop:snum} is proved directly, as here, and
+Theorem~\ref{thm:patterns} by congruences modulo powers of $2$, as here. The formal Lemma~\ref{lem:localnec}
+uses a generator of the units of the field with $p^2$ elements, its minimal polynomial and the companion
+matrix, as here; Lemma~\ref{lem:localfrob} is proved formally with the roots of $\ch_M$ in an algebraic
+closure and the dichotomy that Frobenius fixes or swaps them; and the two global matrix theorems are proved
+from Lemmas~\ref{lem:tracenec} and~\ref{lem:suff}, neither importing the other. In
+Theorem~\ref{thm:frobinert} the case $z^p=z$ is excluded through Euler's criterion. The assembly of
+Theorem~\ref{thm:rigidpool} is proved in three auxiliary theorems (discarding; the rows; the shape of the
+output), with the rows written as one product over all pairs, so that no disjointness is needed in the
+update. The formal analogue of Lemma~\ref{lem:rootclass} also prescribes $g$ modulo $48$ and modulo an odd
+$m$ with $m\mid t^2+1$ (because the platform's construction behind (A11) uses the classes of Shunia's
+Proposition~6.3), and is proved by shifting a class already on the platform; the formal proof of (A23)
+adapts the platform's formal proof of (A11) to that class, as said above.
+
+Table~\ref{tab:formal} gives, for each numbered statement, its formal name and status. ``Same'' means that
+the formal statement says what the statement here says, with the conventions of Lean (natural numbers; the
+prime factors of $n$ as a finite set and $\omega(n)$ as its cardinality; ``for all large $T$'' with an
+explicit threshold; counts as cardinalities of finite sets; divisibility modulo $n$ as equality in
+$\Z/n\Z$). ``Conclusion'' marks a count whose formal statement is the conclusion of the theorem here
+without its hypothesis (W1), (W2), (A11) or (A23), which the formal proof discharges by importing a
+theorem stating it.
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Formal name & Relation; status\\
+\midrule
+Theorem~\ref{thm:howe} ($m=2$) & \tn{howe\_criterion\_order\_two}$^{\S}$ & same; cited, proved\\
+Proposition~\ref{prop:basic} & \tn{williams\_basic} & same; proved\\
+Lemma~\ref{lem:residues} & \tn{two\_residues} & same; proved\\
+Proposition~\ref{prop:snum} & \tn{s\_number\_properties} & same; proved\\
+Proposition~\ref{prop:incl} & \tn{class\_inclusions} & same; proved\\
+Proposition~\ref{prop:examples} & \tn{separating\_examples} & same; proved\\
+Proposition~\ref{prop:signs} & \tn{sign\_pattern\_constraints} & same; proved\\
+Proposition~\ref{prop:typerule} & \tn{last\_factor\_of\_two}$^{\S}$ & all of it but $k_p\in\Z$; cited, proved\\
+Theorem~\ref{thm:patterns} & \tn{type\_patterns} & same; proved\\
+Theorem~\ref{thm:classif} & \tn{order\_two\_classification} & same; proved\\
+Theorem~\ref{thm:matrix} & \tn{matrix\_form\_order\_two} & same; proved\\
+Theorem~\ref{thm:trace} & \tn{trace\_form\_order\_two} & same; proved\\
+Lemma~\ref{lem:localnec} & \tn{p211m\_local\_nec} & same$^{*}$; auxiliary, proved\\
+Lemma~\ref{lem:localfrob} & \tn{p211m\_local\_frob} & same; auxiliary, proved\\
+Lemma~\ref{lem:tracenec} & \tn{p211m\_trace\_nec} & same; auxiliary, proved\\
+Lemma~\ref{lem:suff} & \tn{p211m\_suff} & same; auxiliary, proved\\
+Theorem~\ref{thm:quadorders} & \tn{qtwo\_iff\_quadratic\_orders} & same; proved\\
+Theorem~\ref{thm:frobinert} & \tn{frobenius\_of\_inert} & same; proved\\
+Corollaries~\ref{cor:grantham}, \ref{cor:grantham5} & --- & not formalised\\
+Lemma~\ref{lem:instances} & \tn{frobenius\_inert\_instances} & same; proved\\
+Theorem~\ref{thm:carmq2} & \tn{carmichael\_qtwo\_count} & conclusion; proved\\
+Theorem~\ref{thm:frobcount} & \tn{frobenius\_inert\_count} & conclusion; proved\\
+Hypothesis (A11) & \tn{assembly\_inputs}$^{\S}$ & same; cited, proved\\
+Hypothesis (A23) & \tn{p211w\_root\_inputs} & same; auxiliary, proved\\
+Lemma~\ref{lem:discard} & \tn{discard\_lemma}$^{\S}$ & same; cited, proved\\
+Proposition~\ref{prop:assembly} & --- & inside the next two proofs$^{\dagger}$\\
+Lemma~\ref{lem:count} & --- & inside the proofs of the counts\\
+Theorem~\ref{thm:rigidpool} & \tn{rigid\_free\_pool\_assembly} & conclusion; proved\\
+Theorem~\ref{thm:rigidcount} & \tn{rigid\_order\_two\_count} & conclusion; proved\\
+Corollary~\ref{cor:rigidcons} & \tn{rigid\_consequences} & (a) same; (b), (c) conclusion; proved\\
+Lemma~\ref{lem:rootconc} & \tn{p211w\_root\_conclusion} & weaker$^{\P}$; auxiliary, proved\\
+Theorem~\ref{thm:rootcount} & \tn{williams\_root\_class\_23\_count} & conclusion; proved\\
+Corollary~\ref{cor:notorder2} & \tn{williams\_not\_order\_two\_count} & conclusion; proved\\
+Lemma~\ref{lem:rootclass} & \tn{p211w\_sign\_class} & variant$^{\ddagger}$; auxiliary, proved\\
+\bottomrule
+\end{tabular}
+\caption{The formal counterparts of the numbered statements, with their status on 25 December 2026, 02:18
+UTC (the names of auxiliary theorems are internal labels). Names are in the namespace \tn{WilliamsVariants}, except those marked $^{\S}$, which are in the
+namespace \tn{ShuniaWilliams} of an earlier public project of the platform (``cited''). $^{*}$The formal statement asserts some $i\ge0$, not
+$i\in\{0,1\}$. $^{\dagger}$The case $b=1$ is the auxiliary theorems \tn{p211r\_discard}, \tn{p211r\_rows},
+\tn{p211r\_shape} (proved), the case $b=p_0$ the auxiliary theorem \tn{p211w\_root\_assembly} (proved), which imports
+\tn{p211w\_root\_inputs}; the proof of that theorem is cut into twelve auxiliary segments, not listed. $^{\ddagger}$See the paragraph on routes. $^{\P}$The formal conclusion asserts some prime factor
+$\equiv23\pmod{24}$ of type S with all others of type T, without naming it $p_0$. The definitions of
+Definition~\ref{def:main} are formal definitions of the project (Williams numbers and Carmichael numbers
+from the earlier project); Hypotheses (W1), (W2) are the cited theorems \tn{infinitely\_many\_williams\_numbers} and
+\tn{prescribed\_class\_count}$^{\S}$ (proved).}\label{tab:formal}
+\end{table}
+
+\clearpage
+\section*{AI assistance disclosure}
+
+This work was carried out with Anthropic's Claude models, working as research agents under the
+author's direction. The models proposed the arguments, wrote the proofs and the text, checked the
+local claims and the explicit numbers with PARI/GP, wrote the Lean formalisations described in
+Section~\ref{sec:formal}, which were submitted to the Prove2Me platform at the author's direction, and
+reviewed one another's work in separate sessions. The author set the questions, directed the work and is
+responsible for the content. The proofs, first in the form of the notes from which this paper was written and
+then as given here, have been checked by independent model sessions; they have not been refereed.
+
+\begin{thebibliography}{99}
+
+\bibitem{AGP} W.~R. Alford, A.~Granville and C.~Pomerance, \emph{There are infinitely many Carmichael numbers},
+Ann. of Math. \textbf{139} (1994), 703--722.
+
+\bibitem{Alp} L.~Alp\"oge, untitled remark announcing a proof of the Riemann hypothesis and of the
+generalised Riemann hypothesis, formalised in Lean, 20 November 2026,
+\url{https://alpo.ge/remark.pdf}; the Lean~4 sources are mirrored at
+\url{https://github.com/leanprover-community/riemann-hypothesis} (the submission is commit
+40e56ba).
+
+\bibitem{BHS} S.~Bae, S.~Hu and M.~Sha, \emph{On the Carmichael rings, Carmichael ideals and Carmichael
+polynomials}, Colloq. Math. \textbf{171} (2023), 1--17; arXiv:1809.05432v2 (2019), whose page and
+statement numbers are used here.
+
+\bibitem{Cap} D.~Cappello, \emph{Counting Williams numbers for almost all weights}, preprint, Hexagon
+2612.06002v1, 22 December 2026.
+
+\bibitem{FS} A.~Fiori and A.~Shallue, \emph{Average liar count for degree-2 Frobenius pseudoprimes},
+Math. Comp. \textbf{89} (2020), 493--514; arXiv:1707.05002v2, whose page numbers are used here.
+
+\bibitem{Gra} J.~Grantham, \emph{Frobenius pseudoprimes}, Math. Comp. \textbf{70} (2001), 873--891;
+arXiv:1903.06820v1.
+
+\bibitem{How} E.~W. Howe, \emph{Higher-order Carmichael numbers}, Math. Comp. \textbf{69} (2000),
+1711--1719.
+
+\bibitem{Guy} R.~K. Guy, \emph{Unsolved Problems in Number Theory}, 3rd ed., Springer, New York, 2004.
+
+\bibitem{Hug} S.~D. Hughes, \emph{Two-point Chowla and multiplicative functions at shifted primes},
+preprint, arXiv:2612.15815v1, 2026.
+
+\bibitem{Iva} M.~Ivanov, \emph{Infinitely many composite numbers pass six Baillie--PSW tests}, preprint,
+Hexagon 2612.04939v1, 20 December 2026.
+
+\bibitem{JRT} D.~P. Jacobs, M.~O. Rayes and V.~Trevisan, \emph{Characterization of Chebyshev numbers}, Algebra
+Discrete Math. (2008), no.~2, 65--82.
+
+\bibitem{KS} E.~Karolinsky and D.~Seliutin, \emph{Carmichael numbers for $\mathrm{GL}(m)$}, preprint,
+arXiv:2001.10315v1, 28 January 2020.
+
+\bibitem{Kor} A.~Korselt, \emph{Probl\`eme chinois}, L'Interm\'ediaire des Math\'ematiciens
+\textbf{6} (1899), 142--143.
+
+\bibitem{McI} R.~J. McIntosh, \emph{Carmichael numbers with $(p+1)\mid(n-1)$}, Integers \textbf{14}
+(2014), \#A59.
+
+\bibitem{MD} R.~J. McIntosh and M.~Dipra, \emph{Carmichael numbers with $p+1\mid n+1$}, J. Number Theory
+\textbf{147} (2015), 81--91.
+
+\bibitem{MP} M.~Mazur and B.~V. Petrenko, \emph{Representations of analytic functions as infinite products and
+their application to numerical computations}, preprint, arXiv:1202.1335v3, 4 April 2012.
+
+\bibitem{Mu1} S.~M\"uller, \emph{A note on strong Dickson pseudoprimes}, Appl. Algebra Engrg. Comm.
+Comput. \textbf{9} (1998), 247--264.
+
+\bibitem{Mu2} S.~M.~S. M\"uller, \emph{Carmichael numbers and Lucas tests}, in: R.~C. Mullin and G.~L. Mullen
+(eds.), Finite Fields: Theory, Applications, and Algorithms (Waterloo, ON, 1997), Contemp. Math. \textbf{225}, Amer.
+Math. Soc., Providence, RI, 1999, 193--202; MR 99m:11008. Read in an author's copy paginated 1--10; statement
+numbers as there.
+
+\bibitem{Shu} J.~M. Shunia, \emph{Infinitely many Williams numbers}, preprint, arXiv:2612.38104v1,
+23 December 2026. Statement numbers refer to this version; an earlier version, Hexagon 2612.04961v2,
+numbers some later sections differently.
+
+\bibitem{Shu2} J.~M. Shunia, \emph{Infinitely many Williams numbers}, LaTeX source with revision date
+23 December 2026, GitHub repository \texttt{jshunia/autoresearch}, file \texttt{williams-numbers/main.tex}
+at commit \texttt{17204642e733}, Corollary ``Two quadratic Frobenius tests'' and the paragraph after it.
+
+\bibitem{Vak} R.~Vakil, \emph{Exhaustive searches for Williams numbers: the four-prime case and a census of
+near-misses below $10^{24}$}, code, logs and manuscript, Zenodo, 30 November 2026,
+\href{https://doi.org/10.5281/zenodo.24698337}{doi:10.5281/zenodo.24698337}.
+
+\bibitem{Wil} H.~C. Williams, \emph{On numbers analogous to the Carmichael numbers}, Canad. Math.
+Bull. \textbf{20} (1977), 133--143.
+
+\bibitem{Zhe} Q.-Y. Zheng, \emph{There are infinitely many $(-1,1)$-Carmichael numbers}, preprint,
+arXiv:2207.08641v2, 23 July 2022.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,1416 @@
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\emergencystretch=2em
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Ex}{\mathbb{E}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\Pp}{P^{+}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\meas}{\operatorname{meas}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\tz}{\theta_{0}}
+\newcommand{\tn}[1]{\texttt{#1}}
+
+\begin{document}
+
+\title[Carmichael numbers in short intervals and residue classes]{Carmichael numbers in short
+intervals and in residue classes under the generalised Riemann hypothesis}
+
+\author{Vincent Mele}
+\email{math@mele.law}
+\thanks{E-mail: \href{mailto:math@mele.law}{math@mele.law}. ORCID: \url{https://orcid.org/0009-0003-1099-9225}.}
+\date{Preprint, version of 25 December 2026; not peer reviewed. DOI: \href{https://doi.org/10.5281/zenodo.25622087}{10.5281/zenodo.25622087}}
+
+\subjclass[2020]{Primary 11N25; Secondary 11A51, 11N05, 11N13}
+\keywords{Carmichael numbers, short intervals, arithmetic progressions, smooth shifted primes,
+generalised Riemann hypothesis}
+
+\begin{abstract}
+Assume the generalised Riemann hypothesis for Dirichlet $L$-functions. We prove that for every
+$\eps>0$ and all large $x$ the interval $(x,\,x+x\exp(-(\frac12-\eps)\log x/\log\log x)]$ contains
+at least $x^{1/2-\eps}$ Carmichael numbers; unconditionally, Larsen had reached intervals of length
+$x/(\log x)^{1/(2+\delta)}$ for every $\delta>0$. We also bound the least Carmichael number in a residue class by a power
+of the modulus: if $m$ is large and all its prime factors exceed $(\log m)^{3.52}$, every reduced
+class modulo $m$ contains a Carmichael number $n\le m^{4.64}$; a more general statement allows
+small prime factors of $m$, for the classes $a\equiv1$ modulo the part of $m$ composed of them. Both
+proofs rest on the equidistribution of products of primes $p$ with $p-1$
+smooth, in the form given by Granville with Claude, and on Lichtman's supply of such primes; the
+second uses a moment bound of Padhi.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+A \emph{Carmichael number} is a composite integer $n$ such that $a^{n}\equiv a\pmod n$ for every
+integer $a$ (equivalently, $a^{n-1}\equiv1\pmod n$ for every $a$ prime to $n$). Alford, Granville and Pomerance \cite{AGP} proved that there are infinitely many of
+them. This paper is about two finer questions: whether short intervals contain Carmichael numbers,
+and how small the least Carmichael number in a given residue class is. It gives an answer to each
+under the generalised Riemann hypothesis.
+
+Throughout, \textbf{GRH} denotes the following statement: for every Dirichlet character $\chi$
+(the trivial character modulo $1$ included, so that the Riemann zeta function is included),
+$L(s,\chi)\neq0$ for $\re s>1/2$.
+
+\subsection{Short intervals}
+
+\begin{theorem}\label{thm:A}
+Assume GRH. For every $\eps>0$ there is $x_0(\eps)$ such that, for every real $x\ge x_0(\eps)$, the
+interval
+\[
+\Bigl(x,\ x+x\exp\Bigl(-\bigl(\tfrac12-\eps\bigr)\frac{\log x}{\log\log x}\Bigr)\Bigr]
+\]
+contains at least $x^{1/2-\eps}$ Carmichael numbers.
+\end{theorem}
+
+The unconditional result is due to Larsen \cite[Theorem~1, p.~3 of the arXiv version]{Lar23}:
+``For all $\delta>0$ and $x$ sufficiently large in terms of $\delta$, there are at least
+$e^{\frac{\log x}{(\log\log x)^{2+\delta}}}$ Carmichael numbers between $x$ and
+$x+\frac{x}{(\log x)^{\frac{1}{2+\delta}}}$.'' It answered a question of Alford, Granville and
+Pomerance, who wrote \cite[p.~708]{AGP}: ``It seems to be difficult to prove a `Bertrand's postulate
+for Carmichael numbers,' that is, that there is always a Carmichael number between $x$ and $2x$
+once $x$ is sufficiently large.'' In Theorem~\ref{thm:A} the length of the interval is
+$x^{1-(\frac12-\eps)/\log\log x}$ in place of $x/(\log x)^{1/(2+\delta)}$, at the price of GRH. The
+Carmichael numbers produced have all their prime factors below $(\log x)^{2+o(1)}$;
+Remark~\ref{rem:limit} says where the constant $\frac12$ comes from. We know of no earlier result
+on Carmichael numbers in intervals shorter than Larsen's, with or without a hypothesis.
+
+\subsection{Residue classes}
+
+It is known which classes $a \bmod m$ contain Carmichael numbers. Banks and Pomerance
+\cite[Theorem~1]{BP} proved that every class with $\gcd(a,m)=1$ contains infinitely many, assuming
+that the least prime in every reduced residue class modulo $d$ is $\ll d^{1+\xi/\log\log d}$, for
+a certain $\xi>0$; they recall that the generalised Riemann hypothesis gives the bound
+$d^{2+\eps}$ (Chowla), and they note that their hypothesis is stronger than Chowla's conjecture
+$d^{1+\eps}$ \cite[p.~314]{BP}. They also observe \cite[p.~314]{BP} that a class containing a
+Carmichael number must have $\gcd(g,2\varphi(g))=1$ for $g=\gcd(a,m)$. Matom\"aki
+\cite[Theorem~1]{Mat} proved unconditionally that if $\gcd(a,m)=1$ and $a$ is a quadratic residue
+modulo $m$, then the class contains at least $x^{1/5}$ Carmichael numbers up to $x$ ``when $x$ is
+large enough (depending on $m$)''. Wright \cite[Main Theorem]{W13} proved, again unconditionally,
+that every class with $\gcd(a,m)=1$ contains infinitely many Carmichael numbers; his lower bound
+for their number up to $x$ is of the shape $x^{K/(\log\log\log x)^{2}}$, and he adds that the
+constant $K$ ``is explicitly computable (although it depends on $M$)'' \cite[p.~2]{W13}, $M$ being
+his modulus. Pomerance \cite[Theorem~1]{Pom} improved the count in every coprime class to
+$x^{1/(6\log\log\log x)}$, for $x$ sufficiently large depending on $m$. Finally Larsen
+\cite{Lar} calls a class $r \bmod m$ ``Carmichael compatible'' if it avoids three explicit
+obstructions \cite[p.~5]{Lar}, shows that only such classes can contain Carmichael numbers
+\cite[Section~9]{Lar}, and proves \cite[Theorem~1]{Lar} that each of them contains more than
+$x^{1/168-\epsilon}$ Carmichael numbers below $x$, ``for every $x$ sufficiently large in terms of
+$\epsilon$''.
+
+None of these statements bounds the least Carmichael number in the class in terms of $m$: in each
+of them $m$ is fixed and the count holds for large $x$, with no stated dependence on $m$. The proof
+in \cite{Lar} uses the Siegel--Walfisz theorem and an exceptional modulus
+\cite[Lemmas~5 and~6]{Lar}, and the paper notes that ``the previous two lemmas are ineffective
+when it comes to giving a specific lower bound for $x$ in terms of $A$'' \cite[p.~13]{Lar}. For
+the class $0 \bmod m$, Padhi \cite{Pad} writes that Wagstaff asked how large the least Carmichael
+number $c(m)$ divisible by $m$ can be, and that ``Larsen's argument does not give an explicit
+bound'' \cite[p.~1]{Pad}; taking GRH as a theorem, he proves that $c(m)\le m^{3+\eps}$ for every odd squarefree $m$
+prime to $\varphi(m)$ that is large in terms of $\eps$ \cite[Theorem~1]{Pad}; his proof also uses
+the unrefereed preprint \cite{OAI}. Here we treat reduced classes.
+
+For a real number $\theta\in(0,1)$ we consider the following statement on the supply of primes $p$
+with $p-1$ free of large prime factors. Here and below $p$ denotes a prime, $\Pp(j)$ denotes the
+largest prime factor of an integer $j\ge2$, and $\Pp(1)=1$.
+\[
+S(\theta):\quad \#\{p:\ X/3<p\le X,\ \Pp(p-1)\le X^{\theta}\}\ \ge\ X^{1-o(1)}
+\quad(X\to\infty).
+\]
+(This differs from the condition $S(1,1,1;\theta)$ of \cite[Definition~1.5]{M1}, which counts the
+primes in $(\sqrt X,X]$; $S(\theta)$ implies it.) Put
+\[
+\tz=\frac{15}{32\sqrt{\ee}}=0.28431\ldots,\qquad \frac1{\tz}=3.5172\ldots,\qquad
+\frac{2}{1-2\tz}=4.6363\ldots .
+\]
+By a theorem of Lichtman \cite[Theorem~1.1]{Lic} (a preprint), $S(\theta)$ holds for every $\theta>\tz$
+(Lemma~\ref{lem:supply}).
+
+\begin{theorem}\label{thm:B}
+Assume GRH. Let $0<\theta<\frac12$ be such that $S(\theta)$ holds, let $2<\tau<1/\theta$, and let
+$\eps>0$. There is $m_0$, depending only on $\theta$, $\tau$, $\eps$ and on the rate of convergence
+in $S(\theta)$, with the following property. Let $m\ge m_0$ be an integer, let $m_1$ be the largest
+divisor of $m$ all of whose prime factors are at most $(\log m)^{\tau}$, and let $a$ be an integer
+with
+\[
+\gcd(a,m)=1\qquad\text{and}\qquad a\equiv1\pmod{m_1}.
+\]
+Then there is a Carmichael number $n$ with
+\[
+n\equiv a\pmod m\qquad\text{and}\qquad n\le m^{\frac{2\tau}{\tau-2}+\eps}.
+\]
+\end{theorem}
+
+\begin{corollary}\label{cor:B1}
+Assume GRH. Let $2<\tau<1/\tz$ and $\eps>0$. For every integer $m\ge m_0(\tau,\eps)$ and every $a$
+prime to $m$ with $a\equiv1$ modulo the largest divisor of $m$ composed of primes
+$\le(\log m)^{\tau}$, the least Carmichael number $n\equiv a\pmod m$ satisfies
+$n\le m^{2\tau/(\tau-2)+\eps}$. In particular there is $m_0$ such that, if $m\ge m_0$ and every
+prime factor of $m$ exceeds $(\log m)^{3.52}$ (for instance if $m$ is prime), then every class
+$a \bmod m$ with $\gcd(a,m)=1$ contains a Carmichael number $n\le m^{4.64}$.
+\end{corollary}
+
+\begin{corollary}\label{cor:B2}
+Assume GRH, and assume that $S(\theta)$ holds for every $\theta>0$. Then for every $\eps>0$ there are
+$\tau=\tau(\eps)>2$ and $m_0(\eps)$ such that for every integer $m\ge m_0(\eps)$ and every $a$ prime
+to $m$ with $a\equiv1$ modulo the largest divisor of $m$ composed of primes $\le(\log m)^{\tau}$,
+the least Carmichael number $n\equiv a\pmod m$ satisfies $n\le m^{2+\eps}$.
+\end{corollary}
+
+The hypothesis of Corollary~\ref{cor:B2} is asserted, unconditionally, in an unrefereed preprint
+of OpenAI
+\cite[Theorem~1.2]{OAI}: ``For every fixed $0<\delta<1/4$, as $x\to\infty$,
+$\#\{p: p \text{ prime},\ 2x<p\le5x,\ \Pp(p-1)\le x^{\delta}\}\ge x^{1-o(1)}$'' (with $X=5x$ this
+gives $S(\delta)$, and $S(\theta)$ follows for every $\theta\ge\delta$). Under GRH the same
+statement for primes in $(2x,5x]$ is asserted by Padhi, also in an unrefereed preprint: it is the
+case of the empty set in \cite[Theorem~2]{Pad}, which is described at the end of
+Section~\ref{ss:method} (see also \cite[Remark~6.6]{M1}). The weaker statement $S(1,1,1;\theta)$
+of \cite{M1}, for every $\theta>0$, can also be deduced from Theorem~3 of Hughes \cite{Hug}, by an
+argument outlined in \cite[Remark~6.6]{M1} and not written out there; we have not checked that it
+gives $S(\theta)$, which counts the primes in $(X/3,X]$. None of \cite{OAI}, \cite{Pad} and
+\cite{Hug} is refereed. We use $S(\theta)$ for every $\theta>0$ only as a hypothesis.
+Remark~\ref{rem:two} says where the exponent $2$ comes from.
+
+The condition $a\equiv1\pmod{m_1}$ is a restriction of the method and not of the problem: by the
+theorems of Wright and Larsen quoted above, every reduced class contains Carmichael numbers.
+Remark~\ref{rem:notcovered} explains what happens in the classes that we do not cover.
+
+\subsection{Method and credits}\label{ss:method}
+
+Both theorems are proved by the same mechanism. One takes the primes $p\le X$ with $p-1$ free of
+prime factors above $X^{\theta}$, for a suitable scale $X$ and some $\theta<\frac12$; the least
+common multiple $L$ of the numbers $p-1$ satisfies $\log L\le X^{\theta}\log X$, and a product $n$
+of distinct such primes with $n\equiv1\pmod L$ is a Carmichael number (Lemma~\ref{lem:korselt}). The
+problem is to show that the products of these primes are equidistributed modulo $L$, together with
+whatever else is prescribed: the size of $n$ in Theorem~\ref{thm:A}, the class of $n$ modulo $m$ in
+Theorem~\ref{thm:B}.
+
+\emph{The counting argument.} The equidistribution is obtained as in the paper of Granville with
+Claude \cite[Section~2]{GC}, who prove that the number of Carmichael numbers up to $x$ is
+$x^{1-o(1)}$, taking GRH as a theorem and an asymptotic count of the primes $p$ with $p-1$ smooth
+from an unrefereed OpenAI preprint \cite{OAI2}; they in turn rework the formal proof of
+that statement by Kohlmeyer, Kruer, Howe and Huffman \cite{KKHH}, and use ideas of Larsen
+\cite{Lar23}. The two devices of \cite{GC} are a bound for the number of characters that are biased on the chosen
+primes \cite[(2.2)]{GC}, and a short list of auxiliary primes, chosen among all primes of size $X$
+and adjoined to the construction, which removes those characters \cite[(2.3)]{GC}; we call them
+\emph{correction primes}, a term used by Shunia \cite{Shu}. Under GRH the remaining characters contribute a negligible amount. In
+\cite{M1} this argument was carried out for an arbitrary residue class modulo $L$ (for Carmichael
+numbers, a count of products of primes in a prescribed class modulo a large modulus under GRH had
+been given by Padhi \cite[Section~8]{Pad}; see \cite[Section~1.3]{M1}), with a bound for
+character sums over primes that is linear in the logarithm of the conductor, so that every exponent
+$\theta<\frac12$ can be used. Sections~\ref{sec:grh} and~\ref{sec:engine} of the present paper prove
+analogues of the three lemmas that carry this argument in \cite{M1}, with the character $\chi(n)$
+replaced by $\chi(n)n^{i\omega}$ for real $\omega$. Lemma~\ref{lem:grh} is \cite[Lemma~3.1]{M1}
+with this twist. Lemmas~\ref{lem:few} and~\ref{lem:corr} are proved as
+\cite[Lemmas~4.1 and~4.2]{M1} are, but for primes in $(X/3,X]$ with no restriction to residue
+classes, with the twist, and, in Lemma~\ref{lem:corr}, with a set $\cQ_0$ of excluded correction
+primes; their constants differ from those of \cite{M1}. The paper is self-contained: these lemmas
+are proved in full, and Theorem~\ref{thm:B} uses the case $\omega=0$.
+The credit for the counting argument belongs to \cite{GC} and \cite{KKHH}.
+
+\emph{Short intervals.} To place $n$ in an interval $(x,x\ee^{h})$ one applies Fourier analysis on
+$(\Z/L\Z)^{\times}\times\R$ to the pair ($n$ modulo $L$, $\log n$). This is what Larsen does
+unconditionally in \cite[Section~4]{Lar23}: his Theorem~4 counts the divisors $d$ of a product of
+primes with $d\equiv1$ modulo a given integer and $\log d$ in a prescribed short interval, under a
+condition on the spread of the numbers $\omega\log q_i$ \cite[(4)]{Lar23}, to which our
+Lemma~\ref{lem:spread} corresponds. The twisted lemmas show that every pair $(\chi,\omega)$ is
+harmless, except $\chi$ trivial and $|\omega|<40$; that range is governed by the distribution of
+the sizes of the primes themselves and is treated by the Brun--Titchmarsh inequality and a local
+limit theorem. What limits the length of the interval in this proof is the error term of
+Lemma~\ref{lem:grh}: a frequency $\omega$ of size $1/h$ costs a factor $\log(1/h)$, which forces
+$X\ge(\log x)^{2-o(1)}$ (Remark~\ref{rem:limit}).
+
+\emph{Residue classes.} For Theorem~\ref{thm:B} random subsets are too wasteful: in the argument
+above they have about $\log m$ elements of size $(\log m)^{2+o(1)}$, which would give only a bound
+of the shape $m^{O(\log\log m)}$ (we do not prove this). Instead we count $s$-tuples of primes whose
+product lies in the prescribed class modulo $Q=\lcm(m,L')$, where $L'$ is the least common multiple
+of the numbers $p-1$ for the chosen primes $p$ and correction primes, with $s$ a constant times
+$\log Q/\log X$. The tool is
+due to Padhi \cite[Section~8]{Pad}: if $X^{r}<Q$, the $2r$-th moment over all characters modulo $Q$
+of a sum over primes up to $X$ is bounded by counting, because two products of $r$ such primes
+that are congruent modulo $Q$ are equal \cite[Lemma~8.3]{Pad}; the characters are then split
+according to the size of their sums \cite[Lemmas~8.1 and~8.7]{Pad}, and the number of $s$-tuples
+with a given product, and of those with a repeated entry, is read off
+\cite[proof of Theorem~1]{Pad}. These three steps are Padhi's; since
+\cite{Pad} is an unrefereed preprint, we reproduce their short proofs (Lemma~\ref{lem:moment} and
+the proof of Proposition~\ref{prop:tuples}). What is new here is the application to a reduced
+residue class modulo $m$ (the modulus $\lcm(m,L')$ and the role of the smooth part $m_1$); the
+treatment of the characters with large sums by the correction primes of \cite{GC}, in place of the
+group of exceptional characters and the auxiliary primes of \cite[Proposition~8.6]{Pad}; and the
+dependence of the exponent on the supply, $2\tau/(\tau-2)$ with $\tau<1/\theta$, which allows a
+supply at a fixed exponent such as Lichtman's. Padhi also proves \cite[Theorem~2]{Pad}, using GRH
+and by modifying the construction of \cite{OAI}, a supply of primes $p$ with $p-1$ smooth and
+divisible by no prime of a given set: for fixed $0<\delta<\frac14$ there are at least $x^{1-o(1)}$
+primes $p\in(2x,5x]$ with $\Pp(p-1)\le x^{\delta}$ and $\ell\nmid p-1$ for every $\ell\in E$,
+uniformly over the sets $E$ of odd primes that are $Z_0$-sparse in the sense of
+\cite[Definition~1.1]{Pad}, for each fixed $Z_0$. He shows that, for an absolute $Z_0$, the set of
+prime factors of every odd squarefree integer $n$ prime to $\varphi(n)$ is $Z_0$-sparse
+\cite[Lemma~2.1]{Pad}. When the set of prime factors of $m$ is $Z_0$-sparse and is taken as $E$,
+these primes have $\gcd(p-1,m)=1$, and the restriction discussed in Remark~\ref{rem:notcovered}
+does not arise for them. We have not examined whether his argument, so modified, extends to reduced
+classes.
+
+\subsection{The hypothesis}
+
+Theorems~\ref{thm:A} and~\ref{thm:B} and their corollaries have GRH as an explicit hypothesis.
+Proofs of GRH for Dirichlet $L$-functions formalised in the Lean proof assistant were announced in
+November 2026 by Alp\"oge \cite{Alp} and in December 2026 by OpenAI (see \cite[ref.~17]{Shu}); the
+first is reported to have been machine-checked by the Lean FRO and the Mathlib Initiative and by
+Sutherland (see the references in \cite{Pad}). Further, \cite{GC}, \cite{Pad} and \cite{Shu} treat
+GRH for Dirichlet $L$-functions as a theorem. These proofs have not been refereed. GRH is used in
+this paper only through Lemma~\ref{lem:grh}. Section~\ref{sec:formal} describes the formal
+versions of the statements of this paper and what their formal proofs rest on.
+
+\subsection{Conventions}
+
+The letters $p$ and $q$ always denote primes; $q$ is reserved for correction primes. We write
+$\varphi$ for Euler's
+function, $\pi(t)$ for the number of primes up to $t$, $\log$ for the natural logarithm, and
+$\|t\|$ for the distance from the real number $t$ to the nearest integer. The statement
+$F(X)\ge X^{1-o(1)}$ means $\liminf\log F(X)/\log X\ge1$. Constants called absolute do not depend on
+any parameter. The order in which the parameters of the two proofs are chosen is stated in
+Sections~\ref{ss:paramA} and~\ref{ss:paramB}.
+
+Only the following elementary half of Korselt's criterion is used in the proofs (the criterion,
+with both directions, is stated in \cite[p.~703]{AGP}).
+
+\begin{lemma}\label{lem:korselt}
+Let $n$ be a squarefree composite integer such that $p-1$ divides $n-1$ for every prime $p$ dividing
+$n$. Then $n$ is a Carmichael number.
+\end{lemma}
+
+\begin{proof}
+Let $a$ be an integer and $p$ a prime factor of $n$. If $p\mid a$, then $a^{n}\equiv a\pmod p$. If
+not, $a^{p-1}\equiv1\pmod p$, hence $a^{n-1}\equiv1$ and $a^{n}\equiv a\pmod p$. Since $n$ is
+squarefree, $a^{n}\equiv a\pmod n$.
+\end{proof}
+
+\begin{lemma}\label{lem:supply}
+$S(\theta)$ holds for every $\theta>\tz$. More precisely, there are an absolute constant
+$A_0\ge1$ and $X_1$ such that for $X\ge X_1$
+\begin{equation}\label{eq:lichtman}
+\#\{p:\ X/2<p\le X,\ \Pp(p-1)\le X^{0.29}\}\ \ge\ \frac{X}{(\log X)^{A_0}} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Lichtman's theorem \cite[Theorem~1.1]{Lic} reads: ``For fixed nonzero $a\in\Z$ and
+$\beta>15/32\sqrt{e}=0.2843\cdots$, there exists $C\ge1$ such that
+\[
+\sum_{\substack{x<p\le2x\\ \Pp(p-a)\le x^{\beta}}}1\ \gg\ \frac{x}{(\log x)^{C}}\,.\text{''}
+\]
+Apply this with $a=1$ and $x=X/2$. For $\beta=\theta$ it gives $S(\theta)$, because
+$(X/2)^{\theta}\le X^{\theta}$. For $\beta=0.29$ it gives \eqref{eq:lichtman} with $A_0=C+1$.
+\end{proof}
+
+\section{Sums over primes under GRH}\label{sec:grh}
+
+\begin{lemma}[A form of the Borel--Carath\'eodory inequality]\label{lem:BC}
+Let $R>0$ and $A>0$, and let $F$ be analytic in the disc $|z-z_0|<R$ with $F(z_0)=0$ and
+$\re F(z)\le A$ in the disc. Then
+\[
+|F'(z)|\le\frac{8AR}{(R-|z-z_0|)^{2}}\qquad(|z-z_0|<R).
+\]
+\end{lemma}
+
+\begin{proof}
+We may take $z_0=0$. The function $G=F/(2A-F)$ is analytic in the disc, because
+$\re(2A-F)\ge A>0$; it satisfies $G(0)=0$ and $|G|\le1$, because $|F|\le|2A-F|$ is equivalent to
+$\re F\le A$. By Schwarz's lemma $|G(w)|\le|w|/R$, and $F=2AG/(1+G)$ gives
+\[
+|F(w)|\le\frac{2A|G(w)|}{1-|G(w)|}\le\frac{2A|w|}{R-|w|}\qquad(|w|<R).
+\]
+Let $|z|=r<R$. For $|w-z|=(R-r)/2$ we have $|w|\le(R+r)/2$, so $|F(w)|\le4AR/(R-r)$, and Cauchy's
+estimate on this circle gives $|F'(z)|\le8AR/(R-r)^{2}$.
+\end{proof}
+
+For a smooth function $u$ with compact support in $(0,\infty)$ put
+$\hat u(s)=\int_0^{\infty}u(v)v^{s-1}\,dv$. This is an entire function, and three integrations by
+parts give a constant $C_u'$ with
+\begin{equation}\label{eq:mellindecay}
+|\hat u(s)|\le C_u'(1+|s|)^{-3}\qquad(\tfrac12\le\re s\le2).
+\end{equation}
+
+\begin{lemma}\label{lem:grh}
+Assume GRH. Let $u$ be a smooth function with compact support in $(0,\infty)$. There is a constant
+$C_u$ such that for every Dirichlet character $\chi$ modulo $d\ge1$, every real $\Delta$ and every
+$Y\ge\ee^{4}$,
+\begin{multline*}
+\Bigl|\ \sum_{p}u(p/Y)(\log p)\chi(p)p^{i\Delta}\ -\ \delta_\chi\,\hat u(1+i\Delta)\,Y^{1+i\Delta}\ \Bigr|\\
+\le\ C_u\,\sqrt{Y}\,(\log Y)^{2}\,\log\bigl(3d(1+|\Delta|)\bigr),
+\end{multline*}
+where $\delta_\chi=1$ if $\chi$ is principal and $\delta_\chi=0$ otherwise.
+\end{lemma}
+
+For $\Delta=0$ this is \cite[Lemma~3.1]{M1}. The point of the lemma is that the right-hand side is
+linear in $\log d$ and in $\log(1+|\Delta|)$.
+
+\begin{proof}
+\emph{Step 1: logarithmic derivatives.} Let $\chi$ be a non-principal character modulo $d$, let
+$t$ be real, $z_0=2+it$ and $R=\frac32$. Partial summation and $|\sum_{j\le v}\chi(j)|\le d$ give
+$L(z,\chi)=z\int_1^{\infty}\bigl(\sum_{j\le v}\chi(j)\bigr)v^{-z-1}\,dv$ and hence
+$|L(z,\chi)|\le d|z|/\re z$ for $\re z>0$. By GRH, $L(z,\chi)\ne0$ for $\re z>\frac12$ (if $\chi$ is
+induced by a primitive character $\chi^{*}$, the two $L$-functions differ by finitely many factors
+$1-\chi^{*}(p)p^{-z}$, which vanish only on $\re z=0$). So
+$F(z)=\log L(z,\chi)-\log L(z_0,\chi)$ is analytic in the disc $|z-z_0|<\frac32$. There
+$|z|\le\frac72+|t|$ and $\re z>\frac12$, and $|L(z_0,\chi)|^{-1}\le\zeta(2)$ (because
+$1/L(z_0,\chi)=\sum_{n\ge1}\mu(n)\chi(n)n^{-z_0}$ and $\re z_0=2$), so
+\[
+\re F(z)\le\log\bigl(2d(\tfrac72+|t|)\bigr)+\log\zeta(2)\le3\log\bigl(d(3+|t|)\bigr).
+\]
+For $s=\sigma+it$ with $\frac12+\frac1{\log Y}\le\sigma\le2$ we have
+$R-|s-z_0|=\sigma-\frac12\ge1/\log Y$, and Lemma~\ref{lem:BC} gives
+\begin{equation}\label{eq:logder}
+\Bigl|\frac{L'}{L}(\sigma+it,\chi)\Bigr|\le36\,(\log Y)^{2}\log\bigl(d(3+|t|)\bigr)
+\qquad\bigl(\tfrac12+\tfrac1{\log Y}\le\sigma\le2\bigr).
+\end{equation}
+For the zeta function put $g(z)=(z-1)\zeta(z)$, an entire function with $g(1)=1$ and, by GRH,
+without zeros in $\re z>\frac12$. From $\zeta(z)=\frac{z}{z-1}-z\int_1^{\infty}\{v\}v^{-z-1}\,dv$
+for $\re z>0$ we get $|g(z)|\le|z|+|z||z-1|/\re z\le4(3+|t|)^{2}$ in the disc, and
+$|g(z_0)|\ge|\zeta(2+it)|\ge\zeta(2)^{-1}$ (for the same reason). The same argument, with $F=\log g-\log g(z_0)$ and
+$\re F\le4\log(3+|t|)$, gives
+\begin{equation}\label{eq:logderzeta}
+\Bigl|\frac{\zeta'}{\zeta}(\sigma+it)+\frac{1}{\sigma+it-1}\Bigr|\le48\,(\log Y)^{2}\log(3+|t|)
+\qquad\bigl(\tfrac12+\tfrac1{\log Y}\le\sigma\le2\bigr).
+\end{equation}
+If $\chi_0$ is the principal character modulo $d$, then
+$\frac{L'}{L}(s,\chi_0)=\frac{\zeta'}{\zeta}(s)+\sum_{p\mid d}\frac{\log p}{p^{s}-1}$, and the sum is
+at most $\sum_{p\mid d}\frac{\log p}{\sqrt p-1}\le\frac52\log d$ in absolute value for
+$\re s\ge\frac12$.
+
+\emph{Step 2: the contour.} Let $\Lambda$ be the von Mangoldt function. By Mellin inversion,
+\[
+\sum_{j\ge1}\Lambda(j)\chi(j)j^{i\Delta}u(j/Y)
+=\frac{1}{2\pi i}\int_{\re s=2}-\frac{L'}{L}(s-i\Delta,\chi)\,\hat u(s)\,Y^{s}\,ds .
+\]
+We move the line of integration to $\re s=\sigma_1:=\frac12+\frac1{\log Y}\le\frac34$. By
+\eqref{eq:mellindecay}, \eqref{eq:logder} and \eqref{eq:logderzeta} the integrand tends to $0$ on
+horizontal segments. On the new line $s=\sigma_1+it$, the point $s-i\Delta$ has imaginary part
+$t-\Delta$, and $3+|t-\Delta|\le(3+|t|)(1+|\Delta|)$. If $\chi$ is non-principal there is no pole,
+and since $Y^{\sigma_1}=\ee\sqrt Y$, \eqref{eq:mellindecay} and \eqref{eq:logder} bound the new
+integral by
+\begin{multline*}
+\ee\sqrt Y\cdot36(\log Y)^{2}\,C_u'\int_{-\infty}^{\infty}
+\frac{\log\bigl(d(1+|\Delta|)\bigr)+\log(3+|t|)}{(1+|t|)^{3}}\,dt\\
+\ll_u\ \sqrt Y(\log Y)^{2}\log\bigl(3d(1+|\Delta|)\bigr).
+\end{multline*}
+If $\chi=\chi_0$ is principal, $-\frac{L'}{L}(s-i\Delta,\chi_0)$ has a simple pole at $s=1+i\Delta$
+with residue $1$, which contributes $\hat u(1+i\Delta)Y^{1+i\Delta}$; on the new line
+$|s-i\Delta-1|\ge\frac14$, so that by \eqref{eq:logderzeta}
+\[
+\Bigl|\frac{L'}{L}(s-i\Delta,\chi_0)\Bigr|\le4+48(\log Y)^{2}\log\bigl((3+|t|)(1+|\Delta|)\bigr)+\tfrac52\log d ,
+\]
+and the integral is bounded as before.
+
+\emph{Step 3: prime powers.} The terms $j=p^{e}$ with $e\ge2$ contribute at most
+$\|u\|_\infty\sum_{p^{e}\le c_uY,\ e\ge2}\log p\ll_u\sqrt Y$, where the support of $u$ is contained
+in $(0,c_u]$.
+\end{proof}
+
+We fix once and for all two smooth functions $u_0,u_1:(0,\infty)\to[0,1]$ such that
+\begin{align*}
+u_0&=1 \text{ on } [\tfrac13,1], & \operatorname{supp}u_0&\subset[\tfrac14,2];\\
+u_1&=1 \text{ on } [0.6,0.9], & \operatorname{supp}u_1&\subset[0.55,0.95],
+\end{align*}
+with $u_1$ non-decreasing on $[0.55,0.6]$ and non-increasing on $[0.9,0.95]$. Then
+$\hat u_0(1)=\int u_0\le\frac74$ and $\hat u_1(1)=\int u_1\ge0.3$, and an integration by parts gives,
+for real $\omega\neq0$,
+\begin{equation}\label{eq:u1decay}
+|\hat u_1(1+i\omega)|=\Bigl|\frac{1}{1+i\omega}\int u_1'(v)v^{1+i\omega}\,dv\Bigr|\le\frac{1.9}{|\omega|} .
+\end{equation}
+By \eqref{eq:mellindecay} there is an absolute constant $U_0$ such that
+\begin{equation}\label{eq:U0}
+\sum_{j}|\hat u_0(1+i\Delta_j)|\le U_0
+\end{equation}
+for every finite family of real numbers $\Delta_j$ with $|\Delta_j|\ge1$ and
+$|\Delta_j-\Delta_{j'}|\ge1$ for $j\ne j'$. Lemma~\ref{lem:grh} gives an absolute constant
+$C_1\ge1$ and an absolute $Y_0\ge\ee^{4}$ such that, under GRH, for all $Y\ge Y_0$, all $d\ge1$,
+every Dirichlet character $\chi$ modulo $d$, every real $\Delta$ and $\nu\in\{0,1\}$,
+\begin{multline}\label{eq:G1}
+\Bigl|\sum_pu_\nu(p/Y)(\log p)\chi(p)p^{i\Delta}-\delta_\chi\hat u_\nu(1+i\Delta)Y^{1+i\Delta}\Bigr|\\
+\le C_1\sqrt Y(\log Y)^{2}\log\bigl(3d(1+|\Delta|)\bigr),
+\end{multline}
+and
+\begin{equation}\label{eq:G2}
+\sum_pu_1(p/Y)\log p\ \ge\ 0.29\,Y,\qquad\sum_pu_0(p/Y)\log p\ \le\ 2Y.
+\end{equation}
+
+\section{Exceptional cells and correction primes}\label{sec:engine}
+
+\subsection{Setting}\label{ss:setting}
+
+In this section $X\ge X_0$ is a real number, where $X_0\ge\max(Y_0,27)$ is a sufficiently large
+absolute constant; $\cP$ is a set of $N$ primes in $(X/3,X]$; $\cQ$ is the set of all primes in
+$(0.55X,0.95X)$; and $D\ge X$, $T\ge0$ and $0<\eta\le\frac13$ are real numbers. We put
+\[
+E=\sqrt X(\log X)^{2}\log\bigl(3D(1+T)\bigr),\qquad K=\frac{C_2X}{\eta^{2}N\log X},\qquad C_2=3(2+U_0),
+\]
+and we assume
+\begin{equation}\label{eq:hyp}
+10^{4}\,C_1\,E\ \le\ \eta^{2}N .
+\end{equation}
+A \emph{cell} is a pair $(\chi,\omega)$, where $\chi$ is a primitive Dirichlet character of
+conductor at most $D$ (the trivial character, of conductor $1$, is allowed) and $\omega$ is a real
+number with $|\omega|\le T$. The cell is \emph{exceptional} if
+\[
+\Bigl|\sum_{p\in\cP}\chi(p)p^{i\omega}\Bigr|\ \ge\ \eta N .
+\]
+For a primitive character $\chi$ of conductor at most $D$ let $\cE_\chi$ be the set of
+$\omega\in[-T,T]$ such that $(\chi,\omega)$ is exceptional; it is a closed set. These notions depend
+on $\cP$, $D$, $T$ and $\eta$ only.
+
+\begin{lemma}[Few exceptional cells]\label{lem:few}
+Assume GRH and \eqref{eq:hyp}. Let $(\chi_1,\omega_1),\dots,(\chi_t,\omega_t)$ be distinct
+exceptional cells such that $|\omega_j-\omega_{j'}|\ge1$ whenever $j\ne j'$ and
+$\chi_j=\chi_{j'}$. Then $t\le K$. Consequently:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item at most $K$ primitive characters $\chi$ have $\cE_\chi\ne\emptyset$, and in particular at
+most $K$ have $0\in\cE_\chi$;
+\item $\sum_\chi\meas(\cE_\chi)\le2K$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For $\omega_j=0$ this is the argument of \cite[(2.2)]{GC}, with threshold $\eta N$ in place of
+$N/3$ and with a smooth weight. Put $w(p)=u_0(p/X)\log p/\log(X/3)$, so that $w\ge0$ and
+$w(p)\ge1$ for $p\in(X/3,X]$. Choose complex numbers $c_j$ of absolute value $1$ with
+$c_j\sum_{p\in\cP}\chi_j(p)p^{i\omega_j}\ge\eta N$. By the Cauchy--Schwarz inequality,
+\begin{align*}
+(t\,\eta N)^{2}&\le\Bigl(\sum_{p\in\cP}\Bigl|\sum_jc_j\chi_j(p)p^{i\omega_j}\Bigr|\Bigr)^{2}
+\le N\sum_{p}w(p)\Bigl|\sum_jc_j\chi_j(p)p^{i\omega_j}\Bigr|^{2}\\
+&=N\sum_{j,j'}c_j\overline{c_{j'}}\sum_pw(p)\,\chi_j\overline{\chi_{j'}}(p)\,p^{i(\omega_j-\omega_{j'})}.
+\end{align*}
+We bound the inner sums by \eqref{eq:G1} and \eqref{eq:G2} with $Y=X$; note that
+$\log(3D^{2}(1+2T))\le2\log(3D(1+T))$. For $j=j'$ the inner sum is at most $2X/\log(X/3)$. For
+$j\ne j'$ with $\chi_j\ne\chi_{j'}$, the character $\chi_j\overline{\chi_{j'}}$ is non-principal
+modulo the least common multiple of the two conductors, which is at most $D^{2}$ (two distinct
+primitive characters do not induce the same character), so the inner sum is at most
+$2C_1E/\log(X/3)$ in absolute value. For $j\ne j'$ with $\chi_j=\chi_{j'}$, the character
+$\chi_j\overline{\chi_j}$ is principal modulo the conductor of $\chi_j$, and with
+$\Delta=\omega_j-\omega_{j'}$ the inner sum is at most
+$\bigl(|\hat u_0(1+i\Delta)|X+2C_1E\bigr)/\log(X/3)$ in absolute value; for fixed $j$, the numbers
+$\Delta$ that occur are at least $1$ in absolute value and at distance at least $1$ from one
+another, so by \eqref{eq:U0} these terms contribute at most $U_0X/\log(X/3)$ for each $j$. Hence
+\[
+t^{2}\eta^{2}N\log(X/3)\le t\,(2+U_0)X+2t^{2}C_1E .
+\]
+By \eqref{eq:hyp}, $2C_1E\le\eta^{2}N\log(X/3)/2$, so
+$t\le2(2+U_0)X/(\eta^{2}N\log(X/3))\le K$.
+
+(a) follows by taking one cell for each character. (b) For each $\chi$ let $\Omega_\chi$ be a
+maximal subset of $\cE_\chi$ whose elements are at distance at least $1$ from one another. The
+cells $(\chi,\omega)$ with $\omega\in\Omega_\chi$ form a family as above, so
+$\sum_\chi|\Omega_\chi|\le K$, and $\cE_\chi$ is covered by the intervals $[\omega-1,\omega+1]$,
+$\omega\in\Omega_\chi$.
+\end{proof}
+
+\begin{lemma}[Correction primes]\label{lem:corr}
+Assume GRH and \eqref{eq:hyp}. Let $\cQ_0$ be a subset of $\cQ$ and $k\ge1$ an integer with
+$12\,k\,(k+|\cQ_0|)\log X\le X$. Put $\cE'_\chi=\cE_\chi$ if $\chi$ is non-trivial, and
+$\cE'_\chi=\{\omega\in\cE_\chi:|\omega|\ge40\}$ if $\chi$ is trivial. Then there are distinct primes
+$q_1,\dots,q_k\in\cQ\setminus\cQ_0$ such that
+\begin{equation}\label{eq:corr}
+\sum_{\substack{\chi\ \mathrm{non\text{-}trivial}\\ 0\in\cE_\chi}}\ \prod_{j=1}^{k}\Bigl|\frac{1+\chi(q_j)}{2}\Bigr|
+\ +\ \sum_{\chi}\int_{\cE'_\chi}\prod_{j=1}^{k}\Bigl|\frac{1+\chi(q_j)q_j^{i\omega}}{2}\Bigr|\,d\omega
+\ \le\ \tfrac92\,K\,(0.77)^{k},
+\end{equation}
+the sums being over primitive characters of conductor at most $D$.
+\end{lemma}
+
+\begin{proof}
+For the first sum this is \cite[(2.3)]{GC}, with a smooth weight. Put $w_1(q)=u_1(q/X)\log q$ and
+$W=\sum_{q\in\cQ}w_1(q)$; by \eqref{eq:G2}, $W\ge0.29X$. Let $(\chi,\omega)$ be a cell. If $\chi$
+is non-trivial, it is a non-principal character modulo its conductor, which is at most $D$, and by
+\eqref{eq:G1}, \eqref{eq:hyp} and $N\le X$,
+\[
+\Bigl|\sum_{q\in\cQ}w_1(q)\chi(q)q^{i\omega}\Bigr|\le C_1E\le10^{-4}X .
+\]
+If $\chi$ is trivial and $|\omega|\ge40$, then by \eqref{eq:G1} and \eqref{eq:u1decay},
+\[
+\Bigl|\sum_{q\in\cQ}w_1(q)q^{i\omega}\Bigr|\le\frac{1.9}{40}X+C_1E\le0.048\,X .
+\]
+Choose $q_1,\dots,q_k$ independently at random in $\cQ$, each with the law $\Prob[q]=w_1(q)/W$. For
+$|z|\le1$ we have $|\frac{1+z}{2}|^{2}\le\frac12(1+\re z)$. So, in both cases above,
+\[
+\Ex\Bigl|\frac{1+\chi(q_j)q_j^{i\omega}}{2}\Bigr|^{2}\le\frac12+\frac12\cdot\frac{0.048\,X}{W}\le0.583 ,
+\]
+and by independence and the Cauchy--Schwarz inequality
+$\Ex\prod_j|\frac{1+\chi(q_j)q_j^{i\omega}}{2}|\le(0.583)^{k/2}\le(0.77)^{k}$. By
+Lemma~\ref{lem:few} and Fubini's theorem, the expectation of the left-hand side of \eqref{eq:corr}
+is at most $(K+2K)(0.77)^{k}$. The probability that two of the $q_j$ are equal, or that some $q_j$
+lies in $\cQ_0$, is at most
+\[
+\Bigl(\binom k2+k|\cQ_0|\Bigr)\max_q\Prob[q]\ \le\ k(k+|\cQ_0|)\,\frac{\log X}{0.29\,X}\ \le\ \frac13 .
+\]
+Since the left-hand side of \eqref{eq:corr} is non-negative, its mean over the tuples with distinct
+entries outside $\cQ_0$ is at most $\frac32\cdot3K(0.77)^{k}$, and some such tuple does not exceed
+the mean.
+\end{proof}
+
+\section{Carmichael numbers in short intervals}\label{sec:intervals}
+
+In this section we prove Theorem~\ref{thm:A}. Three lemmas come first: a weight function, a
+statement on the spread of the logarithms of primes, and a local limit theorem. The parameters of
+the proof are then fixed in the order stated in Section~\ref{ss:paramA}.
+
+\subsection{A weight with a small Fourier transform}
+
+\begin{lemma}\label{lem:weight}
+Let $0<h\le1$. There are a continuous function $\Psi_h:\R\to[0,1]$, vanishing outside the open
+interval $(0,h)$, and a continuous even function $\Phi_h:\R\to\R$ such that:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $\int_{\R}\Psi_h(v)\ee^{-i\omega v}\,dv=\ee^{-i\omega h/2}\,\Phi_h(\omega)$ for all real $\omega$;
+\item $|\Phi_h(\omega)|\le h/2$ and $\Phi_h(\omega)\ge\frac h2\bigl(1-\omega^{2}h^{2}/8\bigr)$;
+\item $|\Phi_h(\omega)|\le\frac h2\,\ee^{4}J\ee^{-2J}$ whenever $J:=\bigl(3h|\omega|/(2\pi^{2})\bigr)^{1/2}\ge1$;
+\item if $T>0$ and $J_T:=\bigl(3hT/(2\pi^{2})\bigr)^{1/2}\ge1$, then
+$\int_{|\omega|>T}|\Phi_h(\omega)|\,d\omega\le10^{3}(J_T+1)^{2}\ee^{-2J_T}$;
+\item $\Psi_h(v)=\frac1{2\pi}\int_{\R}\Phi_h(\omega)\ee^{i\omega(v-h/2)}\,d\omega$ for all real $v$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $a_j=3h/(\pi^{2}j^{2})$ for $j\ge1$, so that $\sum_ja_j=h/2$. Let $\xi_1,\xi_2,\dots$ be
+independent random variables, $\xi_j$ uniform on $[-a_j/2,a_j/2]$, and $Z=\sum_j\xi_j$; then
+$|Z|\le h/4$, and $Z$ has a bounded density because $\xi_1$ has one. Put
+\[
+\Psi_h(v)=\Prob\bigl[\,|v-\tfrac h2-Z|\le\tfrac h4\,\bigr],\qquad
+\Phi_h(\omega)=\frac{2\sin(\omega h/4)}{\omega}\prod_{j\ge1}\frac{\sin(\omega a_j/2)}{\omega a_j/2}
+\]
+(with the value $h/2$ at $\omega=0$). Then $0\le\Psi_h\le1$, $\Psi_h$ is continuous, and
+$\Psi_h(v)=0$ unless $0<v<h$ (for $v=0$ and $v=h$ because $Z$ has no atoms). Since
+$\Ex\,\ee^{-i\omega\xi_j}=\sin(\omega a_j/2)/(\omega a_j/2)$, Fubini's theorem gives (a):
+\[
+\int\Psi_h(v)\ee^{-i\omega v}\,dv=\Ex\int_{|v-h/2-Z|\le h/4}\ee^{-i\omega v}\,dv
+=\ee^{-i\omega h/2}\,\frac{2\sin(\omega h/4)}{\omega}\,\Ex\,\ee^{-i\omega Z}.
+\]
+(b) The first bound is clear. By (a), $\Phi_h(\omega)=\int\Psi_h(v+\frac h2)\cos(\omega v)\,dv$, the
+function $\Psi_h(\cdot+\frac h2)$ is even, non-negative, of integral $h/2$ and supported in
+$[-\frac h2,\frac h2]$, and $\cos t\ge1-t^{2}/2$. (c) We have $|\sin t/t|\le\min(1,1/|t|)$ and
+$|\omega|a_j/2=J^{2}/j^{2}$. Let $j_0=\lfloor J\rfloor\ge1$. Then
+\[
+|\Phi_h(\omega)|\le\frac h2\prod_{j\le j_0}\frac{j^{2}}{J^{2}}=\frac h2\Bigl(\frac{j_0!}{J^{j_0}}\Bigr)^{2},
+\qquad \frac{j_0!}{J^{j_0}}\le\ee\sqrt{j_0}\,\ee^{-j_0}\Bigl(\frac{j_0}{J}\Bigr)^{j_0}\le\ee^{2}\sqrt J\,\ee^{-J},
+\]
+by the inequality $j!\le\ee\sqrt j\,(j/\ee)^{j}$. (d) Substituting $\omega=2\pi^{2}J^{2}/(3h)$ in (c),
+\[
+\int_{|\omega|>T}|\Phi_h|\,d\omega\le\frac{4\pi^{2}\ee^{4}}{3}\int_{J_T}^{\infty}J^{2}\ee^{-2J}\,dJ
+\le\frac{2\pi^{2}\ee^{4}}{3}(J_T+1)^{2}\ee^{-2J_T} .
+\]
+(e) By (b) and (c), $\Phi_h$ is integrable; $\Psi_h$ is continuous and integrable, so the Fourier
+inversion formula holds at every point.
+\end{proof}
+
+\subsection{The spread of the logarithms of primes}
+
+We use the Brun--Titchmarsh inequality for intervals in the form of Montgomery and Vaughan
+\cite{MV}, with modulus $1$: for all real $y>0$ and $z>1$,
+\begin{equation}\label{eq:BT}
+\pi(y+z)-\pi(y)\ <\ \frac{2z}{\log z} .
+\end{equation}
+We take it from Yamada's preprint \cite{Yam}: it is recalled there as a theorem of Montgomery and
+Vaughan \cite[p.~1]{Yam}, and it follows from the case of modulus $1$ of \cite[Theorem~2]{Yam},
+which has $\log z+0.8601$ in the denominator. Any inequality of this shape with an absolute constant in place of $2$ would serve, with a
+different constant in Lemma~\ref{lem:spread}.
+
+\begin{lemma}\label{lem:spread}
+Let $X\ge16$, let $\cP'$ be a set of $N'$ primes in $(X/2,X]$, and suppose that
+$R':=X/(N'\log X)$ satisfies $R'\le\sqrt X/48$. Then for every real $\omega$ with
+$0<|\omega|\le40$,
+\[
+\sum_{p\in\cP'}\Bigl\|\frac{\omega\log p}{2\pi}\Bigr\|^{2}\ \ge\ c_3\,\frac{N'\omega^{2}}{R'^{2}},
+\qquad c_3=\frac{1}{2(384\pi)^{2}} .
+\]
+\end{lemma}
+
+\begin{proof}
+We may take $\omega>0$. By \eqref{eq:BT}, $N'\le\pi(X)-\pi(X/2)<X/\log(X/2)$, so
+$R'>\log(X/2)/\log X\ge\frac34$. Put $\eta_1=\omega/(384\pi R')$; then $\eta_1\le40/(288\pi)<\frac1{20}$. As $p$ runs over
+$(X/2,X]$, the number $\omega\log p/(2\pi)$ runs over an interval of length
+$\omega\log2/(2\pi)<4.5$, so at most five integers $j$ are within $\eta_1$ of some point of it (we
+use six). For
+each of them, the primes $p\in(X/2,X]$ with $|\omega\log p/(2\pi)-j|\le\eta_1$ have $\log p$ in an
+interval of length $\lambda_1=4\pi\eta_1/\omega=1/(96R')$, hence lie in a closed interval of
+length at most $X(1-\ee^{-\lambda_1})\le X\lambda_1=z/2$, where $z:=X/(48R')$. This interval,
+whose left end is at least $X/2>z/2$, lies in an interval $(y,y+z]$ with $y>0$; since
+$z\ge\sqrt X$, \eqref{eq:BT} shows that it contains at most $2z/\log z\le4z/\log X$ primes. So at most
+$24z/\log X=X/(2R'\log X)=N'/2$ primes of $\cP'$ have
+$\|\omega\log p/(2\pi)\|\le\eta_1$, and the others contribute at least
+$\frac{N'}2\eta_1^{2}$ to the sum.
+\end{proof}
+
+\subsection{A local limit theorem}
+
+\begin{lemma}\label{lem:llt}
+There are absolute constants $M_0\ge1$ and $C_4$ with the following property. Let $X\ge16$, let
+$\cP'$ be a set of $N'$ primes in $(X/2,X]$, let $q_1,\dots,q_k$ be primes in $(X/3,X]$, and let
+$0<\rho\le\frac12$ be such that $M:=\rho N'$ satisfies $M\ge\max(k,M_0)$. Put
+\begin{align*}
+F_0(\omega)&=\prod_{p\in\cP'}\bigl(1-\rho+\rho p^{i\omega}\bigr)\prod_{j=1}^{k}\frac{1+q_j^{i\omega}}{2},
+&\mu&=\rho\sum_{p\in\cP'}\log p+\frac12\sum_{j=1}^{k}\log q_j,\\
+V&=\rho(1-\rho)\sum_{p\in\cP'}\log^{2}p+\frac14\sum_{j=1}^{k}\log^{2}q_j,
+&\omega_*&=\frac{1}{10\log X} .
+\end{align*}
+Then:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $\frac14M\log^{2}X\le V\le2M\log^{2}X$;
+\item $|F_0(\omega)|\le\exp(-\omega^{2}V/4)$ for $|\omega|\le\omega_*$;
+\item for every $0<h\le1$, with $\Phi_h$ as in Lemma~\ref{lem:weight},
+\[
+\frac{1}{2\pi}\int_{|\omega|\le\omega_*}\Phi_h(\omega)\,\ee^{-i\omega\mu}F_0(\omega)\,d\omega
+\ \ge\ \frac h2\,(2\pi V)^{-1/2}\bigl(1-C_4M^{-1/8}\bigr).
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $V\ge\rho(1-\rho)N'\log^{2}(X/2)\ge\frac M2\log^{2}(X/2)\ge\frac M4\log^{2}X$ for $X\ge16$, and
+$V\le(\rho N'+\frac k4)\log^{2}X\le2M\log^{2}X$.
+
+(ii) Let $0<\varrho\le\frac12$ and, for real $v$ with $|v|\le\frac12$, let
+$g(v)=\log(1-\varrho+\varrho\ee^{iv})$. Then $|1-\varrho+\varrho\ee^{iv}|\ge1-\varrho|v|\ge\frac34$,
+$g(0)=0$, $g'(0)=i\varrho$, $g''(0)=-\varrho(1-\varrho)$, and
+\[
+g'''(v)=-i\varrho(1-\varrho)\,\ee^{iv}\,\frac{1-\varrho-\varrho\ee^{iv}}{(1-\varrho+\varrho\ee^{iv})^{3}},
+\qquad|g'''(v)|\le\tfrac{64}{27}\varrho .
+\]
+So $g(v)=i\varrho v-\frac12\varrho(1-\varrho)v^{2}+g_3(v)$ with $|g_3(v)|\le0.4\,\varrho|v|^{3}$. Apply
+this with $\varrho=\rho$, $v=\omega\log p$ for $p\in\cP'$, and with $\varrho=\frac12$,
+$v=\omega\log q_j$: for $|\omega|\log X\le\frac12$,
+\begin{equation}\label{eq:F0}
+\begin{gathered}
+\ee^{-i\omega\mu}F_0(\omega)=\exp\bigl(-\tfrac12\omega^{2}V+\mathcal R(\omega)\bigr),\\
+|\mathcal R(\omega)|\le0.4\bigl(M+\tfrac k2\bigr)|\omega|^{3}\log^{3}X\le0.6\,M|\omega|^{3}\log^{3}X .
+\end{gathered}
+\end{equation}
+For $|\omega|\le\omega_*$ the last bound is at most $0.06\,M\omega^{2}\log^{2}X\le\omega^{2}V/4$, by
+(i), and (ii) follows.
+
+(iii) The integral is real, because $\Phi_h$ is real and even and
+$\ee^{i\omega\mu}F_0(-\omega)$ is the complex conjugate of $\ee^{-i\omega\mu}F_0(\omega)$. Put
+$\omega_1=M^{1/8}V^{-1/2}$; by (i), $\omega_1\le2M^{-3/8}/\log X\le\omega_*$ if $M_0\ge20^{8/3}$.
+For $|\omega|\le\omega_1$, \eqref{eq:F0} and (i) give
+$|\mathcal R(\omega)|\le0.6M\omega_1^{3}\log^{3}X\le4.8M^{-1/8}\le1$ if $M_0\ge4.8^{8}$, hence
+$|\ee^{\mathcal R}-1|\le2|\mathcal R|$. We split the integral into three parts.
+
+The part $|\omega|\le\omega_1$ with $\ee^{\mathcal R}$ replaced by $1$: since
+$\Phi_h(\omega)\ge\frac h2(1-\omega_1^{2}/8)$ there (Lemma~\ref{lem:weight}(b) and $h\le1$),
+\[
+\frac1{2\pi}\int_{|\omega|\le\omega_1}\Phi_h(\omega)\ee^{-\omega^{2}V/2}\,d\omega
+\ge\frac h2\Bigl(1-\frac{\omega_1^{2}}8\Bigr)(2\pi V)^{-1/2}\bigl(1-2\ee^{-M^{1/4}/2}\bigr),
+\]
+because a standard normal variable exceeds $M^{1/8}$ in absolute value with probability at most
+$2\ee^{-M^{1/4}/2}$; and $\omega_1^{2}\le4M^{-3/4}$.
+
+The error from $\ee^{\mathcal R}-1$ on $|\omega|\le\omega_1$: by \eqref{eq:F0}, $|\Phi_h|\le h/2$ and
+$\int_{\R}|\omega|^{3}\ee^{-\omega^{2}V/2}\,d\omega=4/V^{2}$, it is at most
+\[
+\frac1{2\pi}\cdot\frac h2\cdot1.2\,M\log^{3}X\cdot\frac{4}{V^{2}}\le\frac h2\cdot\frac{12.3}{M\log X}
+\le\frac h2\,(2\pi V)^{-1/2}\cdot44\,M^{-1/2},
+\]
+using $V\ge\frac14M\log^{2}X$ and then $(2\pi V)^{1/2}\le\sqrt{4\pi M}\log X$.
+
+The part $\omega_1<|\omega|\le\omega_*$: by (ii) and
+$\int_{b}^{\infty}\ee^{-\omega^{2}V/4}\,d\omega\le\sqrt{\pi/V}\,\ee^{-b^{2}V/4}$ it is at most
+$\frac h2(\pi V)^{-1/2}\ee^{-M^{1/4}/4}$ in absolute value.
+
+Adding the three parts gives (iii) with a suitable absolute $C_4$.
+\end{proof}
+
+\subsection{Proof of \texorpdfstring{Theorem~\ref{thm:A}}{Theorem 1.1}: the parameters}\label{ss:paramA}
+
+Let $0<\eps_0\le\frac1{10}$. We prove that for all large $x$ the interval
+$(x,x\ee^{h})$, with $h$ defined below, contains at least $x^{1/2-\eps_0}$ Carmichael numbers, and
+that $\ee^{h}-1\le\exp(-(\frac12-3\eps_0)\log x/\log\log x)$. This is Theorem~\ref{thm:A} with
+$\eps=3\eps_0$, and the theorem for a given $\eps$ implies it for every larger $\eps$. ``Large''
+means large in terms of $\eps_0$. The parameters are chosen in the
+following order.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item $x$ is large, $\ell=\log x$, and $X=\ell^{2}(\log\ell)^{2A_0+10}$, with $A_0$ as in
+Lemma~\ref{lem:supply}. So $\log X=(2+o(1))\log\ell$.
+\item $\cP$ is the set of primes $p\in(X/2,X]$ with $\Pp(p-1)\le X^{0.29}$, and $N=|\cP|$. By
+\eqref{eq:lichtman}, $N\ge X/(\log X)^{A_0}$. Let $L=\lcm\{p-1:p\in\cP\}$. Every prime power
+dividing $L$ is at most $X$ and is a power of a prime $\le X^{0.29}$, so
+$\log L\le X^{0.29}\log X\le\ell^{0.59}$.
+\item $\eta=\eps_0$, and $K=C_2X/(\eps_0^{2}N\log X)\le C_2\eps_0^{-2}(\log X)^{A_0}$ as in
+Section~\ref{ss:setting}; $k=\lceil4\log(8K\ell)\rceil$, so that $k=O(\log\ell)$ and
+$(0.77)^{k}\le1/(8K\ell)$; and $D=LX^{k}$, so that $\log D\le\ell^{0.6}$.
+\item $h=\exp\bigl(-(1-3\eps_0)\ell/\log X\bigr)$, $J_*=\log(10^{6}D\ell/h)$ and
+$T=2\pi^{2}J_*^{2}/(3h)$. So $J_*=\bigl(3hT/(2\pi^{2})\bigr)^{1/2}$, $J_*\le2\ell$, $T\ge40$, and
+\begin{equation}\label{eq:logT}
+\log T=(1-3\eps_0)\frac{\ell}{\log X}+O(\log\ell).
+\end{equation}
+\item Hypothesis \eqref{eq:hyp} holds: $\log(3D(1+T))\le\ell/\log X$ by \eqref{eq:logT}, so its
+left-hand side is at most $10^{4}C_1\sqrt X\,\ell\log X$, while
+$\eta^{2}N\ge\eps_0^{2}X/(\log X)^{A_0}$ and $\sqrt X=\ell(\log\ell)^{A_0+5}$. Also
+$12k^{2}\log X\le X$. Lemma~\ref{lem:corr}, with $\cQ_0=\emptyset$, gives distinct primes
+$q_1,\dots,q_k\in(0.55X,0.95X)$ satisfying \eqref{eq:corr}.
+\item $L'=\lcm(L,q_1-1,\dots,q_k-1)\le D$, $H=(\Z/L'\Z)^{\times}$,
+$\cP'=\cP\setminus\{q_1,\dots,q_k\}$ and $N'=|\cP'|\ge N-k$.
+\item $\rho\in(0,\frac12]$ is defined by $\mu(\rho)=\ell+\frac h2$, where
+$\mu(\rho)=\rho\sum_{p\in\cP'}\log p+\frac12\sum_j\log q_j$; and $M=\rho N'$.
+\end{enumerate}
+In (7), $\mu$ is continuous and increasing, $\mu(0)\le\frac k2\log X<\ell$ and
+$\mu(\frac12)\ge\frac{N'}{2}\log\frac X2>\ell+1$, so $\rho$ exists. From
+$M\log\frac X2\le\rho\sum_{\cP'}\log p\le M\log X$ and
+$\rho\sum_{\cP'}\log p=\ell+\frac h2-\frac12\sum_j\log q_j$ we get
+\begin{equation}\label{eq:Mbounds}
+\frac{\ell}{\log X}-\frac k2\ \le\ M\ \le\ \frac{2\ell}{\log X},
+\end{equation}
+so that $M\ge\max(k,M_0)$ and $\rho=M/N'\le\eps_0/4$; moreover
+$R':=X/(N'\log X)\le2(\log X)^{A_0}\le\sqrt X/48$.
+
+\emph{Arithmetic.} Every prime $p\in\cP'\cup\{q_1,\dots,q_k\}$ is prime to $L'$: $p>X/2$ exceeds
+all prime factors of $L$; and $p$ does not divide $q_j-1$, because $q_j-1<X<2p$ and $q_j-1\ne p$
+(one is even and the other odd). Moreover $p-1$ divides $L'$. Hence, by Lemma~\ref{lem:korselt},
+every product $n$ of at least two distinct primes of $\cP'\cup\{q_j\}$ with $n\equiv1\pmod{L'}$
+is a Carmichael number.
+
+\subsection{Proof of \texorpdfstring{Theorem~\ref{thm:A}}{Theorem 1.1}: the Fourier analysis}
+
+Let $\mathbf B$ be a random subset of $\cP'$ containing each element independently with
+probability $\rho$, let $\mathbf I$ be a random subset of $\{1,\dots,k\}$ containing each index
+independently with probability $\frac12$, independent of $\mathbf B$, and
+$n=n_{\mathbf B,\mathbf I}=\prod_{p\in\mathbf B}p\prod_{j\in\mathbf I}q_j$. With
+$\Psi=\Psi_h$ and $\Phi=\Phi_h$ from Lemma~\ref{lem:weight}, put
+\[
+S=\Ex\bigl[\mathbf 1[n\equiv1 \!\!\!\pmod{L'}]\ \Psi(\log n-\ell)\bigr].
+\]
+By the orthogonality of the characters $\vartheta$ of $H$, by Lemma~\ref{lem:weight}(e) and by
+independence,
+\begin{equation}\label{eq:S}
+S=\frac1{|H|}\sum_{\vartheta}\frac1{2\pi}\int_{\R}\Phi(\omega)\,\ee^{-i\omega(\ell+h/2)}\,F(\vartheta,\omega)\,d\omega,
+\end{equation}
+where
+\[
+F(\vartheta,\omega)=\Ex\bigl[\vartheta(n)n^{i\omega}\bigr]
+=\prod_{p\in\cP'}\bigl(1-\rho+\rho\vartheta(p)p^{i\omega}\bigr)\,\prod_{j=1}^{k}\frac{1+\vartheta(q_j)q_j^{i\omega}}{2}
+\]
+and $|F|\le1$. Each $\vartheta$ is induced by a unique primitive character $\chi_\vartheta$, of
+conductor dividing $L'$ and so at most $D$; the map $\vartheta\mapsto\chi_\vartheta$ is injective,
+and $\vartheta(p)=\chi_\vartheta(p)$ for $p\in\cP'\cup\{q_1,\dots,q_k\}$. Put
+\[
+S_0=\frac1{|H|}\cdot\frac h2\cdot(2\pi V)^{-1/2},
+\]
+with $V$ as in Lemma~\ref{lem:llt}; by that lemma and \eqref{eq:Mbounds},
+$V\le2M\log^{2}X\le4\ell\log X$, so $(2\pi V)^{1/2}\le\ell$. We split the set of pairs
+$(\vartheta,\omega)$ into five regions and show that the first contributes at least
+$S_0(1-C_4M^{-1/8})$ to \eqref{eq:S} and each of the others at most $S_0/10$ in absolute value.
+
+\emph{Region 1: $\vartheta$ trivial, $|\omega|\le\omega_*=1/(10\log X)$.} Here $F(\vartheta,\omega)=F_0(\omega)$ and
+$\mu=\ell+\frac h2$, so Lemma~\ref{lem:llt}(iii) gives a contribution of at least
+$S_0(1-C_4M^{-1/8})$.
+
+\emph{Region 2: $\vartheta$ trivial, $\omega_*<|\omega|<40$.} For a complex number $w$ with $|w|=1$,
+$|1-\rho+\rho w|^{2}=1-2\rho(1-\rho)(1-\re w)\le\exp(-2\rho(1-\rho)(1-\re w))$, and
+$1-\cos(2\pi v)\ge8\|v\|^{2}$ for real $v$. With Lemma~\ref{lem:spread} and $\rho\le\frac12$,
+\begin{align*}
+|F_0(\omega)|&\le\exp\Bigl(-8\rho(1-\rho)\sum_{p\in\cP'}\Bigl\|\frac{\omega\log p}{2\pi}\Bigr\|^{2}\Bigr)\\
+&\le\exp\Bigl(-\frac{4c_3M\omega^{2}}{R'^{2}}\Bigr)\le\exp\Bigl(-\frac{c_3M}{25(R'\log X)^{2}}\Bigr).
+\end{align*}
+By \eqref{eq:Mbounds} and $R'\le2(\log X)^{A_0}$, the last exponent exceeds $\log(128\ell)$ in
+absolute value. So the contribution is at most
+$\frac1{|H|}\cdot\frac1{2\pi}\cdot\frac h2\cdot80\cdot\frac1{128\ell}\le S_0/10$.
+
+\emph{Region 3: $|\omega|\le T$ and $\omega\in\cE'_{\chi_\vartheta}$}, in the notation of
+Lemma~\ref{lem:corr} (so the cell $(\chi_\vartheta,\omega)$ is exceptional, and $\vartheta$ is
+non-trivial or $|\omega|\ge40$). Here
+$|F(\vartheta,\omega)|\le\prod_j|\frac{1+\chi_\vartheta(q_j)q_j^{i\omega}}{2}|$, and by
+\eqref{eq:corr} the contribution is at most
+\[
+\frac1{|H|}\cdot\frac1{2\pi}\cdot\frac h2\cdot\frac92K(0.77)^{k}\le\frac1{|H|}\cdot\frac h2\cdot\frac{9}{4\pi}\cdot\frac{1}{8\ell}\le\frac{S_0}{10}.
+\]
+
+\emph{Region 4: $|\omega|\le T$, the cell $(\chi_\vartheta,\omega)$ is not exceptional, and
+$\vartheta$ is non-trivial or $|\omega|\ge40$.} Then $|\sum_{p\in\cP}\chi_\vartheta(p)p^{i\omega}|<\eps_0N$, so
+$\sum_{p\in\cP'}(1-\re\vartheta(p)p^{i\omega})\ge N'-\eps_0N-k$ and
+\[
+|F(\vartheta,\omega)|\le\exp\bigl(-\rho(1-\rho)(N'-\eps_0N-k)\bigr)\le\exp\bigl(-(1-2\eps_0)M\bigr),
+\]
+because $\rho\le\eps_0/4$ and $(\eps_0N+k)/N'\le\frac54\eps_0$. There are $|H|$ characters, the set
+of $\omega$ has measure at most $2T$, and $|\Phi|\le h/2$; so the contribution is at most
+$\frac1{2\pi}\cdot\frac h2\cdot2T\exp(-(1-2\eps_0)M)$, which is at most $S_0/10$ provided that
+\begin{equation}\label{eq:row4}
+(1-2\eps_0)M\ \ge\ \log(4TD\ell).
+\end{equation}
+By \eqref{eq:Mbounds}, \eqref{eq:logT} and $\log D\le\ell^{0.6}$, the left-hand side of
+\eqref{eq:row4} exceeds the right-hand side by at least
+$\eps_0\ell/\log X-O(\ell^{0.6})>0$.
+
+\emph{Region 5: $|\omega|>T$.} Since $|F|\le1$, Lemma~\ref{lem:weight}(d) bounds the contribution by
+$\frac1{2\pi}10^{3}(J_*+1)^{2}\ee^{-2J_*}$. As $\ee^{J_*}=10^{6}D\ell/h$ and
+$(J_*+1)^{2}\le\ee^{J_*}$, this is at most $\frac{10^{3}}{2\pi}\cdot\frac{h}{10^{6}D\ell}\le S_0/10$,
+because $|H|\le D$.
+
+The five regions cover all pairs $(\vartheta,\omega)$: for $\vartheta$ trivial and $|\omega|<40$,
+Regions 1 and 2; otherwise Region 5 if $|\omega|>T$, Region 3 if $|\omega|\le T$ and the cell is
+exceptional, and Region 4 if it is not. Hence, for large $x$,
+\begin{equation}\label{eq:Spos}
+S\ \ge\ S_0\bigl(1-C_4M^{-1/8}-\tfrac4{10}\bigr)\ \ge\ \tfrac12S_0\ >\ 0 .
+\end{equation}
+
+\subsection{Proof of \texorpdfstring{Theorem~\ref{thm:A}}{Theorem 1.1}: conclusion}
+
+Let $\cB$ be the set of pairs $(B,I)$, $B\subseteq\cP'$, $I\subseteq\{1,\dots,k\}$,
+such that $n_{B,I}\equiv1\pmod{L'}$ and $x<n_{B,I}<x\ee^{h}$. Since
+$\Psi(v)\ne0$ only for $0<v<h$ and $0\le\Psi\le1$,
+\[
+S\le\sum_{(B,I)\in\cB}\Prob\bigl[(\mathbf B,\mathbf I)=(B,I)\bigr].
+\]
+For $(B,I)\in\cB$ all prime factors of $n_{B,I}$ are at most $X$ and
+$n_{B,I}>x$, so $|B|>b_0:=\ell/\log X-k$, and $b_0\ge2$ for large $x$; hence $n_{B,I}$ is a Carmichael
+number (by the paragraph on arithmetic in Section~\ref{ss:paramA}), and
+$\Prob[(\mathbf B,\mathbf I)=(B,I)]\le\rho^{|B|}\le\rho^{b_0}$. Distinct pairs give distinct
+integers, because $\cP'$ and $\{q_1,\dots,q_k\}$ are disjoint. Therefore the number of Carmichael numbers in $(x,x\ee^{h})$ is at least
+$|\cB|\ge S\rho^{-b_0}$. By \eqref{eq:Spos}, $|H|\le D$ and $(2\pi V)^{1/2}\le\ell$,
+\[
+S\ge\frac{h}{4D\ell}\ge\exp\Bigl(-\frac{\ell}{\log X}\Bigr),\qquad
+\rho^{-1}=\frac{N'}{M}\ge\frac{X}{2(\log X)^{A_0}}\cdot\frac{\log X}{2\ell}\ge\ell ,
+\]
+so that
+\[
+|\cB|\ \ge\ \exp\Bigl(b_0\log\ell-\frac{\ell}{\log X}\Bigr)\ \ge\ \exp\bigl((\tfrac12-\eps_0)\ell\bigr)=x^{1/2-\eps_0},
+\]
+because $\log X\le(2+\eps_0)\log\ell$ for large $x$. Finally $\ee^{h}-1\le2h$ and, for the same
+reason,
+\[
+2h=2\exp\Bigl(-(1-3\eps_0)\frac{\ell}{\log X}\Bigr)\le\exp\Bigl(-\bigl(\tfrac12-3\eps_0\bigr)\frac{\ell}{\log\ell}\Bigr).
+\]
+This proves Theorem~\ref{thm:A}. \qed
+
+\begin{remark}[Where the constant $\frac12$ comes from]\label{rem:limit}
+In this proof the length $h$ of the interval is limited in two ways. First, in Region~4 the bound
+$\exp(-(1-2\eps_0)M)$ for a non-exceptional cell, where $M\le2\log x/\log X$ and in fact
+$M=(1+o(1))\log x/\log X$, has to beat the measure $2T>1/h$ of the set of frequencies; so
+$\log(1/h)\le(1+o(1))\log x/\log X$. Secondly, hypothesis \eqref{eq:hyp} contains the factor
+$\log(3D(1+T))\ge\log(1/h)$, and $N\le X$; if $\log(1/h)$ is of the order of $\log x/\log X$, it
+requires $\sqrt X\gg(\log x)\log X$, hence $\log X\ge(2-o(1))\log\log x$. Together these give
+$\log(1/h)\le(\frac12+o(1))\log x/\log\log x$. We do not claim that no other argument does better.
+The count $x^{1/2-\eps}$ is what the proof gives for integers all of whose prime factors are at
+most $X$; we have not tried to count the Carmichael numbers of the interval that have larger prime
+factors.
+\end{remark}
+
+\section{The least Carmichael number in a residue class}\label{sec:classes}
+
+In this section we prove Theorem~\ref{thm:B} and its corollaries. Lemma~\ref{lem:moment} is
+Padhi's \cite[Lemma~8.3]{Pad}. Proposition~\ref{prop:tuples} combines the count in his proof of
+Theorem~1 with the correction primes of \cite{GC}. We give both proofs.
+
+\subsection{Products of primes in a prescribed class}
+
+\begin{lemma}[Exact moment; Padhi]\label{lem:moment}
+Let $Q\ge2$ be an integer, $G=(\Z/Q\Z)^{\times}$, and let $\cP'$ be a set of $N'$ primes not
+dividing $Q$, all at most $X$. For a character $\vartheta$ of $G$ put
+$\Sigma(\vartheta)=\sum_{p\in\cP'}\vartheta(p)$. If $r\ge1$ is an integer with $X^{r}<Q$, then
+\[
+\sum_{\vartheta}|\Sigma(\vartheta)|^{2r}\ \le\ |G|\;r!\;N'^{\,r},
+\]
+the sum being over all characters of $G$.
+\end{lemma}
+
+\begin{proof}
+Expanding and using the orthogonality of characters, the left-hand side is $|G|$ times the number
+of pairs of $r$-tuples $(p_1,\dots,p_r)$, $(p_1',\dots,p_r')$ of elements of $\cP'$ with
+$p_1\cdots p_r\equiv p_1'\cdots p_r'\pmod Q$. Both products are positive integers below
+$X^{r}<Q$, so they are equal, and by unique factorisation the second tuple is a rearrangement of
+the first. There are at most $r!\,N'^{\,r}$ such pairs.
+\end{proof}
+
+\begin{proposition}[Tuples with a prescribed product]\label{prop:tuples}
+Let $Q$, $G$, $\cP'$, $N'$ and $\Sigma$ be as in Lemma~\ref{lem:moment}, and let $q_1,\dots,q_k$ be
+distinct primes not dividing $Q$ and not in $\cP'$. Let $0<t_1\le1$, and let $\cX'$ be a set of
+non-trivial characters of $G$ such that
+\begin{equation}\label{eq:tuplehyp}
+|\Sigma(\vartheta)|\le t_1N' \ \text{ for every non-trivial } \vartheta\notin\cX',\qquad
+\sum_{\vartheta\in\cX'}\prod_{j=1}^{k}\Bigl|\frac{1+\vartheta(q_j)}{2}\Bigr|\le\frac18 .
+\end{equation}
+Let $r\ge1$ and $s\ge2r+2$ be integers with
+\begin{equation}\label{eq:tuplecond}
+X^{r}<Q,\qquad t_1^{\,s-2-2r}\,\frac{|G|\,r!}{N'^{\,r}}\le\frac18,\qquad s^{2}\le N' .
+\end{equation}
+Then for every integer $g$ prime to $Q$ there are distinct primes $p_1,\dots,p_s\in\cP'$ and a set
+$I\subseteq\{1,\dots,k\}$ such that
+\[
+p_1\cdots p_s\prod_{j\in I}q_j\ \equiv\ g\pmod Q .
+\]
+\end{proposition}
+
+\begin{proof}
+For an integer $\sigma\ge1$ let $\cG_\sigma$ be the number of pairs consisting of a $\sigma$-tuple
+$(p_1,\dots,p_\sigma)$ of elements of $\cP'$ and a set $I\subseteq\{1,\dots,k\}$ with
+$p_1\cdots p_\sigma\prod_{j\in I}q_j\equiv g\pmod Q$. By orthogonality, and because
+$\sum_{I}\vartheta(\prod_{j\in I}q_j)=\prod_j(1+\vartheta(q_j))$,
+\begin{equation}\label{eq:tuplecount}
+\cG_\sigma=\frac{2^{k}}{|G|}\sum_{\vartheta}\overline{\vartheta}(g)\,\Sigma(\vartheta)^{\sigma}\prod_{j=1}^{k}\frac{1+\vartheta(q_j)}{2}.
+\end{equation}
+The trivial character contributes $2^{k}N'^{\,\sigma}/|G|$. Let $\sigma\ge s-2$. The characters in
+$\cX'$ contribute at most $\frac18\cdot2^{k}N'^{\,\sigma}/|G|$ in absolute value, by
+\eqref{eq:tuplehyp} and $|\Sigma(\vartheta)|\le N'$. For the other non-trivial characters,
+\eqref{eq:tuplehyp}, Lemma~\ref{lem:moment} and \eqref{eq:tuplecond} give
+\[
+\sum_{\vartheta\notin\cX'\cup\{1\}}|\Sigma(\vartheta)|^{\sigma}\le(t_1N')^{\sigma-2r}\sum_{\vartheta}|\Sigma(\vartheta)|^{2r}
+\le N'^{\,\sigma}\,t_1^{\,\sigma-2r}\,\frac{|G|\,r!}{N'^{\,r}}\le\frac{N'^{\,\sigma}}8 .
+\]
+Hence
+\begin{equation}\label{eq:Gs}
+\Bigl|\cG_\sigma-\frac{2^{k}N'^{\,\sigma}}{|G|}\Bigr|\le\frac14\cdot\frac{2^{k}N'^{\,\sigma}}{|G|}\qquad(\sigma\ge s-2).
+\end{equation}
+In particular $\cG_s\ge\frac34\,2^{k}N'^{\,s}/|G|$. It remains to discard the tuples with a repeated
+entry. Fix two positions $1\le i<i'\le s$. The number of pairs counted by $\cG_s$ with
+$p_i=p_{i'}$ is given by \eqref{eq:tuplecount} with $\Sigma(\vartheta)^{s}$ replaced by
+$\Sigma_2(\vartheta)\Sigma(\vartheta)^{s-2}$, where
+$\Sigma_2(\vartheta)=\sum_{p\in\cP'}\vartheta(p)^{2}$ has absolute value at most $N'$. By the
+bounds just proved, with $\sigma=s-2$, this number is at most
+$\frac54\,2^{k}N'^{\,s-1}/|G|$. There are fewer than $s^{2}/2$ pairs of positions, so the number
+of pairs counted by $\cG_s$ in which the tuple has distinct entries is at least
+\[
+\frac{2^{k}N'^{\,s}}{|G|}\Bigl(\frac34-\frac58\cdot\frac{s^{2}}{N'}\Bigr)\ \ge\ \frac18\cdot\frac{2^{k}N'^{\,s}}{|G|}\ >\ 0 .\qedhere
+\]
+\end{proof}
+
+\subsection{Proof of \texorpdfstring{Theorem~\ref{thm:B}}{Theorem 1.2}: the parameters}\label{ss:paramB}
+
+Let $\theta$, $\tau$, $\eps$ be as in the theorem. Since $S(\theta)$ holds, there is a function
+$\eps_1(X)$, tending to $0$ as $X\to\infty$, with
+\begin{equation}\label{eq:supplyB}
+\#\bigl\{p \text{ prime}:\ X/3<p\le X,\ \Pp(p-1)\le X^{\theta}\bigr\}\ \ge\ X^{1-\eps_1(X)} .
+\end{equation}
+All statements ``for large $m$'' below mean: for $m\ge m_0$, where $m_0$ depends only on $\theta$,
+$\tau$, $\eps$ and the function $\eps_1$; in particular they are uniform in $a$. We write $o(1)$ for
+quantities bounded in absolute value by a function of $m$ that tends to $0$ and depends only on
+$\theta$, $\tau$ and $\eps_1$. Put
+\[
+\varkappa=\frac14-\frac1{2\tau}>0 .
+\]
+Let $m$ be large, and let $m_1$ and $a$ be as in the theorem. The parameters are chosen in the
+following order.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item $\lambda=\log m$ and $X=\lambda^{\tau}$.
+\item $\cP$ is the set of primes $p\in(X/3,X]$ with $\Pp(p-1)\le X^{\theta}$ and $p\nmid m$, and
+$N=|\cP|$. At most $\lambda/\log(X/3)\le\lambda=X^{1/\tau}$ primes above $X/3$ divide $m$, so by
+\eqref{eq:supplyB} and $\frac1\tau<\frac12$,
+\begin{equation}\label{eq:NB}
+N\ \ge\ \tfrac12X^{1-\eps_1(X)} .
+\end{equation}
+Let $L=\lcm\{p-1:p\in\cP\}$; as in Section~\ref{sec:intervals},
+$\log L\le X^{\theta}\log X=\lambda^{\tau\theta}\log X=o(\lambda)$, because $\tau\theta<1$.
+\item $k=\lceil4\log(36\sqrt X)\rceil$, so that $k\le3\log X$ and $(0.77)^{k}\le1/(36\sqrt X)$; and
+$D=m\,L\,X^{k}$, so that $\lambda\le\log D\le(1+o(1))\lambda$.
+\item $T=0$, and $\eta>0$ is defined by $\eta^{2}N=10^{4}C_1E$, where
+$E=\sqrt X(\log X)^{2}\log(3D)$ as in Section~\ref{ss:setting}. Thus \eqref{eq:hyp} holds with
+equality. By \eqref{eq:NB} and $\log(3D)\le2\lambda$,
+\begin{equation}\label{eq:etaB}
+\eta^{2}\le4\cdot10^{4}C_1(\log X)^{2}\lambda\,X^{-1/2+\eps_1(X)}=X^{-2\varkappa+o(1)},
+\end{equation}
+so $\eta\le\frac13$; and
+\[
+K=\frac{C_2X}{\eta^{2}N\log X}=\frac{C_2\sqrt X}{10^{4}C_1(\log X)^{3}\log(3D)}\le\sqrt X .
+\]
+\item $\cQ_0$ is the set of primes in $(0.55X,0.95X)$ dividing $m$; $|\cQ_0|\le\lambda\le\sqrt X$,
+so $12k(k+|\cQ_0|)\log X\le X$. Lemma~\ref{lem:corr} gives distinct primes
+$q_1,\dots,q_k\in(0.55X,0.95X)$, not dividing $m$, such that
+\begin{equation}\label{eq:corrB}
+\sum_{\chi\in\cX}\ \prod_{j=1}^{k}\Bigl|\frac{1+\chi(q_j)}{2}\Bigr|\le\tfrac92K(0.77)^{k}\le\frac18,
+\end{equation}
+where $\cX$ is the set of non-trivial primitive characters $\chi$ of conductor at most $D$ with
+$|\sum_{p\in\cP}\chi(p)|\ge\eta N$.
+\item $L'=\lcm(L,q_1-1,\dots,q_k-1)$, $Q=\lcm(m,L')$ and $G=(\Z/Q\Z)^{\times}$. So
+$m\le Q\le mLX^{k}=D$ and $\log Q=(1+o(1))\lambda$.
+\item $\cP'$ is the set of $p\in\cP$ that are different from $q_1,\dots,q_k$ and do not divide any
+$q_j-1$; $N'=|\cP'|$. Each $q_j-1<X$ has at most one prime factor above $X/3$, so $N'\ge N-2k$.
+\item $r=\lceil\log Q/\log X\rceil-1$, so that $X^{r}<Q\le X^{r+1}$ and $r\ge1$; and
+\[
+s=2r+2+\Bigl\lceil\frac{r\,(\frac1\tau+\eps_3)+2}{\varkappa-\eps_2}\Bigr\rceil ,
+\]
+where $\eps_2=\eps_2(X)$ and $\eps_3=\eps_3(X)$ are the quantities, tending to $0$, defined in
+\eqref{eq:t1B} and \eqref{eq:GrB} below.
+\end{enumerate}
+
+\subsection{Proof of \texorpdfstring{Theorem~\ref{thm:B}}{Theorem 1.2}}
+
+\emph{The target.} Every prime factor of $L'$ is smaller than $X$. So $\gcd(L',m)$ divides $m_1$,
+the largest divisor of $m$ composed of primes $\le X=(\log m)^{\tau}$, and therefore divides
+$a-1$. By the Chinese remainder theorem there is an integer $g$ with
+\[
+g\equiv1\pmod{L'},\qquad g\equiv a\pmod m ,
+\]
+and $g$ is prime to $Q$, because $g\equiv1\pmod{L'}$ and $\gcd(a,m)=1$.
+
+\emph{Units.} Every prime $p\in\cP'$ is prime to $Q$: $p\nmid m$ by the definition of $\cP$;
+$p>X/3$ exceeds every prime factor of $L$; and $p$ divides no $q_j-1$. Every $q_j$ is prime to $Q$:
+$q_j\nmid m$; $q_j$ exceeds every prime factor of $L$; and $q_j\nmid q_i-1$, because
+$q_i-1<X<2q_j$ and $q_i-1\ne q_j$ (one is even, the other odd). Also $\cP'$ and
+$\{q_1,\dots,q_k\}$ are disjoint, and all these primes are at most $X$.
+
+\emph{The hypotheses of Proposition~\ref{prop:tuples}.} Each non-trivial character $\vartheta$ of
+$G$ is induced by a unique primitive character $\chi_\vartheta$, non-trivial, of conductor dividing
+$Q$ and so at most $D$; the map $\vartheta\mapsto\chi_\vartheta$ is injective, and
+$\vartheta(p)=\chi_\vartheta(p)$ for the primes $p$ prime to $Q$. Let $\cX'$ be the set of
+$\vartheta$ with $\chi_\vartheta\in\cX$. By \eqref{eq:corrB}, the second part of
+\eqref{eq:tuplehyp} holds. If $\vartheta$ is non-trivial and $\vartheta\notin\cX'$, then
+$|\sum_{p\in\cP}\chi_\vartheta(p)|<\eta N$, hence
+\[
+|\Sigma(\vartheta)|\le\eta N+2k\le2\eta N' ,
+\]
+because $4k\le\eta N$ and $N'\ge N-2k$ (indeed
+$\eta N=(10^{4}C_1EN)^{1/2}\ge\sqrt X\ge12\log X\ge4k$ for large $m$). So
+\eqref{eq:tuplehyp} holds with
+\begin{equation}\label{eq:t1B}
+t_1:=2\eta\le X^{-\varkappa+\eps_2},
+\end{equation}
+where $\eps_2(X):=\eps_1(X)/2+\log(400\sqrt{C_1}\log X)/\log X$; then \eqref{eq:etaB} gives
+$2\eta\le400\sqrt{C_1}\,(\log X)\,X^{-\varkappa+\eps_1(X)/2}=X^{-\varkappa+\eps_2(X)}$. We take $m$
+so large that $\eps_2<\varkappa/2$.
+
+\emph{The conditions \eqref{eq:tuplecond}.} We have $X^{r}<Q$ by the choice of $r$. Next,
+$|G|\le Q\le X^{r+1}$; $r!\le r^{r}\le(\log Q)^{r}\le(2\lambda)^{r}=(2X^{1/\tau})^{r}$; and
+$N'\ge N-2k\ge\frac13X^{1-\eps_1(X)}$ by \eqref{eq:NB}. Hence
+\begin{equation}\label{eq:GrB}
+\frac{|G|\,r!}{N'^{\,r}}\le X\cdot\bigl(6\,X^{\frac1\tau+\eps_1(X)}\bigr)^{r}=X^{1+r(\frac1\tau+\eps_3)},
+\qquad\eps_3:=\eps_1(X)+\frac{\log6}{\log X},
+\end{equation}
+and by \eqref{eq:t1B} and the choice of $s$,
+\[
+t_1^{\,s-2-2r}\,\frac{|G|\,r!}{N'^{\,r}}\le X^{-(\varkappa-\eps_2)(s-2-2r)+1+r(\frac1\tau+\eps_3)}\le X^{-1}\le\frac18 .
+\]
+Finally $r\le\log Q/\log X\le2\lambda$, and for $m$ so large that $\eps_3\le\frac1\tau$ the choice
+of $s$ and $\eps_2<\varkappa/2$ give
+$s\le r\bigl(2+\frac{4}{\tau\varkappa}\bigr)+\frac{4}{\varkappa}+3$. So
+$s^{2}=O(\lambda^{2})=O(X^{2/\tau})$, with a constant depending on $\tau$ only, and this is at most
+$N'$ for large $m$ because $\frac2\tau<1$.
+
+\emph{Conclusion.} Proposition~\ref{prop:tuples} gives distinct primes $p_1,\dots,p_s\in\cP'$ and
+$I\subseteq\{1,\dots,k\}$ with
+\[
+n:=p_1\cdots p_s\prod_{j\in I}q_j\ \equiv\ g\pmod Q .
+\]
+Then $n$ is squarefree and composite; $n\equiv a\pmod m$; and $n\equiv1\pmod{L'}$, while $p-1$
+divides $L'$ for every prime factor $p$ of $n$. By Lemma~\ref{lem:korselt}, $n$ is a Carmichael
+number. Its size is at most $X^{s+k}$. Since $(\frac1\tau)/\varkappa=4/(\tau-2)$, the choice of $s$
+gives $s\le r\bigl(2+\frac{4}{\tau-2}+o(1)\bigr)+O(1)=r\bigl(\frac{2\tau}{\tau-2}+o(1)\bigr)+O(1)$,
+the constants depending on $\tau$ only; and $r\log X\le\log Q=(1+o(1))\lambda$,
+$k\log X\le3\log^{2}X=o(\lambda)$. Therefore
+\[
+\log n\le(s+k)\log X\le\Bigl(\frac{2\tau}{\tau-2}+o(1)\Bigr)\lambda ,
+\]
+and $n\le m^{2\tau/(\tau-2)+\eps}$ for large $m$. This proves Theorem~\ref{thm:B}. \qed
+
+\subsection{The corollaries, and what is not covered}
+
+\begin{proof}[Proof of Corollary~\ref{cor:B1}]
+Let $2<\tau<1/\tz$ and choose $\theta$ with $\tz<\theta<1/\tau$. By Lemma~\ref{lem:supply},
+$S(\theta)$ holds, and Theorem~\ref{thm:B} gives the first assertion. For the second, take
+$\tau=3.5165$, which is less than $1/\tz=3.5172\ldots$, and $\eps=0.002$: then
+$2\tau/(\tau-2)+\eps<4.64$. If every prime factor of $m$ exceeds $(\log m)^{3.52}$, the largest
+divisor of $m$ composed of primes $\le(\log m)^{\tau}$ is $1$, and the condition on $a$ is empty.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:B2}]
+Given $\eps>0$, choose $\tau>2$ with $2\tau/(\tau-2)<2+\eps/2$, and $\theta<1/\tau$. Apply
+Theorem~\ref{thm:B} with $\eps/2$.
+\end{proof}
+
+\begin{remark}[Where the exponent $2$ comes from]\label{rem:two}
+In the proof, $r$ is the number of primes of size $X$ whose product has the size of the modulus
+$Q$, and $\log Q=(1+o(1))\log m$. The moment bound of Lemma~\ref{lem:moment} is available for
+exponents up to $2r$, and Proposition~\ref{prop:tuples} needs $s\ge2r+2$; the further
+$(\frac{4}{\tau-2}+o(1))r$ factors pay for the weakness of the bound $t_1\le X^{-\varkappa+o(1)}$ for
+the non-exceptional characters, which improves as $\tau$ grows. So the exponent tends to $2$ as
+$\tau\to\infty$ and does not go below $2$ by this argument. The same exponent $2$ for the modulus
+appears in \cite{Pad}: there the Carmichael multiple of $m$ is $m$ times a product of small primes,
+and Padhi writes that a character-sum count finds such a product of size $Q^{2+o(1)}$ for his
+modulus $Q$, adding: ``The square comes from the square-root barrier: a typical character sum over
+$P$ primes has size $\sqrt{P}$'' \cite[p.~1]{Pad}.
+\end{remark}
+
+\begin{remark}[Classes that are not covered]\label{rem:notcovered}
+Let $\gcd(a,m)=1$. If $n$ is a Carmichael number with $n\equiv a\pmod m$ and $p$ is a prime factor
+of $n$, then $p-1$ divides $n-1$ (by Korselt's criterion \cite[p.~703]{AGP}), so $\gcd(p-1,m)$
+divides $a-1$. In the
+classes with $a\not\equiv1\pmod{m_1}$ this is a restriction on every prime that can be used,
+including the correction primes: these can no longer be drawn from all primes of size $X$, and a
+character of conductor dividing a power of a small prime factor of $m$ may be constant on the
+primes that remain. Theorem~\ref{thm:B} does not treat these classes. Padhi's supply
+\cite[Theorem~2]{Pad} (see the end of Section~\ref{ss:method}), whose primes $p$ have $p-1$
+divisible by no prime of a prescribed sparse set $E$ of odd primes, together with the auxiliary
+primes $\varpi$ of \cite[Lemma~8.5]{Pad}, for which $\varpi-1$ is prime to a given odd squarefree
+integer that is a multiple of the integer whose Carmichael multiple is sought, is at most the
+square of that integer and is prime to Padhi's modulus, avoids this restriction when $E$ can be taken to be the set
+of prime factors of $m$; we have not checked whether it yields a bound in these classes.
+Theorem~\ref{thm:B} also says nothing for $m<m_0$, and $m_0$ is not computed. Theorem~\ref{thm:B} is
+effective in terms of the rate of convergence in $S(\theta)$. In Corollary~\ref{cor:B1} (and in
+Theorem~\ref{thm:A}), $m_0$ (and $x_0$) depend on the constants in Lichtman's theorem
+\cite[Theorem~1.1]{Lic}. His proof uses estimates of Siegel--Walfisz type, and we have not checked
+whether, under GRH, those constants are effective.
+\end{remark}
+
+\section{Formal verification}\label{sec:formal}
+
+The theorems, corollaries, lemmas and the proposition of Sections~\ref{sec:intro}--\ref{sec:classes},
+the display \eqref{eq:BT}, the implication from $S(\theta)$ to $S(1,1,1;\theta)$ stated after the
+definition of $S(\theta)$, Korselt's criterion as stated in \cite[p.~703]{AGP}, and the theorem of
+Lichtman quoted in the proof of Lemma~\ref{lem:supply} have been written in Lean~4 (version~4.33.1,
+with Mathlib); the remarks are not formalised. With \cite[Lemma~3.1]{M1}, the case $\Delta=0$ of
+Lemma~\ref{lem:grh}, they form a project of twenty theorems of the Prove2Me platform. Two of the
+twenty, Lichtman's theorem (in the form \cite[(6.2)]{M1}, for $a>0$) and \cite[Lemma~3.1]{M1}, are
+theorems of the formal version of \cite{M1}; the other eighteen, and two files of definitions, were
+written for this paper. The project uses definitions of the formal version of \cite{M1}, among
+them the statement GRH, the $(a,b)$-Carmichael numbers and the condition $S(1,1,1;\theta)$, and the
+platform's definition of a Carmichael number, the one used in its formal statement of
+Erd\H{o}s's problem 1057: an integer $n$ that is a Fermat pseudoprime to every base $b\ge1$ prime
+to $n$ (so $n>1$, $n$ is not prime, and $b^{n-1}\equiv1\pmod n$ for these $b$).
+
+\emph{As read on the platform on 23 December 2026, nineteen of the twenty theorems are proved, that
+is, accepted by its verifier, and one is not.} The nineteen include the formal statements of
+Theorems~\ref{thm:A} and~\ref{thm:B}, of Corollaries~\ref{cor:B1} and~\ref{cor:B2}, and of every
+lemma and the proposition of this paper. The one that is not proved is the display \eqref{eq:BT},
+and no formal proof uses it: the formal proof of Lemma~\ref{lem:spread} uses in its place
+\cite[(6.4)]{M1} with modulus $1$, which has $\le$ in place of $<$ and is proved on the platform
+without any hypothesis (see \cite[Section~10]{M1}); the proof of Lemma~\ref{lem:spread} needs no
+more, since the non-strict form gives $R'\ge\frac34$, and only this is used. The proofs of the
+nineteen were accepted on 22 and 23 December 2026; the longer ones are divided into thirteen
+auxiliary theorems of the project, all proved. The project and its theorems, the auxiliary ones included,
+are public on the platform (read on 25 December 2026). The pages of the two main theorems are
+{\small
+\begin{itemize}[leftmargin=1.2em]
+\item Theorem~\ref{thm:A}:\\
+\url{https://prove2.me/theorems/f518d8b2-7c68-5361-b5de-5b7366035350}
+\item Theorem~\ref{thm:B}:\\
+\url{https://prove2.me/theorems/6a8ea3ac-efbf-5dc4-a070-243c5af9bf9d}
+\end{itemize}\par}
+
+The formal statements and their proofs were written by the AI systems named in the disclosure
+below, at the author's direction: for the statements of this paper, this is a machine check of the
+mathematics by the systems that wrote it, not a reading by other people. The proofs rest on Mathlib
+and on public theorems of the platform, many of them written by others. The nineteen formal
+statements other than \cite[Lemma~3.1]{M1} were compared, before this section was written, with an
+earlier version of this paper by a model session that had not written them, and each was found
+faithful; the numbered statements of that version are those printed here, except for the name of
+Lemma~\ref{lem:BC} and the letters of the indices in Lemma~\ref{lem:few}. \cite[Lemma~3.1]{M1} was
+compared with \cite{M1} (see \cite[Section~10]{M1}). The auxiliary theorems were not compared in
+this way.
+
+\emph{What the proved statements rest on.} Where a formal statement assumes GRH, it does so
+explicitly, with the statement GRH of the formal version of \cite{M1}: $L(s,\chi)\ne0$ for every
+Dirichlet character $\chi$ and every $s$ with $\re s>\frac12$, the point $s=1$ being excepted when
+$\chi$ is principal. Four of the nineteen proved theorems rest on the platform's formal proof of
+GRH, which has not been refereed: Lichtman's theorem, Lemma~\ref{lem:supply},
+Theorem~\ref{thm:A} and Corollary~\ref{cor:B1}.
+\begin{itemize}
+\item The platform's proof of the formal Lichtman's theorem is not Lichtman's proof. It deduces the
+statement from the platform's formalisation of Theorem~3 of Hughes \cite{Hug}, whose formal proof
+uses the platform's formal proof of GRH (see \cite[Section~10]{M1}). Lichtman's own proof is not
+formalised.
+\item The formal Lemma~\ref{lem:supply} is deduced from it, and the formal proofs of
+Theorem~\ref{thm:A} and of Corollary~\ref{cor:B1} import the formal Lemma~\ref{lem:supply}. In the
+formal proof of Theorem~\ref{thm:A}, the formal proof of GRH enters only in this way.
+\end{itemize}
+For these four, then, what has been checked by machine is the statement relative to those formal
+proofs, which, like \cite{Hug}, have not been refereed. The proofs of Lemma~\ref{lem:supply},
+Theorem~\ref{thm:A} and Corollary~\ref{cor:B1} in this paper use Lichtman's theorem and not
+\cite{Hug}. The other fifteen proved theorems take GRH as an explicit hypothesis
+(Theorem~\ref{thm:B}, Corollary~\ref{cor:B2}, Lemmas~\ref{lem:grh}, \ref{lem:few}, \ref{lem:corr}
+and \cite[Lemma~3.1]{M1}) or do not use it (the other nine), and the platform's formal proof of GRH
+is not among the theorems on which their proofs depend. This was checked by walks of the
+dependency closures of the accepted proofs: with the formal proof of GRH removed, the fifteen
+remain proved and the four above do not. The walk for the nineteen theorems other than
+\cite[Lemma~3.1]{M1} was made by a model session that had not written them.
+
+These fifteen theorems were also compiled outside the platform, with the standard Lean toolchain
+(version~4.33.1) and Mathlib, from an empty build directory, together with every theorem and
+definition of the platform on which they rest, with no error; each of them depends on the axioms
+\tn{propext}, \tn{Classical.choice} and \tn{Quot.sound} only. The files compiled are the platform's
+published statements and accepted proofs, with mechanical changes only, which are listed in the
+repository named below. The four theorems that rest on the platform's formal proof of GRH were not
+compiled outside the platform, because that formal proof is not included there; for them the
+platform's verification is the only check, and the repository holds their statements and accepted
+proofs only. The repository also holds a file that states the twenty theorems with Mathlib alone,
+with the definitions written out.
+
+The theorems that the formal proofs import show these differences from the proofs of this paper.
+\begin{itemize}
+\item The formal proof of Lemma~\ref{lem:grh} obtains its bounds for logarithmic derivatives, with
+other constants, from a theorem of the platform written by others, in place of
+Lemma~\ref{lem:BC}. The formal Lemma~\ref{lem:BC} is proved, but no formal proof uses it.
+\item The formal proof of Theorem~\ref{thm:B} does not use the formal Lemmas~\ref{lem:grh},
+\ref{lem:few} and~\ref{lem:corr}. In their place it uses an auxiliary theorem for the first sum in
+\eqref{eq:corr}, with $T=0$ and other absolute constants, proved from the formal
+\cite[Lemma~4.1]{M1}, from a theorem on the choice of correction primes of another, earlier project
+of the platform (\tn{ACarmichael.correction\_selection}), and from bounds, under GRH, for the
+number of primes and for sums of a character over the primes of an interval, deduced from a
+theorem of the platform written by others.
+\item The formal proofs of Theorems~\ref{thm:A} and~\ref{thm:B} take the bound for $\log L$ in
+Sections~\ref{ss:paramA} and~\ref{ss:paramB} from the same earlier project
+(\tn{ACarmichael.lcm\_smooth\_bound}). The formal proof of Theorem~\ref{thm:A} imports the formal
+Lemmas~\ref{lem:korselt}, \ref{lem:supply}, \ref{lem:corr}, \ref{lem:weight}, \ref{lem:spread}
+and~\ref{lem:llt}, five auxiliary theorems of its own, and one auxiliary theorem that the formal proof of
+Theorem~\ref{thm:B} imports too.
+\item The formal proof of Lemma~\ref{lem:spread} uses \cite[(6.4)]{M1}, as said above.
+\end{itemize}
+So the formal proofs of this project import three theorems of the formal version of \cite{M1}
+(whose own proofs use further theorems of that version): its Lemma~4.1, for Theorem~\ref{thm:B};
+its display (6.4), for Lemma~\ref{lem:spread} and so for Theorem~\ref{thm:A}; and its display
+(6.2), for Lemma~\ref{lem:supply} and so for Theorem~\ref{thm:A} and Corollary~\ref{cor:B1}. Its
+Lemma~3.1 is in the project for reference only: no formal proof uses it.
+
+Table~\ref{tab:formal} gives, for each statement, its formal name, its relation to the statement of
+this paper, and its status. ``Same'' means that the formal statement says what the statement of this
+paper says, with the conventions of Lean (natural numbers and integers; counts as cardinalities of
+sets; ``for large $x$'' and ``for large $m$'' written with an explicit threshold).
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Formal name & Relation; status\\
+\midrule
+Theorem~\ref{thm:A} & \tn{short\_intervals} & same; proved$^{\S}$\\
+Theorem~\ref{thm:B} & \tn{least\_in\_class} & same; proved\\
+Corollary~\ref{cor:B1} & \tn{least\_in\_class\_lichtman} & same; proved$^{\S}$\\
+Corollary~\ref{cor:B2} & \tn{least\_in\_class\_every\_theta} & same; proved\\
+Lemma~\ref{lem:korselt} & \tn{korselt\_lemma} & same; proved\\
+Korselt's criterion \cite[p.~703]{AGP} & \tn{carmichael\_iff\_one\_one} & both directions$^{\ddagger}$; proved\\
+Lemma~\ref{lem:supply} & \tn{supply\_lichtman} & same; proved$^{\S}$\\
+\cite[Theorem~1.1]{Lic} & \tn{ABCarmichael.} & \\
+ & \quad\tn{lichtman\_theorem\_1\_1} & the case $a>0$; proved$^{\S}$\\
+$S(\theta)\Rightarrow S(1,1,1;\theta)$ & \tn{supplyOne\_to\_supply} & same; proved\\
+Lemma~\ref{lem:BC} & \tn{borel\_caratheodory\_deriv} & same; proved\\
+Lemma~\ref{lem:grh} & \tn{grh\_prime\_sum\_twisted} & same; proved\\
+\cite[Lemma~3.1]{M1} & \tn{ABCarmichael.} & \\
+ & \quad\tn{grh\_prime\_sum} & the case $\Delta=0$; proved\\
+Lemma~\ref{lem:few} & \tn{few\_exceptional\_cells} & same$^{*}$; proved\\
+Lemma~\ref{lem:corr} & \tn{correction\_primes} & same$^{*}$; proved\\
+Lemma~\ref{lem:weight} & \tn{weight\_lemma} & stronger$^{\|}$; proved\\
+\eqref{eq:BT} & \tn{brun\_titchmarsh\_interval} & same; not proved\\
+Lemma~\ref{lem:spread} & \tn{spread\_lemma} & same; proved\\
+Lemma~\ref{lem:llt} & \tn{local\_limit} & stronger$^{\|}$; proved\\
+Lemma~\ref{lem:moment} & \tn{exact\_moment} & same; proved\\
+Proposition~\ref{prop:tuples} & \tn{tuples\_prescribed\_product} & same; proved\\
+\bottomrule
+\end{tabular}
+\caption{The formal counterparts of the statements of this paper, with their status as read on
+23 December 2026 (``proved'': accepted by the verifier of the platform; the thirteen auxiliary
+theorems are not listed). The names are in the namespace \tn{CarmichaelShort}, except the two with
+the prefix \tn{ABCarmichael}, which are theorems of the formal version of \cite{M1}. Every theorem
+shown as proved without $^{\S}$ was also compiled outside the platform. $^{\S}$The formal proof
+rests on the platform's formal proof of GRH (see the text); not compiled outside the platform.
+$^{*}$The absolute constants $C_1$, $U_0$ and $X_0$ of Sections~\ref{sec:grh} and~\ref{ss:setting}
+appear in the formal statement as ``there are $C_1\ge1$, $U_0\ge0$ and $X_0$ such that'', in front
+of the statement. $^{\ddagger}$A number is a Carmichael number if and only if it is a
+$(1,1)$-Carmichael number in the sense of \cite{M1}. $^{\|}$In Lemma~\ref{lem:weight} the formal
+statement also asserts that $\Phi_h$ is integrable; in Lemma~\ref{lem:llt}, part (iii) is stated
+for every continuous even function with the two bounds of Lemma~\ref{lem:weight}(b) in place of
+$\Phi_h$.}\label{tab:formal}
+\end{table}
+
+\begin{sloppypar}
+The project's page on the platform is \url{https://prove2.me/missions/188e5290-fddd-4507-a0bb-7525e73d8c52}. The Lean files of these statements and proofs are in the folders \nolinkurl{lean/} and
+\nolinkurl{prove2me/carmichael-short/} of the public repository \url{https://github.com/vincentmele/math-proofs}:
+for the fifteen built outside the platform with every platform theorem and definition they rest on, for the four
+marked \S{} their statements and accepted proofs only, and for (4.1) its statement.
+\end{sloppypar}
+
+\clearpage
+\section*{AI assistance disclosure}
+
+This work was carried out with Anthropic's Claude models, working as research agents under the
+author's direction. The models proposed the arguments, wrote the proofs and the text, checked the
+numerical constants of the proofs with PARI/GP, wrote the Lean formalisations described in
+Section~\ref{sec:formal}, which were submitted to the Prove2Me platform at the author's direction,
+and reviewed one another's work in separate sessions. The author set the questions, directed the work and is
+responsible for the content. The proofs have been checked by independent model sessions; they have
+not been refereed.
+
+\begin{thebibliography}{99}
+
+\bibitem{AGP} W.~R. Alford, A.~Granville and C.~Pomerance, \emph{There are infinitely many
+Carmichael numbers}, Ann. of Math. (2) \textbf{139} (1994), 703--722.
+
+\bibitem{Alp} L.~Alp\"oge, untitled remark announcing a proof of the Riemann hypothesis and of the
+generalised Riemann hypothesis, formalised in Lean, 20 November 2026,
+\url{https://alpo.ge/remark.pdf}; the Lean~4 sources are mirrored at
+\url{https://github.com/leanprover-community/riemann-hypothesis} (the submission is commit
+40e56ba), whose README (main branch, as of 21 December 2026) lists among the theorems proved the
+non-vanishing of $L(s,\chi)$ in the half-plane to the right of the critical line for every Dirichlet
+character $\chi$ (the pole at $s=1$ of a principal character excepted).
+
+\bibitem{BP} W.~D. Banks and C.~Pomerance, \emph{On Carmichael numbers in arithmetic progressions},
+J. Aust. Math. Soc. \textbf{88} (2010), 313--321.
+
+\bibitem{GC} A.~Granville with Claude, \emph{The number of Carmichael numbers up to $x$}, preprint,
+arXiv:2612.25606v2, 18 December 2026.
+
+\bibitem{Hug} S.~D. Hughes, \emph{Two-point Chowla and multiplicative functions at shifted primes},
+preprint, arXiv:2612.15815v1, 9 December 2026.
+
+\bibitem{KKHH} J.~Kohlmeyer, L.~Kruer, W.~Howe and G.~Huffman, \emph{erdos1057-lean}, Lean~4
+formalisation, GitHub repository \texttt{JENW1N/erdos1057-lean}, commit \texttt{fd7bc2c}, with the
+account \emph{Erd\H{o}s 1057 / JSP-000877: mathematical account of the submitted proof}, Hexagon
+2611.00755v1, 2026.
+
+\bibitem{Lar23} D.~Larsen, \emph{Bertrand's postulate for Carmichael numbers}, Int. Math. Res. Not.
+IMRN 2023, no.~15, 13072--13098; arXiv:2111.06963v2.
+
+\bibitem{Lar} D.~Larsen, \emph{Carmichael numbers in all possible arithmetic progressions},
+preprint, arXiv:2504.09056v2, 2025.
+
+\bibitem{Lic} J.~D. Lichtman, \emph{Primes in arithmetic progressions to large moduli, and shifted
+primes without large prime factors}, preprint, arXiv:2211.09641v1, 2022.
+
+\bibitem{Mat} K.~Matom\"aki, \emph{Carmichael numbers in arithmetic progressions}, J. Aust. Math.
+Soc. \textbf{94} (2013), 268--275.
+
+\bibitem{M1} V.~Mele, \emph{On a question of Alford, Granville and Pomerance}, preprint, version of 25 December 2026, \href{https://doi.org/10.5281/zenodo.25622085}{doi:10.5281/zenodo.25622085}.
+
+\bibitem{MV} H.~L. Montgomery and R.~C. Vaughan, \emph{The large sieve}, Mathematika \textbf{20}
+(1973), 119--134.
+
+\bibitem{OAI} OpenAI, \emph{Weighted dilation graphs, smooth shifted primes and totient fibers},
+preprint, 24 September 2026, \url{https://github.com/openai/math}.
+
+\bibitem{OAI2} OpenAI, \emph{The Poisson--Dirichlet law for prime predecessors}, preprint,
+24 September 2026, \url{https://github.com/openai/math}.
+
+\bibitem{Pad} J.~S. Padhi, \emph{The least Carmichael multiple of an integer}, preprint,
+Hexagon 2612.03197v1, 17 December 2026.
+
+\bibitem{Pom} C.~Pomerance, \emph{A note on Carmichael numbers in residue classes}, in: Number
+Theory and Combinatorics, De Gruyter, 2022, 321--328; arXiv:2101.09906v1.
+
+\bibitem{Shu} J.~M. Shunia, \emph{Infinitely many Williams numbers}, preprint, Hexagon 2612.04961v2,
+20 December 2026.
+
+\bibitem{W13} T.~Wright, \emph{Infinitely many Carmichael numbers in arithmetic progressions}, Bull.
+Lond. Math. Soc. \textbf{45} (2013), 943--952; arXiv:1212.5850v1.
+
+\bibitem{Yam} T.~Yamada, \emph{Explicit improvements of the Brun--Titchmarsh theorem for arbitrary
+intervals}, preprint, arXiv:2312.16090v1, 2023.
+
+\end{thebibliography}
+
+\end{document}

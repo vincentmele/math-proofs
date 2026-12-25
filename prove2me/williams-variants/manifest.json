@@ -1,0 +1,999 @@
+{
+ "paper": "2026-williams-variants",
+ "mission_id": "13d3352c-b187-4882-a406-11cb86e9a00d",
+ "proposal_id": "0268d953-0687-4f3d-b7cc-68766d755a6d",
+ "mission_name": "Variants of Williams numbers: order two, rigid Carmichael numbers and Frobenius congruences with Jacobi symbol −1",
+ "namespace": "WilliamsVariants",
+ "exported": "2026-12-25 06:16 UTC (GET only)",
+ "visibility": "public",
+ "release_requested_at": "2026-12-25T04:42:15.811463+00:00",
+ "items": [
+  {
+   "name": "WilliamsVariants.order_two_classification",
+   "theorem_id": "9d00d467-18c8-5b47-b587-f7a6684420bd",
+   "role": "goal",
+   "title": "Williams numbers and order two: order two iff $p^2-1\\mid n-p$ at every prime factor; never when the number of prime factors is even; always when $n\\equiv3,5\\pmod 8$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "5cd4d65d-6bb7-4c15-9830-61ef172550f6",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T20:12:38.189551+00:00"
+    }
+   ],
+   "used_submission": "5cd4d65d-6bb7-4c15-9830-61ef172550f6",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_last_factor_of_two",
+    "ShuniaWilliams_howe_criterion_order_two",
+    "WilliamsVariants_type_patterns"
+   ],
+   "lines": 138,
+   "label": "Goal 1"
+  },
+  {
+   "name": "WilliamsVariants.matrix_form_order_two",
+   "theorem_id": "f67595c0-34d1-51c0-a2fb-c335a3789f7d",
+   "role": "goal",
+   "title": "Matrix form of order two: for $n\\ge2$, $\\chi_{A^n}\\equiv\\chi_A\\pmod n$ for all $2\\times2$ integer matrices if and only if $n$ is prime or a Carmichael number of order two",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "176e0362-e4f4-4bc4-b5d8-43d9f1495cb3",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:33:51.646823+00:00"
+    }
+   ],
+   "used_submission": "176e0362-e4f4-4bc4-b5d8-43d9f1495cb3",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211m_trace_nec",
+    "WilliamsVariants_p211m_suff"
+   ],
+   "lines": 25,
+   "label": "Goal 2"
+  },
+  {
+   "name": "WilliamsVariants.rigid_order_two_count",
+   "theorem_id": "b459cf28-db83-5963-b831-94f8de2b7764",
+   "role": "goal",
+   "title": "At least $T^c$ squarefree composites $w\\le T$ with $p^2-1\\mid w-1$ and $p\\equiv11\\pmod{24}$ at every prime factor (rigid of order two)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "e843cac8-9bb9-4aa3-bf9f-3dee05478444",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:02:28.619487+00:00"
+    }
+   ],
+   "used_submission": "e843cac8-9bb9-4aa3-bf9f-3dee05478444",
+   "imports_platform_theorems": [
+    "WilliamsVariants_rigid_free_pool_assembly"
+   ],
+   "lines": 268,
+   "label": "Goal 3"
+  },
+  {
+   "name": "WilliamsVariants.frobenius_inert_count",
+   "theorem_id": "9168dd93-ce64-5481-a006-9fd61cc55dbf",
+   "role": "goal",
+   "title": "At least $T^c$ S-numbers ($p^2-1\\mid n-p$) $n\\le T$ with $(D/n)=-1$ and $x^n\\equiv P-x\\pmod{n,\\,x^2-Px+Q}$ for $P^2-4Q=D$, if $D$ is inert at all $p\\equiv35\\bmod 48$, $p\\equiv t\\bmod m$, $m\\mid t^2+1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "95e92de0-d94e-4b07-81be-bffe3b1bbae7",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T20:12:42.025731+00:00"
+    }
+   ],
+   "used_submission": "95e92de0-d94e-4b07-81be-bffe3b1bbae7",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_prescribed_class_count",
+    "WilliamsVariants_s_number_properties",
+    "WilliamsVariants_frobenius_of_inert"
+   ],
+   "lines": 38,
+   "label": "Goal 4"
+  },
+  {
+   "name": "WilliamsVariants.williams_basic",
+   "theorem_id": "2fc4f65b-54c7-5f0f-b589-1d7fe5b57fc5",
+   "role": "milestone",
+   "title": "A Williams number is odd and prime to $3$, and all its prime factors are at least $5$ and lie in the class of $n$ modulo $12$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "cb5ab91d-ea14-431c-be1e-7247b070365c",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T18:49:52.771089+00:00"
+    }
+   ],
+   "used_submission": "cb5ab91d-ea14-431c-be1e-7247b070365c",
+   "imports_platform_theorems": [],
+   "lines": 95,
+   "label": "M1"
+  },
+  {
+   "name": "WilliamsVariants.two_residues",
+   "theorem_id": "b5287457-b9dd-525e-a7cc-2a1336cc8a32",
+   "role": "milestone",
+   "title": "The two possible residues of $n$ modulo $p^2-1$ for an odd prime $p\\mid n$ with $p-1\\mid n-1$ and $p+1\\mid n+1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "a18866ae-0616-4d9b-8dbb-cad6fc52f639",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T18:51:40.730742+00:00"
+    }
+   ],
+   "used_submission": "a18866ae-0616-4d9b-8dbb-cad6fc52f639",
+   "imports_platform_theorems": [],
+   "lines": 98,
+   "label": "M2"
+  },
+  {
+   "name": "WilliamsVariants.type_patterns",
+   "theorem_id": "137605e0-4185-500e-8f0a-46346cf40f4f",
+   "role": "milestone",
+   "title": "2-adic levels of the prime factors of a Williams number, and which prime factors satisfy $p^2-1\\mid n-p$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "4346e527-e0d9-4350-b16d-f1c469c49682",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:31:59.386293+00:00"
+    }
+   ],
+   "used_submission": "4346e527-e0d9-4350-b16d-f1c469c49682",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_last_factor_of_two"
+   ],
+   "lines": 296,
+   "label": "M6"
+  },
+  {
+   "name": "WilliamsVariants.s_number_properties",
+   "theorem_id": "a222efb7-9a73-5177-8adf-3d9b7b1d29c2",
+   "role": "milestone",
+   "title": "A squarefree composite with $p^2-1\\mid n-p$ at every prime factor (an S-number) is Williams, a Carmichael number of order two and a Q2-number ($p^2-1\\mid n^2-1$), with an odd number of prime factors",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "99451a6c-6a03-479c-975e-58e7977c33e6",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T20:08:20.086369+00:00"
+    }
+   ],
+   "used_submission": "99451a6c-6a03-479c-975e-58e7977c33e6",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_howe_criterion_order_two",
+    "WilliamsVariants_williams_basic"
+   ],
+   "lines": 266,
+   "label": "M7"
+  },
+  {
+   "name": "WilliamsVariants.class_inclusions",
+   "theorem_id": "f67ea2eb-9387-528d-b3c9-7ef92e067d58",
+   "role": "milestone",
+   "title": "Inclusions: rigid of order two $\\Rightarrow$ super-Carmichael and order two; Williams or order two $\\Rightarrow$ Q2 ($p^2-1\\mid n^2-1$); no Williams number is super-Carmichael",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "b7b6bb7d-be83-44b4-b002-60643d7713b7",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:28:37.681602+00:00"
+    }
+   ],
+   "used_submission": "b7b6bb7d-be83-44b4-b002-60643d7713b7",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_howe_criterion_order_two"
+   ],
+   "lines": 205,
+   "label": "M8"
+  },
+  {
+   "name": "WilliamsVariants.separating_examples",
+   "theorem_id": "d1bda6c6-1177-5914-9b7d-1f57422bb331",
+   "role": "milestone",
+   "title": "Three explicit numbers: a Q2-number ($p^2-1\\mid n^2-1$) that is not Carmichael, a super-Carmichael number that is not rigid of order two, and a rigid one",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "3b1e0307-a5aa-4db2-bf83-810a5cf7691e",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:29:00.114653+00:00"
+    }
+   ],
+   "used_submission": "3b1e0307-a5aa-4db2-bf83-810a5cf7691e",
+   "imports_platform_theorems": [],
+   "lines": 84,
+   "label": "M9"
+  },
+  {
+   "name": "WilliamsVariants.sign_pattern_constraints",
+   "theorem_id": "0dc0cb9a-e5ff-5ad4-9f54-bcd33eb37532",
+   "role": "milestone",
+   "title": "Sign patterns of squarefree composites ($p-1\\mid n-e_1$, $p+1\\mid n-e_2$, $e_i=\\pm1$): $(1,-1)$ is Williams, $(1,1)$ is super-Carmichael; classes forced by $(-1,1)$ and $(-1,-1)$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "cce72035-57fa-4531-8543-c7781132a2bd",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:31:04.833515+00:00"
+    }
+   ],
+   "used_submission": "cce72035-57fa-4531-8543-c7781132a2bd",
+   "imports_platform_theorems": [
+    "WilliamsVariants_williams_basic"
+   ],
+   "lines": 203,
+   "label": "M10"
+  },
+  {
+   "name": "WilliamsVariants.trace_form_order_two",
+   "theorem_id": "b1ffbe75-eb67-5783-8cae-1e532d9ea5fd",
+   "role": "milestone",
+   "title": "Trace form of order two: for $n\\ge2$, $\\operatorname{tr}(A^n)\\equiv\\operatorname{tr}(A)\\pmod n$ for all $2\\times2$ integer matrices if and only if $n$ is prime or a Carmichael number of order two",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "60a523b7-fbd4-453b-bb7f-a9fc58bc5cdd",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:34:53.597062+00:00"
+    }
+   ],
+   "used_submission": "60a523b7-fbd4-453b-bb7f-a9fc58bc5cdd",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211m_trace_nec",
+    "WilliamsVariants_p211m_suff"
+   ],
+   "lines": 22,
+   "label": "M11"
+  },
+  {
+   "name": "WilliamsVariants.qtwo_iff_quadratic_orders",
+   "theorem_id": "fce6a402-6c8c-56b7-b966-ddff72dbf391",
+   "role": "milestone",
+   "title": "Q2-numbers ($p^2-1\\mid n^2-1$ at every prime factor) are the squarefree composites $n$ with $\\alpha^{n^2}=\\alpha$ in $(\\mathbb Z/n)[x]/(x^2-Px+Q)$ whenever $\\gcd(P^2-4Q,n)=1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "05a1d211-e978-4bc9-880f-0b25c0259b89",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T20:11:52.516946+00:00"
+    }
+   ],
+   "used_submission": "05a1d211-e978-4bc9-880f-0b25c0259b89",
+   "imports_platform_theorems": [],
+   "lines": 323,
+   "label": "M12"
+  },
+  {
+   "name": "WilliamsVariants.frobenius_of_inert",
+   "theorem_id": "b8922364-f7b3-5cfe-9c29-3c8939d2819f",
+   "role": "milestone",
+   "title": "For squarefree composite $n$ with $p^2-1\\mid n-p$ (an S-number) and $P^2-4Q$ a non-residue at every prime $p\\mid n$: $x^n\\equiv P-x\\pmod{n,\\,x^2-Px+Q}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "a2954109-4763-4ba1-a3f3-ee90295596bf",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T20:10:40.198455+00:00"
+    }
+   ],
+   "used_submission": "a2954109-4763-4ba1-a3f3-ee90295596bf",
+   "imports_platform_theorems": [
+    "WilliamsVariants_s_number_properties"
+   ],
+   "lines": 296,
+   "label": "M13"
+  },
+  {
+   "name": "WilliamsVariants.carmichael_qtwo_count",
+   "theorem_id": "b744962e-7a93-5237-97a7-177a72d3fc82",
+   "role": "milestone",
+   "title": "At least $T^c$ Carmichael numbers up to $T$ are Q2-numbers ($p^2-1\\mid n^2-1$ at every prime factor)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "5374a644-a825-42c6-a01e-482630dc988d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T20:09:28.917619+00:00"
+    }
+   ],
+   "used_submission": "5374a644-a825-42c6-a01e-482630dc988d",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_infinitely_many_williams_numbers",
+    "WilliamsVariants_s_number_properties"
+   ],
+   "lines": 19,
+   "label": "M18"
+  },
+  {
+   "name": "WilliamsVariants.frobenius_inert_instances",
+   "theorem_id": "c11bea01-6b65-52ab-b834-2977dcfa0c9e",
+   "role": "milestone",
+   "title": "Non-residues on the class $p\\equiv35\\pmod{48}$: $-4$, $8$, $-3$, $24$ at every such prime, and each prime $r\\equiv5\\pmod 8$ at those with $p\\equiv t\\pmod r$, where $r\\mid t^2+1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8cbb3952-2b1a-48ff-a043-15ca350ec81a",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:27:01.963636+00:00"
+    }
+   ],
+   "used_submission": "8cbb3952-2b1a-48ff-a043-15ca350ec81a",
+   "imports_platform_theorems": [],
+   "lines": 81,
+   "label": "M19"
+  },
+  {
+   "name": "WilliamsVariants.rigid_free_pool_assembly",
+   "theorem_id": "fd50a7e8-c856-523f-abd5-0294205b742c",
+   "role": "milestone",
+   "title": "Assembly of rigid numbers of order two ($p^2-1\\mid w-1$ at every prime factor, all $\\equiv11\\pmod{24}$) from a free pool, with control of size and of the pool elements used",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "e66a09d0-451c-4000-b73a-4a2b3b1c3248",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:00:45.625481+00:00"
+    }
+   ],
+   "used_submission": "e66a09d0-451c-4000-b73a-4a2b3b1c3248",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_assembly_inputs",
+    "WilliamsVariants_p211r_discard",
+    "WilliamsVariants_p211r_rows",
+    "WilliamsVariants_p211r_shape"
+   ],
+   "lines": 66,
+   "label": "M20"
+  },
+  {
+   "name": "WilliamsVariants.rigid_consequences",
+   "theorem_id": "f22f09c7-db6b-5de3-904a-a06227e4aa97",
+   "role": "milestone",
+   "title": "Rigid numbers of order two with all prime factors $\\equiv11\\pmod{24}$ are $\\equiv1\\pmod{24}$ with an even number of prime factors; at least $T^c$ super-Carmichael numbers up to $T$; infinitude",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "b26d8bab-7148-4d9f-aa84-646716f00f8f",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:05:33.035435+00:00"
+    }
+   ],
+   "used_submission": "b26d8bab-7148-4d9f-aa84-646716f00f8f",
+   "imports_platform_theorems": [
+    "WilliamsVariants_rigid_order_two_count"
+   ],
+   "lines": 104,
+   "label": "M21"
+  },
+  {
+   "name": "WilliamsVariants.williams_root_class_23_count",
+   "theorem_id": "a54df7a0-a891-5849-ba81-3918466e8628",
+   "role": "milestone",
+   "title": "At least $T^c$ Williams numbers up to $T$ with one prime factor $p_0\\equiv23\\pmod{24}$, $p_0^2-1\\mid n-p_0$, and every other prime factor $p\\equiv11\\pmod{24}$ with $p^2-1\\nmid n-p$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "24ca8cfe-3421-4751-a465-aa4ed481ab35",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:45:35.130552+00:00"
+    }
+   ],
+   "used_submission": "24ca8cfe-3421-4751-a465-aa4ed481ab35",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_root_assembly"
+   ],
+   "lines": 281,
+   "label": "M22"
+  },
+  {
+   "name": "WilliamsVariants.williams_not_order_two_count",
+   "theorem_id": "4bf89865-9e04-5b60-b543-a2459334760d",
+   "role": "milestone",
+   "title": "At least $T^c$ Williams numbers up to $T$ are not Carmichael numbers of order two",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "369ecf74-7249-481d-bd0b-3c35e386ce99",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T20:18:36.726893+00:00"
+    }
+   ],
+   "used_submission": "369ecf74-7249-481d-bd0b-3c35e386ce99",
+   "imports_platform_theorems": [
+    "WilliamsVariants_order_two_classification",
+    "WilliamsVariants_williams_root_class_23_count"
+   ],
+   "lines": 26,
+   "label": "M23"
+  }
+ ],
+ "helpers": [
+  {
+   "name": "WilliamsVariants.p211m_local_frob",
+   "theorem_id": "3d1953db-f950-5496-9240-1342839a03a0",
+   "role": "helper (child theorem)",
+   "title": "Characteristic polynomial of a power of a $2\\times 2$ matrix over $\\mathbb F_p$ when $n\\equiv p^i \\pmod{p^2-1}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "1728ad35-f56e-4d48-b15f-115d0c1e968c",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:29:49.203472+00:00"
+    }
+   ],
+   "used_submission": "1728ad35-f56e-4d48-b15f-115d0c1e968c",
+   "imports_platform_theorems": [],
+   "lines": 139
+  },
+  {
+   "name": "WilliamsVariants.p211m_local_nec",
+   "theorem_id": "8bf61db8-70c4-5e1d-8137-e015292efa7d",
+   "role": "helper (child theorem)",
+   "title": "If $\\operatorname{tr}(M^n)=\\operatorname{tr}(M)$ for all $2\\times 2$ matrices over $\\mathbb F_p$, then $n\\equiv p^i \\pmod{p^2-1}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "70001f8e-7acf-4552-b4c7-db89c917c80c",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:30:31.262655+00:00"
+    }
+   ],
+   "used_submission": "70001f8e-7acf-4552-b4c7-db89c917c80c",
+   "imports_platform_theorems": [],
+   "lines": 157
+  },
+  {
+   "name": "WilliamsVariants.p211m_suff",
+   "theorem_id": "6be3100b-436a-5a7b-9fbf-a90e711b0ecd",
+   "role": "helper (child theorem)",
+   "title": "If $n$ is prime or a Carmichael number of order 2, then $\\chi_{A^n}\\equiv\\chi_A\\pmod n$ for every $A\\in M_2(\\mathbb Z)$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "e9aa1ca9-161e-4df0-8502-00732405763f",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:32:42.06973+00:00"
+    }
+   ],
+   "used_submission": "e9aa1ca9-161e-4df0-8502-00732405763f",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_howe_criterion_order_two",
+    "WilliamsVariants_p211m_local_frob"
+   ],
+   "lines": 57
+  },
+  {
+   "name": "WilliamsVariants.p211m_trace_nec",
+   "theorem_id": "da44f844-5652-5d50-b5df-049cec949b87",
+   "role": "helper (child theorem)",
+   "title": "If $\\operatorname{tr}(A^n)\\equiv\\operatorname{tr}(A)\\pmod n$ for every $A\\in M_2(\\mathbb Z)$, then $n$ is prime or a Carmichael number of order 2",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "9f792996-4460-4c1d-86d3-c24dd01d1b9e",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:31:39.806501+00:00"
+    }
+   ],
+   "used_submission": "9f792996-4460-4c1d-86d3-c24dd01d1b9e",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_howe_criterion_order_two",
+    "WilliamsVariants_p211m_local_nec"
+   ],
+   "lines": 81
+  },
+  {
+   "name": "WilliamsVariants.p211r_discard",
+   "theorem_id": "18ffb889-74ad-5c87-b80b-8adcca6ff46f",
+   "role": "helper (child theorem)",
+   "title": "Discarding fewer than $X^{0.6}$ labels leaves a retained set of pool primes and pairs whose $V$-products times a subset of the correction primes are $\\equiv 1 \\pmod{p_0^2-1}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "18108326-57a6-4534-9640-590ab30c92bd",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T18:51:53.829075+00:00"
+    }
+   ],
+   "used_submission": "18108326-57a6-4534-9640-590ab30c92bd",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_discard_lemma"
+   ],
+   "lines": 377
+  },
+  {
+   "name": "WilliamsVariants.p211r_rows",
+   "theorem_id": "8af8179f-e6fe-5f26-826d-b601cba46881",
+   "role": "helper (child theorem)",
+   "title": "Row-by-row replacement of $V$ by $U$ makes the integer $\\equiv 1$ modulo $p_0^2-1$ and modulo every $q_p$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "49198f16-c7be-4abe-9d63-e5197cb7d0ff",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T18:54:17.166729+00:00"
+    }
+   ],
+   "used_submission": "49198f16-c7be-4abe-9d63-e5197cb7d0ff",
+   "imports_platform_theorems": [],
+   "lines": 358
+  },
+  {
+   "name": "WilliamsVariants.p211r_shape",
+   "theorem_id": "164999b6-4081-538c-82db-7a602a966ce7",
+   "role": "helper (child theorem)",
+   "title": "The integer assembled from the retained primes is a rigid Carmichael number of order 2 with all prime factors $\\equiv 11 \\pmod{24}$, of controlled size",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "3bd21785-3689-413c-a1ac-9212ac164608",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T18:57:00.830409+00:00"
+    }
+   ],
+   "used_submission": "3bd21785-3689-413c-a1ac-9212ac164608",
+   "imports_platform_theorems": [],
+   "lines": 369
+  },
+  {
+   "name": "WilliamsVariants.p211w_case_one",
+   "theorem_id": "c35f2abf-32de-54a1-8d2d-a11b7fdf5c6d",
+   "role": "helper (child theorem)",
+   "title": "Case I of the construction gives assembly data with a root of class 23 mod 24",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "0d760e30-053c-40c4-8b3a-d0f974a2c22d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:39:26.523593+00:00"
+    }
+   ],
+   "used_submission": "0d760e30-053c-40c4-8b3a-d0f974a2c22d",
+   "imports_platform_theorems": [],
+   "lines": 353
+  },
+  {
+   "name": "WilliamsVariants.p211w_case_two",
+   "theorem_id": "d91b08f2-95db-53a9-b982-71a741d8af98",
+   "role": "helper (child theorem)",
+   "title": "Case II of the construction gives assembly data with a root of class 23 mod 24",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "fd87b026-fbf2-42af-948d-875ac0d98de4",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:41:00.865887+00:00"
+    }
+   ],
+   "used_submission": "fd87b026-fbf2-42af-948d-875ac0d98de4",
+   "imports_platform_theorems": [],
+   "lines": 528
+  },
+  {
+   "name": "WilliamsVariants.p211w_root",
+   "theorem_id": "f04fe94c-cff4-57c6-9e8e-4ef5de8787ad",
+   "role": "helper (child theorem)",
+   "title": "A root prime of class 47 mod 48 with L dividing its square minus one",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "e0cdde6b-1317-4e66-83d8-a494de8436ac",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:38:07.39637+00:00"
+    }
+   ],
+   "used_submission": "e0cdde6b-1317-4e66-83d8-a494de8436ac",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_sign_class"
+   ],
+   "lines": 96
+  },
+  {
+   "name": "WilliamsVariants.p211w_root_assembly",
+   "theorem_id": "93b6ef6f-cb79-524e-aef0-3a1dfc908923",
+   "role": "helper (child theorem)",
+   "title": "Free-pool assembly of Williams numbers with a root prime of class 23 mod 24",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "b286bb2f-cd01-4b74-acaa-150da127571c",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:43:27.667989+00:00"
+    }
+   ],
+   "used_submission": "b286bb2f-cd01-4b74-acaa-150da127571c",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_root_inputs",
+    "WilliamsVariants_p211w_root_conclusion",
+    "ShuniaWilliams_discard_lemma"
+   ],
+   "lines": 1540
+  },
+  {
+   "name": "WilliamsVariants.p211w_root_conclusion",
+   "theorem_id": "a7676714-f90c-59aa-a93c-bc23c644580f",
+   "role": "helper (child theorem)",
+   "title": "A Williams number with one root prime of class 23 mod 24 from its residues",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "2f4603eb-9000-476d-a5c7-865f2706118d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:30:41.242647+00:00"
+    }
+   ],
+   "used_submission": "2f4603eb-9000-476d-a5c7-865f2706118d",
+   "imports_platform_theorems": [],
+   "lines": 127
+  },
+  {
+   "name": "WilliamsVariants.p211w_root_inputs",
+   "theorem_id": "3ad62eda-3f5b-556a-9744-0a853e80a773",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24 exist at every large scale",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "41fb79d8-b59f-44cb-990c-6f2cc9ac419f",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T02:16:15.504477+00:00"
+    }
+   ],
+   "used_submission": "41fb79d8-b59f-44cb-990c-6f2cc9ac419f",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_top_head"
+   ],
+   "lines": 48
+  },
+  {
+   "name": "WilliamsVariants.p211w_sign_class",
+   "theorem_id": "9dba04d8-5155-5f2a-ac9f-05a176d2c726",
+   "role": "helper (child theorem)",
+   "title": "A residue class 47 mod 48 matching each list prime modulo half its modulus",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "791c3c90-81ab-463b-a713-c49e7e408d09",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T19:32:10.323829+00:00"
+    }
+   ],
+   "used_submission": "791c3c90-81ab-463b-a713-c49e7e408d09",
+   "imports_platform_theorems": [],
+   "lines": 103
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_head",
+   "theorem_id": "d4e53d25-14ea-5483-bd19-b1ca637b689c",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: constants and the case split",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "b3b28889-a626-4514-96d1-d10426972afb",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T02:13:42.510437+00:00"
+    }
+   ],
+   "used_submission": "b3b28889-a626-4514-96d1-d10426972afb",
+   "imports_platform_theorems": [
+    "ShuniaWilliams_prime_in_progression_uniform",
+    "ShuniaWilliams_proposition_4_1_repaired",
+    "WilliamsVariants_p211w_top_i1",
+    "WilliamsVariants_p211w_top_j1"
+   ],
+   "lines": 271
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_i1",
+   "theorem_id": "e6144628-9bde-531b-9ac0-020ef0733d31",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case I, part 1",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "d8a8db4f-9cc8-4d40-bb7a-319e73616029",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T02:08:19.359835+00:00"
+    }
+   ],
+   "used_submission": "d8a8db4f-9cc8-4d40-bb7a-319e73616029",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_root",
+    "WilliamsVariants_p211w_top_i2"
+   ],
+   "lines": 439
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_i2",
+   "theorem_id": "b9210afc-3d3f-5777-8277-9b4531120ba8",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case I, part 2",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "62068c7f-f459-41a1-8531-64ffa625a9b1",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T02:05:59.828941+00:00"
+    }
+   ],
+   "used_submission": "62068c7f-f459-41a1-8531-64ffa625a9b1",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_case_one"
+   ],
+   "lines": 513
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j1",
+   "theorem_id": "2cfeadab-3e89-5a3e-a3c8-c128a8c4ad65",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 1",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "dc1fa622-74bb-491e-a7ec-b2c1102bd45a",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T02:03:03.506585+00:00"
+    }
+   ],
+   "used_submission": "dc1fa622-74bb-491e-a7ec-b2c1102bd45a",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_root",
+    "WilliamsVariants_p211w_top_j2"
+   ],
+   "lines": 418
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j2",
+   "theorem_id": "7b26eea1-a06a-5371-bd63-3de3d2cd2fe5",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 2",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "02114d8e-face-41b5-af14-43e595a7d8ca",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T02:00:28.763669+00:00"
+    }
+   ],
+   "used_submission": "02114d8e-face-41b5-af14-43e595a7d8ca",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_top_j3"
+   ],
+   "lines": 506
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j3",
+   "theorem_id": "0fe20776-a2a4-5633-8341-9568f92ef143",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 3",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "9d968d8c-7a7f-43bb-bc82-8aa4ee4bae2a",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:57:13.355594+00:00"
+    }
+   ],
+   "used_submission": "9d968d8c-7a7f-43bb-bc82-8aa4ee4bae2a",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_top_j4"
+   ],
+   "lines": 489
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j4",
+   "theorem_id": "c5169148-11a5-596d-9967-fba782d00502",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 4",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "40f8f839-e157-439a-96f7-5106eba5d303",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:54:17.008713+00:00"
+    }
+   ],
+   "used_submission": "40f8f839-e157-439a-96f7-5106eba5d303",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_top_j5"
+   ],
+   "lines": 523
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j5",
+   "theorem_id": "e89d8c4f-ec8a-5650-9f0a-e9803ed358d1",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 5",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "64f055f3-c330-4ba2-996f-f462eaf22a24",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:50:40.898491+00:00"
+    }
+   ],
+   "used_submission": "64f055f3-c330-4ba2-996f-f462eaf22a24",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_top_j6"
+   ],
+   "lines": 539
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j6",
+   "theorem_id": "1fb0ba0b-0364-562b-a4dc-43db047a7d0f",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 6",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "45ce768d-1d04-489f-b598-a10b97a232a3",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:48:05.460799+00:00"
+    }
+   ],
+   "used_submission": "45ce768d-1d04-489f-b598-a10b97a232a3",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_top_j7"
+   ],
+   "lines": 558
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j7",
+   "theorem_id": "eab1b973-2d20-5ac8-85c9-71ee29dbcd5b",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 7",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "fbe54ba2-680c-4fd9-9c3f-139d922dd0eb",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:45:30.142564+00:00"
+    }
+   ],
+   "used_submission": "fbe54ba2-680c-4fd9-9c3f-139d922dd0eb",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_top_j8"
+   ],
+   "lines": 550
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j8",
+   "theorem_id": "3a49a0e3-a154-5a98-ace6-0d877084d8e8",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 8",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "2802b0cb-c553-4062-8d5d-d211c2983207",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:42:34.079731+00:00"
+    }
+   ],
+   "used_submission": "2802b0cb-c553-4062-8d5d-d211c2983207",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_top_j9"
+   ],
+   "lines": 547
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j9",
+   "theorem_id": "db53473d-30f1-5f85-94c0-b2586811835c",
+   "role": "helper (child theorem)",
+   "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 9",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "40741906-84fa-44a2-ba04-781c2cf82a95",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:39:42.632707+00:00"
+    }
+   ],
+   "used_submission": "40741906-84fa-44a2-ba04-781c2cf82a95",
+   "imports_platform_theorems": [
+    "WilliamsVariants_p211w_case_two"
+   ],
+   "lines": 471
+  }
+ ],
+ "references": [
+  {
+   "name": "WilliamsVariants",
+   "theorem_id": "aeef91b1-990a-59fd-bcb4-17293f11e2b2",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "WilliamsNumbers.cofactor_divisibility",
+   "theorem_id": "ef0e9a51-e72f-516a-b49d-97497fd63cb9",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ShuniaWilliams.last_factor_of_two",
+   "theorem_id": "7c6e2d01-4e50-5eab-9155-301b854b4459",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ShuniaWilliams.howe_criterion_order_two",
+   "theorem_id": "d5d15a35-9d8e-540e-94aa-586980474f98",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ShuniaWilliams.infinitely_many_williams_numbers",
+   "theorem_id": "9dcc6cbb-6ffe-5c13-8b29-5c2729cd5a16",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ShuniaWilliams.prescribed_class_count",
+   "theorem_id": "d92ac3c0-1194-5e8b-afdf-9db36577d6fd",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ShuniaWilliams.assembly_inputs",
+   "theorem_id": "a05d8879-7ad0-59c1-8e54-88568b29fa98",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ShuniaWilliams.discard_lemma",
+   "theorem_id": "0a2c2c62-7e3d-5bda-882f-00a45f162e4e",
+   "role": "reference (Proved public theorem)"
+  }
+ ],
+ "definitions": [
+  {
+   "name": "WilliamsVariants",
+   "definition_id": "aeef91b1-990a-59fd-bcb4-17293f11e2b2",
+   "module": "Definitions.Def_WilliamsVariants",
+   "visibility_at_export": "public"
+  }
+ ]
+}

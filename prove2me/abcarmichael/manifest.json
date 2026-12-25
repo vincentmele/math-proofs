@@ -1,0 +1,1284 @@
+{
+ "paper": "2026-abcarmichael",
+ "mission_id": "30385f4b-8518-4280-974e-7415bbab8a7e",
+ "proposal_id": "324f8cbe-1749-4d5a-832a-c902b816b3fb",
+ "mission_name": "On a question of Alford, Granville and Pomerance: $p-a \\mid n-b$ under GRH",
+ "namespace": "ABCarmichael",
+ "exported": "2026-12-23 (GET only)",
+ "groups": {
+  "grh-hypothesis": "GRH as hypothesis only",
+  "unconditional": "unconditional",
+  "grh-proof": "contains the platform's GRH proof (Prove2Me shortcut only)",
+  "not-proved": "Open on Prove2Me (not proved; used by nothing)"
+ },
+ "items": [
+  {
+   "name": "ABCarmichael.forced_conditions",
+   "theorem_id": "7b48e8ae-706b-57a4-ad98-11c46becdac9",
+   "role": "milestone",
+   "paper_label": "Lemma 2.1",
+   "title": "Lemma 2.1 — forced conditions",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:30:46.509109+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "3441987f-3f2b-4454-907d-f10f3d85a152",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T21:23:11.276974+00:00",
+     "accepted_at": "2026-12-22T21:23:48.616695+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "3441987f-3f2b-4454-907d-f10f3d85a152",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/7b48e8ae-706b-57a4-ad98-11c46becdac9",
+   "lean_module": "MathProofs.ABCarmichael.forced_conditions",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_forced_conditions.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_forced_conditions.lean"
+  },
+  {
+   "name": "ABCarmichael.factor_necessary",
+   "theorem_id": "38196c90-a743-5aeb-9e9a-8e1966192215",
+   "role": "milestone",
+   "paper_label": "Lemma 2.2",
+   "title": "Lemma 2.2 — necessary conditions on a prescribed factor",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:38:01.613704+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "05552171-cb8f-4522-8497-8a2ab0d077b1",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T21:23:53.278931+00:00",
+     "accepted_at": "2026-12-22T21:24:32.975316+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "05552171-cb8f-4522-8497-8a2ab0d077b1",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/38196c90-a743-5aeb-9e9a-8e1966192215",
+   "lean_module": "MathProofs.ABCarmichael.factor_necessary",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_factor_necessary.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_factor_necessary.lean"
+  },
+  {
+   "name": "ABCarmichael.grh_prime_sum",
+   "theorem_id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+   "role": "milestone",
+   "paper_label": "Lemma 3.1",
+   "title": "Lemma 3.1 — GRH bound for smoothed prime character sums",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:38:23.177542+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "a05bb3ee-d3ce-48cc-b9b1-84ebedb174df",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T01:38:19.541255+00:00",
+     "accepted_at": "2026-12-23T01:44:57.317134+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "a05bb3ee-d3ce-48cc-b9b1-84ebedb174df",
+   "closure_theorems": 23,
+   "link": "https://prove2.me/theorems/1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+   "lean_module": "MathProofs.ABCarmichael.grh_prime_sum",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_grh_prime_sum.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_grh_prime_sum.lean"
+  },
+  {
+   "name": "ABCarmichael.few_exceptional",
+   "theorem_id": "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+   "role": "milestone",
+   "paper_label": "Lemma 4.1",
+   "title": "Lemma 4.1 — few exceptional characters",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:38:43.019512+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "d5af12f6-4eec-41a8-80a0-6c9bdc911d68",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T02:03:58.897178+00:00",
+     "accepted_at": "2026-12-23T02:05:23.265292+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "d5af12f6-4eec-41a8-80a0-6c9bdc911d68",
+   "closure_theorems": 24,
+   "link": "https://prove2.me/theorems/c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+   "lean_module": "MathProofs.ABCarmichael.few_exceptional",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_few_exceptional.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_few_exceptional.lean"
+  },
+  {
+   "name": "ABCarmichael.correction_primes",
+   "theorem_id": "cf85a0b4-0bbc-5c64-a4f6-f79e13cea612",
+   "role": "milestone",
+   "paper_label": "Lemma 4.2",
+   "title": "Lemma 4.2 — correction primes",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:38:57.135694+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "64aec53f-fb1d-4c0c-a835-fefde617ae03",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T05:26:09.420756+00:00",
+     "accepted_at": "2026-12-23T05:27:29.84435+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "64aec53f-fb1d-4c0c-a835-fefde617ae03",
+   "closure_theorems": 32,
+   "link": "https://prove2.me/theorems/cf85a0b4-0bbc-5c64-a4f6-f79e13cea612",
+   "lean_module": "MathProofs.ABCarmichael.correction_primes",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_correction_primes.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_correction_primes.lean"
+  },
+  {
+   "name": "ABCarmichael.equidistribution",
+   "theorem_id": "eb38e7d6-c58e-5b87-b2b1-736e3aa34730",
+   "role": "milestone",
+   "paper_label": "Theorem 4.3",
+   "title": "Theorem 4.3 — equidistribution of subset products",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:39:21.445929+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "45abbfa8-b7aa-4721-8ecb-bc3817898436",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T21:25:17.358274+00:00",
+     "accepted_at": "2026-12-22T21:26:09.446563+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "45abbfa8-b7aa-4721-8ecb-bc3817898436",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/eb38e7d6-c58e-5b87-b2b1-736e3aa34730",
+   "lean_module": "MathProofs.ABCarmichael.equidistribution",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_equidistribution.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_equidistribution.lean"
+  },
+  {
+   "name": "ABCarmichael.counting_proposition",
+   "theorem_id": "ed65fcc6-708e-5ae2-a553-23e299fe6a08",
+   "role": "milestone",
+   "paper_label": "Proposition 5.1",
+   "title": "Proposition 5.1 — the counting proposition",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:39:45.711103+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "ea07ae11-f5b2-453d-96ad-a5de4b51aed5",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T05:03:29.819635+00:00",
+     "accepted_at": "2026-12-23T05:27:29.84435+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "ea07ae11-f5b2-453d-96ad-a5de4b51aed5",
+   "closure_theorems": 50,
+   "link": "https://prove2.me/theorems/ed65fcc6-708e-5ae2-a553-23e299fe6a08",
+   "lean_module": "MathProofs.ABCarmichael.counting_proposition",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_counting_proposition.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_counting_proposition.lean"
+  },
+  {
+   "name": "ACarmichael.baker_harman_theorem_1",
+   "theorem_id": "6bbb23f7-4a29-5f35-a505-2ad807870b55",
+   "role": "milestone",
+   "paper_label": "(6.1)",
+   "title": "(6.1) — Baker–Harman, Theorem 1",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T14:22:42.624534+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "eff28b17-2f87-4c22-a7f9-bf8439a4a46d",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T16:50:24.744485+00:00",
+     "accepted_at": "2026-12-22T16:51:48.421243+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "eff28b17-2f87-4c22-a7f9-bf8439a4a46d",
+   "closure_theorems": 3604,
+   "link": "https://prove2.me/theorems/6bbb23f7-4a29-5f35-a505-2ad807870b55",
+   "note": "reference to an item of another mission; its files are in that mission's directory"
+  },
+  {
+   "name": "ABCarmichael.lichtman_theorem_1_1",
+   "theorem_id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+   "role": "milestone",
+   "paper_label": "(6.2)",
+   "title": "(6.2) — Lichtman's Theorem 1.1",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:39:58.063327+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "4895c011-822c-43dc-99a6-176980b528f9",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T08:45:48.183815+00:00",
+     "accepted_at": "2026-12-23T08:50:07.786984+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "4895c011-822c-43dc-99a6-176980b528f9",
+   "closure_theorems": 3604,
+   "link": "https://prove2.me/theorems/714ace9c-92c3-5bba-b4ad-d7f7695629d7"
+  },
+  {
+   "name": "ABCarmichael.published_supply",
+   "theorem_id": "05ef6319-5e20-583f-bf49-9137a3c20ca1",
+   "role": "milestone",
+   "paper_label": "Lemma 6.1",
+   "title": "Lemma 6.1 — published supplies",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:40:19.500228+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "0249adf1-e4b7-4593-a838-acd72f800b92",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T21:24:35.15406+00:00",
+     "accepted_at": "2026-12-22T21:25:15.295675+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "0249adf1-e4b7-4593-a838-acd72f800b92",
+   "closure_theorems": 3605,
+   "link": "https://prove2.me/theorems/05ef6319-5e20-583f-bf49-9137a3c20ca1"
+  },
+  {
+   "name": "ABCarmichael.bombieri_vinogradov",
+   "theorem_id": "32c69cbe-d8b2-53e2-a695-00a1308241f7",
+   "role": "milestone",
+   "paper_label": "(6.3)",
+   "title": "(6.3) — the Bombieri–Vinogradov theorem",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:40:31.882906+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "5632672e-3287-48c4-9d6d-58549a386b8b",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T09:06:34.663907+00:00",
+     "accepted_at": "2026-12-23T09:07:34.675791+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "5632672e-3287-48c4-9d6d-58549a386b8b",
+   "closure_theorems": 23,
+   "link": "https://prove2.me/theorems/32c69cbe-d8b2-53e2-a695-00a1308241f7",
+   "lean_module": "MathProofs.ABCarmichael.bombieri_vinogradov",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_bombieri_vinogradov.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_bombieri_vinogradov.lean"
+  },
+  {
+   "name": "ABCarmichael.brun_titchmarsh_mv",
+   "theorem_id": "8197add1-dd59-520d-8bc6-47720bf69a35",
+   "role": "milestone",
+   "paper_label": "(6.4)",
+   "title": "(6.4) — Brun–Titchmarsh (Montgomery–Vaughan)",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:40:54.94148+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "53728fb5-7030-4c13-9bf7-c8dfe34ac0c9",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T09:08:23.938484+00:00",
+     "accepted_at": "2026-12-23T09:09:18.290701+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "53728fb5-7030-4c13-9bf7-c8dfe34ac0c9",
+   "closure_theorems": 18,
+   "link": "https://prove2.me/theorems/8197add1-dd59-520d-8bc6-47720bf69a35",
+   "lean_module": "MathProofs.ABCarmichael.brun_titchmarsh_mv",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_brun_titchmarsh_mv.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_brun_titchmarsh_mv.lean"
+  },
+  {
+   "name": "ABCarmichael.divisor_bound",
+   "theorem_id": "78a33fcd-7e8b-577a-8460-592a03fbc2be",
+   "role": "milestone",
+   "paper_label": "Divisor bound",
+   "title": "Divisor bound — Hardy–Wright Theorem 317",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:41:18.015863+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "80de4827-a298-4e23-97e3-6df31a263dfa",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T21:33:49.443493+00:00",
+     "accepted_at": "2026-12-22T21:34:44.850028+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "80de4827-a298-4e23-97e3-6df31a263dfa",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/78a33fcd-7e8b-577a-8460-592a03fbc2be",
+   "lean_module": "MathProofs.ABCarmichael.divisor_bound",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_divisor_bound.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_divisor_bound.lean"
+  },
+  {
+   "name": "ABCarmichael.phi_reciprocal_mean",
+   "theorem_id": "844121e5-a794-5964-8fcc-6d46c8794569",
+   "role": "milestone",
+   "paper_label": "Lemma 6.3",
+   "title": "Lemma 6.3 — mean value of $1/\\varphi$",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:41:28.750916+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "20c4bb66-8c8c-4819-b033-088647b82b8b",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T22:35:21.821599+00:00",
+     "accepted_at": "2026-12-22T22:36:22.385563+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "20c4bb66-8c8c-4819-b033-088647b82b8b",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/844121e5-a794-5964-8fcc-6d46c8794569",
+   "lean_module": "MathProofs.ABCarmichael.phi_reciprocal_mean",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_phi_reciprocal_mean.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_phi_reciprocal_mean.lean"
+  },
+  {
+   "name": "ABCarmichael.h_weight_lemma",
+   "theorem_id": "6818b84a-23c6-536b-bbab-a1eb92f1c873",
+   "role": "milestone",
+   "paper_label": "Lemma 6.4",
+   "title": "Lemma 6.4 — properties of the weight $h$",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:41:51.413683+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "5899a1ba-aba8-4416-a000-9807b9f3edc9",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:17:03.371042+00:00",
+     "accepted_at": "2026-12-23T06:18:51.56507+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "5899a1ba-aba8-4416-a000-9807b9f3edc9",
+   "closure_theorems": 2,
+   "link": "https://prove2.me/theorems/6818b84a-23c6-536b-bbab-a1eb92f1c873",
+   "lean_module": "MathProofs.ABCarmichael.h_weight_lemma",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_h_weight_lemma.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_h_weight_lemma.lean"
+  },
+  {
+   "name": "ABCarmichael.supply_in_class",
+   "theorem_id": "fda544bf-1f94-5882-b806-eacd329cc49d",
+   "role": "milestone",
+   "paper_label": "Proposition 6.2",
+   "title": "Proposition 6.2 — a supply in a residue class",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:42:03.936783+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "49211007-9cb4-4fcf-a4dd-7f7fdddb29a7",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T07:20:06.355507+00:00",
+     "accepted_at": "2026-12-23T08:05:22.569717+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "49211007-9cb4-4fcf-a4dd-7f7fdddb29a7",
+   "closure_theorems": 62,
+   "link": "https://prove2.me/theorems/fda544bf-1f94-5882-b806-eacd329cc49d",
+   "lean_module": "MathProofs.ABCarmichael.supply_in_class",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_supply_in_class.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_supply_in_class.lean"
+  },
+  {
+   "name": "ABCarmichael.supply_corollary",
+   "theorem_id": "57eada38-4cac-5230-a3ab-07430fbec1e9",
+   "role": "milestone",
+   "paper_label": "Corollary 6.5",
+   "title": "Corollary 6.5 — supplies for $\\alpha>\\beta_0$",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:42:15.740857+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "a3b65dba-eb33-4611-9487-f3a88cacca3a",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:16:01.245832+00:00",
+     "accepted_at": "2026-12-23T08:05:22.569717+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "a3b65dba-eb33-4611-9487-f3a88cacca3a",
+   "closure_theorems": 63,
+   "link": "https://prove2.me/theorems/57eada38-4cac-5230-a3ab-07430fbec1e9",
+   "lean_module": "MathProofs.ABCarmichael.supply_corollary",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_supply_corollary.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_supply_corollary.lean"
+  },
+  {
+   "name": "ABCarmichael.classification",
+   "theorem_id": "a874f61f-34a9-57b0-8e07-b555d572779a",
+   "role": "goal",
+   "paper_label": "Theorem 1.3 (i)–(ii)",
+   "title": "Theorem 1.3 (i)–(ii) — classification of the pairs $(a,b)$ under GRH",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:42:36.868483+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "ad1909f9-00f8-4167-84c2-ccabaa105537",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:25:31.349282+00:00",
+     "accepted_at": "2026-12-23T08:05:22.569717+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "ad1909f9-00f8-4167-84c2-ccabaa105537",
+   "closure_theorems": 113,
+   "link": "https://prove2.me/theorems/a874f61f-34a9-57b0-8e07-b555d572779a",
+   "lean_module": "MathProofs.ABCarmichael.classification",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_classification.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_classification.lean"
+  },
+  {
+   "name": "ABCarmichael.count_rad",
+   "theorem_id": "c5a4686f-14dc-5dec-bf47-c5e723e8953a",
+   "role": "goal",
+   "paper_label": "Theorem 1.3 (iii)",
+   "title": "Theorem 1.3 (iii) — exponents $0.7039$ and $1-15/(32\\sqrt e)$ when every prime factor of $b$ divides $a$",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:42:47.98449+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "55b18167-b5e2-405e-a978-9a4f5bacfcc4",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:23:27.184226+00:00",
+     "accepted_at": "2026-12-23T06:24:14.181866+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "55b18167-b5e2-405e-a978-9a4f5bacfcc4",
+   "closure_theorems": 3638,
+   "link": "https://prove2.me/theorems/c5a4686f-14dc-5dec-bf47-c5e723e8953a"
+  },
+  {
+   "name": "ABCarmichael.count_of_supply",
+   "theorem_id": "6bcb867b-3ef4-5ed9-a1a8-d74d5ff10240",
+   "role": "goal",
+   "paper_label": "Theorem 1.6",
+   "title": "Theorem 1.6 — counts under a supply hypothesis",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:42:58.339744+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "1fbc1f88-1472-4d15-a9e4-8f260eb5ac67",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:22:25.096993+00:00",
+     "accepted_at": "2026-12-23T06:23:14.856277+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "1fbc1f88-1472-4d15-a9e4-8f260eb5ac67",
+   "closure_theorems": 51,
+   "link": "https://prove2.me/theorems/6bcb867b-3ef4-5ed9-a1a8-d74d5ff10240",
+   "lean_module": "MathProofs.ABCarmichael.count_of_supply",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_count_of_supply.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_count_of_supply.lean"
+  },
+  {
+   "name": "ABCarmichael.prescribed_factor",
+   "theorem_id": "f6c2a76c-ad3d-5c25-97bb-01c4f1cce50b",
+   "role": "goal",
+   "paper_label": "Theorem 1.7",
+   "title": "Theorem 1.7 — which squarefree integers divide $(a,b)$-Carmichael numbers prime to $b$",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:43:09.371219+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "05f85b26-82da-4f08-ad7d-93afc6db9607",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:27:35.434664+00:00",
+     "accepted_at": "2026-12-23T08:05:22.569717+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "05f85b26-82da-4f08-ad7d-93afc6db9607",
+   "closure_theorems": 113,
+   "link": "https://prove2.me/theorems/f6c2a76c-ad3d-5c25-97bb-01c4f1cce50b",
+   "lean_module": "MathProofs.ABCarmichael.prescribed_factor",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_prescribed_factor.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_prescribed_factor.lean"
+  },
+  {
+   "name": "ABCarmichael.rational_korselt",
+   "theorem_id": "4e171d62-dec4-5c92-92c2-a3e84cabf1c1",
+   "role": "goal",
+   "paper_label": "Theorem 1.9",
+   "title": "Theorem 1.9 — rational Korselt bases",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:43:19.857941+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "971ee1ea-307a-4e6f-8751-cf8fffadd9e0",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:26:33.397733+00:00",
+     "accepted_at": "2026-12-23T08:05:22.569717+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "971ee1ea-307a-4e6f-8751-cf8fffadd9e0",
+   "closure_theorems": 113,
+   "link": "https://prove2.me/theorems/4e171d62-dec4-5c92-92c2-a3e84cabf1c1",
+   "lean_module": "MathProofs.ABCarmichael.rational_korselt",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_rational_korselt.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_rational_korselt.lean"
+  },
+  {
+   "name": "ABCarmichael.gen_carmichael",
+   "theorem_id": "87a4782f-5473-52be-a21d-0b1cf02cc47b",
+   "role": "milestone",
+   "paper_label": "Corollary 1.4",
+   "title": "Corollary 1.4 — generalised Carmichael numbers",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:43:31.810771+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "08c40bdf-3be9-4111-a6bb-e2b0dfe453a2",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:30:40.65087+00:00",
+     "accepted_at": "2026-12-23T08:05:22.569717+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "08c40bdf-3be9-4111-a6bb-e2b0dfe453a2",
+   "closure_theorems": 3700,
+   "link": "https://prove2.me/theorems/87a4782f-5473-52be-a21d-0b1cf02cc47b"
+  },
+  {
+   "name": "ABCarmichael.wright_question_4",
+   "theorem_id": "284b31c1-c8d8-5ea0-bfff-12c29b0ed794",
+   "role": "milestone",
+   "paper_label": "Corollary 1.8",
+   "title": "Corollary 1.8 — Wright's Question 4, first half",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:43:42.968157+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "79a8d9fd-eff5-43f3-aa9b-30e4d7992960",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:28:57.844204+00:00",
+     "accepted_at": "2026-12-23T08:05:22.569717+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "79a8d9fd-eff5-43f3-aa9b-30e4d7992960",
+   "closure_theorems": 114,
+   "link": "https://prove2.me/theorems/284b31c1-c8d8-5ea0-bfff-12c29b0ed794",
+   "lean_module": "MathProofs.ABCarmichael.wright_question_4",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_wright_question_4.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_wright_question_4.lean"
+  },
+  {
+   "name": "ABCarmichael.prime_dividing_a",
+   "theorem_id": "48e22505-cb69-5139-95f6-0a6b34a9d2da",
+   "role": "milestone",
+   "paper_label": "Proposition 7.1",
+   "title": "Proposition 7.1 — primes dividing $a$",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:43:53.627483+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "e1f449aa-311e-4208-930a-8cebc3b76af6",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:24:29.291513+00:00",
+     "accepted_at": "2026-12-23T06:25:10.524353+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "e1f449aa-311e-4208-930a-8cebc3b76af6",
+   "closure_theorems": 3638,
+   "link": "https://prove2.me/theorems/48e22505-cb69-5139-95f6-0a6b34a9d2da"
+  }
+ ],
+ "helpers": [
+  {
+   "name": "ABCarmichael.p186cp_Kbound",
+   "theorem_id": "d9212003-b65b-5ef5-a265-1d81f1436155",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "aff9a58e-6fe5-4f19-959f-e73743efa151",
+   "accepted_submissions": [
+    "aff9a58e-6fe5-4f19-959f-e73743efa151"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/d9212003-b65b-5ef5-a265-1d81f1436155"
+  },
+  {
+   "name": "ABCarmichael.p186cp_PP",
+   "theorem_id": "4e938a44-a951-5018-ba20-7af77d44c4c1",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "bb2260b7-1262-4983-b8cf-0f88429f1455",
+   "accepted_submissions": [
+    "bb2260b7-1262-4983-b8cf-0f88429f1455"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/4e938a44-a951-5018-ba20-7af77d44c4c1"
+  },
+  {
+   "name": "ABCarmichael.p186cp_count",
+   "theorem_id": "711ae822-0d2c-5296-a6a4-b6e4961f5881",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "d0548502-2ed3-4719-8872-2d993c243dc9",
+   "accepted_submissions": [
+    "d0548502-2ed3-4719-8872-2d993c243dc9"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/711ae822-0d2c-5296-a6a4-b6e4961f5881"
+  },
+  {
+   "name": "ABCarmichael.p186cp_engine",
+   "theorem_id": "fa7fb127-cf48-5a14-870b-9788ae458358",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "a22d09b4-6f1f-419f-a685-dea20438b4d8",
+   "accepted_submissions": [
+    "a22d09b4-6f1f-419f-a685-dea20438b4d8"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/fa7fb127-cf48-5a14-870b-9788ae458358"
+  },
+  {
+   "name": "ABCarmichael.p186cp_facts",
+   "theorem_id": "9290df6c-8fd9-5aab-b8f0-1726a6c192a6",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "3adce84c-6d8f-42cf-a17b-ac4ec654b057",
+   "accepted_submissions": [
+    "3adce84c-6d8f-42cf-a17b-ac4ec654b057"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/9290df6c-8fd9-5aab-b8f0-1726a6c192a6"
+  },
+  {
+   "name": "ABCarmichael.p186cp_final",
+   "theorem_id": "eaa1e2a7-c30a-502d-b3a2-23fc3065f4bb",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "31234575-58cf-4a6b-b6cb-e9825c9393b0",
+   "accepted_submissions": [
+    "31234575-58cf-4a6b-b6cb-e9825c9393b0"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/eaa1e2a7-c30a-502d-b3a2-23fc3065f4bb"
+  },
+  {
+   "name": "ABCarmichael.p186cp_glue",
+   "theorem_id": "46dcce2f-df8c-583e-90ad-f7fdc1bc2e51",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "d7c48430-bccc-4a63-9104-730c36ddcf79",
+   "accepted_submissions": [
+    "d7c48430-bccc-4a63-9104-730c36ddcf79"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/46dcce2f-df8c-583e-90ad-f7fdc1bc2e51"
+  },
+  {
+   "name": "ABCarmichael.p186cp_key_at",
+   "theorem_id": "e267d558-23b4-51f1-ab1e-26937b2b7178",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "e3703433-2031-4288-a856-621acf503471",
+   "accepted_submissions": [
+    "e3703433-2031-4288-a856-621acf503471"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/e267d558-23b4-51f1-ab1e-26937b2b7178"
+  },
+  {
+   "name": "ABCarmichael.p186cp_log_lcm",
+   "theorem_id": "29ce5ea8-2c38-5e58-b8dc-e4ecf4410fa2",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "5c581414-5835-4700-ae56-7699161aeeae",
+   "accepted_submissions": [
+    "5c581414-5835-4700-ae56-7699161aeeae"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/29ce5ea8-2c38-5e58-b8dc-e4ecf4410fa2"
+  },
+  {
+   "name": "ABCarmichael.p186cp_lprime",
+   "theorem_id": "f20b228e-4097-51ba-b159-930f84624ef8",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "08165465-fdff-4529-b051-24b72c150c84",
+   "accepted_submissions": [
+    "08165465-fdff-4529-b051-24b72c150c84"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/f20b228e-4097-51ba-b159-930f84624ef8"
+  },
+  {
+   "name": "ABCarmichael.p186cp_pairs",
+   "theorem_id": "50cfcf6d-2204-5f25-8256-4d26db898936",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "8c71fae9-9e2b-4077-b402-13f2b11e3412",
+   "accepted_submissions": [
+    "8c71fae9-9e2b-4077-b402-13f2b11e3412"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/50cfcf6d-2204-5f25-8256-4d26db898936"
+  },
+  {
+   "name": "ABCarmichael.p186cp_rel",
+   "theorem_id": "3cd6fe2b-f14b-5ee2-819c-b7185d2b1350",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "cb2a41d4-125a-4070-a6cb-1bd65e9e937a",
+   "accepted_submissions": [
+    "cb2a41d4-125a-4070-a6cb-1bd65e9e937a"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/3cd6fe2b-f14b-5ee2-819c-b7185d2b1350"
+  },
+  {
+   "name": "ABCarmichael.p186cq_Q_lower",
+   "theorem_id": "47b31a6d-2e6d-5766-aaf7-8c1137d62449",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "650341eb-4c28-4284-aceb-0379f0b7c7d9",
+   "accepted_submissions": [
+    "650341eb-4c28-4284-aceb-0379f0b7c7d9"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/47b31a6d-2e6d-5766-aaf7-8c1137d62449"
+  },
+  {
+   "name": "ABCarmichael.p186cq_Q_small",
+   "theorem_id": "6b5837ab-7a1f-5c57-9b38-d7b2e5ff1777",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "7e851663-a655-436d-bf51-108bd62aa927",
+   "accepted_submissions": [
+    "7e851663-a655-436d-bf51-108bd62aa927"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/6b5837ab-7a1f-5c57-9b38-d7b2e5ff1777"
+  },
+  {
+   "name": "ABCarmichael.p186cq_card_Q",
+   "theorem_id": "c6b5ba27-0616-513a-acd6-46b71584cf32",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "4d5697de-daf7-4a42-a0e6-6893614968b9",
+   "accepted_submissions": [
+    "4d5697de-daf7-4a42-a0e6-6893614968b9"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/c6b5ba27-0616-513a-acd6-46b71584cf32"
+  },
+  {
+   "name": "ABCarmichael.p186cq_charsum_Q",
+   "theorem_id": "b6e3003f-6bb5-54f6-ad99-ca57bac08dd8",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "a2b52bc1-558c-4ae5-9e8d-ba4aad1ced29",
+   "accepted_submissions": [
+    "a2b52bc1-558c-4ae5-9e8d-ba4aad1ced29"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/b6e3003f-6bb5-54f6-ad99-ca57bac08dd8"
+  },
+  {
+   "name": "ABCarmichael.p186cq_orth_sum",
+   "theorem_id": "7c603f87-15c6-5d9b-ac19-df83b496f286",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "7af9dcea-e4c8-4587-a4cc-65160299006f",
+   "accepted_submissions": [
+    "7af9dcea-e4c8-4587-a4cc-65160299006f"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/7c603f87-15c6-5d9b-ac19-df83b496f286"
+  },
+  {
+   "name": "ABCarmichael.p186cq_selection",
+   "theorem_id": "f5d230be-f909-5a3a-877f-64a89dd899c3",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "5aad2676-3f62-4531-8ec5-0aa7ec0bf3bd",
+   "accepted_submissions": [
+    "5aad2676-3f62-4531-8ec5-0aa7ec0bf3bd"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/f5d230be-f909-5a3a-877f-64a89dd899c3"
+  },
+  {
+   "name": "ABCarmichael.p186cq_window",
+   "theorem_id": "33884a50-dff5-5f38-96b5-e706bf76a760",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "16b092d5-d04c-492f-94f8-d7ba1f66ad02",
+   "accepted_submissions": [
+    "16b092d5-d04c-492f-94f8-d7ba1f66ad02"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/33884a50-dff5-5f38-96b5-e706bf76a760"
+  },
+  {
+   "name": "ABCarmichael.p186cs_split",
+   "theorem_id": "ac14e10e-4937-58a4-9630-feb5df91c294",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "c2eb9a4d-e298-41fa-9f49-7673842a42ab",
+   "accepted_submissions": [
+    "c2eb9a4d-e298-41fa-9f49-7673842a42ab"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/ac14e10e-4937-58a4-9630-feb5df91c294"
+  },
+  {
+   "name": "ABCarmichael.p186cs_tau",
+   "theorem_id": "6dc6d001-dda2-544d-bda5-b4c3a9f2bf98",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "3bdb3c0a-aa6d-4653-93a2-9d7673816f85",
+   "accepted_submissions": [
+    "3bdb3c0a-aa6d-4653-93a2-9d7673816f85"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/6dc6d001-dda2-544d-bda5-b4c3a9f2bf98"
+  },
+  {
+   "name": "ABCarmichael.p186ct_ap_count",
+   "theorem_id": "79d7a637-5bb9-5d29-98bd-fd4df5cc715c",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "e1888be8-4187-44b6-b5f9-648d108e6cba",
+   "accepted_submissions": [
+    "e1888be8-4187-44b6-b5f9-648d108e6cba"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/79d7a637-5bb9-5d29-98bd-fd4df5cc715c"
+  },
+  {
+   "name": "ABCarmichael.p186ct_bsum_filter",
+   "theorem_id": "8ce171d9-b416-5783-8459-2148ab264e6f",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "2ae476f9-41b2-4c3b-ae7f-dfea8d14c72e",
+   "accepted_submissions": [
+    "2ae476f9-41b2-4c3b-ae7f-dfea8d14c72e"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/8ce171d9-b416-5783-8459-2148ab264e6f"
+  },
+  {
+   "name": "ABCarmichael.p186ct_bt",
+   "theorem_id": "6b7d84b1-8dc3-5c64-9ae7-fac9288ea1ac",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "3b6a470f-f3e0-448a-9a7f-426e2d15e5b0",
+   "accepted_submissions": [
+    "3b6a470f-f3e0-448a-9a7f-426e2d15e5b0"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/6b7d84b1-8dc3-5c64-9ae7-fac9288ea1ac"
+  },
+  {
+   "name": "ABCarmichael.p186ct_inv_coprime",
+   "theorem_id": "9d989072-c00a-5e5e-b93a-7afe658fbbb0",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "d534c979-954a-40fa-969c-37393fe3e82e",
+   "accepted_submissions": [
+    "d534c979-954a-40fa-969c-37393fe3e82e"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/9d989072-c00a-5e5e-b93a-7afe658fbbb0"
+  },
+  {
+   "name": "ABCarmichael.p186ct_sieve",
+   "theorem_id": "a8185b0c-0695-5fed-9d01-47441c556c3c",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "2fdb0843-836e-448f-98ae-ba1faf2e6067",
+   "accepted_submissions": [
+    "2fdb0843-836e-448f-98ae-ba1faf2e6067"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/a8185b0c-0695-5fed-9d01-47441c556c3c"
+  },
+  {
+   "name": "ABCarmichael.p186cu_Hbad",
+   "theorem_id": "45207e58-84b7-5430-8da2-7617cfbff61f",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "b1257e1c-cfdd-4403-a6b3-fe3570fc2f63",
+   "accepted_submissions": [
+    "b1257e1c-cfdd-4403-a6b3-fe3570fc2f63"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/45207e58-84b7-5430-8da2-7617cfbff61f"
+  },
+  {
+   "name": "ABCarmichael.p186cu_N1",
+   "theorem_id": "67622fbc-47d2-5619-893b-84d6f7680522",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "fe2204dc-db45-4b49-b444-03da78e9a349",
+   "accepted_submissions": [
+    "fe2204dc-db45-4b49-b444-03da78e9a349"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/67622fbc-47d2-5619-893b-84d6f7680522"
+  },
+  {
+   "name": "ABCarmichael.p186cu_N2",
+   "theorem_id": "4f191264-96c9-5b7c-ab4f-082dd2525cbf",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "40b8605e-236a-48d3-ab7a-95afb5828b1c",
+   "accepted_submissions": [
+    "40b8605e-236a-48d3-ab7a-95afb5828b1c"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/4f191264-96c9-5b7c-ab4f-082dd2525cbf"
+  },
+  {
+   "name": "ABCarmichael.p186cu_Rlim",
+   "theorem_id": "68218c1c-bb4c-5b26-899e-7db9906c8c58",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "b4073935-4517-49cb-bcc0-42a1c3d61f49",
+   "accepted_submissions": [
+    "b4073935-4517-49cb-bcc0-42a1c3d61f49"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/68218c1c-bb4c-5b26-899e-7db9906c8c58"
+  },
+  {
+   "name": "ABCarmichael.p186cu_bt_n",
+   "theorem_id": "64429211-fa81-5c9c-b085-b13ac7602aa7",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "646b298f-7724-4224-99d6-1b6a0b702164",
+   "accepted_submissions": [
+    "646b298f-7724-4224-99d6-1b6a0b702164"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/64429211-fa81-5c9c-b085-b13ac7602aa7"
+  },
+  {
+   "name": "ABCarmichael.p186cu_est",
+   "theorem_id": "f99be554-c22f-5d64-9598-c645b19fba9c",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "728d3b4a-54f3-4fb8-9830-b844862a0c27",
+   "accepted_submissions": [
+    "728d3b4a-54f3-4fb8-9830-b844862a0c27"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/f99be554-c22f-5d64-9598-c645b19fba9c"
+  },
+  {
+   "name": "ABCarmichael.p186cu_main",
+   "theorem_id": "6d514d97-15dc-5adb-823b-dd3fab456602",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "80198531-5dbc-455e-b276-faf0c3e6b24d",
+   "accepted_submissions": [
+    "80198531-5dbc-455e-b276-faf0c3e6b24d"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/6d514d97-15dc-5adb-823b-dd3fab456602"
+  },
+  {
+   "name": "ABCarmichael.p186cu_pairs",
+   "theorem_id": "4f158828-dacd-5166-9a38-22a348d98233",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "08cbc07b-cfbe-4dab-b639-ce671f13e6df",
+   "accepted_submissions": [
+    "08cbc07b-cfbe-4dab-b639-ce671f13e6df"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/4f158828-dacd-5166-9a38-22a348d98233"
+  },
+  {
+   "name": "ABCarmichael.p186cu_sumell",
+   "theorem_id": "33205782-eced-55ec-a2c0-ecd3f1a09d68",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "4c8e488d-8b7d-48a0-b73d-1935033ffdc0",
+   "accepted_submissions": [
+    "4c8e488d-8b7d-48a0-b73d-1935033ffdc0"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/33205782-eced-55ec-a2c0-ecd3f1a09d68"
+  },
+  {
+   "name": "ABCarmichael.p186cu_zsum",
+   "theorem_id": "9d6628aa-546b-5ac1-8fed-650722ba9ebf",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "7243c05c-76fb-404b-bb36-73f5dc568859",
+   "accepted_submissions": [
+    "7243c05c-76fb-404b-bb36-73f5dc568859"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/9d6628aa-546b-5ac1-8fed-650722ba9ebf"
+  },
+  {
+   "name": "ABCarmichael.p186l_cramer_dyadic",
+   "theorem_id": "a559c22b-2a57-5b05-aa61-129008263ab8",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "45c65c6b-0b02-4d15-ba90-8b457ffef32e",
+   "accepted_submissions": [
+    "45c65c6b-0b02-4d15-ba90-8b457ffef32e"
+   ],
+   "vendored": false,
+   "link": "https://prove2.me/theorems/a559c22b-2a57-5b05-aa61-129008263ab8"
+  },
+  {
+   "name": "ABCarmichael.p186t_corebig",
+   "theorem_id": "4fd1f5a0-72f4-53ca-a1c9-d6af0f9df2e3",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "8774d338-97d4-4975-b3df-8dae024234d4",
+   "accepted_submissions": [
+    "8774d338-97d4-4975-b3df-8dae024234d4"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/4fd1f5a0-72f4-53ca-a1c9-d6af0f9df2e3"
+  },
+  {
+   "name": "ABCarmichael.p186t_coreblk",
+   "theorem_id": "2b677bad-57d1-5b69-83ca-5e6aaaedf508",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "1f3f58ca-914a-4b5a-aad9-15fc517bd190",
+   "accepted_submissions": [
+    "1f3f58ca-914a-4b5a-aad9-15fc517bd190"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/2b677bad-57d1-5b69-83ca-5e6aaaedf508"
+  },
+  {
+   "name": "ABCarmichael.p186t_large",
+   "theorem_id": "0a0528c6-f967-5d26-9736-9d165440ec2a",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "f49788b6-b8f7-40fc-a289-ed138dbf62cf",
+   "accepted_submissions": [
+    "f49788b6-b8f7-40fc-a289-ed138dbf62cf"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/0a0528c6-f967-5d26-9736-9d165440ec2a"
+  },
+  {
+   "name": "ABCarmichael.p186t_lsieve",
+   "theorem_id": "0865a066-8a0b-5d8f-894a-7b520353a361",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "1c799970-664f-468a-8b6b-175de0c2cf2d",
+   "accepted_submissions": [
+    "1c799970-664f-468a-8b6b-175de0c2cf2d"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/0865a066-8a0b-5d8f-894a-7b520353a361"
+  },
+  {
+   "name": "ABCarmichael.p186t_small",
+   "theorem_id": "ab044b55-64e0-5faa-a896-bde0437baf34",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "e9de367f-1098-45c7-b750-f291516645dc",
+   "accepted_submissions": [
+    "e9de367f-1098-45c7-b750-f291516645dc"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/ab044b55-64e0-5faa-a896-bde0437baf34"
+  },
+  {
+   "name": "ABCarmichael.p186t_split",
+   "theorem_id": "5e30b721-c7e1-5ed2-aed8-ccad4cc01c53",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "3422446d-0057-4295-baab-367d13920332",
+   "accepted_submissions": [
+    "3422446d-0057-4295-baab-367d13920332"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/5e30b721-c7e1-5ed2-aed8-ccad4cc01c53"
+  },
+  {
+   "name": "ABCarmichael.p186v_large_cond",
+   "theorem_id": "5a49e46d-6ed1-5d8e-a867-e6629fa92c41",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "4466b76b-d801-4ca6-adda-37fb9fdd2cef",
+   "accepted_submissions": [
+    "4466b76b-d801-4ca6-adda-37fb9fdd2cef"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/5a49e46d-6ed1-5d8e-a867-e6629fa92c41"
+  },
+  {
+   "name": "ABCarmichael.p186v_psi_bv",
+   "theorem_id": "bfc8720d-6b2d-5cd3-a662-f90d34cd2a9d",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "da78ec2f-9ed8-454f-9a07-adc1300c03a5",
+   "accepted_submissions": [
+    "da78ec2f-9ed8-454f-9a07-adc1300c03a5"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/bfc8720d-6b2d-5cd3-a662-f90d34cd2a9d"
+  },
+  {
+   "name": "ABCarmichael.p186v_transfer",
+   "theorem_id": "54fc7fdd-e584-5dc0-9770-d5bba098363c",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "1c3d4a52-2592-4a36-acf0-89e777d85f14",
+   "accepted_submissions": [
+    "1c3d4a52-2592-4a36-acf0-89e777d85f14"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/54fc7fdd-e584-5dc0-9770-d5bba098363c"
+  }
+ ],
+ "definitions": [
+  {
+   "name": "ABCarmichael",
+   "definition_id": "d3a3e716-d2c8-5397-8cac-41e8d8a68f73",
+   "created_by": "vincentmele",
+   "created_at": "2026-12-22T20:30:24.726817+00:00",
+   "visibility_at_export": "private",
+   "module": "Definitions.Def_ABCarmichael"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+import Mathlib
+import Definitions.Def_ABCarmichael
+import Definitions.Def_ABCarmichaelOmega
+open ABCarmichael
+
+namespace ABCarmichaelOmega
+
+theorem p212e_count_main (P' : Finset ℕ) {k : ℕ} (qs : Fin k → ℕ) (ρ : ℝ) (hρ0 : 0 < ρ) (hρ1 : ρ ≤ 1)
+    (L : ℕ) (g : ℤ) (R : ℕ) (hRk : k ≤ R) (p : ℝ) (hp : p ≤ subsetProductSizeProb P' qs ρ L g R) :
+    p * 2 ^ k * (ρ⁻¹) ^ (R - k) ≤
+      ((((P'.powerset ×ˢ (Finset.univ : Finset (Fin k)).powerset).filter
+        (fun BK : Finset ℕ × Finset (Fin k) =>
+          ((((∏ p ∈ BK.1, p) * ∏ j ∈ BK.2, qs j : ℕ)) : ZMod L) = (g : ZMod L) ∧
+          BK.1.card + BK.2.card = R)).card : ℕ) : ℝ) := by
+  classical
+  set S := (P'.powerset ×ˢ (Finset.univ : Finset (Fin k)).powerset).filter
+        (fun BK : Finset ℕ × Finset (Fin k) =>
+          ((((∏ p ∈ BK.1, p) * ∏ j ∈ BK.2, qs j : ℕ)) : ZMod L) = (g : ZMod L) ∧
+          BK.1.card + BK.2.card = R) with hS
+  have h1 : subsetProductSizeProb P' qs ρ L g R =
+      ∑ BK ∈ S, ρ ^ BK.1.card * (1 - ρ) ^ (P'.card - BK.1.card) * (1 / 2 : ℝ) ^ k := by
+    unfold subsetProductSizeProb
+    rw [hS, Finset.sum_filter, Finset.sum_product]
+    all_goals try rfl
+  have h2 : ∀ BK ∈ S, ρ ^ BK.1.card * (1 - ρ) ^ (P'.card - BK.1.card) * (1 / 2 : ℝ) ^ k ≤
+      ρ ^ (R - k) * (1 / 2 : ℝ) ^ k := by
+    intro BK hBK
+    rw [hS, Finset.mem_filter] at hBK
+    have hcard : BK.2.card ≤ k := by
+      simpa using Finset.card_le_univ BK.2
+    have hB : R - k ≤ BK.1.card := by omega
+    have hρpow : ρ ^ BK.1.card ≤ ρ ^ (R - k) := pow_le_pow_of_le_one hρ0.le hρ1 hB
+    have h1ρ : (1 - ρ) ^ (P'.card - BK.1.card) ≤ 1 :=
+      pow_le_one₀ (by linarith) (by linarith)
+    have hh : (0 : ℝ) ≤ (1 / 2 : ℝ) ^ k := by positivity
+    have hA : 0 ≤ ρ ^ BK.1.card := by positivity
+    calc ρ ^ BK.1.card * (1 - ρ) ^ (P'.card - BK.1.card) * (1 / 2 : ℝ) ^ k
+        ≤ ρ ^ BK.1.card * 1 * (1 / 2 : ℝ) ^ k := by gcongr
+      _ ≤ ρ ^ (R - k) * (1 / 2 : ℝ) ^ k := by rw [mul_one]; gcongr
+  have h3 := Finset.sum_le_card_nsmul S _ _ h2
+  rw [nsmul_eq_mul] at h3
+  have h4 : p ≤ (S.card : ℝ) * (ρ ^ (R - k) * (1 / 2 : ℝ) ^ k) := by
+    rw [h1] at hp; exact hp.trans h3
+  have hρpos : 0 < ρ ^ (R - k) := by positivity
+  have hid : ρ ^ (R - k) * (ρ⁻¹) ^ (R - k) = 1 := by
+    rw [← mul_pow, mul_inv_cancel₀ hρ0.ne', one_pow]
+  have hid2 : (1 / 2 : ℝ) ^ k * 2 ^ k = 1 := by
+    rw [← mul_pow]; norm_num
+  calc p * 2 ^ k * (ρ⁻¹) ^ (R - k)
+      ≤ ((S.card : ℝ) * (ρ ^ (R - k) * (1 / 2 : ℝ) ^ k)) * 2 ^ k * (ρ⁻¹) ^ (R - k) := by
+        gcongr
+    _ = S.card * ((ρ ^ (R - k) * (ρ⁻¹) ^ (R - k)) * ((1 / 2 : ℝ) ^ k * 2 ^ k)) := by ring
+    _ = S.card := by rw [hid, hid2, one_mul, mul_one]
+
+end ABCarmichaelOmega
+
+open ABCarmichaelOmega
+
+theorem solution (P' : Finset ℕ) {k : ℕ} (qs : Fin k → ℕ) (ρ : ℝ) (hρ0 : 0 < ρ) (hρ1 : ρ ≤ 1)
+    (L : ℕ) (g : ℤ) (R : ℕ) (hRk : k ≤ R) (p : ℝ) (hp : p ≤ subsetProductSizeProb P' qs ρ L g R) :
+    p * 2 ^ k * (ρ⁻¹) ^ (R - k) ≤
+      ((((P'.powerset ×ˢ (Finset.univ : Finset (Fin k)).powerset).filter
+        (fun BK : Finset ℕ × Finset (Fin k) =>
+          ((((∏ p ∈ BK.1, p) * ∏ j ∈ BK.2, qs j : ℕ)) : ZMod L) = (g : ZMod L) ∧
+          BK.1.card + BK.2.card = R)).card : ℕ) : ℝ) :=
+  p212e_count_main P' qs ρ hρ0 hρ1 L g R hRk p hp

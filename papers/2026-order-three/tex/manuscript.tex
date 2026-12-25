@@ -1,0 +1,1254 @@
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\emergencystretch=2em
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Ex}{\mathbb{E}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\Pp}{P^{+}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\nm}[1]{\lVert #1\rVert}
+\newcommand{\Sup}{\mathbf{S}}
+\newcommand{\tn}[1]{\texttt{#1}}
+
+\begin{document}
+
+\title[Carmichael numbers of order three]{Carmichael numbers of order three and Agrawal's
+conjecture at $r=7$, under the generalised Riemann hypothesis and a smoothness hypothesis}
+
+\author{Vincent Mele}
+\email{math@mele.law}
+\thanks{E-mail: \href{mailto:math@mele.law}{math@mele.law}. ORCID: \url{https://orcid.org/0009-0003-1099-9225}.}
+\date{Preprint, version of 25 December 2026; not peer reviewed. DOI: \href{https://doi.org/10.5281/zenodo.25622079}{10.5281/zenodo.25622079}}
+
+\subjclass[2020]{Primary 11N25; Secondary 11A51, 11N13, 11Y11}
+\keywords{Carmichael numbers of higher order, rigid Carmichael numbers, Agrawal's conjecture,
+Williams numbers, smooth values of polynomials at primes, generalised Riemann hypothesis}
+
+\begin{abstract}
+Howe defined a Carmichael number of order $m$ to be a composite $n$ such that $x\mapsto x^n$ is a
+ring endomorphism of every $\Z/n\Z$-algebra generated as a module by $m$ elements, and gave a heuristic
+argument for infinitely many of them; no Carmichael number of order three is known. We prove two conditional
+results. Assume the generalised Riemann hypothesis, and assume that for some $\sigma>0$ and
+$\beta\ge0$ with $\sigma<\min(\frac12-\beta,1-3\beta)$ at least $x^{1-\beta-o(1)}$ primes
+$p\in(x/2,x]$ have $(p^2-1)(p^2+p+1)$ free of prime factors larger than $x^\sigma$. Then the number
+of rigid Carmichael numbers of order three up to $T$ is at least $T^{1-\sigma-3\beta-o(1)}$; the same
+holds at every order $m$ with $\lcm_{r\le m}(p^r-1)$ in place of $(p^2-1)(p^2+p+1)$. Under the
+analogous hypothesis for primes $p\equiv 11\pmod{72}$ the same lower bound holds for squarefree $n$
+with $n\equiv p\pmod{(p+1)(p^3-1)}$ at every prime $p\mid n$; these are Carmichael numbers of order
+three that are not rigid, and Williams numbers. Under the hypothesis for $p^3-1$ alone and primes
+$p\equiv 23\pmod{84}$ we obtain at least $T^{1-\sigma-3\beta-o(1)}$ counterexamples $n\le T$ to
+Agrawal's conjecture at $r=7$, and similarly at every prime $r\equiv1\pmod 3$. No proof of the
+smoothness hypothesis is known, and no example is exhibited. We also give a form of Howe's
+construction under GRH alone, a range of Howe's own heuristic assumption that suffices together with GRH,
+and a form with no analytic hypothesis, whose hypothesis on Howe's sets $P(3,L)$ is not known to hold
+for any $L$. The main theorems and the lemmas they rest on have been stated and proved in Lean, partly by
+routes other than the proofs given here. The formal proofs were accepted by the verifier of the Prove2Me
+platform and also build with the standard Lean toolchain, with GRH as an explicit hypothesis.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{Carmichael numbers of higher order}
+
+Howe \cite{How} defined a \emph{Carmichael number of order $m$} to be a positive composite integer
+$n$ such that the map $x\mapsto x^n$ is an endomorphism of every $\Z/n\Z$-algebra that can be
+generated as a $\Z/n\Z$-module by $m$ elements (all rings are commutative with identity). For $m=1$
+these are the Carmichael numbers. Howe proved the criterion quoted as Theorem~\ref{thm:howe} below:
+a composite $n$ is a Carmichael number of order $m$ if and only if $n$ is squarefree and, for every
+prime $p\mid n$ and every $1\le r\le m$, $n\equiv p^{i}\pmod{p^r-1}$ for some $i\ge0$. He called $n$
+\emph{rigid} if moreover $n\equiv1\pmod{p^r-1}$ for all such $p$ and $r$, gave a heuristic argument,
+after Erd\H{o}s, for infinitely many Carmichael numbers of every order, and found examples of
+order~$2$. He wrote \cite[p.~1712]{How}: ``We would like to replace the heuristic arguments of this
+paper with actual proofs, but that seems to be difficult; we have been unable to adapt the argument
+of Alford, Granville, and Pomerance [3] for the infinitude of the usual Carmichael numbers to the
+case of higher-order Carmichael numbers'' (his [3] is \cite{AGP} here), and \cite[p.~1715]{How}: ``examples of Carmichael
+numbers of order 3 or more seem to be out of reach for the moment''. At order~$2$, Shunia
+\cite[Theorem~1.1 and Corollary~1.3]{Shu} has given a lower bound $T^{c}$ for the number of
+Carmichael numbers of order two up to $T$; his proof uses two recent analytic inputs, a comparison
+theorem of Hughes and an extended Riemann hypothesis theorem announced by OpenAI
+\cite[Section~1.4]{Shu}. We know of no Carmichael number of order three and of no theorem,
+conditional or not, that asserts their existence (see Section~\ref{ss:credit} for what we searched).
+
+\subsection{Agrawal's conjecture}
+
+For integers $n,r\ge1$ write $\mathrm{H}(n,r)$ for the statement that $X^r-1$ divides
+$(X-1)^n-(X^n-1)$ in $(\Z/n\Z)[X]$. Agrawal, Kayal and Saxena state \cite[Conjecture~6.1, p.~791]{AKS}:
+``If $r$ is a prime number that does not divide $n$ and if $(X-1)^n=X^n-1\pmod{X^r-1,n}$, then
+either $n$ is prime or $n^2=1\pmod r$''; they add that Lenstra and Pomerance have given a heuristic
+argument suggesting that it is false \cite[p.~791]{AKS}. We call a composite $n$ prime to $r$ with
+$\mathrm{H}(n,r)$ and $n^2\not\equiv1\pmod r$ a \emph{counterexample to Agrawal's conjecture at $r$}.
+Shunia \cite[Theorem~1.5]{Shu}, with the analytic inputs mentioned above, gives counterexamples
+with $n^2\equiv-1\pmod r$ at every prime $r$ of a fixed finite set of primes $r\equiv1\pmod4$, and
+at $r=5$; his Theorem~1.6 gives pairs $(n,r)$ with $r>(\log_2n)^A$ and $n^2\equiv-1\pmod r$. A congruence $n^2\equiv-1\pmod r$ forces $r\equiv1\pmod4$ for odd $r$, so primes
+$r\equiv3\pmod 4$ such as $r=7$ are not reached that way; at $r=7$ a counterexample must have
+$n\bmod 7$ of order $3$ or $6$ in $(\Z/7\Z)^\times$. We know of no counterexample at $r=7$, and of no
+theorem asserting one.
+
+\subsection{The hypothesis}
+
+All our main results assume the generalised Riemann hypothesis and a hypothesis of the following
+shape. Here $\Pp(k)$ is the largest prime factor of $k\ge2$, and $\Pp(1)=1$.
+
+\begin{definition}[Smooth supply]\label{def:supply}
+Let $\cC$ be a set of primes, $F$ a function from the positive integers to the natural numbers,
+and $\sigma,\beta$ real numbers. We say that $\Sup(\cC,F;\sigma,\beta)$ holds if for every $\eps>0$
+there is $x_0$ such that for every real $x\ge x_0$ at least $x^{1-\beta-\eps}$ primes $p\in\cC$ with
+$x/2<p\le x$ have every prime factor of $F(p)$ at most $x^{\sigma}$, that is, $\Pp(F(p))\le x^\sigma$.
+In all our uses $F(p)\ge1$ for $p\ge3$.
+We call $(\sigma,\beta)$ \emph{admissible} if $\sigma>0$, $\beta\ge0$, $\sigma<\frac12-\beta$ and
+$\sigma<1-3\beta$.
+\end{definition}
+
+Admissibility forces $\beta<\frac13$; for $\beta\le\frac14$ the binding condition is
+$\sigma<\frac12-\beta$. The functions $F$ that occur are $p^3-1=(p-1)(p^2+p+1)$,
+$(p+1)(p^3-1)=(p^2-1)(p^2+p+1)$ and, at order $m$,
+\begin{equation}\label{eq:Nm}
+N^{(m)}_p:=\lcm_{1\le r\le m}(p^r-1),
+\end{equation}
+so that $N^{(3)}_p=(p+1)(p^3-1)$ (Proposition~\ref{prop:local}). Each of them contains the quadratic
+factor $p^2+p+1$ as soon as $m\ge3$, and admissibility requires its prime factors to be smaller than
+$x^{1/2}$, that is, smaller than about the fourth root of $p^2+p+1$. We do not know a proof of any
+of the hypotheses $\Sup$ used below for any admissible pair (Section~\ref{sec:hyp}).
+
+GRH is the statement that $L(s,\chi)\ne0$ for every Dirichlet character $\chi$ and every complex $s$
+with $\re s>\frac12$, the point $s=1$ being excepted when $\chi$ is principal.
+
+Proofs of GRH for Dirichlet $L$-functions formalised in the Lean proof assistant were announced in
+November 2026 by Alp\"oge \cite{Alp} and in December 2026 by OpenAI (see \cite[ref.~18]{Shu}). Shunia
+\cite[Section~1.4]{Shu} uses the latter as a theorem. These proofs have not been refereed. We keep GRH as an
+explicit hypothesis throughout. GRH is used only through Lemmas~\ref{lem:grh}--\ref{lem:gap}, and the formal proofs of
+Section~\ref{sec:formal} do not use any formal proof of GRH.
+
+\subsection{Results}
+
+\begin{theorem}[Rigid Carmichael numbers]\label{thm:rigid}
+Assume GRH, let $(\sigma,\beta)$ be admissible and let $\eps>0$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let $m\ge1$, and assume $\Sup(\text{all primes},N^{(m)};\sigma,\beta)$. Then for all large $T$
+the number of rigid Carmichael numbers $n\le T$ of order $m$ is at least $T^{1-\sigma-3\beta-\eps}$.
+\item Assume $\Sup(\text{all primes},(p+1)(p^3-1);\sigma,\beta)$. Then for all large $T$ the number
+of rigid Carmichael numbers $n\le T$ of order $3$ is at least $T^{1-\sigma-3\beta-\eps}$.
+\end{enumerate}
+\end{theorem}
+
+We say that $n$ is \emph{of Frobenius type} if $n$ is squarefree and composite and
+$n\equiv p\pmod{(p+1)(p^3-1)}$ for every prime $p\mid n$. A \emph{Williams number} is an odd
+squarefree composite $n$ with $p-1\mid n-1$ and $p+1\mid n+1$ for every prime $p\mid n$ (the name is
+McIntosh and Dipra's \cite[Section~1]{MD}, after Echi's ``$1$-Williams numbers''; see also
+\cite[Section~1]{Shu}). Williams \cite{Wil} asked whether a Carmichael number can satisfy a universal
+Lucas congruence for a discriminant of Jacobi symbol $-1$, and showed that such a number has these
+divisibilities; Shunia \cite[Theorem~1.1 and Corollary~1.2]{Shu}, with the analytic inputs mentioned
+above, gives at least $T^{c}$ Williams numbers up to $T$ and answers that question.
+
+\begin{theorem}[Numbers of Frobenius type]\label{thm:frob}
+Assume GRH, let $(\sigma,\beta)$ be admissible and assume
+$\Sup(\{p\equiv11\ (\mathrm{mod}\ 72)\},(p+1)(p^3-1);\sigma,\beta)$. Then for every $\eps>0$ and
+all large $T$ at least $T^{1-\sigma-3\beta-\eps}$ integers $n\le T$ are of Frobenius type. Each of
+them is a Carmichael number of order three, is not rigid, and is a Williams number.
+\end{theorem}
+
+\begin{theorem}[Agrawal's conjecture at a prime $r\equiv1\pmod 3$]\label{thm:agr}
+Let $r$ be a prime and $c$ an integer with $0\le c<r$, $c^3\equiv1\pmod r$ and $c\ne1$. Assume
+GRH, let $(\sigma,\beta)$ be admissible and assume
+$\Sup(\{p\equiv11\ (\mathrm{mod}\ 12),\ p\equiv c\ (\mathrm{mod}\ r)\},p^3-1;\sigma,\beta)$. Then for
+every $\eps>0$ and all large $T$ at least $T^{1-\sigma-3\beta-\eps}$ integers $n\le T$ are
+squarefree, have every prime factor $\equiv c\pmod r$, satisfy $n\equiv c\pmod r$, and are
+counterexamples to Agrawal's conjecture at $r$.
+\end{theorem}
+
+Such a $c$ exists exactly when $r\equiv1\pmod3$; then $c^2\not\equiv1\pmod r$
+(Proposition~\ref{prop:cubic}). For $r=7$ and $c=2$ the class $p\equiv 11\pmod{12}$, $p\equiv
+2\pmod 7$ is $p\equiv 23\pmod{84}$:
+
+\begin{corollary}[$r=7$]\label{cor:seven}
+Assume GRH, let $(\sigma,\beta)$ be admissible and assume
+$\Sup(\{p\equiv23\ (\mathrm{mod}\ 84)\},p^3-1;\sigma,\beta)$. Then for every $\eps>0$ and all large
+$T$ at least $T^{1-\sigma-3\beta-\eps}$ integers $n\le T$ are squarefree, have every prime factor
+$\equiv2\pmod7$, satisfy $n\equiv2\pmod7$, and are counterexamples to Agrawal's conjecture at $r=7$.
+\end{corollary}
+
+One residue class gives the three properties at once:
+
+\begin{theorem}\label{thm:443}
+Assume GRH, let $(\sigma,\beta)$ be admissible and assume
+$\Sup(\{p\equiv443\ (\mathrm{mod}\ 504)\},(p+1)(p^3-1);\sigma,\beta)$. Then for every $\eps>0$ and
+all large $T$ at least $T^{1-\sigma-3\beta-\eps}$ integers $n\le T$ are of Frobenius type, have every
+prime factor $\equiv2\pmod 7$, satisfy $n\equiv2\pmod7$, and are counterexamples to Agrawal's
+conjecture at $r=7$; each of them is also a non-rigid Carmichael number of order three and a
+Williams number.
+\end{theorem}
+
+Since $443\equiv11\pmod{72}$ and $443\equiv23\pmod{84}$, the hypothesis of Theorem~\ref{thm:443}
+implies those of Theorem~\ref{thm:frob} and Corollary~\ref{cor:seven}; we do not know whether the
+hypothesis of Theorem~\ref{thm:rigid}(b) or of Theorem~\ref{thm:frob} implies that of
+Corollary~\ref{cor:seven}, because these hypotheses concern different residue classes.
+
+Three further statements need less, or other, input. Proposition~\ref{prop:G} is a form of Howe's
+construction under GRH alone: a set of $N$ primes $p\in(x/2,x]$ with $p\nmid L$ and $p^r-1\mid L$
+for $r\le m$ yields a rigid Carmichael number of order $m$ as soon as $x$ is large,
+$N\ge x^{1/2+\eta}\log(Lx)$ and $N^3\ge x^{2+\eta}\log L$. Corollary~\ref{cor:assumption} shows that GRH and Howe's own heuristic
+assumption \cite[p.~1714]{How}, in a range of its exponents, give infinitely many rigid Carmichael
+numbers of order three. Theorem~\ref{thm:dav} needs no analytic hypothesis: if Howe's set $P(3,L)$
+(the primes $p\nmid L$ with $p^r-1\mid L$ for $r\le3$) has more than $2\lambda(L)(1+\log\varphi(L))$ elements for infinitely many $L$, where $\lambda(L)$
+is the exponent of $(\Z/L\Z)^\times$, there are infinitely many rigid Carmichael numbers of order
+three.
+
+\subsection{What is proved, and what is not}
+
+\begin{enumerate}[label=(\roman*)]
+\item Every main result is an implication. Its hypotheses are GRH and a smoothness hypothesis
+$\Sup$ for which no proof is known. Theorems~\ref{thm:rigid}--\ref{thm:443} do not show that any
+Carmichael number of order three, any integer of Frobenius type, or any counterexample to Agrawal's
+conjecture at $r=7$ exists. We exhibit none, and we made no computer search for them.
+\item The hypotheses $\Sup$ cannot be confirmed by computation: they are asymptotic, with an
+unspecified $x_0(\eps)$.
+\item What the hypotheses require is smoothness of $p^2+p+1$ at prime arguments, jointly with $p-1$
+(and, for Theorems~\ref{thm:rigid}(b), \ref{thm:frob} and~\ref{thm:443}, with $p+1$), with all prime
+factors below $x^{\sigma}$, $\sigma<\frac12$, for a set of primes of size $x^{1-\beta-o(1)}$. The
+upper limit $\frac12$ comes from GRH: in the proofs the error term of the prime number theorem for
+characters modulo a modulus $M$ with $\log M\approx x^{\sigma}$ is about $x^{1/2}\log M$ and must be
+smaller than the number $x^{1-\beta}$ of primes used (Lemma~\ref{lem:gap}). The condition
+$\sigma<1-3\beta$ comes from the size of the subsets in the counting step (Lemma~\ref{lem:subset}).
+\item Heuristically, if the factors $p-1$, $p+1$ and $p^2+p+1$ of a prime $p\approx x$ behaved like
+independent integers of their sizes, the proportion of primes with $(p+1)(p^3-1)$ free of prime
+factors larger than $x^\sigma$ would be about $\rho(1/\sigma)^2\rho(2/\sigma)$, where $\rho$ is
+Dickman's function, a positive constant for each fixed $\sigma>0$. This would give every hypothesis
+$\Sup$ of this paper with $\beta=0$ and every $\sigma>0$, and then exponents arbitrarily close to $1$.
+This is a heuristic, not a statement about what is known; see Section~\ref{sec:hyp}.
+\end{enumerate}
+
+\subsection{What is due to whom}\label{ss:credit}
+
+The notion of a Carmichael number of order $m$, the criterion (Theorem~\ref{thm:howe}), rigid
+numbers, the sets $P(m,L)$, $C(m,L)$ and the construction (Lemma~\ref{lem:howecon}) and the
+heuristic are Howe's \cite{How}. The design of the proofs of Theorems~\ref{thm:frob}--\ref{thm:443}
+is Shunia's order-two construction \cite[Theorem~14.2]{Shu} carried to order three: a colouring that
+makes the congruences $g\equiv p\pmod{F(p)}$ compatible, a root prime $p_0\equiv g$ modulo the
+least common multiple of the $F(p)$, the removal of the primes dividing $F(p_0)$, and a set of primes
+on which no character of the group they generate is close to $1$. His Theorem~14.2 asserts one such
+integer for arbitrarily large $x$; the statements here are counts for all large $T$, obtained with the
+random subsets of Lemma~\ref{lem:subset}. Our Lemma~\ref{lem:prime} is his
+Corollary~2.2 \cite{Shu} with the exponent and the uniformity in the modulus made explicit, and our
+Lemma~\ref{lem:gap} is the part of his Proposition~4.1 \cite{Shu} with $A=1$ that we use, written for
+sets of $x^{1-\beta-o(1)}$ primes; we prove both from GRH. Building Carmichael numbers as products of
+primes from a large pool, whose product is $1$ modulo a common modulus, goes back to Erd\H{o}s (as Howe
+recalls \cite[Section~3]{How}) and to Alford, Granville and Pomerance \cite{AGP}; the Davenport-constant
+bound of Lemma~\ref{lem:dav} is a weak form of \cite[Theorem~1.1]{AGP}, as in \cite[Lemma~3]{BP}. The
+bound of
+Lemma~\ref{lem:grh} for sums over primes under GRH is classical; Shunia's Lemma~2.1 \cite{Shu} is a
+bound of the same form for non-principal characters, and we include a proof because the uniformity in
+the modulus matters.
+
+What we have not found in the literature, and believe to be new, is: the local condition at order
+three in the form of Proposition~\ref{prop:local}; Theorems~\ref{thm:rigid}--\ref{thm:443} and
+Corollary~\ref{cor:seven}; Proposition~\ref{prop:G}; Corollary~\ref{cor:assumption}; and
+Theorem~\ref{thm:dav}. The search behind this sentence was limited: generic web searches for
+conditional or unconditional existence results for Carmichael numbers of order at least three and
+for smooth values of $p^2+p+1$ at primes, the papers citing \cite{How} that a citation index lists,
+and the preprints on Carmichael numbers and Agrawal's conjecture posted in December 2026 that we
+know of. It is not a systematic review of the literature.
+
+\subsection{Formal verification, and the plan of the paper}
+
+The theorems of this paper, and the lemmas they rest on, have been stated and proved in Lean~4 with
+Mathlib, and the proofs have been accepted by the verifier of the Prove2Me platform; they also compile with
+the standard Lean toolchain, with GRH as an
+explicit hypothesis (Section~\ref{sec:formal}). Section~\ref{sec:howe} treats Howe's criterion and
+the local condition at order three, Section~\ref{sec:agr} Agrawal's congruence,
+Section~\ref{sec:grh} the consequences of GRH, Section~\ref{sec:subset} subset products,
+Section~\ref{sec:colour} the compatible subfamilies, and Section~\ref{sec:counts} the counts and the
+proofs of Theorems~\ref{thm:rigid}--\ref{thm:443}. Section~\ref{sec:G} gives Howe's construction under
+GRH and the range of his assumption, Section~\ref{sec:dav} the form without GRH, and
+Section~\ref{sec:hyp} remarks on the hypotheses.
+
+\subsection*{Notation}
+The letters $p$, $q$, $\ell$ denote primes. $\omega(k)$ is the number of distinct prime factors of
+$k$, $\varphi$ is Euler's function, and $\log$ is the natural logarithm. For a finite set $B$ of
+integers, $\prod B$ is the product of its elements ($\prod\emptyset=1$). For a complex number $z$
+with $|z|=1$ we write $\nm{z}:=|\arg z|/(2\pi)$ with $\arg z\in(-\pi,\pi]$; if $z=\ee^{2\pi it}$, then
+$\nm z$ is the distance from $t$ to the nearest integer, so $\nm{zw}\le\nm z+\nm w$ and
+$\nm{z^k}\le k\nm z$. For a subgroup $D$ of $(\Z/M\Z)^\times$, a \emph{character} of $D$ is a
+homomorphism $\psi:D\to\C^\times$, and for an integer $a$ prime to $M$ with $a\bmod M\in D$ we
+write $\psi(a)$ for $\psi(a\bmod M)$. ``For all large $x$'' means ``for all $x\ge x_0$'', where $x_0$
+may depend on every quantity fixed before $x$.
+
+\section{Howe's criterion and the local condition at order three}\label{sec:howe}
+
+\begin{theorem}[Howe {\cite[Theorem~1]{How}}]\label{thm:howe}
+``Let $m$ and $n$ be positive integers with $n$ composite. Then $n$ is a Carmichael number of order
+$m$ if and only if the following two conditions hold: (i) $n$ is squarefree; (ii) for every prime
+divisor $p$ of $n$ and for every integer $r$ with $1\le r\le m$, there is an integer $i\ge0$ such
+that $n\equiv p^i \bmod (p^r-1)$.''
+\end{theorem}
+
+We use Howe's proof as published. For a prime $p$ we write $\mathrm{L}_m(p,n)$ for condition (ii) at
+$p$: for every $1\le r\le m$ there is $i\ge0$ with $n\equiv p^i\pmod{p^r-1}$. Following Howe
+\cite[Section~3]{How}, for integers $m,L\ge1$ let $P(m,L)$ be the set of primes $p\nmid L$ with
+$p^r-1\mid L$ for every $1\le r\le m$, and $C(m,L)$ the set of squarefree integers $n>1$ with
+$n\equiv1\pmod L$ all of whose prime factors lie in $P(m,L)$.
+
+\begin{lemma}[Howe's construction]\label{lem:howecon}
+Let $m,L\ge1$. Every element of $C(m,L)$ that is not prime is a rigid Carmichael number of order $m$.
+\end{lemma}
+
+\begin{proof}
+Let $n\in C(m,L)$ be composite, $p\mid n$ and $1\le r\le m$. Then $p^r-1\mid L\mid n-1$, so
+$n\equiv 1=p^0\pmod{p^r-1}$. As $n$ is squarefree, Theorem~\ref{thm:howe} shows that $n$ is a
+Carmichael number of order $m$, and the congruences $n\equiv1\pmod{p^r-1}$ make it rigid.
+\end{proof}
+
+This is Howe's argument \cite[p.~1714]{How}. The hypothesis that $n$ is not prime is needed only for
+$m=1$: for instance $3\in C(1,2)$. For $m\ge2$ an element of $C(m,L)$ cannot be prime, since $p\equiv
+1\pmod L$ and $p^2-1\mid L$ would give $p^2-1\le p-1$.
+
+\begin{proposition}[The local condition at order three]\label{prop:local}
+Let $p$ be a prime and $N_p:=(p+1)(p^3-1)$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $\lcm(p-1,p^2-1,p^3-1)=N_p$; in particular $N^{(3)}_p=N_p$.
+\item For every integer $n\ge0$, $\mathrm{L}_3(p,n)$ holds if and only if there are $a\in\{0,1\}$ and
+$b\in\{0,1,2\}$ with $n\equiv p^a\pmod{p^2-1}$ and $n\equiv p^b\pmod{p^3-1}$.
+\item Exactly $6$ integers $0\le x<N_p$ satisfy $\mathrm{L}_3(p,x)$.
+\item A natural number $t$ satisfies ``$\mathrm{L}_3(p,x+t)\Leftrightarrow\mathrm{L}_3(p,x)$ for
+every natural number $x$'' if and only if $N_p\mid t$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) $p-1$ divides $p^2-1$, and $\gcd(p^2-1,p^3-1)=p^{\gcd(2,3)}-1=p-1$. Hence
+$\lcm(p^2-1,p^3-1)=(p^2-1)(p^3-1)/(p-1)=N_p$.
+
+(b) Since $p^2\equiv1\pmod{p^2-1}$, the powers of $p$ modulo $p^2-1$ are $1$ and $p$; since
+$p^3\equiv1\pmod{p^3-1}$, those modulo $p^3-1$ are $1,p,p^2$. So the conditions at $r=2$ and $r=3$
+are the two congruences of (b). The condition at $r=1$ is $n\equiv1\pmod{p-1}$, and it follows from
+the condition at $r=2$, because $p-1\mid p^2-1$ and $p^a\equiv1\pmod{p-1}$.
+
+(c) The two moduli have greatest common divisor $p-1$, and $p^a\equiv1\equiv p^b\pmod{p-1}$. By the
+Chinese remainder theorem for moduli that are not coprime, each pair $(a,b)$ determines exactly one
+class modulo $\lcm(p^2-1,p^3-1)=N_p$. Different $a$ give different classes modulo $p^2-1$, because
+$1<p<p^2-1$, and different $b$ give different classes modulo $p^3-1$, because
+$1<p<p^2<p^3-1$. So the six classes are distinct, and by (b) they are all the solutions.
+
+(d) If $N_p\mid t$ the condition holds, since $\mathrm{L}_3(p,x)$ depends only on $x\bmod N_p$ by (b)
+and (a). Conversely, let $\cC_p\subseteq\Z/N_p\Z$ be the set of the six classes, and suppose
+$\cC_p+t=\cC_p$. Let $r\in\{2,3\}$, $q:=p^r-1$, and let $A_r$ be the image of $\cC_p$ in $\Z/q\Z$;
+since every pair $(a,b)$ occurs, $A_2=\{1,p\}$ and $A_3=\{1,p,p^2\}$, of $r$ elements, and $A_r+t=A_r$.
+Then $A_r$ is a union of cosets of the subgroup $H$ of $\Z/q\Z$ generated by $t$, so $|H|$ divides
+both $q$ and $r$. Suppose $|H|>1$, so that $|H|=r$ and $A_r$ is a single coset of $H$. Then every
+difference of two elements of $A_r$ lies in $H=\{0,q/r,\dots,(r-1)q/r\}$; in particular $p-1$ is
+congruent to a non-zero multiple of $q/r$. But $0<p-1<q/r$: for $r=2$ because $q/2=(p-1)(p+1)/2$,
+and for $r=3$ because $q/3=(p-1)(p^2+p+1)/3$. This is impossible, so $|H|=1$, that is, $q\mid t$. So
+$p^2-1$ and $p^3-1$ divide $t$, and so does their least common multiple $N_p$.
+\end{proof}
+
+The rigid class is $(a,b)=(0,0)$, and $(a,b)=(1,1)$ is $n\equiv p\pmod{N_p}$, the condition defining
+integers of Frobenius type. Part (d) says that there is no modulus smaller than $N_p$ that controls
+the local condition at $p$: whatever class is chosen, all of $p-1$, $p+1$ and $p^2+p+1$ enter.
+
+\begin{lemma}\label{lem:frobprop}
+Every integer of Frobenius type is a Carmichael number of order three, is not a rigid Carmichael
+number of order three, and is a Williams number.
+\end{lemma}
+
+\begin{proof}
+Let $n$ be of Frobenius type and $p\mid n$. For $r=1,2,3$, $p^r-1$ divides $N_p$, so
+$n\equiv p\pmod{p^r-1}$: condition (ii) of Theorem~\ref{thm:howe} holds with $i=1$, and $n$ is
+squarefree and composite, so $n$ is a Carmichael number of order three. It is not rigid, since a
+rigid $n$ would have $p\equiv n\equiv1\pmod{p^2-1}$, which is impossible as $0<p-1<p^2-1$. Being
+squarefree and composite, $n$ has an odd prime factor $q$, and $N_q$ is even, so $n\equiv q\pmod 2$
+is odd. Finally $p-1$ and $p+1$ divide $N_p$, so $n\equiv p\equiv1\pmod{p-1}$ and
+$n\equiv p\equiv-1\pmod{p+1}$.
+\end{proof}
+
+\section{Agrawal's congruence}\label{sec:agr}
+
+\begin{lemma}\label{lem:frobcong}
+Let $n\ge1$ be squarefree, $r\ge1$ with $\gcd(n,r)=1$, and $f\ge0$, and suppose that every prime
+$p\mid n$ satisfies $r\mid p^f-1$ and $p^f-1\mid n-p$. Then for every integer $a$, $X^r-1$ divides
+$(X+a)^n-(X^n+a)$ in $(\Z/n\Z)[X]$.
+\end{lemma}
+
+\begin{proof}
+Put $G:=(X+a)^n-(X^n+a)$. Since $X^r-1$ is monic, division with remainder by it is defined over every
+commutative ring and commutes with reduction modulo a prime $p\mid n$. As $n$ is squarefree, an
+element of $\Z/n\Z$ vanishes when it vanishes modulo every $p\mid n$. So it suffices to show that
+$X^r-1$ divides $G$ in $\F_p[X]$ for every prime $p\mid n$ (for $n=1$ there is nothing to prove).
+
+Let $p\mid n$. If $f=0$, then $0\mid n-p$ gives $n=p$, and $G=(X+a)^p-X^p-a=0$ in $\F_p[X]$. Let
+$f\ge1$. Since $p\nmid r$, the polynomial $X^r-1$ is separable over $\F_p$, and since $r\mid p^f-1$,
+all its roots lie in $\F_{p^f}$. Write $n=p+k(p^f-1)$ with $k\ge0$. Every $y\in\F_{p^f}$ satisfies
+$y^n=y^p$: for $y\ne0$ because $y^{p^f-1}=1$, and for $y=0$ trivially. For a root $\zeta$ of
+$X^r-1$ we get $(\zeta+a)^n=(\zeta+a)^p=\zeta^p+a$ and $\zeta^n+a=\zeta^p+a$, so $G(\zeta)=0$. Hence
+the separable polynomial $X^r-1$ divides $G$ in $\F_{p^f}[X]$, and therefore in $\F_p[X]$.
+\end{proof}
+
+\begin{proposition}\label{prop:cubic}
+Let $r$ be a prime and $c$ an integer with $0\le c<r$, $c^3\equiv1\pmod r$ and $c\ne1$. Let $n$ be
+squarefree and composite, and suppose that every prime $p\mid n$ satisfies $p\equiv c\pmod r$ and
+$p^3-1\mid n-p$. Then $n\equiv c\pmod r$, and $n$ is a counterexample to Agrawal's conjecture at $r$.
+\end{proposition}
+
+\begin{proof}
+Since $0^3\not\equiv1$, $c\ne0$, so no prime factor of $n$ equals $r$ and $\gcd(n,r)=1$. Every
+$p\mid n$ has $p^3\equiv c^3\equiv1\pmod r$, so Lemma~\ref{lem:frobcong} applies with $f=3$; with
+$a=-1$ it gives $\mathrm{H}(n,r)$. For any prime $p\mid n$ we have $n\equiv p\pmod{p^3-1}$ and
+$r\mid p^3-1$, so $n\equiv p\equiv c\pmod r$. If $n^2\equiv1\pmod r$, then $c^2\equiv1$, and with
+$c^3\equiv1$ this gives $c\equiv1\pmod r$, so $c=1$, which is excluded. So $n^2\not\equiv1\pmod r$.
+\end{proof}
+
+The hypotheses force $c$ to have order $3$ in $(\Z/r\Z)^\times$, hence $r\equiv1\pmod 3$. For
+$r=7$, $c\in\{2,4\}$.
+
+\section{Sums over primes under GRH}\label{sec:grh}
+
+For a smooth function $u$ with compact support in $(0,\infty)$ put
+$\hat u(s)=\int_0^\infty u(v)v^{s-1}\,dv$, an entire function; three integrations by parts give
+\begin{equation}\label{eq:mellin}
+|\hat u(s)|\le C'_u(1+|s|)^{-3}\qquad(\tfrac12\le\re s\le2).
+\end{equation}
+
+\begin{lemma}\label{lem:grh}
+Assume GRH. Let $u$ be a smooth function with compact support in $(0,\infty)$. There is a constant
+$C_u$ such that for every Dirichlet character $\chi$ modulo $q\ge1$ and every $Y\ge\ee^4$,
+\[
+\Bigl|\sum_p u(p/Y)(\log p)\chi(p)-\delta_\chi\,\hat u(1)\,Y\Bigr|\le C_u\sqrt Y(\log Y)^2\log(3q),
+\]
+where $\delta_\chi=1$ if $\chi$ is principal and $\delta_\chi=0$ otherwise.
+\end{lemma}
+
+\begin{proof}
+\emph{Step 1: logarithmic derivatives.} We use the Borel--Carath\'eodory theorem \cite{Tit} in the
+following form: if $f$ is analytic in the disc $|z-z_0|<R$, $f(z_0)=0$ and $\re f\le A$ there, then
+\begin{equation}\label{eq:BC}
+|f'(z)|\le\frac{8AR}{(R-|z-z_0|)^2}\qquad(|z-z_0|<R).
+\end{equation}
+Indeed, with $\varrho=|z-z_0|$, every $w$ with $|w-z|=(R-\varrho)/2$ has $|w-z_0|\le(R+\varrho)/2$,
+so the theorem gives $|f(w)|\le2A\frac{(R+\varrho)/2}{(R-\varrho)/2}\le\frac{4AR}{R-\varrho}$, and
+Cauchy's estimate on the circle $|w-z|=(R-\varrho)/2$ gives \eqref{eq:BC}.
+
+Let $\chi$ be non-principal modulo $q$, $\tau\in\R$, $z_0=2+i\tau$ and $R=\frac32$. Partial summation
+and $|\sum_{n\le t}\chi(n)|\le q$ give $|L(z,\chi)|\le q|z|/\re z$ for $\re z>0$. By GRH,
+$L(z,\chi)\ne0$ for $\re z>\frac12$ (if $\chi$ is induced by a primitive $\chi^*$, the two
+$L$-functions differ by finitely many factors $1-\chi^*(p)p^{-z}$, which vanish only on $\re z=0$).
+So $f(z)=\log L(z,\chi)-\log L(z_0,\chi)$ is analytic in $|z-z_0|<\frac32$. There $|z|\le\frac72+|\tau|$
+and $\re z>\frac12$, and $|L(z_0,\chi)|^{-1}\le\zeta(2)$, so
+\[
+\re f(z)\le\log\bigl(2q(\tfrac72+|\tau|)\bigr)+\log\zeta(2)\le3\log\bigl(q(3+|\tau|)\bigr)=:A.
+\]
+For $s=\sigma_0+i\tau$ with $\frac12+\frac1{\log Y}\le\sigma_0\le2$ we have $R-|s-z_0|=\sigma_0-\frac12\ge
+1/\log Y$, and \eqref{eq:BC} gives
+\begin{equation}\label{eq:logder}
+\Bigl|\frac{L'}L(\sigma_0+i\tau,\chi)\Bigr|\le36(\log Y)^2\log\bigl(q(3+|\tau|)\bigr).
+\end{equation}
+For the zeta function put $g(z)=(z-1)\zeta(z)$, entire, with $g(1)=1$ and, by GRH, no zeros in
+$\re z>\frac12$. From $\zeta(z)=\frac z{z-1}-z\int_1^\infty\{t\}t^{-z-1}\,dt$ ($\re z>0$) we get
+$|g(z)|\le|z|+|z||z-1|/\re z\le4(3+|\tau|)^2$ in the disc, and $|g(z_0)|\ge|\zeta(2+i\tau)|\ge\zeta(2)^{-1}$.
+The same argument with $f=\log g-\log g(z_0)$ and $A=4\log(3+|\tau|)$ gives
+\begin{equation}\label{eq:logderzeta}
+\Bigl|\frac{\zeta'}\zeta(\sigma_0+i\tau)+\frac1{\sigma_0+i\tau-1}\Bigr|\le48(\log Y)^2\log(3+|\tau|).
+\end{equation}
+If $\chi_0$ is principal modulo $q$, then $\frac{L'}L(s,\chi_0)=\frac{\zeta'}\zeta(s)+\sum_{p\mid q}
+\frac{\log p}{p^s-1}$, and the sum is at most $\sum_{p\mid q}\frac{\log p}{\sqrt p-1}\le\frac52\log q$ in
+absolute value for $\re s\ge\frac12$.
+
+\emph{Step 2: the contour.} With the von Mangoldt function $\Lambda$, Mellin inversion gives
+\[
+\sum_{n\ge1}\Lambda(n)\chi(n)u(n/Y)=\frac1{2\pi i}\int_{\re s=2}-\frac{L'}L(s,\chi)\,\hat u(s)\,Y^s\,ds.
+\]
+We move the line of integration to $\re s=\sigma_1:=\frac12+\frac1{\log Y}\le\frac34$; by
+\eqref{eq:mellin}, \eqref{eq:logder} and \eqref{eq:logderzeta} the integrand tends to $0$ on
+horizontal segments. If $\chi$ is non-principal there is no pole, and since $Y^{\sigma_1}=\ee\sqrt Y$
+the new integral is at most
+\[
+\frac{\ee\sqrt Y}{2\pi}\,36(\log Y)^2C'_u\int_{-\infty}^\infty\frac{\log q+\log(3+|t|)}{(1+|t|)^3}\,dt\ \ll_u\
+\sqrt Y(\log Y)^2\log(3q).
+\]
+If $\chi=\chi_0$, the simple pole of $-\frac{L'}L(s,\chi_0)$ at $s=1$, with residue $1$, contributes
+$\hat u(1)Y$, and on the new line, where $|s-1|\ge\frac14$,
+$|\frac{L'}L(s,\chi_0)|\le4+48(\log Y)^2\log(3+|t|)+\frac52\log q$; the integral is bounded as before.
+
+\emph{Step 3: prime powers.} The terms $n=p^j$ with $j\ge2$ contribute at most
+$\max|u|\sum_{p^j\le c_uY,\,j\ge2}\log p\ll_u\sqrt Y$, where the support of $u$ lies in $(0,c_u]$.
+\end{proof}
+
+\begin{lemma}[A prime in a residue class]\label{lem:prime}
+Assume GRH. There is $Z_0$ such that for every integer $L\ge2$, every integer $g$ prime to $L$ and
+every real $Z\ge Z_0$ there is a prime $p_0\equiv g\pmod L$ with $(LZ)^6/2<p_0<(LZ)^6$.
+\end{lemma}
+
+\begin{proof}
+Fix a smooth $v\ge0$, not identically $0$, with compact support in $(\frac12,1)$, and let $C_v$ be the
+constant of Lemma~\ref{lem:grh}. Let $Z\ge1$ and $x:=(LZ)^6$, so that $L\le x^{1/6}$ and $x\ge 64$.
+By orthogonality of the characters modulo $L$ (which vanish at the primes dividing $L$),
+\[
+\sum_{p\equiv g\,(L)}v(p/x)\log p=\frac1{\varphi(L)}\sum_{\chi\bmod L}\overline\chi(g)\sum_pv(p/x)(\log
+p)\chi(p).
+\]
+By Lemma~\ref{lem:grh}, if $x\ge\ee^4$, the principal character contributes at least
+$\hat v(1)x-C_v\sqrt x(\log x)^2\log(3L)$ to the inner sums, and each of the other $\varphi(L)-1$
+characters at most $C_v\sqrt x(\log x)^2\log(3L)$ in absolute value. As $\varphi(L)\le L\le x^{1/6}$
+and $\log(3L)\le2\log x$, the left-hand side is at least
+$\varphi(L)^{-1}\bigl(\hat v(1)x-2C_vx^{2/3}(\log x)^3\bigr)$, which is positive once $x$ exceeds a
+bound depending on $v$ only. Since $x\ge(2Z)^6$, this holds for $Z\ge Z_0$, with $Z_0\ge1$ depending
+on $v$ only. Then some prime $p_0\equiv g\pmod L$ has $v(p_0/x)\ne0$, so $x/2<p_0<x$.
+\end{proof}
+
+We fix a smooth $u:(0,\infty)\to[0,1]$ with support in $(\frac13,2)$ and $u=1$ on $[\frac12,1]$, let
+$C_u$ be its constant from Lemma~\ref{lem:grh}, and put $C_1:=\max(48,16C_u)$.
+
+\begin{lemma}[A large subset with no character close to $1$]\label{lem:gap}
+Assume GRH. There is $X_1$ with the following property. Let $x\ge X_1$, let $M\ge2$ be an integer,
+and let $P$ be a non-empty finite set of primes in $(x/2,x]$, each prime to $M$, with
+\begin{equation}\label{eq:gaphyp}
+\sqrt x(\log x)^2\log(Mx)\le|P|/C_1.
+\end{equation}
+Then there is $S\subseteq P$ with $|S|\ge|P|/2$ such that, if $D$ is the subgroup of
+$(\Z/M\Z)^\times$ generated by the residues of the elements of $S$, every non-trivial character $\psi$
+of $D$ satisfies
+\[
+\sum_{p\in S}\nm{\psi(p)}\ \ge\ |S|\cdot\frac{|P|}{100\,C_1\,x\log x}.
+\]
+\end{lemma}
+
+\begin{proof}
+Put $N:=|P|$, $G:=(\Z/M\Z)^\times$, $E:=\sqrt x(\log x)^2\log(Mx)$, $r_0:=1/(100\log x)$ and
+$K:=C_1x/N$; then $K\ge C_1$, because $N\le x$. We take $X_1\ge 2\ee^4$; for $x\ge X_1$ we then have
+$\log(3M)\le\log(Mx)$, $\log(x/2)\ge1$ and $2\pi r_0\le\frac12$. For $T\subseteq P$ let
+$D_T\le G$ be the subgroup generated by $T$, and for a character $\psi$ of $D_T$ put
+$d_T(\psi):=|T|^{-1}\sum_{p\in T}\nm{\psi(p)}$ and $U_T:=\{\psi: d_T(\psi)\le r_0\}$.
+
+\emph{Step 1: if $|T|\ge N/2$, then $[G:D_T]\le K$ and $|U_T|\le K$.} Let $\chi_1,\dots,\chi_j$ be
+distinct characters of $G$ with $\sum_{p\in T}\nm{\chi_i(p)}\le r_0|T|$ for each $i$. For $|z|=1$ we
+have $\re z\ge1-2\pi\nm z$ (as $1-\cos\theta\le|\theta|$ for $|\theta|\le\pi$), so
+$\sum_{p\in T}\re\sum_i\chi_i(p)\ge j|T|(1-2\pi r_0)\ge j|T|/2$. For $p\in T$ we have $u(p/x)=1$ and
+$\log p/\log(x/2)\ge1$, and all terms below are non-negative, so by Cauchy--Schwarz
+\[
+\Bigl(\frac{j|T|}2\Bigr)^2\le|T|\sum_{p\in T}\Bigl|\sum_i\chi_i(p)\Bigr|^2\le\frac{|T|}{\log(x/2)}
+\sum_{i,i'}\sum_pu(p/x)(\log p)\,\chi_i\overline{\chi_{i'}}(p).
+\]
+For $i=i'$ the inner sum is at most $\sum_{p<2x}\log p\le2x\log4<3x$, by Chebyshev's bound
+$\prod_{p\le y}p\le4^y$. For $i\ne i'$, $\chi_i\overline{\chi_{i'}}$ is a non-principal character
+modulo $M$, and the inner sum is at most $C_u\sqrt x(\log x)^2\log(3M)\le C_uE\le N/16$ in absolute
+value, by Lemma~\ref{lem:grh} and \eqref{eq:gaphyp}. Hence $j^2|T|/4\le(3xj+j^2N/16)/\log(x/2)$; with
+$|T|\ge N/2$ and $\log(x/2)\ge1$ this gives $j(N/8-N/16)\le3x$, that is $j\le48x/N\le K$. Applied to
+the characters of $G$ trivial on $D_T$ (where the sums vanish; there are $[G:D_T]$ of them), and to
+one extension to $G$ of each $\psi\in U_T$ (characters of a subgroup of a finite abelian group
+extend, and distinct $\psi$ have distinct extensions), this proves Step 1.
+
+\emph{Step 2: removing subgroups of characters close to $1$.} Put $T_0:=P$. As long as $U_{T_i}$
+contains a non-trivial subgroup $W$ of the character group of $D_{T_i}$, choose one and put
+$T_{i+1}:=\{p\in T_i:\psi(p)=1\text{ for all }\psi\in W\}$. For a removed $p$ the map $\psi\mapsto\psi(p)$
+is a non-trivial homomorphism from $W$ onto the group of $l$-th roots of unity for some $l\ge2$, each
+value being taken $|W|/l$ times, so
+\[
+\sum_{\psi\in W}\nm{\psi(p)}=\frac{|W|}{l}\sum_{k=0}^{l-1}\Bigl\|\frac kl\Bigr\|=|W|\frac{\lfloor
+l^2/4\rfloor}{l^2}\ge\frac29|W| .
+\]
+Summing over the removed $p$ and comparing with $\sum_{\psi\in W}\sum_{p\in T_i}\nm{\psi(p)}\le|W|r_0|T_i|$
+gives $|T_i\setminus T_{i+1}|\le\frac92r_0|T_i|\le\frac92r_0N$. Every element of $D_{T_{i+1}}$ lies in
+the kernel of every $\psi\in W$, and some $\psi\in W$ is non-trivial, so $D_{T_{i+1}}$ is a proper
+subgroup of $D_{T_i}$ and $[G:D_{T_{i+1}}]\ge2[G:D_{T_i}]$; hence $[G:D_{T_i}]\ge 2^i$. Let
+$i^*:=\lfloor\log_2K\rfloor+1\le\log_2(2C_1x)$. Enlarging $X_1$ (depending on $C_1$ only) we may
+assume $\frac92r_0i^*\le\frac12$, since $\frac92r_0\log_2(2C_1x)\to\frac{9}{200\log2}<0.07$. Then
+$|T_i|\ge N(1-\frac92r_0i)\ge N/2$ for every $i\le i^*$ that is reached, so Step 1 gives
+$2^i\le[G:D_{T_i}]\le K$, that is $i\le\log_2K<i^*$. Hence the process stops at some $i<i^*$; put
+$S:=T_i$ and $D:=D_S$. Then $|S|\ge N/2$ and $U_S$ contains no non-trivial subgroup.
+
+\emph{Step 3: the gap.} Let $\psi\ne1$ be a character of $D$ with $d_S(\psi)<r_0/K$, and put
+$k:=\lfloor K\rfloor\ge1$. For $0\le i\le k$, $d_S(\psi^i)\le i\,d_S(\psi)<r_0$, so
+$\psi^0,\dots,\psi^k\in U_S$. If these are distinct, $|U_S|\ge k+1>K$, against Step 1. Otherwise
+$\psi$ has order at most $k$, and the non-trivial subgroup generated by $\psi$ lies in $U_S$, against
+Step 2. So $d_S(\psi)\ge r_0/K=N/(100C_1x\log x)$ for every $\psi\ne1$.
+\end{proof}
+
+\section{Subset products}\label{sec:subset}
+
+\begin{lemma}[Chernoff]\label{lem:chernoff}
+Let $Y$ be a finite sum of independent random variables with values in $\{0,1\}$, $\mu:=\Ex Y>0$ and
+$0<\delta\le1$. Then $\Prob[Y>(1+\delta)\mu]\le\ee^{-\delta^2\mu/3}$ and
+$\Prob[Y<(1-\delta)\mu]\le\ee^{-\delta^2\mu/2}$.
+\end{lemma}
+
+\begin{proof}
+This is standard \cite[Chapter~4]{MU}; we recall the argument. If $Y=\sum Y_i$ with
+$\Prob[Y_i=1]=\rho_i$, then $\Ex\ee^{tY}=\prod(1-\rho_i+\rho_i\ee^t)\le\exp(\mu(\ee^t-1))$ for real $t$.
+With $t=\log(1+\delta)$, Markov's inequality gives $\Prob[Y\ge(1+\delta)\mu]\le\exp(\mu(\delta-
+(1+\delta)\log(1+\delta)))$, and $(1+\delta)\log(1+\delta)-\delta\ge\delta^2/3$ on $[0,1]$ (the
+difference vanishes at $0$, and its derivative $\log(1+\delta)-2\delta/3$ is non-negative on $[0,1]$,
+being concave with non-negative values at $0$ and $1$). For $\delta<1$, Markov's inequality applied
+to $\ee^{-tY}$ with $t=-\log(1-\delta)$ gives
+$\Prob[Y\le(1-\delta)\mu]\le\exp(-\mu(\delta+(1-\delta)\log(1-\delta)))$, and
+$\delta+(1-\delta)\log(1-\delta)\ge\delta^2/2$ (the derivative of the difference is
+$-\log(1-\delta)-\delta\ge0$). For $\delta=1$ the event $Y<0$ is empty.
+\end{proof}
+
+\begin{lemma}[Many subsets with product $1$]\label{lem:subset}
+Let $M\ge2$, let $S$ be a finite set of positive integers prime to $M$, and let $D$ be the subgroup of
+$(\Z/M\Z)^\times$ generated by the residues of the elements of $S$. Let $\gamma>0$, $0<\delta\le1$,
+and let $k\ge1$ be an integer with
+\[
+2k\le|S|,\qquad\log(8M)\le4\gamma^2k,\qquad\log(8M)\le\delta^2k/3.
+\]
+Suppose that every non-trivial character $\psi$ of $D$ satisfies $\sum_{p\in S}\nm{\psi(p)}\ge\gamma|S|$.
+Then at least $(|S|/k)^{(1-\delta)k}/(2M)$ sets $B\subseteq S$ satisfy $\prod B\equiv1\pmod M$ and
+$(1-\delta)k\le|B|\le(1+\delta)k$.
+\end{lemma}
+
+\begin{proof}
+Put $\rho:=k/|S|\le\frac12$, and let $\mathbf B\subseteq S$ contain each element of $S$ independently
+with probability $\rho$. The residue of $\prod\mathbf B$ lies in $D$, so by orthogonality on $D$ and by
+independence
+\[
+\Prob\Bigl[\prod\mathbf B\equiv1\Bigr]=\frac1{|D|}\sum_\psi\Ex\psi\Bigl(\prod\mathbf B\Bigr),\qquad
+\Ex\psi\Bigl(\prod\mathbf B\Bigr)=\prod_{p\in S}\bigl(1-\rho+\rho\psi(p)\bigr),
+\]
+the sum running over the characters of $D$. For $|z|=1$,
+$|1-\rho+\rho z|^2=1-2\rho(1-\rho)(1-\re z)\le\exp(-2\rho(1-\rho)(1-\re z))$, and $1-\re z\ge8\nm z^2$
+(as $\sin(\pi s)\ge2s$ for $0\le s\le\frac12$). For $\psi\ne1$, by Cauchy--Schwarz,
+$\sum_p\nm{\psi(p)}^2\ge\gamma^2|S|$, so with $1-\rho\ge\frac12$
+\[
+\Bigl|\Ex\psi\Bigl(\prod\mathbf B\Bigr)\Bigr|\le\exp\Bigl(-8\rho(1-\rho)\sum_p\nm{\psi(p)}^2\Bigr)\le
+\exp(-4\gamma^2k)\le\frac1{8M}.
+\]
+There are fewer than $|D|$ such $\psi$, so $\Prob[\prod\mathbf B\equiv1]\ge(1-\frac18)/|D|\ge\frac7{8M}$.
+By Lemma~\ref{lem:chernoff}, with $\Ex|\mathbf B|=k$, the probability that $|\mathbf B|<(1-\delta)k$
+or $|\mathbf B|>(1+\delta)k$ is at most $2\ee^{-\delta^2k/3}\le\frac1{4M}$. So with probability at least
+$\frac7{8M}-\frac1{4M}\ge\frac1{2M}$ the set $\mathbf B$ has product $\equiv1\pmod M$ and size in
+$[(1-\delta)k,(1+\delta)k]$. A fixed $B$ of size $b\ge(1-\delta)k$ has probability
+$\rho^b(1-\rho)^{|S|-b}\le\rho^{(1-\delta)k}$, so there are at least
+$\frac1{2M}\rho^{-(1-\delta)k}$ such sets.
+\end{proof}
+
+\section{Compatible subfamilies}\label{sec:colour}
+
+\begin{lemma}\label{lem:few}
+For every $\eps>0$ there is $X_0$ such that $4^{\omega(M)}\le x^\eps$ for every real $x\ge X_0$ and
+every integer $1\le M\le x^5$.
+\end{lemma}
+
+\begin{proof}
+Let $R\ge2$ be an integer with $\log R\ge10\log4/\eps$, and $X_0:=\exp(2R\log4/\eps)$. At most $R$
+prime factors of $M$ are at most $R$, and if $k_1$ of them exceed $R$, then $R^{k_1}\le M\le x^5$.
+Hence $\omega(M)\log4\le R\log4+5\log4\cdot\log x/\log R\le\frac\eps2\log x+\frac\eps2\log x$ for
+$x\ge X_0$.
+\end{proof}
+
+\begin{lemma}\label{lem:lift}
+Let $\ell\ne3$ be a prime, $k\ge0$, and let $p,q$ be integers with $\ell\mid q-p$, $\ell^k\mid p^3-1$ and
+$\ell^k\mid q^3-1$. Then $\ell^k\mid q-p$.
+\end{lemma}
+
+\begin{proof}
+For $k=0$ there is nothing to prove. For $k\ge1$, $\ell^k$ divides $(q^3-1)-(p^3-1)=(q-p)(q^2+qp+p^2)$,
+and $q^2+qp+p^2\equiv3p^2\pmod\ell$ is prime to $\ell$, because $\ell\ne3$ and $\ell\nmid p$ (as $\ell\mid
+p^3-1$). So $\ell^k\mid q-p$.
+\end{proof}
+
+\begin{lemma}[Colourings]\label{lem:colour}
+Let $K\ge1$ be an integer, $P$ a finite set, and for each $p\in P$ let $W(p)$ be a finite set of
+natural numbers and $\mathrm{res}(\ell,p)$ a natural number for each $\ell$. Suppose that for every
+$\ell$ the set $\{\mathrm{res}(\ell,p):p\in P,\ \ell\in W(p)\}$ has at most $K$ elements. Then there
+is $P_1\subseteq P$ such that $\mathrm{res}(\ell,p)=\mathrm{res}(\ell,q)$ whenever $p,q\in P_1$ and
+$\ell\in W(p)\cap W(q)$, and
+\[
+\sum_{p\in P}K^{-|W(p)|}\le|P_1| .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\Lambda:=\bigcup_pW(p)$, a finite set, and for $\ell\in\Lambda$ let $R_\ell$ be the set of the
+hypothesis, so that $1\le|R_\ell|\le K$. Choose $c=(c_\ell)_{\ell\in\Lambda}$ uniformly at random in
+$\prod_\ell R_\ell$, and let $P_1(c)$ be the set of $p\in P$ with $\mathrm{res}(\ell,p)=c_\ell$ for
+every $\ell\in W(p)$; it has the required consistency. Since $\mathrm{res}(\ell,p)\in R_\ell$ and the
+coordinates are independent, $\Prob[p\in P_1(c)]=\prod_{\ell\in W(p)}|R_\ell|^{-1}\ge K^{-|W(p)|}$. So
+$\Ex|P_1(c)|\ge\sum_pK^{-|W(p)|}$, and some $c$ gives a set at least as large as the mean.
+\end{proof}
+
+\begin{lemma}[Chinese remainder theorem]\label{lem:crt}
+Let $Q$ be a finite set of natural numbers and $m(p)\ge1$ for $p\in Q$, and suppose that
+$p\equiv q\pmod{\gcd(m(p),m(q))}$ for all $p,q\in Q$. Then there is a natural number $g$ with
+$g\equiv p\pmod{m(p)}$ for every $p\in Q$.
+\end{lemma}
+
+\begin{proof}
+For each prime $\ell$ dividing some $m(p)$ choose $p_\ell\in Q$ with $v_\ell(m(p_\ell))$ maximal, and
+let $g$ satisfy $g\equiv p_\ell\pmod{\ell^{v_\ell(m(p_\ell))}}$ for all these $\ell$. For $p\in Q$ and
+$e:=v_\ell(m(p))$ we have $e\le v_\ell(\gcd(m(p),m(p_\ell)))$, so $g\equiv p_\ell\equiv p\pmod{\ell^e}$;
+hence $g\equiv p\pmod{m(p)}$.
+\end{proof}
+
+\begin{lemma}[Compatible subfamilies for $p^3-1$]\label{lem:cubic}
+Let $r$ be a prime and $c$ an integer with $0\le c<r$, $c^3\equiv1\pmod r$ and $c\ne1$, and let
+$\eps>0$. There is $X_0$ such that for every $x\ge X_0$ and every finite set $P_0$ of primes $p\le x$
+with $p\equiv11\pmod{12}$ and $p\equiv c\pmod r$, there are $P_1\subseteq P_0$ with
+$|P_1|\ge x^{-\eps}|P_0|$ and a natural number $g$ with $g\equiv p\pmod{p^3-1}$ for every $p\in P_1$.
+\end{lemma}
+
+\begin{lemma}[Compatible subfamilies for $(p+1)(p^3-1)$]\label{lem:quartic}
+Let $\eps>0$. There is $X_0$ such that for every $x\ge X_0$ and every finite set $P_0$ of primes
+$p\le x$ with $p\equiv11\pmod{72}$, there are $P_1\subseteq P_0$ with $|P_1|\ge x^{-\eps}|P_0|$ and a
+natural number $g$ with $g\equiv p\pmod{(p+1)(p^3-1)}$ for every $p\in P_1$.
+\end{lemma}
+
+\begin{proof}[Proof of Lemmas~\ref{lem:cubic} and~\ref{lem:quartic}]
+Let $F(t)=t^3-1$ in the first case and $F(t)=(t+1)(t^3-1)$ in the second. Let $X_0\ge2$ be the
+constant of Lemma~\ref{lem:few} for $\eps$, and $x\ge X_0$. For $p\in P_0$ we have $1\le F(p)\le2p^4\le
+x^5$. Let $W(p)$ be the set of primes $\ell\ge5$ dividing $F(p)$, and $\mathrm{res}(\ell,p):=p\bmod\ell$.
+If $\ell\in W(p)$, then $p\bmod\ell$ is a root of the reduction of $F$ modulo $\ell$, a non-zero
+polynomial of degree at most $4$; so the hypothesis of Lemma~\ref{lem:colour} holds with $K=4$. That
+lemma and Lemma~\ref{lem:few} (with $|W(p)|\le\omega(F(p))$) give a consistent $P_1$ with
+$|P_1|\ge\sum_{p\in P_0}4^{-\omega(F(p))}\ge x^{-\eps}|P_0|$.
+
+We show that $p\equiv q\pmod{\gcd(F(p),F(q))}$ for $p,q\in P_1$; then Lemma~\ref{lem:crt} gives $g$.
+Let $\ell^e$ divide $F(p)$ and $F(q)$, with $e\ge1$.
+
+\emph{$\ell=2$ and $\ell=3$.} In the first case $p\equiv3\pmod4$ and $p\equiv2\pmod3$, so $p-1\equiv
+2\pmod 4$, $p^2+p+1$ is odd and $p^2+p+1\equiv p-1\equiv1\pmod3$: hence $v_2(p^3-1)=1$ and
+$3\nmid p^3-1$. So $\ell=2$, $e=1$, and $p,q$ are both odd. In the second case $p\equiv3\pmod8$ and
+$p\equiv2\pmod9$, so $v_2(p+1)=2$, $v_2(p-1)=1$, $p^2+p+1$ is odd, $v_3(p+1)=1$ and $3\nmid(p-1)(p^2+p+1)$:
+hence $v_2(F(p))=3$ and $v_3(F(p))=1$, and $p\equiv q\pmod 8$, $p\equiv q\pmod 3$.
+
+\emph{$\ell\ge5$.} Then $\ell\in W(p)\cap W(q)$, so $p\equiv q\pmod\ell$ by consistency. In the first
+case Lemma~\ref{lem:lift} gives $\ell^e\mid q-p$. In the second case, if $\ell\mid p+1$ then
+$p^3-1\equiv-2\not\equiv0\pmod\ell$, so $\ell^e\mid p+1$; also $q\equiv p\equiv-1\pmod\ell$, so likewise
+$\ell^e\mid q+1$, and $\ell^e\mid q-p$. If $\ell\nmid p+1$, then $\ell\nmid q+1$, so $\ell^e$ divides
+$p^3-1$ and $q^3-1$, and Lemma~\ref{lem:lift} applies.
+\end{proof}
+
+\begin{remark}\label{rem:rc}
+The proof of Lemma~\ref{lem:cubic} does not use the condition $p\equiv c\pmod r$ or the hypotheses on
+$r$ and $c$: the conclusion holds for every finite set of primes $p\le x$ with $p\equiv11\pmod{12}$.
+The lemma is stated with these hypotheses because that is the form in which it is used, and in which
+it was formalised. In the proof of Theorem~\ref{thm:agr} the condition $p\equiv c\pmod r$ is used
+elsewhere: it puts the root prime in the class $c$ (Proposition~\ref{prop:engine}) and gives the
+polynomial congruence (Proposition~\ref{prop:cubic}).
+\end{remark}
+
+\section{The counts}\label{sec:counts}
+
+\begin{lemma}[From one height to all heights]\label{lem:interp}
+Let $Q$ be a property of natural numbers and $a,\kappa,e>0$. Suppose that for all large $x$ there are
+an integer $k$ with $x^a\le k\le x^a+1$ and a finite set $\cB$ of natural numbers $n$ with $Q(n)$ and
+$n\le x^{ek}$, such that $|\cB|\ge x^{\kappa k}$. Then for every $\eps>0$ and all large $T$,
+$\#\{n\le T:Q(n)\}\ge T^{\kappa/e-\eps}$.
+\end{lemma}
+
+\begin{proof}
+The function $h(x):=e(x^a+1)\log x$ is continuous and increasing on $[1,\infty)$ and tends to
+infinity. Choose $x_1\ge3$ such that the hypothesis holds for $x\ge x_1$ and $x_1^a\ge\kappa/(e\eps)$.
+For $T\ge\exp h(x_1)$ the intermediate value theorem gives $x\ge x_1$ with $h(x)=\log T$. Every
+$n\in\cB$ then has $n\le x^{ek}\le x^{e(x^a+1)}=T$, so $\#\{n\le T:Q(n)\}\ge|\cB|\ge\exp(\kappa
+x^a\log x)$, while $T^{\kappa/e-\eps}=\exp((\kappa-e\eps)(x^a+1)\log x)$; and $(\kappa-e\eps)(x^a+1)\le
+\kappa x^a$ because $\kappa\le e\eps(x^a+1)$.
+\end{proof}
+
+\begin{proposition}[The count with a root prime]\label{prop:engine}
+Assume GRH. Let $f$ be a function from the positive integers to the natural numbers, $\cC$ a property
+of primes and $r\ge1$, $c$ integers, with:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $f(t)\ge2$ for every integer $t\ge3$, and $f(t)\le2t^4$ for every $t\ge1$;
+\item $\gcd(t,f(t))=1$ for every $t\ge1$, and $f(b)\mid f(a)$ for all $a,b\ge1$ with $a\equiv b\pmod{f(b)}$;
+\item every prime $p$ with $\cC(p)$ has $r\mid f(p)$ and $p\bmod r=c$;
+\item for every $\eps>0$ there is $X_0$ such that for every $x\ge X_0$ and every finite set $P_0$ of
+primes $p\le x$ with $\cC(p)$, there are $P_1\subseteq P_0$ with $|P_1|\ge x^{-\eps}|P_0|$ and a natural
+number $g$ with $g\equiv p\pmod{f(p)}$ for every $p\in P_1$.
+\end{enumerate}
+Let $(\sigma,\beta)$ be admissible and assume $\Sup(\cC,f;\sigma,\beta)$. Then for every $\eps'>0$ and
+all large $T$ at least $T^{1-\sigma-3\beta-\eps'}$ integers $n\le T$ are squarefree and composite and
+satisfy $f(q)\mid n-q$ and $q\bmod r=c$ for every prime $q\mid n$.
+\end{proposition}
+
+\begin{proof}
+Let $\eps'>0$ and fix
+\[
+\eps:=\min\Bigl(\frac{\eps'}{34},\ \frac{1/2-\sigma-\beta}{40},\ \frac{1-\sigma-3\beta}{40}\Bigr),
+\]
+so that $\sigma+\beta+4\eps<\frac12$, $\sigma+3\beta+13\eps<1$, $\kappa:=1-\sigma-3\beta-15\eps>0$
+and $\eps<1$. Put $a:=\sigma+2\beta+9\eps$. Let $x$ be large; each use of ``$x$ large'' below depends
+only on $\sigma,\beta,\eps$, $f$, $\cC$ and the constants of Lemmas~\ref{lem:prime} and~\ref{lem:gap}.
+
+\emph{The pool.} Let $P_0$ be the set of primes $p\in(x/2,x]$ with $\cC(p)$ and $\Pp(f(p))\le x^\sigma$.
+By $\Sup(\cC,f;\sigma,\beta)$, $|P_0|\ge x^{1-\beta-\eps}$. By (iv) there are $P_1\subseteq P_0$ with
+$|P_1|\ge x^{1-\beta-2\eps}$, in particular $P_1\ne\emptyset$, and $g$ with $g\equiv p\pmod{f(p)}$ for
+$p\in P_1$. Let $L:=\lcm_{p\in P_1}f(p)$; then $L\ge2$ by (i), and $g$ is prime to $L$, because $g\equiv
+p$ is prime to $f(p)$ for each $p\in P_1$ by (ii). Every prime power $\ell^{E}\,\|\,L$ divides some
+$f(p)\le2x^4$, and $\ell\le x^\sigma$; so $\log L\le x^\sigma\log(2x^4)\le5x^\sigma\log x$.
+
+\emph{The root prime.} Lemma~\ref{lem:prime} with $Z=x$ gives a prime $p_0\equiv g\pmod L$ with
+$(Lx)^6/2<p_0<(Lx)^6$; so $p_0>x$ and $\log p_0\le6\log(Lx)\le36x^\sigma\log x$. Put $M:=f(p_0)$; then
+$M\ge2$ and $\log M\le\log(2p_0^4)\le150x^\sigma\log x$. For $p\in P_1$, $p_0\equiv g\equiv p\pmod{f(p)}$,
+so $f(p)\mid f(p_0)$ by (ii): hence $L\mid M$. Also $r\mid f(p)\mid L$ and $g\equiv p\pmod{f(p)}$ give
+$p_0\equiv g\equiv p\pmod r$ for any $p\in P_1$, so $p_0\bmod r=c$ by (iii).
+
+\emph{Deleting the primes dividing $M$.} The primes of $P_1$ dividing $M$ exceed $x/2$ and their
+product divides $M$, so there are at most $\log M/\log(x/2)\le300x^\sigma$ of them. As
+$\sigma<1-\beta-2\eps$, this is at most $|P_1|/2$ for $x$ large, and the set $P_2$ of the $p\in P_1$
+with $p\nmid M$ has $N:=|P_2|\ge|P_1|/2\ge x^{1-\beta-3\eps}$. Each $p\in P_2$ is prime to $M$, lies in
+$(x/2,x]$, and has $f(p)\mid M$.
+
+\emph{The gap.} For $x$ large,
+\[
+\sqrt x(\log x)^2\log(Mx)\le151x^{1/2+\sigma}(\log x)^3\le x^{1-\beta-3\eps}/C_1\le N/C_1,
+\]
+because $\frac12+\sigma<1-\beta-3\eps$. Lemma~\ref{lem:gap} gives $S\subseteq
+P_2$ with $|S|\ge N/2\ge x^{1-\beta-3\eps}/2$, and every non-trivial character $\psi$ of the subgroup
+$D$ of $(\Z/M\Z)^\times$ generated by $S$ satisfies $\sum_{p\in S}\nm{\psi(p)}\ge\gamma|S|$ with
+$\gamma:=N/(100C_1x\log x)\ge x^{-\beta-4\eps}$.
+
+\emph{The subsets.} Let $k:=\lceil x^a\rceil$. Then $4\gamma^2k\ge4x^{\sigma+\eps}$ and $\eps^2k/3\ge
+\eps^2x^{\sigma+9\eps}/3$, both at least $\log(8M)$ for $x$ large; and $2k\le4x^a\le|S|$ for $x$
+large, because $a<1-\beta-3\eps$, that is, $\sigma+3\beta+12\eps<1$. Lemma~\ref{lem:subset} with
+$\delta=\eps$ gives a family $\cB$ of at least $(|S|/k)^{(1-\eps)k}/(2M)$ sets $B\subseteq S$ with
+$\prod B\equiv1\pmod M$ and $(1-\eps)k\le|B|\le(1+\eps)k$.
+
+\emph{The integers.} For $B\in\cB$ put $n_B:=p_0\prod B$. It is squarefree, as $p_0>x\ge p$ for
+$p\in B$, and composite, as $|B|\ge1$. At $q=p_0$: $n_B-p_0=p_0(\prod B-1)$ and $M=f(p_0)\mid\prod B-1$.
+At $q=p\in B$: $n_B\equiv p_0\pmod M$, and $f(p)\mid M$, so $n_B\equiv p_0\equiv g\equiv p\pmod{f(p)}$.
+Every prime factor $q$ has $q\bmod r=c$, by (iii) and the choice of $p_0$. Distinct $B$ give distinct
+$n_B=p_0\prod B$.
+
+\emph{Sizes.} $\log n_B\le36x^\sigma\log x+(1+\eps)k\log x\le(1+2\eps)k\log x$ for $x$ large, as
+$36x^\sigma\le\eps k$. Further $|S|/k\ge x^{1-\beta-3\eps}/(4x^a)\ge x^{1-\sigma-3\beta-13\eps}$ and
+$\log(2M)\le\eps k\log x$ for $x$ large, so, as $1-\sigma-3\beta-13\eps\le1$,
+\[
+\log|\cB|\ge\bigl((1-\eps)(1-\sigma-3\beta-13\eps)-\eps\bigr)k\log x\ge\kappa\,k\log x .
+\]
+So for all large $x$ there are $k$ with $x^a\le k\le x^a+1$ and at least $x^{\kappa k}$ integers with the
+required properties, each at most $x^{(1+2\eps)k}$. Lemma~\ref{lem:interp} with $e=1+2\eps$ and
+$\eps'/2$ in place of $\eps$ gives at least $T^{\kappa/(1+2\eps)-\eps'/2}$ of them up to $T$, for all
+large $T$; and $\kappa/(1+2\eps)\ge\kappa(1-2\eps)\ge1-\sigma-3\beta-17\eps\ge1-\sigma-3\beta-\eps'/2$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rigid}]
+(a) Let $\eps'>0$ and $\eps:=\min(\eps'/11,(\frac12-\sigma-\beta)/40,(1-\sigma-3\beta)/40)$. Let $x$ be
+large and let $P_0$ be the set of primes $p\in(x/2,x]$ with $\Pp(N^{(m)}_p)\le x^\sigma$; then
+$|P_0|\ge x^{1-\beta-\eps}$. Let $L:=\lcm_{p\in P_0}N^{(m)}_p$. Every prime factor of $L$ is at most
+$x^\sigma<x/2<p$ for $p\in P_0$, so $p\nmid L$, and $p^r-1\mid N^{(m)}_p\mid L$ for $r\le m$: thus
+$P_0\subseteq P(m,L)$. As $N^{(m)}_p\le\prod_{r\le m}p^r\le x^{m^2}$, $\log L\le m^2x^\sigma\log x$; and
+$L\ge2$. Lemma~\ref{lem:gap} applies to $P_0$ with $M=L$, because
+$\sqrt x(\log x)^2\log(Lx)\le2m^2x^{1/2+\sigma}(\log x)^3\le x^{1-\beta-\eps}/C_1$ for $x$ large; it
+gives $S\subseteq P_0$ with $|S|\ge|P_0|/2$ and the gap $\gamma\ge x^{-\beta-\eps}/(100C_1\log x)\ge
+x^{-\beta-2\eps}$. With $k:=\lceil x^{\sigma+2\beta+5\eps}\rceil$ we have $4\gamma^2k\ge4x^{\sigma+\eps}
+\ge\log(8L)$, $\eps^2k/3\ge\log(8L)$ and $2k\le|S|$ (as $\sigma+3\beta+6\eps<1$) for $x$ large, and
+Lemma~\ref{lem:subset} with $\delta=\eps$ gives at least $(|S|/k)^{(1-\eps)k}/(2L)$ sets $B\subseteq S$
+with $\prod B\equiv1\pmod L$ and $(1-\eps)k\le|B|\le(1+\eps)k$. For such $B$, $n_B:=\prod B$ is
+squarefree, $\equiv1\pmod L$, has all its prime factors in $P(m,L)$, and has $|B|\ge2$ prime factors
+for $x$ large; by Lemma~\ref{lem:howecon} it is a rigid Carmichael number of order $m$. Distinct $B$
+give distinct $n_B\le x^{(1+\eps)k}$. Since $|S|/k\ge x^{1-\sigma-3\beta-7\eps}$ and $\log(2L)\le
+\eps k\log x$ for $x$ large, their number is at least $x^{(1-\sigma-3\beta-9\eps)k}$. Lemma~\ref{lem:interp}
+with $e=1+\eps$ gives, for all large $T$, at least $T^{(1-\sigma-3\beta-9\eps)/(1+\eps)-\eps}\ge
+T^{1-\sigma-3\beta-11\eps}\ge T^{1-\sigma-3\beta-\eps'}$ rigid Carmichael numbers of order $m$ up to $T$.
+
+(b) By Proposition~\ref{prop:local}(a), $N^{(3)}_p=(p+1)(p^3-1)$ for every prime $p$, so the
+hypothesis of (b) is that of (a) at $m=3$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:agr} and Corollary~\ref{cor:seven}]
+Apply Proposition~\ref{prop:engine} with $f(p)=p^3-1$, $\cC(p)$: $p\equiv11\pmod{12}$ and $p\equiv c\pmod
+r$, and the given $r$, $c$. Condition (i) is clear; (ii) holds because $\gcd(p,p^3-1)=1$ and $a\equiv
+b\pmod{b^3-1}$ implies $a^3-1\equiv b^3-1\equiv0$; (iii) holds because $p\equiv c$ gives $p^3\equiv c^3
+\equiv1\pmod r$; (iv) is Lemma~\ref{lem:cubic}. The integers $n$ obtained are squarefree and composite,
+and every prime $q\mid n$ has $q\equiv c\pmod r$ and $q^3-1\mid n-q$. By Proposition~\ref{prop:cubic},
+$n\equiv c\pmod r$ and $n$ is a counterexample to Agrawal's conjecture at $r$. For the corollary take
+$r=7$, $c=2$ ($2^3=8\equiv1\pmod 7$); the conditions $p\equiv11\pmod{12}$ and $p\equiv2\pmod7$ together
+say $p\equiv23\pmod{84}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorems~\ref{thm:frob} and~\ref{thm:443}]
+Apply Proposition~\ref{prop:engine} with $f(p)=(p+1)(p^3-1)$. Condition (i) holds since
+$(p+1)(p^3-1)=p^4+p^3-p-1\le2p^4$, and (ii) as before, since $f(t)\equiv-1\pmod t$ and $a\equiv
+b\pmod{f(b)}$ gives $f(a)\equiv f(b)\equiv0\pmod{f(b)}$, $f$ being a polynomial with integer
+coefficients. For Theorem~\ref{thm:frob} take $\cC(p)$:
+$p\equiv11\pmod{72}$, and $(r,c)=(1,0)$, so that (iii) is empty; (iv) is Lemma~\ref{lem:quartic}. The
+integers obtained are squarefree, composite and satisfy $n\equiv q\pmod{(q+1)(q^3-1)}$ at every prime
+$q\mid n$: they are of Frobenius type, and Lemma~\ref{lem:frobprop} gives the rest. For
+Theorem~\ref{thm:443} take $\cC(p)$: $p\equiv443\pmod{504}$, and $(r,c)=(7,2)$. Since $443\equiv 2
+\pmod 7$, every such $p$ has $p^3\equiv1\pmod 7$, so $7\mid f(p)$, which is (iii); and since $443\equiv
+11\pmod{72}$, Lemma~\ref{lem:quartic} gives (iv). The integers obtained are of Frobenius type, every
+prime factor $q$ is $\equiv2\pmod 7$, and $q^3-1\mid(q+1)(q^3-1)\mid n-q$. Proposition~\ref{prop:cubic}
+with $(r,c)=(7,2)$ and Lemma~\ref{lem:frobprop} give the rest.
+\end{proof}
+
+\begin{remark}[Mixed types]\label{rem:mixed}
+In Proposition~\ref{prop:engine} the root prime always satisfies $n_B\equiv p_0\pmod{f(p_0)}$; for
+$f(p)=(p+1)(p^3-1)$ this says that it is of type $(a,b)=(1,1)$ in the sense of
+Proposition~\ref{prop:local}, and for $f(p)=p^3-1$ that $b=1$. Numbers produced through a root prime are never rigid; rigid numbers come from the proof of
+Theorem~\ref{thm:rigid}, which has no root prime.
+\end{remark}
+
+\section{Howe's construction under GRH}\label{sec:G}
+
+\begin{proposition}\label{prop:G}
+Assume GRH and let $\eta>0$. There is $X_0$ such that the following holds for all integers $m\ge1$
+and $L\ge2$ and every real $x\ge X_0$. If $P$ is a finite set of primes of $P(m,L)$ lying in $(x/2,x]$
+with
+\begin{equation}\label{eq:Gcond}
+x^{1/2+\eta}\log(Lx)\le|P|\qquad\text{and}\qquad x^{2+\eta}\log L\le|P|^3,
+\end{equation}
+then $C(m,L)$ contains an element with at least two prime factors, all of them in $P$.
+\end{proposition}
+
+\begin{proof}
+Put $N:=|P|\ge1$. The primes of $P$ do not divide $L$, so they are prime to $L$. By the first condition,
+$\sqrt x(\log x)^2\log(Lx)\le N/C_1$ as soon as $C_1(\log x)^2\le x^\eta$, which holds for $x$ large
+depending on $\eta$ only. Lemma~\ref{lem:gap} with $M=L$ gives $S\subseteq P$ with $|S|\ge N/2$ and the gap
+$\gamma:=N/(100C_1x\log x)$ for the characters of the group generated by $S$; note $\gamma\le
+1/(100\log x)$. Let $k:=\lceil 2500C_1^2x^2(\log x)^2\log(8L)/N^2\rceil$, so that $4\gamma^2k\ge\log(8L)$;
+since $\gamma<1/100$, also $k\ge12\log(8L)$ and $k\ge4$. We check $2k\le|S|$, for which $k\le N/4$
+suffices. As $\log(8L)\le4\log L$ and $k\le1+10^4C_1^2x^2(\log x)^2\log L/N^2$, it suffices that
+$N^3\ge4N^2+4\cdot10^4C_1^2x^2(\log x)^2\log L$. Here $4N^2\le N^3/2$ because $N\ge x^{1/2}\ge8$, and
+$4\cdot10^4C_1^2x^2(\log x)^2\log L\le N^3/2$ by the second condition as soon as $8\cdot10^4C_1^2(\log
+x)^2\le x^\eta$. Lemma~\ref{lem:subset} with $\delta=\frac12$ (note $\log(8L)\le k/12$) gives a set
+$B\subseteq S$ with $\prod B\equiv1\pmod L$ and $|B|\ge k/2\ge2$. Then $n:=\prod B$ is squarefree,
+$n>1$, $n\equiv1\pmod L$, and its prime factors lie in $P\subseteq P(m,L)$.
+\end{proof}
+
+By Lemma~\ref{lem:howecon} the element found is a rigid Carmichael number of order $m$. The statement is
+empty for $\eta\ge\frac12$, since then the first condition of \eqref{eq:Gcond} exceeds $x\ge|P|$. Up to
+factors $x^{o(1)}$, \eqref{eq:Gcond} asks for $N\ge\max(\sqrt x\log L,\ x^{2/3}(\log L)^{1/3})$, while
+Howe's heuristic \cite[Section~3]{How} expects elements of $C(m,L)$ as soon as $N$ exceeds about
+$\log_2\varphi(L)$. The ratio of the two thresholds is at least $x^{1/2+o(1)}$: it is $x^{1/2+o(1)}$ when
+$\log L\ge x^{1/4}$, and $x^{2/3+o(1)}(\log L)^{-2/3}$ when $\log L\le x^{1/4}$.
+
+Howe's heuristic rests on the following assumption \cite[p.~1714]{How}: ``Suppose $f$ is an element of
+$\Z[x]$ with $f(0)\ne0$. Then there exist real numbers $u$ and $v$ with $1<v<u$ such that for all
+sufficiently large $y$, there are at least $y^v$ primes $q$ less than $y^u$ such that $f(q)$ is
+$y$-smooth.'' (There, $y$-smooth means that every prime divisor is at most $y$.) At order three the
+relevant polynomial is $f(x)=\lcm(x-1,x^2-1,x^3-1)=(x^2-1)(x^2+x+1)$.
+
+\begin{corollary}\label{cor:assumption}
+Assume GRH. Let $u,v$ be real numbers with $1<v<u$,
+\begin{equation}\label{eq:uv}
+\frac vu-\frac1v>\frac12\qquad\text{and}\qquad\frac{3v}u-\frac1v>2,
+\end{equation}
+and suppose that for all large $y$ at least $y^v$ primes $q<y^u$ have every prime factor of
+$(q^2-1)(q^2+q+1)$ at most $y$. Then there are infinitely many rigid Carmichael numbers of order three.
+\end{corollary}
+
+\begin{proof}
+From \eqref{eq:uv} and $u/v>1$ we get $\frac u2<v-\frac uv<v-1$ and $2u<3v-\frac uv<3v-1$, so
+\begin{equation}\label{eq:uvweak}
+v>\frac u2+1\qquad\text{and}\qquad 3v>2u+1 .
+\end{equation}
+Only \eqref{eq:uvweak} and $v>1$ are used below. Choose $\eta>0$ with $\frac u2+1+u\eta<v$ and
+$2u+1+u\eta<3v$, and let $X_0$ be the constant of Proposition~\ref{prop:G} for $\eta$. Let $y$ be large
+and let $Q$ be the set of primes $q<y^u$ with $f(q):=(q^2-1)(q^2+q+1)$ free of prime factors larger than
+$y$; so $|Q|\ge y^v$. At most $y^v/2$ elements of $Q$ are smaller than $y^v/2$, so at least $y^v/2$ lie in
+$[y^v/2,y^u)$. The intervals $(x_j/2,x_j]$ with $x_j=y^u2^{-j}$, $0\le j\le u\log_2y$, cover $[1,y^u]$;
+there are at most $2u\log_2y$ of them, so one of them, say with $x=x_j$, contains a set $P$ of at least
+$y^v/(4u\log_2y)$ primes of $Q\cap[y^v/2,y^u)$. Then $y^v/2\le x\le y^u$.
+
+Let $L:=\lcm_{q\in P}f(q)$. By Proposition~\ref{prop:local}(a), $f(q)=N_q$, so $q^r-1\mid L$ for $r\le3$;
+and every prime factor of $L$ is at most $y<x/2<q$ (as $v>1$ and $y$ is large), so $q\nmid L$. Thus
+$P\subseteq P(3,L)$. Further $\log L\le y\log(2x^4)\le6uy\log y$ and $L\ge2$. Now, with $x\le y^u$,
+\begin{align*}
+x^{1/2+\eta}\log(Lx)&\le7uy^{u/2+u\eta+1}\log y\le\frac{y^v}{4u\log_2y}\le|P|,\\
+x^{2+\eta}\log L&\le6uy^{2u+u\eta+1}\log y\le\frac{y^{3v}}{(4u\log_2y)^3}\le|P|^3
+\end{align*}
+for $y$ large, by the choice of $\eta$. Also $x\ge y^v/2\ge X_0$. Proposition~\ref{prop:G} gives an element
+$n\in C(3,L)$ with at least two prime factors, all in $(x/2,x]$; so $n$ is not prime, $n>x^2/4\ge y^{2v}/16$,
+and $n$ is a rigid Carmichael number of order three by Lemma~\ref{lem:howecon}. As $y\to\infty$ these
+$n$ are unbounded.
+\end{proof}
+
+\begin{remark}\label{rem:assumption}
+The proof gives the conclusion under $1<v$ and \eqref{eq:uvweak}, a range that strictly contains the
+one given by \eqref{eq:uv} (for example $(u,v)=(3.9,3)$ satisfies \eqref{eq:uvweak} but not the first
+inequality of \eqref{eq:uv}); the stronger form has not been formalised. Neither range is the full
+range $1<v<u$ of Howe's assumption: for $(u,v)=(4,2)$ both fail, and we do not know whether Howe's
+assumption in its full range, with GRH, implies the existence of a Carmichael number of order three.
+The corollary gives infinitely many such numbers, not a count for all large $T$.
+\end{remark}
+
+\section{A form without GRH}\label{sec:dav}
+
+\begin{lemma}\label{lem:dav}
+Let $G$ be a finite abelian group of exponent $\lambda$, and let $k\ge\lambda(1+\log|G|)$. Every
+sequence $s_1,\dots,s_k$ of elements of $G$ has a non-empty subsequence whose product is the identity.
+\end{lemma}
+
+\begin{proof}
+This is the argument of Alford, Granville and Pomerance \cite[proof of Theorem~1.1]{AGP}, in the weak
+form of Banks and Pomerance \cite[Lemma~3]{BP}, over $\C$. Suppose that no non-empty subsequence has
+product $1$. Let $a_1,\dots,a_k\in\C^\times$, to be chosen, and expand
+$\prod_{j}(a_j-s_j)=\sum_{h\in G}k_hh$ in the group ring $\C[G]$. The coefficient $k_1$ comes from the
+subsets $I\subseteq\{1,\dots,k\}$ with $\prod_{i\in I}s_i=1$, so only from $I=\emptyset$, and
+$k_1=a_1\cdots a_k\ne0$. Every character $\chi$ of $G$ extends to a ring homomorphism $\C[G]\to\C$, and
+$\chi(\prod_j(a_j-s_j))=\prod_j(a_j-\chi(s_j))$. If the $a_j$ can be chosen so that every $\chi$ has
+$\chi(s_j)=a_j$ for some $j$, then every $\chi$ vanishes on $\sum_hk_hh$, so by orthogonality
+$k_1=|G|^{-1}\sum_\chi\chi(\sum_hk_hh)=0$, a contradiction.
+
+The values $\chi(s_j)$ are $\lambda$-th roots of unity. Choose $a_1$ to be a value taken by $\chi(s_1)$
+for at least a proportion $1/\lambda$ of all characters, remove those characters, choose $a_2$ in the same
+way for the remaining characters and $s_2$, and so on (if no character remains, any
+$a_j\in\C^\times$ will do). After $k$ steps at most
+$|G|(1-1/\lambda)^k\le|G|\ee^{-k/\lambda}\le\ee^{-1}<1$ characters remain, that is, none.
+\end{proof}
+
+Alford, Granville and Pomerance prove the stronger bound with $\log(|G|/\lambda)$ in place of
+$\log|G|$; they write that van Emde Boas and Kruyswijk and Meshulam each gave the result, and that their
+own proof is a simplification of that of van Emde Boas and Kruyswijk \cite[p.~709]{AGP}.
+Banks and Pomerance state their Lemma~3 as $D(G)<\lambda(G)(1+\log|G|)$, where $D(G)$ is the Davenport
+constant; for the trivial group the right-hand side is $1=D(G)$, so the strict inequality fails there,
+while Lemma~\ref{lem:dav} holds for every finite abelian group.
+
+\begin{theorem}\label{thm:dav}
+For an integer $L\ge1$ let $\lambda(L)$ be the exponent of $(\Z/L\Z)^\times$. Suppose that for every
+$N$ there is $L\ge N$ with $\#P(3,L)>2\lambda(L)(1+\log\varphi(L))$. Then for every $N$ there is a rigid
+Carmichael number of order three larger than $N$.
+\end{theorem}
+
+\begin{proof}
+Let $N$ be given and take $L\ge N+1$ as in the hypothesis. The set $P(3,L)$ is finite (its elements
+satisfy $p-1\mid L$), and its elements are prime to $L$. By Lemma~\ref{lem:dav} in $G=(\Z/L\Z)^\times$,
+some non-empty $J\subseteq P(3,L)$ has $\prod J\equiv1\pmod L$. A single prime $p\in P(3,L)$ with
+$p\equiv1\pmod L$ would have $p^2-1\mid L\mid p-1$, which is impossible; so $|J|\ge2$, and
+$n:=\prod J\in C(3,L)$ is not prime. By Lemma~\ref{lem:howecon} it is a rigid Carmichael number of order
+three, and $n\equiv1\pmod L$ with $n>1$ gives $n\ge L+1>N$.
+\end{proof}
+
+The proof uses the hypothesis with $\lambda(L)(1+\log\varphi(L))$ in place of
+$2\lambda(L)(1+\log\varphi(L))$. We do not know any $L$ satisfying it. For $L$ built from a pool of primes
+as in the proof of Theorem~\ref{thm:rigid}, $\lambda(L)$ is typically far larger than the pool. In the
+proof of Alford, Granville and Pomerance, $\lambda(L)$ is kept small by building $L$ from primes $q$ with
+$q-1$ smooth and then finding primes $p=dk+1$ with $d\mid L$; at order three one would need $dk+2$ and
+$(dk+1)^2+(dk+1)+1$ to divide $L$ as well.
+
+\section{Remarks on the hypotheses}\label{sec:hyp}
+
+\subsection*{What is assumed}
+Every hypothesis $\Sup$ of Theorems~\ref{thm:rigid}--\ref{thm:443} asks that, for some admissible
+$(\sigma,\beta)$, at least $x^{1-\beta-o(1)}$ primes $p\in(x/2,x]$ in a residue class have $p^3-1$ (and,
+in Theorems~\ref{thm:rigid}(b), \ref{thm:frob} and~\ref{thm:443}, $p+1$) free of prime factors larger
+than $x^\sigma$, with $\sigma<\frac12$. The factor $p^2+p+1$ is of size about $x^2$, so its prime factors
+must be below about its fourth root. We are not aware of any result that gives this, or the smoothness
+of $p^2+p+1$ alone at prime arguments in this range; the results we know for linear shifts, such as
+Lichtman's theorem below for $p-1$, do not reach quadratic factors. Our search was limited
+(Section~\ref{ss:credit}).
+
+\subsection*{Heuristics}
+If $p-1$, $p+1$ and $p^2+p+1$ behaved like independent integers of sizes $x$, $x$ and $x^2$, a prime
+$p\approx x$ would have $p^3-1$ free of prime factors above $x^\sigma$ with probability about
+$\rho(1/\sigma)\rho(2/\sigma)$, and $(p+1)(p^3-1)$ with probability about $\rho(1/\sigma)^2\rho(2/\sigma)$,
+where $\rho$ is Dickman's function; the residue classes would change only local factors. Then every
+hypothesis $\Sup$ of this paper would hold with $\beta=0$ and every $\sigma>0$. This is a heuristic.
+Nothing in it is proved, and the independence of the factorisations of $p-1$, $p+1$ and $p^2+p+1$ at
+primes is precisely what no theorem we know controls. Howe's assumption at order three, in the range
+of Corollary~\ref{cor:assumption}, is of the same kind: heuristically $v$ can be taken close to $u$
+for every $u>2$, and then \eqref{eq:uv} holds.
+
+\subsection*{Order one, and order two}
+At $m=1$, $N^{(1)}_p=p-1$, and Lichtman \cite[Theorem~1.1]{Lic} proved that for every
+$\sigma>15/(32\sqrt\ee)=0.2843\ldots$ there is $C$ with $\#\{x<p\le2x:\Pp(p-1)\le x^\sigma\}\gg
+x/(\log x)^C$. This gives $\Sup(\text{all primes},N^{(1)};\sigma,0)$ for these $\sigma$, and
+Theorem~\ref{thm:rigid}(a) at $m=1$ then gives, under GRH, at least $T^{1-\sigma-o(1)}$ Carmichael numbers
+up to $T$ for every $\sigma\in(0.2843\ldots,\frac12)$. We record this only to show that the hypothesis of
+Theorem~\ref{thm:rigid}(a) can be satisfied at $m=1$; it says nothing about $m\ge2$. Counts of size $T^{1-o(1)}$ for
+ordinary Carmichael numbers have already been announced by others, as Shunia \cite[Section~1.3]{Shu} reports
+(Kohlmeyer, Kruer, W.~Howe and Huffman, and Granville with Claude), so that the case $m=1$ is weaker than these;
+we make no comparison of exponents. At $m=2$ the hypothesis asks for $p-1$ and $p+1$
+jointly smooth; Shunia's Theorem~14.2 \cite{Shu} has a hypothesis of that kind for $p^2-1$.
+
+\subsection*{The two conditions on $(\sigma,\beta)$}
+The condition $\sigma<\frac12-\beta$ is used only to satisfy \eqref{eq:gaphyp} in Lemma~\ref{lem:gap}:
+the GRH error $\sqrt x\log M$, with $\log M\approx x^\sigma$, must be smaller than the number $x^{1-\beta}$
+of primes. The condition $\sigma<1-3\beta$ is used only for $2k\le|S|$ in Lemma~\ref{lem:subset}: the
+gap $\gamma\approx x^{-\beta}$ forces subsets of size $k\approx x^{\sigma+2\beta}$ to beat $\log M\approx
+x^\sigma$. For $\beta\le\frac14$ only the first condition matters, and the count exponent
+$1-\sigma-3\beta$ is $\log(|S|/k)/\log x$ up to $o(1)$.
+
+\section{Formal verification}\label{sec:formal}
+
+The numbered statements of Sections~\ref{sec:intro}--\ref{sec:dav}, other than Lemma~\ref{lem:chernoff},
+have been written in Lean~4 (version~4.33.1, with Mathlib), and their proofs have been accepted by the
+verifier of the Prove2Me platform, and they also compile outside the platform (see below). Lemma~\ref{lem:grh} is a theorem of an earlier project on the
+platform; the remarks are not formalised. The project on the platform consists of twenty
+statements, namely Theorems~\ref{thm:rigid}(a), \ref{thm:rigid}(b), \ref{thm:frob}, \ref{thm:agr},
+\ref{thm:443}, Corollary~\ref{cor:seven} and fourteen of the lemmas, propositions and theorems of
+Sections~\ref{sec:howe}--\ref{sec:dav}, together with nineteen auxiliary theorems into which the longer
+proofs are divided; seven of these auxiliary theorems are Lemmas~\ref{lem:subset}, \ref{lem:few},
+\ref{lem:lift}, \ref{lem:colour}, \ref{lem:crt}, \ref{lem:interp} and Proposition~\ref{prop:engine}.
+All thirty-nine are proved on the platform. The definitions reuse two earlier definition files of the
+platform: Howe's notion of a Carmichael number of order $m$, stated by algebras exactly as above, and
+the statement of GRH given in Section~\ref{sec:intro}. The project and its auxiliary theorems were made
+public on the platform on 25 December 2026.
+
+The formal statements were written from the hand proofs, compared with those proofs and with the
+sources by model sessions that had not written them (see the disclosure below), and fixed on the platform before any proof was written;
+the proofs changed none of them. The formal statements of the project and their proofs were written by the AI systems named
+in the disclosure below, at the author's direction. The proofs also rest on Mathlib and on public theorems of
+other projects of the platform, some of them written by others. For the project's own statements, this is a
+machine check of the mathematics by systems that also wrote it, not a reading by other people.
+
+GRH enters every formal statement that needs it as an explicit hypothesis, the statement of GRH of
+Section~\ref{sec:intro}. A review by a model session that had written neither the statements nor the proofs
+followed, for each of the four main statements of Theorems~\ref{thm:rigid}(b), \ref{thm:frob},
+\ref{thm:443} and Corollary~\ref{cor:seven}, every platform theorem on which an accepted proof
+depends, until none was left. The four closures together contain sixty-seven theorems (thirty-four of
+this project and thirty-three public theorems of other projects), all proved. None of them is a formal
+proof of GRH, or states GRH or a zero-free region without a hypothesis; the platform also hosts formal
+proofs of GRH, by others, and the same procedure started from a theorem that uses one of them reaches it.
+The closures of the four statements that lie outside those four (Proposition~\ref{prop:G},
+Corollary~\ref{cor:assumption}, Lemma~\ref{lem:dav}, Theorem~\ref{thm:dav}) and of the other statements of the project
+were followed in the same way, with the same outcome (seventy-two theorems in all). A search of the
+source of the seventy-four accepted proofs in these closures, with comments removed, found no use of
+\tn{sorry}, \tn{native\_decide}, \tn{axiom}, \tn{implemented\_by} or similar commands. That search is a
+text search. In addition, the twenty theorems of the project have been compiled outside the platform,
+with the standard Lean toolchain (version~4.33.1) and Mathlib, from an empty build directory and
+together with every platform theorem and definition on which their accepted proofs depend. For each of
+the twenty, and for the platform theorem used for Lemma~\ref{lem:grh}, Lean's \tn{\#print axioms} lists only
+\tn{propext}, \tn{Classical.choice} and \tn{Quot.sound}. The project's page on the platform is \url{https://prove2.me/missions/53570d0b-622a-49b4-a8ea-d0f88e5e207d}. The Lean files of these statements and proofs, with every platform theorem and definition they rest on, are
+in the public repository \url{https://github.com/vincentmele/math-proofs} (folders \texttt{lean/} and
+\texttt{prove2me/higher-carmichael/}).
+
+The formal proofs follow the proofs of this paper, with these differences. The formal proofs of
+Lemmas~\ref{lem:prime} and~\ref{lem:gap} do not use Lemma~\ref{lem:grh}: they deduce what they need from
+estimates for sums of characters over primes that were already on the platform, stated there with GRH
+as a hypothesis, and the finite-group part of Lemma~\ref{lem:gap} was adapted from an accepted proof of a
+related statement on the platform. Lemma~\ref{lem:colour} is proved by a deterministic weighted
+pigeonhole argument, one index $\ell$ at a time, instead of by averaging over colourings.
+Lemma~\ref{lem:subset} and Proposition~\ref{prop:G} are deduced from a counting theorem already on the
+platform for subsets with product $1$ in a finite abelian group, which includes a Chernoff step, so
+Lemma~\ref{lem:chernoff} is not used as such; in Proposition~\ref{prop:G} the size of the subset is
+taken from the size condition of that theorem, as here. The bookkeeping of the exponents in the formal
+proofs of Proposition~\ref{prop:engine} and Theorem~\ref{thm:rigid}(a) differs from ours in the
+multiples of $\eps$, and the passage from all large $x$ to all large $T$ is Lemma~\ref{lem:interp} in
+both. The formal proof of Corollary~\ref{cor:assumption} uses only the inequalities \eqref{eq:uvweak}, as
+ours does. Theorem~\ref{thm:howe} is proved formally for every $m$ by a route of its own: it first finds
+one exponent that serves for all $r\le m$ at once, by a Chinese remainder argument, and then compares
+$x\mapsto x^n$ with a power of the Frobenius map on every $\F_p$-algebra spanned by at most $m$
+elements; it does not follow Howe's reduction to local rings.
+
+Table~\ref{tab:formal} gives the formal name of each numbered statement. ``Same'' means that the formal
+statement says what the paper's statement says, with the conventions of Lean (natural numbers,
+$\mathrm{L}_m$ written out, ``for all large $x$'' as an eventual statement on the real line, and counts as
+cardinalities of finite sets). In Proposition~\ref{prop:engine} the function $f$ is defined on all natural
+numbers, and its value at $0$ plays no role (the formal hypotheses force $f(0)=0$, and a given $f$ may be
+redefined so at $0$); the formal condition (iii) is asked of every natural number with $\cC$, which one
+obtains by replacing $\cC$ with ``$\cC$ and prime''. In Lemma~\ref{lem:gap} the formal statement asserts
+some constant $C_1\ge1$, where the paper names $C_1=\max(48,16C_u)$.
+
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Formal name & Relation\\
+\midrule
+Theorem~\ref{thm:rigid}(a) & \tn{rigid\_count\_every\_order} & same\\
+Theorem~\ref{thm:rigid}(b) & \tn{rigid\_order\_three\_count} & same\\
+Theorem~\ref{thm:frob} & \tn{frobenius\_type\_count} & same\\
+Theorem~\ref{thm:agr} & \tn{agrawal\_count\_every\_r} & same\\
+Corollary~\ref{cor:seven} & \tn{agrawal\_seven\_count} & same\\
+Theorem~\ref{thm:443} & \tn{frobenius\_type\_seven\_count} & same\\
+Theorem~\ref{thm:howe} & \tn{howe\_theorem\_1} & same\\
+Lemma~\ref{lem:howecon} & \tn{howe\_construction} & same\\
+Proposition~\ref{prop:local} & \tn{local\_condition\_order\_three} & same\\
+Lemma~\ref{lem:frobprop} & \tn{frobenius\_type\_properties} & same\\
+Lemma~\ref{lem:frobcong} & \tn{frobenius\_congruence} & same\\
+Proposition~\ref{prop:cubic} & \tn{counterexample\_of\_cubic\_class} & same\\
+Lemma~\ref{lem:grh} & \tn{ABCarmichael.grh\_prime\_sum} & same; platform theorem\\
+Lemma~\ref{lem:prime} & \tn{prime\_in\_class} & same\\
+Lemma~\ref{lem:gap} & \tn{character\_gap} & same\\
+Lemma~\ref{lem:chernoff} & --- & not formalised as stated\\
+Lemma~\ref{lem:subset} & \tn{p210n\_fourier\_step} & same; auxiliary\\
+Lemma~\ref{lem:few} & \tn{p210c\_few} & same; auxiliary\\
+Lemma~\ref{lem:lift} & \tn{p210c\_lift} & same; auxiliary\\
+Lemma~\ref{lem:colour} & \tn{p210c\_colour} & same; auxiliary\\
+Lemma~\ref{lem:crt} & \tn{p210c\_crt} & same; auxiliary\\
+Lemma~\ref{lem:cubic} & \tn{compatible\_subfamily\_cubic} & same\\
+Lemma~\ref{lem:quartic} & \tn{compatible\_subfamily\_quartic} & same\\
+Lemma~\ref{lem:interp} & \tn{p210n\_interp} & same; auxiliary\\
+Proposition~\ref{prop:engine} & \tn{p210n\_root\_count} & same; auxiliary\\
+Proposition~\ref{prop:G} & \tn{howe\_construction\_grh} & same\\
+Corollary~\ref{cor:assumption} & \tn{howe\_assumption\_corollary} & same\\
+Lemma~\ref{lem:dav} & \tn{davenport\_bound} & same\\
+Theorem~\ref{thm:dav} & \tn{davenport\_form} & same\\
+\bottomrule
+\end{tabular}
+\caption{The formal counterparts of the numbered statements. The names are in the namespace
+\tn{HigherCarmichael}, except the one shown with another prefix, which belongs to an earlier public
+project of the platform. Every formal theorem listed is proved on the platform. ``Auxiliary'' marks the seven of the nineteen
+auxiliary theorems of the project that are statements of this paper.}\label{tab:formal}
+\end{table}
+
+\clearpage
+\section*{AI assistance disclosure}
+
+This work was carried out with Anthropic's Claude models, working as research agents under the
+author's direction. The models proposed the arguments, wrote the proofs and the text, checked the
+local claims and numerical constants of the proofs with PARI/GP, wrote the Lean formalisations
+described in Section~\ref{sec:formal}, which were submitted to the Prove2Me platform at the author's
+direction, and reviewed one another's work in separate sessions. The author set the questions,
+directed the work and is responsible for the content. The proofs have been checked by independent
+model sessions; they have not been refereed.
+
+\begin{thebibliography}{99}
+
+\bibitem{AKS} M.~Agrawal, N.~Kayal and N.~Saxena, \emph{PRIMES is in P}, Ann. of Math. (2)
+\textbf{160} (2004), 781--793.
+
+\bibitem{AGP} W.~R. Alford, A.~Granville and C.~Pomerance, \emph{There are infinitely many
+Carmichael numbers}, Ann. of Math. (2) \textbf{139} (1994), 703--722.
+
+\bibitem{Alp} L.~Alp\"oge, untitled remark announcing a proof of the Riemann hypothesis and of the
+generalised Riemann hypothesis, formalised in Lean, 20 November 2026,
+\url{https://alpo.ge/remark.pdf}; the Lean~4 sources are mirrored at
+\url{https://github.com/leanprover-community/riemann-hypothesis} (the submission is commit
+40e56ba), where the list of theorems proved includes the non-vanishing of $L(s,\chi)$ in the
+half-plane to the right of the critical line for every Dirichlet character $\chi$ (the pole at
+$s=1$ of a principal character excepted).
+
+\bibitem{BP} W.~D. Banks and C.~Pomerance, \emph{On Carmichael numbers in arithmetic progressions},
+J. Aust. Math. Soc. \textbf{88} (2010), 313--321.
+
+\bibitem{How} E.~W. Howe, \emph{Higher-order Carmichael numbers}, Math. Comp. \textbf{69} (2000),
+1711--1719; arXiv:math/9812089.
+
+\bibitem{Lic} J.~D. Lichtman, \emph{Primes in arithmetic progressions to large moduli, and shifted
+primes without large prime factors}, preprint, arXiv:2211.09641v1, 2022.
+
+\bibitem{MD} R.~J. McIntosh and M.~Dipra, \emph{Carmichael numbers with $p+1\mid n+1$}, J. Number Theory
+\textbf{147} (2015), 81--91.
+
+\bibitem{MU} M.~Mitzenmacher and E.~Upfal, \emph{Probability and Computing: Randomized Algorithms
+and Probabilistic Analysis}, Cambridge University Press, 2005.
+
+\bibitem{Shu} J.~M. Shunia, \emph{Infinitely many Williams numbers}, preprint, arXiv:2612.38104v1,
+23 December 2026.
+
+\bibitem{Tit} E.~C. Titchmarsh, \emph{The Theory of Functions}, 2nd ed., Oxford University Press,
+1939.
+
+\bibitem{Wil} H.~C. Williams, \emph{On numbers analogous to the Carmichael numbers}, Canad. Math.
+Bull. \textbf{20} (1977), 133--143.
+
+\end{thebibliography}
+
+\end{document}

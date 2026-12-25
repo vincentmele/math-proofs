@@ -1,0 +1,1718 @@
+[
+ {
+  "paper": "paper1",
+  "mission_id": "30385f4b-8518-4280-974e-7415bbab8a7e",
+  "proposal_id": "324f8cbe-1749-4d5a-832a-c902b816b3fb",
+  "namespace": "ABCarmichael",
+  "mission_name": "On a question of Alford, Granville and Pomerance: $p-a \\mid n-b$ under GRH",
+  "items": [
+   {
+    "name": "ABCarmichael",
+    "id": "d3a3e716-d2c8-5397-8cac-41e8d8a68f73",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "$(a,b)$-Carmichael numbers, their counts, supplies $S(c,a,e;\\alpha)$, GRH, and the setting of the equidistribution theorem"
+   },
+   {
+    "name": "ABCarmichael.forced_conditions",
+    "id": "7b48e8ae-706b-57a4-ad98-11c46becdac9",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.1",
+    "title": "Lemma 2.1 — forced conditions"
+   },
+   {
+    "name": "ABCarmichael.factor_necessary",
+    "id": "38196c90-a743-5aeb-9e9a-8e1966192215",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.2",
+    "title": "Lemma 2.2 — necessary conditions on a prescribed factor"
+   },
+   {
+    "name": "ABCarmichael.grh_prime_sum",
+    "id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 3.1",
+    "title": "Lemma 3.1 — GRH bound for smoothed prime character sums"
+   },
+   {
+    "name": "ABCarmichael.few_exceptional",
+    "id": "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.1",
+    "title": "Lemma 4.1 — few exceptional characters"
+   },
+   {
+    "name": "ABCarmichael.correction_primes",
+    "id": "cf85a0b4-0bbc-5c64-a4f6-f79e13cea612",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.2",
+    "title": "Lemma 4.2 — correction primes"
+   },
+   {
+    "name": "ABCarmichael.equidistribution",
+    "id": "eb38e7d6-c58e-5b87-b2b1-736e3aa34730",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 4.3",
+    "title": "Theorem 4.3 — equidistribution of subset products"
+   },
+   {
+    "name": "ABCarmichael.counting_proposition",
+    "id": "ed65fcc6-708e-5ae2-a553-23e299fe6a08",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.1",
+    "title": "Proposition 5.1 — the counting proposition"
+   },
+   {
+    "name": "ACarmichael.baker_harman_theorem_1",
+    "id": "6bbb23f7-4a29-5f35-a505-2ad807870b55",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(6.1)",
+    "title": "(6.1) — Baker–Harman, Theorem 1"
+   },
+   {
+    "name": "ABCarmichael.lichtman_theorem_1_1",
+    "id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(6.2)",
+    "title": "(6.2) — Lichtman's Theorem 1.1"
+   },
+   {
+    "name": "ABCarmichael.published_supply",
+    "id": "05ef6319-5e20-583f-bf49-9137a3c20ca1",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 6.1",
+    "title": "Lemma 6.1 — published supplies"
+   },
+   {
+    "name": "ABCarmichael.bombieri_vinogradov",
+    "id": "32c69cbe-d8b2-53e2-a695-00a1308241f7",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(6.3)",
+    "title": "(6.3) — the Bombieri–Vinogradov theorem"
+   },
+   {
+    "name": "ABCarmichael.brun_titchmarsh_mv",
+    "id": "8197add1-dd59-520d-8bc6-47720bf69a35",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(6.4)",
+    "title": "(6.4) — Brun–Titchmarsh (Montgomery–Vaughan)"
+   },
+   {
+    "name": "ABCarmichael.divisor_bound",
+    "id": "78a33fcd-7e8b-577a-8460-592a03fbc2be",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Divisor bound",
+    "title": "Divisor bound — Hardy–Wright Theorem 317"
+   },
+   {
+    "name": "ABCarmichael.phi_reciprocal_mean",
+    "id": "844121e5-a794-5964-8fcc-6d46c8794569",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 6.3",
+    "title": "Lemma 6.3 — mean value of $1/\\varphi$"
+   },
+   {
+    "name": "ABCarmichael.h_weight_lemma",
+    "id": "6818b84a-23c6-536b-bbab-a1eb92f1c873",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 6.4",
+    "title": "Lemma 6.4 — properties of the weight $h$"
+   },
+   {
+    "name": "ABCarmichael.supply_in_class",
+    "id": "fda544bf-1f94-5882-b806-eacd329cc49d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 6.2",
+    "title": "Proposition 6.2 — a supply in a residue class"
+   },
+   {
+    "name": "ABCarmichael.supply_corollary",
+    "id": "57eada38-4cac-5230-a3ab-07430fbec1e9",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 6.5",
+    "title": "Corollary 6.5 — supplies for $\\alpha>\\beta_0$"
+   },
+   {
+    "name": "ABCarmichael.classification",
+    "id": "a874f61f-34a9-57b0-8e07-b555d572779a",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.3 (i)–(ii)",
+    "title": "Theorem 1.3 (i)–(ii) — classification of the pairs $(a,b)$ under GRH"
+   },
+   {
+    "name": "ABCarmichael.count_rad",
+    "id": "c5a4686f-14dc-5dec-bf47-c5e723e8953a",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.3 (iii)",
+    "title": "Theorem 1.3 (iii) — exponents $0.7039$ and $1-15/(32\\sqrt e)$ when every prime factor of $b$ divides $a$"
+   },
+   {
+    "name": "ABCarmichael.count_of_supply",
+    "id": "6bcb867b-3ef4-5ed9-a1a8-d74d5ff10240",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.6",
+    "title": "Theorem 1.6 — counts under a supply hypothesis"
+   },
+   {
+    "name": "ABCarmichael.prescribed_factor",
+    "id": "f6c2a76c-ad3d-5c25-97bb-01c4f1cce50b",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.7",
+    "title": "Theorem 1.7 — which squarefree integers divide $(a,b)$-Carmichael numbers prime to $b$"
+   },
+   {
+    "name": "ABCarmichael.rational_korselt",
+    "id": "4e171d62-dec4-5c92-92c2-a3e84cabf1c1",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.9",
+    "title": "Theorem 1.9 — rational Korselt bases"
+   },
+   {
+    "name": "ABCarmichael.gen_carmichael",
+    "id": "87a4782f-5473-52be-a21d-0b1cf02cc47b",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.4",
+    "title": "Corollary 1.4 — generalised Carmichael numbers"
+   },
+   {
+    "name": "ABCarmichael.wright_question_4",
+    "id": "284b31c1-c8d8-5ea0-bfff-12c29b0ed794",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.8",
+    "title": "Corollary 1.8 — Wright's Question 4, first half"
+   },
+   {
+    "name": "ABCarmichael.prime_dividing_a",
+    "id": "48e22505-cb69-5139-95f6-0a6b34a9d2da",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 7.1",
+    "title": "Proposition 7.1 — primes dividing $a$"
+   }
+  ],
+  "slug": "abcarmichael",
+  "dir": "2026-abcarmichael"
+ },
+ {
+  "paper": "paper2",
+  "mission_id": "188e5290-fddd-4507-a0bb-7525e73d8c52",
+  "proposal_id": "312b75e6-2274-4001-957f-56a50c43a70b",
+  "namespace": "CarmichaelShort",
+  "mission_name": "Carmichael numbers in short intervals and in residue classes under GRH",
+  "items": [
+   {
+    "name": "CarmichaelShort",
+    "id": "d448085c-e996-57f1-a62d-d907ea126cf9",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Smooth part of a modulus, the supply condition $S(\\theta)$, and exceptional cells $(\\chi,\\omega)$"
+   },
+   {
+    "name": "CarmichaelShort.korselt_lemma",
+    "id": "978554e8-1656-5a76-9073-e81c89c11fee",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 1.5",
+    "title": "Lemma 1.5 — Korselt's criterion (elementary half)"
+   },
+   {
+    "name": "CarmichaelShort.carmichael_iff_one_one",
+    "id": "0a7cd7d6-6492-5ff1-9ab1-f88644c34eed",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Bridge",
+    "title": "Bridge — Korselt's criterion, both directions"
+   },
+   {
+    "name": "ABCarmichael.lichtman_theorem_1_1",
+    "id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lichtman, Theorem 1.1",
+    "title": "Lichtman, Theorem 1.1 — cited leaf"
+   },
+   {
+    "name": "CarmichaelShort.supply_lichtman",
+    "id": "29d6fcbc-3215-5da6-ad2c-6ba2a4fa0f2a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 1.6",
+    "title": "Lemma 1.6 — the supply from Lichtman's theorem"
+   },
+   {
+    "name": "CarmichaelShort.supplyOne_to_supply",
+    "id": "be71ec75-f112-5dbb-9435-af9144b5da5a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Bridge",
+    "title": "Bridge — $S(\\theta)$ implies $S(1,1,1;\\theta)$"
+   },
+   {
+    "name": "CarmichaelShort.borel_caratheodory_deriv",
+    "id": "0d495850-780e-5600-9ab6-e80f38e48f56",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.1",
+    "title": "Lemma 2.1 — Borel–Carathéodory"
+   },
+   {
+    "name": "ABCarmichael.grh_prime_sum",
+    "id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+    "kind": "theorem",
+    "role": "reference",
+    "paper_label": "Lemma 3.1",
+    "title": "Lemma 3.1 — smoothed prime sums of Dirichlet characters under GRH, linear in $\\log q$"
+   },
+   {
+    "name": "CarmichaelShort.grh_prime_sum_twisted",
+    "id": "e52614f9-3836-508b-a10d-c1bec67c1645",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.2",
+    "title": "Lemma 2.2 — twisted prime sums under GRH"
+   },
+   {
+    "name": "CarmichaelShort.few_exceptional_cells",
+    "id": "d3e65c7e-56c0-5a7f-b9ff-7dbe99434515",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 3.1",
+    "title": "Lemma 3.1 — few exceptional cells"
+   },
+   {
+    "name": "CarmichaelShort.correction_primes",
+    "id": "7039e4f0-59e5-5a88-bfaf-31381db9dcee",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 3.2",
+    "title": "Lemma 3.2 — correction primes"
+   },
+   {
+    "name": "CarmichaelShort.weight_lemma",
+    "id": "abf7b45a-39ed-5c67-b73a-afb5c9530c8d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.1",
+    "title": "Lemma 4.1 — the weight $\\Psi_h$"
+   },
+   {
+    "name": "CarmichaelShort.brun_titchmarsh_interval",
+    "id": "a8f0ba10-63de-5ea9-bd7f-17d7310728fc",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(4.1)",
+    "title": "(4.1) — Brun–Titchmarsh (Montgomery–Vaughan), cited"
+   },
+   {
+    "name": "CarmichaelShort.spread_lemma",
+    "id": "6eb28791-ef1e-58ed-82b4-db8b1701af12",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.2",
+    "title": "Lemma 4.2 — spread of the logarithms of primes"
+   },
+   {
+    "name": "CarmichaelShort.local_limit",
+    "id": "73c46099-e39f-5a85-a886-4b762783ee75",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.3",
+    "title": "Lemma 4.3 — local limit theorem"
+   },
+   {
+    "name": "CarmichaelShort.exact_moment",
+    "id": "8d623fe5-b466-5e71-81e4-115b9c9a0169",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.1",
+    "title": "Lemma 5.1 — exact moment (Padhi)"
+   },
+   {
+    "name": "CarmichaelShort.tuples_prescribed_product",
+    "id": "1128b439-e92b-5add-8b17-ccb16299b1de",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.2",
+    "title": "Proposition 5.2 — tuples with a prescribed product"
+   },
+   {
+    "name": "CarmichaelShort.short_intervals",
+    "id": "f518d8b2-7c68-5361-b5de-5b7366035350",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.1",
+    "title": "Theorem 1.1 — Carmichael numbers in short intervals under GRH"
+   },
+   {
+    "name": "CarmichaelShort.least_in_class",
+    "id": "6a8ea3ac-efbf-5dc4-a070-243c5af9bf9d",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.2",
+    "title": "Theorem 1.2 — the least Carmichael number in a residue class under GRH and $S(\\theta)$"
+   },
+   {
+    "name": "CarmichaelShort.least_in_class_lichtman",
+    "id": "c8128650-608e-5839-8fb9-3e47b82b1dbb",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.3",
+    "title": "Corollary 1.3 — Lichtman's exponent"
+   },
+   {
+    "name": "CarmichaelShort.least_in_class_every_theta",
+    "id": "8abdaa0c-7c6e-527b-9a89-a5003ea43edb",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.4",
+    "title": "Corollary 1.4 — exponent $2+\\varepsilon$"
+   }
+  ],
+  "slug": "carmichael-short",
+  "dir": "2026-carmichael-short-intervals",
+  "formal_table": {
+   "intro": "The rows below are Table 1 of the paper (Section 6, \"Formal verification\"), in its order, with its statement labels and its relations; references in brackets are to the paper's bibliography ([1] Alford, Granville and Pomerance; [9] Lichtman; [11] the first paper, `papers/2026-abcarmichael/`). The last column is the group computed here from the dependency closures; it agrees with the paper's status on every row. The thirteen auxiliary theorems of the mission are not listed (`prove2me/carmichael-short/manifest.json`).",
+   "rows": [
+    {
+     "label": "Theorem 1.1",
+     "name": "CarmichaelShort.short_intervals",
+     "relation": "same",
+     "status": "proved, GRH proof"
+    },
+    {
+     "label": "Theorem 1.2",
+     "name": "CarmichaelShort.least_in_class",
+     "relation": "same",
+     "status": "proved"
+    },
+    {
+     "label": "Corollary 1.3",
+     "name": "CarmichaelShort.least_in_class_lichtman",
+     "relation": "same",
+     "status": "proved, GRH proof"
+    },
+    {
+     "label": "Corollary 1.4",
+     "name": "CarmichaelShort.least_in_class_every_theta",
+     "relation": "same",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 1.5",
+     "name": "CarmichaelShort.korselt_lemma",
+     "relation": "same",
+     "status": "proved"
+    },
+    {
+     "label": "Korselt's criterion [1, p. 703]",
+     "name": "CarmichaelShort.carmichael_iff_one_one",
+     "relation": "both directions ‡",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 1.6",
+     "name": "CarmichaelShort.supply_lichtman",
+     "relation": "same",
+     "status": "proved, GRH proof"
+    },
+    {
+     "label": "[9, Theorem 1.1]",
+     "name": "ABCarmichael.lichtman_theorem_1_1",
+     "relation": "the case a > 0",
+     "status": "proved, GRH proof"
+    },
+    {
+     "label": "S(θ) ⇒ S(1, 1, 1; θ)",
+     "name": "CarmichaelShort.supplyOne_to_supply",
+     "relation": "same",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 2.1",
+     "name": "CarmichaelShort.borel_caratheodory_deriv",
+     "relation": "same",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 2.2",
+     "name": "CarmichaelShort.grh_prime_sum_twisted",
+     "relation": "same",
+     "status": "proved"
+    },
+    {
+     "label": "[11, Lemma 3.1]",
+     "name": "ABCarmichael.grh_prime_sum",
+     "relation": "the case ∆ = 0",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 3.1",
+     "name": "CarmichaelShort.few_exceptional_cells",
+     "relation": "same ∗",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 3.2",
+     "name": "CarmichaelShort.correction_primes",
+     "relation": "same ∗",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 4.1",
+     "name": "CarmichaelShort.weight_lemma",
+     "relation": "stronger ∥",
+     "status": "proved"
+    },
+    {
+     "label": "(4.1)",
+     "name": "CarmichaelShort.brun_titchmarsh_interval",
+     "relation": "same",
+     "status": "not proved"
+    },
+    {
+     "label": "Lemma 4.2",
+     "name": "CarmichaelShort.spread_lemma",
+     "relation": "same",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 4.3",
+     "name": "CarmichaelShort.local_limit",
+     "relation": "stronger ∥",
+     "status": "proved"
+    },
+    {
+     "label": "Lemma 5.1",
+     "name": "CarmichaelShort.exact_moment",
+     "relation": "same",
+     "status": "proved"
+    },
+    {
+     "label": "Proposition 5.2",
+     "name": "CarmichaelShort.tuples_prescribed_product",
+     "relation": "same",
+     "status": "proved"
+    }
+   ],
+   "notes": [
+    "Notes, from the caption of the paper's Table 1:",
+    "",
+    "- \"Same\" means that the formal statement says what the statement of the paper says, with the conventions of Lean (natural numbers and integers; counts as cardinalities of sets; \"for large x\" and \"for large m\" written with an explicit threshold).",
+    "- ∗ The absolute constants C1, U0 and X0 of Sections 2 and 3.1 appear in the formal statement as \"there are C1 ≥ 1, U0 ≥ 0 and X0 such that\", in front of the statement.",
+    "- ‡ A number is a Carmichael number if and only if it is a (1, 1)-Carmichael number in the sense of [11].",
+    "- ∥ In Lemma 4.1 the formal statement also asserts that Φh is integrable; in Lemma 4.3, part (iii) is stated for every continuous even function with the two bounds of Lemma 4.1(b) in place of Φh.",
+    "- The four rows in the group \"platform GRH proof in closure\" are those the paper marks § (the formal proof rests on the platform's formal proof of GRH; not compiled outside the platform)."
+   ]
+  }
+ },
+ {
+  "paper": "higher-carmichael",
+  "mission_id": "53570d0b-622a-49b4-a8ea-d0f88e5e207d",
+  "proposal_id": "6a03bf9e-fbfb-4709-82fb-f7a7bad56641",
+  "namespace": "HigherCarmichael",
+  "mission_name": "Carmichael numbers of order three under GRH and one smoothness hypothesis",
+  "items": [
+   {
+    "name": "HigherCarmichael",
+    "id": "1c5682b6-9964-5a1e-bd45-bec78e37d26f",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Higher-order Carmichael numbers: Howe's criterion, rigid numbers, the sets $P(m,L)$ and $C(m,L)$, counterexamples to Agrawal's conjecture, Frobenius type, and smooth-supply hypotheses"
+   },
+   {
+    "name": "HigherCarmichael.howe_theorem_1",
+    "id": "cdf5d56b-8534-570e-8340-a72558d27dd3",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M1",
+    "title": "Theorem 1 (Howe 2000) — the criterion for order $m$"
+   },
+   {
+    "name": "HigherCarmichael.howe_construction",
+    "id": "52ac97ac-916e-5501-af02-2799b8d0fd8c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M2",
+    "title": "Section 3 (Howe 2000) — the construction $C(m,L)$"
+   },
+   {
+    "name": "HigherCarmichael.local_condition_order_three",
+    "id": "f37512a9-ee3f-57fc-a48c-b04c9cdf454c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M3",
+    "title": "Local condition at order three — six classes, exact period"
+   },
+   {
+    "name": "HigherCarmichael.frobenius_type_properties",
+    "id": "be77a6ae-7609-53a9-9aae-11c1aaf50b23",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M4",
+    "title": "Frobenius type — order three, not rigid, Williams"
+   },
+   {
+    "name": "HigherCarmichael.frobenius_congruence",
+    "id": "44bb98c1-069a-5077-8b14-ed6f301a5a29",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M5",
+    "title": "Frobenius congruence — from $p^f-1\\mid n-p$"
+   },
+   {
+    "name": "HigherCarmichael.counterexample_of_cubic_class",
+    "id": "a2142835-0c67-5f1c-bfa5-228c182ec228",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M6",
+    "title": "From the cubic class to a counterexample at $r$"
+   },
+   {
+    "name": "HigherCarmichael.prime_in_class",
+    "id": "997727e7-b8d4-5aff-bbe7-39ece3768761",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M8",
+    "title": "Corollary 2.2 (Shunia 2026), uniform form — a prime in a residue class"
+   },
+   {
+    "name": "HigherCarmichael.character_gap",
+    "id": "c1a6e844-6e3d-572a-bfa1-980529c69a4c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M9",
+    "title": "Proposition 4.1 (Shunia 2026), case $A=1$, explicit form — no character near $1$"
+   },
+   {
+    "name": "HigherCarmichael.compatible_subfamily_cubic",
+    "id": "2f27a1d8-92e6-5ebd-89a5-c9e050443a87",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M11",
+    "title": "Compatible subfamily, cubic case"
+   },
+   {
+    "name": "HigherCarmichael.compatible_subfamily_quartic",
+    "id": "f1892a65-6989-57b8-bacf-4244fc297e66",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M12",
+    "title": "Compatible subfamily, quartic case"
+   },
+   {
+    "name": "HigherCarmichael.howe_construction_grh",
+    "id": "3e28fe2e-e71c-594a-b0dd-ad66d899a94e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M13",
+    "title": "Howe's construction under GRH — $C(m,L)\\ne\\varnothing$"
+   },
+   {
+    "name": "HigherCarmichael.rigid_count_every_order",
+    "id": "78579370-2fc9-5bb0-ac32-9c183d05c44d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M14",
+    "title": "The count at every order $m$"
+   },
+   {
+    "name": "HigherCarmichael.agrawal_count_every_r",
+    "id": "4ef4f6ef-46f6-5e58-9286-2e741f29a89b",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M15",
+    "title": "The count at every prime $r\\equiv1\\pmod3$"
+   },
+   {
+    "name": "HigherCarmichael.howe_assumption_corollary",
+    "id": "d0f52ca5-1550-5c7d-97c4-9cab86ba5508",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M16",
+    "title": "A range of Howe's Assumption that suffices at order three"
+   },
+   {
+    "name": "HigherCarmichael.agrawal_seven_count",
+    "id": "d2afebd1-f260-5b81-a289-77056f12df7d",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 1",
+    "title": "Counterexamples to Agrawal's conjecture at $r=7$ under GRH and a supply of primes $p\\equiv23 \\pmod{84}$ with $p^3-1$ smooth"
+   },
+   {
+    "name": "HigherCarmichael.rigid_order_three_count",
+    "id": "dc39d492-726b-55b4-851f-ff49d0cb99ff",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 2",
+    "title": "Rigid Carmichael numbers of order three under GRH and a supply of primes with $(p+1)(p^3-1)$ smooth"
+   },
+   {
+    "name": "HigherCarmichael.frobenius_type_count",
+    "id": "dff55529-cb15-5b19-8241-ddbb194f5622",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 3",
+    "title": "Carmichael numbers of order three with $n\\equiv p \\pmod{(p+1)(p^3-1)}$ under GRH and a supply of primes $p\\equiv11 \\pmod{72}$"
+   },
+   {
+    "name": "HigherCarmichael.frobenius_type_seven_count",
+    "id": "60c270f1-c8f2-5b77-998a-3928dd522412",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 4",
+    "title": "Carmichael numbers of order three that are Williams numbers and counterexamples to Agrawal's conjecture at $r=7$, under GRH and a supply of primes $p\\equiv443 \\pmod{504}$"
+   },
+   {
+    "name": "HigherCarmichael.davenport_bound",
+    "id": "614ac437-6d53-57e7-8f34-e0651771fa57",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M17",
+    "title": "Lemma 3 (Banks–Pomerance 2010) — a bound for the Davenport constant"
+   },
+   {
+    "name": "HigherCarmichael.davenport_form",
+    "id": "0f96e101-0635-5b44-b792-7133e6b7adca",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M18",
+    "title": "Order three without GRH — the Davenport form"
+   }
+  ],
+  "slug": "higher-carmichael",
+  "dir": "2026-order-three",
+  "layout": "lean-only",
+  "references": [
+   {
+    "name": "ABCarmichael.grh_prime_sum",
+    "id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ACarmichael.fourier_subset_count",
+    "id": "8b162be4-dbd2-5b89-855e-1ea0eaaee970",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   }
+  ]
+ },
+ {
+  "paper": "williams-variants",
+  "mission_id": "13d3352c-b187-4882-a406-11cb86e9a00d",
+  "proposal_id": "0268d953-0687-4f3d-b7cc-68766d755a6d",
+  "namespace": "WilliamsVariants",
+  "mission_name": "Variants of Williams numbers: order two, rigid Carmichael numbers and Frobenius congruences with Jacobi symbol $-1$",
+  "items": [
+   {
+    "name": "WilliamsVariants",
+    "id": "aeef91b1-990a-59fd-bcb4-17293f11e2b2",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Variants of Williams numbers: S-numbers ($p^2-1\\mid n-p$), rigid order two ($p^2-1\\mid n-1$), super-Carmichael numbers, Q2-numbers ($p^2-1\\mid n^2-1$), sign patterns, 2-adic levels"
+   },
+   {
+    "name": "WilliamsVariants.williams_basic",
+    "id": "2fc4f65b-54c7-5f0f-b589-1d7fe5b57fc5",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M1",
+    "title": "Local structure — a Williams number is odd, prime to $3$, with all prime factors in one class modulo $12$"
+   },
+   {
+    "name": "WilliamsVariants.two_residues",
+    "id": "b5287457-b9dd-525e-a7cc-2a1336cc8a32",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M2",
+    "title": "Local structure — the two residues of $n$ modulo $p^2-1$: type S and type T"
+   },
+   {
+    "name": "WilliamsVariants.type_patterns",
+    "id": "137605e0-4185-500e-8f0a-46346cf40f4f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M6",
+    "title": "Levels and types — $2\\le e(p)\\le f$; the type-S primes sit at one level; with equal levels, all S iff $\\omega(n)$ is odd"
+   },
+   {
+    "name": "WilliamsVariants.s_number_properties",
+    "id": "a222efb7-9a73-5177-8adf-3d9b7b1d29c2",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M7",
+    "title": "S-numbers ($p^2-1\\mid n-p$ at every prime factor) — Williams, Carmichael, order two, $\\omega(n)$ odd, Q2 ($p^2-1\\mid n^2-1$)"
+   },
+   {
+    "name": "WilliamsVariants.class_inclusions",
+    "id": "f67ea2eb-9387-528d-b3c9-7ef92e067d58",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M8",
+    "title": "Inclusions — rigid $\\Rightarrow$ super-Carmichael and order two; Williams or order two $\\Rightarrow$ Q2 ($p^2-1\\mid n^2-1$); Williams and super-Carmichael are disjoint"
+   },
+   {
+    "name": "WilliamsVariants.separating_examples",
+    "id": "d1bda6c6-1177-5914-9b7d-1f57422bb331",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M9",
+    "title": "Examples — $8569$ is Q2 ($p^2-1\\mid n^2-1$) and not Carmichael; $41\\cdot53\\cdot79\\cdot103\\cdot239\\cdot271\\cdot509$ is super-Carmichael and not rigid; Pinch's number is rigid"
+   },
+   {
+    "name": "WilliamsVariants.sign_pattern_constraints",
+    "id": "0dc0cb9a-e5ff-5ad4-9f54-bcd33eb37532",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M10",
+    "title": "Sign patterns — $(1,-1)$ is Williams, $(1,1)$ is super-Carmichael; classes forced by $(-1,1)$ and $(-1,-1)$"
+   },
+   {
+    "name": "WilliamsVariants.trace_form_order_two",
+    "id": "b1ffbe75-eb67-5783-8cae-1e532d9ea5fd",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M11",
+    "title": "Trace form — $\\operatorname{tr}(A^n)\\equiv\\operatorname{tr}(A)\\pmod n$ on $M_2(\\mathbb Z)$ if and only if $n$ is prime or of order two"
+   },
+   {
+    "name": "WilliamsVariants.qtwo_iff_quadratic_orders",
+    "id": "fce6a402-6c8c-56b7-b966-ddff72dbf391",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M12",
+    "title": "Quadratic rings — Q2 ($p^2-1\\mid n^2-1$) if and only if $\\alpha^{n^2}=\\alpha$ in every $(\\mathbb Z/n)[x]/(x^2-Px+Q)$ with $\\gcd(P^2-4Q,n)=1$"
+   },
+   {
+    "name": "WilliamsVariants.frobenius_of_inert",
+    "id": "b8922364-f7b3-5cfe-9c29-3c8939d2819f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M13",
+    "title": "Frobenius-type congruence for one S-number ($p^2-1\\mid n-p$ at every prime factor) — $x^n\\equiv P-x\\pmod{n,\\,x^2-Px+Q}$ when $P^2-4Q$ is a non-residue at each of them"
+   },
+   {
+    "name": "WilliamsVariants.carmichael_qtwo_count",
+    "id": "b744962e-7a93-5237-97a7-177a72d3fc82",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M18",
+    "title": "Count — at least $T^c$ Carmichael numbers up to $T$ with $p^2-1\\mid n^2-1$ at every prime factor (Q2-numbers)"
+   },
+   {
+    "name": "WilliamsVariants.frobenius_inert_instances",
+    "id": "c11bea01-6b65-52ab-b834-2977dcfa0c9e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M19",
+    "title": "Instances for Goal 4 — $D=-4,8,-3,24$ at every prime $p\\equiv35\\pmod{48}$, and $D=r$ for primes $r\\equiv5\\pmod 8$"
+   },
+   {
+    "name": "WilliamsVariants.rigid_free_pool_assembly",
+    "id": "fd50a7e8-c856-523f-abd5-0294205b742c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M20",
+    "title": "Rigid assembly — every choice of $\\lfloor X^3\\rfloor$ elements of a free pool of $\\lfloor X^6\\rfloor$ yields a rigid $w$ with $\\log w\\le CX^3\\log X$"
+   },
+   {
+    "name": "WilliamsVariants.rigid_consequences",
+    "id": "f22f09c7-db6b-5de3-904a-a06227e4aa97",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M21",
+    "title": "Consequences of Goal 3 — $w\\equiv1\\pmod{24}$ with an even number of factors; at least $T^c$ super-Carmichael numbers; infinitude"
+   },
+   {
+    "name": "WilliamsVariants.williams_root_class_23_count",
+    "id": "a54df7a0-a891-5849-ba81-3918466e8628",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M22",
+    "title": "Types — at least $T^c$ Williams numbers with one prime factor of type S ($\\equiv23\\bmod 24$) and all others of type T ($\\equiv11\\bmod 24$)"
+   },
+   {
+    "name": "WilliamsVariants.williams_not_order_two_count",
+    "id": "4bf89865-9e04-5b60-b543-a2459334760d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M23",
+    "title": "Types — at least $T^c$ Williams numbers up to $T$ are not Carmichael numbers of order two"
+   },
+   {
+    "name": "WilliamsVariants.order_two_classification",
+    "id": "9d00d467-18c8-5b47-b587-f7a6684420bd",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 1",
+    "title": "Williams numbers and order two: order two iff $p^2-1\\mid n-p$ at every prime factor; never when the number of prime factors is even; always when $n\\equiv3,5\\pmod 8$"
+   },
+   {
+    "name": "WilliamsVariants.matrix_form_order_two",
+    "id": "f67595c0-34d1-51c0-a2fb-c335a3789f7d",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 2",
+    "title": "Matrix form of order two: for $n\\ge2$, $\\chi_{A^n}\\equiv\\chi_A\\pmod n$ for all $2\\times2$ integer matrices if and only if $n$ is prime or a Carmichael number of order two"
+   },
+   {
+    "name": "WilliamsVariants.rigid_order_two_count",
+    "id": "b459cf28-db83-5963-b831-94f8de2b7764",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 3",
+    "title": "At least $T^c$ squarefree composites $w\\le T$ with $p^2-1\\mid w-1$ and $p\\equiv11\\pmod{24}$ at every prime factor (rigid of order two)"
+   },
+   {
+    "name": "WilliamsVariants.frobenius_inert_count",
+    "id": "9168dd93-ce64-5481-a006-9fd61cc55dbf",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 4",
+    "title": "At least $T^c$ S-numbers ($p^2-1\\mid n-p$) $n\\le T$ with $(D/n)=-1$ and $x^n\\equiv P-x\\pmod{n,\\,x^2-Px+Q}$ for $P^2-4Q=D$, if $D$ is inert at all $p\\equiv35\\bmod 48$, $p\\equiv t\\bmod m$, $m\\mid t^2+1$"
+   }
+  ],
+  "slug": "williams-variants",
+  "dir": "2026-williams-variants",
+  "layout": "lean-only",
+  "references": [
+   {
+    "name": "WilliamsNumbers.cofactor_divisibility",
+    "id": "ef0e9a51-e72f-516a-b49d-97497fd63cb9",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ShuniaWilliams.last_factor_of_two",
+    "id": "7c6e2d01-4e50-5eab-9155-301b854b4459",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ShuniaWilliams.howe_criterion_order_two",
+    "id": "d5d15a35-9d8e-540e-94aa-586980474f98",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ShuniaWilliams.infinitely_many_williams_numbers",
+    "id": "9dcc6cbb-6ffe-5c13-8b29-5c2729cd5a16",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ShuniaWilliams.prescribed_class_count",
+    "id": "d92ac3c0-1194-5e8b-afdf-9db36577d6fd",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ShuniaWilliams.assembly_inputs",
+    "id": "a05d8879-7ad0-59c1-8e54-88568b29fa98",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ShuniaWilliams.discard_lemma",
+    "id": "0a2c2c62-7e3d-5bda-882f-00a45f162e4e",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   }
+  ],
+  "helpers": [
+   {
+    "name": "WilliamsVariants.p211m_local_frob",
+    "id": "3d1953db-f950-5496-9240-1342839a03a0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Characteristic polynomial of a power of a $2\\times 2$ matrix over $\\mathbb F_p$ when $n\\equiv p^i \\pmod{p^2-1}$"
+   },
+   {
+    "name": "WilliamsVariants.p211m_local_nec",
+    "id": "8bf61db8-70c4-5e1d-8137-e015292efa7d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "If $\\operatorname{tr}(M^n)=\\operatorname{tr}(M)$ for all $2\\times 2$ matrices over $\\mathbb F_p$, then $n\\equiv p^i \\pmod{p^2-1}$"
+   },
+   {
+    "name": "WilliamsVariants.p211m_suff",
+    "id": "6be3100b-436a-5a7b-9fbf-a90e711b0ecd",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "If $n$ is prime or a Carmichael number of order 2, then $\\chi_{A^n}\\equiv\\chi_A\\pmod n$ for every $A\\in M_2(\\mathbb Z)$"
+   },
+   {
+    "name": "WilliamsVariants.p211m_trace_nec",
+    "id": "da44f844-5652-5d50-b5df-049cec949b87",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "If $\\operatorname{tr}(A^n)\\equiv\\operatorname{tr}(A)\\pmod n$ for every $A\\in M_2(\\mathbb Z)$, then $n$ is prime or a Carmichael number of order 2"
+   },
+   {
+    "name": "WilliamsVariants.p211r_discard",
+    "id": "18ffb889-74ad-5c87-b80b-8adcca6ff46f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Discarding fewer than $X^{0.6}$ labels leaves a retained set of pool primes and pairs whose $V$-products times a subset of the correction primes are $\\equiv 1 \\pmod{p_0^2-1}$"
+   },
+   {
+    "name": "WilliamsVariants.p211r_rows",
+    "id": "8af8179f-e6fe-5f26-826d-b601cba46881",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Row-by-row replacement of $V$ by $U$ makes the integer $\\equiv 1$ modulo $p_0^2-1$ and modulo every $q_p$"
+   },
+   {
+    "name": "WilliamsVariants.p211r_shape",
+    "id": "164999b6-4081-538c-82db-7a602a966ce7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The integer assembled from the retained primes is a rigid Carmichael number of order 2 with all prime factors $\\equiv 11 \\pmod{24}$, of controlled size"
+   },
+   {
+    "name": "WilliamsVariants.p211w_case_one",
+    "id": "c35f2abf-32de-54a1-8d2d-a11b7fdf5c6d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Case I of the construction gives assembly data with a root of class 23 mod 24"
+   },
+   {
+    "name": "WilliamsVariants.p211w_case_two",
+    "id": "d91b08f2-95db-53a9-b982-71a741d8af98",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Case II of the construction gives assembly data with a root of class 23 mod 24"
+   },
+   {
+    "name": "WilliamsVariants.p211w_root",
+    "id": "f04fe94c-cff4-57c6-9e8e-4ef5de8787ad",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A root prime of class 47 mod 48 with L dividing its square minus one"
+   },
+   {
+    "name": "WilliamsVariants.p211w_root_assembly",
+    "id": "93b6ef6f-cb79-524e-aef0-3a1dfc908923",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Free-pool assembly of Williams numbers with a root prime of class 23 mod 24"
+   },
+   {
+    "name": "WilliamsVariants.p211w_root_conclusion",
+    "id": "a7676714-f90c-59aa-a93c-bc23c644580f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A Williams number with one root prime of class 23 mod 24 from its residues"
+   },
+   {
+    "name": "WilliamsVariants.p211w_root_inputs",
+    "id": "3ad62eda-3f5b-556a-9744-0a853e80a773",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24 exist at every large scale"
+   },
+   {
+    "name": "WilliamsVariants.p211w_sign_class",
+    "id": "9dba04d8-5155-5f2a-ac9f-05a176d2c726",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A residue class 47 mod 48 matching each list prime modulo half its modulus"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_head",
+    "id": "d4e53d25-14ea-5483-bd19-b1ca637b689c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: constants and the case split"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_i1",
+    "id": "e6144628-9bde-531b-9ac0-020ef0733d31",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case I, part 1"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_i2",
+    "id": "b9210afc-3d3f-5777-8277-9b4531120ba8",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case I, part 2"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j1",
+    "id": "2cfeadab-3e89-5a3e-a3c8-c128a8c4ad65",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 1"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j2",
+    "id": "7b26eea1-a06a-5371-bd63-3de3d2cd2fe5",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 2"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j3",
+    "id": "0fe20776-a2a4-5633-8341-9568f92ef143",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 3"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j4",
+    "id": "c5169148-11a5-596d-9967-fba782d00502",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 4"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j5",
+    "id": "e89d8c4f-ec8a-5650-9f0a-e9803ed358d1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 5"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j6",
+    "id": "1fb0ba0b-0364-562b-a4dc-43db047a7d0f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 6"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j7",
+    "id": "eab1b973-2d20-5ac8-85c9-71ee29dbcd5b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 7"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j8",
+    "id": "3a49a0e3-a154-5a98-ace6-0d877084d8e8",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 8"
+   },
+   {
+    "name": "WilliamsVariants.p211w_top_j9",
+    "id": "db53473d-30f1-5f85-94c0-b2586811835c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembly data with a root prime of class 23 mod 24: Case II, part 9"
+   }
+  ]
+ },
+ {
+  "paper": "abcarmichael-omega",
+  "mission_id": "b6c50f1a-86a4-429c-8c5c-cc563437ce8e",
+  "proposal_id": "54d22b2c-7c98-46c5-a156-0bc4470c0b98",
+  "namespace": "ABCarmichaelOmega",
+  "mission_name": "$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH",
+  "items": [
+   {
+    "name": "ABCarmichaelOmega",
+    "id": "f3d57d10-df85-527e-8370-b72a3ccc63fe",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.scale_count",
+    "id": "fded2fad-28aa-5d6d-a255-63b28fcdcb66",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 1",
+    "title": "The count at one scale with exactly $R$ distinct prime factors, from a supply, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.count_of_supply",
+    "id": "8dcbd8a3-d38a-5635-97b8-def682dbd59b",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 2",
+    "title": "$(a,b)$-Carmichael numbers with exactly $R$ distinct prime factors, from a supply, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.count_beta0",
+    "id": "857e512f-4186-5672-b985-435c9bdbf451",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 3",
+    "title": "$(a,b)$-Carmichael numbers with exactly $R$ distinct prime factors for every large $R$, when $a$ is even or $b$ is odd, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.count_rad",
+    "id": "c72b96ef-997f-5012-bd10-0e5cf6abcb27",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 4",
+    "title": "$(a,b)$-Carmichael numbers with exactly $R$ distinct prime factors when every prime factor of $b$ divides $a$: exponents $0.2961$ and $15/(32\\sqrt e)$, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.prescribed_factor",
+    "id": "baf4dd2f-6cd5-565a-b227-a07ff4c7155d",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Goal 5",
+    "title": "$(a,b)$-Carmichael numbers divisible by a prescribed $m_0$ with exactly $\\omega(m_0)+R$ distinct prime factors, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.binomial_mode",
+    "id": "03a1c384-65fc-5b92-9bc5-e564e3cde038",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M1",
+    "title": "The mode of a binomial law: $\\binom nm\\rho^m(1-\\rho)^{n-m}\\ge 3/(20\\sqrt m)$ for $\\rho=m/n$"
+   },
+   {
+    "name": "ABCarmichaelOmega.mean_of_product",
+    "id": "4667e299-d154-5625-82dc-c76a38fd57b6",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M3",
+    "title": "The mean over the phase of a product $\\prod_i|1-\\rho+\\rho z_ie(\\theta)|$ with $|z_i|\\le1$"
+   },
+   {
+    "name": "ABCarmichaelOmega.weighted_correction_primes",
+    "id": "e24f9dfa-2e38-53df-8fc0-5260df1a1c74",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M5",
+    "title": "Correction primes with weights, uniformly in the phase"
+   },
+   {
+    "name": "ABCarmichaelOmega.exact_size_fourier",
+    "id": "48de7513-c598-52e1-b3eb-deff23c422de",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M6",
+    "title": "Subset products in a residue class with a prescribed number of factors"
+   },
+   {
+    "name": "ABCarmichaelOmega.counting_proposition_exact",
+    "id": "a6ea7f35-feaf-5085-b7fc-b4fed1a4dffd",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "M7",
+    "title": "The counting proposition with exactly $R$ distinct prime factors, for every large $R$"
+   },
+   {
+    "name": "ABCarmichaelOmega.larsen_wright_theorem_1",
+    "id": "e24b1d6a-0b4b-5694-9568-0c3757d970af",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "C1 (cited)",
+    "title": "Larsen–Wright, Theorem 1 — Carmichael numbers with exactly $R$ prime factors for all sufficiently large $R$"
+   },
+   {
+    "name": "ABCarmichaelOmega.aghs_every_k",
+    "id": "4f5d0baf-38a8-5ac1-b1a7-e2dc0433cbbd",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "C2 (cited)",
+    "title": "Alford–Grantham–Hayman–Shallue — Carmichael numbers with $k$ prime factors for every $k$ between $3$ and $19{,}565{,}220$"
+   },
+   {
+    "name": "ABCarmichaelOmega.aghs_10333229505_factors",
+    "id": "c6491681-4455-51ff-90b9-69cb715cf9de",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "C2 (cited)",
+    "title": "Alford–Grantham–Hayman–Shallue — a Carmichael number with $10{,}333{,}229{,}505$ prime factors"
+   },
+   {
+    "name": "ABCarmichaelOmega.scale_count_wide",
+    "id": "f53c4ab1-03b9-5685-8c8a-8250d77d943d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Added 1",
+    "title": "The count at one scale with exactly $R$ distinct prime factors, for $R$ up to $x^{1-\\eta}$, from a supply, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.whole_range_count",
+    "id": "f89809cd-9a39-5301-9c94-6c023d0a98fd",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Added 2",
+    "title": "Integers up to $X$ with exactly $R$ distinct prime factors, for every $R$ in a range of size $\\log X/\\log\\log X$, from a supply, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.conj2b_in_range",
+    "id": "19bd3883-84ea-5a6b-b3f3-da301424ab7e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Added 3",
+    "title": "Conjecture 2b of Granville and Pomerance on compact subsets of $(15/(32\\sqrt e),1)$, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.least_exact_omega",
+    "id": "47b909ce-c815-540a-94ac-51c42ac22629",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Added 4",
+    "title": "The least $(a,b)$-Carmichael number with exactly $k$ distinct prime factors, from a supply, under GRH: $\\theta(p_k)\\le\\log S_{a,b}(k)\\le k\\log k/(1-\\eta)$"
+   },
+   {
+    "name": "ABCarmichaelOmega.least_exact_omega_parity",
+    "id": "99411dd7-cea0-56e7-95b2-ac1586212371",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Added 5",
+    "title": "The least $(a,b)$-Carmichael number with exactly $k$ distinct prime factors when $a$ is even or $b$ is odd, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.least_exact_omega_log_loss",
+    "id": "cd9fd931-1d4f-5729-a1b6-08c8caaa1a6c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Added 6",
+    "title": "The least $(a,b)$-Carmichael number with exactly $k$ distinct prime factors, from a supply with a logarithmic loss, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.extremal_carmichael",
+    "id": "14cdb0fe-224e-5491-8e98-cabc4d766142",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Added 7",
+    "title": "Extremal Carmichael numbers: the largest number of prime factors and the smallest largest prime factor, under GRH"
+   }
+  ],
+  "slug": "abcarmichael-omega",
+  "dir": "2026-prescribed-omega",
+  "layout": "lean-only",
+  "references": [
+   {
+    "name": "mme_two_pow_le_succ_mul_central_choose",
+    "id": "a2381689-cf99-433f-8540-4c1163dedec1",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ABCarmichael.few_exceptional",
+    "id": "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ABCarmichael.supply_corollary",
+    "id": "57eada38-4cac-5230-a3ab-07430fbec1e9",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ABCarmichael.published_supply",
+    "id": "05ef6319-5e20-583f-bf49-9137a3c20ca1",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ACarmichael.baker_harman_theorem_1",
+    "id": "6bbb23f7-4a29-5f35-a505-2ad807870b55",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   },
+   {
+    "name": "ABCarmichael.lichtman_theorem_1_1",
+    "id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+    "role": "milestone",
+    "note": "a theorem of another mission listed in the proposal; not an item of this mission"
+   }
+  ],
+  "helpers": [
+   {
+    "name": "ABCarmichaelOmega.p212b_gaussian",
+    "id": "02b96d0e-aa2b-5d2c-bd3b-9e0148f28ca9",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The $N$-th power mean of $|1-\\rho+\\rho\\,e(\\theta)|$ is at most $\\sqrt{\\pi/(8\\rho(1-\\rho)N)}$"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212b_one_factor",
+    "id": "664a14d6-2069-5758-bfd1-1cdc0777db03",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A factor of modulus at most one does not increase the $N$-th power mean of $|1-\\rho+\\rho z\\,e(\\theta)|$"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212c_average_good_tuple",
+    "id": "6dd23155-f078-529a-9022-77dcdbcad113",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Selection of k distinct, pairwise unrelated elements with a small value of an averaged functional"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212c_weighted_selection",
+    "id": "7e327897-a224-5795-8df5-d2eb478d6936",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Weighted selection of k distinct, pairwise unrelated elements by averaging, with an integral over a phase"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212d_class_b",
+    "id": "61b619ce-cc6a-5bd6-85d3-bf284bb67ccd",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Pointwise bound on the product for a character whose primitive character is not exceptional"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212d_class_c",
+    "id": "736e4cd4-4325-5dc4-ba29-0f81a6bd9545",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Pointwise comparison of the product with the weight $\\Phi_\\chi(\\theta)$ of the primitive character"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212d_main_term",
+    "id": "a85086ab-5c96-58bc-b71b-f33ae7134998",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A lower bound for the probability that the size is exactly $m+\\lfloor k/2\\rfloor$"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212d_size_integral",
+    "id": "9e516cda-fdb1-5c5a-bdc1-b95744fb1377",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The integral of $e(-R\\theta)F(\\vartheta,\\theta)$ over $[0,1]$ as a sum over pairs of subsets"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212d_size_orthogonality",
+    "id": "fac7caae-cb48-53e2-a2a6-01336b2d18b1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Orthogonality of the characters of $(\\mathbb Z/L)^\\times$ with the size of the pair of subsets as a second coordinate"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_arith",
+    "id": "3ad7b977-99e9-51dc-bfc5-a0e2c4890778",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The correction primes and the modulus at one scale"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_assemble",
+    "id": "82d1e9ba-6638-5968-8001-e33eecef858e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The count at one scale from the correction primes and the probability bound"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_count",
+    "id": "d1506d05-1760-55f3-9c85-b9d0380c2a46",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "From the probability of a class with a prescribed size to the number of pairs"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_engine",
+    "id": "926fc651-de21-5eba-9ae5-efce3abe2f28",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Under GRH: correction primes after which a class and a prescribed size have probability at least $1/(10\\varphi(L')(k+1)\\sqrt m)$"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_facts_a",
+    "id": "cbebbc18-5f3d-5855-b65e-601bb80fed7d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Inequalities between powers of $x$ and of $\\log x$ that hold for all large $x$"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_facts_b",
+    "id": "26fedf65-6ea4-55bd-b535-06cc996ab67b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The exponent inequalities of the final count hold for all large $x$"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_final",
+    "id": "9a1048e2-bf4d-5b74-abd2-f0eeeebdbb99",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The exponent bookkeeping at one scale"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_numk",
+    "id": "0f870ad3-6831-5077-bbdf-bd0e35d51254",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Numerical step: the exceptional-character term is small"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_numl",
+    "id": "828fbf1e-c447-5d1e-9639-e70dc341aa3a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Numerical step: the Fourier error term from the characters outside the exceptional set is small"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_pairs",
+    "id": "c5710baa-7f7f-5ae2-95bd-751ba7821cdb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Pairs of subsets give distinct integers with exactly $R$ prime factors in the set"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_pool",
+    "id": "39b5e28c-fd8a-530e-8271-3d612833c0a6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Weights of the pool of primes: continuity, sign and the mean over the phase"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_sums",
+    "id": "54750d55-037d-5d1e-a075-d35360855d06",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Sums over exceptional characters: the inclusion and the total mass"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217a_arith",
+    "id": "5c7ff860-d813-5b32-a69f-c5c1b40abcb2",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The correction primes and the modulus at one scale, for the upper end x^(1-η)"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217a_assemble",
+    "id": "e1c6196a-8d89-539e-be67-d34d979ec279",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Assembling the count at one scale, for the upper end x^(1-η)"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217a_facts_b",
+    "id": "1a564568-a026-53cc-bd4d-89e568c513be",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Large scale: the thresholds of the exponent bookkeeping, for the upper end x^(1-η)"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217a_facts_c",
+    "id": "6da86d22-3fa5-5af0-9a67-7707ec36ad58",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Large scale: the room under the upper end x^(1-η)"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217a_final",
+    "id": "6d90c66e-df49-50d9-8887-0caf1732cedb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The exponent bookkeeping at one scale, for the upper end x^(1-η)"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217b_exists",
+    "id": "46207180-73b3-5f62-b27f-4f75a2c70e38",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "From a supply: (a,b)-Carmichael numbers prime to 2ab with exactly k prime factors, at most k^(k/(1-η))"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217b_lower",
+    "id": "cb4bcd79-dbb4-5060-92db-55c0d8cb0be6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A squarefree integer with exactly k prime factors is at least the product of the first k primes"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217b_member",
+    "id": "3a539aa9-9023-597f-ab46-54174d2d7e5c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A member of the set of integers at one scale is an (a,b)-Carmichael number prime to 2ab, below x^R"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217b_scale",
+    "id": "7a92383c-70b5-597c-8592-a790f9359890",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The scale x = k^(1/(1-η')) for k large: the four inequalities needed by the count at one scale"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217c_omega_upper",
+    "id": "261e5b56-d693-586f-bdbe-27c83a74b4ce",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Integers up to $X$ with at least $k$ distinct prime factors: the bound $\\frac{X}{k!}\\bigl(\\sum_{p\\le X}1/p\\bigr)^k$"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217c_upper_exponent",
+    "id": "e0f3c1c1-f41c-5618-bdc0-b33d67a36715",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Integers up to $X$ with at least $k$ distinct prime factors, for $k\\log\\log X/\\log X$ in a compact subset of $(0,1]$: at most $X^{1-\\delta+\\varepsilon}$"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217d_carmichael_family",
+    "id": "46bb409f-ec0c-53bc-8e82-a566834b8f8c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Under GRH, Carmichael numbers with k prime factors of size about k^(1/(1-eta))"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217d_largest_prime_lower",
+    "id": "5890511b-bfc9-5cc8-a92e-879844149703",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The largest prime factor of a squarefree integer is at least log n / log 4"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217d_omega_upper",
+    "id": "0e3d353a-33ad-5aeb-a954-70a33aebb542",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Squarefree integers have at most (1+o(1)) log n / log log n prime factors"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217e_arith",
+    "id": "e882114f-8aa1-56d9-9e0b-1c3f60da6576",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The correction primes and the modulus, with the number of prime factors up to a constant times n'/k"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217e_facts",
+    "id": "c7722abf-e10c-589d-90a0-9dfce8719f2e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Large scales are weakly admissible, for every number k of correction primes up to log x"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217e_far",
+    "id": "239e0542-df9f-594b-b0c3-f87052d016f7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Existence at the far end of the range of R, under GRH"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217e_kbound",
+    "id": "2772bae6-7289-5bf6-bb6e-b3c50f5a09e6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Bernoulli-type bound for the number of correction primes"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217e_numk",
+    "id": "85f3ece0-03a7-5181-8bdc-b89f4877334a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Numerical step at the far end: the exceptional-character term is small"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217e_scale",
+    "id": "bad8d0db-0413-5a08-ae8b-cddcffa87fdb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The scale at which a given number R of prime factors is at the far end of the range"
+   },
+   {
+    "name": "ABCarmichaelOmega.p217e_theta_ge",
+    "id": "f963fee2-0959-5642-80bc-f6b1fcd20b8a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The sum of the logarithms of the first R primes is at least R log R + (1 - delta) R log log R"
+   }
+  ]
+ }
+]

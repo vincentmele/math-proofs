@@ -1,0 +1,141 @@
+import Mathlib
+import Definitions.Def_ABCarmichael
+open Real Filter
+open scoped Topology
+
+namespace ABCarmichael
+
+theorem p186_pairs_le_ncard (c : ℕ) (a u v : ℤ) (M₀ : ℕ) (B₀ : ℝ)
+    (P' : Finset ℕ) {k : ℕ} (qs : Fin k → ℕ) (hqs : Function.Injective qs)
+    (L' : ℕ) (g : ℤ) (T : ℝ)
+    (hP' : ∀ p ∈ P', p.Prime) (hq : ∀ j, (qs j).Prime) (hdisj : ∀ j, qs j ∉ P')
+    (hr : ∀ r : ℕ, (r ∈ P' ∨ ∃ j, qs j = r) →
+      B₀ < r ∧ Int.gcd ((c : ℤ) * r - a) (u * v) = 1 ∧ (((c : ℤ) * r - a) ∣ (L' : ℤ)))
+    (hM : M₀ ∣ L') (hg : (L' : ℤ) ∣ v * g - u)
+    (S : Finset (Finset ℕ × Finset (Fin k)))
+    (hS : ∀ BK ∈ S, BK.1 ⊆ P' ∧ 2 ≤ BK.1.card ∧
+       ((((∏ p ∈ BK.1, p) * ∏ j ∈ BK.2, qs j : ℕ)) : ZMod L') = (g : ZMod L') ∧
+       ((((∏ p ∈ BK.1, p) * ∏ j ∈ BK.2, qs j : ℕ)) : ℝ) ≤ T) :
+    (S.card : ℝ) ≤ ({n : ℕ | Squarefree n ∧ (n : ℝ) ≤ T ∧ 2 ≤ n.primeFactors.card ∧
+        ∀ p ∈ n.primeFactors, B₀ < p ∧ Int.gcd ((c : ℤ) * p - a) (u * v) = 1 ∧
+          ((Nat.lcm M₀ ((c : ℤ) * p - a).natAbs : ℕ) : ℤ) ∣ v * n - u}.ncard : ℝ) := by
+  classical
+  set Nset : Set ℕ := {n : ℕ | Squarefree n ∧ (n : ℝ) ≤ T ∧ 2 ≤ n.primeFactors.card ∧
+        ∀ p ∈ n.primeFactors, B₀ < p ∧ Int.gcd ((c : ℤ) * p - a) (u * v) = 1 ∧
+          ((Nat.lcm M₀ ((c : ℤ) * p - a).natAbs : ℕ) : ℤ) ∣ v * n - u} with hN
+  have hfin : Nset.Finite :=
+    (Set.finite_Iic ⌊T⌋₊).subset (fun n hn => Nat.le_floor hn.2.1)
+  let ψ : Finset ℕ × Finset (Fin k) → ℕ := fun BK => (∏ p ∈ BK.1, p) * ∏ j ∈ BK.2, qs j
+  have hprodq : ∀ K : Finset (Fin k), ∏ j ∈ K, qs j = ∏ r ∈ K.image qs, r := fun K =>
+    (Finset.prod_image (f := fun r : ℕ => r) (fun i _ j _ h => hqs h)).symm
+  have hdisjB : ∀ BK ∈ S, Disjoint BK.1 (BK.2.image qs) := by
+    intro BK hBK
+    rw [Finset.disjoint_left]
+    intro r hr1 hr2
+    obtain ⟨j, _, rfl⟩ := Finset.mem_image.1 hr2
+    exact hdisj j ((hS BK hBK).1 hr1)
+  have hψ : ∀ BK ∈ S, ψ BK = ∏ r ∈ BK.1 ∪ BK.2.image qs, r := by
+    intro BK hBK
+    simp only [ψ]
+    rw [Finset.prod_union (hdisjB BK hBK), hprodq]
+  have hRprime : ∀ BK ∈ S, ∀ r ∈ BK.1 ∪ BK.2.image qs, r.Prime := by
+    intro BK hBK r hr'
+    rcases Finset.mem_union.1 hr' with h | h
+    · exact hP' r ((hS BK hBK).1 h)
+    · obtain ⟨j, _, rfl⟩ := Finset.mem_image.1 h
+      exact hq j
+  have hpf : ∀ BK ∈ S, (ψ BK).primeFactors = BK.1 ∪ BK.2.image qs := by
+    intro BK hBK
+    rw [hψ BK hBK]
+    exact Nat.primeFactors_prod (hRprime BK hBK)
+  have hmaps : ∀ BK ∈ (S : Set (Finset ℕ × Finset (Fin k))), ψ BK ∈ Nset := by
+    intro BK hBK
+    have hBK' : BK ∈ S := hBK
+    obtain ⟨hsub, hcard, hmod, hle⟩ := hS BK hBK'
+    refine ⟨?_, hle, ?_, ?_⟩
+    · rw [hψ BK hBK']
+      refine Finset.squarefree_prod_of_pairwise_isCoprime (f := fun r : ℕ => r) ?_ ?_
+      · intro i hi j hj hij
+        have hip := hRprime BK hBK' i hi
+        have hjp := hRprime BK hBK' j hj
+        exact Nat.coprime_iff_isRelPrime.mp ((Nat.coprime_primes hip hjp).2 hij)
+      · intro i hi
+        exact (hRprime BK hBK' i hi).squarefree
+    · rw [hpf BK hBK']
+      exact hcard.trans (Finset.card_le_card Finset.subset_union_left)
+    · intro p hp
+      rw [hpf BK hBK'] at hp
+      have hpr : p ∈ P' ∨ ∃ j, qs j = p := by
+        rcases Finset.mem_union.1 hp with h | h
+        · exact Or.inl (hsub h)
+        · obtain ⟨j, _, hj⟩ := Finset.mem_image.1 h
+          exact Or.inr ⟨j, hj⟩
+      obtain ⟨hB, hgcd, hdv⟩ := hr p hpr
+      refine ⟨hB, hgcd, ?_⟩
+      have h1 : (L' : ℤ) ∣ g - ((ψ BK : ℕ) : ℤ) := by
+        have := (ZMod.intCast_eq_intCast_iff_dvd_sub ((ψ BK : ℕ) : ℤ) g L').1 (by
+          rw [Int.cast_natCast]; exact hmod)
+        exact this
+      have h2 : (L' : ℤ) ∣ v * ((ψ BK : ℕ) : ℤ) - u := by
+        have e : v * ((ψ BK : ℕ) : ℤ) - u = (v * g - u) - v * (g - ((ψ BK : ℕ) : ℤ)) := by ring
+        rw [e]
+        exact dvd_sub hg (dvd_mul_of_dvd_right h1 v)
+      have h3 : Nat.lcm M₀ ((c : ℤ) * p - a).natAbs ∣ L' := by
+        apply Nat.lcm_dvd hM
+        have := Int.natAbs_dvd_natAbs.2 hdv
+        simpa using this
+      exact (Int.natCast_dvd_natCast.2 h3).trans h2
+  have hinj : Set.InjOn ψ (S : Set (Finset ℕ × Finset (Fin k))) := by
+    intro BK hBK BK' hBK' heq
+    have hBK1 : BK ∈ S := hBK
+    have hBK2 : BK' ∈ S := hBK'
+    have hU : BK.1 ∪ BK.2.image qs = BK'.1 ∪ BK'.2.image qs := by
+      rw [← hpf BK hBK1, ← hpf BK' hBK2, heq]
+    have hrecB : ∀ BK ∈ S, BK.1 = (BK.1 ∪ BK.2.image qs).filter (fun r => r ∈ P') := by
+      intro BK hBK
+      ext r
+      simp only [Finset.mem_filter, Finset.mem_union]
+      constructor
+      · intro hr1; exact ⟨Or.inl hr1, (hS BK hBK).1 hr1⟩
+      · rintro ⟨hr1 | hr1, hrP⟩
+        · exact hr1
+        · obtain ⟨j, _, rfl⟩ := Finset.mem_image.1 hr1
+          exact absurd hrP (hdisj j)
+    have hrecK : ∀ BK ∈ S, BK.2 = Finset.univ.filter (fun j => qs j ∈ BK.1 ∪ BK.2.image qs) := by
+      intro BK hBK
+      ext j
+      simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_union]
+      constructor
+      · intro hj; exact Or.inr (Finset.mem_image_of_mem _ hj)
+      · rintro (h | h)
+        · exact absurd ((hS BK hBK).1 h) (hdisj j)
+        · obtain ⟨j', hj', hjj⟩ := Finset.mem_image.1 h
+          have := hqs hjj
+          rw [← this]; exact hj'
+    refine Prod.ext ?_ ?_
+    · rw [hrecB BK hBK1, hrecB BK' hBK2, hU]
+    · rw [hrecK BK hBK1, hrecK BK' hBK2, hU]
+  have hle : (S : Set (Finset ℕ × Finset (Fin k))).ncard ≤ Nset.ncard :=
+    Set.ncard_le_ncard_of_injOn ψ hmaps hinj hfin
+  rw [Set.ncard_coe_finset] at hle
+  exact_mod_cast hle
+
+end ABCarmichael
+
+open ABCarmichael
+
+theorem solution (c : ℕ) (a u v : ℤ) (M₀ : ℕ) (B₀ : ℝ)
+    (P' : Finset ℕ) {k : ℕ} (qs : Fin k → ℕ) (hqs : Function.Injective qs)
+    (L' : ℕ) (g : ℤ) (T : ℝ)
+    (hP' : ∀ p ∈ P', p.Prime) (hq : ∀ j, (qs j).Prime) (hdisj : ∀ j, qs j ∉ P')
+    (hr : ∀ r : ℕ, (r ∈ P' ∨ ∃ j, qs j = r) →
+      B₀ < r ∧ Int.gcd ((c : ℤ) * r - a) (u * v) = 1 ∧ (((c : ℤ) * r - a) ∣ (L' : ℤ)))
+    (hM : M₀ ∣ L') (hg : (L' : ℤ) ∣ v * g - u)
+    (S : Finset (Finset ℕ × Finset (Fin k)))
+    (hS : ∀ BK ∈ S, BK.1 ⊆ P' ∧ 2 ≤ BK.1.card ∧
+       ((((∏ p ∈ BK.1, p) * ∏ j ∈ BK.2, qs j : ℕ)) : ZMod L') = (g : ZMod L') ∧
+       ((((∏ p ∈ BK.1, p) * ∏ j ∈ BK.2, qs j : ℕ)) : ℝ) ≤ T) :
+    (S.card : ℝ) ≤ ({n : ℕ | Squarefree n ∧ (n : ℝ) ≤ T ∧ 2 ≤ n.primeFactors.card ∧
+        ∀ p ∈ n.primeFactors, B₀ < p ∧ Int.gcd ((c : ℤ) * p - a) (u * v) = 1 ∧
+          ((Nat.lcm M₀ ((c : ℤ) * p - a).natAbs : ℕ) : ℤ) ∣ v * n - u}.ncard : ℝ) :=
+  p186_pairs_le_ncard c a u v M₀ B₀ P' qs hqs L' g T hP' hq hdisj hr hM hg S hS

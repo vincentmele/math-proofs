@@ -1,0 +1,12 @@
+import Mathlib
+
+namespace ABCarmichael
+
+theorem p186t_corebig (N : ℕ) (hN : 32400 ≤ N) :
+    ∃ Q : ℝ, 1 ≤ Q ∧
+      1 / (∑ d ∈ (Finset.Icc 1 ⌊Q⌋₊).filter Squarefree,
+        1 / ((Nat.totient d : ℝ) * ((N : ℝ) + 3 / 2 * d * Q))) + Q / 3 + 3 ≤
+      2 * ((N : ℝ) - 1) / Real.log ((N : ℝ) - 1) := by
+  sorry
+
+end ABCarmichael

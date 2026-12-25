@@ -1,0 +1,21 @@
+import Mathlib
+import Definitions.Def_ABCarmichael
+import Definitions.Def_ABCarmichaelOmega
+open ABCarmichael
+
+namespace ABCarmichaelOmega
+
+theorem p212e_final (x α ε CL L nn : ℝ) (R k : ℕ) (hx : 1 < x) (hα : 0 < α) (hCL : 0 ≤ CL)
+    (hy : 1 < x ^ α)
+    (hR1 : x ^ α * Real.log x ≤ R) (hR2 : (R : ℝ) ≤ x ^ (1 - α))
+    (hk : (k : ℝ) ≤ Real.log x)
+    (hnn1 : 4 * x ^ (1 - α) ≤ nn) (hnn2 : nn ≤ x)
+    (hL : 1 ≤ L) (hlogL : Real.log L ≤ (CL + 1) * x ^ α)
+    (hB1 : 1 / x ^ α + Real.log (x / nn) / (α * Real.log x) +
+      (CL + 2) / (α * (Real.log x) ^ 2) ≤ ε)
+    (hB2 : Real.log (10 * ((k : ℝ) + 1)) + Real.log x / 2 ≤ x ^ α) :
+    Real.exp ((1 - ε) * R * Real.log (x / R)) ≤
+      (nn / R) ^ (R - k) / (10 * L * ((k : ℝ) + 1) * Real.sqrt R) := by
+  sorry
+
+end ABCarmichaelOmega

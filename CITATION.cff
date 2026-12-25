@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the papers it formalises."
+title: "math-proofs: papers and their Lean formalisations"
+type: software
+authors:
+  - family-names: Mele
+    given-names: Vincent
+    email: math@mele.law
+    orcid: "https://orcid.org/0009-0003-1099-9225"
+repository-code: "https://github.com/vincentmele/math-proofs"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - Prove2Me
+  - formal verification
+  - Carmichael numbers
+  - generalised Riemann hypothesis
+references:
+  - type: unpublished
+    title: "On a question of Alford, Granville and Pomerance"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-abcarmichael/. The text is licensed CC BY 4.0. Prove2Me mission 30385f4b-8518-4280-974e-7415bbab8a7e."
+  - type: unpublished
+    title: "Carmichael numbers in short intervals and in residue classes under the generalised Riemann hypothesis"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-carmichael-short-intervals/. The text is licensed CC BY 4.0. Prove2Me mission 188e5290-fddd-4507-a0bb-7525e73d8c52."
+  - type: unpublished
+    title: "Carmichael numbers of order three and Agrawal's conjecture at r = 7, under the generalised Riemann hypothesis and a smoothness hypothesis"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-order-three/. The text is licensed CC BY 4.0. Prove2Me mission 53570d0b-622a-49b4-a8ea-d0f88e5e207d."
+  - type: unpublished
+    title: "Variants of Williams numbers: order two, rigid Carmichael numbers and Frobenius congruences with Jacobi symbol -1"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-williams-variants/. The text is licensed CC BY 4.0. Prove2Me mission 13d3352c-b187-4882-a406-11cb86e9a00d."
+  - type: unpublished
+    title: "(a,b)-Carmichael numbers with a prescribed number of prime factors, under the generalised Riemann hypothesis"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-prescribed-omega/. The text is licensed CC BY 4.0. Prove2Me mission b6c50f1a-86a4-429c-8c5c-cc563437ce8e."

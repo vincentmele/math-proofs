@@ -1,0 +1,15 @@
+import Mathlib
+import Definitions.Def_ShuniaWilliams
+import Definitions.Def_ABCarmichael
+import Definitions.Def_HigherCarmichael
+open Real Filter
+open scoped Topology
+
+namespace HigherCarmichael
+
+theorem counterexample_of_cubic_class (n r c : ℕ) (hr : r.Prime) (hcr : c < r)
+    (hc3 : c ^ 3 % r = 1) (hc1 : c ≠ 1) (hsq : Squarefree n) (h1 : 1 < n) (hnp : ¬ n.Prime)
+    (hp : ∀ p ∈ n.primeFactors, p % r = c ∧ (p ^ 3 - 1) ∣ (n - p)) :
+    n % r = c ∧ IsAgrawalCounterexample r n := by sorry
+
+end HigherCarmichael

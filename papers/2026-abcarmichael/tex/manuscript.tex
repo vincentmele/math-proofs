@@ -1,0 +1,1568 @@
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\emergencystretch=2em
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Ex}{\mathbb{E}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\Pp}{P^{+}}
+\newcommand{\Cc}{C^{\circ}}
+\newcommand{\li}{\operatorname{li}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\bzero}{\beta_{0}}
+\newcommand{\ee}{\mathrm{e}}
+
+\begin{document}
+
+\title[A question of Alford, Granville and Pomerance]{On a question of Alford, Granville and Pomerance}
+
+\author{Vincent Mele}
+\email{math@mele.law}
+\thanks{E-mail: \href{mailto:math@mele.law}{math@mele.law}. ORCID: \url{https://orcid.org/0009-0003-1099-9225}.}
+\date{Preprint, version of 25 December 2026; not peer reviewed. DOI: \href{https://doi.org/10.5281/zenodo.25622085}{10.5281/zenodo.25622085}}
+
+\subjclass[2020]{Primary 11N25; Secondary 11A51, 11N13, 11N36}
+\keywords{Carmichael numbers, Korselt's criterion, Lucas--Carmichael numbers, Korselt numbers,
+smooth shifted primes, generalised Riemann hypothesis}
+
+\begin{abstract}
+Let $a$ and $b$ be non-zero integers. In 1994 Alford, Granville and Pomerance asked for
+squarefree composite integers $n$ such that $p-a$ divides $n-b$ for every prime $p$ dividing $n$.
+Assuming the generalised Riemann hypothesis for Dirichlet $L$-functions, we prove that there are
+infinitely many such $n$ prime to $b$ if and only if $a$ is even or $b$ is odd; their number up to
+$T$ is then at least $T^{0.59}$, and at least $T^{0.70}$ when every prime factor of $b$ divides $a$.
+The case $b=a$ answers a question of Wright, and $a=b=-1$ gives Lucas--Carmichael numbers. We also
+determine, under GRH, which squarefree integers divide infinitely many such $n$ prime to $b$, and
+treat rational Korselt bases. The proof extends an argument of Granville with Claude from the residue class $1$ to an
+arbitrary class.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}
+
+By Korselt's criterion \cite{Kor}, a squarefree composite integer $n$ is a Carmichael number if and
+only if $p-1$ divides $n-1$ for every prime $p$ dividing $n$. Alford, Granville and Pomerance
+\cite{AGP} proved that there are infinitely many Carmichael numbers, and in the introduction of
+their paper made the following remark (\cite[p.~708]{AGP}; the bracketed references are theirs, and
+the passage is reproduced in \cite[pp.~1--2]{W15}):
+
+\begin{quote}
+One can modify our proof to show that for any fixed nonzero integer $a$, there are infinitely many
+squarefree, composite integers $n$ such that $p-a$ divides $n-1$ for all primes $p$ dividing $n$.
+However, we have been unable to prove this for $p-a$ dividing $n-b$, for $b$ other than $0$ or $1$.
+Such questions have significance for variants of pseudoprime tests, such as the Lucas probable prime
+test (see [PSW], [Wi]), strong Fibonacci pseudoprimes (see [LMO]) and elliptic pseudoprimes (see
+[GP]).
+\end{quote}
+
+We use the following terminology, which Wright \cite[p.~2]{W26} attributes to Zheng \cite{Zhe}.
+
+\begin{definition}\label{def:ab}
+Let $a$ and $b$ be integers. An \emph{$(a,b)$-Carmichael number} is a squarefree composite integer
+$n>1$ with $n\neq b$ such that $p-a$ divides $n-b$ for every prime $p$ dividing $n$. For $T\ge 1$ we
+write $C_{a,b}(T)$ for the number of $(a,b)$-Carmichael numbers $n\le T$, and $\Cc_{a,b}(T)$ for the
+number of those that are prime to $b$.
+\end{definition}
+
+Here $0$ divides only $0$; so no prime factor of an $(a,b)$-Carmichael number is equal to $a$,
+because $p=a$ would force $n=b$. Carmichael numbers are the $(1,1)$-Carmichael numbers, and the
+$(-1,-1)$-Carmichael numbers are the Lucas--Carmichael numbers.
+
+What is known is the following. For $b=1$ the remark quoted above asserts infinitude for every
+$a\neq 0$, and Zheng \cite{Zhe} treats $(a,b)=(-1,1)$. For $a=b=-1$, infinitude was proved by
+Ekstrom, Pomerance and Thakur \cite{EPT} under a hypothesis on the least prime in an arithmetic
+progression, and unconditionally by Wright \cite{W18}. For $a=b$ arbitrary, Wright \cite{W15} proved
+infinitude under the hypothesis that the least prime $p\equiv c \pmod m$ is $\ll m(\log m)^{A}$ for
+some constant $A$, and noted \cite[p.~3]{W15} that ``even the assumption of the Generalized Riemann
+Hypothesis would only reduce this bound to $\ll c^{2+\epsilon}$'', which is not enough for his
+method. The infinitude of $(a,a)$-Carmichael numbers for every $a\ne 0$ is also Conjecture~1.13 of
+Bouall\`egue, Echi and Pinch \cite{BEP}, who call these numbers $a$-Korselt numbers. In \cite{W26}
+Wright lists the following among the questions raised after \cite{AGP}.
+
+\begin{quote}
+\textbf{Question 2.} For any $a\neq 0$, are there infinitely many numbers $n$ such that, for all
+primes $p\mid n$, $p-a\mid n-a$?
+
+\textbf{Question 4.} For any prime $Q$ and any $a\neq\pm 1$, are there infinitely many
+$(a,a)$-Carmichael numbers $n$ for which $Q\mid n$? Moreover, can one show that the number of
+$(a,a)$-Carmichael numbers up to $X$ is $\gg X^{1-o(1)}$ as well?
+\end{quote}
+
+He adds that Question~4 ``is quite out of reach at present, even under the assumption of strong
+conjectures'', and proves, under the hypothesis on the least prime in a progression mentioned above,
+that the number of $(a,a)$-Carmichael numbers up to $X$ is at least
+$X^{1-(2+o(1))\log\log\log\log X/\log\log\log X}$ \cite[Theorem~1]{W26} (he counts those for which
+$\gcd(p_1-a,\dots,p_m-a)$ has a prescribed value $\nu$ prime to $a$ and of parity opposite to that
+of $a$; any such $\nu$ gives the count stated). For $a\neq b$, Wright
+remarks in \cite[p.~2]{W15}: ``It is not clear that our results can be pushed to cases of
+$a\neq b$; this is in part because it is not clear for which cases of $a$ and $b$ one expects
+infinitely many $n$.''
+
+Larsen \cite[Section~1]{Lar} writes of the condition $p-a\mid n-b$: ``To our knowledge, the
+infinitude of composite numbers with this property is an open question unless $a,b\in\{\pm1\}$
+[\dots] It seems the tools of this paper should be able to resolve this question for
+$a\in\{\pm1\}$ and $b\in2\Z+1$.'' Under GRH, and for $n$ prime to $b$, Theorem~\ref{thm:main}
+confirms this for $a=\pm1$ and treats every $a$; we do not give an unconditional proof.
+
+In this paper we answer these questions under the generalised Riemann hypothesis. Before stating the
+results we point out why the numbers have to be counted with a coprimality condition.
+
+\begin{remark}[Trivial families]\label{rem:trivial}
+Let $a\neq 0$, let $m\ge 2$ be a squarefree integer prime to $a$, and put $b=am$ and $\Lambda=\lcm\{|r-a| : r \text{ prime},\ r\mid m\}$. Then $n=mp$ is an
+$(a,b)$-Carmichael number for every prime $p\nmid m$ with $p\equiv a \pmod{\Lambda}$ and $p\ne a$.
+Indeed $n-b=m(p-a)$ is divisible by $p-a$, and by $r-a$ for every prime $r\mid m$, since
+$r-a$ divides $\Lambda$, which divides $p-a$. Moreover $\gcd(a,\Lambda)=1$: a prime dividing $a$ and
+$r-a$ divides $r$, hence is equal to $r$, and $r\nmid a$. By Dirichlet's theorem there are infinitely
+many such primes $p$, so $C_{a,am}(T)\gg_{a,m} T/\log T$, unconditionally. For instance $2p$ is a
+$(1,2)$-Carmichael number for every odd prime $p$. All these numbers have $\gcd(n,b)=m\gcd(p,a)\ge m>1$.
+For $a=1$ these families are in the literature: Halbeisen and Hungerb\"uhler
+\cite[Theorem~3.2(a)]{HH}, who call such numbers primitive, and Chen and Kim \cite[Section~3.3]{CK}; for
+general $a$ the argument is the same. They are not mentioned in the remark of \cite{AGP} quoted
+above, nor, as far as we have found, in \cite{W15}, \cite{W26} or \cite{Zhe}.
+\end{remark}
+
+For this reason we count $(a,b)$-Carmichael numbers prime to $b$. For $b=a$ this is the natural
+condition $\gcd(n,a)=1$, and for $b=\pm 1$ it is no condition at all.
+
+\subsection{Results}
+
+Throughout, \textbf{GRH} denotes the following statement: for every Dirichlet character $\chi$
+(the trivial character modulo $1$ included, so that the Riemann zeta function is included),
+$L(s,\chi)\neq 0$ for $\re s>1/2$. We write $\Pp(m)$ for the largest prime factor of an integer $m$
+with $|m|>1$, and $\Pp(\pm 1)=1$. Put
+\[
+\bzero=\tfrac12 \ee^{-1/5}=0.40936\ldots,\qquad 1-\bzero=0.59063\ldots .
+\]
+
+\begin{theorem}[Classification]\label{thm:main}
+Let $a$ and $b$ be non-zero integers.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item If $a$ is odd and $b$ is even, there is no $(a,b)$-Carmichael number prime to $b$.
+\item Assume GRH. If $a$ is even or $b$ is odd, then for every $\eps>0$ there is $T_0=T_0(a,b,\eps)$
+such that
+\[
+\Cc_{a,b}(T)\ \ge\ T^{\,1-\bzero-\eps}\qquad (T\ge T_0).
+\]
+In particular there are infinitely many $(a,b)$-Carmichael numbers prime to $b$, and
+$\Cc_{a,b}(T)\ge T^{0.59}$ for all large $T$.
+\item Assume GRH. If every prime factor of $b$ divides $a$ (for instance $b=\pm 1$ or $b=\pm a$),
+then for every $\eps>0$ and all $T\ge T_0(a,b,\eps)$,
+\begin{align*}
+\Cc_{a,b}(T)&\ \ge\ T^{\,0.7039-\eps},\\
+\Cc_{a,b}(T)&\ \ge\ T^{\,1-\frac{15}{32\sqrt{\ee}}-\eps}=T^{\,0.7156\ldots-\eps}\qquad\text{if } a>0 .
+\end{align*}
+\end{enumerate}
+In \textup{(ii)} and \textup{(iii)} the same bounds hold for the number of $(a,b)$-Carmichael
+numbers $n\le T$ prime to $2ab$.
+\end{theorem}
+
+So, under GRH, the pairs $(a,b)$ of non-zero integers for which there are infinitely many squarefree
+composite $n$ prime to $b$ with $p-a\mid n-b$ for all primes $p\mid n$ are exactly those with $a$
+even or $b$ odd. Part (i) is elementary. Part (iii) with $b=a$ answers Wright's Question~2 under
+GRH, with a power count; Wright \cite[p.~2]{W26} records that question as answered for
+$a\ne\pm1$ under his hypothesis on the least prime in a progression \cite{W15}, and for $a=-1$
+unconditionally \cite{W18}; with $b=1$ it gives a count, under GRH, in the case that the remark of
+Alford, Granville and Pomerance covers; and with $a=b=-1$ it gives at least $T^{0.70}$
+Lucas--Carmichael numbers up to $T$. The exponents in (iii) come from the theorems of
+Baker and Harman \cite{BH} and of Lichtman \cite{Lic} on shifted primes without large prime factors;
+the exponent in (ii) comes from Proposition~\ref{prop:supply} below, which supplies such primes in
+a prescribed residue class.
+
+For $a=1$ the theorem can be stated in the language of generalised Carmichael numbers. For an
+integer $k$ let $C_k$ be the set of squarefree integers $n>\max(k,0)$ such that $p-1$ divides $n-k$
+for every prime $p\mid n$; this is the notation of Chen and Kim \cite{CK}, for whom $C_k$ is the set
+of $n>\max(k,0)$ with $x^{\,n-k+1}\equiv x\pmod n$ for all integers $x$
+\cite[Notation~1.6 and Corollary~2.2]{CK}, and, apart from the element $1$, which it contains when
+$k\le 0$, it is the set denoted $C_{1-k}$ by Halbeisen and Hungerb\"uhler \cite{HH}, who require
+$n>1$. The composite
+elements of $C_k$ are the $(1,k)$-Carmichael numbers greater than $\max(k,0)$.
+
+\begin{corollary}[Generalised Carmichael numbers]\label{cor:Ck}
+Assume GRH. Let $k$ be an odd integer. Then for every $\eps>0$ and all large $T$ the set $C_k$
+contains at least $T^{1-\bzero-\eps}$ composite integers $n\le T$ prime to $k$, and at least
+$T^{1-15/(32\sqrt{\ee})-\eps}$ if $k=\pm1$. If $k\ne0$ is even, no composite element of $C_k$ is prime
+to $k$ (this part is unconditional).
+\end{corollary}
+
+This is Theorem~\ref{thm:main} with $a=1$ and $b=k$. The set $C_{-1}$ consists of $1$, $2$, $3$
+and the squarefree composite $n$ with $p-1\mid n+1$ for all primes $p\mid n$; these composite
+elements form sequence A208728 of \cite{OEIS}, in whose entry T.~Ordowski asks (2017): ``Are there
+infinitely many such numbers?'' Chen and Kim \cite[Section~3.4]{CK} show that $C_k$ is infinite for
+squarefree $k<0$ if $C_{-1}$ has infinitely many elements in a suitable residue class (an analogue
+for $C_{-1}$ of Wright's theorem \cite{W13} on Carmichael numbers in arithmetic progressions), which
+they leave open, and Halbeisen and
+Hungerb\"uhler \cite[p.~13]{HH} describe the case of $p-a\mid n-b$ with $b$ other than $0$ or $1$ as
+open. For squarefree $k>1$ the set $C_k$ contains the family of Remark~\ref{rem:trivial}.
+
+The exponents can be raised to $1-o(1)$ when smooth shifted primes are available at every exponent.
+
+\begin{definition}[Supply]\label{def:supply}
+Let $c\ge 1$, $a\neq 0$ and $e\ge 1$ be integers and let $0<\alpha<1$. Put
+\[
+N_{c,a,e}(x;\alpha)=\#\bigl\{p:\ \sqrt{x}<p\le x,\ \Pp(cp-a)\le x^{\alpha},\
+\gcd(cp-a,e)=1\bigr\},
+\]
+where $p$ runs over primes. We say that $S(c,a,e;\alpha)$ holds if
+$N_{c,a,e}(x;\alpha)\ge x^{1-o(1)}$ as $x\to\infty$.
+\end{definition}
+
+\begin{theorem}[Counts under a supply hypothesis]\label{thm:supplycount}
+Assume GRH. Let $a$ and $b$ be non-zero integers and $0<\alpha<1/2$, and suppose that
+$S(1,a,|b|;\alpha)$ holds. Then $\Cc_{a,b}(T)\ge T^{1-\alpha-o(1)}$ as $T\to\infty$. In particular,
+if $S(1,a,|b|;\alpha)$ holds for every $\alpha>0$, then $\Cc_{a,b}(T)\ge T^{1-o(1)}$.
+\end{theorem}
+
+The hypothesis $S(1,a,|b|;\alpha)$ can hold only if $a$ is even or $b$ is odd (otherwise
+$\gcd(p-a,b)$ is even for every odd prime $p$). When every prime factor of $b$ divides $a$, the
+condition $\gcd(p-a,b)=1$ holds for every prime $p\nmid a$, and $S(1,a,|b|;\alpha)$ is the
+statement that there are $x^{1-o(1)}$ primes $p\le x$ with $\Pp(p-a)\le x^{\alpha}$.
+Remark~\ref{rem:everyexp} lists the cases in which this is asserted in the literature, or follows
+from it, for every $\alpha>0$: the shifts $a=\pm 1$ (\cite{OAI}, \cite{LZ}), which give
+$C_{-1,-1}(T)\ge T^{1-o(1)}$ for Lucas--Carmichael numbers under GRH and \cite[Theorem~1.4]{LZ}, which Li and Zhuang state
+assuming the argument of \cite{OAI};
+and every shift $a$, by a deduction of ours from Theorem~3 of Hughes \cite{Hug} that we do not
+reproduce and that has not been refereed; with it Theorem~\ref{thm:supplycount} gives
+$\Cc_{a,a}(T)\ge T^{1-o(1)}$ under GRH, the count of the second half of Wright's Question~4 read
+as a count of all $(a,a)$-Carmichael numbers; Wright's Theorem~1 \cite{W26} gives such a count
+under his hypothesis on the least prime in a progression. None of \cite{OAI}, \cite{LZ},
+\cite{Hug} is refereed.
+
+Next we prescribe a factor.
+
+\begin{theorem}[Prescribed factors]\label{thm:factor}
+Let $a$ and $b$ be non-zero integers with $a$ even or $b$ odd, and let $m_0\ge 1$ be a squarefree
+integer. Consider the following statements.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $m_0$ divides some $(a,b)$-Carmichael number prime to $b$.
+\item $m_0$ is odd and prime to $b$, and $\gcd(\ell-a,\,b\,m_0)=1$ for every prime $\ell$ dividing
+$m_0$.
+\item For every $\eps>0$ and all $T\ge T_0(a,b,m_0,\eps)$, at least $T^{1-\bzero-\eps}$ of the
+$(a,b)$-Carmichael numbers $n\le T$ prime to $b$ are divisible by $m_0$.
+\end{enumerate}
+Then \textup{(i)} implies \textup{(ii)}, and \textup{(iii)} implies \textup{(i)}. Under GRH,
+\textup{(ii)} implies \textup{(iii)}.
+\end{theorem}
+
+\begin{corollary}[Wright's Question~4, first half]\label{cor:Q4}
+Assume GRH. Let $a\neq 0$ be an integer and let $Q$ be an odd prime not dividing $a$. Then for every
+$\eps>0$ and all large $T$ there are at least $T^{1-\bzero-\eps}$ $(a,a)$-Carmichael numbers
+$n\le T$ with $\gcd(n,a)=1$ and $Q\mid n$. No $(a,a)$-Carmichael number prime to $a$ is even.
+\end{corollary}
+
+Proposition~\ref{prop:Qdividesa} treats the primes $Q$ dividing $a$, and completes the answer to the
+first half of Wright's Question~4: under GRH, a prime $Q$ divides infinitely many
+$(a,a)$-Carmichael numbers if and only if $Q\ne a$ and ($Q$ is odd or $a$ is even). The second half
+of that question, the count $X^{1-o(1)}$, is covered by Theorem~\ref{thm:supplycount}, under its
+supply hypothesis only (for the count of all $(a,a)$-Carmichael numbers; Wright
+\cite[Theorem~1]{W26} gives it under the least-prime hypothesis). For $a=b=1$, that every odd prime divides infinitely many Carmichael numbers
+is a theorem of Larsen \cite{Lar}, proved unconditionally (it is Question~1 of \cite{W26}; the
+question goes back to \cite[p.~708]{AGP}); see also Padhi \cite{Pad}, discussed below.
+
+Finally, the same proof applies to rational bases. Following Ghanmi \cite{Gha}, for a rational
+number $\alpha=\alpha_1/\alpha_2$ in lowest terms with $\alpha_2\ge 1$, an integer $N>1$ is an
+\emph{$\alpha$-Korselt number} if $N\ne\alpha$ and $\alpha_2p-\alpha_1$ divides
+$\alpha_2N-\alpha_1$ for every prime $p$ dividing $N$. For $\alpha_2=1$ these are the
+$\alpha$-Korselt numbers of \cite{BEP}. Ghanmi \cite{Gha} proved that every non-zero rational
+$\alpha$ is a Korselt base of infinitely many prime powers; Theorem~\ref{thm:rational} concerns
+squarefree composite $N$.
+
+\begin{theorem}[Rational Korselt bases]\label{thm:rational}
+Assume GRH. Let $\alpha=\alpha_1/\alpha_2$ with coprime integers $\alpha_1\neq 0$ and
+$\alpha_2\ge 2$. For every $\eps>0$ and all $T\ge T_0(\alpha,\eps)$ there are at least
+$T^{1-\bzero-\eps}$ squarefree composite $\alpha$-Korselt numbers $N\le T$ prime to
+$\alpha_1\alpha_2$.
+\end{theorem}
+
+\subsection{Method and credits}
+
+The proofs of all these statements have the same three steps.
+
+\emph{A supply of primes.} One needs many primes $p\le x$ such that $p-a$ has no prime factor above
+$x^{\alpha}$, for some $\alpha<1/2$. To reach the residue $b$ the numbers $p-a$ must moreover be
+prime to $b$ (Lemma~\ref{lem:forced} shows that this is forced), which is a condition on the residue
+of $p$ modulo the odd primes dividing $b$ and not $a$. Smooth values of $p-1$ in a residue
+class are in print for exponents $\alpha>1/2$ in every class (Matom\"aki \cite[Lemma~2]{Mat};
+Wright \cite[Lemma~2.1]{W13} reproduces her argument for the class $-1$ modulo $4\varphi(M)$), and
+for $\alpha>15/(32\sqrt{\ee})$ in the classes $p\equiv1\pmod d$,
+$d$ fixed, where Jha, Nath and Tron \cite[Theorem~5.1]{JNT} build the modulus into Lichtman's
+argument; Matom\"aki remarks that she does not attempt to generalise the results below $1/2$
+(which are for all primes, with no class) to her needs. In Section~\ref{sec:supply} we prove
+that for every exponent $\alpha>\bzero$, every form $cp-a$ with $\gcd(a,c)=1$ and every reduced
+residue class there
+are $x^{1-o(1)}$ such primes (Proposition~\ref{prop:supply}). The proof is unconditional; it uses
+Friedlander's device \cite{Fri}, as described in \cite{BH} and \cite{Lic}, with the
+Brun--Titchmarsh inequality in place of estimates for primes in progressions to moduli beyond
+$x^{1/2}$. The latter estimates are for a fixed residue, and we do not know how to extend the
+stronger exponents of \cite{BH} and \cite{Lic} to the classes needed here (those making $p-a$ prime
+to $b$) beyond the case treated in \cite[Theorem~5.1]{JNT}.
+
+\emph{Equidistribution of subset products.} Let $L'$ be the least common multiple of the numbers
+$p-a$ over the primes $p$ of the supply and over a few further primes. Then
+$\log L'\approx x^{\alpha}$. Theorem~\ref{thm:equi} states that, under GRH, the product of a random
+subset of these primes is equidistributed over the \emph{whole} group $(\Z/L'\Z)^{\times}$, up to a
+factor $1\pm\frac14$. (When the primes are restricted to residue classes modulo a fixed integer
+$k_0$, this holds if $L'$ is prime to $k_0$, as it is in all our applications; in general it holds
+up to the residue classes modulo $\gcd(L',k_0)$.) This is the argument of Granville with Claude \cite[Section~2]{GC}, who prove
+$C_{1,1}(x)=x^{1-o(1)}$, taking GRH as a theorem and a supply of smooth shifted primes from an
+unrefereed OpenAI preprint \cite{OAI2}, by counting the subset products in the class $1$; they in
+turn rework the
+formal proof of that statement by Kohlmeyer, Kruer, Howe and Huffman \cite{KKHH}, and use ideas of
+Larsen \cite{Lar23}. The decisive device of \cite{GC} is a short list of auxiliary primes (we call them correction
+primes), chosen among all primes of a given size, which removes every character that is biased on
+the supply. Our changes to their argument are the following: $p-1$ becomes $cp-a$; the class $1$
+becomes an arbitrary class (the target enters the Fourier expansion only through a factor of
+absolute value $1$); the supply and the correction primes are restricted to residue classes modulo
+a fixed integer $k_0$, which costs nothing because the modulus $L'$ is prime to $k_0$; and the
+character sums are estimated with a bound that is linear in the logarithm of the conductor
+(Lemma~\ref{lem:grh}), which is what allows a fixed exponent $\alpha<1/2$. The credit for the
+counting argument belongs to \cite{GC} and \cite{KKHH}.
+
+\emph{Korselt's criterion in a general class.} A subset product $n\equiv b \pmod{L'}$ satisfies
+$p-a\mid L'\mid n-b$ for each of its prime factors $p$. The class of $b$ must be a unit modulo
+$L'$; this is the only place where the arithmetic of the pair $(a,b)$ enters, and it is the source
+of the condition ``$a$ even or $b$ odd''.
+
+\emph{Earlier constructions.} For $b=a$ the target $a$ modulo $L'$ was previously avoided by a
+device of Wright \cite[p.~3 and Section~6]{W15}: one multiplies by one further prime $P\equiv a \pmod{L'}$ and
+asks for a product of primes that is $\equiv 1$ modulo $P-a$. Banks and Pomerance \cite{BP} had used
+a prime chosen in a progression in the same way for Carmichael numbers in arithmetic progressions.
+These methods find products equal to $1$ by a theorem on zero-sum subsequences, and need the
+auxiliary prime to be small, whence their hypotheses on the least prime in a progression.
+Matom\"aki \cite[Lemma~6]{Mat} reaches elements other than the identity, inside a subgroup, by a
+result of Baker and Schmidt. Under GRH no auxiliary prime is needed (Remark~\ref{rem:root}).
+A count, under GRH, of products of primes lying in a \emph{prescribed} residue class modulo a large
+modulus $Q$ was given very recently by Padhi \cite[Section~8, in particular Lemma~8.5 and the proof of
+Theorem~1]{Pad}, who proves that the least Carmichael number divisible by an admissible integer $n$
+is at most $n^{3+\eps}$; he steers the target with auxiliary primes. So for $a=b=1$ the idea of
+aiming at a general target under GRH has a precedent in his paper. Shunia \cite[Proposition~4.1]{Shu} proves a
+related statement, that subset products of suitable primes cover a subgroup of small index.
+Cappello \cite{Cap} counts, under GRH and for almost all positive integers $a$, squarefree $n$ with
+$p-a\mid n-a$ and $p+a\mid n+a$ for all $p\mid n$; his construction uses an auxiliary prime and
+seeks the identity (``not an arbitrary target'', in his words). That two-sided problem is not
+touched here. Larsen and Wright \cite{LW} construct Carmichael numbers with a prescribed number of
+prime factors.
+
+\subsection{The hypothesis}\label{ss:hyp}
+
+Every theorem above has GRH as an explicit hypothesis, except Theorem~\ref{thm:main}(i), the last
+assertions of Corollaries~\ref{cor:Ck} and~\ref{cor:Q4}, and the implications (i)$\Rightarrow$(ii)
+and (iii)$\Rightarrow$(i) of Theorem~\ref{thm:factor}; these, Lemmas~\ref{lem:forced}
+and~\ref{lem:factornec}, Proposition~\ref{prop:supply} and Proposition~\ref{prop:Qdividesa}(i) are
+unconditional. Proofs of GRH for
+Dirichlet $L$-functions formalised in the Lean proof assistant were announced in November 2026 by
+Alp\"oge \cite{Alp} and in December 2026 by OpenAI (see \cite[ref.~17]{Shu}); the first is reported
+to have been machine-checked by the Lean FRO and the Mathlib Initiative and by Sutherland (see the
+references in \cite{Pad}). Further, \cite{GC}, \cite{Pad} and \cite{Shu} treat GRH for Dirichlet
+$L$-functions as a theorem. These proofs have not been
+refereed. GRH is used in this paper only through Lemma~\ref{lem:grh}.
+
+\subsection*{Notation}
+
+The letters $p$, $\ell$ and $\pi$ denote primes, except that $\pi(x)$ is the number of primes up to
+$x$ and $\pi(x;q,j)$ the number of those congruent to $j$ modulo $q$. The letters $q$ and $r$ denote
+primes in Sections~\ref{sec:engine} and~\ref{sec:count}, except $r$ in \eqref{eq:orth}, a residue
+class modulo $k_0$; in Sections~\ref{sec:grh}
+and~\ref{sec:supply}, $q$ is a modulus and $r$ a residue class. We write
+$\varphi$ for Euler's function, $\tau(n)$ for the number of divisors of $n$, and $\log$ for the
+natural logarithm. The statement $f\ge x^{1-o(1)}$ means $\liminf \log f/\log x\ge 1$.
+
+\section{Local conditions}\label{sec:local}
+
+\begin{lemma}[Forced conditions]\label{lem:forced}
+Let $a$, $b$ be non-zero integers, let $n$ be an $(a,b)$-Carmichael number and let $p$ be a prime
+factor of $n$.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item If a prime $\ell$ divides $p-a$ and $b$, then $\ell$ divides $n$. Hence, if $\gcd(n,b)=1$,
+then $\gcd(p-a,b)=1$.
+\item If a prime $\ell$ divides $p-a$ and $n$, then $\ell$ divides $b$.
+\item If $a$ is odd, then $n\equiv b \pmod 2$. If $a$ is even and $b$ is odd, then $n$ is odd.
+\item If $\gcd(n,b)=1$, then $a$ is even or $b$ is odd, and $n$ is odd.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) and (2): $\ell$ divides $p-a$, which divides $n-b$. (3) Since $n$ is squarefree and composite,
+it has an odd prime factor $p$. If $a$ is odd, then $p-a$ is even and divides $n-b$. If $a$ is even,
+$b$ is odd and $n$ is even, then $2-a$, which is even and not zero because no prime factor of $n$
+equals $a$, divides the odd number $n-b$, which is impossible. (4) If $a$ is odd and $b$ is even,
+then $n$ is even by (3), so $\gcd(n,b)\ge 2$. In the remaining cases $n$ is odd: by (3) if $a$ is
+odd (then $b$ is odd) or if $a$ is even and $b$ is odd; and because $\gcd(n,b)=1$ if $b$ is even.
+\end{proof}
+
+Part (4) is Theorem~\ref{thm:main}(i). Part (1) shows that the condition $\gcd(p-a,b)=1$ in the
+supply hypothesis of Theorem~\ref{thm:supplycount} is imposed by the problem: it holds for every
+prime factor of every $(a,b)$-Carmichael number prime to $b$.
+
+\begin{lemma}\label{lem:factornec}
+Let $a$, $b$ be non-zero integers, let $n$ be an $(a,b)$-Carmichael number prime to $b$, and let
+$m_0$ be a positive divisor of $n$. Then $m_0$ is odd and prime to $b$, and
+$\gcd(\ell-a,b\,m_0)=1$ for every prime $\ell$ dividing $m_0$.
+\end{lemma}
+
+\begin{proof}
+$m_0$ is prime to $b$ because $n$ is, and it is odd by Lemma~\ref{lem:forced}(4). Let $\ell$ be a
+prime factor of $m_0$ and let $\pi$ be a prime dividing $\ell-a$. If $\pi\mid b$, then $\pi\mid n$
+by Lemma~\ref{lem:forced}(1), against $\gcd(n,b)=1$. If $\pi\mid m_0$, then $\pi\mid n$, so
+$\pi\mid b$ by Lemma~\ref{lem:forced}(2), and again $\gcd(n,b)>1$.
+\end{proof}
+
+\section{Sums over primes under GRH}\label{sec:grh}
+
+For a smooth function $u$ with compact support in $(0,\infty)$ put
+$\hat u(s)=\int_0^{\infty}u(v)v^{s-1}\,dv$. This is an entire function, and three integrations by
+parts give
+\begin{equation}\label{eq:mellindecay}
+|\hat u(s)|\le C_u'(1+|s|)^{-3}\qquad (\tfrac12\le \re s\le 2).
+\end{equation}
+
+\begin{lemma}\label{lem:grh}
+Assume GRH. Let $u$ be a smooth function with compact support in $(0,\infty)$. There is a constant
+$C_u$ such that for every Dirichlet character $\chi$ modulo $q\ge 1$ and every $Y\ge \ee^{4}$,
+\[
+\Bigl|\ \sum_{p}u(p/Y)(\log p)\chi(p)\ -\ \delta_\chi\,\hat u(1)\,Y\ \Bigr|
+\ \le\ C_u\,\sqrt{Y}\,(\log Y)^{2}\,\log(3q),
+\]
+where $\delta_\chi=1$ if $\chi$ is principal and $\delta_\chi=0$ otherwise.
+\end{lemma}
+
+The point is that the right-hand side is linear in $\log q$: the lemma will be used with
+$\log q$ as large as a power of $Y$ with exponent less than $1/2$. The proof is the classical one;
+we give it in full because the uniformity in $q$ matters.
+
+\begin{proof}
+\emph{Step 1: a bound for logarithmic derivatives.} We use the Borel--Carath\'eodory theorem in the
+following form. Let $f$ be analytic in the disc $|z-z_0|<R$ with $f(z_0)=0$ and $\re f\le A$ there.
+Then
+\begin{equation}\label{eq:BC}
+|f'(z)|\le \frac{8AR}{(R-|z-z_0|)^{2}}\qquad(|z-z_0|<R).
+\end{equation}
+Indeed, put $r=|z-z_0|$. For $|w-z|=(R-r)/2$ we have $|w-z_0|\le (R+r)/2<R$, and the
+Borel--Carath\'eodory theorem \cite[Section~5.5]{Tit}, applied on discs of radius tending to $R$, gives
+$|f(w)|\le 2A\cdot\frac{R+r}{2}\big/\frac{R-r}{2}\le 4AR/(R-r)$; Cauchy's estimate on the circle
+$|w-z|=(R-r)/2$ gives \eqref{eq:BC}.
+
+Let $\chi$ be a non-principal character modulo $q$, let $\tau$ be real, $z_0=2+i\tau$ and
+$R=3/2$. Partial summation and $|\sum_{n\le t}\chi(n)|\le q$ give
+$L(z,\chi)=z\int_1^{\infty}\bigl(\sum_{n\le t}\chi(n)\bigr)t^{-z-1}\,dt$, hence
+$|L(z,\chi)|\le q|z|/\re z$, for $\re z>0$. By GRH, $L(z,\chi)\ne0$ for $\re z>1/2$ (if $\chi$ is
+induced by a primitive character $\chi^{*}$, the two $L$-functions differ by finitely many factors
+$1-\chi^{*}(p)p^{-z}$, which vanish only on $\re z=0$). So
+$f(z)=\log L(z,\chi)-\log L(z_0,\chi)$ is analytic in the disc $|z-z_0|<3/2$. There
+$|z|\le \frac72+|\tau|$ and $\re z>\frac12$, and $|L(z_0,\chi)|^{-1}\le\zeta(2)$, so
+\[
+\re f(z)\le \log\bigl(2q(\tfrac72+|\tau|)\bigr)+\log\zeta(2)\le 3\log\bigl(q(3+|\tau|)\bigr)=:A .
+\]
+For $s=\sigma+i\tau$ with $\frac12+\frac1{\log Y}\le\sigma\le 2$ we have
+$R-|s-z_0|=\sigma-\frac12\ge 1/\log Y$, and \eqref{eq:BC} gives
+\begin{equation}\label{eq:logder}
+\Bigl|\frac{L'}{L}(\sigma+i\tau,\chi)\Bigr|\le 36\,(\log Y)^{2}\log\bigl(q(3+|\tau|)\bigr)
+\qquad\bigl(\tfrac12+\tfrac1{\log Y}\le\sigma\le 2\bigr).
+\end{equation}
+For the zeta function put $g(z)=(z-1)\zeta(z)$, an entire function with $g(1)=1$ and, by GRH,
+without zeros in $\re z>1/2$. From $\zeta(z)=\frac{z}{z-1}-z\int_1^\infty\{t\}t^{-z-1}\,dt$
+$(\re z>0)$ we get $|g(z)|\le|z|+|z||z-1|/\re z\le 4(3+|\tau|)^{2}$ in the disc, and
+$|g(z_0)|\ge|\zeta(2+i\tau)|\ge\zeta(2)^{-1}$. The same argument with
+$f=\log g-\log g(z_0)$ and $A=4\log(3+|\tau|)$ gives
+\begin{equation}\label{eq:logderzeta}
+\Bigl|\frac{\zeta'}{\zeta}(\sigma+i\tau)+\frac{1}{\sigma+i\tau-1}\Bigr|\le 48\,(\log Y)^{2}\log(3+|\tau|)
+\qquad\bigl(\tfrac12+\tfrac1{\log Y}\le\sigma\le 2\bigr).
+\end{equation}
+If $\chi_0$ is the principal character modulo $q$, then
+$\frac{L'}{L}(s,\chi_0)=\frac{\zeta'}{\zeta}(s)+\sum_{p\mid q}\frac{\log p}{p^{s}-1}$, and the sum
+is at most $\sum_{p\mid q}\frac{\log p}{\sqrt p-1}\le\frac52\log q$ in absolute value for
+$\re s\ge\frac12$.
+
+\emph{Step 2: the contour.} Let $\Lambda$ be the von Mangoldt function. By Mellin inversion,
+\[
+\sum_{n\ge1}\Lambda(n)\chi(n)u(n/Y)=\frac{1}{2\pi i}\int_{\re s=2}-\frac{L'}{L}(s,\chi)\,\hat u(s)\,Y^{s}\,ds .
+\]
+We move the line of integration to $\re s=\sigma_1:=\frac12+\frac1{\log Y}\le\frac34$. By
+\eqref{eq:mellindecay}, \eqref{eq:logder} and \eqref{eq:logderzeta} the integrand tends to $0$ on
+horizontal segments. If $\chi$ is non-principal there is no pole, and since
+$Y^{\sigma_1}=\ee\sqrt Y$, \eqref{eq:mellindecay} and \eqref{eq:logder} bound the new integral by
+\[
+\ee\sqrt Y\cdot 36(\log Y)^{2}\,C_u'\int_{-\infty}^{\infty}\frac{\log q+\log(3+|t|)}{(1+|t|)^{3}}\,dt
+\ \ll_u\ \sqrt Y(\log Y)^{2}\log(3q).
+\]
+If $\chi=\chi_0$ is principal, $-\frac{L'}{L}(s,\chi_0)$ has a simple pole at $s=1$ with residue
+$1$, which contributes $\hat u(1)Y$, and on the new line, where $|s-1|\ge\frac14$,
+\[
+\Bigl|\frac{L'}{L}(s,\chi_0)\Bigr|\le 4+48(\log Y)^{2}\log(3+|t|)+\tfrac52\log q
+\]
+by \eqref{eq:logderzeta}; the integral is bounded as before.
+
+\emph{Step 3: prime powers.} The terms $n=p^{j}$ with $j\ge2$ contribute at most
+$\|u\|_\infty\sum_{p^{j}\le c_uY,\ j\ge 2}\log p\ll_u\sqrt Y$, where the support of $u$ is
+contained in $(0,c_u]$.
+\end{proof}
+
+We fix once and for all two smooth functions $u_0,u_1:(0,\infty)\to[0,1]$ such that
+\begin{align*}
+u_0&=1 \text{ on } [\tfrac13,1], & \operatorname{supp}u_0&\subset[\tfrac14,2];\\
+u_1&=1 \text{ on } [0.6,0.9], & \operatorname{supp}u_1&\subset[0.55,0.95].
+\end{align*}
+Then $\hat u_0(1)=\int u_0\le\frac74$ and $\hat u_1(1)=\int u_1\ge 0.3$. Lemma~\ref{lem:grh} gives
+an absolute constant $C_1\ge1$ and an absolute $Y_0\ge \ee^{4}$ such that, under GRH, for all
+$Y\ge Y_0$, all $q\ge1$, every non-principal character $\xi$ modulo $q$ and $i\in\{0,1\}$,
+\begin{equation}\label{eq:G1}
+\Bigl|\sum_p u_i(p/Y)(\log p)\,\xi(p)\Bigr|\le C_1\sqrt Y(\log Y)^{2}\log(3q),
+\end{equation}
+and
+\begin{equation}\label{eq:G2}
+\sum_p u_1(p/Y)\log p\ \ge\ 0.3\,Y-C_1\sqrt Y(\log Y)^{2},\qquad
+ \sum_p u_0(p/Y)\log p\ \le\ 2Y.
+\end{equation}
+
+\section{Equidistribution of random subset products}\label{sec:engine}
+
+\subsection{Setting}\label{ss:setting}
+
+Let $X$ be a real number, $X\ge X_0$, where $X_0$ is a sufficiently large absolute constant. Let
+$k_0\ge1$ be an integer and $\cA$ a non-empty subset of $(\Z/k_0\Z)^{\times}$. A prime $p$ is called
+\emph{admissible} if $p\nmid k_0$ and $p \bmod k_0\in\cA$. Let $\cP$ be a set of $N$ admissible
+primes in $(\sqrt X,X]$, and let $\cQ$ be the set of all admissible primes in $(0.55X,0.95X)$.
+Let $D\ge X$ and $0<\eta\le\frac13$ be real numbers, and put
+\[
+E=\sqrt X(\log X)^{2}\log(3Dk_0),\qquad K=\frac{15X}{\eta^{2}N\log X}.
+\]
+We assume
+\begin{equation}\label{eq:hyp}
+10^{4}\,C_1\,\varphi(k_0)\,E\ \le\ \eta^{2}N .
+\end{equation}
+Let $\cX$ be the set of primitive Dirichlet characters $\chi$ of conductor at most $D$ such that
+\[
+\Bigl|\sum_{p\in\cP}\chi(p)\Bigr|\ \ge\ \eta N .
+\]
+We call the elements of $\cX$ \emph{exceptional}. The set $\cX$ depends on $\cP$, $D$ and $\eta$
+only.
+
+\begin{lemma}[Few exceptional characters]\label{lem:few}
+Assume GRH and \eqref{eq:hyp}. Then $|\cX|\le K$.
+\end{lemma}
+
+\begin{proof}
+This is \cite[(2.2)]{GC}. Let $X_j=X/3^{j}$ and let $J$ be the largest integer with
+$3^{J}\le\sqrt X$. Put
+\[
+W(p)=\sum_{j=0}^{J}u_0(p/X_j)\,\frac{\log p}{\log(X_j/3)} .
+\]
+Then $W\ge0$, and $W(p)\ge1$ for every prime $p\in(\sqrt X,X]$: such a $p$ lies in
+$(X_j/3,X_j]$ for one $j\le J$, where $u_0(p/X_j)=1$ and $\log p>\log(X_j/3)>0$. We have
+$X_j\ge\sqrt X$ and $\log(X_j/3)\ge 0.4\log X$ for $0\le j\le J$. So by \eqref{eq:G1} and
+\eqref{eq:G2}, for every non-principal character $\xi$ of modulus at most $D^{2}$,
+\begin{align}
+\Bigl|\sum_pW(p)\xi(p)\Bigr|&\le\sum_{j\ge0}\frac{C_1\sqrt{X_j}(\log X)^{2}\log(3D^{2})}{0.4\log X}
+\le\frac{12\,C_1E}{\log X},\label{eq:Wsum}\\
+\sum_pW(p)&\le\sum_{j\ge0}\frac{2X_j}{0.4\log X}\le\frac{7.5\,X}{\log X}.\label{eq:Wdiag}
+\end{align}
+Let $\chi_1,\dots,\chi_t$ be distinct elements of $\cX$, and
+choose complex numbers $c_i$ of absolute value $1$ with $c_i\sum_{p\in\cP}\chi_i(p)\ge\eta N$. By
+the Cauchy--Schwarz inequality,
+\begin{align*}
+(t\,\eta N)^{2}&\le\Bigl(\sum_{p\in\cP}\Bigl|\sum_ic_i\chi_i(p)\Bigr|\Bigr)^{2}
+\le N\sum_{p}W(p)\Bigl|\sum_ic_i\chi_i(p)\Bigr|^{2}\\
+&=N\sum_{i,i'}c_i\overline{c_{i'}}\sum_pW(p)\,\chi_i\overline{\chi_{i'}}(p).
+\end{align*}
+For $i=i'$ the inner sum is at most $7.5X/\log X$ by \eqref{eq:Wdiag}. For $i\ne i'$, $\chi_i\overline{\chi_{i'}}$ is a
+non-principal character modulo the least common multiple of the two conductors, which is at most
+$D^{2}$ (two distinct primitive characters do not induce the same character), so the inner sum is
+at most $12C_1E/\log X\le\eta^{2}N/2$ in absolute value, by \eqref{eq:Wsum} and \eqref{eq:hyp}.
+Hence $t^{2}\eta^{2}N\le 7.5\,tX/\log X+t^{2}\eta^{2}N/2$, that is, $t\le K$.
+\end{proof}
+
+\begin{lemma}[Correction primes]\label{lem:corr}
+Assume GRH and \eqref{eq:hyp}. Let $k\ge1$ be an integer with $18k^{2}\varphi(k_0)\log X\le X$, and
+let $\sim$ be a symmetric relation on $\cQ$ such that every element of $\cQ$ is related to at most
+two others. Then there are distinct primes $q_1,\dots,q_k\in\cQ$, no two of them related, such that
+\begin{equation}\label{eq:corr}
+\sum_{\substack{\chi\in\cX\\ \mathrm{cond}(\chi)\,\nmid\,k_0}}\ \prod_{j=1}^{k}\Bigl|\frac{1+\chi(q_j)}{2}\Bigr|
+\ \le\ \tfrac32\,K\,(0.71)^{k}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+This is \cite[(2.3)]{GC}, with a smooth weight and with residue classes. Put
+$w_1(q)=u_1(q/X)\log q$ and $W_\cA=\sum_{q\in\cQ}w_1(q)$. For a Dirichlet character $\chi$, by the
+orthogonality of the characters $\psi$ modulo $k_0$,
+\begin{equation}\label{eq:orth}
+\sum_{q\in\cQ}w_1(q)\chi(q)=\frac{1}{\varphi(k_0)}\sum_{r\in\cA}\ \sum_{\psi\bmod k_0}\overline{\psi}(r)
+\sum_{q}u_1(q/X)(\log q)\,(\chi\psi)(q).
+\end{equation}
+Take first $\chi$ trivial. The principal $\psi$ contributes at least
+$\frac{|\cA|}{\varphi(k_0)}(0.3X-C_1E)$ by \eqref{eq:G2} (the primes dividing $k_0$ are smaller
+than $0.55X$, since $\varphi(k_0)\le X^{1/2}$ by \eqref{eq:hyp}), and each of the other $\psi$ at most
+$\frac{|\cA|}{\varphi(k_0)}C_1E$ in absolute value by \eqref{eq:G1}. With \eqref{eq:hyp} and
+$N\le X$,
+\[
+W_\cA\ \ge\ \frac{|\cA|}{\varphi(k_0)}\bigl(0.3X-\varphi(k_0)C_1E\bigr)\ \ge\ 0.2999\,\frac{|\cA|}{\varphi(k_0)}\,X .
+\]
+Now let $\chi$ be primitive of conductor $f\le D$ with $f\nmid k_0$. Then every $\chi\psi$ in
+\eqref{eq:orth} is a non-principal character modulo $fk_0\le Dk_0$: if $\chi\psi$ were principal,
+$\chi$ and $\overline\psi$ would agree on the integers prime to $fk_0$ and so would be induced by
+the same primitive character, whence $f\mid k_0$. By \eqref{eq:G1} and \eqref{eq:hyp},
+\[
+\Bigl|\sum_{q\in\cQ}w_1(q)\chi(q)\Bigr|\le|\cA|\,C_1E\le\frac{|\cA|}{\varphi(k_0)}\cdot\frac{X}{10^{4}}
+\le\frac{W_\cA}{2999}.
+\]
+Choose $q_1,\dots,q_k$ independently at random in $\cQ$, each with the law
+$\Prob[q]=w_1(q)/W_\cA$. For $|z|\le1$ we have $|\frac{1+z}{2}|^{2}\le\frac12(1+\re z)$, so for
+$\chi$ as above
+\[
+\Ex\Bigl|\frac{1+\chi(q_j)}{2}\Bigr|^{2}\le\frac12+\frac12\,\re\frac{1}{W_\cA}\sum_{q\in\cQ}w_1(q)\chi(q)
+\le 0.5002 .
+\]
+By independence and the Cauchy--Schwarz inequality,
+$\Ex\prod_j|\frac{1+\chi(q_j)}{2}|\le(0.5002)^{k/2}\le(0.71)^{k}$, and by Lemma~\ref{lem:few} the
+expectation of the left-hand side of \eqref{eq:corr} is at most $K(0.71)^{k}$. The probability that
+two of the $q_j$ are equal or related is at most
+\[
+\binom k2\cdot 3\max_q\Prob[q]\ \le\ \frac32\,k^{2}\cdot\frac{\varphi(k_0)\log X}{0.2999\,X}\ \le\ \frac13 .
+\]
+Since the left-hand side of \eqref{eq:corr} is non-negative, its mean over the tuples with distinct,
+pairwise unrelated entries is at most $\frac32K(0.71)^{k}$, and some such tuple does not exceed the
+mean.
+\end{proof}
+
+\subsection{The theorem}
+
+\begin{theorem}[Equidistribution]\label{thm:equi}
+Assume GRH. In the setting of Section~\ref{ss:setting}, with \eqref{eq:hyp}, let $k$ and $\sim$ be as in
+Lemma~\ref{lem:corr}, assume moreover that $\frac32K(0.71)^{k}\le\frac18$, and let $q_1,\dots,q_k$
+be the primes given by that lemma. Let $L'$ be an integer with $1\le L'\le D$, let
+$\cP'\subseteq\cP\setminus\{q_1,\dots,q_k\}$, and let $0<\rho\le\frac12$. Suppose that every prime in
+$\cP'\cup\{q_1,\dots,q_k\}$ is prime to $L'$ and that
+\begin{equation}\label{eq:decay}
+\rho(1-\rho)\bigl(|\cP'|-\eta N-|\cP\setminus\cP'|\bigr)\ \ge\ \log(8D).
+\end{equation}
+Let $\mathbf B$ be a random subset of $\cP'$ containing each element independently with probability
+$\rho$, let $\mathbf K$ be a random subset of $\{1,\dots,k\}$ containing each index independently
+with probability $\frac12$, independent of $\mathbf B$, and put
+\[
+n_{\mathbf B,\mathbf K}=\prod_{p\in\mathbf B}p\ \prod_{j\in\mathbf K}q_j .
+\]
+Let $g_0=\gcd(L',k_0)$. Then for every integer $g$ prime to $L'$,
+\begin{equation}\label{eq:equi}
+\Bigl|\ \Prob\bigl[n_{\mathbf B,\mathbf K}\equiv g \!\!\pmod{L'}\bigr]
+-\frac{\varphi(g_0)}{\varphi(L')}\,\Prob\bigl[n_{\mathbf B,\mathbf K}\equiv g \!\!\pmod{g_0}\bigr]\ \Bigr|
+\ \le\ \frac{1}{4\varphi(L')} .
+\end{equation}
+In particular, if $\gcd(L',k_0)=1$, then
+$\frac{3}{4\varphi(L')}\le\Prob[n_{\mathbf B,\mathbf K}\equiv g \pmod{L'}]\le\frac{5}{4\varphi(L')}$
+for every $g$ prime to $L'$.
+\end{theorem}
+
+\begin{proof}
+Let $H=(\Z/L'\Z)^{\times}$ and write $n=n_{\mathbf B,\mathbf K}$, which is a random element of $H$.
+By the orthogonality of the characters $\vartheta$ of $H$ and by independence,
+\begin{equation}\label{eq:fourier}
+\begin{aligned}
+\Prob[n\equiv g]&=\frac{1}{|H|}\sum_{\vartheta}\overline{\vartheta}(g)\,\Ex\vartheta(n),\\
+\Ex\vartheta(n)&=\prod_{p\in\cP'}\bigl(1-\rho+\rho\vartheta(p)\bigr)\prod_{j=1}^{k}\frac{1+\vartheta(q_j)}{2}.
+\end{aligned}
+\end{equation}
+This is \cite[(2.6)]{GC}; there $g=1$. The target $g$ enters only through the factors
+$\overline\vartheta(g)$, of absolute value $1$. Each $\vartheta$ is induced by a unique primitive
+character $\chi_\vartheta$, whose conductor divides $L'$ and is therefore at most $D$; the map
+$\vartheta\mapsto\chi_\vartheta$ is injective, and $\vartheta(r)=\chi_\vartheta(r)$ for
+$r\in\cP'\cup\{q_j\}$, because these primes are prime to $L'$. We split the characters into three
+classes.
+
+\emph{(a) The conductor of $\chi_\vartheta$ divides $k_0$.} Then it divides $g_0$, and these
+$\vartheta$ are exactly the characters of $H$ that factor through the reduction
+$H\to(\Z/g_0\Z)^{\times}$, which is surjective. By orthogonality on $(\Z/g_0\Z)^{\times}$ their
+total contribution to the sum in \eqref{eq:fourier} is
+$\varphi(g_0)\,\Prob[n\equiv g \pmod{g_0}]$.
+
+\emph{(b) The conductor of $\chi_\vartheta$ does not divide $k_0$, and $\chi_\vartheta\notin\cX$.}
+Then $|\sum_{p\in\cP}\chi_\vartheta(p)|<\eta N$, so
+\[
+\sum_{p\in\cP'}\bigl(1-\re\vartheta(p)\bigr)\ \ge\ |\cP'|-\eta N-|\cP\setminus\cP'| .
+\]
+For $|z|=1$ we have $|1-\rho+\rho z|^{2}=1-2\rho(1-\rho)(1-\re z)\le\exp(-2\rho(1-\rho)(1-\re z))$.
+With \eqref{eq:decay},
+\[
+|\Ex\vartheta(n)|\le\exp\Bigl(-\rho(1-\rho)\sum_{p\in\cP'}\bigl(1-\re\vartheta(p)\bigr)\Bigr)\le\frac{1}{8D}\le\frac{1}{8|H|}.
+\]
+There are at most $|H|$ such $\vartheta$; their total contribution is at most $\frac18$ in absolute
+value.
+
+\emph{(c) The conductor of $\chi_\vartheta$ does not divide $k_0$, and $\chi_\vartheta\in\cX$.} Then
+$|\Ex\vartheta(n)|\le\prod_j|\frac{1+\chi_\vartheta(q_j)}{2}|$, and by \eqref{eq:corr} and the
+injectivity of $\vartheta\mapsto\chi_\vartheta$ the total contribution of these characters is at
+most $\frac32K(0.71)^{k}\le\frac18$.
+
+Dividing by $|H|=\varphi(L')$ we obtain \eqref{eq:equi}.
+\end{proof}
+
+\begin{remark}[Which characters can obstruct a target]\label{rem:obstruct}
+A character of $H$ can prevent the subset products from reaching a class $g$ only if it is far from
+equidistributed on the primes one is allowed to use. A character may well be biased on the
+supply $\cP$; such characters are in $\cX$, and they are removed by the correction primes, because
+the correction primes are drawn from \emph{all} admissible primes of size $X$, on which, under GRH,
+every character of conductor not dividing $k_0$ has a small mean. What remains is class (a) of the
+proof: the characters of conductor dividing $\gcd(L',k_0)$, which are functions of the residue
+classes modulo $k_0$ of the primes used. They are accounted for exactly in \eqref{eq:equi}. In all
+applications in this paper $\gcd(L',k_0)=1$, so that there is no obstruction at all.
+\end{remark}
+
+\section{The counting proposition}\label{sec:count}
+
+\begin{proposition}\label{prop:count}
+Assume GRH. Let $c\ge1$, $a\ne0$, $u\neq 0$ and $v\neq0$ be integers, let $M_0\ge1$ be an integer
+prime to $uv$, let $B_0\ge 1$, and let $0<\alpha<\frac12$. Suppose that $S(c,a,|uv|;\alpha)$ holds.
+For $T\ge1$ let $\cN(T)$ be the set of squarefree integers $n\le T$ with at least two prime factors
+such that every prime factor $p$ of $n$ satisfies
+\[
+p>B_0,\qquad \gcd(cp-a,uv)=1,\qquad vn\equiv u \pmod{\lcm(M_0,\,cp-a)} .
+\]
+Then $|\cN(T)|\ge T^{1-\alpha-o(1)}$ as $T\to\infty$.
+\end{proposition}
+
+\begin{proof}
+Let $k_0$ be the product of the primes dividing $uv$ and
+$\cA=\{t\in(\Z/k_0\Z)^{\times}:\gcd(ct-a,k_0)=1\}$. A prime $p\nmid k_0$ is admissible in the sense
+of Section~\ref{ss:setting} if and only if $\gcd(cp-a,uv)=1$. Since $S(c,a,|uv|;\alpha)$ holds, $\cA$ is
+not empty. All constants below may depend on $c,a,u,v,M_0,B_0,\alpha$.
+
+\emph{Step 1: the supply.} Let $x$ be large, $\lambda=\log x$ and $y=x^{\alpha}$. Let $\cP$ be the
+set of primes counted by $N_{c,a,|uv|}(x;\alpha)$ and $N=|\cP|$; then $N=x^{1-\eps(x)}$ with
+$\eps(x)\to0$. For large $x$ every $p\in\cP$ exceeds $\max(y,B_0,|a|,c,k_0,M_0)$, so $p$ is
+admissible and $cp-a>0$. Let $L=\lcm\{cp-a:p\in\cP\}$. Every prime power dividing $L$ is at most
+$cx+|a|$ and is a power of a prime $\le y$, so $\log L\le\pi(y)\log(cx+|a|)\le 2y/\alpha$.
+
+\emph{Step 2: parameters.} We apply Section~\ref{sec:engine} with $X=x$, $\eta=\frac13$, and
+\[
+K=\frac{135\,x}{N\log x}\le 135\,x^{\eps(x)},\qquad k=\lceil 3\log(12K)\rceil,\qquad
+D=M_0\,L\,(cx+|a|)^{k} .
+\]
+Here $K\ge135/1.3>1$, because $N\le\pi(x)\le1.3\,x/\log x$, so that $k\ge1$. Moreover
+$k=o(\lambda)$, $\log D\le 3y/\alpha$, and $\frac32K(0.71)^{k}\le\frac18$ because
+$(0.71)^{3}<\ee^{-1}$. Hypothesis \eqref{eq:hyp} holds for large $x$: its left-hand side is
+$O(x^{1/2+\alpha}\lambda^{2})$, and $\alpha<\frac12$. Also $18k^{2}\varphi(k_0)\log x\le x$.
+On $\cQ$ we define $q\sim q'$ if $q\ne q'$ and ($q'\mid cq-a$ or $q\mid cq'-a$). Every $q\in\cQ$ is
+related to at most two others: $cq-a<(0.55x)^{2}$ has at most one prime factor above $0.55x$, and
+the primes $q'\in(0.55x,0.95x)$ with $cq'\equiv a\pmod q$ lie in one residue class modulo
+$q>0.55x$ and in an interval of length $0.4x$. Let $q_1,\dots,q_k$ be the primes given by
+Lemma~\ref{lem:corr}, and put
+\begin{align*}
+L'&=\lcm\bigl(M_0,\ L,\ cq_1-a,\dots,cq_k-a\bigr)\le D,\\
+\cP'&=\{p\in\cP:\ p\notin\{q_1,\dots,q_k\},\ p\nmid cq_j-a \text{ for all } j\}.
+\end{align*}
+Each $cq_j-a<x^{3/2}$ has at most two prime factors above $\sqrt x$, so
+$n':=|\cP'|\ge N-3k$.
+
+\emph{Step 3: arithmetic.} (a) Every $r\in\cP'\cup\{q_1,\dots,q_k\}$ is prime to $L'$: $r>M_0$;
+$r>y$, and all prime factors of $L$ are $\le y$; $r\nmid cq_j-a$ for $r\in\cP'$ by definition, for
+$r=q_i$ with $i\neq j$ because $q_i\not\sim q_j$, and for $r=q_j$ because $q_j\nmid a$.
+(b) $\gcd(L',uv)=1$: $M_0$ is prime to $uv$ by hypothesis, and $cr-a$ is prime to $uv$ for every
+admissible prime $r$. Hence $\gcd(L',k_0)=1$, and $u$ and $v$ are units modulo $L'$. Let $g$ be an
+integer with $vg\equiv u\pmod{L'}$.
+(c) For $B\subseteq\cP'$ and $\mathrm{K}\subseteq\{1,\dots,k\}$ put
+$n_{B,\mathrm K}=\prod_{p\in B}p\prod_{j\in\mathrm K}q_j$. If $|B|\ge2$ and
+$n_{B,\mathrm K}\equiv g\pmod{L'}$, then $n_{B,\mathrm K}\in\cN(T)$ for every
+$T\ge n_{B,\mathrm K}$: it is squarefree, because $\cP'$ and $\{q_j\}$ are disjoint; its prime
+factors $r$ exceed $B_0$ and are admissible; and $v\,n_{B,\mathrm K}\equiv u$ modulo $L'$, which is
+a multiple of $M_0$ and of $cr-a$. Distinct pairs $(B,\mathrm K)$ give distinct integers.
+
+\emph{Step 4: the count.} Let $m=\lceil y\lambda\rceil$, $\rho=m/n'$ and $\delta=\lambda^{-1/3}$.
+For large $x$ we have $\rho\le\frac12$ and $n'-\frac N3-3k\ge\frac{n'}2$, so the left-hand side of
+\eqref{eq:decay} is at least $m/4\ge y\lambda/4\ge\log(8D)$. Theorem~\ref{thm:equi}, with
+$\gcd(L',k_0)=1$, gives
+\[
+\Prob\bigl[n_{\mathbf B,\mathbf K}\equiv g\!\!\pmod{L'}\bigr]\ \ge\ \frac{3}{4\varphi(L')} .
+\]
+The Chernoff bounds \cite[Chapter~4]{MU} give
+$\Prob\bigl[\,\bigl||\mathbf B|-m\bigr|>\delta m\bigr]\le2\exp(-\delta^{2}m/3)\le
+2\exp(-y\lambda^{1/3}/3)\le\frac{1}{4D}$. Hence the event
+\[
+\cE=\bigl\{n_{\mathbf B,\mathbf K}\equiv g\!\!\pmod{L'}\ \text{ and }\ (1-\delta)m\le|\mathbf B|\le(1+\delta)m\bigr\}
+\]
+has probability at least $\frac{1}{2\varphi(L')}\ge\frac{1}{2D}$. A single pair $(B,\mathrm K)$
+with $|B|\ge(1-\delta)m$ has probability
+$\rho^{|B|}(1-\rho)^{n'-|B|}2^{-k}\le(m/n')^{(1-\delta)m}2^{-k}$. So the number of pairs in $\cE$ is
+at least
+\begin{equation}\label{eq:countpairs}
+\frac{2^{k}}{2\varphi(L')}\Bigl(\frac{n'}{m}\Bigr)^{(1-\delta)m}\ \ge\ \frac1{2D}\Bigl(\frac{n'}{m}\Bigr)^{(1-\delta)m}.
+\end{equation}
+For these pairs $|B|\ge(1-\delta)m\ge2$ and $n_{B,\mathrm K}\le x^{(1+\delta)m+k}\le T(x)$, where
+$T(x):=x^{(1+2\delta)m}$ (note $k\le\delta m$). Since
+$\log(n'/m)\ge(1-\eps(x))\lambda-\alpha\lambda-2\log\lambda$ and $\log(2D)=O(y)=o(m\lambda)$, Step~3(c)
+and \eqref{eq:countpairs} give
+\[
+\log|\cN(T(x))|\ \ge\ (1-\alpha-o(1))\,m\lambda=(1-\alpha-o(1))\log T(x)\qquad(x\to\infty).
+\]
+
+\emph{Step 5: all large $T$.} Put $\tau^{+}(x)=(1+2\lambda^{-1/3})(x^{\alpha}\lambda+1)\lambda$, a
+continuous increasing function of $x$ with $\log T(x)\le\tau^{+}(x)$ and
+$\log T(x)\ge(1-o(1))\tau^{+}(x)$. Given a large $T$, choose $x$ with $\tau^{+}(x)=\log T$. Then
+$T(x)\le T$ and $|\cN(T)|\ge|\cN(T(x))|\ge T(x)^{1-\alpha-o(1)}=T^{1-\alpha-o(1)}$.
+\end{proof}
+
+\begin{remark}\label{rem:primefactors}
+The integers produced in the proof have at least $(1-\delta)m\ge x^{\alpha}$ prime factors, all
+greater than $\sqrt x$, where $\log T\le 2x^{\alpha}(\log x)^{2}$; so they have at least
+$(\log T)^{1-o(1)}$ prime factors.
+\end{remark}
+
+\section{Supplies of smooth shifted primes}\label{sec:supply}
+
+\subsection{Published supplies}
+
+Baker and Harman \cite[Theorem~1]{BH} proved: for a fixed non-zero integer $a$ there are an absolute
+constant $C_{\mathrm{BH}}$ and $x_0(a)$ such that, for $x\ge x_0(a)$ and $y\ge x^{0.2961}$,
+\begin{equation}\label{eq:BH}
+\#\{p \text{ prime}: a<p\le x,\ \Pp(p-a)\le y\}\ >\ \frac{x}{(\log x)^{C_{\mathrm{BH}}}} .
+\end{equation}
+Lichtman \cite[Theorem~1.1]{Lic} proved: for a fixed non-zero integer $a$ and
+$\beta>15/(32\sqrt{\ee})=0.2843\ldots$ there is $C\ge1$ such that
+\begin{equation}\label{eq:Lic}
+\#\{p \text{ prime}: x<p\le2x,\ \Pp(p-a)\le x^{\beta}\}\ \gg\ \frac{x}{(\log x)^{C}} .
+\end{equation}
+Both lose a power of $\log x$ against the number of all primes; this is harmless here. The proof of
+\eqref{eq:Lic} is written with the convention that $a$ is a fixed positive integer
+\cite[Section~4]{Lic}, so we use \eqref{eq:Lic} for $a>0$ only.
+
+\begin{lemma}\label{lem:published}
+Let $a\ne0$ and $e\ge 1$ be integers such that every prime factor of $e$ divides $a$. Then
+$S(1,a,e;\alpha)$ holds for every $\alpha\ge0.2961$, and for every $\alpha>15/(32\sqrt{\ee})$ if $a>0$.
+\end{lemma}
+
+\begin{proof}
+If $p>|a|$ is prime and $\pi$ is a prime dividing $p-a$ and $e$, then $\pi\mid a$, so $\pi\mid p$,
+which is impossible. So the condition $\gcd(p-a,e)=1$ holds for all primes $p>|a|$. By
+\eqref{eq:BH} with $y=x^{\alpha}$, $N_{1,a,e}(x;\alpha)\ge x(\log x)^{-C_{\mathrm{BH}}}-\sqrt x$. By
+\eqref{eq:Lic} with $x/2$ in place of $x$ and $\beta\le\alpha$, $N_{1,a,e}(x;\alpha)\gg x(\log x)^{-C}$
+if $a>0$.
+\end{proof}
+
+\subsection{A supply in a residue class}
+
+\begin{proposition}\label{prop:supply}
+Let $c\ge1$ and $a\ne0$ be coprime integers, let $k_1\ge1$ and let $r$ be an integer prime to $k_1$. Let
+$\beta>\bzero=\frac12\ee^{-1/5}$. Then, as $x\to\infty$,
+\[
+\#\bigl\{p \text{ prime}:\ x<p\le2x,\ p\equiv r \!\!\pmod{k_1},\ \Pp(cp-a)\le x^{\beta}\bigr\}\ \ge\ x^{1-o(1)} .
+\]
+\end{proposition}
+
+For $c=1$, $a=1$ and exponents $\beta>\frac12$ this is Lemma~2 of Matom\"aki \cite{Mat}, with a
+positive proportion of the primes in the class. The proof below follows the method that Friedlander
+\cite{Fri} introduced for $k_1=1$, in the form described in \cite[Section~1]{BH} and \cite[Section~3]{Lic}: one
+counts representations $cp-a=mn$ with $m$ slightly below $x^{1/2}$, and removes those in which $m$
+or $n$ has a prime factor above $x^{\beta}$. For the factor $m$ this is done with the
+Bombieri--Vinogradov theorem, which is uniform in the residue class. For the factor $n$, of size
+slightly above $x^{1/2}$, Friedlander, Baker--Harman and Lichtman use estimates for primes in
+progressions to moduli beyond $x^{1/2}$, which need a fixed residue; we use the Brun--Titchmarsh
+inequality instead, which is uniform in the residue class and loses a factor $4$. This is why the
+exponent $\bzero$ is weaker than those in \eqref{eq:BH} and \eqref{eq:Lic}, and why the residue class
+modulo $k_1$ costs nothing. (For the classes $p\equiv1\pmod d$ and the shift $1$, Jha, Nath and Tron
+\cite[Theorem~5.1]{JNT} keep Lichtman's exponent.)
+
+We use three standard results.
+
+\emph{The Bombieri--Vinogradov theorem} \cite[Chapter~28]{Dav}: for every $A>0$ there is
+$B=B(A)>0$ such that
+\begin{equation}\label{eq:BV}
+\sum_{q\le x^{1/2}(\log x)^{-B}}\ \max_{2\le y\le x}\ \max_{\gcd(j,q)=1}\ \Bigl|\pi(y;q,j)-\frac{\li(y)}{\varphi(q)}\Bigr|
+\ \ll_A\ \frac{x}{(\log x)^{A}} .
+\end{equation}
+(In \cite{Dav} this is stated for $\psi(y;q,j)$; the form with $\pi$ follows by partial summation.)
+
+\emph{The Brun--Titchmarsh inequality} of Montgomery and Vaughan \cite[Theorem~2]{MV}: for
+$1\le q<z$, $\gcd(j,q)=1$ and $t\ge0$,
+\begin{equation}\label{eq:BT}
+\pi(t+z;q,j)-\pi(t;q,j)\ \le\ \frac{2z}{\varphi(q)\log(z/q)} .
+\end{equation}
+
+\emph{The divisor bound} \cite[Theorem~317]{HW}: $\tau(n)\le\exp(O(\log n/\log\log n))$.
+
+\begin{lemma}\label{lem:phimean}
+Let $w\ge1$ be an integer. There are $\kappa_w>0$ and $\gamma_w$ such that for $t\ge1$
+\[
+\sum_{\substack{n\le t\\ \gcd(n,w)=1}}\frac{1}{\varphi(n)}=\kappa_w\log t+\gamma_w+O_w(t^{-1/2}).
+\]
+\end{lemma}
+
+\begin{proof}
+Let $\theta_w$ be the multiplicative function supported on squarefree integers with
+$\theta_w(\pi)=1/(\pi-1)$ for primes $\pi\nmid w$ and $\theta_w(\pi)=-1$ for primes $\pi\mid w$.
+Then $\sum_{d\mid n}\theta_w(d)$ equals $n/\varphi(n)$ if $\gcd(n,w)=1$ and $0$ otherwise, and
+$\sum_d|\theta_w(d)|d^{-1/4}<\infty$. Hence
+\[
+\sum_{\substack{n\le t\\ \gcd(n,w)=1}}\frac{n}{\varphi(n)}=\sum_{d\le t}\theta_w(d)\Bigl\lfloor\frac td\Bigr\rfloor
+=\kappa_wt+O_w(t^{1/4}),
+\]
+where
+\[
+\kappa_w=\sum_d\frac{\theta_w(d)}{d}=\prod_{\pi\mid w}\Bigl(1-\frac1\pi\Bigr)\prod_{\pi\nmid w}\Bigl(1+\frac{1}{\pi(\pi-1)}\Bigr)>0,
+\]
+and the lemma follows by partial summation.
+\end{proof}
+
+For the rest of this section we fix $c$, $a$, $k_1$, $r$ as in Proposition~\ref{prop:supply}, and put
+\[
+F(p)=cp-a,\qquad w=|ac|,\qquad g_1=\gcd(cr-a,k_1),
+\]
+\[
+h(d)=\begin{cases}1/\varphi(\lcm(d,k_1)) & \text{if } \gcd(d,w)=1 \text{ and } \gcd(d,k_1)\mid g_1,\\
+0 & \text{otherwise.}\end{cases}
+\]
+
+\begin{lemma}\label{lem:h}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let $d\ge1$. The primes $p>|a|+c+k_1$ with $p\equiv r\pmod{k_1}$ and $d\mid F(p)$ lie in a single
+reduced residue class modulo $\lcm(d,k_1)$ if $h(d)>0$; there are none if $h(d)=0$.
+\item There are $\kappa>0$ and $\gamma$ such that $H(t):=\sum_{d\le t}h(d)=\kappa\log t+\gamma+O(t^{-1/3})$
+for $t\ge1$.
+\item $h(\pi d)\le h(d)/(\pi-1)$ for every $d\ge1$ and every prime $\pi\nmid wk_1$.
+\item There is $C_h$ with $\sum_{t<d\le5t}h(d)\le C_h$ for every $t>0$.
+\item If $1\le U<U'$ and $z:[U,U']\to\R$ is continuous of bounded variation $V(z)$, then
+\[
+\sum_{U<n\le U'}z(n)h(n)=\kappa\int_U^{U'}z(t)\,\frac{dt}{t}+O\bigl((\sup|z|+V(z))\,U^{-1/3}\bigr).
+\]
+\end{enumerate}
+The constants depend on $c$, $a$, $k_1$, $r$ only.
+\end{lemma}
+
+\begin{proof}
+(a) Let $p>|a|+c+k_1$ be a prime with $p\equiv r\pmod{k_1}$ and $d\mid F(p)$. A prime dividing $d$ and $c$
+divides $a$, against $\gcd(a,c)=1$; a prime dividing $d$ and $a$ divides $cp$, hence $p$, against
+$p>|a|$. So $\gcd(d,w)=1$. Also $F(p)\equiv cr-a$ modulo $\gcd(d,k_1)$, so $\gcd(d,k_1)$ divides
+$cr-a$, hence $g_1$. So there is no such prime when $h(d)=0$. If $h(d)>0$, then $c$ and $a$ are units
+modulo $d$, the condition $d\mid F(p)$ is $p\equiv a\bar c\pmod d$, and it is compatible with
+$p\equiv r\pmod{k_1}$ because $\gcd(d,k_1)$ divides $cr-a$; the two conditions define one residue class
+modulo $\lcm(d,k_1)$, which is reduced.
+
+(b) Write $d=d_1d_2$, where every prime factor of $d_1$ divides $k_1$ and $\gcd(d_2,k_1)=1$. Then
+$h(d)=h(d_1)/\varphi(d_2)$ if $\gcd(d_2,w)=1$, and $h(d)=0$ otherwise. If $h(d_1)>0$, then
+$\lcm(d_1,k_1)$ has the same prime factors as $k_1$, so
+$\varphi(\lcm(d_1,k_1))=\varphi(k_1)d_1/\gcd(d_1,k_1)\ge\varphi(k_1)d_1/g_1$ and $h(d_1)\le g_1/(\varphi(k_1)d_1)$.
+The integers $d_1$ composed of primes dividing $k_1$ satisfy $\sum d_1^{-1/2}<\infty$. By
+Lemma~\ref{lem:phimean} with $wk_1$ in place of $w$,
+\[
+H(t)=\sum_{d_1\le t}h(d_1)\Bigl(\kappa_{wk_1}\log\frac{t}{d_1}+\gamma_{wk_1}+O\bigl((d_1/t)^{1/2}\bigr)\Bigr)
+=\kappa\log t+\gamma+O(t^{-1/3}),
+\]
+with $\kappa=\kappa_{wk_1}\sum_{d_1}h(d_1)\ge\kappa_{wk_1}h(1)>0$.
+
+(c) Since $\pi\nmid wk_1$, the two side conditions are the same for $\pi d$ and $d$, and
+$\varphi(\lcm(\pi d,k_1))\ge(\pi-1)\varphi(\lcm(d,k_1))$.
+
+(d) For $t\ge1$ this follows from (b); for $t<1$ the sum has at most four terms, each at most $1$.
+
+(e) This is partial summation with (b).
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:supply}]
+The count is non-decreasing in $\beta$, so we may assume $\bzero<\beta<\frac12$. Let $x$ be large,
+$\lambda=\log x$ and $\Pi=\li(2x)-\li(x)\sim x/\lambda$. Fix $A=2$, let $B=B(A)$ be as in
+\eqref{eq:BV}, and put
+\[
+M_1=\frac{x^{1/2}\lambda^{-B}}{2k_1},\qquad I=(M_1,2M_1],
+\]
+\[
+\mathsf N=\#\bigl\{(p,m):\ x<p\le2x,\ p\equiv r\!\!\!\pmod{k_1},\ m\in I,\ m\mid F(p)\bigr\}.
+\]
+All primes $p>x$ exceed $|a|+c+k_1$, and $F(p)\in(cx-a,2cx-a]$.
+
+\emph{Step 1: the main count.} For fixed $m$, by Lemma~\ref{lem:h}(a) the primes counted lie in one
+reduced class modulo $\lcm(m,k_1)\le2k_1M_1\le(2x)^{1/2}(\log2x)^{-B}$, or there are none and $h(m)=0$.
+A given modulus arises from at most $\tau(k_1)$ values of $m$. By \eqref{eq:BV} at $2x$ and
+Lemma~\ref{lem:h}(b),
+\begin{equation}\label{eq:N}
+\mathsf N=\Pi\sum_{m\in I}h(m)+O(x\lambda^{-2})=(\kappa\log2+o(1))\,\Pi .
+\end{equation}
+
+\emph{Step 2: bad pairs.} Call a pair $(p,m)$ counted by $\mathsf N$ \emph{bad} if
+$\Pp(F(p))>x^{\beta}$, and \emph{good} otherwise. Write $n=F(p)/m$; then
+\[
+n\in J:=\Bigl(\frac{cx-a}{2M_1},\ \frac{2cx-a}{M_1}\Bigr),\qquad\text{so } n\asymp x^{1/2}\lambda^{B}.
+\]
+In a bad pair, some prime $p_0>x^{\beta}$ divides $m$ or $n$. Since $\beta>\frac14$, both $m$ and
+$n$ are less than $x^{2\beta}$ for large $x$, so each of them has at most one prime factor above
+$x^{\beta}$. So the number of bad pairs is at most $\mathsf N_1+\mathsf N_2$,
+where $\mathsf N_1$ counts the pairs in which $m$ has a prime factor $p_0>x^{\beta}$ and
+$\mathsf N_2$ those in which $n$ has one. Fix small $\eps,\eps'>0$.
+
+\emph{Step 3: the bound for $\mathsf N_1$.} As in Step~1, and then by Lemma~\ref{lem:h}(c) (note
+$p_0>x^{\beta}>wk_1$),
+\begin{align*}
+\mathsf N_1&=\Pi\sum_{x^{\beta}<p_0\le2M_1}\ \sum_{m':\,p_0m'\in I}h(p_0m')+O(x\lambda^{-2})\\
+&\le\Pi\sum_{x^{\beta}<p_0\le2M_1}\frac{1}{p_0-1}\sum_{M_1/p_0<m'\le2M_1/p_0}h(m')+O(x\lambda^{-2}).
+\end{align*}
+For $p_0\le M_1x^{-\eps'}$ the inner sum is $\kappa\log2+o(1)$ by Lemma~\ref{lem:h}(b); for
+$M_1x^{-\eps'}<p_0\le2M_1$ it is at most $C_h$, and $\sum1/(p_0-1)$ over these primes is
+$O(\eps')+o(1)$ by Mertens' theorem. Also
+$\sum_{x^{\beta}<p_0\le2M_1}\frac1{p_0-1}=\log\frac{1}{2\beta}+o(1)$. With \eqref{eq:N},
+\begin{equation}\label{eq:N1}
+\mathsf N_1\le\Bigl(\log\frac{1}{2\beta}+O(\eps')+o(1)\Bigr)\mathsf N .
+\end{equation}
+
+\emph{Step 4: the bound for $\mathsf N_2$.} The map $(p,m)\mapsto(p,n)$ is a bijection from the
+pairs counted by $\mathsf N$ onto the pairs $(p,n)$ with $x<p\le2x$, $p\equiv r\pmod{k_1}$,
+$n\mid F(p)$ and $F(p)/n\in I$. For fixed $n$, the last condition confines $p$ to the interval
+$\bigl((nM_1+a)/c,(2nM_1+a)/c\bigr]$; let $z_n\le x$ be the length of its intersection with
+$(x,2x]$. By Lemma~\ref{lem:h}(a) the primes $p$ in question lie in one reduced class modulo
+$\lcm(n,k_1)$, or there are none and $h(n)=0$.
+
+The $n\in J$ with $z_n\le x^{1-\eps}$ lie in two intervals of length $O(x^{1-\eps}/M_1)$ at the two
+ends of $J$. For each of them the number of $p$ is at most $z_n/n+1$, and their total is
+$O(x^{1-2\eps}+x^{1/2}\lambda^{B})=o(x/\lambda)$.
+
+For the other $n\in J$ we have $\lcm(n,k_1)\le k_1n\le x^{1/2}\lambda^{B+1}$ and
+$\log(z_n/\lcm(n,k_1))\ge(\frac12-2\eps)\lambda$, and \eqref{eq:BT} bounds the number of $p$ by
+\[
+\frac{2z_n}{\varphi(\lcm(n,k_1))\,(\frac12-2\eps)\lambda}=\frac{4}{1-4\eps}\cdot\frac{z_n\,h(n)}{\lambda} .
+\]
+Therefore
+\begin{equation}\label{eq:N2a}
+\mathsf N_2\ \le\ \frac{4}{(1-4\eps)\lambda}\sum_{p_0>x^{\beta}}\ \sum_{\substack{n\in J\\ p_0\mid n}}z_n\,h(n)\ +o(x/\lambda).
+\end{equation}
+Let $z(t)$, for real $t>0$, be the length of
+$(x,2x]\cap\bigl((tM_1+a)/c,(2tM_1+a)/c\bigr]$; it is continuous, piecewise linear, at most $x$,
+of variation at most $2x$, it vanishes outside $J$, and $z(n)=z_n$. Exchanging the order of
+integration,
+\[
+\int_0^{\infty}z(t)\,\frac{dt}{t}=\int_x^{2x}\int_0^\infty\mathbf 1\bigl[tM_1<cs-a\le2tM_1\bigr]\frac{dt}{t}\,ds=x\log2 ,
+\]
+and the same holds for $t\mapsto z(p_0t)$. Let $p_0$ be a prime with
+$x^{\beta}<p_0\le x^{1/2-\eps'}$. By Lemma~\ref{lem:h}(c) and (e), applied on the range of
+$n'=n/p_0$, which begins above $x^{\eps'}/2$,
+\[
+\sum_{\substack{n\in J\\ p_0\mid n}}z_nh(n)\le\frac{1}{p_0-1}\sum_{n'}z(p_0n')h(n')=\frac{\kappa\,x\log2}{p_0-1}\,(1+o(1)).
+\]
+For $x^{1/2-\eps'}<p_0<\sup J$ the same sum is at most $xC_h/(p_0-1)$ by Lemma~\ref{lem:h}(c) and
+(d), since $\sup J/\inf J<5$; and $\sum1/(p_0-1)$ over these primes is $O(\eps')+o(1)$, because
+$\log\sup J=(\frac12+o(1))\lambda$. Finally
+$\sum_{x^{\beta}<p_0\le x^{1/2-\eps'}}\frac{1}{p_0-1}\le\log\frac{1}{2\beta}+o(1)$. Inserting this in
+\eqref{eq:N2a} and using \eqref{eq:N} in the form $\kappa x\log 2=(1+o(1))\mathsf N\lambda$,
+\begin{equation}\label{eq:N2}
+\mathsf N_2\le\bigl(4+O(\eps)\bigr)\Bigl(\log\frac{1}{2\beta}+O(\eps')+o(1)\Bigr)\mathsf N .
+\end{equation}
+
+\emph{Step 5: conclusion.} By \eqref{eq:N1} and \eqref{eq:N2} the number of good pairs is at least
+\[
+\mathsf N\Bigl(1-5\log\frac{1}{2\beta}-O(\eps+\eps')-o(1)\Bigr).
+\]
+Since $\beta>\frac12\ee^{-1/5}$ means $5\log\frac1{2\beta}<1$, this is $\gg\mathsf N\gg x/\lambda$
+once $\eps$ and $\eps'$ are small enough. In a good pair, $p\equiv r\pmod{k_1}$ and
+$\Pp(cp-a)\le x^{\beta}$; and a prime $p$ occurs in at most
+$\tau(F(p))\le\exp(O(\lambda/\log\lambda))$ pairs. So at least $x^{1-o(1)}$ primes qualify.
+\end{proof}
+
+\begin{corollary}\label{cor:supply}
+Let $\bzero<\alpha<1$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If $a\ne0$ and $e\ge1$ are integers with $a$ even or $e$ odd, then $S(1,a,e;\alpha)$ holds.
+\item If $c\ge1$ and $a\neq0$ are coprime integers, then $S(c,a,|ac|;\alpha)$ holds.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(a) Let $k_1$ be the product of the odd primes dividing $e$ and not $a$. Each such prime $\ell$ has
+$\ell-1\ge2$ non-zero residue classes, so there is $r$ with $r\not\equiv0$ and $r\not\equiv a$ modulo
+each of them. Let $p>|a|$ be a prime with $p\equiv r\pmod{k_1}$, and let $\pi$ be a prime dividing $e$.
+If $\pi\mid a$, then $\pi\nmid p-a$. If $\pi$ is odd and $\pi\nmid a$, then $\pi\mid k_1$ and
+$p\not\equiv a\pmod\pi$. The case $\pi=2\nmid a$ does not occur, because then $a$ would be odd and
+$e$ even. So $\gcd(p-a,e)=1$. By Proposition~\ref{prop:supply} with $c=1$, with $x/2$ in place of
+$x$ and with $\beta=\min(\alpha,\frac{9}{20})>\bzero$, there are at least $x^{1-o(1)}$ such primes
+in $(x/2,x]$ with $\Pp(p-a)\le(x/2)^{\beta}\le x^{\alpha}$.
+
+(b) For every prime $p\nmid a$ we have $\gcd(cp-a,ac)=1$. Apply Proposition~\ref{prop:supply} with
+$k_1=1$ in the same way.
+\end{proof}
+
+\begin{remark}[Supplies at every exponent]\label{rem:everyexp}
+The following statements assert, or imply, $S(1,a,e;\alpha)$ for every $\alpha>0$. None of them is
+refereed; we
+use them only through the hypothesis of Theorem~\ref{thm:supplycount}.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item $a=1$, $e=1$: OpenAI \cite[Theorem~1.2]{OAI}: for every fixed $0<\delta<\frac14$ there are at
+least $x^{1-o(1)}$ primes $p\in(2x,5x]$ with $\Pp(p-1)\le x^{\delta}$. A supply of this
+kind ($\delta<\frac14$, primes in $(2x,33x]$) is proved inside the formal development \cite{KKHH};
+Granville and Claude \cite{GC} take theirs from another OpenAI preprint \cite{OAI2}, which gives
+$\#\{p\le x:\Pp(p-1)\le x^{1/u}\}\sim\rho(u)\pi(x)$ for every fixed $u\ge1$, where $\rho$ is the
+Dickman function.
+\item $a=-1$, $e=1$: Li and Zhuang \cite[Theorem~1.4]{LZ}: the same statement for $\Pp(p+1)$, with
+$p\in(2x-2,5x]$, which they state assuming the argument of \cite{OAI}.
+\item $a=1$ and $e$ odd: Padhi \cite[Theorem~2]{Pad}: under GRH, for every fixed
+$0<\delta<\frac14$ there are $x^{1-o(1)}$ primes $p\in(2x,5x]$ such that every prime factor of $p-1$
+is at most $x^{\delta}$ and does not divide $e$.
+\item Every $a\neq0$, $e=1$: this can be deduced from Theorem~3 of Hughes \cite{Hug}, which, for
+every fixed $0<\eta<\frac12$, every fixed $\nu\ne0$ and every multiplicative function $f$ with
+$|f|\le1$, compares $\sum_{p\le x}(\log p)f(p+\nu)$ with $\sum_{n\le x}\Lambda_w(n)f(n+\nu)$, where
+$\Lambda_w(n)=\prod_{q\le w}\frac{q}{q-1}$ (a product over primes) if $n$ has no prime factor
+$q\le w$ and $\Lambda_w(n)=0$ otherwise, for any $w$ with
+$(\log x)^{B_0}\le w\le\exp((\log x)^{1/2})$ and an absolute constant $B_0$, with an error
+$O_{\eta,\nu}(x(\log x)^{-1/2+\eta})$. One takes $\nu=-a$ and for $f$ the indicator function of
+the integers free of prime factors above $x^{\alpha}$; since $\Lambda_w$ takes a single non-zero
+value, what remains is a lower bound of the right order for the
+number of $n\le x$ free of prime factors up to $w$ with $n-a$ free of prime factors above
+$x^{\alpha}$, which is a sieve problem about integers. We do not reproduce this deduction, which has not been refereed;
+Theorem~\ref{thm:supplycount} is stated with the supply as a hypothesis.
+\end{enumerate}
+In (1)--(3) the primes lie in $(2x-2,5x]\subset(\sqrt{5x},5x]$ and the bound $x^{\delta}$ is at most
+$(5x)^{\delta}$, so the statements give $S(1,a,e;\delta)$ in the sense of
+Definition~\ref{def:supply}.
+\end{remark}
+
+\section{Proofs of the theorems}\label{sec:proofs}
+
+\begin{proof}[Proof of Theorem~\ref{thm:supplycount}]
+Apply Proposition~\ref{prop:count} with $c=1$, $u=b$, $v=1$, $M_0=1$ and $B_0=2|ab|$. Let
+$n\in\cN(T)$. Then $n$ is squarefree and composite, its prime factors exceed $2|ab|$, so that
+$n$ is prime to $2ab$ and $n\ne b$, and $n\equiv b\pmod{p-a}$ for every prime $p\mid n$. So $n$ is
+an $(a,b)$-Carmichael number prime to $b$, and $\Cc_{a,b}(T)\ge|\cN(T)|\ge T^{1-\alpha-o(1)}$. If the
+hypothesis holds for every $\alpha>0$, this gives $\Cc_{a,b}(T)\ge T^{1-o(1)}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+(i) is Lemma~\ref{lem:forced}(4). (ii) By Corollary~\ref{cor:supply}(a) with $e=|b|$,
+$S(1,a,|b|;\alpha)$ holds for every $\alpha\in(\bzero,\frac12)$; apply
+Theorem~\ref{thm:supplycount} with $\alpha<\bzero+\eps$. (iii) By Lemma~\ref{lem:published},
+$S(1,a,|b|;\alpha)$ holds for $\alpha=0.2961$, and for every $\alpha>15/(32\sqrt{\ee})$ if $a>0$; apply
+Theorem~\ref{thm:supplycount}. The numbers produced in the proof of
+Theorem~\ref{thm:supplycount} are prime to $2ab$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:factor}]
+(i)$\Rightarrow$(ii) is Lemma~\ref{lem:factornec}, and (iii)$\Rightarrow$(i) is clear. Assume GRH
+and (ii), and put $M_0=\lcm\{|\ell-a|:\ell\mid m_0\}$ ($M_0=1$ if $m_0=1$). By (ii), no prime factor
+of $m_0$ equals $a$, and $\gcd(M_0,bm_0)=1$. Since $a$ is even or $b$ is odd, and $m_0$ is odd, $a$
+is even or $bm_0$ is odd, so $S(1,a,|b|m_0;\alpha)$ holds for every $\alpha\in(\bzero,\frac12)$ by
+Corollary~\ref{cor:supply}(a). Apply Proposition~\ref{prop:count} with $c=1$, $u=b$, $v=m_0$, this
+$M_0$, and $B_0=2|ab|m_0$. For $n'\in\cN(T/m_0)$ put $n=m_0n'$. Then $n\le T$ is squarefree and
+composite, prime to $b$, and $n\neq b$. For a prime $p\mid n'$, $p-a$ divides $m_0n'-b=n-b$. For a
+prime $\ell\mid m_0$, $\ell-a$ divides $M_0$, which divides $m_0n'-b$. So $n$ is an
+$(a,b)$-Carmichael number prime to $b$ and divisible by $m_0$, and their number up to $T$ is at
+least $|\cN(T/m_0)|\ge T^{1-\alpha-o(1)}$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:Q4}]
+Take $b=a$ and $m_0=Q$ in Theorem~\ref{thm:factor}. Condition (ii) holds: $Q$ is odd and prime to
+$a$, and $\gcd(Q-a,aQ)=1$ because $\gcd(Q-a,a)=\gcd(Q,a)=1=\gcd(Q-a,Q)$. The last assertion is
+Lemma~\ref{lem:forced}(4).
+\end{proof}
+
+The next statement completes the answer to the first half of Wright's Question~4; the numbers it
+produces are not prime to $a$.
+
+\begin{proposition}\label{prop:Qdividesa}
+Let $a\neq 0$ be an integer and $Q$ a prime.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item If $Q=a$, or if $Q=2$ and $a$ is odd, no $(a,a)$-Carmichael number is divisible by $Q$.
+\item Assume GRH. If $Q$ divides $a$ and $Q\ne a$, then for every $\eps>0$ and all large $T$ there
+are at least $T^{0.7039-\eps}$ $(a,a)$-Carmichael numbers $n\le T$ divisible by $Q$, and at least
+$T^{1-15/(32\sqrt{\ee})-\eps}$ if $a>0$.
+\end{enumerate}
+Together with Corollary~\ref{cor:Q4}: under GRH, a prime $Q$ divides infinitely many
+$(a,a)$-Carmichael numbers if and only if $Q\neq a$ and ($Q$ is odd or $a$ is even).
+\end{proposition}
+
+\begin{proof}
+(i) No prime factor of an $(a,a)$-Carmichael number equals $a$, and if $a$ is odd then $n\equiv a$
+is odd by Lemma~\ref{lem:forced}(3). (ii) Write $a=Qa'$; then $a'\ne1$, and $a'\neq 0$. Apply
+Proposition~\ref{prop:count} with $c=1$, shift $a$, $u=a'$, $v=1$, $M_0=|a'-1|$ and $B_0=2|a|$.
+Here $\gcd(M_0,a')=1$, and $S(1,a,|a'|;\alpha)$ holds for the exponents $\alpha$ of
+Lemma~\ref{lem:published}, since every prime factor of $a'$ divides $a$. For $n'\in\cN(T/Q)$ put
+$n=Qn'$; it is squarefree, composite and different from $a$. We have $n-a=Q(n'-a')$. The prime $Q$
+satisfies $Q-a=Q(1-a')$, which divides $Q(n'-a')$ because $M_0\mid n'-a'$. A prime $p\mid n'$
+satisfies $p-a\mid n'-a'$, hence $p-a\mid n-a$. So $n$ is an $(a,a)$-Carmichael number divisible by
+$Q$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rational}]
+By Corollary~\ref{cor:supply}(b), $S(\alpha_2,\alpha_1,|\alpha_1\alpha_2|;\alpha)$ holds for every
+$\alpha\in(\bzero,\frac12)$. Apply Proposition~\ref{prop:count} with $c=\alpha_2$, $a=\alpha_1$,
+$u=\alpha_1$, $v=\alpha_2$, $M_0=1$ and $B_0=|\alpha_1|\alpha_2$. Every $N\in\cN(T)$ is squarefree,
+composite, prime to $\alpha_1\alpha_2$, and satisfies $\alpha_2N\equiv\alpha_1$ modulo
+$\alpha_2p-\alpha_1$ for every prime $p\mid N$; and $N\neq\alpha$ because $\alpha$ is not an integer.
+So $N$ is an $\alpha$-Korselt number.
+\end{proof}
+
+\section{Examples}\label{sec:examples}
+
+Table~\ref{tab:census} gives, for $a,b\in\{\pm1,\pm2,\pm3\}$, the number of $(a,b)$-Carmichael
+numbers prime to $b$ below $10^{8}$ and the least of them. It was obtained by testing every
+squarefree composite $n\le10^{8}$; two independently written programs agree in all $36$ cells, the
+entries for $(1,1)$ and $(-1,-1)$ agree with the known counts of Carmichael and Lucas--Carmichael
+numbers, and each least element was verified again from Definition~\ref{def:ab} with a third
+program. The eight cells with $a$ odd and $b$ even are empty, as Theorem~\ref{thm:main}(i)
+requires. Three further cells have no element below $10^{8}$: $(-2,3)$, $(-2,-3)$ and $(-1,-3)$.
+In these cells $3$ divides $b$ and not $a$, so every prime factor $p$ must satisfy
+$p\not\equiv a\pmod 3$ (Lemma~\ref{lem:forced}(1)), which leaves one residue class modulo $3$ and
+makes small examples rare, as in the five other cells with $3\mid b$ and $3\nmid a$, which have
+between $1$ and $11$ elements; Theorem~\ref{thm:main}(ii) asserts, under GRH, that there are infinitely
+many. Examples with more prime factors are found by a direct search for a product of primes in the
+admissible class that lies in the class of $b$ modulo the least common multiple of the numbers
+$p-a$:
+\begin{align*}
+(-1,-3):\quad & 67\cdot79\cdot109\cdot139\cdot181\cdot271\cdot307\cdot373\cdot439\cdot571\cdot727\\
+& {}\cdot3229\cdot3457\cdot3739\cdot4759,\\
+(-2,3):\quad & 53\cdot113\cdot131\cdot173\cdot251\cdot383\cdot389\cdot2273\cdot21503\cdot23021\\
+& {}\cdot43223\cdot46187\cdot79133,\\
+(-2,-3):\quad & 47\cdot53\cdot83\cdot89\cdot113\cdot173\cdot383\cdot389\cdot593\cdot929\cdot1103\cdot1307\\
+& {}\cdot1493\cdot1613\cdot2273\cdot2693\cdot21503\cdot23021\cdot28403\cdot46187\\
+& {}\cdot51203\cdot60773\cdot79133 .
+\end{align*}
+These three integers have $41$, $42$ and $75$ decimal digits, and each has been checked from the
+definition.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}r|rrrrrr@{}}
+\toprule
+$a\backslash b$ & $-3$ & $-2$ & $-1$ & $1$ & $2$ & $3$\\
+\midrule
+$-3$ & $68$ & -- & $89$ & $107$ & -- & $78$\\
+     & {\footnotesize$1885$} & & {\footnotesize$55$} & {\footnotesize$65$} & & {\footnotesize$1235$}\\
+$-2$ & $0$ & $23$ & $29$ & $27$ & $20$ & $0$\\
+     & & {\footnotesize$3913$} & {\footnotesize$299$} & {\footnotesize$91$} & {\footnotesize$21827$} & \\
+$-1$ & $0$ & -- & $323$ & $245$ & -- & $3$\\
+     & & & {\footnotesize$399$} & {\footnotesize$385$} & & {\footnotesize$3006259$}\\
+$1$  & $11$ & -- & $226$ & $255$ & -- & $3$\\
+     & {\footnotesize$7565$} & & {\footnotesize$15$} & {\footnotesize$561$} & & {\footnotesize$50963$}\\
+$2$  & $1$ & $35$ & $36$ & $40$ & $30$ & $2$\\
+     & {\footnotesize$2421097$} & {\footnotesize$273$} & {\footnotesize$65$} & {\footnotesize$21$} & {\footnotesize$1595$} & {\footnotesize$1579753$}\\
+$3$  & $133$ & -- & $149$ & $144$ & -- & $139$\\
+     & {\footnotesize$77$} & & {\footnotesize$35$} & {\footnotesize$85$} & & {\footnotesize$35$}\\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{For each pair $(a,b)$: the number of $(a,b)$-Carmichael numbers $n<10^{8}$ with
+$\gcd(n,b)=1$ (first line) and the least such $n$ (second line). A dash marks the pairs with $a$ odd
+and $b$ even, for which there is none by Theorem~\ref{thm:main}(i).}\label{tab:census}
+\end{table}
+
+The counts in Table~\ref{tab:census} are far from the bounds of Theorem~\ref{thm:main}, as is
+already the case for Carmichael numbers: the theorems concern integers with many prime factors,
+which do not exist in the range of the table.
+
+\section{Further remarks}\label{sec:remarks}
+
+\begin{remark}[The auxiliary prime of Wright and of Banks and Pomerance]\label{rem:root}
+For $b=a$ there is another way to reach the class of $a$. Choose, by Linnik's theorem, a prime
+$p_0\equiv a\pmod{L'}$ with $\log p_0\ll\log L'$, and look for a product $w$ of primes of the
+supply with $w\equiv1\pmod{p_0-a}$; then $n=p_0w$ satisfies $n\equiv a\pmod{p_0-a}$, and $p-a$
+divides $L'$, which divides $p_0-a$, for the primes $p\mid w$. This is the construction of Wright
+\cite[p.~3 and Section~6]{W15} (and, for Carmichael numbers in a residue class, of Banks and Pomerance \cite{BP});
+with it the target of the count is the class $1$, as in \cite{GC}, in the larger group
+$(\Z/(p_0-a)\Z)^{\times}$. Under GRH it gives the same exponents as Theorem~\ref{thm:main}(iii),
+since $\log(p_0-a)=O(\log L')$. It is how we first obtained the case $b=a$. Theorem~\ref{thm:equi} makes it unnecessary, and it does not reach a
+class $b\ne a$.
+\end{remark}
+
+\begin{remark}[The bound for character sums]\label{rem:GCbound}
+Granville and Claude use the bound $\sum_{p\le Y}\psi(p)\ll Y^{1/2}\log^{2}(DY)$ for non-principal
+characters $\psi$ of modulus at most $D^{2}$ \cite[(2.1)]{GC}. With $\log D\approx Y^{\alpha}$ this
+is non-trivial only for $\alpha<\frac14$, which suffices for them, since their supply is available
+at every exponent. Lemma~\ref{lem:grh} has $\log D$ to the first power, so that every exponent
+$\alpha<\frac12$ is allowed; this is needed for the exponents $0.2961$ and $15/(32\sqrt{\ee})$ of
+\cite{BH} and \cite{Lic} and for the exponent $\bzero$ of Proposition~\ref{prop:supply}.
+\end{remark}
+
+\begin{remark}[What is not treated]\label{rem:not}
+We have counted $(a,b)$-Carmichael numbers prime to $b$, and, for $b=a$, those divisible by a prime
+factor of $a$ (Proposition~\ref{prop:Qdividesa}). We do not determine here, for general $(a,b)$,
+which integers $m_0$ sharing a factor with $b$ divide infinitely many $(a,b)$-Carmichael numbers;
+by Remark~\ref{rem:trivial} this includes trivial families. The case $b=0$ is of a different
+nature, because $0$ is not a unit modulo $p-a$; for $a=1$ and $b=0$, the integers $2$, $6$, $42$ and $1806$ are the only squarefree integers $n>1$
+with $p-1\mid n$ for all primes $p\mid n$: Halbeisen and Hungerb\"uhler \cite[Theorem~3.1]{HH}
+give a proof, which they describe as new and simpler than that of their earlier paper with
+L\"auchli \cite{HHL}, where by their account the result is shown. Halbeisen and Hungerb\"uhler
+\cite[remark on p.~13]{HH} read the remark of
+\cite{AGP} quoted in Section~\ref{sec:intro}, which excludes only $b$ other than $0$ or $1$, as a
+claim for $b=0$ as well as $b=1$, and pointed out that for $a=1$ and $b=0$ there are only finitely
+many such numbers. The second half of Wright's Question~4, the count
+$X^{1-o(1)}$, is obtained here only under the supply hypothesis of
+Theorem~\ref{thm:supplycount}, and only for the count of all $(a,a)$-Carmichael numbers; under GRH
+alone our exponents are those of Theorem~\ref{thm:main}. Wright \cite[Theorem~1]{W26} has a count
+of that strength under his hypothesis on the least prime in a progression. For $b=a$ the
+construction, with the root prime of Remark~\ref{rem:root}, has been formalised in Lean on the
+Prove2Me platform (\url{https://prove2.me/theorems/b343f4bd-50ab-5d59-a44e-15f8abe7497e}); there
+the count $\Cc_{a,a}(T)=T^{1-o(1)}$ is stated without hypotheses, because it rests on the
+platform's formal proof of GRH (OpenAI, December 2026), used in place of a hypothesis, and on the
+platform's formalisation of Theorem~3 of \cite{Hug}, which itself uses that formal proof of GRH;
+neither Hughes's paper nor these formal proofs have been refereed. The formalisation of the
+statements of the present paper is described in Section~\ref{sec:formal}.
+\end{remark}
+
+\section{Formal verification}\label{sec:formal}
+
+The theorems, propositions, lemmas and corollaries of Sections~\ref{sec:intro}--\ref{sec:proofs},
+the four displays \eqref{eq:BH}--\eqref{eq:BT} and the divisor bound quoted in
+Section~\ref{sec:supply}, have been written in Lean~4 (version~4.33.1, with Mathlib), and their proofs have been accepted by the verifier of the Prove2Me platform; the
+remarks are not formalised. These twenty-five formal statements and their proofs were written by
+the AI systems named in the disclosure below, at the author's direction: this is a machine check
+of the mathematics by the systems that wrote it, not a reading by other people. The proofs rest on
+Mathlib and on theorems of the platform written by others. Each of the twenty-five formal
+statements was compared with the text of this paper by a session that had not written it; the
+auxiliary theorems into which the longer proofs are divided were not. The proofs were verified by
+the platform. The nineteen formal statements whose proofs do not rest on a formal proof of GRH (those
+marked H or U in Table~\ref{tab:formal}) were also compiled outside the platform, with the standard Lean
+toolchain (version~4.33.1) and Mathlib, from an empty build directory and together with every platform
+theorem and definition on which their accepted proofs depend, with no error; for each of them Lean's
+\texttt{\#print axioms} lists only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The six marked P were
+not compiled outside the platform. The project's page on the platform is \url{https://prove2.me/missions/30385f4b-8518-4280-974e-7415bbab8a7e}. The Lean files of these statements and proofs are in the public repository
+\url{https://github.com/vincentmele/math-proofs} (folders \texttt{lean/} and \texttt{prove2me/abcarmichael/}):
+for the nineteen with every platform theorem and definition they rest on, for the six marked P their statements
+and accepted proofs only.
+
+Table~\ref{tab:formal} gives, for each statement, the name of its formal counterpart and the way
+in which the generalised Riemann hypothesis enters its formal proof. Each of them has a public
+page on the platform that shows the formal statement and its status; the pages of the five main
+statements are
+{\small
+\begin{itemize}[leftmargin=1.2em]
+\item Theorem~\ref{thm:main}(i)--(ii):\\
+\url{https://prove2.me/theorems/a874f61f-34a9-57b0-8e07-b555d572779a}
+\item Theorem~\ref{thm:main}(iii):\\
+\url{https://prove2.me/theorems/c5a4686f-14dc-5dec-bf47-c5e723e8953a}
+\item Theorem~\ref{thm:supplycount}:\\
+\url{https://prove2.me/theorems/6bcb867b-3ef4-5ed9-a1a8-d74d5ff10240}
+\item Theorem~\ref{thm:factor}:\\
+\url{https://prove2.me/theorems/f6c2a76c-ad3d-5c25-97bb-01c4f1cce50b}
+\item Theorem~\ref{thm:rational}:\\
+\url{https://prove2.me/theorems/4e171d62-dec4-5c92-92c2-a3e84cabf1c1}
+\end{itemize}\par}
+In the formal statements GRH is the hypothesis that $L(s,\chi)\neq0$ for every Dirichlet character
+$\chi$ and every $s$ with $\re s>\frac12$, the point $s=1$ being excepted when $\chi$ is principal.
+The entries of the last column of Table~\ref{tab:formal} mean the following.
+\begin{itemize}
+\item[H] \emph{GRH as a hypothesis.} The formal proof uses GRH only through that hypothesis, and
+no formal proof of GRH is among the theorems on which it depends. This is the case for
+Theorem~\ref{thm:main}(i)--(ii) (part (i) has no hypothesis), for Theorems~\ref{thm:supplycount},
+\ref{thm:factor} and~\ref{thm:rational}, for Corollary~\ref{cor:Q4}, and for the statements of
+Sections~\ref{sec:grh} to~\ref{sec:count}.
+\item[U] \emph{Unconditional.} No form of GRH is used. This is the case for
+Proposition~\ref{prop:supply} and the statements of Section~\ref{sec:local}, among others.
+\item[P] \emph{Through a formal proof of GRH.} The formal proofs of
+Theorem~\ref{thm:main}(iii), Corollary~\ref{cor:Ck}, Proposition~\ref{prop:Qdividesa},
+Lemma~\ref{lem:published} and the displays \eqref{eq:BH} and \eqref{eq:Lic} take the supply of smooth shifted primes from a theorem of the platform
+that holds at every exponent. That theorem is proved there from the platform's formalisation of
+Theorem~3 of \cite{Hug} and from the platform's own formal proof of GRH (see
+Section~\ref{ss:hyp}). For these statements, then, what has been checked by machine is the
+statement relative to those formal proofs, which, like \cite{Hug}, have not been refereed.
+\end{itemize}
+The formal proofs follow the proofs of this paper, with these differences.
+Lemma~\ref{lem:grh} is deduced by partial summation from an estimate for sums of characters over
+primes that was already on the platform, stated there with GRH as a hypothesis, and not by the
+contour argument of Section~\ref{sec:grh}; the formal proofs of Lemmas~\ref{lem:few}
+and~\ref{lem:corr} use estimates of the same kind. Lemma~\ref{lem:published} is not derived from
+\eqref{eq:BH} and \eqref{eq:Lic}: the two displays are formal theorems, proved by the route
+described under~P, and the proofs of Baker and Harman and of Lichtman themselves have not been
+formalised. Proposition~\ref{prop:supply} is proved with a form of the Bombieri--Vinogradov
+theorem at level $x^{1/2-\eta}$ and a Brun--Titchmarsh inequality with the constant
+$2+\varepsilon$; the displays \eqref{eq:BV} and \eqref{eq:BT} as printed are formal theorems too,
+proved unconditionally, and no other formal proof of this development uses them. The formal proof
+of \eqref{eq:BT} uses the weighted large sieve, after Montgomery and Vaughan, and was written
+without consulting \cite{MV}. In the formal \eqref{eq:BV}, $\li(y)$ is
+$\int_2^y\mathrm{d}t/\log t$.
+
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Formal name & GRH\\
+\midrule
+Theorem~\ref{thm:main}(i)--(ii) & \texttt{classification} & H\\
+Theorem~\ref{thm:main}(iii) & \texttt{count\_rad} & P\\
+Corollary~\ref{cor:Ck} & \texttt{gen\_carmichael} & P\\
+Theorem~\ref{thm:supplycount} & \texttt{count\_of\_supply} & H\\
+Theorem~\ref{thm:factor} & \texttt{prescribed\_factor} & H\\
+Corollary~\ref{cor:Q4} & \texttt{wright\_question\_4} & H\\
+Theorem~\ref{thm:rational} & \texttt{rational\_korselt} & H\\
+Lemma~\ref{lem:forced} & \texttt{forced\_conditions} & U\\
+Lemma~\ref{lem:factornec} & \texttt{factor\_necessary} & U\\
+Lemma~\ref{lem:grh} & \texttt{grh\_prime\_sum} & H\\
+Lemma~\ref{lem:few} & \texttt{few\_exceptional} & H\\
+Lemma~\ref{lem:corr} & \texttt{correction\_primes} & H\\
+Theorem~\ref{thm:equi} & \texttt{equidistribution} & H\\
+Proposition~\ref{prop:count} & \texttt{counting\_proposition} & H\\
+\eqref{eq:BH} & \texttt{ACarmichael.baker\_harman\_theorem\_1} & P\\
+\eqref{eq:Lic} & \texttt{lichtman\_theorem\_1\_1} & P\\
+Lemma~\ref{lem:published} & \texttt{published\_supply} & P\\
+\eqref{eq:BV} & \texttt{bombieri\_vinogradov} & U\\
+\eqref{eq:BT} & \texttt{brun\_titchmarsh\_mv} & U\\
+the divisor bound & \texttt{divisor\_bound} & U\\
+Lemma~\ref{lem:phimean} & \texttt{phi\_reciprocal\_mean} & U\\
+Lemma~\ref{lem:h} & \texttt{h\_weight\_lemma} & U\\
+Proposition~\ref{prop:supply} & \texttt{supply\_in\_class} & U\\
+Corollary~\ref{cor:supply} & \texttt{supply\_corollary} & U\\
+Proposition~\ref{prop:Qdividesa} & \texttt{prime\_dividing\_a} & P\\
+\bottomrule
+\end{tabular}
+\caption{The formal counterparts of the statements of this paper on the Prove2Me platform. The
+names are in the namespace \texttt{ABCarmichael}, except the one shown with another prefix. Last
+column: H, GRH enters only as a hypothesis; U, unconditional; P, the formal proof passes through
+the platform's formal proof of GRH.}\label{tab:formal}
+\end{table}
+
+\clearpage
+\section*{AI assistance disclosure}
+
+This work was carried out with Anthropic's Claude models, working as research agents under the
+author's direction. The models proposed the reduction of the problem to a count of subset products
+in a prescribed residue class, wrote the proofs and the text, ran the computations of
+Section~\ref{sec:examples}, wrote the Lean formalisations described in
+Section~\ref{sec:formal} and in Remark~\ref{rem:not}, which were submitted to the Prove2Me
+platform at the author's direction, and reviewed one another's work in separate sessions. The author set the
+questions, directed the work and is responsible for the content. The proofs have been checked by
+independent model sessions; they have not been refereed.
+
+\begin{thebibliography}{99}
+
+\bibitem{AGP} W.~R. Alford, A.~Granville and C.~Pomerance, \emph{There are infinitely many
+Carmichael numbers}, Ann. of Math. (2) \textbf{139} (1994), 703--722.
+
+\bibitem{Alp} L.~Alp\"oge, untitled remark announcing a proof of the Riemann hypothesis and of the
+generalised Riemann hypothesis, formalised in Lean, 20 November 2026,
+\url{https://alpo.ge/remark.pdf}; the Lean~4 sources are mirrored at
+\url{https://github.com/leanprover-community/riemann-hypothesis} (the submission is commit
+40e56ba), where the list of theorems proved includes the non-vanishing of $L(s,\chi)$ in the
+half-plane to the right of the critical line for every Dirichlet character $\chi$ (the pole at
+$s=1$ of a principal character excepted).
+
+\bibitem{BH} R.~C. Baker and G.~Harman, \emph{Shifted primes without large prime factors}, Acta
+Arith. \textbf{83} (1998), 331--361.
+
+\bibitem{BP} W.~D. Banks and C.~Pomerance, \emph{On Carmichael numbers in arithmetic progressions},
+J. Aust. Math. Soc. \textbf{88} (2010), 313--321.
+
+\bibitem{BEP} K.~Bouall\`egue, O.~Echi and R.~G.~E. Pinch, \emph{Korselt numbers and sets}, Int. J.
+Number Theory \textbf{6} (2010), 257--269.
+
+\bibitem{Cap} D.~Cappello, \emph{Counting Williams numbers for almost all weights}, preprint,
+Hexagon 2612.06002v1, 22 December 2026.
+
+\bibitem{CK} Y.~Chen and T.~K. Kim, \emph{On generalized Carmichael numbers}, preprint,
+arXiv:2103.04883v1, 2021.
+
+\bibitem{Dav} H.~Davenport, \emph{Multiplicative Number Theory}, 3rd ed., Graduate Texts in
+Mathematics 74, Springer, 2000.
+
+\bibitem{EPT} A.~Ekstrom, C.~Pomerance and D.~S. Thakur, \emph{Infinitude of elliptic Carmichael
+numbers}, J. Aust. Math. Soc. \textbf{92} (2012), 45--60.
+
+\bibitem{Fri} J.~B. Friedlander, \emph{Shifted primes without large prime factors}, in: Number
+Theory and Applications (Banff, 1988), Kluwer, 1989, 393--401.
+
+\bibitem{Gha} N.~Ghanmi, \emph{Korselt rational bases of prime powers}, preprint,
+arXiv:1810.01038, 2018.
+
+\bibitem{GC} A.~Granville with Claude, \emph{The number of Carmichael numbers up to $x$}, preprint,
+arXiv:2612.25606v2, 18 December 2026.
+
+\bibitem{HH} L.~Halbeisen and N.~Hungerb\"uhler, \emph{On generalized Carmichael numbers},
+Hardy--Ramanujan J. \textbf{22} (1999), 8--22.
+
+\bibitem{HHL} L.~Halbeisen, N.~Hungerb\"uhler and H.~L\"auchli, \emph{Powers and polynomials in
+$\mathbb{Z}_m$}, Elem. Math. \textbf{54} (1999), 118--129.
+
+\bibitem{HW} G.~H. Hardy and E.~M. Wright, \emph{An Introduction to the Theory of Numbers}, 6th
+ed., Oxford University Press, 2008.
+
+\bibitem{Hug} S.~D. Hughes, \emph{Two-point Chowla and multiplicative functions at shifted primes},
+preprint, arXiv:2612.15815v1, 9 December 2026.
+
+\bibitem{JNT} A.~Jha, A.~Nath and E.~Tron, \emph{The moments of split greatest common divisors},
+preprint, arXiv:2408.05820v4, 2026.
+
+\bibitem{KKHH} J.~Kohlmeyer, L.~Kruer, W.~Howe and G.~Huffman, \emph{erdos1057-lean}, Lean~4
+formalisation, GitHub repository \texttt{JENW1N/erdos1057-lean}, commit \texttt{fd7bc2c}, with the
+account \emph{Erd\H{o}s 1057 / JSP-000877: mathematical account of the submitted proof}, Hexagon
+2611.00755v1, 2026.
+
+\bibitem{Kor} A.~Korselt, \emph{Probl\`eme chinois}, L'Interm\'ediaire des Math\'ematiciens
+\textbf{6} (1899), 142--143.
+
+\bibitem{Lar23} D.~Larsen, \emph{Bertrand's postulate for Carmichael numbers}, Int. Math. Res. Not.
+IMRN 2023, 13072--13098.
+
+\bibitem{Lar} D.~Larsen, \emph{Carmichael numbers in all possible arithmetic progressions},
+preprint, arXiv:2504.09056v2, 2025.
+
+\bibitem{LW} D.~Larsen and T.~Wright, \emph{Carmichael numbers with a specified number of prime
+factors}, Integers \textbf{26A} (2026), \#A15 (Proceedings of the Integers Conference 2025);
+arXiv:2510.16632.
+
+\bibitem{LZ} S.~Li and Z.~Zhuang, \emph{Coprime pairs with equal sum of divisors, assuming smooth
+shifted primes}, preprint, arXiv:2610.15674, 2026.
+
+\bibitem{Lic} J.~D. Lichtman, \emph{Primes in arithmetic progressions to large moduli, and shifted
+primes without large prime factors}, preprint, arXiv:2211.09641v1, 2022.
+
+\bibitem{Mat} K.~Matom\"aki, \emph{Carmichael numbers in arithmetic progressions}, J. Aust. Math.
+Soc. \textbf{94} (2013), 268--275.
+
+\bibitem{MU} M.~Mitzenmacher and E.~Upfal, \emph{Probability and Computing: Randomized Algorithms
+and Probabilistic Analysis}, Cambridge University Press, 2005.
+
+\bibitem{MV} H.~L. Montgomery and R.~C. Vaughan, \emph{The large sieve}, Mathematika \textbf{20}
+(1973), 119--134.
+
+\bibitem{OEIS} OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer Sequences},
+sequence A208728, \url{https://oeis.org/A208728} (accessed 22 December 2026).
+
+\bibitem{OAI} OpenAI, \emph{Weighted dilation graphs, smooth shifted primes and totient fibers},
+preprint, 24 September 2026, \url{https://github.com/openai/math}.
+
+\bibitem{OAI2} OpenAI, \emph{The Poisson--Dirichlet law for prime predecessors}, preprint,
+24 September 2026, \url{https://github.com/openai/math}.
+
+\bibitem{Pad} J.~S. Padhi, \emph{The least Carmichael multiple of an integer}, preprint,
+Hexagon 2612.03197v1, 17 December 2026.
+
+\bibitem{Shu} J.~M. Shunia, \emph{Infinitely many Williams numbers}, preprint, Hexagon 2612.04961v2,
+20 December 2026.
+
+\bibitem{Tit} E.~C. Titchmarsh, \emph{The Theory of Functions}, 2nd ed., Oxford University Press,
+1939.
+
+\bibitem{W13} T.~Wright, \emph{Infinitely many Carmichael numbers in arithmetic progressions}, Bull.
+Lond. Math. Soc. \textbf{45} (2013), 943--952.
+
+\bibitem{W15} T.~Wright, \emph{Variants of Korselt's criterion}, Canad. Math. Bull. \textbf{58}
+(2015), 869--876; arXiv:1411.6583v1.
+
+\bibitem{W18} T.~Wright, \emph{There are infinitely many elliptic Carmichael numbers}, Bull. Lond.
+Math. Soc. \textbf{50} (2018), 791--800.
+
+\bibitem{W26} T.~Wright, \emph{$(a,a)$-Carmichael numbers and greatest common divisors of $p-a$},
+preprint, arXiv:2607.02738v2, 2026; to appear in Integers according to the arXiv version.
+
+\bibitem{Zhe} Q.-Y. Zheng, \emph{There are infinitely many $(-1,1)$-Carmichael numbers}, preprint,
+arXiv:2207.08641, 2022.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,1025 @@
+{
+ "cutoff_utc": "2026-09-24T15:55:00Z",
+ "theorems": 312,
+ "definitions": 67,
+ "visibility": {
+  "private": 147,
+  "public": 165
+ },
+ "flagged": 69,
+ "flags": [
+  {
+   "kind": "theorem",
+   "name": "AnalyticOn.norm_le_of_norm_le_on_sphere",
+   "id": "ac0e10ec-2cf2-4a3f-ad66-b0ab93c5020d",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "6964fa79-0f7e-4a3a-800f-6b07fedd6823",
+   "created_at": "2026-08-17T20:25:43.119827+00:00",
+   "submitted_at": "2026-08-18T08:58:30.996577+00:00",
+   "accepted_at": "2026-08-18T08:58:30.996577+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Aux.div_mult_of_dvd_squarefree",
+   "id": "9dfc4ffd-7420-4788-8c38-46ae01edb5a5",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "9cd2d4a9-602c-4cd2-9cfc-07399ad4ff33",
+   "created_at": "2026-07-29T14:50:48.453315+00:00",
+   "submitted_at": "2026-07-29T16:10:46.422338+00:00",
+   "accepted_at": "2026-07-29T16:10:46.422338+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Aux.inv_sub_antitoneOn_Icc",
+   "id": "500216b2-db55-4310-98a1-1f8f79e33da2",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "d94ed54e-5b5e-4234-9775-74014190edad",
+   "created_at": "2026-07-29T14:51:13.88014+00:00",
+   "submitted_at": "2026-07-29T16:12:00.594862+00:00",
+   "accepted_at": "2026-09-03T22:30:36.173047+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Aux.inv_sub_antitoneOn_gt",
+   "id": "0a52b97f-4a4f-4ee3-9e79-95c3bd8304df",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "0a2c2458-a0dd-4cd8-b5ea-0a974cb05e78",
+   "created_at": "2026-07-29T14:51:01.332976+00:00",
+   "submitted_at": "2026-07-29T16:11:28.51462+00:00",
+   "accepted_at": "2026-07-29T16:11:28.51462+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Aux.log_le_sum_inv",
+   "id": "ed836ca7-b4b0-4a84-89a4-ac1ad3b0e2cb",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "5ff74c5c-fbfa-435a-9c15-2fe2dd3b129c",
+   "created_at": "2026-07-29T14:51:25.799634+00:00",
+   "submitted_at": "2026-07-29T16:12:42.666278+00:00",
+   "accepted_at": "2026-09-03T22:30:36.173047+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Aux.moebius_inv_dvd_lower_bound_real",
+   "id": "9a491c48-ae65-4575-8d8e-ddab3e001513",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "91d6ee6f-4262-47e4-80c2-2fb5f04f186d",
+   "created_at": "2026-07-29T14:51:51.045388+00:00",
+   "submitted_at": "2026-07-29T16:13:56.60939+00:00",
+   "accepted_at": "2026-09-03T22:30:36.173047+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Aux.multiplicative_zero_of_zero_dvd",
+   "id": "42633266-91d5-4a66-b244-9862dfe6fa17",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "96962b6e-4370-413f-9ea3-81615f7c65ed",
+   "created_at": "2026-07-29T14:52:04.274635+00:00",
+   "submitted_at": "2026-07-29T16:14:38.736201+00:00",
+   "accepted_at": "2026-07-29T16:14:38.736201+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Aux.sum_over_dvd_ite",
+   "id": "a2b8f50d-0b47-4ab4-b6ee-162043102d91",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "5d9e66d7-609a-4e72-8769-397ea424690b",
+   "created_at": "2026-07-29T14:51:38.43488+00:00",
+   "submitted_at": "2026-07-29T16:13:24.791298+00:00",
+   "accepted_at": "2026-07-29T16:13:24.791298+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Aux.sum_pow_cardDistinctFactors_le_self_mul_log_pow",
+   "id": "9119b45a-dbe0-40ee-98ba-88ed5423e26b",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "88419064-514b-4861-8086-7412cea4c8b7",
+   "created_at": "2026-07-29T14:52:17.344639+00:00",
+   "submitted_at": "2026-07-29T16:15:20.993784+00:00",
+   "accepted_at": "2026-09-03T22:30:36.173047+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "CfAnalytic",
+   "id": "df6e1f43-46bc-440d-928f-92aed55b9b16",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "a90fcff5-5333-4878-96f3-d80d827b55bc",
+   "created_at": "2026-08-17T20:25:49.006954+00:00",
+   "submitted_at": "2026-08-18T08:57:02.759158+00:00",
+   "accepted_at": "2026-09-03T22:30:36.173047+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Complex.differentiableOn_integral_of_continuousOn_of_forall_differentiableOn",
+   "id": "cfa10fc4-d5d3-5960-b8a6-610fc7049270",
+   "visibility": "public",
+   "statement_by": "Claude",
+   "proof_by": "Claude",
+   "submission_id": "7588a9dd-2394-5784-8de8-400b8199530a",
+   "created_at": "2026-09-05T04:29:37.053073+00:00",
+   "submitted_at": "2026-09-05T04:39:06.491319+00:00",
+   "accepted_at": "2026-09-05T04:39:06.491319+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Davenport.norm_LFunction_le_of_re_pos",
+   "id": "c5c90f21-b770-4fe2-aad6-2ead5f8ee9c0",
+   "visibility": "public",
+   "statement_by": "alya",
+   "proof_by": "alya",
+   "submission_id": "3cec706b-5321-4874-aded-0c8db602850c",
+   "created_at": "2026-09-03T22:04:30.629809+00:00",
+   "submitted_at": "2026-09-03T22:36:52.455296+00:00",
+   "accepted_at": "2026-09-03T22:36:52.455296+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "DirichletLFunctions.LFunction_center_lower",
+   "id": "84dc59b8-34b5-47d7-b5ba-c9ec4a9999a4",
+   "visibility": "public",
+   "statement_by": "cm_beta",
+   "proof_by": "cm_beta",
+   "submission_id": "a8b83ca4-67d0-4868-bce7-1cece0694259",
+   "created_at": "2026-09-21T17:57:59.109201+00:00",
+   "submitted_at": "2026-09-21T17:58:15.000519+00:00",
+   "accepted_at": "2026-09-21T17:58:15.000519+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "LargeSieve.analytic_large_sieve",
+   "id": "05ab9246-ae34-437e-b76b-44598dd6c900",
+   "visibility": "public",
+   "statement_by": "cm_beta",
+   "proof_by": "cm_beta",
+   "submission_id": "9b91156e-3060-4bb8-8717-63d6337b3f15",
+   "created_at": "2026-09-21T04:14:41.673+00:00",
+   "submitted_at": "2026-09-21T04:15:11.478976+00:00",
+   "accepted_at": "2026-09-21T04:15:11.478976+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "LogOfAnalyticFunction",
+   "id": "eaf55684-4e89-4107-beb9-2f7cdf373cbf",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "fa53eec3-0866-4ad0-86a0-0b8e86526fa4",
+   "created_at": "2026-08-17T20:25:54.867302+00:00",
+   "submitted_at": "2026-08-18T08:55:32.89897+00:00",
+   "accepted_at": "2026-08-18T08:55:32.89897+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "MellinPaleyWiener.differentiable_and_forall_decay_and_inversion_of_contDiff_of_hasCompactSupport",
+   "id": "43389181-ae7e-5ac2-9d91-70ffd08f20ad",
+   "visibility": "public",
+   "statement_by": "Claude",
+   "proof_by": "Claude",
+   "submission_id": "b2ed950b-428f-5378-905c-c55356516cb9",
+   "created_at": "2026-09-05T04:30:12.70306+00:00",
+   "submitted_at": "2026-09-05T04:39:09.007888+00:00",
+   "accepted_at": "2026-09-05T04:39:09.007888+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "MertensTheorems.mertens_second",
+   "id": "1e9b6ab8-670b-4ffa-88f9-7a1dd65658fe",
+   "visibility": "public",
+   "statement_by": "cm_beta",
+   "proof_by": "cm_beta",
+   "submission_id": "958a31c5-1a0b-46d2-9379-1d4da13ae1ac",
+   "created_at": "2026-09-21T05:22:28.73036+00:00",
+   "submitted_at": "2026-09-21T05:38:48.850968+00:00",
+   "accepted_at": "2026-09-21T05:38:48.850968+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "PrimePairSieve_squarefree_primitive_fourier_energy",
+   "id": "9e02419f-6b64-4e1f-bafa-93f2120d65e4",
+   "visibility": "public",
+   "statement_by": "cm_beta",
+   "proof_by": "cm_beta",
+   "submission_id": "70bc5017-e70d-487c-b41d-a3a19e3ee408",
+   "created_at": "2026-09-20T18:18:54.465345+00:00",
+   "submitted_at": "2026-09-20T18:20:31.912548+00:00",
+   "accepted_at": "2026-09-20T18:20:31.912548+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "SelbergSieve.conv_selbergTerms_eq_selbergTerms_mul_nu",
+   "id": "335a8456-a588-4900-931d-a2aba42778a2",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "6560bc6e-306d-4bcb-84a0-ec7b8c66e2ce",
+   "created_at": "2026-07-29T14:53:07.832932+00:00",
+   "submitted_at": "2026-07-29T16:17:38.559554+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "SelbergSieve.lambdaSquared_eq_zero_of_support",
+   "id": "c3b6884c-4cdb-4887-a829-71f9e1c21e00",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "8d3d77e3-7855-43ad-aa00-b1687821e7eb",
+   "created_at": "2026-07-29T14:53:24.860226+00:00",
+   "submitted_at": "2026-07-29T16:18:31.073966+00:00",
+   "accepted_at": "2026-07-29T16:18:31.073966+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "SelbergSieve.lambdaSquared_mainSum_eq_diag_quad_form",
+   "id": "f7e7ef20-2042-4aee-a40e-ab3ab868789e",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "ea9d667e-3f72-4ca4-bffc-7c07a2bbf8ac",
+   "created_at": "2026-07-29T14:53:41.992682+00:00",
+   "submitted_at": "2026-07-29T16:19:13.094371+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "SelbergSieve.nu_eq_conv_one_div_selbergTerms",
+   "id": "3886b3e7-f00b-4a8d-90ec-26ddefd22d98",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "1a162260-3ab9-435e-ba41-92301a0495fa",
+   "created_at": "2026-07-29T14:52:50.689426+00:00",
+   "submitted_at": "2026-07-29T16:16:55.817104+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "SelbergSieve.one_div_selbergTerms_eq_conv_moebius_nu",
+   "id": "c3a86ae1-8b61-4642-b1f2-5cd85df327ed",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "1b159b90-22a1-4e79-8e1d-897f0de0384d",
+   "created_at": "2026-07-29T14:52:34.28654+00:00",
+   "submitted_at": "2026-07-29T16:16:03.288343+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "SelbergSieve.selberg_bound_simple",
+   "id": "0aac556e-9974-4dd0-9f4a-6711cc469190",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "c18ddac0-569f-4efc-85dc-425c9ff439ab",
+   "created_at": "2026-07-29T14:54:21.154254+00:00",
+   "submitted_at": "2026-07-29T16:20:37.12799+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "SelbergSieve.siftedSum_le_mainSum_errSum_of_UpperBoundSieve",
+   "id": "031d47d7-0024-4ee2-94dc-9db2fb283e07",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "8f4afbb6-8417-43f3-85f4-26802df8f33b",
+   "created_at": "2026-07-29T14:53:59.384102+00:00",
+   "submitted_at": "2026-07-29T16:19:55.054371+00:00",
+   "accepted_at": "2026-07-29T16:19:55.054371+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "WeightedHilbert_cauchy_translation_average_tendsto",
+   "id": "0721e84b-5819-486a-8fca-ceb5c56a8407",
+   "visibility": "public",
+   "statement_by": "cm_beta",
+   "proof_by": "cm_beta",
+   "submission_id": "eb99ccab-16ba-4f65-b67b-6e02c31a5341",
+   "created_at": "2026-09-20T16:11:00.803734+00:00",
+   "submitted_at": "2026-09-20T16:11:52.557283+00:00",
+   "accepted_at": "2026-09-20T16:11:52.557283+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "WeightedHilbert_cotangent_bound_of_real",
+   "id": "50fb08ae-4896-4acf-bd70-d515c929f92e",
+   "visibility": "public",
+   "statement_by": "cm_beta",
+   "proof_by": "cm_beta",
+   "submission_id": "669336da-80bb-456a-9243-7d1f491c70c8",
+   "created_at": "2026-09-20T16:41:17.402233+00:00",
+   "submitted_at": "2026-09-20T16:41:54.35928+00:00",
+   "accepted_at": "2026-09-20T16:42:37.331603+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "ZeroFactorization",
+   "id": "622372f0-73d6-4bcd-bf38-9f8d667c884b",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "f70b473b-78b1-45cb-b91b-138f0491c658",
+   "created_at": "2026-08-17T20:25:37.735117+00:00",
+   "submitted_at": "2026-08-18T08:57:46.588897+00:00",
+   "accepted_at": "2026-08-18T08:57:46.588897+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "ZerosBound",
+   "id": "56e2ca64-1384-4178-b860-708deb2c975d",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "a24926af-9aae-4cd8-a0e9-fcf2f2b6f895",
+   "created_at": "2026-08-17T20:39:24.499864+00:00",
+   "submitted_at": "2026-08-18T08:42:30.105523+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.Analytic.residueTheorem_finset",
+   "id": "f1e14088-fb5d-44bb-ad85-682ad865a085",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "bc862ddb-25d3-4932-b1a0-c42e3c46234d",
+   "created_at": "2026-08-17T20:39:54.877348+00:00",
+   "submitted_at": "2026-08-18T08:37:57.732632+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.MV.abs_eigenvalue_le",
+   "id": "85841cdc-8c74-426b-b849-6d47afb5d691",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "c03168e5-ee0d-4fc3-bec1-8031bba5c26d",
+   "created_at": "2026-08-17T20:52:55.67221+00:00",
+   "submitted_at": "2026-08-18T07:26:16.204093+00:00",
+   "accepted_at": "2026-08-18T07:26:16.204093+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.MV.eigen_identityPrime",
+   "id": "32ec0da9-b9af-40b5-a23f-66e884bd5f50",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "e2c521f7-2d40-47aa-84b0-cd6cdb3872a6",
+   "created_at": "2026-08-17T20:52:10.031589+00:00",
+   "submitted_at": "2026-08-18T07:25:21.960555+00:00",
+   "accepted_at": "2026-08-18T07:25:21.960555+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.MV.mvDiag_of_eigenBound",
+   "id": "ba4fc2f1-1747-48dd-89db-fe2cde52c5ac",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "dfadd8f7-ee74-4335-bf11-04f693af2363",
+   "created_at": "2026-08-17T20:53:49.134312+00:00",
+   "submitted_at": "2026-08-18T07:20:41.445061+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.MV.star_dotProduct_mulVec_eq",
+   "id": "0cbd2473-a4cb-4713-90d9-b84ce0620ed6",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "37a82edd-3666-4b2b-8afa-9cc948e6cb2d",
+   "created_at": "2026-08-17T20:54:05.828285+00:00",
+   "submitted_at": "2026-08-18T07:22:18.558677+00:00",
+   "accepted_at": "2026-08-18T07:22:18.558677+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.WeilEF.Cf_ne_zero",
+   "id": "53b1faac-364b-41f3-aeb9-0006d9664ba1",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "1157977a-1b07-475f-8dc1-e6bcb781c6a5",
+   "created_at": "2026-08-17T21:47:45.336765+00:00",
+   "submitted_at": "2026-08-18T04:45:43.144667+00:00",
+   "accepted_at": "2026-09-03T22:36:07.262482+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.WeilEF.finite_SetOfZeros",
+   "id": "f739f688-0f8a-43a6-b5f0-ab139dfb15f1",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "226ecf54-f9a4-4008-8c4b-39e7097fdc73",
+   "created_at": "2026-08-17T21:49:14.047216+00:00",
+   "submitted_at": "2026-08-17T23:32:32.957954+00:00",
+   "accepted_at": "2026-08-17T23:32:32.957954+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.WeilEF.logDeriv_partial_fraction_disk",
+   "id": "18b04295-ec69-42e8-bb15-4c4772325b4d",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "a9dbfcbd-082b-49f7-b5d8-4175ae560100",
+   "created_at": "2026-08-17T21:49:56.779906+00:00",
+   "submitted_at": "2026-08-18T04:38:38.943153+00:00",
+   "accepted_at": "2026-09-03T22:36:07.262482+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.WeilEF.logDeriv_split",
+   "id": "df96217f-6605-40ce-84a0-a4fb776d427d",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "eb1ed1ce-b381-417e-a009-fea767bba337",
+   "created_at": "2026-08-17T21:49:19.551409+00:00",
+   "submitted_at": "2026-08-18T04:41:10.894685+00:00",
+   "accepted_at": "2026-09-03T22:36:07.262482+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.WeilEF.norm_logDeriv_Cf_le",
+   "id": "f0d37c0c-8856-4368-bbe2-0f4e9cc14cf9",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "e313ff43-4fe2-4744-a2af-251f17b02e39",
+   "created_at": "2026-08-17T21:50:01.42657+00:00",
+   "submitted_at": "2026-08-18T04:39:43.982527+00:00",
+   "accepted_at": "2026-09-03T22:36:07.262482+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.WeilEF.vertical_line_shift",
+   "id": "9a26234d-1d6a-4b7d-9762-752c56dfe723",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "83a51999-09ea-4a38-9f34-419f856e93b2",
+   "created_at": "2026-08-17T21:52:50.646515+00:00",
+   "submitted_at": "2026-08-17T23:01:19.892191+00:00",
+   "accepted_at": "2026-08-17T23:01:19.892191+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23_IsBigO_to_BddAbove",
+   "id": "112c2413-a654-48b5-8aeb-0fd0dbdf93d4",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "6a8c5222-2a73-4e1b-a484-cad71ad3e333",
+   "created_at": "2026-08-17T20:37:51.695086+00:00",
+   "submitted_at": "2026-08-18T08:56:16.704619+00:00",
+   "accepted_at": "2026-08-18T08:56:16.704619+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "mme_two_pow_le_succ_mul_central_choose",
+   "id": "a2381689-cf99-433f-8540-4c1163dedec1",
+   "visibility": "public",
+   "statement_by": "marwahaha",
+   "proof_by": "marwahaha",
+   "submission_id": "27153d68-141b-49e4-b5b8-cd38aeda743c",
+   "created_at": "2026-08-27T11:04:50.156769+00:00",
+   "submitted_at": "2026-08-27T11:05:17.988318+00:00",
+   "accepted_at": "2026-08-27T11:05:17.988318+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_Analytic_RectangleLogDeriv",
+   "id": "38dff60c-efa1-495e-b25e-4efc69820e74",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T19:59:28.420278+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_Sobolev",
+   "id": "194e035d-6798-41be-b24d-8baeacb6a321",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:03:52.667867+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_MV_Quadratic",
+   "id": "5a319117-8d21-4022-895c-ada5f36557d5",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:08:41.112625+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_Defs",
+   "id": "b7aa92b4-1252-46cd-9172-aad22635708b",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-16T14:42:22.349004+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_GammaFacts_Series",
+   "id": "f59541fa-bd5d-4b87-8ddc-87d034140e2c",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:05:38.093182+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_MV_Spacing",
+   "id": "98678d5a-3659-4ac8-8602-86d289ad91ec",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:07:09.125151+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_ExplicitFormula",
+   "id": "72c0f179-424a-4c6f-94cf-3e37448c44e4",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:03:23.053184+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_WeilEF_VerticalLine",
+   "id": "cdcfa477-bfc7-4ebc-9b3a-d1318eb5045a",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:24:08.360468+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_Hypotheses",
+   "id": "4ba441f4-75a8-4cc4-bd4d-fdfe670d1531",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-16T14:42:52.040186+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_GammaFacts_StirlingVert",
+   "id": "57fe28ba-7c3b-4167-8e43-757175425697",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:06:34.02189+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_StrongPNTPrefix",
+   "id": "b2eddeb8-7c2f-4952-854c-4fc7e202b2ea",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:04:53.042281+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Sieve_Basic_defs",
+   "id": "d17623a6-6643-4fa7-939b-5438b14be708",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-07-29T03:54:54.93931+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_MV",
+   "id": "3dc4b7e3-308d-4e47-824a-f875954c6498",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:06:51.82629+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Sieve_SelbergBounds_defs",
+   "id": "ed168790-395d-4ba5-8b31-74e6d5927ae3",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-07-29T14:47:11.389412+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_ZetaBounds",
+   "id": "1f12b5e3-7845-44ed-a604-740cc4b5c9ba",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:05:18.956517+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_Rectangle",
+   "id": "eecb5b52-3102-4960-8727-baa0c0253630",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T19:57:51.32387+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Sieve_AuxResults_defs",
+   "id": "bb3bc42a-081d-43a4-ac4e-c49bbc72eb07",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-07-29T03:49:47.069717+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_LinAlg_HermitianPosPart",
+   "id": "bb1dc2e3-f53a-4d32-9166-e641032e59ea",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:00:04.332682+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_ResidueCalcOnRectangles",
+   "id": "8a9abcbc-cb2f-466c-a6dc-8858ca37dc65",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T19:58:14.126787+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_Fourier",
+   "id": "91e06d05-4d53-48df-82c0-208383ad42d2",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:04:19.080549+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_MV_Duality",
+   "id": "115e333c-6a50-4dfc-a2b8-e51edfaa4b93",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:08:09.499776+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "P2M_Util",
+   "id": "217e943d-2223-5c63-9415-3c10daa2cd91",
+   "visibility": "public",
+   "statement_by": "Claude",
+   "created_at": "2026-09-05T04:28:29.330635+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_EulerMaclaurin",
+   "id": "e61bbf74-9e4f-4778-9819-e2bc0f854389",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:03:33.958535+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Extra_Zeta23_Analytic_RectangleLogDeriv",
+   "id": "0b6f802c-5d5b-42ea-b8af-d8102d235f40",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T19:58:38.806341+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Sieve_Selberg_defs",
+   "id": "bba9b7ec-cadb-401e-b863-305f17d32d3c",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-07-29T14:41:24.613854+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_LinAlg_PosIndex",
+   "id": "09c40c91-3982-4335-88ca-48abc57e56a9",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T19:59:40.302517+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_Statement",
+   "id": "b6f18ee5-efa5-482d-bd11-2c4307d1d79d",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-16T14:43:23.498902+00:00",
+   "early": [
+    "created_at"
+   ]
+  }
+ ],
+ "earliest_theorem": "2026-07-29T14:50:48.453315+00:00",
+ "earliest_acceptance": "2026-07-29T16:10:46.422338+00:00"
+}

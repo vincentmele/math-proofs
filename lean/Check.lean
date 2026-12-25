@@ -1,0 +1,265 @@
+import MathProofs.ABCarmichael.forced_conditions
+import MathProofs.ABCarmichael.factor_necessary
+import MathProofs.ABCarmichael.grh_prime_sum
+import MathProofs.ABCarmichael.few_exceptional
+import MathProofs.ABCarmichael.correction_primes
+import MathProofs.ABCarmichael.equidistribution
+import MathProofs.ABCarmichael.counting_proposition
+import MathProofs.ABCarmichael.bombieri_vinogradov
+import MathProofs.ABCarmichael.brun_titchmarsh_mv
+import MathProofs.ABCarmichael.divisor_bound
+import MathProofs.ABCarmichael.phi_reciprocal_mean
+import MathProofs.ABCarmichael.h_weight_lemma
+import MathProofs.ABCarmichael.supply_in_class
+import MathProofs.ABCarmichael.supply_corollary
+import MathProofs.ABCarmichael.classification
+import MathProofs.ABCarmichael.count_of_supply
+import MathProofs.ABCarmichael.prescribed_factor
+import MathProofs.ABCarmichael.rational_korselt
+import MathProofs.ABCarmichael.wright_question_4
+import MathProofs.CarmichaelShort.korselt_lemma
+import MathProofs.CarmichaelShort.carmichael_iff_one_one
+import MathProofs.CarmichaelShort.supplyOne_to_supply
+import MathProofs.CarmichaelShort.borel_caratheodory_deriv
+import MathProofs.CarmichaelShort.grh_prime_sum_twisted
+import MathProofs.CarmichaelShort.few_exceptional_cells
+import MathProofs.CarmichaelShort.correction_primes
+import MathProofs.CarmichaelShort.weight_lemma
+import MathProofs.CarmichaelShort.spread_lemma
+import MathProofs.CarmichaelShort.local_limit
+import MathProofs.CarmichaelShort.exact_moment
+import MathProofs.CarmichaelShort.tuples_prescribed_product
+import MathProofs.CarmichaelShort.least_in_class
+import MathProofs.CarmichaelShort.least_in_class_every_theta
+import MathProofs.HigherCarmichael.howe_theorem_1
+import MathProofs.HigherCarmichael.howe_construction
+import MathProofs.HigherCarmichael.local_condition_order_three
+import MathProofs.HigherCarmichael.frobenius_type_properties
+import MathProofs.HigherCarmichael.frobenius_congruence
+import MathProofs.HigherCarmichael.counterexample_of_cubic_class
+import MathProofs.HigherCarmichael.prime_in_class
+import MathProofs.HigherCarmichael.character_gap
+import MathProofs.HigherCarmichael.compatible_subfamily_cubic
+import MathProofs.HigherCarmichael.compatible_subfamily_quartic
+import MathProofs.HigherCarmichael.howe_construction_grh
+import MathProofs.HigherCarmichael.rigid_count_every_order
+import MathProofs.HigherCarmichael.agrawal_count_every_r
+import MathProofs.HigherCarmichael.howe_assumption_corollary
+import MathProofs.HigherCarmichael.agrawal_seven_count
+import MathProofs.HigherCarmichael.rigid_order_three_count
+import MathProofs.HigherCarmichael.frobenius_type_count
+import MathProofs.HigherCarmichael.frobenius_type_seven_count
+import MathProofs.HigherCarmichael.davenport_bound
+import MathProofs.HigherCarmichael.davenport_form
+import MathProofs.WilliamsVariants.williams_basic
+import MathProofs.WilliamsVariants.two_residues
+import MathProofs.WilliamsVariants.type_patterns
+import MathProofs.WilliamsVariants.s_number_properties
+import MathProofs.WilliamsVariants.class_inclusions
+import MathProofs.WilliamsVariants.separating_examples
+import MathProofs.WilliamsVariants.sign_pattern_constraints
+import MathProofs.WilliamsVariants.trace_form_order_two
+import MathProofs.WilliamsVariants.qtwo_iff_quadratic_orders
+import MathProofs.WilliamsVariants.frobenius_of_inert
+import MathProofs.WilliamsVariants.frobenius_inert_instances
+import MathProofs.WilliamsVariants.order_two_classification
+import MathProofs.WilliamsVariants.matrix_form_order_two
+import MathProofs.WilliamsVariants.p211m_local_frob
+import MathProofs.WilliamsVariants.p211m_local_nec
+import MathProofs.WilliamsVariants.p211m_suff
+import MathProofs.WilliamsVariants.p211m_trace_nec
+import MathProofs.WilliamsVariants.p211r_discard
+import MathProofs.WilliamsVariants.p211r_rows
+import MathProofs.WilliamsVariants.p211r_shape
+import MathProofs.WilliamsVariants.p211w_root_conclusion
+import MathProofs.WilliamsVariants.p211w_sign_class
+import MathProofs.ABCarmichaelOmega.scale_count
+import MathProofs.ABCarmichaelOmega.count_of_supply
+import MathProofs.ABCarmichaelOmega.count_beta0
+import MathProofs.ABCarmichaelOmega.prescribed_factor
+import MathProofs.ABCarmichaelOmega.binomial_mode
+import MathProofs.ABCarmichaelOmega.mean_of_product
+import MathProofs.ABCarmichaelOmega.weighted_correction_primes
+import MathProofs.ABCarmichaelOmega.exact_size_fourier
+import MathProofs.ABCarmichaelOmega.counting_proposition_exact
+import MathProofs.ABCarmichaelOmega.scale_count_wide
+import MathProofs.ABCarmichaelOmega.whole_range_count
+import MathProofs.ABCarmichaelOmega.least_exact_omega
+import MathProofs.ABCarmichaelOmega.least_exact_omega_parity
+import MathProofs.ABCarmichaelOmega.least_exact_omega_log_loss
+import MathProofs.ABCarmichaelOmega.extremal_carmichael
+import MathProofs.ABCarmichaelOmega.p212b_gaussian
+import MathProofs.ABCarmichaelOmega.p212b_one_factor
+import MathProofs.ABCarmichaelOmega.p212c_average_good_tuple
+import MathProofs.ABCarmichaelOmega.p212c_weighted_selection
+import MathProofs.ABCarmichaelOmega.p212d_class_b
+import MathProofs.ABCarmichaelOmega.p212d_class_c
+import MathProofs.ABCarmichaelOmega.p212d_main_term
+import MathProofs.ABCarmichaelOmega.p212d_size_integral
+import MathProofs.ABCarmichaelOmega.p212d_size_orthogonality
+import MathProofs.ABCarmichaelOmega.p212e_arith
+import MathProofs.ABCarmichaelOmega.p212e_assemble
+import MathProofs.ABCarmichaelOmega.p212e_count
+import MathProofs.ABCarmichaelOmega.p212e_engine
+import MathProofs.ABCarmichaelOmega.p212e_facts_a
+import MathProofs.ABCarmichaelOmega.p212e_facts_b
+import MathProofs.ABCarmichaelOmega.p212e_final
+import MathProofs.ABCarmichaelOmega.p212e_numk
+import MathProofs.ABCarmichaelOmega.p212e_numl
+import MathProofs.ABCarmichaelOmega.p212e_pairs
+import MathProofs.ABCarmichaelOmega.p212e_pool
+import MathProofs.ABCarmichaelOmega.p212e_sums
+import MathProofs.ABCarmichaelOmega.p217a_arith
+import MathProofs.ABCarmichaelOmega.p217a_assemble
+import MathProofs.ABCarmichaelOmega.p217a_facts_b
+import MathProofs.ABCarmichaelOmega.p217a_facts_c
+import MathProofs.ABCarmichaelOmega.p217a_final
+import MathProofs.ABCarmichaelOmega.p217b_exists
+import MathProofs.ABCarmichaelOmega.p217b_lower
+import MathProofs.ABCarmichaelOmega.p217b_member
+import MathProofs.ABCarmichaelOmega.p217b_scale
+import MathProofs.ABCarmichaelOmega.p217c_omega_upper
+import MathProofs.ABCarmichaelOmega.p217c_upper_exponent
+import MathProofs.ABCarmichaelOmega.p217d_carmichael_family
+import MathProofs.ABCarmichaelOmega.p217d_largest_prime_lower
+import MathProofs.ABCarmichaelOmega.p217d_omega_upper
+import MathProofs.ABCarmichaelOmega.p217e_arith
+import MathProofs.ABCarmichaelOmega.p217e_facts
+import MathProofs.ABCarmichaelOmega.p217e_far
+import MathProofs.ABCarmichaelOmega.p217e_kbound
+import MathProofs.ABCarmichaelOmega.p217e_numk
+import MathProofs.ABCarmichaelOmega.p217e_scale
+import MathProofs.ABCarmichaelOmega.p217e_theta_ge
+
+#print axioms ABCarmichael.forced_conditions
+#print axioms ABCarmichael.factor_necessary
+#print axioms ABCarmichael.grh_prime_sum
+#print axioms ABCarmichael.few_exceptional
+#print axioms ABCarmichael.correction_primes
+#print axioms ABCarmichael.equidistribution
+#print axioms ABCarmichael.counting_proposition
+#print axioms ABCarmichael.bombieri_vinogradov
+#print axioms ABCarmichael.brun_titchmarsh_mv
+#print axioms ABCarmichael.divisor_bound
+#print axioms ABCarmichael.phi_reciprocal_mean
+#print axioms ABCarmichael.h_weight_lemma
+#print axioms ABCarmichael.supply_in_class
+#print axioms ABCarmichael.supply_corollary
+#print axioms ABCarmichael.classification
+#print axioms ABCarmichael.count_of_supply
+#print axioms ABCarmichael.prescribed_factor
+#print axioms ABCarmichael.rational_korselt
+#print axioms ABCarmichael.wright_question_4
+#print axioms CarmichaelShort.korselt_lemma
+#print axioms CarmichaelShort.carmichael_iff_one_one
+#print axioms CarmichaelShort.supplyOne_to_supply
+#print axioms CarmichaelShort.borel_caratheodory_deriv
+#print axioms CarmichaelShort.grh_prime_sum_twisted
+#print axioms CarmichaelShort.few_exceptional_cells
+#print axioms CarmichaelShort.correction_primes
+#print axioms CarmichaelShort.weight_lemma
+#print axioms CarmichaelShort.spread_lemma
+#print axioms CarmichaelShort.local_limit
+#print axioms CarmichaelShort.exact_moment
+#print axioms CarmichaelShort.tuples_prescribed_product
+#print axioms CarmichaelShort.least_in_class
+#print axioms CarmichaelShort.least_in_class_every_theta
+#print axioms HigherCarmichael.howe_theorem_1
+#print axioms HigherCarmichael.howe_construction
+#print axioms HigherCarmichael.local_condition_order_three
+#print axioms HigherCarmichael.frobenius_type_properties
+#print axioms HigherCarmichael.frobenius_congruence
+#print axioms HigherCarmichael.counterexample_of_cubic_class
+#print axioms HigherCarmichael.prime_in_class
+#print axioms HigherCarmichael.character_gap
+#print axioms HigherCarmichael.compatible_subfamily_cubic
+#print axioms HigherCarmichael.compatible_subfamily_quartic
+#print axioms HigherCarmichael.howe_construction_grh
+#print axioms HigherCarmichael.rigid_count_every_order
+#print axioms HigherCarmichael.agrawal_count_every_r
+#print axioms HigherCarmichael.howe_assumption_corollary
+#print axioms HigherCarmichael.agrawal_seven_count
+#print axioms HigherCarmichael.rigid_order_three_count
+#print axioms HigherCarmichael.frobenius_type_count
+#print axioms HigherCarmichael.frobenius_type_seven_count
+#print axioms HigherCarmichael.davenport_bound
+#print axioms HigherCarmichael.davenport_form
+#print axioms WilliamsVariants.williams_basic
+#print axioms WilliamsVariants.two_residues
+#print axioms WilliamsVariants.type_patterns
+#print axioms WilliamsVariants.s_number_properties
+#print axioms WilliamsVariants.class_inclusions
+#print axioms WilliamsVariants.separating_examples
+#print axioms WilliamsVariants.sign_pattern_constraints
+#print axioms WilliamsVariants.trace_form_order_two
+#print axioms WilliamsVariants.qtwo_iff_quadratic_orders
+#print axioms WilliamsVariants.frobenius_of_inert
+#print axioms WilliamsVariants.frobenius_inert_instances
+#print axioms WilliamsVariants.order_two_classification
+#print axioms WilliamsVariants.matrix_form_order_two
+#print axioms WilliamsVariants.p211m_local_frob
+#print axioms WilliamsVariants.p211m_local_nec
+#print axioms WilliamsVariants.p211m_suff
+#print axioms WilliamsVariants.p211m_trace_nec
+#print axioms WilliamsVariants.p211r_discard
+#print axioms WilliamsVariants.p211r_rows
+#print axioms WilliamsVariants.p211r_shape
+#print axioms WilliamsVariants.p211w_root_conclusion
+#print axioms WilliamsVariants.p211w_sign_class
+#print axioms ABCarmichaelOmega.scale_count
+#print axioms ABCarmichaelOmega.count_of_supply
+#print axioms ABCarmichaelOmega.count_beta0
+#print axioms ABCarmichaelOmega.prescribed_factor
+#print axioms ABCarmichaelOmega.binomial_mode
+#print axioms ABCarmichaelOmega.mean_of_product
+#print axioms ABCarmichaelOmega.weighted_correction_primes
+#print axioms ABCarmichaelOmega.exact_size_fourier
+#print axioms ABCarmichaelOmega.counting_proposition_exact
+#print axioms ABCarmichaelOmega.scale_count_wide
+#print axioms ABCarmichaelOmega.whole_range_count
+#print axioms ABCarmichaelOmega.least_exact_omega
+#print axioms ABCarmichaelOmega.least_exact_omega_parity
+#print axioms ABCarmichaelOmega.least_exact_omega_log_loss
+#print axioms ABCarmichaelOmega.extremal_carmichael
+#print axioms ABCarmichaelOmega.p212b_gaussian
+#print axioms ABCarmichaelOmega.p212b_one_factor
+#print axioms ABCarmichaelOmega.p212c_average_good_tuple
+#print axioms ABCarmichaelOmega.p212c_weighted_selection
+#print axioms ABCarmichaelOmega.p212d_class_b
+#print axioms ABCarmichaelOmega.p212d_class_c
+#print axioms ABCarmichaelOmega.p212d_main_term
+#print axioms ABCarmichaelOmega.p212d_size_integral
+#print axioms ABCarmichaelOmega.p212d_size_orthogonality
+#print axioms ABCarmichaelOmega.p212e_arith
+#print axioms ABCarmichaelOmega.p212e_assemble
+#print axioms ABCarmichaelOmega.p212e_count
+#print axioms ABCarmichaelOmega.p212e_engine
+#print axioms ABCarmichaelOmega.p212e_facts_a
+#print axioms ABCarmichaelOmega.p212e_facts_b
+#print axioms ABCarmichaelOmega.p212e_final
+#print axioms ABCarmichaelOmega.p212e_numk
+#print axioms ABCarmichaelOmega.p212e_numl
+#print axioms ABCarmichaelOmega.p212e_pairs
+#print axioms ABCarmichaelOmega.p212e_pool
+#print axioms ABCarmichaelOmega.p212e_sums
+#print axioms ABCarmichaelOmega.p217a_arith
+#print axioms ABCarmichaelOmega.p217a_assemble
+#print axioms ABCarmichaelOmega.p217a_facts_b
+#print axioms ABCarmichaelOmega.p217a_facts_c
+#print axioms ABCarmichaelOmega.p217a_final
+#print axioms ABCarmichaelOmega.p217b_exists
+#print axioms ABCarmichaelOmega.p217b_lower
+#print axioms ABCarmichaelOmega.p217b_member
+#print axioms ABCarmichaelOmega.p217b_scale
+#print axioms ABCarmichaelOmega.p217c_omega_upper
+#print axioms ABCarmichaelOmega.p217c_upper_exponent
+#print axioms ABCarmichaelOmega.p217d_carmichael_family
+#print axioms ABCarmichaelOmega.p217d_largest_prime_lower
+#print axioms ABCarmichaelOmega.p217d_omega_upper
+#print axioms ABCarmichaelOmega.p217e_arith
+#print axioms ABCarmichaelOmega.p217e_facts
+#print axioms ABCarmichaelOmega.p217e_far
+#print axioms ABCarmichaelOmega.p217e_kbound
+#print axioms ABCarmichaelOmega.p217e_numk
+#print axioms ABCarmichaelOmega.p217e_scale
+#print axioms ABCarmichaelOmega.p217e_theta_ge

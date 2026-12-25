@@ -1,0 +1,101 @@
+PARI/GP version: [2, 19, 1]
+
+== Group 1: the three separating examples (Proposition 2.8) ==
+PASS  8569 = 11*19*41
+PASS  8569 is a Q2-number
+PASS  10 does not divide 8568
+PASS  2^8569 = 6 mod 11 (so 11 does not divide 2^8569 - 2)
+PASS  8569 is not Carmichael (2^n != 2 mod n)
+   2^8569 mod 8569 = 3669
+PASS  8569^2-1 = 73427760 (the number printed in the proof of Proposition 2.8(a)) is divisible by 120, 360 and 1680
+PASS  8569 is not a Williams number
+PASS  8569 is not of order two
+PASS  582920080863121 = 41*53*79*103*239*271*509
+PASS  582920080863121 is super-Carmichael
+PASS  582920080863121 is not rigid
+   primes p | N2 with p^2-1 not dividing N2-1: [79, 239, 271]
+PASS  (N2 - 1) mod 6240 = 3120
+PASS  582920080863121 is Carmichael
+PASS  582920080863121 is not Carmichael of order two
+PASS  443372888629441 = 17*31*41*43*89*97*167*331
+PASS  443372888629441 is rigid of order two
+PASS  443372888629441 is super-Carmichael, Carmichael, order two, Q2
+PASS  w3 = 1 mod 12 and N2 = 1 mod 12
+control (must fail) 8569 = 11*19*43: control fails: 1
+control (must fail) 582920080863121 rigid: control fails: 1
+control (must fail) 8569^2-1 = 73428760 (misprint) and 120 | 73428760: control fails: 1
+
+== Group 2: the two residues (Lemma 2.5) and Howe's condition at p (Theorem 3.3(a)) ==
+PASS  (65,5): Williams at 5, residue 17 = 5 + 12 (type T)
+PASS  (125,5): Williams at 5, residue 5 (type S)
+PASS  (679,7): Williams at 7, residue 7 (type S)
+PASS  Williams residues are exactly {p, p+(p^2-1)/2}, Howe only at p; primes 3..1000, residues found 334
+PASS  p + (p^2-1)/2 < p^2 - 1 for 3 <= p < 1000
+control (must fail) second residue is p^2-1-p at (65,5): control fails: 1
+
+== Group 3: residues mod 8, 12, 24, 48 used in the proofs ==
+PASS  p = 11 mod 24 => v2(p^2-1) = 3 and 24 | p^2-1 (all such p < 10^5)
+PASS  p = 23 mod 24 => v2(p^2-1) >= 4 and 48 | p^2-1 (all such p < 10^5)
+PASS  11^k = 1 mod 24 iff k even (k = 0..20)
+PASS  23*11^k = 23 mod 24 iff k even (k = 0..20)
+PASS  x = 7 mod 8 and p = 3 mod 8: x != p mod 8 (type T at p)
+PASS  every unit u mod 12 with u != 1 has u^2 = 1 and u^k = u iff k odd
+PASS  units mod 4: (-1)^k = -1 iff k odd; units mod 3: 2^k = 2 iff k odd
+PASS  35 mod 48 is 3 mod 8, 2 mod 3, 11 mod 24
+PASS  83 mod 240: 35 mod 48 and 3 mod 5, and 3^2 = -1 mod 5
+control (must fail) p = 11 mod 24 => 16 | p^2-1: control fails: 1
+
+== Group 4: sign patterns (Proposition 2.9) on residue classes mod 48 ==
+   surviving multisets k = 2..5: (-1,1) 19, (-1,-1) 1873, (1,-1) 163, (1,1) 1909
+PASS  (-1,1): k even, n = 1 mod 12, every c = 11 mod 12
+PASS  (-1,-1): n = 11 mod 12
+PASS  (1,-1): every c = n mod 12; k even only if n = 1 mod 12
+PASS  (1,1): n = 1 mod 12
+   (-1,-1) survivors with k odd / even: 1533 / 340
+control (must fail) (-1,-1) forces k odd: control fails: 1
+
+== Group 5: 2-adic types (Proposition 3.1, Theorems 3.2, 3.3) on 2-adic residues ==
+   locally Williams 2-adic tuples checked (k = 2..4, s = +-1): 17318; mixed-level tuples with a type-S prime: 6370
+PASS  type rule, levels, equal-level parity, least level even, s = -1 => k odd, n = 3,5 mod 8 => S-number
+control (must fail) type S iff e_p = f - 1: control fails: 1
+
+== Group 6: matrix form and trace form (Theorems 4.1, 4.2), all A in M_2(Z/n), 2 <= n <= 21 ==
+   [n, charpoly, trace, prime-or-order-two]: [[2, 1, 1, 1], [3, 1, 1, 1], [4, 0, 0, 0], [5, 1, 1, 1], [6, 0, 0, 0], [7, 1, 1, 1], [8, 0, 0, 0], [9, 0, 0, 0], [10, 0, 0, 0], [11, 1, 1, 1], [12, 0, 0, 0], [13, 1, 1, 1], [14, 0, 0, 0], [15, 0, 0, 0], [16, 0, 0, 0], [17, 1, 1, 1], [18, 0, 0, 0], [19, 1, 1, 1], [20, 0, 0, 0], [21, 0, 0, 0]]
+PASS  charpoly form = trace form = (n prime or Carmichael of order two), 2 <= n <= 21
+PASS  443372888629441: 300 random A satisfy tr, det of A^n = those of A
+   561: random A failing the trace test: 165 of 300
+control (must fail) A^n = A for every A mod 5 (nilpotent A): control fails: 1
+control (must fail) 561 passes the trace test: control fails: 1
+
+== Group 7: quadratic rings and the Frobenius congruence (Theorems 5.1, 5.3) ==
+PASS  8569: alpha^(n^2) = alpha in (Z/n)[x]/(x^2-Px+Q), |P|,|Q| <= 6, 150 pairs, alpha in {x, x+1..x+5}
+   561 (Carmichael, not Q2): pairs (P,Q) where the identity fails: 67
+control (must fail) 561 satisfies the quadratic identity for all these (P,Q): control fails: 1
+PASS  local Frobenius congruence, primes 3..200, |P|,|Q| <= 5 inert: 2147 cases
+   x^27 mod (27, x^2-x-1) = Mod(20, 27)*x + Mod(1, 27)
+control (must fail) x^27 = 1 - x mod (27, x^2 - x - 1): control fails: 1
+PASS  x^2 + 5x + 5: (P,Q) = (-5,5), discriminant 5
+
+== Group 8: Jacobi symbols on the class 35 mod 48 (Lemma 5.5) ==
+PASS  (-4/p) = (8/p) = (-3/p) = (24/p) = -1 for all 1121 primes p = 35 mod 48 below 2*10^5
+PASS  (3/p) = +1 and (-2/p) = (-6/p) = +1 on the same primes
+PASS  (r/p) = -1 for r = 5 mod 8 prime < 400, t^2 = -1 mod r, p = 35 mod 48, p = t mod r: 1148 cases
+PASS  (t/r) = (-1)^((r-1)/4) = -1 for r = 5 mod 8 and t^2 = -1 mod r
+control (must fail) (-7/p) = -1 for every p = 35 mod 48: control fails: 1
+control (must fail) (13/p) = -1 for p = 35 mod 48, p = 4 mod 13 (4 is a square mod 13): control fails: 1
+
+== Group 9: the root conclusion (Lemma 7.10) on residues, and the count arithmetic (Lemma 7.6) ==
+PASS  root conclusion, local: 2297 compatible pairs (p0, p): Williams at both, S at p0, T at p, n = 23 mod 24
+control (must fail) root 11 mod 24 also gives type T at some p: control fails: 1
+PASS  count inequality holds for X in [4, 200] (step 1/4)
+PASS  binomial(N, h) >= (N/h)^h for 1 <= h <= N <= 60
+PASS  X^(2.4) >= 20 for X >= 4
+control (must fail) count inequality with 3 X^3 log X on the right: control fails: 1
+
+== Group 10: small arithmetic in the text ==
+PASS  v2(n - s) = 2 when n = 3 mod 8 (s=-1) or n = 5 mod 8 (s=1)
+PASS  a = 0, -1, 1 mod 4: D = 0,1 mod 4 discriminants (0,-D/4) and (1,(1-D)/4) are integral
+PASS  (5/n) = -1 iff n = 2, 3 mod 5, for odd n prime to 5 below 1000
+control (must fail) (5/n) = -1 iff n = 1, 4 mod 5: control fails: 1
+
+done

@@ -1,0 +1,1788 @@
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\emergencystretch=2em
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Ex}{\mathbb{E}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\Pp}{P^{+}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\bzero}{\beta_{0}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\ph}{\mathbf{e}}
+\newcommand{\bB}{\mathbf{B}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\tn}[1]{\texttt{#1}}
+
+\begin{document}
+
+\title[A prescribed number of prime factors]{$(a,b)$-Carmichael numbers with a prescribed
+number of prime factors, under the generalised Riemann hypothesis}
+
+\author{Vincent Mele}
+\email{math@mele.law}
+\thanks{E-mail: \href{mailto:math@mele.law}{math@mele.law}. ORCID: \url{https://orcid.org/0009-0003-1099-9225}.}
+\date{Preprint, version of 25 December 2026; not peer reviewed. DOI: \href{https://doi.org/10.5281/zenodo.25622089}{10.5281/zenodo.25622089}}
+
+\subjclass[2020]{Primary 11N25; Secondary 11A51, 11N13}
+\keywords{Carmichael numbers, Korselt's criterion, number of prime factors, smooth shifted
+primes, generalised Riemann hypothesis}
+
+\begin{abstract}
+For non-zero integers $a$ and $b$, an $(a,b)$-Carmichael number is a squarefree composite
+$n\neq b$ such that $p-a$ divides $n-b$ for every prime $p$ dividing $n$; for $a=b=1$ these are the
+Carmichael numbers. Assume the generalised Riemann hypothesis for Dirichlet $L$-functions and let
+$0<\alpha<\frac12$ be an exponent for which there are $x^{1-o(1)}$ primes $p\le x$ such that
+$p-a$ is prime to $b$ and has no prime factor above $x^{\alpha}$. We prove that, for every $\eps>0$ and $\eta>0$,
+all large $x$ and every integer $R$ with $x^{\alpha}\log x\le R\le x^{1-\eta}$, there are at least
+$\exp((1-\eps)R\log(x/R))$ such numbers with exactly $R$ prime factors, each prime factor lying in
+$(\sqrt x,x]$. Such exponents exist when $a$ is even or $b$ is odd; in that case every large $R$ is
+the number of prime factors of an $(a,b)$-Carmichael number prime to $2ab$; for Carmichael numbers that is a theorem of Larsen and
+Wright, which needs no hypothesis. Read over the whole range of $R$, the count gives, under GRH, the
+lower bound in Granville and Pomerance's Conjecture~2b for Carmichael numbers with $k$ prime factors,
+$C_k(X)=X^{1-\delta+o(1)}$ for $k=\delta\log X/\log\log X$, on every compact subset of the range
+$0.2843\ldots<\delta<1$ (the lower end is the end of the range of Lichtman's theorem on smooth shifted
+primes); the matching upper bound is recorded by Granville and Pomerance, who attribute it to Pinch. We
+also prescribe a squarefree divisor. With the same method we show, under GRH, that the logarithm of the
+least Carmichael number with exactly $k$ prime factors is $(1+o(1))\,k\log k$, and exceeds the logarithm of
+the product of the first $k$ primes by $O(k\log\log k)$; and that, over Carmichael numbers $n$, the upper limit
+of $\omega(n)\log\log n/\log n$ is $1$ and the lower limit of $\log\Pp(n)/\log\log n$ is $1$, where $\Pp(n)$ is
+the largest prime factor of $n$. The proof follows the argument of Granville with Claude, as extended to
+$(a,b)$-Carmichael numbers in earlier work, with the size of the random subsets as a second
+Fourier variable.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{Carmichael numbers with a given number of prime factors}
+
+By Korselt's criterion \cite{Kor}, a squarefree composite integer $n$ is a Carmichael number if
+and only if $p-1$ divides $n-1$ for every prime $p$ dividing $n$. Alford, Granville and Pomerance
+\cite{AGP} proved that there are infinitely many. Granville and Pomerance \cite{GP} write $C_k(x)$
+for the number of Carmichael numbers up to $x$ with exactly $k$ prime factors, and conjecture
+\cite[p.~885]{GP} that $C_k(x)=x^{1/k+o_k(1)}$ for every fixed $k\ge3$ (their Conjecture~1), and,
+for $k$ growing with $x$ \cite[p.~886]{GP}:
+\begin{quote}
+Conjecture 2b. If integer $k=\delta\log x/\log\log x$ with $0<\delta\le1$, then
+$C_k(x)=x^{1-\delta+o(1)}$.
+\end{quote}
+They derive it from a heuristic of Erd\H{o}s \cite[p.~892]{GP} and from their Conjecture~4
+\cite[Corollary~5]{GP}, and they record the upper bound \cite[Theorem~6, p.~904]{GP}, which they
+attribute to Pinch \cite{Pin}: $C_k(x)\le x\,\ee^{O(y)}/k!$ for $3\le k\le y:=\log x/\log\log x$. This
+gives $C_k(x)\le x^{1-\delta+o(1)}$ for $k=\delta y$.
+
+On the side of lower bounds, Wright wrote in 2016 \cite[p.~422]{W16}: ``The only affirmative results
+that we have been able to prove about lower bounds for the number of factors of a given Carmichael
+number are that (a) there exist Carmichael numbers with arbitrarily large numbers of factors, (b) for
+any $a$ and $M$, there are infinitely many Carmichael numbers where the number of prime factors is
+congruent to $a$ mod $M$, and (c) for any $k$ with $3\le k\le 19\,565\,220$, there exists at least one
+Carmichael number with $k$ prime factors'', the last by the computations of Alford, Grantham, Hayman
+and Shallue \cite{AGHS}, who state that they ``have constructed a Carmichael number with
+10,333,229,505 prime factors, and have also constructed Carmichael numbers with $k$ prime factors
+for every $k$ between 3 and 19,565,220'' \cite[Abstract]{AGHS}. Under a weak form of the prime
+$k$-tuples conjecture Wright \cite{W16} obtained infinitely many Carmichael numbers with exactly $R$
+prime factors for infinitely many fixed $R$, and under a conjecture of Heath-Brown on the least
+prime in an arithmetic progression, infinitely many with a prime number of prime factors
+\cite{W24}; in the latter paper he writes that ``little has been proven unconditionally about the
+number of Carmichael numbers with given numbers of prime factors'' (\cite[p.~1]{W24}, in the arXiv
+version). Larsen and
+Wright then proved \cite[Theorem~1]{LW}, unconditionally: ``For all sufficiently large $R$, there
+exist Carmichael numbers with precisely $R$ prime factors.'' Their theorem gives no count.
+
+In this paper we prove, under the generalised Riemann hypothesis, a lower bound for the number of
+integers with exactly $R$ prime factors, for every $R$ in a range growing with the height, in the
+setting of $(a,b)$-Carmichael numbers of \cite{Mel}. For Carmichael numbers it gives the lower
+bound in Conjecture~2b for every compact subset of $0.2843\ldots<\delta<1$ (Corollary~\ref{cor:2b}). The
+same method gives, under GRH, the size of the logarithm of the least Carmichael number with $k$ prime
+factors (Corollary~\ref{cor:least}), a number that Pinch \cite{Pin06} and Webster and Webster \cite{WW} study heuristically and by
+computation (for $k\le35$ and $k\le64$ respectively; Remark~\ref{rem:ww}), and the order of the largest number of prime factors, and
+of the smallest largest prime factor, that a Carmichael number can have (Corollary~\ref{cor:extremal}).
+
+\subsection{The setting}
+
+We use the terminology of \cite{Mel}.
+
+\begin{definition}[{\cite[Definition~1.1]{Mel}}]\label{def:ab}
+Let $a$ and $b$ be integers. An \emph{$(a,b)$-Carmichael number} is a squarefree composite integer
+$n>1$ with $n\neq b$ such that $p-a$ divides $n-b$ for every prime $p$ dividing $n$.
+\end{definition}
+
+Here $0$ divides only $0$. The $(1,1)$-Carmichael numbers are the Carmichael numbers. For
+$T\ge1$ and an integer $R\ge0$ let $C_{a,b}(T;R)$ be the number of $(a,b)$-Carmichael numbers
+$n\le T$ with $\gcd(n,2ab)=1$ and exactly $R$ prime factors (in \cite{Mel}, $C_{a,b}(T)$ counts all
+$(a,b)$-Carmichael numbers $n\le T$). If $a$ is odd and $b$ is even, no
+$(a,b)$-Carmichael number is prime to $b$ \cite[Theorem~1.3(i)]{Mel}; the paper \cite{Mel} shows
+that under GRH there are infinitely many prime to $b$ in every other case, with a power count.
+
+We write $\Pp(m)$ for the largest prime factor of an integer $m$ with $|m|>1$, and $\Pp(\pm1)=1$, $\Pp(0):=0$; the last matters only for a prime $p$ with $cp=a$, and such a prime
+satisfies $p\le|a|<\sqrt x$ once $x>a^2$, so it does not occur in $N_{c,a,e}(x;\alpha)$ for such $x$.
+
+\begin{definition}[Supply; {\cite[Definition~1.5]{Mel}}]\label{def:supply}
+Let $c\ge1$, $a\ne0$ and $e\ge1$ be integers and let $0<\alpha<1$. Put
+\[
+N_{c,a,e}(x;\alpha)=\#\bigl\{p:\ \sqrt x<p\le x,\ \Pp(cp-a)\le x^{\alpha},\ \gcd(cp-a,e)=1\bigr\},
+\]
+where $p$ runs over primes.
+We say that $S(c,a,e;\alpha)$ holds if for every $\kappa>0$ there is $x(\kappa)$ such that
+$N_{c,a,e}(x;\alpha)\ge x^{1-\kappa}$ for every real $x\ge x(\kappa)$.
+\end{definition}
+
+(In \cite{Mel} this is written $N_{c,a,e}(x;\alpha)\ge x^{1-o(1)}$; the two forms are the same.) The
+following cases are known, all unconditionally. Let $\bzero=\frac12\ee^{-1/5}=0.40936\ldots$.
+\begin{itemize}
+\item If every prime factor of $e$ divides $a$, then $S(1,a,e;\alpha)$ holds for every $\alpha$
+with $0.2961\le\alpha<1$, by the theorem of Baker and Harman \cite[Theorem~1]{BH}, and for every
+$\alpha$ with $15/(32\sqrt\ee)=0.2843\ldots<\alpha<1$ if $a>0$, by the theorem of Lichtman \cite[Theorem~1.1]{Lic};
+this is \cite[Lemma~6.1]{Mel}.
+\item If $a$ is even or $e$ is odd, then $S(1,a,e;\alpha)$ holds for every $\alpha$ with
+$\bzero<\alpha<1$ \cite[Corollary~6.5(a)]{Mel}; this comes from \cite[Proposition~6.2]{Mel}, a supply of
+smooth shifted primes in a residue class proved there by Friedlander's method.
+\end{itemize}
+We use the theorems of Baker and Harman and of Lichtman in the form in which \cite[Section~6.1]{Mel}
+quotes them (Lemma~\ref{lem:supply} below).
+
+\subsection{Results}
+
+Throughout, \textbf{GRH} denotes the statement: for every Dirichlet character $\chi$ (the trivial
+character modulo $1$ included), $L(s,\chi)\ne0$ for $\re s>\frac12$. It is the hypothesis of
+\cite{Mel}. For a squarefree integer $n\ge1$, $\omega(n)$ is the number of its prime factors.
+
+\begin{definition}[The counted set]\label{def:N}
+Let $c\ge1$, $a\neq0$, $u\neq0$, $v\ne0$ and $M_0\ge1$ be integers, $x>1$ a real number and $R\ge0$
+an integer. Let $\cN_R(x)=\cN_R(x;c,a,u,v,M_0)$ be the set of positive integers $n$ such that
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item $n$ is squarefree and $\omega(n)=R$;
+\item every prime $p\mid n$ satisfies $\sqrt x<p\le x$;
+\item every prime $p\mid n$ satisfies $\gcd(cp-a,uv)=1$;
+\item every prime $p\mid n$ satisfies $\lcm(M_0,|cp-a|)\mid vn-u$.
+\end{enumerate}
+\end{definition}
+
+It is a finite set, and $n\le x^{R}$ for every $n\in\cN_R(x)$. With $c=1$, $u=b$, $v=1$ and $M_0=1$
+condition (4) reads $p-a\mid n-b$.
+
+\begin{theorem}[The count at one scale]\label{thm:scale}
+Assume GRH. Let $c\ge1$, $a\ne0$, $u\ne0$, $v\ne0$ be integers, $M_0\ge1$ an integer prime to $uv$,
+and $0<\alpha<\frac12$, and suppose that $S(c,a,|uv|;\alpha)$ holds. Let $\eps>0$ and $\eta>0$. There is
+$x_0$ such that for every real $x\ge x_0$ and every integer $R$ with
+\[
+x^{\alpha}\log x\ \le\ R\ \le\ x^{1-\eta}
+\]
+we have
+\[
+|\cN_R(x;c,a,u,v,M_0)|\ \ge\ \exp\bigl((1-\eps)\,R\log(x/R)\bigr).
+\]
+\end{theorem}
+
+Here $\log(x/R)\ge\eta\log x$, so for $\eps<1$ the bound exceeds $1$ and $\cN_R(x)$ is not empty. The
+order of the choices is: the data and $\alpha$ first, then $\eps$ and $\eta$, then $x_0$. The threshold $x_0$
+depends on $c,a,u,v,M_0,\alpha,\eps,\eta$ and on the function $x(\kappa)$ of the supply; it is not
+computed, and it is not uniform as $\eta\to0$. (For $\eta\ge1-\alpha$ the range of $R$ is empty for large
+$x$.) Since every element of $\cN_R(x)$ is at most $x^{R}$, the bound is a count at
+height $x^{R}$; taking $x$ as small as the range allows gives the following.
+
+\begin{corollary}[Every large $R$]\label{cor:large}
+Assume GRH. Let $c,a,u,v,M_0,\alpha$ be as in Theorem~\ref{thm:scale}, suppose that
+$S(c,a,|uv|;\alpha)$ holds, and let $B_0\ge1$ be an integer and $\eps>0$. There is $R_0$ such that for
+every integer $R\ge R_0$ the number of squarefree integers $n\le R^{R/\alpha}$ with $\omega(n)=R$ such
+that every prime $p\mid n$ satisfies
+\[
+p>B_0,\qquad \gcd(cp-a,uv)=1,\qquad \lcm(M_0,|cp-a|)\mid vn-u,
+\]
+is at least $R^{(1/\alpha-1-\eps)R}$.
+\end{corollary}
+
+With $T:=R^{R/\alpha}$ the bound reads $T^{1-\alpha-\alpha\eps}$. This is the counting proposition of
+\cite[Proposition~5.1]{Mel}, whose integers have at least two prime factors, and a number of prime
+factors that is bounded below \cite[Remark~5.2]{Mel} but not prescribed, here with the number of prime factors
+prescribed, at the one height $T=R^{R/\alpha}$.
+
+\begin{theorem}[$(a,b)$-Carmichael numbers with exactly $R$ prime factors]\label{thm:ab}
+Assume GRH. Let $a$ and $b$ be non-zero integers and $\eps>0$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Let $0<\alpha<\frac12$ and suppose that $S(1,a,|b|;\alpha)$ holds. There is $R_0$ such that
+\[
+C_{a,b}\bigl(R^{R/\alpha};R\bigr)\ \ge\ R^{(1/\alpha-1-\eps)R}\qquad\text{for every integer } R\ge R_0 .
+\]
+\item If $a$ is even or $b$ is odd, the conclusion of \textup{(i)} holds for every $\alpha$ with
+$\bzero<\alpha<\frac12$. In particular there is $R_0$ such that for every integer $R\ge R_0$ there is
+an $(a,b)$-Carmichael number prime to $2ab$ with exactly $R$ prime factors.
+\item If every prime factor of $b$ divides $a$ (for instance $b=\pm1$ or $b=a$), the conclusion of
+\textup{(i)} holds for $\alpha=0.2961$, and, if moreover $a>0$, for every $\alpha$ with
+$15/(32\sqrt\ee)<\alpha<\frac12$.
+\end{enumerate}
+\end{theorem}
+
+So, under GRH, the pairs $(a,b)$ of non-zero integers for which every large $R$ is the number of
+prime factors of an $(a,b)$-Carmichael number prime to $b$ are exactly those with $a$ even or $b$ odd.
+For $a=b=1$ the existence statement is Larsen and Wright's theorem \cite[Theorem~1]{LW}, which
+needs no hypothesis; what (iii) adds for Carmichael numbers is the count, at least
+$T^{1-\alpha-o(1)}$ Carmichael numbers up to $T=R^{R/\alpha}$ with exactly $R$ prime factors as
+$R\to\infty$, for every $\alpha$ with $15/(32\sqrt\ee)<\alpha<\frac12$, under GRH.
+
+\begin{theorem}[A prescribed factor]\label{thm:factor}
+Assume GRH. Let $a$ and $b$ be non-zero integers with $a$ even or $b$ odd, and let $m_0\ge1$ be a
+squarefree integer that is odd, prime to $b$, and such that $\gcd(\ell-a,\,b\,m_0)=1$ for every prime
+$\ell$ dividing $m_0$. Let $\bzero<\alpha<\frac12$ and $\eps>0$. There is $R_0$ such that for every
+integer $R\ge R_0$ at least $R^{(1/\alpha-1-\eps)R}$ of the $(a,b)$-Carmichael numbers
+$n\le m_0R^{R/\alpha}$ are prime to $b$, divisible by $m_0$, and have exactly $\omega(m_0)+R$ prime
+factors.
+\end{theorem}
+
+The condition on $m_0$ is condition (ii) of \cite[Theorem~1.7]{Mel}, which is necessary for $m_0$ to
+divide an $(a,b)$-Carmichael number prime to $b$ \cite[Lemma~2.2]{Mel}.
+
+The bound of Theorem~\ref{thm:scale} holds uniformly in $R$ over its whole range, and not only at the
+lower end used in Corollary~\ref{cor:large}. Read at a fixed height, this gives a count for every $R$
+in a range of size $\asymp\log X/\log\log X$.
+
+\begin{theorem}[The whole range of $R$]\label{thm:range}
+Assume GRH. Let $c,a,u,v,M_0,\alpha$ be as in Theorem~\ref{thm:scale}, suppose that
+$S(c,a,|uv|;\alpha)$ holds, and let $\eps>0$ and $\eta>0$ with $\alpha+\eps\le1-\eta$. There is $X_1$,
+depending on the data, $\alpha$, $\eps$ and $\eta$, such that for every real $X\ge X_1$ and every integer $R$ with
+\[
+(\alpha+\eps)\frac{\log X}{\log\log X}\ \le\ R\ \le\ (1-\eta)\frac{\log X}{\log\log X}
+\]
+the number of squarefree integers $n\le X$ with $\omega(n)=R$ whose prime factors $p$ all satisfy
+$\gcd(cp-a,uv)=1$ and $\lcm(M_0,|cp-a|)\mid vn-u$ is at least $X^{1-\delta-\eps}$, where
+$\delta:=R\log\log X/\log X$.
+\end{theorem}
+
+For Carmichael numbers this is the lower half of Conjecture~2b of Granville and Pomerance in a range
+of $\delta$.
+
+\begin{corollary}[Conjecture 2b in a range]\label{cor:2b}
+Assume GRH, and let $I$ be a compact subset of the open interval
+$(\alpha_0,1)$, where $\alpha_0:=15/(32\sqrt\ee)=0.2843\ldots$. For an integer
+$k\ge1$ and a real $X>\ee$ put $\delta_k(X):=k\log\log X/\log X$. Then
+\[
+\frac{\log C_k(X)}{\log X}=1-\delta_k(X)+o(1)\qquad(X\to\infty),
+\]
+uniformly for the integers $k$ with $\delta_k(X)\in I$. The lower bound $\ge$ rests on GRH and on
+Lichtman's theorem \cite[Theorem~1.1]{Lic}; the upper bound $\le$ holds unconditionally, by
+\cite[Theorem~6]{GP} or by Lemma~\ref{lem:upper} below.
+\end{corollary}
+
+Conjecture~2b is stated for $0<\delta\le1$ and does not specify how $k$ and $\delta$ are related when
+$\delta\log x/\log\log x$ is not an integer. We read it as the statement of Corollary~\ref{cor:2b}, with
+$\delta=\delta_k(X)$ determined by $k$; since a change of $k$ by $o(\log X/\log\log X)$ changes the
+exponent by $o(1)$, this agrees, for fixed $\delta$ in $(\alpha_0,1)$, with the reading
+$k=\delta\log X/\log\log X+O(1)$. The reading is ours.
+
+The proof of Theorem~\ref{thm:scale} needs the power gap $R\le x^{1-\eta}$ at the upper end of the range of $R$ only
+for the shape of the count.
+If one asks only that the set be non-empty, the range can be taken as large as a constant multiple of $n'/k$,
+in the notation of Definition~\ref{def:param} below, where $k$ is the number of correction primes and $n'$ the
+number of primes of the supply that remain after they are chosen.
+
+\begin{theorem}[Existence at the far end]\label{thm:far}
+Assume GRH. Let the data and $\alpha$ be as in Theorem~\ref{thm:scale} and suppose that
+$S(c,a,|uv|;\alpha)$ holds. There is $x_0$ such that for every real $x\ge x_0$ and every integer $R$ with
+\[
+x^{\alpha}\log x\ \le\ R\ \le\ 0.015\,\frac{n'}{k},
+\]
+where $k$ and $n'=N-3k$ are the numbers of Definition~\ref{def:param} at the scale $x$, the set
+$\cN_R(x;c,a,u,v,M_0)$ is non-empty, and
+\[
+|\cN_R(x;c,a,u,v,M_0)|\ \ge\ \frac{(n'/R)^{R-k}}{10\,D\,(k+1)\sqrt R},
+\]
+with $D$ as in Definition~\ref{def:param}.
+\end{theorem}
+
+Under $S(c,a,|uv|;\alpha)$ alone one has $N\ge x^{1-\kappa}$ for every $\kappa>0$ and large $x$; then
+$k=o(\log x)$ and the range of Theorem~\ref{thm:far} reaches only $x^{1-o(1)}$, which gives nothing more
+than Theorem~\ref{thm:scale} for the size of the integers counted. The range is larger for a supply with a
+logarithmic loss (Definition~\ref{def:splus}): if $N\ge x/(\log x)^{C}$, then $k\le6(C-1)\log\log x+65$ and
+$n'\ge x/(2(\log x)^{C})$ for large $x$ (Section~\ref{sec:far}), so $R$ may be as large as
+$x/(\log x)^{C+o(1)}$. The bound has not the shape of Theorem~\ref{thm:scale}: for $R\asymp n'/k$ the
+quantity $\log(n'/R)$ is about $\log k$, not $\log(x/R)$.
+
+For integers with $k$ prime factors, the existence of an $(a,b)$-Carmichael number below a given height gives
+an upper bound for the least one. For an integer $t\ge1$ let $p_t$ be the $t$th prime and put
+$\theta(z):=\sum_{p\le z}\log p$ for real $z$ (elsewhere in this paper $\theta$ is a real variable of
+integration).
+
+\begin{corollary}[The least $(a,b)$-Carmichael number with $k$ prime factors]\label{cor:least}
+Assume GRH. Let $a$ and $b$ be non-zero integers. For an integer $k\ge2$ let $S_{a,b}(k)$ be the least
+$(a,b)$-Carmichael number prime to $2ab$ with exactly $k$ prime factors, if there is one.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Suppose that $S(1,a,|b|;\alpha)$ holds for some $0<\alpha<\frac12$; by Lemma~\ref{lem:supply}(b) this is
+so whenever $a$ is even or $b$ is odd, and by Lemma~\ref{lem:supply}(a) also when every prime factor of $b$
+divides $a$. Then for every $0<\eta<1$ there
+is $k_0(\eta)$ such that for every $k\ge k_0(\eta)$ the number $S_{a,b}(k)$ exists and
+\[
+\theta(p_k)\ \le\ \log S_{a,b}(k)\ \le\ \frac{k\log k}{1-\eta}.
+\]
+Consequently $\log S_{a,b}(k)=(1+o(1))\,k\log k$ as $k\to\infty$; this is obtained for each $\eta$ and all
+large $k$, and then $\eta\to0$.
+\item Suppose that every prime factor of $b$ divides $a$ (for instance $a=b=1$, or $b=\pm1$, or $b=a$), and
+let $C_{\mathrm{BH}}\ge1$ be an absolute constant for which Theorem~1 of \cite{BH} holds (see Lemma~\ref{lem:splus}). Then
+\[
+\theta(p_k)\ \le\ \log S_{a,b}(k)\ \le\ \theta(p_k)+\bigl(C_{\mathrm{BH}}-1+o(1)\bigr)\,k\log\log k
+\qquad(k\to\infty).
+\]
+In particular, for the least Carmichael number $S_k$ with exactly $k$ prime factors,
+$\log S_k-\theta(p_k)=O(k\log\log k)$.
+\end{enumerate}
+The lower bound $\theta(p_k)\le\log S_{a,b}(k)$ needs no hypothesis and no condition on $a$ and $b$: it holds
+for every squarefree integer with exactly $k$ prime factors. Part~\textup{(b)} is stated for the pairs for which a
+supply with a logarithmic loss is in print (Lemma~\ref{lem:splus}); for the other pairs with $a$ even or $b$
+odd only part~\textup{(a)} is claimed.
+\end{corollary}
+
+\begin{corollary}[Extremal Carmichael numbers]\label{cor:extremal}
+Assume GRH, and let $\Pp(n)$ be the largest prime factor of $n$. Over the Carmichael numbers $n\to\infty$,
+\[
+\limsup\frac{\omega(n)\log\log n}{\log n}\ =\ 1,\qquad
+\liminf\frac{\log\Pp(n)}{\log\log n}\ =\ 1 .
+\]
+The inequalities $\limsup\le1$ and $\liminf\ge1$ hold without any hypothesis, for every squarefree integer:
+$\omega(n)\le(1+o(1))\log n/\log\log n$ and $\log\Pp(n)\ge\log\log n-O(1)$. The other two inequalities rest on
+GRH and on the supply $S(1,1,1;0.2961)$ of Baker and Harman (Lemma~\ref{lem:supply}(a)); they are obtained
+for each $\eta$ with $0<\eta<1-0.2961$ and all large $k$, and then $\eta\to0$, which the upper and the lower limit absorb.
+\end{corollary}
+
+\begin{remark}[The conjecture of Webster and Webster, and the known values]\label{rem:ww}
+Let $S_k=S_{1,1}(k)$ be the least Carmichael number with exactly $k$ prime factors (every
+Carmichael number is odd, so the condition of being prime to $2ab=2$ costs nothing). Webster and Webster
+\cite{WW} define $\beta_k$ by $\log S_k=\theta(p_k)+\beta_kk$ \cite[p.~7]{WW}, and conjecture
+\cite[Conjecture~3.9, p.~8]{WW} that $S_k<U(k)$ for every $k\ge3$, where $U(k)$ is the product of the $k$
+primes in the interval $(q/2,q]$ for the least $q$ such that this interval contains $k$ primes. Their
+Proposition~3.10 \cite[p.~8]{WW} gives $\log U(k)\le\theta(p_k)+(1+\log2+o(1))k$; so the conjecture implies
+$\beta_k\le1+\log2+o(1)=1.693\ldots+o(1)$, and with it $\log S_k=(1+o(1))k\log k$. Under GRH,
+Corollary~\ref{cor:least}(b) gives $\beta_k\le(C_{\mathrm{BH}}-1+o(1))\log\log k$ for $a=b=1$: a factor
+$\log\log k$, times an unknown constant, above the conjecture. It does not show that $\beta_k$ is bounded, and a
+bound for $\beta_k$ is what \cite[Corollary~3.8]{WW} needs for the running time $\ee^{O(k)}$ of their search.
+The consequence $\log S_k=(1+o(1))k\log k$ of their conjecture is what Corollary~\ref{cor:least}(a) proves,
+under GRH and for all large $k$; their conjecture is for all $k\ge3$, and our $k_0$ is not computed. For $a=b=1$ the existence of $S_k$ for every large $k$ is
+already due to Larsen and Wright \cite{LW}, unconditionally; what Corollary~\ref{cor:least} adds is its size.
+
+The least values, which are known for $3\le k\le64$ \cite{WW}, are consistent with these statements, but prove
+nothing about $k\to\infty$. Table~\ref{tab:least} gives a selection from $3\le k\le61$. The values are those of the sequence A006931 of the
+On-Line Encyclopedia of Integer Sequences, which gives $S_k$ for $3\le k\le61$; every one of these 59
+entries was re-checked with PARI/GP (complete factorisation, squarefree, Korselt's criterion, exactly $k$
+prime factors), and a corrupted entry is rejected by the same check. The entries for $k\ge40$ agree in the
+number of digits and in $\beta_k$ with Table~2 of \cite[p.~18]{WW}. That these numbers are the least rests on
+the searches that produced them, which we did not repeat: complete tabulations of Carmichael numbers for
+$k\le12$, and the searches of Pinch for $k\le35$ (see \cite[Section~1.1, p.~2]{WW} and \cite[Table~3]{Pin06}); the searches of
+Johnson and S.~Webster, with an early version of the algorithm of \cite{WW}, for $36\le k\le39$
+\cite[p.~2]{WW}; and \cite{WW} for $40\le k\le64$.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$k$ & $\log S_k$ & $\log S_k/(k\log k)$ & $\beta_k$\\
+\midrule
+3 & 6.33 & 1.921 & 0.976\\
+5 & 13.62 & 1.693 & 1.176\\
+10 & 34.90 & 1.516 & 1.231\\
+20 & 81.84 & 1.366 & 1.013\\
+30 & 135.50 & 1.328 & 0.948\\
+40 & 192.33 & 1.303 & 0.881\\
+50 & 252.99 & 1.293 & 0.856\\
+61 & 320.23 & 1.277 & 0.801\\
+\bottomrule
+\end{tabular}
+\caption{The least Carmichael number $S_k$ with exactly $k$ prime factors: $\log S_k$, its ratio to
+$k\log k$, and $\beta_k=(\log S_k-\theta(p_k))/k$.}\label{tab:least}
+\end{table}
+
+Over $3\le k\le61$ the ratio $\log S_k/(k\log k)$ falls from $1.92$ to $1.28$ (not monotonically), and $\beta_k$ from $1.23$ at $k=10$ to $0.80$ at $k=61$; no statement about $k\to\infty$
+follows from these values.
+\end{remark}
+
+\subsection{What is proved, and what is not}\label{ss:notproved}
+
+\begin{enumerate}[label=(\roman*)]
+\item Every result above assumes GRH, except the upper bound in Corollary~\ref{cor:2b}, the lower bound
+$\theta(p_k)\le\log S_{a,b}(k)$ of Corollary~\ref{cor:least}, and the two inequalities of
+Corollary~\ref{cor:extremal} that hold for every squarefree integer. Each of the others needs a supply
+$S(c,a,e;\alpha)$ with $\alpha<\frac12$: as a hypothesis in Theorems~\ref{thm:scale}, \ref{thm:range},
+\ref{thm:far}, Corollary~\ref{cor:large} and Theorem~\ref{thm:ab}(i); through
+\cite[Corollary~6.5(a)]{Mel} in Theorems~\ref{thm:ab}(ii) and~\ref{thm:factor}, and in
+Corollary~\ref{cor:least}(a) when $a$ is even or $b$ is odd; through the theorems of Baker and Harman and of
+Lichtman in Theorem~\ref{thm:ab}(iii) and Corollary~\ref{cor:2b}; through the theorem of Baker and Harman in
+Corollary~\ref{cor:least}(a) when every prime factor of $b$ divides $a$, and in Corollary~\ref{cor:extremal};
+and through the same theorem in its form with a logarithmic loss (Lemma~\ref{lem:splus}) in
+Corollary~\ref{cor:least}(b), which uses Theorem~\ref{thm:far}.
+\item Nothing is claimed for a fixed $R$ at arbitrarily large heights. Corollary~\ref{cor:large} and
+Theorems~\ref{thm:ab}, \ref{thm:factor} give, for each $R\ge R_0$, integers up to $R^{R/\alpha}$ (up to
+$m_0R^{R/\alpha}$); Theorem~\ref{thm:range} concerns, for a given $R$, only the bounded set of heights $X$
+for which $R$ lies in its range. In particular nothing here bears on Conjecture~1 of \cite{GP}.
+\item The thresholds $x_0$, $R_0$, $X_1$, $k_0$ are not computed, and we have not examined whether they are
+effective. Where $\eta$ occurs (Theorems~\ref{thm:scale}, \ref{thm:range}, Corollary~\ref{cor:2b}, and
+Corollaries~\ref{cor:least}(a), \ref{cor:extremal}) the threshold depends on $\eta$ and is not uniform as
+$\eta\to0$: no statement is made with $\eta\to0$ together with $x\to\infty$. The statements that read
+$(1+o(1))$ or $=1$ in Corollaries~\ref{cor:least}(a) and~\ref{cor:extremal} are limits taken for each $\eta$
+first, and then $\eta\to0$.
+\item The exponents are as stated: every count carries an $\eps$, every exponent $\alpha$ is less than
+$\frac12$, and the range of $\delta$ in Corollary~\ref{cor:2b} is every compact subset of the open interval
+$(\alpha_0,1)$. Nothing is asserted for $\delta\le\alpha_0$, for $\delta=1$, or for $0<\delta\le1$ as a
+whole (Remark~\ref{rem:ends}).
+\item For $a$ odd and $b$ even nothing is asserted beyond \cite[Theorem~1.3(i)]{Mel}. Nothing is
+asserted about the two-sided conditions $p-a\mid n-a$, $p+a\mid n+a$.
+\item For $a=b=1$ the existence of Carmichael numbers with exactly $R$ prime factors for every
+large $R$ is Larsen and Wright's theorem; it needs no hypothesis, and it is not ours. Larsen and
+Wright pose no question about shifts $a\neq1$.
+\item Theorem~\ref{thm:far} gives that the set is non-empty and a count of a different shape; it does not give
+the count of Theorem~\ref{thm:scale}. Corollary~\ref{cor:least}(b) is for the pairs $(a,b)$ in which every
+prime factor of $b$ divides $a$, because only there do we know a supply with a logarithmic loss in print; for the other
+pairs with $a$ even or $b$ odd only Corollary~\ref{cor:least}(a) is claimed. Corollaries~\ref{cor:least}
+and~\ref{cor:extremal} are statements for all large $k$ (or $n$) under GRH: no Carmichael number and no
+$(a,b)$-Carmichael number is exhibited, nothing is said about any particular $k$, and the conjecture
+$S_k<U(k)$ of \cite{WW} is not proved.
+\end{enumerate}
+
+\subsection{What is due to whom}\label{ss:credit}
+
+The method is that of Granville with Claude \cite[Section~2]{GC}, who prove that the number of
+Carmichael numbers up to $x$ is $x^{1-o(1)}$, taking GRH as known and a supply of smooth shifted primes
+from an unrefereed preprint cited there, by counting products of random subsets of a large set of
+primes that lie in the class $1$ modulo a common modulus; they rework the formal proof of that
+statement by Kohlmeyer, Kruer, Howe and Huffman \cite{KKHH}, and use ideas of Larsen \cite{Lar23}. The decisive device of \cite{GC} is a short
+list of auxiliary primes (correction primes) chosen among all primes of a given size, which removes
+every character that is biased on the supply. The paper \cite{Mel} carries the argument from the class
+$1$ to an arbitrary class and from $p-1$ to $cp-a$, which gives the $(a,b)$-Carmichael numbers, with a
+bound for character sums over primes that allows any exponent $\alpha<\frac12$; Sections~\ref{sec:quoted}
+and~\ref{sec:corr} of the present paper rest on it. In the constructions of \cite{GC} and \cite{Mel} the
+size of the random subset, and so the number of prime factors, is restricted to a window around its mean
+and is not prescribed; \cite{GC} states no result on the number of prime factors, and
+\cite[Remark~5.2]{Mel} records only that the integers produced there have at least $(\log T)^{1-o(1)}$
+prime factors. What is new here is
+that the size of the subset enters the Fourier expansion as a second coordinate: the random subset model
+is analysed for the pair (class of the product, number of factors) (Proposition~\ref{prop:fourier}), the
+correction primes are chosen uniformly in a phase that tracks the size (Lemma~\ref{lem:corr}), and the
+characters that the correction primes do not remove are controlled, at every phase, by the mean of a
+product that the trivial character dominates (Lemma~\ref{lem:mean}). Larsen and Wright \cite{LW}
+reach every large $R$ for Carmichael numbers by a different, unconditional, route.
+
+The upper bound in Conjecture~2b is recorded by Granville and Pomerance \cite[Theorem~6]{GP}, who attribute it to
+Pinch \cite{Pin}; Lemma~\ref{lem:upper} is an elementary bound of the same strength for the exponent.
+Cappello's preprint \cite{Cap} gives, under GRH, a count of the same shape for the stronger two-sided condition:
+for a fixed $0<\tau<1$, with $Y=\lfloor(\tau\log X/\log\log X)^{1/\tau}\rfloor$, for all weights $a\le Y$
+outside an exceptional set of size $o(Y)$, at least $X^{1-\tau-o(1)}$ squarefree composite $n\le X$
+prime to $a$ with $p>a$ and $p^2-a^2\mid n-p$ at every prime $p\mid n$, with $\omega(n)$ odd and in a
+window around $1+Y^{\tau}$ \cite[Theorem~1]{Cap}; he states that ``the argument does not prescribe a
+single fixed weight'' \cite[Abstract]{Cap} and that the exceptional weights ``can include any fixed
+finite set'' \cite[p.~11]{Cap}. His theorem concerns the two-sided condition with $\omega(n)$ in a
+window, for almost all weights; ours concern the one-sided condition $p-a\mid n-b$, for every fixed
+pair $(a,b)$ with $a$ even or $b$ odd, with $\omega(n)$ prescribed exactly. Neither contains the other.
+
+For the least Carmichael number with $k$ prime factors, the works that we found which study it as $k$ grows
+are those of Pinch and of Webster and Webster. Pinch, who computed $S_k$ for $k\le35$, wrote that
+``Heuristics suggest that a good approximation for $\log S_d$ might be $2\log 2(d-1)\log(d-1)$''
+\cite[p.~2]{Pin06}. Webster and Webster \cite{WW} compute $S_k$ for $k\le64$ (Johnson and S.~Webster had
+$36\le k\le39$), define $\beta_k$, and conjecture $S_k<U(k)$ \cite[Conjecture~3.9]{WW}
+(Remark~\ref{rem:ww}); with their Proposition~3.10 this conjecture gives $\beta_k\le1+\log2+o(1)$ and
+$\log S_k=(1+o(1))k\log k$, and they note \cite[p.~18]{WW} that the two heuristics ``cannot both be right''.
+Corollary~\ref{cor:least} is a theorem under GRH, not their conjecture: its part~(a) is the consequence
+$\log S_k=(1+o(1))k\log k$, under which the ratio of $\log S_k$ to Pinch's expression tends to
+$1/(2\log2)=0.721\ldots$ (Pinch writes ``a good approximation'' and offers it on the evidence of his table for
+$k\le35$, not as an asymptotic); and its part~(b) is weaker than the conjecture by a factor $\log\log k$ in $\beta_k$.
+
+Granville and Pomerance remark \cite[p.~899]{GP}, after their Theorem~4 and without proof, that ``by making
+some small changes to the proof in [2], one can show that there is a positive number $c$ such that for all
+sufficiently large $x$, there are $>x^{2/7}$ Carmichael numbers up to $x$ with $>c\log x/\log\log x$ prime
+factors'' (their [2] is \cite{AGP}). The number $c$ is not specified, and the remark is unconditional. Corollary~\ref{cor:extremal}
+shows, under GRH, that the upper limit of $\omega(n)\log\log n/\log n$ over Carmichael numbers is $1$, which
+is the largest value that is possible, since $\omega(n)\le(1+o(1))\log n/\log\log n$ for every squarefree $n$.
+The heuristic of Erd\H{o}s, as they present it \cite[p.~892]{GP}, takes for a fixed $m$ the primes $q\le(\log
+x)^{m}$ for which $q-1$ divides the least common multiple $L$ of the integers up to $\log x/\log\log x$ and
+$q\nmid L$, assumes that about one in $\varphi(L)$ of the squarefree integers up to $x$ composed of
+them (among which are the products of $k=\lfloor\log x/\log((\log x)^{m})\rfloor$ of them) is congruent to $1$
+modulo $L$, and then predicts at least $x^{1-1/m+o(1)}$ Carmichael numbers with $k$ prime
+factors; it is from this that they derive Conjecture~2b. It is a heuristic, and we do not prove it. Corollary~\ref{cor:extremal} concerns the smallest possible largest
+prime factor, in the sense of a lower limit; it gives existence for each large $k$, and no count of the shape
+$x^{1-1/m+o(1)}$.
+
+We have not found in the literature a stated lower bound for $C_k(x)$ with $k$ growing with $x$,
+conditional or not (the constructions of \cite{GC} keep $\omega(n)$ in a window without saying so), nor, for any fixed pair $(a,b)\ne(1,1)$, a result that prescribes the exact number of prime
+factors of $(a,b)$-Carmichael numbers, nor a theorem, conditional or not, that gives the size of the least
+Carmichael number with $k$ prime factors as $k$ grows, or the order of the largest number of prime factors of
+a Carmichael number $n$, other than the unproved remark of \cite[p.~899]{GP} quoted above. The search behind
+this sentence was limited: generic searches
+of arXiv and of the Hexagon preprint server (titles and abstracts, including every Hexagon record from
+1 November to 24 December 2026), the fifty works that one citation index lists as citing \cite{GP},
+and the papers on Carmichael numbers with a given number of prime factors cited above; for the least
+Carmichael number and for Carmichael numbers with small prime factors, a further generic search of the open
+literature found nothing on these questions beyond \cite{WW}, \cite{Pin06}, \cite{GP} and the other papers cited here. The lists of
+works citing \cite{LW} were not examined, a second citation index could not be queried, and a result
+stated only inside a proof would not have been found; the papers of Pinch \cite{Pin} (other than \cite{Pin06}), of Harman and of
+Matom\"aki on lower bounds for Carmichael numbers, and of Chick and Davies on Carmichael numbers with
+three prime factors, were not read. It is not a systematic review of the literature.
+
+\subsection{The hypothesis}\label{ss:hyp}
+
+GRH is an explicit hypothesis of Theorems~\ref{thm:scale}, \ref{thm:ab}, \ref{thm:factor},
+\ref{thm:range}, \ref{thm:far}, Corollaries~\ref{cor:large}, \ref{cor:least}, \ref{cor:extremal}, the lower
+bound in Corollary~\ref{cor:2b}, Lemmas~\ref{lem:grh}, \ref{lem:few}, \ref{lem:Qmean}, \ref{lem:corr} and
+Theorem~\ref{thm:core}. The other statements
+(Lemmas~\ref{lem:supply}, \ref{lem:splus}, \ref{lem:binom}, \ref{lem:mean}, \ref{lem:eventually},
+\ref{lem:conseq}, \ref{lem:upper}, \ref{lem:weak}, Proposition~\ref{prop:fourier}, the upper bound in
+Corollary~\ref{cor:2b}, the lower bound $\theta(p_k)\le\log S_{a,b}(k)$ in Corollary~\ref{cor:least}, and the two
+inequalities of Corollary~\ref{cor:extremal} that hold for every squarefree integer) are
+unconditional. Proofs of GRH for Dirichlet $L$-functions formalised in the Lean
+proof assistant were announced in November 2026 by Alp\"oge \cite{Alp} and in December 2026 by OpenAI
+(see \cite[ref.~17]{Shu}); the first is reported to have been machine-checked by the Lean FRO and the
+Mathlib Initiative and by Sutherland (see the references in \cite{Pad}). These proofs have not been
+refereed, and the arguments of this paper do not use them (three of the formal proofs of
+Section~\ref{sec:formal} do). GRH enters this paper only through the bound for sums of characters
+over primes quoted in Lemma~\ref{lem:grh}.
+
+\subsection{Plan of the paper}
+
+Section~\ref{sec:quoted} states what we use from \cite{Mel}. Section~\ref{sec:elem} proves two elementary
+lemmas: a lower bound for the mode of a binomial law, and the bound for the mean of a product that
+controls the exceptional characters at every phase. Section~\ref{sec:corr} chooses the correction primes
+with weights. Section~\ref{sec:fourier} is the Fourier analysis of random subset products with a
+prescribed number of factors, which uses no hypothesis on zeros. Section~\ref{sec:scale} proves
+Theorem~\ref{thm:scale}, Section~\ref{sec:proofs} its consequences, and Section~\ref{sec:range}
+Theorem~\ref{thm:range} and Corollary~\ref{cor:2b}. Section~\ref{sec:far} proves Theorem~\ref{thm:far} and
+Corollaries~\ref{cor:least} and~\ref{cor:extremal}. Section~\ref{sec:formal} describes the state of the
+formalisation.
+
+\subsection*{Notation}
+The letters $p$, $q$, $r$, $\ell$ denote primes. For a real $t$, $\ph(t):=\exp(2\pi it)$. We write
+$\varphi$ for Euler's function, $\pi(t)$ for the number of primes up to $t$, and $\log$ for the natural
+logarithm. A Dirichlet character $\chi$ modulo $q$ is extended by $0$ to the integers not prime to $q$;
+the trivial character is the primitive character of conductor $1$. Every character $\vartheta$ of
+$(\Z/L\Z)^{\times}$ is induced by exactly one primitive character $\chi_\vartheta$, whose conductor
+divides $L$; the map $\vartheta\mapsto\chi_\vartheta$ is injective, and $\vartheta(r)=\chi_\vartheta(r)$
+for every integer $r$ prime to $L$. Probabilities and expectations are over finite sets: they are finite
+weighted sums.
+
+%===========================================================================================
+\section{What is used from \texorpdfstring{\cite{Mel}}{the earlier paper}}\label{sec:quoted}
+
+We quote three results of \cite{Mel}, each as stated there.
+
+\begin{lemma}[{\cite[Lemma~3.1, in the form (3.5), (3.6)]{Mel}}]\label{lem:grh}
+There are two fixed smooth functions $u_0,u_1:(0,\infty)\to[0,1]$ with
+\begin{align*}
+u_0&=1 \text{ on } [\tfrac13,1], & \operatorname{supp}u_0&\subset[\tfrac14,2];\\
+u_1&=1 \text{ on } [0.6,0.9], & \operatorname{supp}u_1&\subset[0.55,0.95],
+\end{align*}
+an absolute constant $C_1\ge1$ and an absolute $Y_0\ge\ee^{4}$ such that, under GRH, for all
+$Y\ge Y_0$, all integers $q\ge1$, every non-principal Dirichlet character $\xi$ modulo $q$ and
+$i\in\{0,1\}$,
+\begin{equation}\label{eq:G1}
+\Bigl|\sum_p u_i(p/Y)(\log p)\,\xi(p)\Bigr|\le C_1\sqrt Y(\log Y)^{2}\log(3q),
+\end{equation}
+\begin{equation}\label{eq:G2}
+\sum_p u_1(p/Y)\log p\ \ge\ 0.3\,Y-C_1\sqrt Y(\log Y)^{2},\qquad
+\sum_p u_0(p/Y)\log p\ \le\ 2Y.
+\end{equation}
+\end{lemma}
+
+The point of \eqref{eq:G1} is that it is linear in $\log q$; it is what allows every exponent
+$\alpha<\frac12$ \cite[Remark~9.2]{Mel}.
+
+\subsection{The setting}\label{ss:setting}
+This is \cite[Section~4.1]{Mel}. Let $X\ge X_0$ be a real number, where $X_0$ is a sufficiently large
+absolute constant; we take $X_0$ at least $Y_0$ and at least the constant for which
+Lemma~\ref{lem:few} below holds. Let $k_0\ge1$ be an integer and $\cA$ a non-empty subset of
+$(\Z/k_0\Z)^{\times}$. A prime $p$ is \emph{admissible} if $p\nmid k_0$ and $p\bmod k_0\in\cA$. Let
+$\cP$ be a set of $N$ admissible primes in $(\sqrt X,X]$, and let $\cQ$ be the set of \emph{all}
+admissible primes in $(0.55X,0.95X)$. Let $D\ge X$ and $0<\eta\le\frac13$ be real numbers, and put
+\[
+E=\sqrt X(\log X)^{2}\log(3Dk_0),\qquad K=\frac{15X}{\eta^{2}N\log X}.
+\]
+We assume
+\begin{equation}\label{eq:hyp}
+10^{4}\,C_1\,\varphi(k_0)\,E\ \le\ \eta^{2}N .
+\end{equation}
+Let $\cX$ be the set of primitive Dirichlet characters $\chi$ of conductor at most $D$ such that
+$|\sum_{p\in\cP}\chi(p)|\ge\eta N$. It depends on $\cP$, $D$ and $\eta$ only, and it contains the trivial
+character.
+
+\begin{lemma}[Few exceptional characters; {\cite[Lemma~4.1]{Mel}}]\label{lem:few}
+Assume GRH and \eqref{eq:hyp}. Then $|\cX|\le K$.
+\end{lemma}
+
+This is \cite[(2.2)]{GC} in the form needed here; its proof in \cite{Mel} uses Lemma~\ref{lem:grh}.
+
+\begin{lemma}[Published supplies; {\cite[Lemma~6.1 and Corollary~6.5(a)]{Mel}}]\label{lem:supply}
+Let $a\ne0$ and $e\ge1$ be integers.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If every prime factor of $e$ divides $a$, then $S(1,a,e;\alpha)$ holds for every $\alpha$
+with $0.2961\le\alpha<1$, and for every $\alpha$ with $15/(32\sqrt\ee)<\alpha<1$ if $a>0$.
+\item If $a$ is even or $e$ is odd, then $S(1,a,e;\alpha)$ holds for every $\alpha$ with
+$\bzero<\alpha<1$.
+\end{enumerate}
+\end{lemma}
+
+Part (a) is deduced in \cite[Lemma~6.1]{Mel} from \cite[Theorem~1]{BH} and \cite[Theorem~1.1]{Lic}, and
+part (b) from \cite[Proposition~6.2]{Mel}; all of these are unconditional.
+
+%===========================================================================================
+\section{Two elementary lemmas}\label{sec:elem}
+
+\begin{lemma}[The mode of a binomial law]\label{lem:binom}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For all integers $m,n$ with $1\le m<n$, with $\rho:=m/n$,
+\[
+\binom nm\rho^{m}(1-\rho)^{n-m}\ \ge\ \frac{3}{20\sqrt m}.
+\]
+\item For every integer $k\ge0$, $\binom{k}{\lfloor k/2\rfloor}\ge 2^{k}/(k+1)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Put $b(j):=\binom nj\rho^{j}(1-\rho)^{n-j}$ for $0\le j\le n$; since $0<\rho<1$, every $b(j)$ is
+positive. For $0\le j<n$,
+\[
+\frac{b(j+1)}{b(j)}=\frac{(n-j)\rho}{(j+1)(1-\rho)}=\frac{(n-j)m}{(j+1)(n-m)} .
+\]
+This is at least $1$ if and only if $(n-j)m\ge(j+1)(n-m)$, that is $jn\le nm+m-n$, that is
+$j\le m-1+m/n$; since $j$ is an integer and $0<m/n<1$, this holds if and only if $j\le m-1$. Hence
+$b(0)\le\dots\le b(m)$ and $b(m)>b(m+1)>\dots>b(n)$, so $b(j)\le b(m)$ for every $j$. The numbers
+$b(j)$ are the probabilities of the binomial law with parameters $n$ and $\rho$, whose mean is
+$n\rho=m$ and whose variance is $n\rho(1-\rho)\le m$. By Chebyshev's inequality,
+\[
+\sum_{j:\,(j-m)^{2}\ge4m}b(j)\ \le\ \frac{1}{4m}\sum_j(j-m)^{2}b(j)\ \le\ \frac14 ,
+\]
+so the set $J$ of the $j$ with $(j-m)^{2}<4m$ carries probability at least $\frac34$. Its elements are
+integers in the open interval $(m-2\sqrt m,m+2\sqrt m)$, so $|J|\le4\sqrt m+1\le5\sqrt m$. Hence
+$\frac34\le\sum_{j\in J}b(j)\le|J|\,b(m)\le5\sqrt m\,b(m)$, which is (i).
+
+(ii) The $k+1$ numbers $\binom kj$, $0\le j\le k$, have sum $2^{k}$, and the largest of them is
+$\binom k{\lfloor k/2\rfloor}$.
+\end{proof}
+
+The constant $\frac3{20}$ is not optimal: the least value of $b(m)\sqrt m$ is about $1/\ee$, approached as
+$m=1$ and $n\to\infty$.
+
+\begin{lemma}[The mean of a product]\label{lem:mean}
+Let $N\ge1$ be an integer, $0<\rho\le\frac12$ a real number and $z_1,\dots,z_N$ complex numbers with
+$|z_i|\le1$. Then
+\[
+\int_0^1\prod_{i=1}^{N}\bigl|1-\rho+\rho z_i\,\ph(\theta)\bigr|\,d\theta\ \le\
+\int_0^1\bigl|1-\rho+\rho\,\ph(\theta)\bigr|^{N}d\theta\ \le\ \Bigl(\frac{\pi}{8\rho(1-\rho)N}\Bigr)^{1/2}.
+\]
+\end{lemma}
+
+\begin{proof}
+Put $f(\theta):=|1-\rho+\rho\,\ph(\theta)|$, a continuous function of period $1$ with $0\le f\le1$, and
+$A:=\int_0^1f^{N}$.
+
+\emph{Step 1: one factor.} Let $z=r\,\ph(\phi)$ with $0\le r\le1$ and $\phi$ real, and put
+$g_z(\theta):=|1-\rho+\rho z\,\ph(\theta)|$. With $\mu:=(1+r)/2\in[\frac12,1]$ we have
+\[
+1-\rho+\rho z\,\ph(\theta)=\mu\bigl(1-\rho+\rho\,\ph(\theta+\phi)\bigr)+(1-\mu)\bigl(1-\rho+\rho\,\ph(\theta+\phi+\tfrac12)\bigr),
+\]
+because $\ph(\theta+\phi+\frac12)=-\ph(\theta+\phi)$ and $\mu-(1-\mu)=r$. So
+$g_z(\theta)\le\mu f(\theta+\phi)+(1-\mu)f(\theta+\phi+\frac12)$ and, since $t\mapsto t^{N}$ is convex on
+$[0,\infty)$, $g_z(\theta)^{N}\le\mu f(\theta+\phi)^{N}+(1-\mu)f(\theta+\phi+\frac12)^{N}$. Integrating over a
+period, $\int_0^1g_z^{N}\le\mu A+(1-\mu)A=A$.
+
+\emph{Step 2: the product.} By the inequality of the arithmetic and geometric means, applied at each
+$\theta$ to the $N$ numbers $g_{z_i}(\theta)^{N}$,
+$\prod_ig_{z_i}(\theta)\le N^{-1}\sum_ig_{z_i}(\theta)^{N}$. Integrating and using Step~1,
+$\int_0^1\prod_ig_{z_i}\le A$.
+
+\emph{Step 3: the Gaussian bound.} We have $f(\theta)^{2}=(1-\rho)^{2}+\rho^{2}+2\rho(1-\rho)\cos(2\pi\theta)
+=1-4\rho(1-\rho)\sin^{2}(\pi\theta)$. For $|\theta|\le\frac12$, $|\sin(\pi\theta)|\ge2|\theta|$, so
+$f(\theta)^{2}\le1-16\rho(1-\rho)\theta^{2}\le\exp(-16\rho(1-\rho)\theta^{2})$ and
+$f(\theta)^{N}\le\exp(-8\rho(1-\rho)N\theta^{2})$. By periodicity,
+\[
+A=\int_{-1/2}^{1/2}f^{N}\ \le\ \int_{-\infty}^{\infty}\exp\bigl(-8\rho(1-\rho)N\theta^{2}\bigr)\,d\theta
+=\Bigl(\frac{\pi}{8\rho(1-\rho)N}\Bigr)^{1/2}.\qedhere
+\]
+\end{proof}
+
+The case $z_i=0$ is needed: in Section~\ref{sec:scale} the $z_i$ are the values of a primitive character
+at the primes of the supply, and they vanish at the primes dividing its conductor. The true size of $A$
+is $(2\pi\rho(1-\rho)N)^{-1/2}(1+o(1))$ as $N\to\infty$ for fixed $\rho$. The bound $A\le0.4688\ldots/\sqrt{\rho(1-\rho)N}$ holds for all $N$ and $\rho$, in place of
+$\sqrt{\pi/8}=0.6267\ldots$ above, and is in print, in the proof of Theorem~1 of Baillon, Cominetti and
+Vaisman \cite{BCV} (with every success probability equal to $\rho$, the integral that they bound is $A$). The
+constant cannot be lowered uniformly in $N$ and $\rho$ (this remark is ours, not that of \cite{BCV}): as
+$\rho\to0$ with $\rho N\to0.78997\ldots$, the factor $\sqrt{\rho(1-\rho)N}\,A$ tends to
+$\max_{t\ge0}\sqrt t\,\ee^{-t}I_0(t)=0.4688\ldots$, since $A\to\ee^{-\rho N}I_0(\rho N)$ in that limit. We keep the constant of Lemma~\ref{lem:mean} because the formal
+statement of the lemma has it.
+
+%===========================================================================================
+\section{Correction primes with weights}\label{sec:corr}
+
+In this section the setting is that of Section~\ref{ss:setting}, and GRH and \eqref{eq:hyp} are assumed.
+For a prime $q$ put $w_1(q):=u_1(q/X)\log q$ and $W:=\sum_{q\in\cQ}w_1(q)$. The following lemma is the
+first half of the proof of \cite[Lemma~4.2]{Mel}, stated on its own.
+
+\begin{lemma}[The mean of a character over $\cQ$]\label{lem:Qmean}
+Assume GRH and \eqref{eq:hyp}.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $\varphi(k_0)C_1E\le X/(9\cdot10^{4})$, and every prime dividing $k_0$ is less than $0.55X$.
+\item $W\ge0.2999\,(|\cA|/\varphi(k_0))\,X>0$.
+\item $0\le w_1(q)\le\log X$ for every $q\in\cQ$, and $w_1(q)=0$ for every admissible prime $q\notin\cQ$.
+\item For every primitive Dirichlet character $\chi$ of conductor $f\le D$ with $f\nmid k_0$,
+$\bigl|\sum_{q\in\cQ}w_1(q)\chi(q)\bigr|\le W/2999$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $N\le X$, because $\cP\subset(\sqrt X,X]$; with \eqref{eq:hyp} and $\eta\le\frac13$,
+$\varphi(k_0)C_1E\le\eta^{2}N/10^{4}\le X/(9\cdot10^{4})$. Since $C_1\ge1$ and $E\ge\sqrt X$ (as $X\ge\ee^{4}$
+and $D\ge X$), $\varphi(k_0)\le\sqrt X$. A prime $\ell\mid k_0$ has $\ell-1\le\varphi(k_0)$, so
+$\ell\le\sqrt X+1<0.55X$.
+
+(iii) $0\le u_1\le1$ and $q<X$ for $q\in\cQ$; and $u_1$, being continuous with support in
+$[0.55,0.95]$, vanishes outside the open interval $(0.55,0.95)$.
+
+\emph{The identity.} For every Dirichlet character $\chi$,
+\begin{equation}\label{eq:orth}
+\sum_{q\in\cQ}w_1(q)\chi(q)=\frac{1}{\varphi(k_0)}\sum_{t\in\cA}\ \sum_{\psi\bmod k_0}\overline\psi(t)
+\sum_{q}u_1(q/X)(\log q)\,(\chi\psi)(q),
+\end{equation}
+the inner sum being over all primes $q$. Indeed, for a prime $q\nmid k_0$ the number
+$\varphi(k_0)^{-1}\sum_{t\in\cA}\sum_\psi\overline\psi(t)\psi(q)$ is $1$ if $q\bmod k_0\in\cA$ and $0$
+otherwise; for $q\mid k_0$ every $\psi(q)$ vanishes; and $u_1(q/X)=0$ unless $0.55X<q<0.95X$. This is
+\cite[(4.5)]{Mel}.
+
+(ii) Take $\chi$ trivial in \eqref{eq:orth}. For the principal $\psi$ the inner sum is
+$\sum_{q\nmid k_0}u_1(q/X)\log q=\sum_qu_1(q/X)\log q$, by (i), and this is at least
+$0.3X-C_1\sqrt X(\log X)^{2}\ge0.3X-C_1E$ by \eqref{eq:G2} with $Y=X$. Each of the other
+$\varphi(k_0)-1$ characters $\psi$ is non-principal modulo $k_0$, and its inner sum is at most
+$C_1\sqrt X(\log X)^{2}\log(3k_0)\le C_1E$ in absolute value by \eqref{eq:G1}. Hence
+\begin{align*}
+W&\ \ge\ \frac{|\cA|}{\varphi(k_0)}\bigl(0.3X-\varphi(k_0)C_1E\bigr)\\
+&\ \ge\ \frac{|\cA|}{\varphi(k_0)}\Bigl(0.3-\frac1{9\cdot10^{4}}\Bigr)X\ \ge\ 0.2999\,\frac{|\cA|}{\varphi(k_0)}\,X,
+\end{align*}
+and $|\cA|\ge1$.
+
+(iv) Let $\psi$ be a character modulo $k_0$. Then $\chi\psi$ is a character modulo $fk_0\le Dk_0$, and
+it is not principal: otherwise $\chi$ and $\overline\psi$ would agree on the integers prime to $fk_0$,
+so they would be induced by the same primitive character; that character is $\chi$, of conductor $f$,
+and it would induce a character modulo $k_0$, whence $f\mid k_0$. By \eqref{eq:G1} each inner sum in
+\eqref{eq:orth} is at most $C_1\sqrt X(\log X)^{2}\log(3fk_0)\le C_1E$ in absolute value, so by (i)
+and (ii)
+\[
+\Bigl|\sum_{q\in\cQ}w_1(q)\chi(q)\Bigr|\le|\cA|\,C_1E\le\frac{|\cA|}{\varphi(k_0)}\cdot\frac{X}{9\cdot10^{4}}
+\le\frac{W}{0.2999\cdot9\cdot10^{4}}\le\frac{W}{2999}.\qedhere
+\]
+\end{proof}
+
+\begin{lemma}[Correction primes with weights]\label{lem:corr}
+Assume GRH and \eqref{eq:hyp}. Let $k\ge1$ be an integer with $18k^{2}\varphi(k_0)\log X\le X$, and
+let $\sim$ be a symmetric relation on $\cQ$ such that every element of $\cQ$ is related to at most two
+others. Let $\cX'$ be the set of $\chi\in\cX$ whose conductor does not divide $k_0$, and for every
+$\chi\in\cX'$ let $w_\chi:[0,1]\to[0,\infty)$ be a continuous function. Then there are distinct primes
+$q_1,\dots,q_k\in\cQ$, no two of them related, such that
+\begin{equation}\label{eq:corr}
+\sum_{\chi\in\cX'}\int_0^1w_\chi(\theta)\prod_{j=1}^{k}\Bigl|\frac{1+\chi(q_j)\ph(\theta)}{2}\Bigr|\,d\theta
+\ \le\ \frac32\,(0.71)^{k}\sum_{\chi\in\cX'}\int_0^1w_\chi(\theta)\,d\theta .
+\end{equation}
+\end{lemma}
+
+The set $\cX'$ is finite by Lemma~\ref{lem:few}. With all $w_\chi$ concentrated at $\theta=0$ the
+statement would be \cite[Lemma~4.2]{Mel}; the point here is that the bound holds after integration
+against arbitrary weights, because the estimate for a single factor below is uniform in the phase.
+
+\begin{proof}
+By Lemma~\ref{lem:Qmean}(ii), $W>0$. Choose $q_1,\dots,q_k$ independently at random in $\cQ$, each with
+the law $\Prob[q]:=w_1(q)/W$.
+
+\emph{One factor.} For a complex number $z$ with $|z|\le1$,
+$|\frac{1+z}2|^{2}=\frac14(1+2\re z+|z|^{2})\le\frac12(1+\re z)$. Let $\chi\in\cX'$ and $\theta$ real, and put
+$M_\chi:=W^{-1}\sum_{q\in\cQ}w_1(q)\chi(q)$; by Lemma~\ref{lem:Qmean}(iv), $|M_\chi|\le1/2999$. Then
+\[
+\Ex\Bigl|\frac{1+\chi(q_j)\ph(\theta)}{2}\Bigr|^{2}\le\frac12+\frac12\re\bigl(\ph(\theta)M_\chi\bigr)
+\le\frac12+\frac{1}{2\cdot2999}\le0.5002
+\]
+for every $\theta$: the phase $\ph(\theta)$ is the same for every $q$, so it comes out of the mean.
+
+\emph{The product.} By independence, $\Ex\prod_j|\frac{1+\chi(q_j)\ph(\theta)}2|^{2}\le(0.5002)^{k}$, and by
+the Cauchy--Schwarz inequality $\Ex\prod_j|\frac{1+\chi(q_j)\ph(\theta)}2|\le(0.5002)^{k/2}\le(0.71)^{k}$, as
+$0.71^{2}=0.5041$.
+
+\emph{The mean.} Let $Z\ge0$ be the left-hand side of \eqref{eq:corr}, a function of $(q_1,\dots,q_k)$.
+The expectation is a finite sum over $\cQ^{k}$, so it commutes with the sum over $\chi$ and with the
+integral, and $\Ex Z\le(0.71)^{k}S$, where $S$ is the sum on the right of \eqref{eq:corr} without the
+factor $\frac32(0.71)^k$.
+
+\emph{Bad tuples.} Call a tuple bad if two of its entries are equal or related. For $i\ne j$,
+\[
+\Prob[q_i=q_j\text{ or }q_i\sim q_j]=\sum_q\Prob[q_i=q]\,\Prob\bigl[q_j\in\{q\}\cup\{q':q'\sim q\}\bigr]
+\le3\max_q\Prob[q],
+\]
+and by Lemma~\ref{lem:Qmean}(ii), (iii),
+\[
+\max_q\Prob[q]\le\frac{\log X}{W}\le\frac{\varphi(k_0)\log X}{0.2999\,X}.
+\]
+So
+\[
+\Prob[\text{bad}]\le\binom k2\cdot3\max_q\Prob[q]\le\frac32\,k^{2}\,\frac{\varphi(k_0)\log X}{0.2999\,X}
+\le\frac{3/2}{18\cdot0.2999}<\frac13 .
+\]
+
+\emph{Conclusion.} $\Ex[Z\cdot\mathbf 1_{\text{not bad}}]\le\Ex Z\le(0.71)^{k}S$ and
+$\Prob[\text{not bad}]\ge\frac23$, so some tuple that is not bad has $Z\le\frac32(0.71)^{k}S$.
+\end{proof}
+
+%===========================================================================================
+\section{Subset products with a prescribed number of factors}\label{sec:fourier}
+
+The following proposition is the analogue of \cite[Theorem~4.3]{Mel} for the pair (class of the
+product, number of factors). It uses no hypothesis on zeros of $L$-functions.
+
+\begin{proposition}\label{prop:fourier}
+Let
+\begin{itemize}
+\item $\cP$ be a finite non-empty set of primes, $N:=|\cP|$, and $\cP'\subseteq\cP$, $n':=|\cP'|$;
+\item $k\ge0$ an integer and $q_1,\dots,q_k$ distinct primes, none of them in $\cP'$;
+\item $L'\ge1$ an integer such that every prime in $\cP'\cup\{q_1,\dots,q_k\}$ is prime to $L'$, and
+$D\ge L'$ a real number;
+\item $\eta>0$ a real number, and $\cX$ the set of primitive Dirichlet characters $\chi$ of conductor at
+most $D$ with $|\sum_{p\in\cP}\chi(p)|\ge\eta N$;
+\item $m$ an integer with $1\le m<n'$ such that $\rho:=m/n'<\frac12$, and $R:=m+\lfloor k/2\rfloor$.
+\end{itemize}
+Let $\bB$ be a random subset of $\cP'$ containing each element independently with probability $\rho$,
+and $\bI$ a random subset of $\{1,\dots,k\}$ containing each index independently with probability
+$\frac12$, independent of $\bB$; put $n_{\bB,\bI}:=\prod_{p\in\bB}p\prod_{j\in\bI}q_j$. Put
+$\Phi_\chi(\theta):=\prod_{p\in\cP}|1-\rho+\rho\chi(p)\ph(\theta)|$, let $\cX^{*}$ be the set of the
+non-trivial $\chi\in\cX$ whose conductor divides $L'$, and
+\[
+\tau_1:=\sum_{\chi\in\cX^{*}}\int_0^1\Phi_\chi(\theta)\prod_{j=1}^{k}\Bigl|\frac{1+\chi(q_j)\ph(\theta)}2\Bigr|\,d\theta,
+\]
+\[
+\Lambda:=\rho(1-\rho)\bigl(n'-\eta N-|\cP\setminus\cP'|\bigr).
+\]
+Then for every integer $g$ prime to $L'$,
+\begin{multline*}
+\Prob\bigl[n_{\bB,\bI}\equiv g\!\!\!\pmod{L'}\ \text{and}\ |\bB|+|\bI|=R\bigr]\\
+\ge\ \frac{1}{\varphi(L')}\Bigl(\frac{3}{20(k+1)\sqrt m}-(1-2\rho)^{-|\cP\setminus\cP'|}\,\tau_1
+-\varphi(L')\,\ee^{-\Lambda}\Bigr).
+\end{multline*}
+\end{proposition}
+
+The probability is the finite sum of $\rho^{|B|}(1-\rho)^{n'-|B|}2^{-k}$ over the pairs $(B,I)$ with
+$B\subseteq\cP'$, $I\subseteq\{1,\dots,k\}$, $n_{B,I}\equiv g\pmod{L'}$ and $|B|+|I|=R$.
+
+\begin{proof}
+Let $H:=(\Z/L'\Z)^{\times}$. Put $n:=n_{\bB,\bI}$, an element of $H$ since the primes used are prime to
+$L'$, and $S:=|\bB|+|\bI|$. For integers $s$ we have $\mathbf 1[s=R]=\int_0^1\ph((s-R)\theta)\,d\theta$. With
+the orthogonality of the characters $\vartheta$ of $H$ and independence,
+\begin{equation}\label{eq:fourier}
+\begin{aligned}
+\Prob[n\equiv g\text{ and }S=R]&=\frac1{|H|}\sum_{\vartheta}\overline\vartheta(g)\int_0^1\ph(-R\theta)\,F(\vartheta,\theta)\,d\theta,\\
+F(\vartheta,\theta)&:=\Ex\bigl[\vartheta(n)\ph(S\theta)\bigr]\\
+&\phantom{:}=\prod_{p\in\cP'}\bigl(1-\rho+\rho\,\vartheta(p)\ph(\theta)\bigr)\prod_{j=1}^{k}\frac{1+\vartheta(q_j)\ph(\theta)}{2};
+\end{aligned}
+\end{equation}
+for the second line note that $\vartheta(n)\ph(S\theta)=\prod_{p\in\bB}\vartheta(p)\ph(\theta)\prod_{j\in\bI}
+\vartheta(q_j)\ph(\theta)$. For $\theta=0$ and without the condition on $S$ this is \cite[(4.8)]{Mel}. Write
+$\chi_\vartheta$ for the primitive character inducing $\vartheta$; its conductor divides $L'$, so it is at
+most $D$, and $\vartheta(r)=\chi_\vartheta(r)$ for $r\in\cP'\cup\{q_j\}$. We split the characters into three
+classes.
+
+\emph{(a) $\vartheta$ trivial.} Then $F(1,\theta)=\Ex\ph(S\theta)$, and the term of \eqref{eq:fourier} is
+$\Prob[S=R]$. Since $R=m+\lfloor k/2\rfloor$ and $\bB$, $\bI$ are independent,
+$\Prob[S=R]\ge\Prob[|\bB|=m]\,\Prob[|\bI|=\lfloor k/2\rfloor]$. By Lemma~\ref{lem:binom}(i) with $n=n'$ (here
+$\rho=m/n'$ exactly and $1\le m<n'$) and Lemma~\ref{lem:binom}(ii),
+$\Prob[S=R]\ge\frac{3}{20\sqrt m}\cdot\frac1{k+1}$.
+
+\emph{(b) $\vartheta$ non-trivial and $\chi_\vartheta\notin\cX$.} Then $|\sum_{p\in\cP}\chi_\vartheta(p)|<\eta N$,
+so for every $\theta$
+\[
+\sum_{p\in\cP'}\bigl(1-\re(\vartheta(p)\ph(\theta))\bigr)\ \ge\ n'-\Bigl|\sum_{p\in\cP'}\chi_\vartheta(p)\Bigr|
+\ \ge\ n'-\eta N-|\cP\setminus\cP'| .
+\]
+For $|z|=1$ we have $|1-\rho+\rho z|^{2}=1-2\rho(1-\rho)(1-\re z)\le\exp(-2\rho(1-\rho)(1-\re z))$; the
+numbers $\vartheta(p)\ph(\theta)$, $p\in\cP'$, have modulus $1$, and the factors
+$|\frac12(1+\vartheta(q_j)\ph(\theta))|$ are at most $1$. So
+$|F(\vartheta,\theta)|\le\exp(-\rho(1-\rho)\sum_{p\in\cP'}(1-\re(\vartheta(p)\ph(\theta))))\le\ee^{-\Lambda}$ for
+every $\theta$ (also when $\Lambda<0$, since $|F|\le1$). There are at most $|H|=\varphi(L')$ such $\vartheta$,
+and their total contribution to the sum in \eqref{eq:fourier} is at most $\varphi(L')\ee^{-\Lambda}$ in absolute
+value.
+
+\emph{(c) $\vartheta$ non-trivial and $\chi_\vartheta\in\cX$.} Then $\chi_\vartheta\in\cX^{*}$. Since
+$|\chi_\vartheta(p)|\le1$, each factor $|1-\rho+\rho\chi_\vartheta(p)\ph(\theta)|$ with $p\in\cP\setminus\cP'$ is at
+least $1-2\rho>0$, whence
+\[
+|F(\vartheta,\theta)|\ \le\ (1-2\rho)^{-|\cP\setminus\cP'|}\,\Phi_{\chi_\vartheta}(\theta)\prod_{j=1}^{k}
+\Bigl|\frac{1+\chi_\vartheta(q_j)\ph(\theta)}{2}\Bigr| .
+\]
+As $\vartheta\mapsto\chi_\vartheta$ is injective and the terms of $\tau_1$ are non-negative, the total
+contribution of these $\vartheta$ is at most $(1-2\rho)^{-|\cP\setminus\cP'|}\tau_1$ in absolute value.
+
+Since $|\overline\vartheta(g)|=1$ and the term of class (a) is real and non-negative, \eqref{eq:fourier} gives
+the inequality stated.
+\end{proof}
+
+%===========================================================================================
+\section{The count at one scale}\label{sec:scale}
+
+Throughout this section the data are: integers $c\ge1$, $a\ne0$, $u\ne0$, $v\ne0$; an integer $M_0\ge1$
+with $\gcd(M_0,uv)=1$; and real numbers $0<\alpha<\frac12$, $0<\eps<1$ and $0<\eta\le\alpha$. The constants $C_1$, $X_0$ are
+those of Section~\ref{sec:quoted}. Here $\eta$ is the exponent of the upper end $x^{1-\eta}$ of the range of $R$. Section~\ref{ss:setting},
+Lemma~\ref{lem:few} and Proposition~\ref{prop:fourier} have a parameter of the same name, the threshold of the
+exceptional set; wherever they are applied below, that parameter is taken equal to $\frac13$, and it is written
+$\frac13$.
+
+\begin{definition}[The parameters at scale $x$]\label{def:param}
+For a real $x>1$ put
+\begin{itemize}
+\item $\lambda:=\log x$, $y:=x^{\alpha}$, and $k_0:=$ the product of the primes dividing $uv$;
+\item $\cA:=\{t\in(\Z/k_0\Z)^{\times}:\gcd(ct-a,k_0)=1\}$; so a prime $p\nmid k_0$ is admissible in the sense
+of Section~\ref{ss:setting} if and only if $\gcd(cp-a,uv)=1$;
+\item $\cP:=\{p\text{ prime}:\ \sqrt x<p\le x,\ \Pp(cp-a)\le x^{\alpha},\ \gcd(cp-a,uv)=1\}$ and
+$N:=|\cP|=N_{c,a,|uv|}(x;\alpha)$;
+\item $L:=\lcm\{cp-a:p\in\cP\}$ ($L:=1$ if $\cP$ is empty);
+\item $K:=135x/(N\lambda)$ (here and below $N\ge1$; a scale with $N=0$ is not admissible), $K^{+}:=\max(K,1)$, and $k:=\lceil6\log(300K^{+})\rceil$;
+\item $D:=M_0L(cx+|a|)^{k}$ and $n':=N-3k$.
+\end{itemize}
+\end{definition}
+
+Here $K$ is the $K$ of Section~\ref{ss:setting} with $X=x$ and the threshold of that section equal to $\frac13$. (In \cite{Mel} the number of
+correction primes is $\lceil3\log(12K)\rceil$; the larger $k$ pays for the factor $1/((k+1)\sqrt m)$ of the
+main term below.)
+
+\begin{definition}[Admissible scales]\label{def:adm}
+Let $C_L\ge0$ be a real number. A real $x>1$ is \emph{admissible} (for the data and $C_L$) if the
+following hold.
+\begin{enumerate}[label=\textup{(T\arabic*)}]
+\item $x\ge\max(X_0,16)$ and $\sqrt x\ge\max(c+|a|,k_0,M_0)$.
+\item $\log L\le C_Ly$.
+\item $N\ge27k$; $k\le\lambda$; $\log M_0+2k\lambda\le y$;
+$9\cdot10^{4}C_1\varphi(k_0)\sqrt x\,\lambda^{2}\bigl(\log(3k_0)+(C_L+1)y\bigr)\le N$; and
+$18k^{2}\varphi(k_0)\lambda\le x$.
+\item $4x^{1-\eta}\le n'$; $12k\,x^{1-\eta}\le0.18\,n'$; $y\lambda\ge2k$; and $y\lambda\ge4$.
+\item $\log(40(k+1))+(C_L+1)y+\frac12\log(y\lambda/2)\le y\lambda/8$.
+\item $1/y+\log(x/n')/(\eta\lambda)+(C_L+2)/(\eta\lambda^{2})\le\eps$; and
+$\log(10(k+1))+\lambda/2\le y$.
+\end{enumerate}
+\end{definition}
+
+None of these conditions involves $R$.
+
+\begin{lemma}[Large scales are admissible]\label{lem:eventually}
+Suppose that $S(c,a,|uv|;\alpha)$ holds. Then there are $C_L\ge0$ and $x_0$ such that every real
+$x\ge x_0$ is admissible for the data and $C_L$.
+\end{lemma}
+
+\begin{proof}
+Put $\kappa:=\min\{\frac1{12},\frac12(\frac12-\alpha),\frac\eta2,\frac{\eta\eps}8\}$. By the supply
+hypothesis there is $x(\kappa)$ with $N\ge x^{1-\kappa}$ for $x\ge x(\kappa)$. For such $x$ with $x\ge\ee$ put
+$\eps(x):=1-(\log N)/\lambda$; then $N=x^{1-\eps(x)}$ and $0\le\eps(x)\le\kappa$, since $N\le x$. Hence
+$K=135x^{\eps(x)}/\lambda\le135x^{\eps(x)}$ and $K^{+}\le135x^{\eps(x)}$, so
+\begin{equation}\label{eq:kbound}
+k\ \le\ 6\log(300\cdot135)+6\eps(x)\lambda+1\ \le\ 65+6\kappa\lambda\ \le\ 65+\lambda/2 .
+\end{equation}
+Let $C_\pi$ be an absolute constant with $\pi(t)\le C_\pi t/\log t$ for $t\ge2$ (Chebyshev's bound; see
+\cite[Chapter~XXII]{HW}), and put $C_L:=2C_\pi/\alpha$. We check (T1)--(T6) for all large $x$.
+
+(T1) is clear. (T2): when $\sqrt x\ge c+|a|$, every $p\in\cP$ has $cp-a>0$; every prime power $\ell^{j}$
+dividing $L$ divides some $cp-a$ with $p\in\cP$, so $\ell\le\Pp(cp-a)\le y$ and $\ell^{j}\le cx+|a|$. Hence
+$\log L\le\pi(y)\log(cx+|a|)$, and for $y\ge2$ and $x\ge c+|a|$ this is at most
+$(C_\pi y/(\alpha\lambda))\cdot2\lambda=C_Ly$.
+
+(T3): $N\ge x^{11/12}$, and $k=O(\lambda)$ by \eqref{eq:kbound}, so $N\ge27k$ for large $x$; $k\le\lambda$ once
+$\lambda\ge130$; $\log M_0+2k\lambda\le\log M_0+2\lambda^{2}\le y$ for large $x$. The left-hand side of the
+fourth condition is $O(x^{1/2+\alpha}\lambda^{2})$, while $N\ge x^{1-\kappa}$ and
+$1-\kappa\ge\frac34+\frac\alpha2>\frac12+\alpha$. The fifth condition has left-hand side $O(\lambda^{3})$.
+
+(T4): for large $x$ we have $N\ge6k$, hence $n'\ge N/2\ge\frac12x^{1-\kappa}$; then $4x^{1-\eta}\le n'$ as
+soon as $x^{\eta-\kappa}\ge8$, which holds for large $x$ because $\kappa\le\eta/2$, and
+$12kx^{1-\eta}\le0.18n'$ as soon as $x^{\eta-\kappa}\ge(12/0.09)(65+\lambda/2)$. Finally $y\ge2$ and
+$k\le\lambda$ give $y\lambda\ge2k$, and $y\lambda\ge4$.
+
+(T5): by \eqref{eq:kbound} the left-hand side is at most $\log(40(\lambda+66))+(C_L+1)y+\lambda$, which is less
+than $y\lambda/8$ for large $x$.
+
+(T6): $1/y\to0$ and $(C_L+2)/(\eta\lambda^{2})\to0$; and $x/n'\le2x/N=2x^{\eps(x)}$, so
+$\log(x/n')/(\eta\lambda)\le\kappa/\eta+(\log2)/(\eta\lambda)\le\eps/8+(\log 2)/(\eta\lambda)$. So the
+first condition holds for large $x$, and the second is clear by \eqref{eq:kbound}.
+\end{proof}
+
+The threshold $x_0$ depends on $c,a,u,v,M_0,\alpha,\eps,\eta$, on $X_0$, $C_1$, $C_\pi$ and on the function
+$x(\kappa)$ of the supply; we do not compute it.
+
+\begin{lemma}[Consequences of admissibility]\label{lem:conseq}
+Let $x$ be admissible for the data and $C_L$. Then:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item every prime $r>\sqrt x$ satisfies $r>\max(c,|a|,k_0,M_0)$ and $r>y$; moreover
+$cx+|a|\le(c+|a|)x\le x^{3/2}<(0.55x)^{2}$ and $\log(cx+|a|)\le2\lambda$;
+\item $k\ge1$, $D\ge x$, and $\log D\le(C_L+1)y$;
+\item hypothesis \eqref{eq:hyp} of Section~\ref{ss:setting} holds with $X=x$, the threshold of that section equal to $\frac13$, and the $k_0$,
+$\cA$, $\cP$, $D$ of Definition~\ref{def:param};
+\item $(k+1)\,K\,(0.71)^{k}\le1/100$;
+\item for every real $t\ge y\lambda/2$, $40(k+1)D\sqrt t\,\ee^{-t/4}\le1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $r>\sqrt x\ge c+|a|>\max(c,|a|)$, and $r>\sqrt x\ge\max(k_0,M_0)$; $y=x^{\alpha}<\sqrt x$ as
+$\alpha<\frac12$. Next $cx+|a|\le(c+|a|)x\le x^{3/2}$ by (T1), and $x^{3/2}<0.3025x^{2}$ because $x\ge16$
+(the threshold is $(1/0.3025)^{2}<11$); so $\log(cx+|a|)\le\frac32\lambda$.
+
+(b) $k\ge\lceil6\log300\rceil=35$. By (T3) $\cP$ is not empty, so $L$ is a positive integer, and
+$D\ge cx+|a|\ge x$. By (T2), (a) and (T3), $\log D=\log M_0+\log L+k\log(cx+|a|)\le\log M_0+C_Ly+2k\lambda
+\le(C_L+1)y$.
+
+(c) By (a) every $p\in\cP$ satisfies $p\nmid k_0$, and $\gcd(cp-a,k_0)=1$, so $p$ is admissible; $\cP$ is a set
+of $N$ admissible primes in $(\sqrt x,x]$; $x\ge X_0$; $D\ge x$. With $E=\sqrt x\lambda^{2}\log(3Dk_0)\le
+\sqrt x\lambda^{2}(\log(3k_0)+(C_L+1)y)$ by (b), condition (T3) gives $10^{4}C_1\varphi(k_0)E\le N/9=(\frac13)^{2}N$.
+
+(d) The function $k\mapsto(k+1)(0.71)^{k/2}$ on the integers $k\ge0$ has its maximum $2.548\ldots$ at $k=5$, so
+it is at most $3$; and $(0.71)^{1/2}=0.8426\ldots\le\ee^{-1/6}=0.8464\ldots$. Since $k\ge6\log(300K^{+})$,
+\[
+(k+1)(0.71)^{k}=(k+1)(0.71)^{k/2}\cdot(0.71)^{k/2}\le3\,\ee^{-k/6}\le\frac{3}{300K^{+}}\le\frac1{100K}.
+\]
+(e) The function $t\mapsto\sqrt t\,\ee^{-t/4}$ is non-increasing for $t\ge2$, and $y\lambda/2\ge2$ by (T4). At
+$t=y\lambda/2$ the logarithm of the left-hand side is at most
+$\log(40(k+1))+(C_L+1)y+\frac12\log(y\lambda/2)-y\lambda/8\le0$, by (b) and (T5).
+\end{proof}
+
+\begin{theorem}[The core of Theorem~\ref{thm:scale}]\label{thm:core}
+Assume GRH. Let $C_L\ge0$, let $x$ be admissible for the data and $C_L$, and let $R$ be an integer with
+$x^{\alpha}\log x\le R\le x^{1-\eta}$. Then $|\cN_R(x;c,a,u,v,M_0)|\ge\exp((1-\eps)R\log(x/R))$.
+\end{theorem}
+
+\begin{proof}
+Write $\lambda=\log x$, $y=x^{\alpha}$, and let the parameters be those of Definition~\ref{def:param}.
+
+\emph{Step 1: the supply.} By Lemma~\ref{lem:conseq}(a) every $p\in\cP$ satisfies $p\nmid k_0$ and $cp-a>0$, and
+it is admissible. By (T3), $N\ge27$, so $\cP$ and $\cA$ are not empty. Every prime factor of $L$ is at
+most $y$.
+
+\emph{Step 2: the setting.} We apply Section~\ref{ss:setting} with $X=x$, its threshold equal to $\frac13$, and the $k_0$, $\cA$,
+$\cP$, $D$ of Definition~\ref{def:param}; then $K$ is the $K$ of the setting, and \eqref{eq:hyp} holds by
+Lemma~\ref{lem:conseq}(c). Let $\cQ$ be the set of all admissible primes in $(0.55x,0.95x)$ and $\cX$ the
+exceptional set. By Lemma~\ref{lem:few}, $|\cX|\le K$, and by (T3), $18k^{2}\varphi(k_0)\log x\le x$. On
+$\cQ$ define $q\sim q'$ if $q\ne q'$ and ($q'\mid cq-a$ or $q\mid cq'-a$). This relation is symmetric, and
+every $q\in\cQ$ is related to at most two others: $0<cq-a<(0.55x)^{2}$ by Lemma~\ref{lem:conseq}(a), so
+$cq-a$ has at most one prime factor above $0.55x$; and the primes $q'\in(0.55x,0.95x)$ with $q\mid cq'-a$ lie in
+one residue class modulo $q$ (as $q>c$, $c$ is invertible modulo $q$) and in an interval of length
+$0.4x<q$, so there is at most one of them.
+
+\emph{Step 3: the number of factors, and the weights.} Put
+\[
+m:=R-\lfloor k/2\rfloor,\qquad \rho:=m/n' .
+\]
+By (T4), $R\ge y\lambda\ge2k$, so $m\ge\frac34R\ge y\lambda/2\ge2$; and $m\le R\le x^{1-\eta}\le n'/4$.
+Hence $1\le m<n'$, $0<\rho\le\frac14$, and $12k\rho\le12kx^{1-\eta}/n'\le0.18$. For $\chi\in\cX$ put
+\[
+\Phi_\chi(\theta):=\prod_{p\in\cP}\bigl|1-\rho+\rho\chi(p)\ph(\theta)\bigr| ,
+\]
+a continuous function with values in $[0,1]$; it depends on $\cP$, $\rho$ and $\chi$ only, and in particular
+it is defined before the correction primes are chosen. By Lemma~\ref{lem:mean} with the $N$ numbers
+$z_p=\chi(p)$ (some of which may vanish) and $\rho(1-\rho)N\ge\rho\cdot\frac34\cdot n'=\frac34m$,
+\begin{equation}\label{eq:phibound}
+\int_0^1\Phi_\chi(\theta)\,d\theta\ \le\ \Bigl(\frac{\pi}{8\rho(1-\rho)N}\Bigr)^{1/2}\ \le\ \Bigl(\frac{\pi}{6m}\Bigr)^{1/2}.
+\end{equation}
+
+\emph{Step 4: the correction primes, chosen for this $R$.} Let $\cX'$ be the set of $\chi\in\cX$ whose
+conductor does not divide $k_0$. Lemma~\ref{lem:corr} with the weights $w_\chi:=\Phi_\chi$, together with
+\eqref{eq:phibound} and $|\cX'|\le|\cX|\le K$, gives distinct primes $q_1,\dots,q_k\in\cQ$, no two of them
+related, with
+\begin{equation}\label{eq:corrR}
+\sum_{\chi\in\cX'}\int_0^1\Phi_\chi(\theta)\prod_{j=1}^{k}\Bigl|\frac{1+\chi(q_j)\ph(\theta)}{2}\Bigr|\,d\theta
+\ \le\ \frac32\,(0.71)^{k}K\Bigl(\frac{\pi}{6m}\Bigr)^{1/2}.
+\end{equation}
+They depend on $R$, through $\rho$. Put
+\begin{gather*}
+L':=\lcm\bigl(M_0,\,L,\,cq_1-a,\dots,cq_k-a\bigr),\\
+\cP'':=\{p\in\cP:\ p\notin\{q_1,\dots,q_k\},\ p\nmid cq_j-a\text{ for all }j\}.
+\end{gather*}
+Then $1\le L'\le M_0L(cx+|a|)^{k}=D$. For each $j$, at most three primes of $\cP$ are equal to $q_j$ or divide
+$cq_j-a$, because $0<cq_j-a<x^{3/2}$ has at most two prime factors above $\sqrt x$. So $|\cP''|\ge N-3k=n'$. Let
+$\cP'$ be a subset of $\cP''$ with exactly $n'$ elements; then $|\cP\setminus\cP'|=3k$. (In \cite{Mel} the set
+$\cP''$ itself is used; the trimming makes $\rho=m/|\cP'|$ independent of the correction primes, which were
+chosen after $\rho$.)
+
+\emph{Step 5: arithmetic.} (a) Every $r\in\cP'\cup\{q_1,\dots,q_k\}$ is prime to $L'$. Indeed $r>\sqrt x$, so
+$r\nmid M_0$ and $r\nmid L$ by Lemma~\ref{lem:conseq}(a) and Step~1. For $r\in\cP'$, $r\nmid cq_j-a$ by the
+definition of $\cP''$; for $r=q_i$ with $i\ne j$, $q_i\nmid cq_j-a$ because $q_i\ne q_j$ and $q_i\not\sim q_j$;
+and $q_j\nmid cq_j-a$ because $q_j\nmid a$, as $q_j>|a|\ge1$.
+
+(b) $\gcd(L',uv)=1$: $M_0$ is prime to $uv$ by hypothesis, $cp-a$ is prime to $uv$ for $p\in\cP$, and $cq_j-a$
+is prime to $uv$ because $q_j$ is admissible. Hence $\gcd(L',k_0)=1$, and $u$, $v$ are units modulo $L'$. Fix
+an integer $g$ with $vg\equiv u\pmod{L'}$; it is prime to $L'$.
+
+(c) For $B\subseteq\cP'$ and $I\subseteq\{1,\dots,k\}$ put $n_{B,I}:=\prod_{p\in B}p\prod_{j\in I}q_j$. Since
+$\cP'\cap\{q_1,\dots,q_k\}=\emptyset$ and the $q_j$ are distinct, $n_{B,I}$ is squarefree with
+$\omega(n_{B,I})=|B|+|I|$, and $(B,I)\mapsto n_{B,I}$ is injective. Every prime factor $r$ of $n_{B,I}$ lies in
+$(\sqrt x,x]$ and satisfies $\gcd(cr-a,uv)=1$. If $n_{B,I}\equiv g\pmod{L'}$, then $v\,n_{B,I}\equiv u\pmod{L'}$,
+and $L'$ is a multiple of $M_0$ and of $cr-a=|cr-a|$ for every prime factor $r$ of $n_{B,I}$. So
+\begin{equation}\label{eq:inN}
+|B|+|I|=R\ \text{ and }\ n_{B,I}\equiv g\!\!\!\pmod{L'}\quad\Longrightarrow\quad n_{B,I}\in\cN_R(x).
+\end{equation}
+
+\emph{Step 6: Fourier analysis.} Apply Proposition~\ref{prop:fourier} to $\cP$, $\cP'$, $q_1,\dots,q_k$, $L'$,
+$D$, its parameter $\eta$ equal to $\frac13$, and $m$; its hypotheses hold by Steps~3--5, and its $\cX$ is the exceptional set of
+Step~2. In its notation:
+\begin{itemize}
+\item A non-trivial primitive character whose conductor divides $L'$ has a conductor greater than $1$ and prime
+to $k_0$, by Step~5(b), so its conductor does not divide $k_0$. Hence $\cX^{*}\subseteq\cX'$, and since the
+terms of \eqref{eq:corrR} are non-negative, $\tau_1$ is at most the left-hand side of \eqref{eq:corrR}. By
+\eqref{eq:corrR} and Lemma~\ref{lem:conseq}(d),
+\[
+\tau_1\ \le\ \frac32(0.71)^{k}K\Bigl(\frac{\pi}{6m}\Bigr)^{1/2}\ \le\ \frac{\frac32(\pi/6)^{1/2}}{100(k+1)\sqrt m}.
+\]
+\item $|\cP\setminus\cP'|=3k$, and $-\log(1-t)\le2t$ for $0\le t\le\frac12$, so
+$(1-2\rho)^{-3k}\le\exp(12k\rho)\le\exp(0.18)\le1.2$ by Step~3. Hence, as
+$1.2\cdot1.5\cdot(\pi/6)^{1/2}/100=0.0130\ldots\le\frac1{40}$,
+\[
+(1-2\rho)^{-|\cP\setminus\cP'|}\,\tau_1\ \le\ \frac{1}{40(k+1)\sqrt m}.
+\]
+\item $\Lambda=\rho(1-\rho)(n'-N/3-3k)$. The inequality $N\ge27k$ of (T3) is equivalent to
+$n'-N/3-3k\ge n'/2$, so $\Lambda\ge\rho(1-\rho)n'/2=(1-\rho)m/2\ge\frac38m\ge\frac m4$. As
+$\varphi(L')\le L'\le D$ and $m\ge y\lambda/2$, Lemma~\ref{lem:conseq}(e) with $t=m$ gives
+$\varphi(L')\ee^{-\Lambda}\le D\ee^{-m/4}\le1/(40(k+1)\sqrt m)$.
+\end{itemize}
+Therefore, with $H:=(\Z/L'\Z)^{\times}$,
+\begin{multline}\label{eq:prob}
+\Prob\bigl[n_{\bB,\bI}\equiv g\!\!\!\pmod{L'}\ \text{and}\ |\bB|+|\bI|=R\bigr]\\
+\ge\ \frac{1}{|H|}\cdot\frac{\frac3{20}-\frac1{40}-\frac1{40}}{(k+1)\sqrt m}=\frac{1}{10\,|H|\,(k+1)\sqrt m}.
+\end{multline}
+
+\emph{Step 7: the count.} A pair $(B,I)$ with $|B|+|I|=R$ has $|B|\ge R-k\ge0$, and its probability is
+$\rho^{|B|}(1-\rho)^{n'-|B|}2^{-k}\le\rho^{R-k}2^{-k}$. So by \eqref{eq:prob} the number of pairs $(B,I)$ with
+$|B|+|I|=R$ and $n_{B,I}\equiv g\pmod{L'}$ is at least
+\[
+\frac{2^{k}\rho^{-(R-k)}}{10\,|H|\,(k+1)\sqrt m}\ \ge\ \frac{(n'/R)^{R-k}}{10D(k+1)\sqrt R},
+\]
+using $\rho^{-1}=n'/m\ge n'/R\ge1$, $2^{k}\ge1$, $|H|\le D$ and $m\le R$. By \eqref{eq:inN} and the injectivity
+of Step~5(c), $|\cN_R(x)|$ is at least this number, whose logarithm is
+$(R-k)\log(n'/R)-\log(10D(k+1)\sqrt R)$. Now:
+\begin{itemize}
+\item $\log(x/R)\ge\eta\lambda$, since $R\le x^{1-\eta}$, and $\log(x/n')\ge0$; so
+$\log(n'/R)=\log(x/R)-\log(x/n')\ge\log(x/R)\bigl(1-\log(x/n')/(\eta\lambda)\bigr)$;
+\item $R-k\ge R(1-1/y)$, because $k\le\lambda\le R/y$ by (T3) and $R\ge y\lambda$;
+\item by Lemma~\ref{lem:conseq}(b), $R\le x$, (T6), and $R\log(x/R)\ge y\lambda\cdot\eta\lambda$,
+\begin{align*}
+\log(10D(k+1)\sqrt R)&\le\log(10(k+1))+(C_L+1)y+\tfrac{\lambda}2\\
+&\le(C_L+2)y\ \le\ \frac{C_L+2}{\eta\lambda^{2}}\,R\log(x/R).
+\end{align*}
+\end{itemize}
+Since $\log(n'/R)\ge\log4>0$ and the factors are positive,
+\begin{align*}
+\log|\cN_R(x)|&\ \ge\ R\log(x/R)\Bigl[\Bigl(1-\frac1y\Bigr)\Bigl(1-\frac{\log(x/n')}{\eta\lambda}\Bigr)-\frac{C_L+2}{\eta\lambda^{2}}\Bigr]\\
+&\ \ge\ (1-\eps)\,R\log(x/R),
+\end{align*}
+by $(1-s)(1-t)\ge1-s-t$ and (T6).
+\end{proof}
+
+\begin{remark}[The order of the choices]\label{rem:order}
+The scale $x$ determines $\cP$, $L$, $K$, $k$, $D$ and the exceptional set $\cX$; then $R$ determines $m$ and
+$\rho$, hence the weights $\Phi_\chi$; the weights determine the correction primes; and these determine $L'$,
+$\cP'$ and $g$. The phase $\ph(\theta)$ is the same number for every prime, so the exceptional set does not see
+it, and the mean of a correction factor is bounded uniformly in $\theta$ (Lemma~\ref{lem:corr}). The two new
+analytic inputs are Lemma~\ref{lem:mean}, which bounds what an exceptional character can do to the distribution
+of the size by what the trivial character does, and Lemma~\ref{lem:binom}, the lower bound for the main term.
+\end{remark}
+
+\begin{proof}[Proof of Theorem~\ref{thm:scale}]
+If $\eps\ge1$, the bound with $\eps=\frac12$ gives $|\cN_R(x)|\ge1\ge\exp((1-\eps)R\log(x/R))$, as
+$\log(x/R)\ge0$ in the range. We may assume $\eta\le\alpha$, since for $\eta>\alpha$ the range is contained in
+the range for $\eta=\alpha$. Let $0<\eps<1$. By Lemma~\ref{lem:eventually}, for the data, $\eps$ and $\eta$,
+there are $C_L\ge0$ and $x_0$
+such that every $x\ge x_0$ is admissible for the data and $C_L$, and Theorem~\ref{thm:core} applies.
+\end{proof}
+
+%===========================================================================================
+\section{Proofs of Corollary~\ref{cor:large} and Theorems~\ref{thm:ab}, \ref{thm:factor}}\label{sec:proofs}
+
+\begin{proof}[Proof of Corollary~\ref{cor:large}]
+Since $R^{tR}$ is non-decreasing in $t$ for $R\ge1$, we may assume $0<\eps<1$. The function
+$t\mapsto t^{\alpha}\log t$ is continuous and strictly increasing on $[1,\infty)$, from $0$ to $\infty$; for an
+integer $R\ge1$ let $x=x(R)>1$ be the real number with $x^{\alpha}\log x=R$. Then $x(R)\to\infty$ as
+$R\to\infty$, since $R\le x^{1+\alpha}$. Let $x_0$ be the threshold of Theorem~\ref{thm:scale} for the data,
+$\eps':=\alpha\eps/2$ and $\eta:=\alpha$. Choose $R_0\ge3$ so large that for every $R\ge R_0$: $x(R)\ge\max(x_0,B_0^{2},\ee)$;
+$x(R)^{\alpha}\log x(R)\le x(R)^{1-\alpha}$, which holds for large $x$ because $\alpha<\frac12$; and
+\[
+\frac{\log\log R+\log(1/\alpha)}{\alpha}\ \le\ \frac\eps2\log R .
+\]
+Let $R\ge R_0$, $x=x(R)$ and $\lambda=\log x$. Theorem~\ref{thm:scale} gives at least
+$\exp((1-\eps')R\log(x/R))$ elements of $\cN_R(x)$. Each of them is squarefree with $\omega(n)=R$, all its prime
+factors exceed $\sqrt x\ge B_0$, it satisfies the two other conditions, and $n\le x^{R}$; since $\lambda\ge1$,
+$x^{\alpha}\le R$, so $x\le R^{1/\alpha}$ and $n\le R^{R/\alpha}$. Next, $\alpha\lambda+\log\lambda=\log R$ and
+$\log\lambda\ge0$ give $\lambda\le(\log R)/\alpha$, hence $\log\lambda\le\log\log R+\log(1/\alpha)$ and
+$\alpha\lambda\ge\log R-\log\log R-\log(1/\alpha)$. So
+\begin{align*}
+\log(x/R)&=(1-\alpha)\lambda-\log\lambda\\
+&\ge\frac{1-\alpha}{\alpha}\bigl(\log R-\log\log R-\log(1/\alpha)\bigr)-\log\log R-\log(1/\alpha)\\
+&=\Bigl(\frac1\alpha-1\Bigr)\log R-\frac{\log\log R+\log(1/\alpha)}{\alpha}\ \ge\ \Bigl(\frac1\alpha-1-\frac\eps2\Bigr)\log R .
+\end{align*}
+Here $A:=\frac1\alpha-1-\frac\eps2>0$ and $A\le\frac1\alpha$, so $(1-\eps')A\ge A-\eps'/\alpha=\frac1\alpha-1-\eps$,
+and the number of integers counted is at least $\exp((1-\eps')R\log(x/R))\ge R^{(1/\alpha-1-\eps)R}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:ab}]
+(i) Apply Corollary~\ref{cor:large} with $c=1$, $u=b$, $v=1$, $M_0=1$ and $B_0=2|ab|$, and take $R_0\ge2$. Let
+$n$ be one of the integers it gives. It is squarefree with $R\ge2$ prime factors, so it is composite and
+$n>1$; its prime factors exceed $2|ab|$, so $\gcd(n,2ab)=1$, and $n>|b|$, so $n\ne b$; and
+$|p-a|=\lcm(1,|p-a|)$ divides $n-b$ for every prime $p\mid n$. So $n$ is an $(a,b)$-Carmichael number
+counted by $C_{a,b}(R^{R/\alpha};R)$.
+
+(ii) If $a$ is even or $b$ is odd, $S(1,a,|b|;\alpha)$ holds for $\bzero<\alpha<\frac12$ by
+Lemma~\ref{lem:supply}(b) with $e=|b|$, and (i) applies. For the last assertion take, for instance,
+$\alpha=0.45$ and $\eps=\frac12$: then $C_{a,b}(R^{R/\alpha};R)\ge1$ for $R\ge R_0$.
+
+(iii) By Lemma~\ref{lem:supply}(a) with $e=|b|$, $S(1,a,|b|;\alpha)$ holds for $\alpha=0.2961$, and for every
+$\alpha>15/(32\sqrt\ee)$ if $a>0$; apply (i).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:factor}]
+This follows the proof of \cite[Theorem~1.7]{Mel}. Put $M_0:=\lcm\{|\ell-a|:\ell\mid m_0\text{ prime}\}$, and
+$M_0:=1$ if $m_0=1$. No prime factor $\ell$ of $m_0$ equals $a$, since then $\gcd(\ell-a,bm_0)=|b|m_0\ge2$; so
+$M_0\ge1$, and $\gcd(M_0,bm_0)=1$. Since $a$ is even or $b$ is odd, and $m_0$ is odd, $a$ is even or $|b|m_0$ is
+odd, so $S(1,a,|b|m_0;\alpha)$ holds by Lemma~\ref{lem:supply}(b). Apply Corollary~\ref{cor:large} with $c=1$,
+$u=b$, $v=m_0$, this $M_0$ and $B_0=2|ab|m_0$, and take $R_0\ge2$. For an integer $n_1$ given by it put
+$n:=m_0n_1$. The prime factors of $n_1$ exceed $m_0$, so $n$ is squarefree with $\omega(m_0)+R$ prime factors;
+it is composite, prime to $b$ (the prime factors of $n_1$ exceed $|b|$), and $n>|b|$, so $n\ne b$; and
+$n\le m_0R^{R/\alpha}$. For a prime $p\mid n_1$, $p-a$ divides $m_0n_1-b=n-b$. For a prime $\ell\mid m_0$,
+$\ell-a$ divides $M_0$, which divides $m_0n_1-b$. So $n$ is an $(a,b)$-Carmichael number with the stated
+properties, and distinct $n_1$ give distinct $n$.
+\end{proof}
+
+\begin{remark}[Other applications]\label{rem:other}
+The proofs of \cite[Theorem~1.9]{Mel} (rational Korselt bases) and \cite[Proposition~7.1(ii)]{Mel} (primes
+dividing $a$) apply \cite[Proposition~5.1]{Mel} in the same way as the proofs above. We have not written out
+the versions of these statements with a prescribed number of prime factors, and we make no claim about
+them.
+\end{remark}
+
+%===========================================================================================
+\section{The whole range of \texorpdfstring{$R$}{R}}\label{sec:range}
+
+\begin{proof}[Proof of Theorem~\ref{thm:range}]
+We have $\eps\le1-\alpha-\eta<1$. Let $x_0$ be the threshold of Theorem~\ref{thm:scale} for the data, $\eps$ and $\eta$.
+Choose $X_1$ so large that for $X\ge X_1$: $\log X\ge x_0$, $\log\log X\ge1$, and
+$(\log\log X)^{2}\le\alpha^{2}(\log X)^{\eps/(\alpha+\eps)}$. Let $X\ge X_1$ and $R$ be as stated, and put
+$\delta:=R\log\log X/\log X\in[\alpha+\eps,1-\eta]$ and
+\[
+z:=X^{1/R}=(\log X)^{1/\delta} .
+\]
+Since $\delta<1$, $z\ge\log X\ge x_0$. We check that $R$ lies in the range of Theorem~\ref{thm:scale} at the
+scale $z$. \emph{Upper end:} $z^{1-\eta}=(\log X)^{(1-\eta)/\delta}\ge\log X\ge R$, because
+$\delta\le1-\eta$ and $R=\delta\log X/\log\log X\le\log X$. \emph{Lower end:}
+\[
+z^{\alpha}\log z=(\log X)^{\alpha/\delta}\,\frac{\log\log X}{\delta}\ \le\ (\log X)^{\alpha/(\alpha+\eps)}\,\frac{\log\log X}{\alpha},
+\]
+while $R\ge\alpha\log X/\log\log X$; so $z^{\alpha}\log z\le R$ because
+$(\log\log X)^{2}\le\alpha^{2}(\log X)^{1-\alpha/(\alpha+\eps)}$. Theorem~\ref{thm:scale} gives
+$|\cN_R(z)|\ge\exp((1-\eps)R\log(z/R))$. Every $n\in\cN_R(z)$ is squarefree with $\omega(n)=R$, satisfies the
+conditions of Theorem~\ref{thm:range}, and $n\le z^{R}=X$. Finally $\log R\le\log\log X$, so
+$\log(z/R)=(\log\log X)/\delta-\log R\ge(1/\delta-1)\log\log X$, and
+$R\log(z/R)\ge(1-\delta)R\log\log X/\delta=(1-\delta)\log X$. Hence the count is at least
+$X^{(1-\eps)(1-\delta)}\ge X^{1-\delta-\eps}$.
+\end{proof}
+
+The proof uses Theorem~\ref{thm:scale} for $R$ anywhere in its range at the scale $z$, which is why the
+uniformity in $R$ of that theorem matters.
+
+For the upper bound in Corollary~\ref{cor:2b} we use, besides \cite[Theorem~6]{GP}, the following elementary
+bound for all integers, proved here for completeness; for Carmichael numbers a bound of this strength
+is \cite[Theorem~6]{GP}.
+
+\begin{lemma}[Integers with many prime factors]\label{lem:upper}
+For every real $X\ge3$ and every integer $R\ge1$,
+\[
+\#\{n\le X:\ \omega(n)\ge R\}\ \le\ \frac{X}{R!}\Bigl(\sum_{p\le X}\frac1p\Bigr)^{R}.
+\]
+Consequently, if $I$ is a compact subset of $(0,1]$, then
+$\#\{n\le X:\omega(n)\ge R\}\le X^{1-\delta+o(1)}$ as $X\to\infty$, uniformly for the integers $R$ with
+$\delta:=R\log\log X/\log X\in I$.
+\end{lemma}
+
+Here $\omega(n)$ is the number of distinct prime factors of $n$.
+
+\begin{proof}
+For each $n\le X$ with $\omega(n)\ge R$ there are at least $R!$ ordered $R$-tuples $(p_1,\dots,p_R)$ of
+distinct primes, all at most $X$, with $p_1\cdots p_R\mid n$. Given such a tuple, at most $X/(p_1\cdots p_R)$
+integers $n\le X$ are divisible by $p_1\cdots p_R$. Summing over all tuples,
+\[
+R!\,\#\{n\le X:\omega(n)\ge R\}\ \le\ X\sum_{p_1,\dots,p_R\le X}\frac{1}{p_1\cdots p_R}\ \le\ X\Bigl(\sum_{p\le X}\frac1p\Bigr)^{R}.
+\]
+
+For the second statement, Mertens' theorem \cite[Chapter~XXII]{HW} gives an absolute $C_0$ with
+$\sum_{p\le X}1/p\le\log\log X+C_0$ for $X\ge3$, and $R!\ge(R/\ee)^{R}$. Write $\Lambda_2:=\log\log X$, so that
+$R=\delta\log X/\Lambda_2$ and $\log R=\log\delta+\Lambda_2-\log\Lambda_2$. Then
+\begin{align*}
+\log\#\{n\le X:\omega(n)\ge R\}&\le\log X-R\bigl(\log R-1-\log(\Lambda_2+C_0)\bigr)\\
+&=(1-\delta)\log X+\frac{\delta\log X}{\Lambda_2}\,\Theta,
+\end{align*}
+where $\Theta:=\log\Lambda_2+\log(\Lambda_2+C_0)+1-\log\delta$,
+and the last term is $o(\log X)$ uniformly for $\delta\in I$, because $\delta$ and $-\log\delta$ are bounded on $I$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:2b}]
+Put $\alpha_0:=15/(32\sqrt\ee)$, and let $\delta_-:=\min I$ and $\delta_+:=\max I$, so that
+$\alpha_0<\delta_-\le\delta_+<1$. Choose $\alpha$ with $\alpha_0<\alpha<\min(\delta_-,\frac12)$ and put
+$\eta:=1-\delta_+>0$; then $\alpha<\frac12$, and $S(1,1,1;\alpha)$ holds by Lemma~\ref{lem:supply}(a) with $a=e=1$.
+
+\emph{Lower bound.} Let $0<\eps\le\delta_--\alpha$; then $\alpha+\eps\le\delta_-\le\delta_+=1-\eta$. Apply
+Theorem~\ref{thm:range} with $c=a=u=v=M_0=1$ and this $\eta$. For $X\ge X_1$ and every integer $k$ with $\delta_k(X)\in I$, $k$
+lies in the range of that theorem, and it gives at least $X^{1-\delta_k(X)-\eps}$ squarefree integers $n\le X$
+with $\omega(n)=k$ and $p-1\mid n-1$ for every prime $p\mid n$. For $X$ large, $k\ge2$, so these integers are
+composite, and by Korselt's criterion they are Carmichael numbers with exactly $k$ prime factors. So
+$\log C_k(X)/\log X\ge1-\delta_k(X)-\eps$ for $X\ge X_1(\eps)$, uniformly for $\delta_k(X)\in I$; and $\eps$ may
+be taken arbitrarily small.
+
+\emph{Upper bound.} $C_k(X)\le\#\{n\le X:\omega(n)\ge k\}$, and Lemma~\ref{lem:upper} applies, since
+$I\subset(0,1]$. Alternatively, \cite[Theorem~6]{GP} gives $C_k(X)\le X\ee^{O(y)}/k!$ for $3\le k\le y$, with
+$y=\log X/\log\log X$, which is $X^{1-\delta_k(X)+o(1)}$ uniformly for $\delta_k(X)\in I$.
+\end{proof}
+
+\begin{remark}[The ends of the range]\label{rem:ends}
+The range of $\delta$ in Corollary~\ref{cor:2b} is the union, over the exponents $\alpha>15/(32\sqrt\ee)$
+for which Lichtman's supply is available and over $\eta>0$, of the intervals $(\alpha,1-\eta]$ on which
+Theorem~\ref{thm:range} gives the lower bound; its two ends are $\alpha_0$ and $1$, and neither is reached.
+What this paper leaves open of the lower half of Conjecture~2b is therefore $\delta\le\alpha_0$ and $\delta=1$. The end
+$\delta=1$ is out of reach of the argument: at the scale $z=X^{1/R}$ of the proof of Theorem~\ref{thm:range},
+the bound $R\le z^{1-\eta}$ of Theorem~\ref{thm:scale} fails for a fixed $\delta>1-\eta$ and large $X$.
+
+If $S(1,1,1;\alpha)$ held for every $\alpha>0$, Theorem~\ref{thm:range} would give, under GRH, the lower bound of
+Conjecture~2b for every compact subset of $(0,1)$, that is, for every $0<\delta<1$. A supply $S(1,1,1;\alpha)$ at every
+$\alpha>0$ is stated, or follows at once from what is stated, in the unrefereed preprint from which \cite{GC} take
+their supply (see \cite[Remark~6.6(1)]{Mel}); a supply $S(1,a,1;\alpha)$ at every $\alpha>0$ and every shift $a$,
+\cite[Remark~6.6(4)]{Mel} states, can be deduced from Theorem~3 of an
+unrefereed preprint of Hughes \cite{Hug}, by an argument of the author that is not written out there and has not
+been refereed. Neither is used here, and no statement of this paper depends on them (the formal proofs of
+Theorem~\ref{thm:ab}(iii) and of Corollary~\ref{cor:2b} do; Section~\ref{sec:formal}).
+
+For other pairs $(a,b)$, Theorem~\ref{thm:range} with $c=1$, $u=b$, $v=1$, $M_0=1$ and
+Lemma~\ref{lem:supply} give, under GRH, the lower bound $X^{1-\delta-\eps}$ for the integers counted there,
+uniformly for $\delta$ in a compact subset of $(0.2961,1)$ when every prime factor of $b$ divides $a$, and
+in a compact subset of $(\bzero,1)$ when $a$ is even or $b$ is odd.
+\end{remark}
+
+%===========================================================================================
+\section{Existence at the far end, the least number, and extremal Carmichael numbers}\label{sec:far}
+
+\subsection{Proof of Theorem~\ref{thm:far}}
+
+The data are those of Section~\ref{sec:scale}, without $\eps$ and $\eta$. Call a real $x>1$ \emph{weakly
+admissible} (for the data and $C_L$) if (T1), (T2), (T3), (T5) and the last two clauses of (T4),
+$y\lambda\ge2k$ and $y\lambda\ge4$, hold; that is, (T6) and the first two clauses of (T4), which are the
+conditions that involve $\eps$ and $\eta$, are dropped. The proof of Lemma~\ref{lem:conseq} uses only (T1)--(T3),
+the clause $y\lambda\ge4$ of (T4) and (T5), so Lemma~\ref{lem:conseq} holds for weakly admissible $x$.
+
+\begin{lemma}[Weakly admissible scales]\label{lem:weak}
+Suppose that $S(c,a,|uv|;\alpha)$ holds. There are $C_L\ge0$ and $x_1$ such that every real $x\ge x_1$ is
+weakly admissible for the data and $C_L$, and satisfies $x^{\alpha}\log x\le0.015\,n'/k$.
+\end{lemma}
+
+\begin{proof}
+Follow the proof of Lemma~\ref{lem:eventually} with $\kappa:=\min\{\frac1{12},\frac12(\frac12-\alpha),\frac\alpha2\}$
+and $C_L:=2C_\pi/\alpha$. The verifications of (T1)--(T3), (T5) and of the last two clauses of (T4) use of
+$\kappa$ only that $\kappa\le\frac1{12}$ and $\kappa\le\frac12(\frac12-\alpha)$, and do not involve $\eps$ or $\eta$.
+Moreover, for large $x$, $n'\ge\frac12x^{1-\kappa}$ and $k\le\lambda$ by (T3), and
+$1-\kappa\ge\frac{11}{12}>\alpha$, so $x^{\alpha}\lambda\le0.015\,n'/k$ for large $x$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:far}]
+Let $C_L$ and $x_1$ be those of Lemma~\ref{lem:weak}, and take $x_0:=x_1$. Let $x\ge x_0$ and let $R$ be an
+integer with $x^{\alpha}\log x\le R\le0.015\,n'/k$. We follow the proof of Theorem~\ref{thm:core}; the
+upper end of the range of $R$ enters it only in Step~3, in Step~6 through Step~3, and in the second half of
+Step~7. The changes are the following.
+
+\emph{Steps 1, 2, 4, 5.} They do not use the upper end of the range, and are unchanged (in Step~4 the weights
+and the correction primes depend on $R$ through $\rho$, as before).
+
+\emph{Step 3.} We still have $R\ge y\lambda\ge2k$, so $m\ge\frac34R\ge y\lambda/2\ge2$. We replace
+``$m\le R\le x^{1-\eta}\le n'/4$'' by ``$m\le R\le0.015\,n'/k\le n'/4$, since $k\ge35$ (Lemma~\ref{lem:conseq}(b))'',
+and ``$12k\rho\le12kx^{1-\eta}/n'\le0.18$'' by ``$12k\rho\le12kR/n'\le0.18$''. The rest of Step~3, including
+\eqref{eq:phibound}, follows as before: $1\le m<n'$ and $0<\rho\le\frac14$.
+
+\emph{Step 6.} It is unchanged. The bound $12k\rho\le0.18$ is used only in it, for the factor
+$(1-2\rho)^{-3k}\le\ee^{12k\rho}\le1.2$, and this is where $\rho$ must be small in terms of $k$. Its conclusion
+is that the probability in \eqref{eq:prob} is at least $1/(10|H|(k+1)\sqrt m)>0$. For the existence of an
+element of $\cN_R(x)$ only the positivity is needed: by Step~5(c), a pair $(B,I)$ with $|B|+|I|=R$ and
+$n_{B,I}\equiv g\pmod{L'}$ gives an element of $\cN_R(x)$ by \eqref{eq:inN}, and such a pair exists because
+the probability is positive.
+
+\emph{Step 7.} The first display holds as it stands: the number of pairs, and so $|\cN_R(x)|$, is at least
+$(n'/R)^{R-k}/(10D(k+1)\sqrt R)$; it uses $\rho^{-1}=n'/m\ge n'/R\ge1$, $2^k\ge1$, $|H|\le D$ and $m\le R$. The
+rest of Step~7 is not used. It compares $\log(n'/R)$ with $\log(x/R)$ by means of (T6), which is dropped, and the
+comparison fails for $R\asymp n'/k$, where $\log(n'/R)$ is about $\log k$ while $\log(x/R)=\log(x/n')+\log(n'/R)$.
+\end{proof}
+
+\subsection{A supply with a logarithmic loss}
+
+\begin{definition}[Supply with a logarithmic loss]\label{def:splus}
+Let $c\ge1$, $a\ne0$ and $e\ge1$ be integers, $0<\alpha<1$ and $C\ge1$ a real number. We say that
+$S^{+}(c,a,e;\alpha,C)$ holds if $N_{c,a,e}(x;\alpha)\ge x/(\log x)^{C}$ for every sufficiently large real $x$.
+\end{definition}
+
+If $S^{+}(c,a,e;\alpha,C)$ holds, then $S(c,a,e;\alpha)$ holds.
+
+\begin{lemma}[A published supply with a logarithmic loss]\label{lem:splus}
+Let $a\ne0$ and $e\ge1$ be integers such that every prime factor of $e$ divides $a$. By \cite[Theorem~1]{BH}
+there are an absolute constant $C_{\mathrm{BH}}$ and, for each non-zero $a$, a number $x_0(a)$ such that, for
+$x\ge x_0(a)$ and $y\ge x^{0.2961}$,
+\[
+\#\{p\ \text{prime}:\ a<p\le x,\ \Pp(p-a)\le y\}\ >\ \frac{x}{(\log x)^{C_{\mathrm{BH}}}} ;
+\]
+and $C_{\mathrm{BH}}\ge1$. Then $S^{+}(1,a,e;\alpha,C)$ holds for every $\alpha$ with $0.2961\le\alpha<1$ and
+every real $C>C_{\mathrm{BH}}$.
+\end{lemma}
+
+\begin{proof}
+This is the argument of the proof of \cite[Lemma~6.1]{Mel}. If $p>|a|$ is a prime and $\ell$ is a prime
+dividing both $p-a$ and $e$, then $\ell\mid a$, so $\ell\mid p$, which is impossible; so $\gcd(p-a,e)=1$ for all
+primes $p>|a|$. By the displayed bound with $y=x^{\alpha}$, and since at most $\sqrt x$ primes are
+$\le\sqrt x$, $N_{1,a,e}(x;\alpha)\ge x(\log x)^{-C_{\mathrm{BH}}}-\sqrt x\ge x(\log x)^{-C}$ for large $x$,
+when $C>C_{\mathrm{BH}}$. That $C_{\mathrm{BH}}\ge1$ holds because the left-hand side is at most $\pi(x)$.
+\end{proof}
+
+For $a>0$ Lichtman's theorem gives, in the same way, $S^{+}(1,a,e;\alpha,C)$ for every $\alpha>15/(32\sqrt\ee)$
+with some $C\ge1$ that is not specified; this is not used below. For the pairs with $a$ even or $b$ odd that are
+not covered by Lemma~\ref{lem:splus}, the supply of \cite[Proposition~6.2]{Mel} is of the form $x^{1-o(1)}$, and
+we do not have $S^{+}$ for them.
+
+\subsection{Proof of Corollary~\ref{cor:least}}
+
+We write $R$ for the number of prime factors, to avoid a clash with the number $k$ of Definition~\ref{def:param}.
+Any squarefree integer with exactly $R$ prime factors is at least the product of the first $R$ primes, that is,
+at least $\ee^{\theta(p_R)}$; this is the lower bound in (a) and (b), for every pair $(a,b)$. By the prime number
+theorem, $\theta(p_R)=(1+o(1))R\log R$, and more precisely
+$\theta(p_R)=R\log R+R\log\log R-R+o(R)$ (the prime number theorem with its classical error term, and the
+expansion of $p_R$ of Cipolla; this is also used in \cite[p.~8]{WW}).
+
+\begin{proof}[Proof of Corollary~\ref{cor:least}(a)]
+Let $0<\eta<1$. A bound for some $0<\eta_0<\eta$ implies the bound for $\eta$, so we may assume $\eta<1-\alpha$.
+Apply Theorem~\ref{thm:scale} with $c=1$, $u=b$, $v=1$, $M_0=1$, $\eps=\frac12$ and this $\eta$, and let $x_0$ be
+its threshold. For an integer $R$ put $x:=R^{1/(1-\eta)}$, so that $R=x^{1-\eta}$. For $R$ large, $x\ge x_0$ and
+$x^{\alpha}\log x\le R$ (as $\alpha<1-\eta$), so $R$ is in the range of the theorem, and
+$|\cN_R(x)|\ge\exp(\frac12R\log(x/R))>1$. Let $n\in\cN_R(x)$. As in the proof of Theorem~\ref{thm:ab}(i), every
+prime factor of $n$ exceeds $\sqrt x>2|ab|$ for large $R$, so $n$ is squarefree with $R\ge2$ prime factors,
+composite, prime to $2ab$, $n>|b|$, and $|p-a|$ divides $n-b$ for every prime $p\mid n$; so $n$ is an
+$(a,b)$-Carmichael number prime to $2ab$ with exactly $R$ prime factors, and $n\le x^{R}$. Hence $S_{a,b}(R)$
+exists and $\log S_{a,b}(R)\le R\log x=R\log R/(1-\eta)$. With the lower bound this is the displayed inequality.
+Since $\theta(p_R)/(R\log R)\to1$, the $\limsup$ of $\log S_{a,b}(R)/(R\log R)$ is at most $1/(1-\eta)$ for every
+$0<\eta<1$, and its $\liminf$ is at least $1$; so the limit is $1$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:least}(b)]
+Let $C>C_{\mathrm{BH}}$ be real. By Lemma~\ref{lem:splus} with $e=|b|$, $S^{+}(1,a,|b|;\alpha,C)$ holds for
+$\alpha=0.2961<\frac12$, and so $S(1,a,|b|;\alpha)$ holds; we apply Theorem~\ref{thm:far} with $c=1$, $u=b$,
+$v=1$, $M_0=1$. Write $\lambda=\log x$. For large $x$ we have $N\ge x/\lambda^{C}$; then
+$K=135x/(N\lambda)\le135\lambda^{C-1}$ and $k=\lceil6\log(300K^{+})\rceil\le6\log(300\cdot135)+6(C-1)\log\lambda+1
+\le6(C-1)\log\lambda+65=:k^{*}(x)$, and $n'=N-3k\ge N/2\ge x/(2\lambda^{C})$, since $N\ge6k$ for large $x$. So
+\[
+0.015\,\frac{n'}{k}\ \ge\ g(x):=\frac{0.015\,x}{2\lambda^{C}\bigl(6(C-1)\log\lambda+65\bigr)} .
+\]
+The function $g$ is continuous and strictly increasing for large $x$, and tends to infinity; for each large
+integer $R$ let $x=x_R$ be the number, in a half-line on which $g$ increases, with $g(x_R)=R$ ($k$ itself need not
+be monotone in $x$, which is why $x_R$ is defined through $g$). Then $x_R\to\infty$, $R\ge x_R^{\alpha}\log x_R$ for large
+$R$, and $R\le0.015\,n'/k$ at $x_R$, so by Theorem~\ref{thm:far} the set $\cN_R(x_R)$ is non-empty for large
+$R$. As in part~(a), an element of it is an $(a,b)$-Carmichael number prime to $2ab$ with exactly $R$ prime
+factors, at most $x_R^{R}$. So $S_{a,b}(R)$ exists and $\log S_{a,b}(R)\le R\log x_R$.
+
+From $g(x_R)=R$ we get $\log x_R=\log R+C\log\lambda_R+\log\bigl(6(C-1)\log\lambda_R+65\bigr)+\log(2/0.015)$ with
+$\lambda_R:=\log x_R$. Since $x_R^{1/2}\le R\le x_R$ for large $R$, $\lambda_R=\log R+O(\log\log R)$, so
+$\log\lambda_R=\log\log R+o(1)$ and
+\[
+\log x_R=\log R+C\log\log R+O(\log\log\log R),
+\]
+(the $O$ would be $O(1)$ for a supply with $C=1$; here $C>C_{\mathrm{BH}}\ge1$). With $\theta(p_R)=R\log R+R\log\log R-R+o(R)$ this gives
+\begin{align*}
+\log S_{a,b}(R)-\theta(p_R)\ &\le\ R\log x_R-\theta(p_R)\\
+&=\ (C-1)R\log\log R+O(R\log\log\log R).
+\end{align*}
+So $\limsup\bigl(\log S_{a,b}(R)-\theta(p_R)\bigr)/(R\log\log R)\le C-1$ for every $C>C_{\mathrm{BH}}$, which is
+the upper bound of (b). The proof uses only $S^{+}(1,a,|b|;\alpha,C)$ for the constant $C$ that appears.
+\end{proof}
+
+\subsection{Proof of Corollary~\ref{cor:extremal}}
+
+\begin{proof}
+\emph{The unconditional inequalities.} Let $n$ be squarefree with $\omega(n)=r$. Then $n\ge\ee^{\theta(p_r)}$, so
+$\log n\ge\theta(p_r)=(1+o(1))r\log r$ as $r\to\infty$, which gives $\omega(n)\le(1+o(1))\log n/\log\log n$ as
+$n\to\infty$; so $\limsup\le1$. Next, all prime factors of $n$ are at most $\Pp(n)$, so
+$\log n\le\theta(\Pp(n))\le\Pp(n)\log4$ (Chebyshev's bound, \cite[Chapter~XXII]{HW}), and so
+$\log\Pp(n)\ge\log\log n-\log\log4$; so $\liminf\ge1$.
+
+\emph{The inequalities that rest on GRH.} By Lemma~\ref{lem:supply}(a) with $a=e=1$, $S(1,1,1;0.2961)$ holds,
+and $0.2961<\frac12$. Let $0<\eta<1-0.2961$. Exactly as in the proof of Corollary~\ref{cor:least}(a), with
+$a=b=1$, $\eps=\frac12$ and $x:=k^{1/(1-\eta)}$, for every large integer $k$ there is a Carmichael number $n_k$
+with $\omega(n_k)=k$, all prime factors in $(\sqrt x,x]$, and $n_k\le x^k$. Then
+$\log n_k\le k\log x=k\log k/(1-\eta)$, and $\log n_k\ge\theta(p_k)\ge k$ for large $k$, so
+$\log\log n_k\ge\log k$. Hence
+\begin{align*}
+\frac{\omega(n_k)\log\log n_k}{\log n_k}\ &\ge\ \frac{k\log k}{k\log k/(1-\eta)}=1-\eta,\\
+\frac{\log\Pp(n_k)}{\log\log n_k}\ &\le\ \frac{\log x}{\log k}=\frac1{1-\eta}.
+\end{align*}
+The numbers $n_k$ tend to infinity with $k$. So $\limsup\ge1-\eta$ and $\liminf\le1/(1-\eta)$ for every such
+$\eta$; letting $\eta\to0$ gives $\limsup\ge1$ and $\liminf\le1$.
+\end{proof}
+
+%===========================================================================================
+\section{Formal verification}\label{sec:formal}
+
+The statements of Theorems~\ref{thm:scale} (in two forms; see the end of this section), \ref{thm:range},
+\ref{thm:ab}, \ref{thm:factor}, Corollaries~\ref{cor:large}, \ref{cor:2b}, \ref{cor:least} and~\ref{cor:extremal},
+Lemmas~\ref{lem:binom}(i), \ref{lem:mean}, \ref{lem:corr} and Proposition~\ref{prop:fourier} have been
+written in Lean~4 (version~4.33.1, with Mathlib), together with the definitions they use: the set
+$\cN_R(x)$ of Definition~\ref{def:N}, the count $C_{a,b}(T;R)$, the probability of
+Proposition~\ref{prop:fourier}, and the functions $\Phi_\chi$. They form, with the statement of the theorem of
+Larsen and Wright \cite[Theorem~1]{LW} and the two computational results of \cite{AGHS} quoted in
+Section~\ref{sec:intro}, a project of twenty theorems of the Prove2Me platform, in the namespace
+\tn{ABCarmichaelOmega}: the thirteen with which the project was submitted, and seven added to it on 25 December
+2026 for the statements of this version. The project imports the definitions of the formal
+version of \cite{Mel} ($(a,b)$-Carmichael numbers, the statement GRH, the supplies $S(c,a,e;\alpha)$,
+admissible primes and the exceptional set $\cX$), and the statements of Lemmas~\ref{lem:binom}(ii),
+\ref{lem:few} and~\ref{lem:supply} are theorems of the platform that were proved earlier, in
+particular for \cite{Mel}. The formal statements were compared
+with the hand proofs from which this paper is written, and with the sources for the results of other
+authors, by sessions that had not written them; the correspondence in Table~\ref{tab:formal} was then checked
+statement by statement against the Lean statements and the text of this paper, by the session that wrote the
+text; two later reviews compared the rows for the results of this paper again, and not the three rows for
+results cited from other authors. The seven statements added later were compared with this version, before any
+proof of them was written, by a review of their Lean statements by a session that had not written them; their
+rows in Table~\ref{tab:formal} are those of that review.
+
+\emph{As of 25 December 2026 (04:58 UTC), eighteen of the twenty theorems of the project are proved on the
+platform, that is, accepted by its verifier, and two are not.} The eighteen are the theorems of
+Table~\ref{tab:formal} in the namespace \tn{ABCarmichaelOmega} other than the two computational results of
+\cite{AGHS}; among them are the formal statements of Theorems~\ref{thm:scale} (in both forms), \ref{thm:range},
+\ref{thm:ab}(i)--(iii), \ref{thm:factor} and of Corollaries~\ref{cor:2b}, \ref{cor:least} and~\ref{cor:extremal}. The two that are not proved are those computational results: the paper \cite{AGHS} prints
+no factorisations, so that no formal proof of them is in reach. The proofs are divided into forty-two auxiliary theorems of the project, all proved; in all, sixty
+proofs were submitted, and sixty were accepted. The platform's status for the project as a whole reads
+Proved, although those two theorems remain open. The project and its auxiliary theorems were made public
+on the platform on 25 December 2026; the seven theorems added that day were proved before they were made
+public, and were made public with their proofs. Lemmas~\ref{lem:Qmean}, \ref{lem:eventually},
+\ref{lem:conseq}, \ref{lem:upper}, \ref{lem:weak}, \ref{lem:splus} and Theorems~\ref{thm:core}, \ref{thm:far}
+have no formal statement of their own; parts of some of them, or steps of their proofs, are among the auxiliary
+theorems. Lemma~\ref{lem:grh} also has no formal statement in this form: the formal version of \cite{Mel} has a theorem
+for its Lemma~3.1 in a more general form, with the main term written as an integral, and the project does not
+state the lemma in the form (3.5), (3.6).
+
+The formal proofs were written by the AI systems named in the disclosure below, at the author's direction,
+against the statements of a draft of the project; the project was submitted with those statements unchanged, so
+the proofs changed none of them. The same holds for the seven statements added later: they were published as
+that review left them, before their proofs. The proofs
+also rest on Mathlib and on public theorems of other projects of the platform, some of them written by others.
+For the project's own statements, this is a machine check of the mathematics by systems that also wrote it, not
+a reading by other people. Before submission, a review by a model session that had taken no part in writing the
+proofs examined thirty-one of the thirty-two: all but the proof of the Larsen--Wright statement, which was
+written later and was not part of that review. It found the chain of imports closed (every theorem imported is
+a theorem of the project or a proved public theorem, and there is no cycle) and the proofs in the order of
+dependencies of the hand proofs, with recorded deviations in numerical constants only; a text search of their
+sources, with comments removed, found no use of \tn{sorry}, \tn{native\_decide}, \tn{axiom}, \tn{implemented\_by}
+or similar commands (three of the files raise Lean's heartbeat limit); and it matched each of the thirty-one, by
+its checksum, to the record of a compilation made by the session that wrote the proofs, in which each compiled with
+the standard Lean toolchain (version~4.33.1) and Mathlib against the statements of the theorems it imports. The proofs that the platform now holds are
+identical, text for text, to the files so reviewed and, for the Larsen--Wright statement, to the file submitted.
+The twenty-eight proofs of the seven theorems added later and of their twenty-one auxiliary theorems were not
+reviewed in this way. Each was compiled before submission with the same toolchain against the statements of the
+theorems it imports, a text search of each found none of the commands listed above (four of them raise Lean's
+heartbeat limit), and the platform's verifier accepted each at its first submission (seven of them, reductions to
+imported theorems, as sketches that became proofs when those theorems were proved); the files it holds are
+identical to those compiled. A model session that had not written them compared their explanations, and the
+natural-language statements of the auxiliary theorems, with the Lean statements; the texts were corrected
+before they were made public.
+
+\emph{What the proved statements rest on.} In the formal statements GRH is an explicit hypothesis, the
+statement of GRH of the formal version of \cite{Mel}: $L(s,\chi)\ne0$ for every Dirichlet character $\chi$
+and every $s$ with $\re s>\frac12$, the point $s=1$ being excepted when $\chi$ is principal. Three of the
+eighteen proved theorems rest on the platform's formal proof of GRH, which has not been refereed.
+\begin{itemize}
+\item The formal proof of Theorem~\ref{thm:ab}(iii) imports the theorem stating Lemma~\ref{lem:supply}(a).
+The platform's proof of that theorem is the route described in \cite[Section~10]{Mel}: it passes through the
+platform's formal proof of GRH and a formalisation of a theorem of Hughes, and not through the theorems of Baker
+and Harman and of Lichtman. So the formal count of Theorem~\ref{thm:ab}(iii) rests on that proof.
+\item The formal proof of Corollary~\ref{cor:2b} imports the same theorem for its lower bound, and so rests on
+that proof in the same way. Its upper bound does not use the hypothesis GRH.
+\item The formal proof of the Larsen--Wright statement is not their proof. Their theorem is unconditional and is
+proved by another construction. The formal proof deduces it from the formal count of Theorem~\ref{thm:ab}(ii) at
+$a=b=1$, from the theorem of the platform that a number is a Carmichael number if and only if it is a
+$(1,1)$-Carmichael number, and from the platform's formal proof of GRH, which discharges the hypothesis of that
+count. It therefore holds only as far as that proof does.
+\end{itemize}
+The other fifteen proved theorems take GRH as an explicit hypothesis or do not need it. This was checked by a
+walk of their full dependency closures, which follows the accepted proofs, the theorems that the statements import
+and the theorems that definition files import: none of the fifteen, and none of the forty-two auxiliary theorems,
+has the platform's formal proof of GRH in its closure. These fifty-seven theorems were also compiled outside the
+platform, with the standard Lean toolchain (version~4.33.1) and Mathlib and with every platform theorem and
+definition on which they rest (158 theorems of the platform, the fifty-seven included, and 24 definition files), with no error; each depends on the axioms \tn{propext},
+\tn{Classical.choice} and \tn{Quot.sound} only. The three theorems that rest on the platform's formal proof of GRH
+were not compiled outside the platform. The walk and the compilation were made by a model session that had taken
+no part in writing the proofs, for the first thirteen theorems and their auxiliary theorems and again, in the same
+way, for the twenty-eight added later. The project's page on the platform is \url{https://prove2.me/missions/b6c50f1a-86a4-429c-8c5c-cc563437ce8e}. The Lean files of these statements and proofs are in the public repository
+\url{https://github.com/vincentmele/math-proofs} (folders \texttt{lean/} and \texttt{prove2me/abcarmichael-omega/}):
+for the fifty-seven with every platform theorem and definition they rest on, for the three that rest on the
+platform's formal proof of GRH their statements and accepted proofs only, and for the two computational results
+of \cite{AGHS} their statements.
+
+Table~\ref{tab:formal} gives, for each statement that has one, its formal name and status. ``Same'' means that the
+formal statement says what the statement of this paper says, with the conventions of Lean (natural numbers;
+$\omega(n)$ written as the number of prime factors; ``for all large $x$'' written with an explicit
+threshold; counts as cardinalities of finite sets; $\eps>0$ throughout).
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Formal name & Relation; status\\
+\midrule
+Theorem~\ref{thm:scale} & \tn{scale\_count\_wide} & same; proved\\
+ & \tn{scale\_count} & the case $\eta=\alpha$; proved\\
+Corollary~\ref{cor:large} & \tn{counting\_proposition\_exact} & same; proved\\
+Theorem~\ref{thm:ab}(i) & \tn{count\_of\_supply} & same; proved\\
+Theorem~\ref{thm:ab}(ii) & \tn{count\_beta0} & same; proved\\
+Theorem~\ref{thm:ab}(iii) & \tn{count\_rad} & same; proved$^{\S}$\\
+Theorem~\ref{thm:factor} & \tn{prescribed\_factor} & same; proved\\
+Theorem~\ref{thm:range} & \tn{whole\_range\_count} & same; proved\\
+Corollary~\ref{cor:2b} & \tn{conj2b\_in\_range} & same; proved$^{\S}$\\
+Corollary~\ref{cor:least}(a) & \tn{least\_exact\_omega} & same; proved\\
+ & \tn{least\_exact\_omega\_parity} & $a$ even or $b$ odd; proved\\
+Corollary~\ref{cor:least}(b) & \tn{least\_exact\_omega\_log\_loss} & form of its proof$^{\|}$; proved\\
+Corollary~\ref{cor:extremal} & \tn{extremal\_carmichael} & same; proved\\
+Lemma~\ref{lem:few} & \tn{ABCarmichael.few\_exceptional} & same$^{*}$; earlier$^{\dagger}$\\
+Lemma~\ref{lem:supply}(a) & \tn{ABCarmichael.published\_supply} & same; earlier$^{\dagger}$\\
+Lemma~\ref{lem:supply}(b) & \tn{ABCarmichael.supply\_corollary} & its part (a); earlier$^{\dagger}$\\
+Lemma~\ref{lem:binom}(i) & \tn{binomial\_mode} & same; proved\\
+Lemma~\ref{lem:binom}(ii) & \tn{mme\_two\_pow\_le\_succ\_mul\_}\\
+ & \quad\tn{central\_choose} & same; earlier$^{\dagger}$\\
+Lemma~\ref{lem:mean} & \tn{mean\_of\_product} & same; proved\\
+Lemma~\ref{lem:corr} & \tn{weighted\_correction\_primes} & same$^{*}$; proved\\
+Proposition~\ref{prop:fourier} & \tn{exact\_size\_fourier} & same; proved\\
+\cite[Theorem~1]{LW} & \tn{larsen\_wright\_theorem\_1} & cited$^{\ddagger}$; proved$^{\P}$\\
+\cite{AGHS}, every $k\le19\,565\,220$ & \tn{aghs\_every\_k} & cited$^{\ddagger}$; not proved\\
+\cite{AGHS}, $10\,333\,229\,505$ factors & \tn{aghs\_10333229505\_factors} & cited$^{\ddagger}$; not proved\\
+\bottomrule
+\end{tabular}
+\caption{The formal counterparts of the statements of this paper, with their status on 25 December 2026,
+04:58 UTC (``proved'': accepted by the verifier of the platform; the forty-two auxiliary theorems, whose names are
+internal labels, are not listed). The names are in the namespace
+\tn{ABCarmichaelOmega}, except those shown with another prefix and \tn{mme\_two\_pow\_le\_succ\_mul\_central\_choose},
+which are theorems of earlier projects of the platform. ``Same$^{*}$'': the absolute constants $C_1$, $X_0$ of
+Section~\ref{ss:setting} appear in the formal statement as ``there are $C_1\ge1$ and $X_0$ such that'', in
+front of the statement. $^{\dagger}$A theorem proved on the platform in an earlier project.
+$^{\ddagger}$A statement of other authors, not used here. $^{\S}$The formal proof rests on the platform's
+formal proof of GRH (see the text). $^{\P}$The formal proof is not the proof of \cite{LW} and rests on the
+platform's formal proof of GRH (see the text); it was not part of the review before submission. $^{\|}$Part (b)
+in the form of its proof: with the supply $S^{+}(1,a,|b|;\alpha,C)$ of Definition~\ref{def:splus} as a hypothesis,
+in place of Lemma~\ref{lem:splus}.}\label{tab:formal}
+\end{table}
+
+\emph{This version.} The statements of this version that are new are Theorem~\ref{thm:far}, Lemmas~\ref{lem:weak}
+and~\ref{lem:splus}, and Corollaries~\ref{cor:least} and~\ref{cor:extremal}; Theorems~\ref{thm:scale},
+\ref{thm:core}, \ref{thm:range}, Lemma~\ref{lem:eventually} and Corollary~\ref{cor:2b} are changed, as is
+Definition~\ref{def:param} (the upper end of the range of $R$ is $x^{1-\eta}$ and not $x^{1-\alpha}$, and the
+interval of Corollary~\ref{cor:2b} is $(\alpha_0,1)$ and not $(\alpha_0,1-\alpha_0)$). Theorems~\ref{thm:scale}
+and~\ref{thm:range} and Corollaries~\ref{cor:2b}, \ref{cor:least} and~\ref{cor:extremal} are stated and proved in
+Lean as described above, Corollary~\ref{cor:least}(b) in the form of its proof; Theorem~\ref{thm:far},
+Lemmas~\ref{lem:weak}, \ref{lem:splus}, \ref{lem:eventually} and Theorem~\ref{thm:core} have no formal statement
+of their own. The formal theorem \tn{scale\_count}, with the upper end $x^{1-\alpha}$, is the case $\eta=\alpha$ of
+Theorem~\ref{thm:scale}, the form in which the project was submitted; \tn{scale\_count\_wide} is
+Theorem~\ref{thm:scale} as stated here.
+
+\clearpage
+\section*{AI assistance disclosure}
+
+This work was carried out with Anthropic's Claude models, working as research agents under the
+author's direction. The models proposed the arguments, wrote the proofs and the text, checked the
+numerical constants of the proofs with PARI/GP, wrote the Lean formalisations described in
+Section~\ref{sec:formal}, which were submitted to the Prove2Me platform at the author's direction, and
+reviewed one another's work in separate sessions. The author set the questions, directed the work and is responsible for the content. The proofs, in the form from which this
+paper was written, have been checked by an independent model session; they have not been refereed.
+
+\begin{thebibliography}{99}
+
+\bibitem{AGHS} W.~R. Alford, J.~Grantham, S.~Hayman and A.~Shallue, \emph{Constructing Carmichael
+numbers through improved subset-product algorithms}, Math. Comp. \textbf{83} (2014), 899--915;
+arXiv:1203.6664v2.
+
+\bibitem{AGP} W.~R. Alford, A.~Granville and C.~Pomerance, \emph{There are infinitely many
+Carmichael numbers}, Ann. of Math. (2) \textbf{139} (1994), 703--722.
+
+\bibitem{Alp} L.~Alp\"oge, untitled remark announcing a proof of the Riemann hypothesis and of the
+generalised Riemann hypothesis, formalised in Lean, 20 November 2026,
+\url{https://alpo.ge/remark.pdf}.
+
+\bibitem{BCV} J.-B. Baillon, R. Cominetti and J. Vaisman, \emph{A sharp uniform bound for the distribution
+of sums of Bernoulli trials}, Combin. Probab. Comput. \textbf{25} (2016), 352--361; arXiv:0806.2350v4.
+
+\bibitem{BH} R.~C. Baker and G.~Harman, \emph{Shifted primes without large prime factors}, Acta
+Arith. \textbf{83} (1998), 331--361.
+
+\bibitem{Cap} D.~Cappello, \emph{Counting Williams numbers for almost all weights}, preprint,
+Hexagon 2612.06002v1, 22 December 2026.
+
+\bibitem{GC} A.~Granville with Claude, \emph{The number of Carmichael numbers up to $x$}, preprint,
+arXiv:2612.25606v2, 18 December 2026.
+
+\bibitem{GP} A.~Granville and C.~Pomerance, \emph{Two contradictory conjectures concerning Carmichael
+numbers}, Math. Comp. \textbf{71} (2002), 883--908.
+
+\bibitem{HW} G.~H. Hardy and E.~M. Wright, \emph{An Introduction to the Theory of Numbers}, 6th
+ed., Oxford University Press, 2008.
+
+\bibitem{Hug} S.~D. Hughes, \emph{Two-point Chowla and multiplicative functions at shifted primes},
+preprint, arXiv:2612.15815v1, 9 December 2026.
+
+\bibitem{KKHH} J.~Kohlmeyer, L.~Kruer, W.~Howe and G.~Huffman, \emph{erdos1057-lean}, Lean~4
+formalisation, GitHub repository \texttt{JENW1N/erdos1057-lean}, commit \texttt{fd7bc2c}, with the
+account \emph{Erd\H{o}s 1057 / JSP-000877: mathematical account of the submitted proof}, Hexagon
+2611.00755v1, 2026.
+
+\bibitem{Kor} A.~Korselt, \emph{Probl\`eme chinois}, L'Interm\'ediaire des Math\'ematiciens
+\textbf{6} (1899), 142--143.
+
+\bibitem{Lar23} D.~Larsen, \emph{Bertrand's postulate for Carmichael numbers}, Int. Math. Res. Not.
+IMRN 2023, 13072--13098.
+
+\bibitem{LW} D.~Larsen and T.~Wright, \emph{Carmichael numbers with a specified number of prime
+factors}, Integers \textbf{26A} (2026), \#A15 (Proceedings of the Integers Conference 2025);
+arXiv:2510.16632v1.
+
+\bibitem{Lic} J.~D. Lichtman, \emph{Primes in arithmetic progressions to large moduli, and shifted
+primes without large prime factors}, preprint, arXiv:2211.09641v1, 2022.
+
+\bibitem{Mel} V.~Mele, \emph{On a question of Alford, Granville and Pomerance}, preprint, version of 25 December 2026, \href{https://doi.org/10.5281/zenodo.25622085}{doi:10.5281/zenodo.25622085}.
+
+\bibitem{Pad} J.~S. Padhi, \emph{The least Carmichael multiple of an integer}, preprint,
+Hexagon 2612.03197v1, 17 December 2026.
+
+\bibitem{Pin} R.~G.~E. Pinch, \emph{The Carmichael numbers up to $10^{15}$}, Math. Comp.
+\textbf{61} (1993), 381--391.
+
+\bibitem{Pin06} R.~G.~E. Pinch, \emph{The Carmichael numbers up to $10^{18}$}, preprint,
+arXiv:math/0604376v1, 17 April 2006.
+
+\bibitem{Shu} J.~M. Shunia, \emph{Infinitely many Williams numbers}, preprint, Hexagon 2612.04961v2,
+20 December 2026.
+
+\bibitem{WW} J. Webster and S. Webster, \emph{The least Carmichael numbers with $k$ prime factors},
+preprint, arXiv:2611.21013v1, 16 November 2026.
+
+\bibitem{W16} T.~Wright, \emph{Factors of Carmichael numbers and a weak $k$-tuples conjecture}, J. Aust.
+Math. Soc. \textbf{100} (2016), 421--429.
+
+\bibitem{W24} T.~Wright, \emph{Carmichael numbers with a prime number of prime factors}, Integers
+\textbf{24} (2024), \#A97; arXiv:2206.07254v2.
+
+\end{thebibliography}
+
+\end{document}

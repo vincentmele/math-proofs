@@ -1,0 +1,1301 @@
+{
+ "paper": "2026-prescribed-omega",
+ "mission_id": "b6c50f1a-86a4-429c-8c5c-cc563437ce8e",
+ "proposal_id": "54d22b2c-7c98-46c5-a156-0bc4470c0b98",
+ "mission_name": "$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH",
+ "namespace": "ABCarmichaelOmega",
+ "exported": "2026-12-25 04:58 UTC (GET only)",
+ "visibility": "public",
+ "release_requested_at": "2026-12-25T01:20:26.903982+00:00",
+ "items": [
+  {
+   "name": "ABCarmichaelOmega.scale_count",
+   "theorem_id": "fded2fad-28aa-5d6d-a255-63b28fcdcb66",
+   "role": "goal",
+   "title": "The count at one scale with exactly $R$ distinct prime factors, from a supply, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8b4b09c7-5ccb-4953-8460-5dfaeeb7eec0",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:08:26.172483+00:00"
+    }
+   ],
+   "used_submission": "8b4b09c7-5ccb-4953-8460-5dfaeeb7eec0",
+   "imports_platform_theorems": [
+    "ABCarmichael_p186cp_log_lcm",
+    "ABCarmichaelOmega_p212e_engine",
+    "ABCarmichaelOmega_p212e_facts_a",
+    "ABCarmichaelOmega_p212e_facts_b",
+    "ABCarmichaelOmega_p212e_arith",
+    "ABCarmichaelOmega_p212e_assemble"
+   ],
+   "lines": 92,
+   "label": "Goal 1"
+  },
+  {
+   "name": "ABCarmichaelOmega.count_of_supply",
+   "theorem_id": "8dcbd8a3-d38a-5635-97b8-def682dbd59b",
+   "role": "goal",
+   "title": "$(a,b)$-Carmichael numbers with exactly $R$ distinct prime factors, from a supply, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "d9df5f25-3609-414b-af4d-ffbb77373c3e",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:11:12.367487+00:00"
+    }
+   ],
+   "used_submission": "d9df5f25-3609-414b-af4d-ffbb77373c3e",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_counting_proposition_exact"
+   ],
+   "lines": 71,
+   "label": "Goal 2"
+  },
+  {
+   "name": "ABCarmichaelOmega.count_beta0",
+   "theorem_id": "857e512f-4186-5672-b985-435c9bdbf451",
+   "role": "goal",
+   "title": "$(a,b)$-Carmichael numbers with exactly $R$ distinct prime factors for every large $R$, when $a$ is even or $b$ is odd, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8d972ae7-9abe-4f26-9372-0a279748339d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:12:14.901004+00:00"
+    }
+   ],
+   "used_submission": "8d972ae7-9abe-4f26-9372-0a279748339d",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_count_of_supply",
+    "ABCarmichael_supply_corollary"
+   ],
+   "lines": 70,
+   "label": "Goal 3"
+  },
+  {
+   "name": "ABCarmichaelOmega.count_rad",
+   "theorem_id": "c72b96ef-997f-5012-bd10-0e5cf6abcb27",
+   "role": "goal",
+   "title": "$(a,b)$-Carmichael numbers with exactly $R$ distinct prime factors when every prime factor of $b$ divides $a$: exponents $0.2961$ and $15/(32\\sqrt e)$, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "21b532c8-bcc3-45c5-806c-86c53c5c4e83",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:13:16.874841+00:00"
+    }
+   ],
+   "used_submission": "21b532c8-bcc3-45c5-806c-86c53c5c4e83",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_count_of_supply",
+    "ABCarmichael_published_supply"
+   ],
+   "lines": 38,
+   "label": "Goal 4"
+  },
+  {
+   "name": "ABCarmichaelOmega.prescribed_factor",
+   "theorem_id": "baf4dd2f-6cd5-565a-b227-a07ff4c7155d",
+   "role": "goal",
+   "title": "$(a,b)$-Carmichael numbers divisible by a prescribed $m_0$ with exactly $\\omega(m_0)+R$ distinct prime factors, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "4bca692e-81dc-4427-8faf-559549f4b538",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:14:18.990478+00:00"
+    }
+   ],
+   "used_submission": "4bca692e-81dc-4427-8faf-559549f4b538",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_counting_proposition_exact",
+    "ABCarmichael_supply_corollary"
+   ],
+   "lines": 166,
+   "label": "Goal 5"
+  },
+  {
+   "name": "ABCarmichaelOmega.binomial_mode",
+   "theorem_id": "03a1c384-65fc-5b92-9bc5-e564e3cde038",
+   "role": "milestone",
+   "title": "The mode of a binomial law: $\\binom nm\\rho^m(1-\\rho)^{n-m}\\ge 3/(20\\sqrt m)$ for $\\rho=m/n$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "b9681eba-cab7-44c2-af2d-29b9c50b4e65",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:40:47.325798+00:00"
+    }
+   ],
+   "used_submission": "b9681eba-cab7-44c2-af2d-29b9c50b4e65",
+   "imports_platform_theorems": [],
+   "lines": 209,
+   "label": "M1"
+  },
+  {
+   "name": "ABCarmichaelOmega.mean_of_product",
+   "theorem_id": "4667e299-d154-5625-82dc-c76a38fd57b6",
+   "role": "milestone",
+   "title": "The mean over the phase of a product $\\prod_i|1-\\rho+\\rho z_ie(\\theta)|$ with $|z_i|\\le1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "1f8be9d8-a624-4e69-97ec-6e5a74ff0408",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:51:33.813361+00:00"
+    }
+   ],
+   "used_submission": "1f8be9d8-a624-4e69-97ec-6e5a74ff0408",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p212b_one_factor",
+    "ABCarmichaelOmega_p212b_gaussian"
+   ],
+   "lines": 78,
+   "label": "M3"
+  },
+  {
+   "name": "ABCarmichaelOmega.weighted_correction_primes",
+   "theorem_id": "e24f9dfa-2e38-53df-8fc0-5260df1a1c74",
+   "role": "milestone",
+   "title": "Correction primes with weights, uniformly in the phase",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "fbf5ec51-302a-44ef-9cb1-ad67566d9aab",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:43:53.578213+00:00"
+    }
+   ],
+   "used_submission": "fbf5ec51-302a-44ef-9cb1-ad67566d9aab",
+   "imports_platform_theorems": [
+    "NearCubicPrimality_uniform_character_prime_count",
+    "ABCarmichael_p186cq_window",
+    "ABCarmichael_p186cq_Q_lower",
+    "ABCarmichael_p186cq_Q_small",
+    "ABCarmichaelOmega_p212c_weighted_selection"
+   ],
+   "lines": 269,
+   "label": "M5"
+  },
+  {
+   "name": "ABCarmichaelOmega.exact_size_fourier",
+   "theorem_id": "48de7513-c598-52e1-b3eb-deff23c422de",
+   "role": "milestone",
+   "title": "Subset products in a residue class with a prescribed number of factors",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "51396ab5-a661-4535-914d-7a37446e0ce0",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:49:06.416529+00:00"
+    }
+   ],
+   "used_submission": "51396ab5-a661-4535-914d-7a37446e0ce0",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p212d_size_integral",
+    "ABCarmichaelOmega_p212d_size_orthogonality",
+    "ABCarmichaelOmega_p212d_main_term",
+    "ABCarmichaelOmega_p212d_class_b",
+    "ABCarmichaelOmega_p212d_class_c"
+   ],
+   "lines": 340,
+   "label": "M6"
+  },
+  {
+   "name": "ABCarmichaelOmega.counting_proposition_exact",
+   "theorem_id": "a6ea7f35-feaf-5085-b7fc-b4fed1a4dffd",
+   "role": "milestone",
+   "title": "The counting proposition with exactly $R$ distinct prime factors, for every large $R$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8daed520-252d-4dec-b78b-835b57d42e61",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:09:48.817483+00:00"
+    }
+   ],
+   "used_submission": "8daed520-252d-4dec-b78b-835b57d42e61",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_scale_count"
+   ],
+   "lines": 237,
+   "label": "M7"
+  },
+  {
+   "name": "ABCarmichaelOmega.larsen_wright_theorem_1",
+   "theorem_id": "e24b1d6a-0b4b-5694-9568-0c3757d970af",
+   "role": "milestone",
+   "title": "Larsen–Wright, Theorem 1 — Carmichael numbers with exactly $R$ prime factors for all sufficiently large $R$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "79ef2d9a-3618-4bbd-9a3f-d1eef535e4b7",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:48:30.106229+00:00"
+    }
+   ],
+   "used_submission": "79ef2d9a-3618-4bbd-9a3f-d1eef535e4b7",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_count_beta0",
+    "CarmichaelShort_carmichael_iff_one_one",
+    "GRH_grh_critical_line_iff",
+    "OAI_NumberTheory_GRH_generalized_riemann_hypothesis"
+   ],
+   "lines": 48,
+   "label": "C1 (cited)"
+  },
+  {
+   "name": "ABCarmichaelOmega.aghs_every_k",
+   "theorem_id": "4f5d0baf-38a8-5ac1-b1a7-e2dc0433cbbd",
+   "role": "milestone",
+   "title": "Alford–Grantham–Hayman–Shallue — Carmichael numbers with $k$ prime factors for every $k$ between $3$ and $19{,}565{,}220$",
+   "status_at_export": "Open",
+   "visibility_at_export": "public",
+   "accepted_submissions": [],
+   "label": "C2 (cited)"
+  },
+  {
+   "name": "ABCarmichaelOmega.aghs_10333229505_factors",
+   "theorem_id": "c6491681-4455-51ff-90b9-69cb715cf9de",
+   "role": "milestone",
+   "title": "Alford–Grantham–Hayman–Shallue — a Carmichael number with $10{,}333{,}229{,}505$ prime factors",
+   "status_at_export": "Open",
+   "visibility_at_export": "public",
+   "accepted_submissions": [],
+   "label": "C2 (cited)"
+  },
+  {
+   "name": "ABCarmichaelOmega.scale_count_wide",
+   "theorem_id": "f53c4ab1-03b9-5685-8c8a-8250d77d943d",
+   "role": "milestone",
+   "title": "The count at one scale with exactly $R$ distinct prime factors, for $R$ up to $x^{1-\\eta}$, from a supply, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "542b33c5-1b0c-48b8-a561-136fcb9e2ecf",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:46:05.216667+00:00"
+    }
+   ],
+   "used_submission": "542b33c5-1b0c-48b8-a561-136fcb9e2ecf",
+   "imports_platform_theorems": [
+    "ABCarmichael_p186cp_log_lcm",
+    "ABCarmichaelOmega_p212e_engine",
+    "ABCarmichaelOmega_p212e_facts_a",
+    "ABCarmichaelOmega_p217a_facts_b",
+    "ABCarmichaelOmega_p217a_facts_c",
+    "ABCarmichaelOmega_p217a_arith",
+    "ABCarmichaelOmega_p217a_assemble"
+   ],
+   "lines": 98,
+   "label": "Added 1"
+  },
+  {
+   "name": "ABCarmichaelOmega.whole_range_count",
+   "theorem_id": "f89809cd-9a39-5301-9c94-6c023d0a98fd",
+   "role": "milestone",
+   "title": "Integers up to $X$ with exactly $R$ distinct prime factors, for every $R$ in a range of size $\\log X/\\log\\log X$, from a supply, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "e6378e93-31b4-43da-a9e0-9bf25fc8ab55",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:40:34.919937+00:00"
+    }
+   ],
+   "used_submission": "e6378e93-31b4-43da-a9e0-9bf25fc8ab55",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_scale_count_wide"
+   ],
+   "lines": 166,
+   "label": "Added 2"
+  },
+  {
+   "name": "ABCarmichaelOmega.conj2b_in_range",
+   "theorem_id": "19bd3883-84ea-5a6b-b3f3-da301424ab7e",
+   "role": "milestone",
+   "title": "Conjecture 2b of Granville and Pomerance on compact subsets of $(15/(32\\sqrt e),1)$, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "951c3f1e-2477-4bbe-90ff-ab4658fe783c",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:41:36.794196+00:00"
+    }
+   ],
+   "used_submission": "951c3f1e-2477-4bbe-90ff-ab4658fe783c",
+   "imports_platform_theorems": [
+    "ABCarmichael_published_supply",
+    "ABCarmichaelOmega_whole_range_count",
+    "ABCarmichaelOmega_p217c_upper_exponent"
+   ],
+   "lines": 183,
+   "label": "Added 3"
+  },
+  {
+   "name": "ABCarmichaelOmega.least_exact_omega",
+   "theorem_id": "47b909ce-c815-540a-94ac-51c42ac22629",
+   "role": "milestone",
+   "title": "The least $(a,b)$-Carmichael number with exactly $k$ distinct prime factors, from a supply, under GRH: $\\theta(p_k)\\le\\log S_{a,b}(k)\\le k\\log k/(1-\\eta)$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "56b246a3-86f5-423b-8054-180bb1c04f8d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:41:55.846482+00:00"
+    }
+   ],
+   "used_submission": "56b246a3-86f5-423b-8054-180bb1c04f8d",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p217b_lower",
+    "ABCarmichaelOmega_p217b_exists"
+   ],
+   "lines": 37,
+   "label": "Added 4"
+  },
+  {
+   "name": "ABCarmichaelOmega.least_exact_omega_parity",
+   "theorem_id": "99411dd7-cea0-56e7-95b2-ac1586212371",
+   "role": "milestone",
+   "title": "The least $(a,b)$-Carmichael number with exactly $k$ distinct prime factors when $a$ is even or $b$ is odd, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "52aecd00-58d3-4a56-8534-dc4da9bf77aa",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:42:57.864752+00:00"
+    }
+   ],
+   "used_submission": "52aecd00-58d3-4a56-8534-dc4da9bf77aa",
+   "imports_platform_theorems": [
+    "ABCarmichael_supply_corollary",
+    "ABCarmichaelOmega_least_exact_omega"
+   ],
+   "lines": 29,
+   "label": "Added 5"
+  },
+  {
+   "name": "ABCarmichaelOmega.least_exact_omega_log_loss",
+   "theorem_id": "cd9fd931-1d4f-5729-a1b6-08c8caaa1a6c",
+   "role": "milestone",
+   "title": "The least $(a,b)$-Carmichael number with exactly $k$ distinct prime factors, from a supply with a logarithmic loss, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "4093597a-f921-4b64-ae29-d52c422b1f5b",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:48:43.835727+00:00"
+    }
+   ],
+   "used_submission": "4093597a-f921-4b64-ae29-d52c422b1f5b",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p217e_far",
+    "ABCarmichaelOmega_p217e_kbound",
+    "ABCarmichaelOmega_p217e_scale",
+    "ABCarmichaelOmega_p217e_theta_ge",
+    "ABCarmichaelOmega_p217b_member",
+    "ABCarmichaelOmega_p217b_lower"
+   ],
+   "lines": 252,
+   "label": "Added 6"
+  },
+  {
+   "name": "ABCarmichaelOmega.extremal_carmichael",
+   "theorem_id": "14cdb0fe-224e-5491-8e98-cabc4d766142",
+   "role": "milestone",
+   "title": "Extremal Carmichael numbers: the largest number of prime factors and the smallest largest prime factor, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "9eb7b04d-7229-43f3-b08c-8e12673afff0",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:41:14.742956+00:00"
+    }
+   ],
+   "used_submission": "9eb7b04d-7229-43f3-b08c-8e12673afff0",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p217d_omega_upper",
+    "ABCarmichaelOmega_p217d_largest_prime_lower",
+    "ABCarmichaelOmega_p217d_carmichael_family"
+   ],
+   "lines": 80,
+   "label": "Added 7"
+  }
+ ],
+ "helpers": [
+  {
+   "name": "ABCarmichaelOmega.p212b_gaussian",
+   "theorem_id": "02b96d0e-aa2b-5d2c-bd3b-9e0148f28ca9",
+   "role": "helper (child theorem)",
+   "title": "The $N$-th power mean of $|1-\\rho+\\rho\\,e(\\theta)|$ is at most $\\sqrt{\\pi/(8\\rho(1-\\rho)N)}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "3364005e-9ea9-4636-89d3-35f02fd2d9b1",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:50:50.736016+00:00"
+    }
+   ],
+   "used_submission": "3364005e-9ea9-4636-89d3-35f02fd2d9b1",
+   "imports_platform_theorems": [],
+   "lines": 140
+  },
+  {
+   "name": "ABCarmichaelOmega.p212b_one_factor",
+   "theorem_id": "664a14d6-2069-5758-bfd1-1cdc0777db03",
+   "role": "helper (child theorem)",
+   "title": "A factor of modulus at most one does not increase the $N$-th power mean of $|1-\\rho+\\rho z\\,e(\\theta)|$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "a09113a5-fab7-4c89-afcf-e7dc5fdd2b73",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:50:08.750485+00:00"
+    }
+   ],
+   "used_submission": "a09113a5-fab7-4c89-afcf-e7dc5fdd2b73",
+   "imports_platform_theorems": [],
+   "lines": 122
+  },
+  {
+   "name": "ABCarmichaelOmega.p212c_average_good_tuple",
+   "theorem_id": "6dd23155-f078-529a-9022-77dcdbcad113",
+   "role": "helper (child theorem)",
+   "title": "Selection of k distinct, pairwise unrelated elements with a small value of an averaged functional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "de5d2c17-6162-47ef-9f20-65e21f59429a",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:41:49.324426+00:00"
+    }
+   ],
+   "used_submission": "de5d2c17-6162-47ef-9f20-65e21f59429a",
+   "imports_platform_theorems": [],
+   "lines": 232
+  },
+  {
+   "name": "ABCarmichaelOmega.p212c_weighted_selection",
+   "theorem_id": "7e327897-a224-5795-8df5-d2eb478d6936",
+   "role": "helper (child theorem)",
+   "title": "Weighted selection of k distinct, pairwise unrelated elements by averaging, with an integral over a phase",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "dff01f1c-64ad-455f-b73a-a5db04ad7184",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:42:51.304524+00:00"
+    }
+   ],
+   "used_submission": "dff01f1c-64ad-455f-b73a-a5db04ad7184",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p212c_average_good_tuple"
+   ],
+   "lines": 87
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_class_b",
+   "theorem_id": "61b619ce-cc6a-5bd6-85d3-bf284bb67ccd",
+   "role": "helper (child theorem)",
+   "title": "Pointwise bound on the product for a character whose primitive character is not exceptional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "ac84706c-6efd-4ce8-af15-d3d727ea3313",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:47:42.559651+00:00"
+    }
+   ],
+   "used_submission": "ac84706c-6efd-4ce8-af15-d3d727ea3313",
+   "imports_platform_theorems": [],
+   "lines": 135
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_class_c",
+   "theorem_id": "736e4cd4-4325-5dc4-ba29-0f81a6bd9545",
+   "role": "helper (child theorem)",
+   "title": "Pointwise comparison of the product with the weight $\\Phi_\\chi(\\theta)$ of the primitive character",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "ee26f218-5624-49de-8c05-264964336628",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:48:24.480739+00:00"
+    }
+   ],
+   "used_submission": "ee26f218-5624-49de-8c05-264964336628",
+   "imports_platform_theorems": [],
+   "lines": 85
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_main_term",
+   "theorem_id": "a85086ab-5c96-58bc-b71b-f33ae7134998",
+   "role": "helper (child theorem)",
+   "title": "A lower bound for the probability that the size is exactly $m+\\lfloor k/2\\rfloor$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "c5a0ca88-0777-4b91-9c31-18d187016e1d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:46:40.389734+00:00"
+    }
+   ],
+   "used_submission": "c5a0ca88-0777-4b91-9c31-18d187016e1d",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_binomial_mode",
+    "mme_two_pow_le_succ_mul_central_choose"
+   ],
+   "lines": 77
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_size_integral",
+   "theorem_id": "9e516cda-fdb1-5c5a-bdc1-b95744fb1377",
+   "role": "helper (child theorem)",
+   "title": "The integral of $e(-R\\theta)F(\\vartheta,\\theta)$ over $[0,1]$ as a sum over pairs of subsets",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "91f62644-7a7a-4a64-8a18-5d82629b7637",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:45:15.95285+00:00"
+    }
+   ],
+   "used_submission": "91f62644-7a7a-4a64-8a18-5d82629b7637",
+   "imports_platform_theorems": [],
+   "lines": 139
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_size_orthogonality",
+   "theorem_id": "fac7caae-cb48-53e2-a2a6-01336b2d18b1",
+   "role": "helper (child theorem)",
+   "title": "Orthogonality of the characters of $(\\mathbb Z/L)^\\times$ with the size of the pair of subsets as a second coordinate",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "a0291cac-01f4-4876-8694-c41e66c5f7af",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:45:57.820616+00:00"
+    }
+   ],
+   "used_submission": "a0291cac-01f4-4876-8694-c41e66c5f7af",
+   "imports_platform_theorems": [],
+   "lines": 74
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_arith",
+   "theorem_id": "3ad7b977-99e9-51dc-bfc5-a0e2c4890778",
+   "role": "helper (child theorem)",
+   "title": "The correction primes and the modulus at one scale",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "febb69b7-fc01-443b-88ef-a5d638f55152",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:00:31.253254+00:00"
+    }
+   ],
+   "used_submission": "febb69b7-fc01-443b-88ef-a5d638f55152",
+   "imports_platform_theorems": [
+    "ABCarmichael_p186cp_rel",
+    "ABCarmichael_p186cp_lprime",
+    "ABCarmichael_p186cp_PP",
+    "ABCarmichaelOmega_p212e_numk",
+    "ABCarmichaelOmega_p212e_numl"
+   ],
+   "lines": 468
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_assemble",
+   "theorem_id": "82d1e9ba-6638-5968-8001-e33eecef858e",
+   "role": "helper (child theorem)",
+   "title": "The count at one scale from the correction primes and the probability bound",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "92dbe673-430b-44cb-9e3e-359694977e37",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:07:02.79816+00:00"
+    }
+   ],
+   "used_submission": "92dbe673-430b-44cb-9e3e-359694977e37",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p212e_pairs",
+    "ABCarmichaelOmega_p212e_count",
+    "ABCarmichaelOmega_p212e_final"
+   ],
+   "lines": 109
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_count",
+   "theorem_id": "d1506d05-1760-55f3-9c85-b9d0380c2a46",
+   "role": "helper (child theorem)",
+   "title": "From the probability of a class with a prescribed size to the number of pairs",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "1118be16-d90d-4614-8e9f-d8aebe6654cb",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:03:16.820688+00:00"
+    }
+   ],
+   "used_submission": "1118be16-d90d-4614-8e9f-d8aebe6654cb",
+   "imports_platform_theorems": [],
+   "lines": 67
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_engine",
+   "theorem_id": "926fc651-de21-5eba-9ae5-efce3abe2f28",
+   "role": "helper (child theorem)",
+   "title": "Under GRH: correction primes after which a class and a prescribed size have probability at least $1/(10\\varphi(L')(k+1)\\sqrt m)$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "ceaec2ff-edf0-4089-8372-7e1aab532095",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:54:40.306237+00:00"
+    }
+   ],
+   "used_submission": "ceaec2ff-edf0-4089-8372-7e1aab532095",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_weighted_correction_primes",
+    "ABCarmichaelOmega_exact_size_fourier",
+    "ABCarmichael_few_exceptional",
+    "ABCarmichaelOmega_p212e_pool",
+    "ABCarmichaelOmega_p212e_sums"
+   ],
+   "lines": 186
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_facts_a",
+   "theorem_id": "cbebbc18-5f3d-5855-b65e-601bb80fed7d",
+   "role": "helper (child theorem)",
+   "title": "Inequalities between powers of $x$ and of $\\log x$ that hold for all large $x$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "cdd7823e-ad5f-4dc2-9185-cbf1fdeb8839",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:56:02.852822+00:00"
+    }
+   ],
+   "used_submission": "cdd7823e-ad5f-4dc2-9185-cbf1fdeb8839",
+   "imports_platform_theorems": [],
+   "lines": 360
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_facts_b",
+   "theorem_id": "26fedf65-6ea4-55bd-b535-06cc996ab67b",
+   "role": "helper (child theorem)",
+   "title": "The exponent inequalities of the final count hold for all large $x$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "4de704ca-4d1f-4708-a166-e7c9940c6efb",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:57:25.43887+00:00"
+    }
+   ],
+   "used_submission": "4de704ca-4d1f-4708-a166-e7c9940c6efb",
+   "imports_platform_theorems": [],
+   "lines": 133
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_final",
+   "theorem_id": "9a1048e2-bf4d-5b74-abd2-f0eeeebdbb99",
+   "role": "helper (child theorem)",
+   "title": "The exponent bookkeeping at one scale",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "5dca21da-a7ff-4afa-ac79-2942f15114e3",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:03:58.613205+00:00"
+    }
+   ],
+   "used_submission": "5dca21da-a7ff-4afa-ac79-2942f15114e3",
+   "imports_platform_theorems": [],
+   "lines": 143
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_numk",
+   "theorem_id": "0f870ad3-6831-5077-bbdf-bd0e35d51254",
+   "role": "helper (child theorem)",
+   "title": "Numerical step: the exceptional-character term is small",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "19dcbd22-54e1-4baa-bbb9-e5f2449f101c",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:58:27.371599+00:00"
+    }
+   ],
+   "used_submission": "19dcbd22-54e1-4baa-bbb9-e5f2449f101c",
+   "imports_platform_theorems": [],
+   "lines": 101
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_numl",
+   "theorem_id": "828fbf1e-c447-5d1e-9639-e70dc341aa3a",
+   "role": "helper (child theorem)",
+   "title": "Numerical step: the Fourier error term from the characters outside the exceptional set is small",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "95b552a1-8cdc-4f07-92ff-e25cebdc7a47",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:59:29.241663+00:00"
+    }
+   ],
+   "used_submission": "95b552a1-8cdc-4f07-92ff-e25cebdc7a47",
+   "imports_platform_theorems": [],
+   "lines": 81
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_pairs",
+   "theorem_id": "c5710baa-7f7f-5ae2-95bd-751ba7821cdb",
+   "role": "helper (child theorem)",
+   "title": "Pairs of subsets give distinct integers with exactly $R$ prime factors in the set",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "9cc8a6de-48bb-4a0e-a697-ab1048d21b4e",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T01:02:34.891932+00:00"
+    }
+   ],
+   "used_submission": "9cc8a6de-48bb-4a0e-a697-ab1048d21b4e",
+   "imports_platform_theorems": [],
+   "lines": 153
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_pool",
+   "theorem_id": "39b5e28c-fd8a-530e-8271-3d612833c0a6",
+   "role": "helper (child theorem)",
+   "title": "Weights of the pool of primes: continuity, sign and the mean over the phase",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "b46f4990-c40c-4ded-8290-51c0af8f6060",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:52:36.001513+00:00"
+    }
+   ],
+   "used_submission": "b46f4990-c40c-4ded-8290-51c0af8f6060",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_mean_of_product"
+   ],
+   "lines": 54
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_sums",
+   "theorem_id": "54750d55-037d-5d1e-a075-d35360855d06",
+   "role": "helper (child theorem)",
+   "title": "Sums over exceptional characters: the inclusion and the total mass",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "54f2f762-81ae-4266-8b24-e5f8b661feb2",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T00:53:38.144589+00:00"
+    }
+   ],
+   "used_submission": "54f2f762-81ae-4266-8b24-e5f8b661feb2",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p212e_pool"
+   ],
+   "lines": 89
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_arith",
+   "theorem_id": "5c7ff860-d813-5b32-a69f-c5c1b40abcb2",
+   "role": "helper (child theorem)",
+   "title": "The correction primes and the modulus at one scale, for the upper end x^(1-η)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8e680699-a3f2-479d-abd6-e0a4e03edaab",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:44:20.284861+00:00"
+    }
+   ],
+   "used_submission": "8e680699-a3f2-479d-abd6-e0a4e03edaab",
+   "imports_platform_theorems": [
+    "ABCarmichael_p186cp_rel",
+    "ABCarmichael_p186cp_lprime",
+    "ABCarmichael_p186cp_PP",
+    "ABCarmichaelOmega_p212e_numk",
+    "ABCarmichaelOmega_p212e_numl"
+   ],
+   "lines": 468
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_assemble",
+   "theorem_id": "e1c6196a-8d89-539e-be67-d34d979ec279",
+   "role": "helper (child theorem)",
+   "title": "Assembling the count at one scale, for the upper end x^(1-η)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "343caec7-a554-4f87-b40e-b5c1644e784d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:43:18.22103+00:00"
+    }
+   ],
+   "used_submission": "343caec7-a554-4f87-b40e-b5c1644e784d",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_p212e_pairs",
+    "ABCarmichaelOmega_p212e_count",
+    "ABCarmichaelOmega_p217a_final"
+   ],
+   "lines": 109
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_facts_b",
+   "theorem_id": "1a564568-a026-53cc-bd4d-89e568c513be",
+   "role": "helper (child theorem)",
+   "title": "Large scale: the thresholds of the exponent bookkeeping, for the upper end x^(1-η)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "06ae5744-e90f-41c8-a36b-5b5d197637ed",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:39:11.131087+00:00"
+    }
+   ],
+   "used_submission": "06ae5744-e90f-41c8-a36b-5b5d197637ed",
+   "imports_platform_theorems": [],
+   "lines": 133
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_facts_c",
+   "theorem_id": "6da86d22-3fa5-5af0-9a67-7707ec36ad58",
+   "role": "helper (child theorem)",
+   "title": "Large scale: the room under the upper end x^(1-η)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "606b06e6-cb8b-41ff-a18e-bd417c3c26f0",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:38:29.457678+00:00"
+    }
+   ],
+   "used_submission": "606b06e6-cb8b-41ff-a18e-bd417c3c26f0",
+   "imports_platform_theorems": [],
+   "lines": 95
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_final",
+   "theorem_id": "6d90c66e-df49-50d9-8887-0caf1732cedb",
+   "role": "helper (child theorem)",
+   "title": "The exponent bookkeeping at one scale, for the upper end x^(1-η)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "7ae91d78-e609-4601-942a-5495011f2f36",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:40:13.532855+00:00"
+    }
+   ],
+   "used_submission": "7ae91d78-e609-4601-942a-5495011f2f36",
+   "imports_platform_theorems": [],
+   "lines": 143
+  },
+  {
+   "name": "ABCarmichaelOmega.p217b_exists",
+   "theorem_id": "46207180-73b3-5f62-b27f-4f75a2c70e38",
+   "role": "helper (child theorem)",
+   "title": "From a supply: (a,b)-Carmichael numbers prime to 2ab with exactly k prime factors, at most k^(k/(1-η))",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "28315b19-8947-45e7-be4a-dd77308e7756",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:40:52.935473+00:00"
+    }
+   ],
+   "used_submission": "28315b19-8947-45e7-be4a-dd77308e7756",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_scale_count_wide",
+    "ABCarmichaelOmega_p217b_scale",
+    "ABCarmichaelOmega_p217b_member"
+   ],
+   "lines": 55
+  },
+  {
+   "name": "ABCarmichaelOmega.p217b_lower",
+   "theorem_id": "cb4bcd79-dbb4-5060-92db-55c0d8cb0be6",
+   "role": "helper (child theorem)",
+   "title": "A squarefree integer with exactly k prime factors is at least the product of the first k primes",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "b0724525-e70b-46eb-9635-1f622d3c641e",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:38:27.470787+00:00"
+    }
+   ],
+   "used_submission": "b0724525-e70b-46eb-9635-1f622d3c641e",
+   "imports_platform_theorems": [],
+   "lines": 49
+  },
+  {
+   "name": "ABCarmichaelOmega.p217b_member",
+   "theorem_id": "3a539aa9-9023-597f-ab46-54174d2d7e5c",
+   "role": "helper (child theorem)",
+   "title": "A member of the set of integers at one scale is an (a,b)-Carmichael number prime to 2ab, below x^R",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8da1ecb0-fc0e-4053-b114-8f2adcf06ecd",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:40:11.037215+00:00"
+    }
+   ],
+   "used_submission": "8da1ecb0-fc0e-4053-b114-8f2adcf06ecd",
+   "imports_platform_theorems": [],
+   "lines": 68
+  },
+  {
+   "name": "ABCarmichaelOmega.p217b_scale",
+   "theorem_id": "7a92383c-70b5-597c-8592-a790f9359890",
+   "role": "helper (child theorem)",
+   "title": "The scale x = k^(1/(1-η')) for k large: the four inequalities needed by the count at one scale",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "2e68df53-a617-4e0e-b433-a4af5374d28b",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:39:09.094804+00:00"
+    }
+   ],
+   "used_submission": "2e68df53-a617-4e0e-b433-a4af5374d28b",
+   "imports_platform_theorems": [],
+   "lines": 60
+  },
+  {
+   "name": "ABCarmichaelOmega.p217c_omega_upper",
+   "theorem_id": "261e5b56-d693-586f-bdbe-27c83a74b4ce",
+   "role": "helper (child theorem)",
+   "title": "Integers up to $X$ with at least $k$ distinct prime factors: the bound $\\frac{X}{k!}\\bigl(\\sum_{p\\le X}1/p\\bigr)^k$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8bc2dd60-b9a0-4b49-bf08-eef417652225",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:38:31.082817+00:00"
+    }
+   ],
+   "used_submission": "8bc2dd60-b9a0-4b49-bf08-eef417652225",
+   "imports_platform_theorems": [],
+   "lines": 165
+  },
+  {
+   "name": "ABCarmichaelOmega.p217c_upper_exponent",
+   "theorem_id": "e0f3c1c1-f41c-5618-bdc0-b33d67a36715",
+   "role": "helper (child theorem)",
+   "title": "Integers up to $X$ with at least $k$ distinct prime factors, for $k\\log\\log X/\\log X$ in a compact subset of $(0,1]$: at most $X^{1-\\delta+\\varepsilon}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "f4bc9c8c-66f7-4e92-95fa-1a2cdc2c8e4d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:39:12.76909+00:00"
+    }
+   ],
+   "used_submission": "f4bc9c8c-66f7-4e92-95fa-1a2cdc2c8e4d",
+   "imports_platform_theorems": [
+    "Erdos1210_mertens_reciprocal_prime_upper",
+    "ABCarmichaelOmega_p217c_omega_upper"
+   ],
+   "lines": 150
+  },
+  {
+   "name": "ABCarmichaelOmega.p217d_carmichael_family",
+   "theorem_id": "46bb409f-ec0c-53bc-8e82-a566834b8f8c",
+   "role": "helper (child theorem)",
+   "title": "Under GRH, Carmichael numbers with k prime factors of size about k^(1/(1-eta))",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8d119677-a2c1-4e41-84e2-48efc972544b",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:40:12.196098+00:00"
+    }
+   ],
+   "used_submission": "8d119677-a2c1-4e41-84e2-48efc972544b",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega_scale_count_wide",
+    "ABCarmichael_supply_corollary"
+   ],
+   "lines": 145
+  },
+  {
+   "name": "ABCarmichaelOmega.p217d_largest_prime_lower",
+   "theorem_id": "5890511b-bfc9-5cc8-a92e-879844149703",
+   "role": "helper (child theorem)",
+   "title": "The largest prime factor of a squarefree integer is at least log n / log 4",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "4b1284e2-67df-440c-870f-9b28c450ccaa",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:39:30.34642+00:00"
+    }
+   ],
+   "used_submission": "4b1284e2-67df-440c-870f-9b28c450ccaa",
+   "imports_platform_theorems": [],
+   "lines": 62
+  },
+  {
+   "name": "ABCarmichaelOmega.p217d_omega_upper",
+   "theorem_id": "0e3d353a-33ad-5aeb-a954-70a33aebb542",
+   "role": "helper (child theorem)",
+   "title": "Squarefree integers have at most (1+o(1)) log n / log log n prime factors",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8ca08c84-fc8a-48f2-8a47-981ce9f09c40",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:38:28.449699+00:00"
+    }
+   ],
+   "used_submission": "8ca08c84-fc8a-48f2-8a47-981ce9f09c40",
+   "imports_platform_theorems": [],
+   "lines": 104
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_arith",
+   "theorem_id": "e882114f-8aa1-56d9-9e0b-1c3f60da6576",
+   "role": "helper (child theorem)",
+   "title": "The correction primes and the modulus, with the number of prime factors up to a constant times n'/k",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "75492af5-aaa8-4fc6-8e4b-ac9e2731ca1d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:45:37.440497+00:00"
+    }
+   ],
+   "used_submission": "75492af5-aaa8-4fc6-8e4b-ac9e2731ca1d",
+   "imports_platform_theorems": [
+    "ABCarmichael_p186cp_rel",
+    "ABCarmichael_p186cp_lprime",
+    "ABCarmichael_p186cp_PP",
+    "ABCarmichaelOmega_p217e_numk",
+    "ABCarmichaelOmega_p212e_numl"
+   ],
+   "lines": 466
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_facts",
+   "theorem_id": "c7722abf-e10c-589d-90a0-9dfce8719f2e",
+   "role": "helper (child theorem)",
+   "title": "Large scales are weakly admissible, for every number k of correction primes up to log x",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "4ec26515-7b5f-4f37-aa13-7f47a04b3df4",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:42:10.523468+00:00"
+    }
+   ],
+   "used_submission": "4ec26515-7b5f-4f37-aa13-7f47a04b3df4",
+   "imports_platform_theorems": [],
+   "lines": 198
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_far",
+   "theorem_id": "239e0542-df9f-594b-b0c3-f87052d016f7",
+   "role": "helper (child theorem)",
+   "title": "Existence at the far end of the range of R, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "3e183c7a-543e-45a0-87d7-075395d316f5",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:47:41.697483+00:00"
+    }
+   ],
+   "used_submission": "3e183c7a-543e-45a0-87d7-075395d316f5",
+   "imports_platform_theorems": [
+    "ABCarmichael_p186cp_log_lcm",
+    "ABCarmichaelOmega_p212e_engine",
+    "ABCarmichaelOmega_p212e_count",
+    "ABCarmichaelOmega_p212e_pairs",
+    "ABCarmichaelOmega_p217e_facts",
+    "ABCarmichaelOmega_p217e_arith"
+   ],
+   "lines": 92
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_kbound",
+   "theorem_id": "2772bae6-7289-5bf6-bb6e-b3c50f5a09e6",
+   "role": "helper (child theorem)",
+   "title": "Bernoulli-type bound for the number of correction primes",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "18a96bb8-3a6e-4bad-ae47-d819e87231e6",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:41:28.788482+00:00"
+    }
+   ],
+   "used_submission": "18a96bb8-3a6e-4bad-ae47-d819e87231e6",
+   "imports_platform_theorems": [],
+   "lines": 94
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_numk",
+   "theorem_id": "85f3ece0-03a7-5181-8bdc-b89f4877334a",
+   "role": "helper (child theorem)",
+   "title": "Numerical step at the far end: the exceptional-character term is small",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "662c0599-8ecf-4835-b208-25f53d3f0866",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:40:26.172784+00:00"
+    }
+   ],
+   "used_submission": "662c0599-8ecf-4835-b208-25f53d3f0866",
+   "imports_platform_theorems": [],
+   "lines": 101
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_scale",
+   "theorem_id": "bad8d0db-0413-5a08-ae8b-cddcffa87fdb",
+   "role": "helper (child theorem)",
+   "title": "The scale at which a given number R of prime factors is at the far end of the range",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "1f3d26e8-c6a2-446e-bf89-ccda9228bbad",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:43:32.99851+00:00"
+    }
+   ],
+   "used_submission": "1f3d26e8-c6a2-446e-bf89-ccda9228bbad",
+   "imports_platform_theorems": [],
+   "lines": 234
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_theta_ge",
+   "theorem_id": "f963fee2-0959-5642-80bc-f6b1fcd20b8a",
+   "role": "helper (child theorem)",
+   "title": "The sum of the logarithms of the first R primes is at least R log R + (1 - delta) R log log R",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "069de847-72e3-4cd2-8cef-ed35ad3469e1",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-25T04:44:35.06848+00:00"
+    }
+   ],
+   "used_submission": "069de847-72e3-4cd2-8cef-ed35ad3469e1",
+   "imports_platform_theorems": [],
+   "lines": 221
+  }
+ ],
+ "references": [
+  {
+   "name": "mme_two_pow_le_succ_mul_central_choose",
+   "theorem_id": "a2381689-cf99-433f-8540-4c1163dedec1",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ABCarmichael.few_exceptional",
+   "theorem_id": "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ABCarmichael.supply_corollary",
+   "theorem_id": "57eada38-4cac-5230-a3ab-07430fbec1e9",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ABCarmichael.published_supply",
+   "theorem_id": "05ef6319-5e20-583f-bf49-9137a3c20ca1",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ACarmichael.baker_harman_theorem_1",
+   "theorem_id": "6bbb23f7-4a29-5f35-a505-2ad807870b55",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ABCarmichael.lichtman_theorem_1_1",
+   "theorem_id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+   "role": "reference (Proved public theorem)"
+  }
+ ],
+ "definitions": [
+  {
+   "name": "ABCarmichaelOmega",
+   "definition_id": "f3d57d10-df85-527e-8370-b72a3ccc63fe",
+   "module": "Definitions.Def_ABCarmichaelOmega",
+   "visibility_at_export": "public"
+  }
+ ]
+}

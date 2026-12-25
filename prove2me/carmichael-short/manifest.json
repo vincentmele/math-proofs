@@ -1,0 +1,724 @@
+{
+ "paper": "2026-carmichael-short-intervals",
+ "mission_id": "188e5290-fddd-4507-a0bb-7525e73d8c52",
+ "proposal_id": "312b75e6-2274-4001-957f-56a50c43a70b",
+ "mission_name": "Carmichael numbers in short intervals and in residue classes under GRH",
+ "namespace": "CarmichaelShort",
+ "exported": "2026-12-23 (GET only)",
+ "groups": {
+  "grh-hypothesis": "GRH as hypothesis only",
+  "unconditional": "unconditional",
+  "grh-proof": "contains the platform's GRH proof (Prove2Me shortcut only)",
+  "not-proved": "Open on Prove2Me (not proved; used by nothing)"
+ },
+ "items": [
+  {
+   "name": "CarmichaelShort.korselt_lemma",
+   "theorem_id": "978554e8-1656-5a76-9073-e81c89c11fee",
+   "role": "milestone",
+   "paper_label": "Lemma 1.5",
+   "title": "Lemma 1.5 — Korselt's criterion (elementary half)",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:21:54.348967+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "79cc88ad-f290-4739-81d5-0581767a9e23",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T22:27:58.854126+00:00",
+     "accepted_at": "2026-12-22T22:28:36.741365+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "79cc88ad-f290-4739-81d5-0581767a9e23",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/978554e8-1656-5a76-9073-e81c89c11fee",
+   "lean_module": "MathProofs.CarmichaelShort.korselt_lemma",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_korselt_lemma.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_korselt_lemma.lean"
+  },
+  {
+   "name": "CarmichaelShort.carmichael_iff_one_one",
+   "theorem_id": "0a7cd7d6-6492-5ff1-9ab1-f88644c34eed",
+   "role": "milestone",
+   "paper_label": "Bridge",
+   "title": "Bridge — Korselt's criterion, both directions",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:22:18.658902+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "d859ad97-a51f-4aec-aa41-ee4ab879247b",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T22:28:52.961623+00:00",
+     "accepted_at": "2026-12-22T22:29:37.788595+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "d859ad97-a51f-4aec-aa41-ee4ab879247b",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/0a7cd7d6-6492-5ff1-9ab1-f88644c34eed",
+   "lean_module": "MathProofs.CarmichaelShort.carmichael_iff_one_one",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_carmichael_iff_one_one.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_carmichael_iff_one_one.lean"
+  },
+  {
+   "name": "ABCarmichael.lichtman_theorem_1_1",
+   "theorem_id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+   "role": "milestone",
+   "paper_label": "Lichtman, Theorem 1.1",
+   "title": "Lichtman, Theorem 1.1 — cited leaf",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:39:58.063327+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "4895c011-822c-43dc-99a6-176980b528f9",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T08:45:48.183815+00:00",
+     "accepted_at": "2026-12-23T08:50:07.786984+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "4895c011-822c-43dc-99a6-176980b528f9",
+   "closure_theorems": 3604,
+   "link": "https://prove2.me/theorems/714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+   "note": "reference to an item of another mission; its files are in that mission's directory"
+  },
+  {
+   "name": "CarmichaelShort.supply_lichtman",
+   "theorem_id": "29d6fcbc-3215-5da6-ad2c-6ba2a4fa0f2a",
+   "role": "milestone",
+   "paper_label": "Lemma 1.6",
+   "title": "Lemma 1.6 — the supply from Lichtman's theorem",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:22:31.463071+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "da80ff94-1c83-4d00-b813-d885ff8fa4ef",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T22:31:14.151255+00:00",
+     "accepted_at": "2026-12-23T08:50:07.786984+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "da80ff94-1c83-4d00-b813-d885ff8fa4ef",
+   "closure_theorems": 3605,
+   "link": "https://prove2.me/theorems/29d6fcbc-3215-5da6-ad2c-6ba2a4fa0f2a"
+  },
+  {
+   "name": "CarmichaelShort.supplyOne_to_supply",
+   "theorem_id": "be71ec75-f112-5dbb-9435-af9144b5da5a",
+   "role": "milestone",
+   "paper_label": "Bridge",
+   "title": "Bridge — $S(\\theta)$ implies $S(1,1,1;\\theta)$",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:22:45.241486+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "81201131-2189-4cbd-9859-97af2353d39d",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-22T22:30:11.726825+00:00",
+     "accepted_at": "2026-12-22T22:31:02.296138+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "81201131-2189-4cbd-9859-97af2353d39d",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/be71ec75-f112-5dbb-9435-af9144b5da5a",
+   "lean_module": "MathProofs.CarmichaelShort.supplyOne_to_supply",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_supplyOne_to_supply.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_supplyOne_to_supply.lean"
+  },
+  {
+   "name": "CarmichaelShort.borel_caratheodory_deriv",
+   "theorem_id": "0d495850-780e-5600-9ab6-e80f38e48f56",
+   "role": "milestone",
+   "paper_label": "Lemma 2.1",
+   "title": "Lemma 2.1 — Borel–Carathéodory",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:23:09.856789+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "b863c7fc-01e4-46a8-9a94-fcd3d0971d02",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:30:18.357544+00:00",
+     "accepted_at": "2026-12-23T06:31:51.824041+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "b863c7fc-01e4-46a8-9a94-fcd3d0971d02",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/0d495850-780e-5600-9ab6-e80f38e48f56",
+   "lean_module": "MathProofs.CarmichaelShort.borel_caratheodory_deriv",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_borel_caratheodory_deriv.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_borel_caratheodory_deriv.lean"
+  },
+  {
+   "name": "ABCarmichael.grh_prime_sum",
+   "theorem_id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+   "role": "reference",
+   "paper_label": "Lemma 3.1",
+   "title": "Lemma 3.1 — smoothed prime sums of Dirichlet characters under GRH, linear in $\\log q$",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T20:38:23.177542+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "a05bb3ee-d3ce-48cc-b9b1-84ebedb174df",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T01:38:19.541255+00:00",
+     "accepted_at": "2026-12-23T01:44:57.317134+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "a05bb3ee-d3ce-48cc-b9b1-84ebedb174df",
+   "closure_theorems": 23,
+   "link": "https://prove2.me/theorems/1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+   "lean_module": "MathProofs.ABCarmichael.grh_prime_sum",
+   "vendored_statement": "lean/vendor/Theorems/Thm_ABCarmichael_grh_prime_sum.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_ABCarmichael_grh_prime_sum.lean",
+   "note": "reference to an item of another mission; its files are in that mission's directory"
+  },
+  {
+   "name": "CarmichaelShort.grh_prime_sum_twisted",
+   "theorem_id": "e52614f9-3836-508b-a10d-c1bec67c1645",
+   "role": "milestone",
+   "paper_label": "Lemma 2.2",
+   "title": "Lemma 2.2 — twisted prime sums under GRH",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:23:36.991225+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "eb103b0a-0ac1-469f-b0c1-45581494ef7f",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:26:14.919761+00:00",
+     "accepted_at": "2026-12-23T06:27:39.189705+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "eb103b0a-0ac1-469f-b0c1-45581494ef7f",
+   "closure_theorems": 31,
+   "link": "https://prove2.me/theorems/e52614f9-3836-508b-a10d-c1bec67c1645",
+   "lean_module": "MathProofs.CarmichaelShort.grh_prime_sum_twisted",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_grh_prime_sum_twisted.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_grh_prime_sum_twisted.lean"
+  },
+  {
+   "name": "CarmichaelShort.few_exceptional_cells",
+   "theorem_id": "d3e65c7e-56c0-5a7f-b9ff-7dbe99434515",
+   "role": "milestone",
+   "paper_label": "Lemma 3.1",
+   "title": "Lemma 3.1 — few exceptional cells",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:23:49.545483+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "cf95a4c0-0e42-4241-adfc-e0a468d3acf2",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T07:11:37.671511+00:00",
+     "accepted_at": "2026-12-23T07:13:18.422435+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "cf95a4c0-0e42-4241-adfc-e0a468d3acf2",
+   "closure_theorems": 32,
+   "link": "https://prove2.me/theorems/d3e65c7e-56c0-5a7f-b9ff-7dbe99434515",
+   "lean_module": "MathProofs.CarmichaelShort.few_exceptional_cells",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_few_exceptional_cells.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_few_exceptional_cells.lean"
+  },
+  {
+   "name": "CarmichaelShort.correction_primes",
+   "theorem_id": "7039e4f0-59e5-5a88-bfaf-31381db9dcee",
+   "role": "milestone",
+   "paper_label": "Lemma 3.2",
+   "title": "Lemma 3.2 — correction primes",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:24:15.535344+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "c6f37dd6-b006-488a-9b60-af28d0924eec",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T07:02:43.444469+00:00",
+     "accepted_at": "2026-12-23T07:13:18.422435+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "c6f37dd6-b006-488a-9b60-af28d0924eec",
+   "closure_theorems": 33,
+   "link": "https://prove2.me/theorems/7039e4f0-59e5-5a88-bfaf-31381db9dcee",
+   "lean_module": "MathProofs.CarmichaelShort.correction_primes",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_correction_primes.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_correction_primes.lean"
+  },
+  {
+   "name": "CarmichaelShort.weight_lemma",
+   "theorem_id": "abf7b45a-39ed-5c67-b73a-afb5c9530c8d",
+   "role": "milestone",
+   "paper_label": "Lemma 4.1",
+   "title": "Lemma 4.1 — the weight $\\Psi_h$",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:24:28.795523+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "70c37f0c-8fbd-427a-9247-58a87d95851c",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T07:17:26.109293+00:00",
+     "accepted_at": "2026-12-23T07:18:36.730712+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "70c37f0c-8fbd-427a-9247-58a87d95851c",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/abf7b45a-39ed-5c67-b73a-afb5c9530c8d",
+   "lean_module": "MathProofs.CarmichaelShort.weight_lemma",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_weight_lemma.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_weight_lemma.lean"
+  },
+  {
+   "name": "CarmichaelShort.brun_titchmarsh_interval",
+   "theorem_id": "a8f0ba10-63de-5ea9-bd7f-17d7310728fc",
+   "role": "milestone",
+   "paper_label": "(4.1)",
+   "title": "(4.1) — Brun–Titchmarsh (Montgomery–Vaughan), cited",
+   "group": "not-proved",
+   "status_at_export": "Open",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:24:42.826238+00:00",
+   "accepted_submissions": [],
+   "used_submission": null,
+   "closure_theorems": null,
+   "link": "https://prove2.me/theorems/a8f0ba10-63de-5ea9-bd7f-17d7310728fc"
+  },
+  {
+   "name": "CarmichaelShort.spread_lemma",
+   "theorem_id": "6eb28791-ef1e-58ed-82b4-db8b1701af12",
+   "role": "milestone",
+   "paper_label": "Lemma 4.2",
+   "title": "Lemma 4.2 — spread of the logarithms of primes",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:24:56.276724+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "fd87f8c1-2761-425f-b618-a1814e8ab111",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T10:28:07.500479+00:00",
+     "accepted_at": "2026-12-23T10:29:16.504982+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "fd87f8c1-2761-425f-b618-a1814e8ab111",
+   "closure_theorems": 19,
+   "link": "https://prove2.me/theorems/6eb28791-ef1e-58ed-82b4-db8b1701af12",
+   "lean_module": "MathProofs.CarmichaelShort.spread_lemma",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_spread_lemma.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_spread_lemma.lean"
+  },
+  {
+   "name": "CarmichaelShort.local_limit",
+   "theorem_id": "73c46099-e39f-5a85-a886-4b762783ee75",
+   "role": "milestone",
+   "paper_label": "Lemma 4.3",
+   "title": "Lemma 4.3 — local limit theorem",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:25:08.805183+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "da424cab-9904-4022-82f9-cb54de7ba03d",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T07:13:20.221669+00:00",
+     "accepted_at": "2026-12-23T07:16:34.1558+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "da424cab-9904-4022-82f9-cb54de7ba03d",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/73c46099-e39f-5a85-a886-4b762783ee75",
+   "lean_module": "MathProofs.CarmichaelShort.local_limit",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_local_limit.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_local_limit.lean"
+  },
+  {
+   "name": "CarmichaelShort.exact_moment",
+   "theorem_id": "8d623fe5-b466-5e71-81e4-115b9c9a0169",
+   "role": "milestone",
+   "paper_label": "Lemma 5.1",
+   "title": "Lemma 5.1 — exact moment (Padhi)",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:25:21.358282+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "a71b2b4a-f5b0-4b90-956f-79165a1c3f25",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T04:01:16.36062+00:00",
+     "accepted_at": "2026-12-23T04:01:54.157867+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "a71b2b4a-f5b0-4b90-956f-79165a1c3f25",
+   "closure_theorems": 1,
+   "link": "https://prove2.me/theorems/8d623fe5-b466-5e71-81e4-115b9c9a0169",
+   "lean_module": "MathProofs.CarmichaelShort.exact_moment",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_exact_moment.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_exact_moment.lean"
+  },
+  {
+   "name": "CarmichaelShort.tuples_prescribed_product",
+   "theorem_id": "1128b439-e92b-5add-8b17-ccb16299b1de",
+   "role": "milestone",
+   "paper_label": "Proposition 5.2",
+   "title": "Proposition 5.2 — tuples with a prescribed product",
+   "group": "unconditional",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:25:43.744751+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "10c66c55-68ab-4200-91a6-8dc604212991",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T04:01:58.359254+00:00",
+     "accepted_at": "2026-12-23T04:03:14.726569+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "10c66c55-68ab-4200-91a6-8dc604212991",
+   "closure_theorems": 2,
+   "link": "https://prove2.me/theorems/1128b439-e92b-5add-8b17-ccb16299b1de",
+   "lean_module": "MathProofs.CarmichaelShort.tuples_prescribed_product",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_tuples_prescribed_product.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_tuples_prescribed_product.lean"
+  },
+  {
+   "name": "CarmichaelShort.short_intervals",
+   "theorem_id": "f518d8b2-7c68-5361-b5de-5b7366035350",
+   "role": "goal",
+   "paper_label": "Theorem 1.1",
+   "title": "Theorem 1.1 — Carmichael numbers in short intervals under GRH",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:26:13.571667+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "119e9a32-dd6b-4f05-acf4-5e4002e755b6",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T10:06:01.496566+00:00",
+     "accepted_at": "2026-12-23T10:29:16.504982+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "119e9a32-dd6b-4f05-acf4-5e4002e755b6",
+   "closure_theorems": 3663,
+   "link": "https://prove2.me/theorems/f518d8b2-7c68-5361-b5de-5b7366035350"
+  },
+  {
+   "name": "CarmichaelShort.least_in_class",
+   "theorem_id": "6a8ea3ac-efbf-5dc4-a070-243c5af9bf9d",
+   "role": "goal",
+   "paper_label": "Theorem 1.2",
+   "title": "Theorem 1.2 — the least Carmichael number in a residue class under GRH and $S(\\theta)$",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:26:26.963916+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "f149c9ae-9ebc-452f-befa-4fafedc39aad",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T05:13:50.217216+00:00",
+     "accepted_at": "2026-12-23T05:15:55.03035+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "f149c9ae-9ebc-452f-befa-4fafedc39aad",
+   "closure_theorems": 34,
+   "link": "https://prove2.me/theorems/6a8ea3ac-efbf-5dc4-a070-243c5af9bf9d",
+   "lean_module": "MathProofs.CarmichaelShort.least_in_class",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_least_in_class.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_least_in_class.lean"
+  },
+  {
+   "name": "CarmichaelShort.least_in_class_lichtman",
+   "theorem_id": "c8128650-608e-5839-8fb9-3e47b82b1dbb",
+   "role": "milestone",
+   "paper_label": "Corollary 1.3",
+   "title": "Corollary 1.3 — Lichtman's exponent",
+   "group": "grh-proof",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:26:41.474148+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "6f7321a3-08ad-44f9-a884-5abcf0d8d4ed",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:07:10.07037+00:00",
+     "accepted_at": "2026-12-23T08:50:07.786984+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "6f7321a3-08ad-44f9-a884-5abcf0d8d4ed",
+   "closure_theorems": 3622,
+   "link": "https://prove2.me/theorems/c8128650-608e-5839-8fb9-3e47b82b1dbb"
+  },
+  {
+   "name": "CarmichaelShort.least_in_class_every_theta",
+   "theorem_id": "8abdaa0c-7c6e-527b-9a89-a5003ea43edb",
+   "role": "milestone",
+   "paper_label": "Corollary 1.4",
+   "title": "Corollary 1.4 — exponent $2+\\varepsilon$",
+   "group": "grh-hypothesis",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_by": "vincentmele",
+   "statement_created_at": "2026-12-22T21:26:53.809826+00:00",
+   "accepted_submissions": [
+    {
+     "submission_id": "d463eea8-279f-4884-b3e5-7bde4699fc3b",
+     "author": "vincentmele",
+     "submitted_at": "2026-12-23T06:05:47.869221+00:00",
+     "accepted_at": "2026-12-23T06:06:52.652172+00:00",
+     "verdict": "ACCEPTED"
+    }
+   ],
+   "used_submission": "d463eea8-279f-4884-b3e5-7bde4699fc3b",
+   "closure_theorems": 35,
+   "link": "https://prove2.me/theorems/8abdaa0c-7c6e-527b-9a89-a5003ea43edb",
+   "lean_module": "MathProofs.CarmichaelShort.least_in_class_every_theta",
+   "vendored_statement": "lean/vendor/Theorems/Thm_CarmichaelShort_least_in_class_every_theta.lean",
+   "vendored_proof": "lean/vendor/Proofs/Sol_CarmichaelShort_least_in_class_every_theta.lean"
+  }
+ ],
+ "helpers": [
+  {
+   "name": "CarmichaelShort.l22_logDeriv_LFunction_bound",
+   "theorem_id": "dcaa333f-35d3-5a4e-ab9b-8fa330b0c45d",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "17cfc8b0-49d1-4660-b4bc-58453ea77810",
+   "accepted_submissions": [
+    "17cfc8b0-49d1-4660-b4bc-58453ea77810"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/dcaa333f-35d3-5a4e-ab9b-8fa330b0c45d"
+  },
+  {
+   "name": "CarmichaelShort.l22_logDeriv_zeta1_bound",
+   "theorem_id": "d40eedac-f610-50f5-a5bc-abbe1be9af46",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "0653f843-4e4d-4f84-afbf-046addf1398f",
+   "accepted_submissions": [
+    "0653f843-4e4d-4f84-afbf-046addf1398f"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/d40eedac-f610-50f5-a5bc-abbe1be9af46"
+  },
+  {
+   "name": "CarmichaelShort.l22_twisted_nonprincipal",
+   "theorem_id": "6330c698-9573-5c83-9b30-65767ed0495a",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "1e91e07b-65c9-44a6-ac01-ed3201bfb4dc",
+   "accepted_submissions": [
+    "1e91e07b-65c9-44a6-ac01-ed3201bfb4dc"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/6330c698-9573-5c83-9b30-65767ed0495a"
+  },
+  {
+   "name": "CarmichaelShort.l22_twisted_trivial",
+   "theorem_id": "d36ee46c-2249-5faf-af25-2140f7d06aa4",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "1398da70-ce41-41bf-abb3-e437ee3b78de",
+   "accepted_submissions": [
+    "1398da70-ce41-41bf-abb3-e437ee3b78de"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/d36ee46c-2249-5faf-af25-2140f7d06aa4"
+  },
+  {
+   "name": "CarmichaelShort.t11_count_step",
+   "theorem_id": "740f5edf-4b03-5829-9120-f12978d18aea",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "b1e9e93d-9d56-48ce-a0cc-8b3e5824661c",
+   "accepted_submissions": [
+    "b1e9e93d-9d56-48ce-a0cc-8b3e5824661c"
+   ],
+   "vendored": false,
+   "link": "https://prove2.me/theorems/740f5edf-4b03-5829-9120-f12978d18aea"
+  },
+  {
+   "name": "CarmichaelShort.t11_fourier_identity",
+   "theorem_id": "d2d7d2a9-6144-59b8-ab59-4e9b2670033d",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "19593136-f88f-4058-a8d8-68b7d0ddc1c9",
+   "accepted_submissions": [
+    "19593136-f88f-4058-a8d8-68b7d0ddc1c9"
+   ],
+   "vendored": false,
+   "link": "https://prove2.me/theorems/d2d7d2a9-6144-59b8-ab59-4e9b2670033d"
+  },
+  {
+   "name": "CarmichaelShort.t11_kf_spec",
+   "theorem_id": "c23824db-ce16-5671-a244-9ff6924194a3",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "90c490ba-5e75-4474-8a55-454bb1f0ac9f",
+   "accepted_submissions": [
+    "90c490ba-5e75-4474-8a55-454bb1f0ac9f"
+   ],
+   "vendored": false,
+   "link": "https://prove2.me/theorems/c23824db-ce16-5671-a244-9ff6924194a3"
+  },
+  {
+   "name": "CarmichaelShort.t11_num_facts",
+   "theorem_id": "c9040942-def0-547a-b526-e820204e5ea9",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "384cfce7-d65f-41d6-806d-4f5f75a8f5aa",
+   "accepted_submissions": [
+    "384cfce7-d65f-41d6-806d-4f5f75a8f5aa"
+   ],
+   "vendored": false,
+   "link": "https://prove2.me/theorems/c9040942-def0-547a-b526-e820204e5ea9"
+  },
+  {
+   "name": "CarmichaelShort.t11_regions",
+   "theorem_id": "8e2f1d10-3bcd-5a8f-9d9d-e8c4edadce57",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "33bb5b52-da85-43be-877d-6cb63c0f3776",
+   "accepted_submissions": [
+    "33bb5b52-da85-43be-877d-6cb63c0f3776"
+   ],
+   "vendored": false,
+   "link": "https://prove2.me/theorems/8e2f1d10-3bcd-5a8f-9d9d-e8c4edadce57"
+  },
+  {
+   "name": "CarmichaelShort.t12_correction_T0",
+   "theorem_id": "ca6e2b96-8bea-52c7-bd4f-13df46260c7e",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "4fb42eb1-41e1-4161-a7db-85d98c264e3b",
+   "accepted_submissions": [
+    "4fb42eb1-41e1-4161-a7db-85d98c264e3b"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/ca6e2b96-8bea-52c7-bd4f-13df46260c7e"
+  },
+  {
+   "name": "CarmichaelShort.t12_induced_primitive",
+   "theorem_id": "98573446-419b-55a8-bed1-db5bd8d838f0",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "d3619bb8-7400-4caa-8855-47192743034c",
+   "accepted_submissions": [
+    "d3619bb8-7400-4caa-8855-47192743034c"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/98573446-419b-55a8-bed1-db5bd8d838f0"
+  },
+  {
+   "name": "CarmichaelShort.t12_prime_char_interval",
+   "theorem_id": "a641835e-994e-5a21-a0bb-d02ccf3e4d4f",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "c995289e-7927-4ef7-a65b-d5c9adc1bca7",
+   "accepted_submissions": [
+    "c995289e-7927-4ef7-a65b-d5c9adc1bca7"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/a641835e-994e-5a21-a0bb-d02ccf3e4d4f"
+  },
+  {
+   "name": "CarmichaelShort.t12_primes_in_window",
+   "theorem_id": "a7cdfa5d-8a0a-52d4-bec4-c1fcf97ab3e9",
+   "role": "helper (private child theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "used_submission": "f06490ac-ee11-4878-b00e-0b94bdf599d6",
+   "accepted_submissions": [
+    "f06490ac-ee11-4878-b00e-0b94bdf599d6"
+   ],
+   "vendored": true,
+   "link": "https://prove2.me/theorems/a7cdfa5d-8a0a-52d4-bec4-c1fcf97ab3e9"
+  }
+ ],
+ "definitions": [
+  {
+   "name": "CarmichaelShort",
+   "definition_id": "d448085c-e996-57f1-a62d-d907ea126cf9",
+   "created_by": "vincentmele",
+   "created_at": "2026-12-22T21:21:27.960051+00:00",
+   "visibility_at_export": "private",
+   "module": "Definitions.Def_CarmichaelShort"
+  },
+  {
+   "name": "CarmichaelShortT11",
+   "definition_id": "d548a3ed-c00a-5446-a11c-b8acd8a0f862",
+   "created_by": "vincentmele",
+   "created_at": "2026-12-23T09:31:25.189482+00:00",
+   "visibility_at_export": "private",
+   "module": "Definitions.Def_CarmichaelShortT11"
+  }
+ ]
+}

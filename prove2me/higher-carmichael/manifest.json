@@ -1,0 +1,844 @@
+{
+ "paper": "2026-order-three",
+ "mission_id": "53570d0b-622a-49b4-a8ea-d0f88e5e207d",
+ "proposal_id": "6a03bf9e-fbfb-4709-82fb-f7a7bad56641",
+ "mission_name": "Carmichael numbers of order three under GRH and one smoothness hypothesis",
+ "namespace": "HigherCarmichael",
+ "exported": "2026-12-25 05:47 UTC (GET only)",
+ "visibility": "public",
+ "release_requested_at": "2026-12-25T01:20:53.055117+00:00",
+ "items": [
+  {
+   "name": "HigherCarmichael.agrawal_seven_count",
+   "theorem_id": "d2afebd1-f260-5b81-a289-77056f12df7d",
+   "role": "goal",
+   "title": "Counterexamples to Agrawal's conjecture at $r=7$ under GRH and a supply of primes $p\\equiv23 \\pmod{84}$ with $p^3-1$ smooth",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "a63f6b8d-4920-46d0-a990-8840cd9c4fac",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:37:15.519643+00:00"
+    }
+   ],
+   "used_submission": "a63f6b8d-4920-46d0-a990-8840cd9c4fac",
+   "imports_platform_theorems": [
+    "HigherCarmichael_agrawal_count_every_r"
+   ],
+   "lines": 31,
+   "label": "Goal 1"
+  },
+  {
+   "name": "HigherCarmichael.rigid_order_three_count",
+   "theorem_id": "dc39d492-726b-55b4-851f-ff49d0cb99ff",
+   "role": "goal",
+   "title": "Rigid Carmichael numbers of order three under GRH and a supply of primes with $(p+1)(p^3-1)$ smooth",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "05e5e51c-0c45-4dc7-9ea4-76f4e1d6951d",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:38:27.615142+00:00"
+    }
+   ],
+   "used_submission": "05e5e51c-0c45-4dc7-9ea4-76f4e1d6951d",
+   "imports_platform_theorems": [
+    "HigherCarmichael_local_condition_order_three",
+    "HigherCarmichael_rigid_count_every_order"
+   ],
+   "lines": 41,
+   "label": "Goal 2"
+  },
+  {
+   "name": "HigherCarmichael.frobenius_type_count",
+   "theorem_id": "dff55529-cb15-5b19-8241-ddbb194f5622",
+   "role": "goal",
+   "title": "Carmichael numbers of order three with $n\\equiv p \\pmod{(p+1)(p^3-1)}$ under GRH and a supply of primes $p\\equiv11 \\pmod{72}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "0770393a-08db-4c1b-b199-509001e85ea6",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:35:28.903591+00:00"
+    }
+   ],
+   "used_submission": "0770393a-08db-4c1b-b199-509001e85ea6",
+   "imports_platform_theorems": [
+    "HigherCarmichael_compatible_subfamily_quartic",
+    "HigherCarmichael_frobenius_type_properties",
+    "HigherCarmichael_p210n_root_count"
+   ],
+   "lines": 93,
+   "label": "Goal 3"
+  },
+  {
+   "name": "HigherCarmichael.frobenius_type_seven_count",
+   "theorem_id": "60c270f1-c8f2-5b77-998a-3928dd522412",
+   "role": "goal",
+   "title": "Carmichael numbers of order three that are Williams numbers and counterexamples to Agrawal's conjecture at $r=7$, under GRH and a supply of primes $p\\equiv443 \\pmod{504}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "461271c9-c6f7-4f8d-b685-f5a93d919789",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:35:30.84864+00:00"
+    }
+   ],
+   "used_submission": "461271c9-c6f7-4f8d-b685-f5a93d919789",
+   "imports_platform_theorems": [
+    "HigherCarmichael_compatible_subfamily_quartic",
+    "HigherCarmichael_frobenius_type_properties",
+    "HigherCarmichael_counterexample_of_cubic_class",
+    "HigherCarmichael_p210n_root_count"
+   ],
+   "lines": 109,
+   "label": "Goal 4"
+  },
+  {
+   "name": "HigherCarmichael.howe_theorem_1",
+   "theorem_id": "cdf5d56b-8534-570e-8340-a72558d27dd3",
+   "role": "milestone",
+   "title": "Howe (2000), Theorem 1 — the criterion for Carmichael numbers of order $m$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "a9d95572-37fb-40b4-9be4-efa87bffeb22",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:00:15.468486+00:00"
+    }
+   ],
+   "used_submission": "a9d95572-37fb-40b4-9be4-efa87bffeb22",
+   "imports_platform_theorems": [
+    "HigherCarmichael_p210h_necessity",
+    "HigherCarmichael_p210h_exponent",
+    "HigherCarmichael_p210h_power_eq"
+   ],
+   "lines": 297,
+   "label": "M1"
+  },
+  {
+   "name": "HigherCarmichael.howe_construction",
+   "theorem_id": "52ac97ac-916e-5501-af02-2799b8d0fd8c",
+   "role": "milestone",
+   "title": "Howe (2000), Section 3 — non-prime elements of $C(m,L)$ are rigid Carmichael numbers of order $m$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "3169ee04-ef6f-4e5a-a5ee-09e4a7f0eeb3",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:46:07.262584+00:00"
+    }
+   ],
+   "used_submission": "3169ee04-ef6f-4e5a-a5ee-09e4a7f0eeb3",
+   "imports_platform_theorems": [
+    "HigherCarmichael_howe_theorem_1"
+   ],
+   "lines": 20,
+   "label": "M2"
+  },
+  {
+   "name": "HigherCarmichael.local_condition_order_three",
+   "theorem_id": "f37512a9-ee3f-57fc-a48c-b04c9cdf454c",
+   "role": "milestone",
+   "title": "The local condition at order three: six residue classes modulo $(p+1)(p^3-1)$, with exact period",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "9ac3a69b-ede4-456f-a723-395497c33f64",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:58:12.380709+00:00"
+    }
+   ],
+   "used_submission": "9ac3a69b-ede4-456f-a723-395497c33f64",
+   "imports_platform_theorems": [],
+   "lines": 282,
+   "label": "M3"
+  },
+  {
+   "name": "HigherCarmichael.frobenius_type_properties",
+   "theorem_id": "be77a6ae-7609-53a9-9aae-11c1aaf50b23",
+   "role": "milestone",
+   "title": "Squarefree composite $n$ with $n\\equiv p \\pmod{(p+1)(p^3-1)}$ at every prime $p\\mid n$ are Carmichael numbers of order three, not rigid, and Williams numbers",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "036e71bb-973f-412a-a93b-a26baf8b3d83",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:47:19.441557+00:00"
+    }
+   ],
+   "used_submission": "036e71bb-973f-412a-a93b-a26baf8b3d83",
+   "imports_platform_theorems": [
+    "HigherCarmichael_howe_theorem_1"
+   ],
+   "lines": 96,
+   "label": "M4"
+  },
+  {
+   "name": "HigherCarmichael.frobenius_congruence",
+   "theorem_id": "44bb98c1-069a-5077-8b14-ed6f301a5a29",
+   "role": "milestone",
+   "title": "A Frobenius congruence: $(X+a)^n\\equiv X^n+a \\pmod{n,\\ X^r-1}$ for squarefree $n$ prime to $r$ with $r\\mid p^f-1$ and $p^f-1\\mid n-p$ for every prime $p\\mid n$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "065868e9-4655-4f10-9c9c-1dcecc37a22a",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:43:38.387572+00:00"
+    }
+   ],
+   "used_submission": "065868e9-4655-4f10-9c9c-1dcecc37a22a",
+   "imports_platform_theorems": [],
+   "lines": 157,
+   "label": "M5"
+  },
+  {
+   "name": "HigherCarmichael.counterexample_of_cubic_class",
+   "theorem_id": "a2142835-0c67-5f1c-bfa5-228c182ec228",
+   "role": "milestone",
+   "title": "From $p\\equiv c \\pmod r$ and $p^3-1\\mid n-p$ at every prime factor of a squarefree composite $n$ to a counterexample to Agrawal's conjecture at $r$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "87199528-bad1-47ab-914d-0b425a16843a",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:46:50.688955+00:00"
+    }
+   ],
+   "used_submission": "87199528-bad1-47ab-914d-0b425a16843a",
+   "imports_platform_theorems": [
+    "HigherCarmichael_frobenius_congruence"
+   ],
+   "lines": 65,
+   "label": "M6"
+  },
+  {
+   "name": "HigherCarmichael.prime_in_class",
+   "theorem_id": "997727e7-b8d4-5aff-bbe7-39ece3768761",
+   "role": "milestone",
+   "title": "Under GRH: a prime $p_0\\equiv g \\pmod L$ with $(LZ)^6/2<p_0<(LZ)^6$, uniformly in $L$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "58518292-c2b2-44ed-aa5c-fed2a577ffee",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:46:49.020954+00:00"
+    }
+   ],
+   "used_submission": "58518292-c2b2-44ed-aa5c-fed2a577ffee",
+   "imports_platform_theorems": [
+    "NearCubicPrimality_uniform_character_theta_count"
+   ],
+   "lines": 252,
+   "label": "M8"
+  },
+  {
+   "name": "HigherCarmichael.character_gap",
+   "theorem_id": "c1a6e844-6e3d-572a-bfa1-980529c69a4c",
+   "role": "milestone",
+   "title": "Under GRH: a large set of primes in $(x/2,x]$ has a subset of at least half its size on which no non-trivial character is near $1$ on average",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "8669f7a8-bc2e-4a30-b2a1-19a7f87ebd13",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:11:51.341421+00:00"
+    }
+   ],
+   "used_submission": "8669f7a8-bc2e-4a30-b2a1-19a7f87ebd13",
+   "imports_platform_theorems": [
+    "CarmichaelShort_t12_prime_char_interval",
+    "HigherCarmichael_p210e_select",
+    "HigherCarmichael_p210e_char_bound"
+   ],
+   "lines": 671,
+   "label": "M9"
+  },
+  {
+   "name": "HigherCarmichael.compatible_subfamily_cubic",
+   "theorem_id": "2f27a1d8-92e6-5ebd-89a5-c9e050443a87",
+   "role": "milestone",
+   "title": "A compatible subfamily for $p^3-1$: one class $g$ with $g\\equiv p \\pmod{p^3-1}$ on a subset of relative size $x^{-\\varepsilon}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "cc0579f9-cdf2-49dc-abb2-7840252bc665",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:11:35.29966+00:00"
+    }
+   ],
+   "used_submission": "cc0579f9-cdf2-49dc-abb2-7840252bc665",
+   "imports_platform_theorems": [
+    "HigherCarmichael_p210c_main",
+    "HigherCarmichael_p210c_lift",
+    "HigherCarmichael_p210c_roots"
+   ],
+   "lines": 110,
+   "label": "M11"
+  },
+  {
+   "name": "HigherCarmichael.compatible_subfamily_quartic",
+   "theorem_id": "f1892a65-6989-57b8-bacf-4244fc297e66",
+   "role": "milestone",
+   "title": "A compatible subfamily for $(p+1)(p^3-1)$: one class $g$ with $g\\equiv p$ on a subset of relative size $x^{-\\varepsilon}$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "e1920c1c-ee4e-4df0-b9d4-78642fb5080f",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:12:46.151486+00:00"
+    }
+   ],
+   "used_submission": "e1920c1c-ee4e-4df0-b9d4-78642fb5080f",
+   "imports_platform_theorems": [
+    "HigherCarmichael_p210c_main",
+    "HigherCarmichael_p210c_lift",
+    "HigherCarmichael_p210c_roots"
+   ],
+   "lines": 183,
+   "label": "M12"
+  },
+  {
+   "name": "HigherCarmichael.howe_construction_grh",
+   "theorem_id": "3e28fe2e-e71c-594a-b0dd-ad66d899a94e",
+   "role": "milestone",
+   "title": "Howe's construction under GRH: $C(m,L)$ contains an integer with at least two prime factors from a large set of primes of $P(m,L)$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "b48542d9-9bc5-4a1a-83dc-e2be46102472",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:56:21.146072+00:00"
+    }
+   ],
+   "used_submission": "b48542d9-9bc5-4a1a-83dc-e2be46102472",
+   "imports_platform_theorems": [
+    "ACarmichael_fourier_subset_count",
+    "HigherCarmichael_character_gap"
+   ],
+   "lines": 389,
+   "label": "M13"
+  },
+  {
+   "name": "HigherCarmichael.rigid_count_every_order",
+   "theorem_id": "78579370-2fc9-5bb0-ac32-9c183d05c44d",
+   "role": "milestone",
+   "title": "Rigid Carmichael numbers of every order $m$ under GRH and a supply of primes with $\\operatorname{lcm}_{r\\le m}(p^r-1)$ smooth",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "fe8db3a5-5ae0-4751-a92d-b53d06a1bd26",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:35:26.697734+00:00"
+    }
+   ],
+   "used_submission": "fe8db3a5-5ae0-4751-a92d-b53d06a1bd26",
+   "imports_platform_theorems": [
+    "HigherCarmichael_p210n_interp",
+    "HigherCarmichael_p210n_rigid_single"
+   ],
+   "lines": 47,
+   "label": "M14"
+  },
+  {
+   "name": "HigherCarmichael.agrawal_count_every_r",
+   "theorem_id": "4ef4f6ef-46f6-5e58-9286-2e741f29a89b",
+   "role": "milestone",
+   "title": "Counterexamples to Agrawal's conjecture at every prime $r\\equiv1 \\pmod 3$ under GRH and a supply of primes with $p^3-1$ smooth",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "e778d638-7f4c-43fa-9f90-1699cf3eed39",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:35:33.191488+00:00"
+    }
+   ],
+   "used_submission": "e778d638-7f4c-43fa-9f90-1699cf3eed39",
+   "imports_platform_theorems": [
+    "HigherCarmichael_compatible_subfamily_cubic",
+    "HigherCarmichael_counterexample_of_cubic_class",
+    "HigherCarmichael_p210n_root_count"
+   ],
+   "lines": 84,
+   "label": "M15"
+  },
+  {
+   "name": "HigherCarmichael.howe_assumption_corollary",
+   "theorem_id": "d0f52ca5-1550-5c7d-97c4-9cab86ba5508",
+   "role": "milestone",
+   "title": "Under GRH, a range of Howe's Assumption for $(x^2-1)(x^2+x+1)$ gives infinitely many rigid Carmichael numbers of order three",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "0a474d89-7494-48df-b8f0-9f200f41a7d0",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:09:14.553483+00:00"
+    }
+   ],
+   "used_submission": "0a474d89-7494-48df-b8f0-9f200f41a7d0",
+   "imports_platform_theorems": [
+    "ACarmichael_lcm_smooth_bound",
+    "HigherCarmichael_p210s_asymptotics",
+    "HigherCarmichael_howe_construction_grh",
+    "HigherCarmichael_howe_construction"
+   ],
+   "lines": 324,
+   "label": "M16"
+  },
+  {
+   "name": "HigherCarmichael.davenport_bound",
+   "theorem_id": "614ac437-6d53-57e7-8f34-e0651771fa57",
+   "role": "milestone",
+   "title": "Banks–Pomerance (2010), Lemma 3 — a bound for the Davenport constant: sequences of length $k\\ge\\lambda(G)(1+\\log|G|)$ have a non-empty subsequence with product $1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "c30aa5d8-8801-4654-a7d3-589a45c12dbb",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:48:07.180164+00:00"
+    }
+   ],
+   "used_submission": "c30aa5d8-8801-4654-a7d3-589a45c12dbb",
+   "imports_platform_theorems": [],
+   "lines": 234,
+   "label": "M17"
+  },
+  {
+   "name": "HigherCarmichael.davenport_form",
+   "theorem_id": "0f96e101-0635-5b44-b792-7133e6b7adca",
+   "role": "milestone",
+   "title": "Without GRH: if $\\#P(3,L)>2\\lambda(L)(1+\\log\\varphi(L))$ for infinitely many $L$, there are infinitely many rigid Carmichael numbers of order three",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "90fd1fef-e930-4c43-903e-4fece1eb30b6",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:50:53.244047+00:00"
+    }
+   ],
+   "used_submission": "90fd1fef-e930-4c43-903e-4fece1eb30b6",
+   "imports_platform_theorems": [
+    "HigherCarmichael_davenport_bound",
+    "HigherCarmichael_howe_construction"
+   ],
+   "lines": 137,
+   "label": "M18"
+  }
+ ],
+ "helpers": [
+  {
+   "name": "HigherCarmichael.p210c_colour",
+   "theorem_id": "fe357aa9-eb95-554e-9ace-ff0f98a7a9b8",
+   "role": "helper (child theorem)",
+   "title": "Weighted pigeonhole for a colouring: a colour-consistent subfamily of weight at least the K-th-power-discounted total",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "f0329b17-a591-4754-bcde-d64d82a04bf7",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:04:39.240129+00:00"
+    }
+   ],
+   "used_submission": "f0329b17-a591-4754-bcde-d64d82a04bf7",
+   "imports_platform_theorems": [],
+   "lines": 132
+  },
+  {
+   "name": "HigherCarmichael.p210c_crt",
+   "theorem_id": "fe37effd-4328-5ec5-b5fd-646688949ce5",
+   "role": "helper (child theorem)",
+   "title": "Chinese remainder theorem for a pairwise compatible family of congruences with arbitrary moduli",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "7f903a81-38fd-404e-9a20-573909b96824",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:05:20.816062+00:00"
+    }
+   ],
+   "used_submission": "7f903a81-38fd-404e-9a20-573909b96824",
+   "imports_platform_theorems": [],
+   "lines": 59
+  },
+  {
+   "name": "HigherCarmichael.p210c_few",
+   "theorem_id": "cf464f8b-4b6d-52cb-8f40-0eb0a7d04ea2",
+   "role": "helper (child theorem)",
+   "title": "Integers below x^5 have at most (eps/log 4) log x + O(1) distinct prime factors: 4^omega(M) <= x^eps",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "54020203-feef-4d9a-9586-e7b1406acae3",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:07:25.820935+00:00"
+    }
+   ],
+   "used_submission": "54020203-feef-4d9a-9586-e7b1406acae3",
+   "imports_platform_theorems": [
+    "ACarmichael_card_large_prime_divisors"
+   ],
+   "lines": 63
+  },
+  {
+   "name": "HigherCarmichael.p210c_lift",
+   "theorem_id": "cbaf4b44-2841-5078-b677-61be517a8fb0",
+   "role": "helper (child theorem)",
+   "title": "Uniqueness of the lift of a cube root of unity: a congruence modulo a prime power, from one modulo the prime",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "3bd8c841-93f2-4d40-bd26-4bdc71bf0286",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:06:02.500731+00:00"
+    }
+   ],
+   "used_submission": "3bd8c841-93f2-4d40-bd26-4bdc71bf0286",
+   "imports_platform_theorems": [],
+   "lines": 38
+  },
+  {
+   "name": "HigherCarmichael.p210c_main",
+   "theorem_id": "03fffdd0-2d21-53db-a045-449beda5ca2d",
+   "role": "helper (child theorem)",
+   "title": "Compatible subfamily from a local condition and a colour count: a subfamily of proportion x^{-eps} with a common solution of g = p (mod m_p)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "6874928e-154d-4fe9-b2c4-5a2de26aafae",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:10:06.66148+00:00"
+    }
+   ],
+   "used_submission": "6874928e-154d-4fe9-b2c4-5a2de26aafae",
+   "imports_platform_theorems": [
+    "HigherCarmichael_p210c_colour",
+    "HigherCarmichael_p210c_crt",
+    "HigherCarmichael_p210c_few"
+   ],
+   "lines": 55
+  },
+  {
+   "name": "HigherCarmichael.p210c_roots",
+   "theorem_id": "9376a88a-75fc-5711-9885-dc4986544a35",
+   "role": "helper (child theorem)",
+   "title": "Residues of the roots of a polynomial of degree at most 4 modulo a prime: at most 4 classes",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "ac369b29-96da-4168-94d4-b59aad61c668",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:06:44.145896+00:00"
+    }
+   ],
+   "used_submission": "ac369b29-96da-4168-94d4-b59aad61c668",
+   "imports_platform_theorems": [],
+   "lines": 22
+  },
+  {
+   "name": "HigherCarmichael.p210e_char_bound",
+   "theorem_id": "a25236fc-a4f7-5f93-a2b8-83803a14ddcf",
+   "role": "helper (child theorem)",
+   "title": "Few characters of a half of a prime pool are close to 1, under a character-sum bound",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "f662f4e8-aaf9-43ad-aaa0-a9195337ed43",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:09:58.32868+00:00"
+    }
+   ],
+   "used_submission": "f662f4e8-aaf9-43ad-aaa0-a9195337ed43",
+   "imports_platform_theorems": [],
+   "lines": 1700
+  },
+  {
+   "name": "HigherCarmichael.p210e_select",
+   "theorem_id": "a4a2a08c-6464-579c-a95c-fd77aef0183c",
+   "role": "helper (child theorem)",
+   "title": "Removing subgroups of characters near 1 from a labelled set",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "ec6fb2bd-0951-46fa-8a36-3e79a326605e",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:08:46.511805+00:00"
+    }
+   ],
+   "used_submission": "ec6fb2bd-0951-46fa-8a36-3e79a326605e",
+   "imports_platform_theorems": [],
+   "lines": 1157
+  },
+  {
+   "name": "HigherCarmichael.p210h_exponent",
+   "theorem_id": "5d49d222-d4d8-546a-a2b3-d67f84b90ae2",
+   "role": "helper (child theorem)",
+   "title": "Compatible congruences $k\\equiv p^{i_r}\\pmod{p^r-1}$ ($r\\le m$) have a common exponent",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "baefa3be-9cc8-4e98-a887-46486c7cf30a",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:57:55.208826+00:00"
+    }
+   ],
+   "used_submission": "baefa3be-9cc8-4e98-a887-46486c7cf30a",
+   "imports_platform_theorems": [],
+   "lines": 137
+  },
+  {
+   "name": "HigherCarmichael.p210h_necessity",
+   "theorem_id": "c3a951fc-44bd-50cc-914c-5415bb9201d7",
+   "role": "helper (child theorem)",
+   "title": "Howe's criterion, necessity: a Carmichael number of order $m$ is squarefree and satisfies the congruences",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "42310da2-604e-4846-b676-e922edf32726",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:59:18.885039+00:00"
+    }
+   ],
+   "used_submission": "42310da2-604e-4846-b676-e922edf32726",
+   "imports_platform_theorems": [],
+   "lines": 212
+  },
+  {
+   "name": "HigherCarmichael.p210h_power_eq",
+   "theorem_id": "e38defbc-05ac-57e5-a193-cbc041ee8f16",
+   "role": "helper (child theorem)",
+   "title": "In an $\\mathbb F_p$-algebra spanned by at most $m\\le p$ elements, $x^{pk}=x^{p^{J+1}}$ when $k\\equiv p^J \\pmod{p^r-1}$ for $r\\le m$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "633f2c5e-2b16-4287-8ad4-92ea79060a2a",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T16:58:37.04051+00:00"
+    }
+   ],
+   "used_submission": "633f2c5e-2b16-4287-8ad4-92ea79060a2a",
+   "imports_platform_theorems": [],
+   "lines": 101
+  },
+  {
+   "name": "HigherCarmichael.p210n_fourier_step",
+   "theorem_id": "35279c1b-f3b5-53a9-ab84-6b4a1c27d72a",
+   "role": "helper (child theorem)",
+   "title": "From a gap for the characters of a subgroup to many subsets whose product is 1 modulo M",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "259936c9-f101-4bdb-abbe-8a073b1361dd",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:28:04.820616+00:00"
+    }
+   ],
+   "used_submission": "259936c9-f101-4bdb-abbe-8a073b1361dd",
+   "imports_platform_theorems": [
+    "ACarmichael_fourier_subset_count"
+   ],
+   "lines": 210
+  },
+  {
+   "name": "HigherCarmichael.p210n_interp",
+   "theorem_id": "f42ae864-9c9d-53c1-a889-a2d977941bbe",
+   "role": "helper (child theorem)",
+   "title": "From many integers of size x^(em) at every large x to many integers up to every large T",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "56475bd7-8380-4dfb-a868-f6348c6e7ce5",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:26:56.512764+00:00"
+    }
+   ],
+   "used_submission": "56475bd7-8380-4dfb-a868-f6348c6e7ce5",
+   "imports_platform_theorems": [],
+   "lines": 91
+  },
+  {
+   "name": "HigherCarmichael.p210n_rigid_single",
+   "theorem_id": "441cb9d0-29cf-5e0d-a2d8-05de24f4fe79",
+   "role": "helper (child theorem)",
+   "title": "Many rigid Carmichael numbers of order m up to x^((1+eps)k) at one height x, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "db16fee2-ac01-4604-850e-92d098c72ea9",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:33:09.65119+00:00"
+    }
+   ],
+   "used_submission": "db16fee2-ac01-4604-850e-92d098c72ea9",
+   "imports_platform_theorems": [
+    "HigherCarmichael_howe_construction",
+    "HigherCarmichael_p210n_subset_count",
+    "ACarmichael_lcm_smooth_bound",
+    "ACarmichael_primeCounting_le"
+   ],
+   "lines": 229
+  },
+  {
+   "name": "HigherCarmichael.p210n_root_count",
+   "theorem_id": "ed7a1fd6-9690-505c-b6f9-cf8fce12a380",
+   "role": "helper (child theorem)",
+   "title": "Count of integers with F(q) dividing n - q at every prime factor q, from a smooth supply under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "15e23a34-0216-4be3-b106-e678c22cc57e",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:34:18.281913+00:00"
+    }
+   ],
+   "used_submission": "15e23a34-0216-4be3-b106-e678c22cc57e",
+   "imports_platform_theorems": [
+    "HigherCarmichael_p210n_interp",
+    "HigherCarmichael_p210n_root_single"
+   ],
+   "lines": 60
+  },
+  {
+   "name": "HigherCarmichael.p210n_root_pool",
+   "theorem_id": "69f80bf4-7fd3-5a8a-bca9-f0b3d69bdca5",
+   "role": "helper (child theorem)",
+   "title": "A root prime and a pool of primes with F(p) dividing F(p0), from a smooth supply under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "af09f563-94f0-4c6e-af30-a626fc982754",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:29:06.910819+00:00"
+    }
+   ],
+   "used_submission": "af09f563-94f0-4c6e-af30-a626fc982754",
+   "imports_platform_theorems": [
+    "HigherCarmichael_prime_in_class",
+    "ACarmichael_lcm_smooth_bound",
+    "ACarmichael_primeCounting_le",
+    "ACarmichael_card_large_prime_divisors"
+   ],
+   "lines": 255
+  },
+  {
+   "name": "HigherCarmichael.p210n_root_single",
+   "theorem_id": "c8a6b7f5-9ae5-54aa-a33f-be7c450fea3f",
+   "role": "helper (child theorem)",
+   "title": "Many integers n = p0 times a product of pool primes with F(q) dividing n - q, at one height x",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "c3a239ed-4218-469f-8c5e-18bfc3771ea4",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:33:10.578129+00:00"
+    }
+   ],
+   "used_submission": "c3a239ed-4218-469f-8c5e-18bfc3771ea4",
+   "imports_platform_theorems": [
+    "HigherCarmichael_p210n_subset_count",
+    "HigherCarmichael_p210n_root_pool"
+   ],
+   "lines": 163
+  },
+  {
+   "name": "HigherCarmichael.p210n_subset_count",
+   "theorem_id": "359c8508-caf7-5f94-ab8e-bc3d38082090",
+   "role": "helper (child theorem)",
+   "title": "Many subsets of a pool of primes with product 1 modulo M, under GRH",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "9789f083-1ab0-42c8-ad4c-9b6efe550f9e",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:30:33.161656+00:00"
+    }
+   ],
+   "used_submission": "9789f083-1ab0-42c8-ad4c-9b6efe550f9e",
+   "imports_platform_theorems": [
+    "HigherCarmichael_character_gap",
+    "HigherCarmichael_p210n_fourier_step"
+   ],
+   "lines": 261
+  },
+  {
+   "name": "HigherCarmichael.p210s_asymptotics",
+   "theorem_id": "ae315037-c0da-582d-9150-e576e0114cb8",
+   "role": "helper (child theorem)",
+   "title": "Growth comparison of powers and logarithms for the supply range of Howe's Assumption",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "accepted_submissions": [
+    {
+     "submission_id": "a879ab52-75b2-440c-9155-02dc3c0cb1e1",
+     "verdict": "ACCEPTED",
+     "submitted_at": "2026-12-24T17:08:06.711484+00:00"
+    }
+   ],
+   "used_submission": "a879ab52-75b2-440c-9155-02dc3c0cb1e1",
+   "imports_platform_theorems": [],
+   "lines": 164
+  }
+ ],
+ "references": [
+  {
+   "name": "HigherCarmichael",
+   "theorem_id": "1c5682b6-9964-5a1e-bd45-bec78e37d26f",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ABCarmichael.grh_prime_sum",
+   "theorem_id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+   "role": "reference (Proved public theorem)"
+  },
+  {
+   "name": "ACarmichael.fourier_subset_count",
+   "theorem_id": "8b162be4-dbd2-5b89-855e-1ea0eaaee970",
+   "role": "reference (Proved public theorem)"
+  }
+ ],
+ "definitions": [
+  {
+   "name": "HigherCarmichael",
+   "definition_id": "1c5682b6-9964-5a1e-bd45-bec78e37d26f",
+   "module": "Definitions.Def_HigherCarmichael",
+   "visibility_at_export": "public"
+  }
+ ]
+}

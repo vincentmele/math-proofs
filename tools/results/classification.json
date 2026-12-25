@@ -1,0 +1,1790 @@
+{
+ "paper1": [
+  {
+   "name": "ABCarmichael.forced_conditions",
+   "theorem_id": "7b48e8ae-706b-57a4-ad98-11c46becdac9",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.factor_necessary",
+   "theorem_id": "38196c90-a743-5aeb-9e9a-8e1966192215",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.grh_prime_sum",
+   "theorem_id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 23,
+   "grh_named_in_closure": [],
+   "closure_full": 23,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.few_exceptional",
+   "theorem_id": "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 24,
+   "grh_named_in_closure": [],
+   "closure_full": 24,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.correction_primes",
+   "theorem_id": "cf85a0b4-0bbc-5c64-a4f6-f79e13cea612",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 32,
+   "grh_named_in_closure": [],
+   "closure_full": 32,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.equidistribution",
+   "theorem_id": "eb38e7d6-c58e-5b87-b2b1-736e3aa34730",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.counting_proposition",
+   "theorem_id": "ed65fcc6-708e-5ae2-a553-23e299fe6a08",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 50,
+   "grh_named_in_closure": [],
+   "closure_full": 50,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ACarmichael.baker_harman_theorem_1",
+   "theorem_id": "6bbb23f7-4a29-5f35-a505-2ad807870b55",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3604,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ABCarmichael.lichtman_theorem_1_1",
+   "theorem_id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3604,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ABCarmichael.published_supply",
+   "theorem_id": "05ef6319-5e20-583f-bf49-9137a3c20ca1",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3605,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ABCarmichael.bombieri_vinogradov",
+   "theorem_id": "32c69cbe-d8b2-53e2-a695-00a1308241f7",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 23,
+   "grh_named_in_closure": [],
+   "closure_full": 23,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.brun_titchmarsh_mv",
+   "theorem_id": "8197add1-dd59-520d-8bc6-47720bf69a35",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 18,
+   "grh_named_in_closure": [],
+   "closure_full": 18,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.divisor_bound",
+   "theorem_id": "78a33fcd-7e8b-577a-8460-592a03fbc2be",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.phi_reciprocal_mean",
+   "theorem_id": "844121e5-a794-5964-8fcc-6d46c8794569",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.h_weight_lemma",
+   "theorem_id": "6818b84a-23c6-536b-bbab-a1eb92f1c873",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 2,
+   "grh_named_in_closure": [],
+   "closure_full": 2,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.supply_in_class",
+   "theorem_id": "fda544bf-1f94-5882-b806-eacd329cc49d",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 62,
+   "grh_named_in_closure": [],
+   "closure_full": 62,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.supply_corollary",
+   "theorem_id": "57eada38-4cac-5230-a3ab-07430fbec1e9",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 63,
+   "grh_named_in_closure": [],
+   "closure_full": 63,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.classification",
+   "theorem_id": "a874f61f-34a9-57b0-8e07-b555d572779a",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 113,
+   "grh_named_in_closure": [],
+   "closure_full": 113,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.count_rad",
+   "theorem_id": "c5a4686f-14dc-5dec-bf47-c5e723e8953a",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3638,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ABCarmichael.count_of_supply",
+   "theorem_id": "6bcb867b-3ef4-5ed9-a1a8-d74d5ff10240",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 51,
+   "grh_named_in_closure": [],
+   "closure_full": 51,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.prescribed_factor",
+   "theorem_id": "f6c2a76c-ad3d-5c25-97bb-01c4f1cce50b",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 113,
+   "grh_named_in_closure": [],
+   "closure_full": 113,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.rational_korselt",
+   "theorem_id": "4e171d62-dec4-5c92-92c2-a3e84cabf1c1",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 113,
+   "grh_named_in_closure": [],
+   "closure_full": 113,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.gen_carmichael",
+   "theorem_id": "87a4782f-5473-52be-a21d-0b1cf02cc47b",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3700,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ABCarmichael.wright_question_4",
+   "theorem_id": "284b31c1-c8d8-5ea0-bfff-12c29b0ed794",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 114,
+   "grh_named_in_closure": [],
+   "closure_full": 114,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.prime_dividing_a",
+   "theorem_id": "48e22505-cb69-5139-95f6-0a6b34a9d2da",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3638,
+   "full_closure_has_grh_theorem": true
+  }
+ ],
+ "paper2": [
+  {
+   "name": "CarmichaelShort.korselt_lemma",
+   "theorem_id": "978554e8-1656-5a76-9073-e81c89c11fee",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.carmichael_iff_one_one",
+   "theorem_id": "0a7cd7d6-6492-5ff1-9ab1-f88644c34eed",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.lichtman_theorem_1_1",
+   "theorem_id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3604,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "CarmichaelShort.supply_lichtman",
+   "theorem_id": "29d6fcbc-3215-5da6-ad2c-6ba2a4fa0f2a",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3605,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "CarmichaelShort.supplyOne_to_supply",
+   "theorem_id": "be71ec75-f112-5dbb-9435-af9144b5da5a",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.borel_caratheodory_deriv",
+   "theorem_id": "0d495850-780e-5600-9ab6-e80f38e48f56",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichael.grh_prime_sum",
+   "theorem_id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 23,
+   "grh_named_in_closure": [],
+   "closure_full": 23,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.grh_prime_sum_twisted",
+   "theorem_id": "e52614f9-3836-508b-a10d-c1bec67c1645",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 31,
+   "grh_named_in_closure": [],
+   "closure_full": 31,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.few_exceptional_cells",
+   "theorem_id": "d3e65c7e-56c0-5a7f-b9ff-7dbe99434515",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 32,
+   "grh_named_in_closure": [],
+   "closure_full": 32,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.correction_primes",
+   "theorem_id": "7039e4f0-59e5-5a88-bfaf-31381db9dcee",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 33,
+   "grh_named_in_closure": [],
+   "closure_full": 33,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.weight_lemma",
+   "theorem_id": "abf7b45a-39ed-5c67-b73a-afb5c9530c8d",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.brun_titchmarsh_interval",
+   "theorem_id": "a8f0ba10-63de-5ea9-bd7f-17d7310728fc",
+   "status": "Open",
+   "group": "not-proved"
+  },
+  {
+   "name": "CarmichaelShort.spread_lemma",
+   "theorem_id": "6eb28791-ef1e-58ed-82b4-db8b1701af12",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 19,
+   "grh_named_in_closure": [],
+   "closure_full": 19,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.local_limit",
+   "theorem_id": "73c46099-e39f-5a85-a886-4b762783ee75",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.exact_moment",
+   "theorem_id": "8d623fe5-b466-5e71-81e4-115b9c9a0169",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.tuples_prescribed_product",
+   "theorem_id": "1128b439-e92b-5add-8b17-ccb16299b1de",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 2,
+   "grh_named_in_closure": [],
+   "closure_full": 2,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.short_intervals",
+   "theorem_id": "f518d8b2-7c68-5361-b5de-5b7366035350",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3663,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "CarmichaelShort.least_in_class",
+   "theorem_id": "6a8ea3ac-efbf-5dc4-a070-243c5af9bf9d",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 34,
+   "grh_named_in_closure": [],
+   "closure_full": 34,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "CarmichaelShort.least_in_class_lichtman",
+   "theorem_id": "c8128650-608e-5839-8fb9-3e47b82b1dbb",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3622,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "CarmichaelShort.least_in_class_every_theta",
+   "theorem_id": "8abdaa0c-7c6e-527b-9a89-a5003ea43edb",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 35,
+   "grh_named_in_closure": [],
+   "closure_full": 35,
+   "full_closure_has_grh_theorem": false
+  }
+ ],
+ "cited": [
+  {
+   "name": "ACarmichael.count_one_minus_o1",
+   "theorem_id": "b343f4bd-50ab-5d59-a44e-15f8abe7497e",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3823,
+   "full_closure_has_grh_theorem": true
+  }
+ ],
+ "inputs": [
+  {
+   "name": "ACarmichael.supply_every_alpha",
+   "theorem_id": "97ae0dff-a3c5-5332-b836-eb6e5f30e0d5",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3604,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "HughesCSP.Paper.thm3_cramer",
+   "theorem_id": "3148f326-8647-5d81-a35e-a4cf1a7c31d2",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3599,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "NearCubicPrimality.uniform_character_theta_count",
+   "theorem_id": "fbb945c5-ae43-5afa-a6e0-cd20c846f16a",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 22,
+   "grh_named_in_closure": [],
+   "closure_full": 22,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "NearCubicPrimality.uniform_character_prime_count",
+   "theorem_id": "3faa251d-94bd-5d76-b22c-6dbba600cdfb",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 23,
+   "grh_named_in_closure": [],
+   "closure_full": 23,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ArtinPrimitiveRoots.bombieri_vinogradov",
+   "theorem_id": "dbd3ab85-7d0a-428f-82a1-40ed9790e616",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 23,
+   "grh_named_in_closure": [],
+   "closure_full": 23,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "SelbergSieve.selberg_bound_simple",
+   "theorem_id": "0aac556e-9974-4dd0-9f4a-6711cc469190",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 11,
+   "grh_named_in_closure": [],
+   "closure_full": 11,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "Helfgott.large_sieve_weighted_core",
+   "theorem_id": "fd72052e-45df-5b2f-bb1f-ada4e614e20b",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 9,
+   "grh_named_in_closure": [],
+   "closure_full": 9,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ACarmichael.lcm_smooth_bound",
+   "theorem_id": "0e24ee14-c535-5a7c-a38b-1fe733ab100d",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ACarmichael.chernoff_binomial_tail",
+   "theorem_id": "17099cef-8751-5ddc-b2df-c97ee92c2bd7",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ACarmichael.card_large_prime_divisors",
+   "theorem_id": "081c15c0-c437-5a8f-a38a-c7eed331e782",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ACarmichael.primeCounting_le",
+   "theorem_id": "4201c475-f42e-57d2-8984-a2164c09553b",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "OAI.NumberTheory.GRH.generalized_riemann_hypothesis",
+   "theorem_id": "e376f509-c7ae-58c8-b9b5-88aa9e03b53d",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 2370,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ShuniaWilliams.prime_character_sums",
+   "theorem_id": "1d0ecee1-6794-5aab-aeb8-c4b3cb355d7f",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 2376,
+   "full_closure_has_grh_theorem": true
+  }
+ ],
+ "higher-carmichael": [
+  {
+   "name": "HigherCarmichael.howe_theorem_1",
+   "theorem_id": "cdf5d56b-8534-570e-8340-a72558d27dd3",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 4,
+   "grh_named_in_closure": [],
+   "closure_full": 4,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.howe_construction",
+   "theorem_id": "52ac97ac-916e-5501-af02-2799b8d0fd8c",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 5,
+   "grh_named_in_closure": [],
+   "closure_full": 5,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.local_condition_order_three",
+   "theorem_id": "f37512a9-ee3f-57fc-a48c-b04c9cdf454c",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.frobenius_type_properties",
+   "theorem_id": "be77a6ae-7609-53a9-9aae-11c1aaf50b23",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 5,
+   "grh_named_in_closure": [],
+   "closure_full": 5,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.frobenius_congruence",
+   "theorem_id": "44bb98c1-069a-5077-8b14-ed6f301a5a29",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.counterexample_of_cubic_class",
+   "theorem_id": "a2142835-0c67-5f1c-bfa5-228c182ec228",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 2,
+   "grh_named_in_closure": [],
+   "closure_full": 2,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.prime_in_class",
+   "theorem_id": "997727e7-b8d4-5aff-bbe7-39ece3768761",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 23,
+   "grh_named_in_closure": [],
+   "closure_full": 23,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.character_gap",
+   "theorem_id": "c1a6e844-6e3d-572a-bfa1-980529c69a4c",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 27,
+   "grh_named_in_closure": [],
+   "closure_full": 27,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.compatible_subfamily_cubic",
+   "theorem_id": "2f27a1d8-92e6-5ebd-89a5-c9e050443a87",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 8,
+   "grh_named_in_closure": [],
+   "closure_full": 8,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.compatible_subfamily_quartic",
+   "theorem_id": "f1892a65-6989-57b8-bacf-4244fc297e66",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 8,
+   "grh_named_in_closure": [],
+   "closure_full": 8,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.howe_construction_grh",
+   "theorem_id": "3e28fe2e-e71c-594a-b0dd-ad66d899a94e",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 31,
+   "grh_named_in_closure": [],
+   "closure_full": 31,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.rigid_count_every_order",
+   "theorem_id": "78579370-2fc9-5bb0-ac32-9c183d05c44d",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 42,
+   "grh_named_in_closure": [],
+   "closure_full": 42,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.agrawal_count_every_r",
+   "theorem_id": "4ef4f6ef-46f6-5e58-9286-2e741f29a89b",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 50,
+   "grh_named_in_closure": [],
+   "closure_full": 50,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.howe_assumption_corollary",
+   "theorem_id": "d0f52ca5-1550-5c7d-97c4-9cab86ba5508",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 39,
+   "grh_named_in_closure": [],
+   "closure_full": 39,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.agrawal_seven_count",
+   "theorem_id": "d2afebd1-f260-5b81-a289-77056f12df7d",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 51,
+   "grh_named_in_closure": [],
+   "closure_full": 51,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.rigid_order_three_count",
+   "theorem_id": "dc39d492-726b-55b4-851f-ff49d0cb99ff",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 44,
+   "grh_named_in_closure": [],
+   "closure_full": 44,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.frobenius_type_count",
+   "theorem_id": "dff55529-cb15-5b19-8241-ddbb194f5622",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 53,
+   "grh_named_in_closure": [],
+   "closure_full": 53,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.frobenius_type_seven_count",
+   "theorem_id": "60c270f1-c8f2-5b77-998a-3928dd522412",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 55,
+   "grh_named_in_closure": [],
+   "closure_full": 55,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.davenport_bound",
+   "theorem_id": "614ac437-6d53-57e7-8f34-e0651771fa57",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "HigherCarmichael.davenport_form",
+   "theorem_id": "0f96e101-0635-5b44-b792-7133e6b7adca",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 7,
+   "grh_named_in_closure": [],
+   "closure_full": 7,
+   "full_closure_has_grh_theorem": false
+  }
+ ],
+ "williams-variants": [
+  {
+   "name": "WilliamsVariants.williams_basic",
+   "theorem_id": "2fc4f65b-54c7-5f0f-b589-1d7fe5b57fc5",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.two_residues",
+   "theorem_id": "b5287457-b9dd-525e-a7cc-2a1336cc8a32",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.type_patterns",
+   "theorem_id": "137605e0-4185-500e-8f0a-46346cf40f4f",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 2,
+   "grh_named_in_closure": [],
+   "closure_full": 2,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.s_number_properties",
+   "theorem_id": "a222efb7-9a73-5177-8adf-3d9b7b1d29c2",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 3,
+   "grh_named_in_closure": [],
+   "closure_full": 3,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.class_inclusions",
+   "theorem_id": "f67ea2eb-9387-528d-b3c9-7ef92e067d58",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 2,
+   "grh_named_in_closure": [],
+   "closure_full": 2,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.separating_examples",
+   "theorem_id": "d1bda6c6-1177-5914-9b7d-1f57422bb331",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.sign_pattern_constraints",
+   "theorem_id": "0dc0cb9a-e5ff-5ad4-9f54-bcd33eb37532",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 2,
+   "grh_named_in_closure": [],
+   "closure_full": 2,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.trace_form_order_two",
+   "theorem_id": "b1ffbe75-eb67-5783-8cae-1e532d9ea5fd",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 6,
+   "grh_named_in_closure": [],
+   "closure_full": 6,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.qtwo_iff_quadratic_orders",
+   "theorem_id": "fce6a402-6c8c-56b7-b966-ddff72dbf391",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.frobenius_of_inert",
+   "theorem_id": "b8922364-f7b3-5cfe-9c29-3c8939d2819f",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 4,
+   "grh_named_in_closure": [],
+   "closure_full": 4,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.carmichael_qtwo_count",
+   "theorem_id": "b744962e-7a93-5237-97a7-177a72d3fc82",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4008,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.frobenius_inert_instances",
+   "theorem_id": "c11bea01-6b65-52ab-b834-2977dcfa0c9e",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.rigid_free_pool_assembly",
+   "theorem_id": "fd50a7e8-c856-523f-abd5-0294205b742c",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4005,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.rigid_consequences",
+   "theorem_id": "f22f09c7-db6b-5de3-904a-a06227e4aa97",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4007,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.williams_root_class_23_count",
+   "theorem_id": "a54df7a0-a891-5849-ba81-3918466e8628",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4019,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.williams_not_order_two_count",
+   "theorem_id": "4bf89865-9e04-5b60-b543-a2459334760d",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4024,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.order_two_classification",
+   "theorem_id": "9d00d467-18c8-5b47-b587-f7a6684420bd",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 4,
+   "grh_named_in_closure": [],
+   "closure_full": 4,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.matrix_form_order_two",
+   "theorem_id": "f67595c0-34d1-51c0-a2fb-c335a3789f7d",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 6,
+   "grh_named_in_closure": [],
+   "closure_full": 6,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.rigid_order_two_count",
+   "theorem_id": "b459cf28-db83-5963-b831-94f8de2b7764",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4006,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.frobenius_inert_count",
+   "theorem_id": "9168dd93-ce64-5481-a006-9fd61cc55dbf",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4007,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211m_local_frob",
+   "theorem_id": "3d1953db-f950-5496-9240-1342839a03a0",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211m_local_nec",
+   "theorem_id": "8bf61db8-70c4-5e1d-8137-e015292efa7d",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211m_suff",
+   "theorem_id": "6be3100b-436a-5a7b-9fbf-a90e711b0ecd",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 3,
+   "grh_named_in_closure": [],
+   "closure_full": 3,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211m_trace_nec",
+   "theorem_id": "da44f844-5652-5d50-b5df-049cec949b87",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 3,
+   "grh_named_in_closure": [],
+   "closure_full": 3,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211r_discard",
+   "theorem_id": "18ffb889-74ad-5c87-b80b-8adcca6ff46f",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 2,
+   "grh_named_in_closure": [],
+   "closure_full": 2,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211r_rows",
+   "theorem_id": "8af8179f-e6fe-5f26-826d-b601cba46881",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211r_shape",
+   "theorem_id": "164999b6-4081-538c-82db-7a602a966ce7",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211w_case_one",
+   "theorem_id": "c35f2abf-32de-54a1-8d2d-a11b7fdf5c6d",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3993,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_case_two",
+   "theorem_id": "d91b08f2-95db-53a9-b982-71a741d8af98",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3993,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_root",
+   "theorem_id": "f04fe94c-cff4-57c6-9e8e-4ef5de8787ad",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3719,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_root_assembly",
+   "theorem_id": "93b6ef6f-cb79-524e-aef0-3a1dfc908923",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4018,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_root_conclusion",
+   "theorem_id": "a7676714-f90c-59aa-a93c-bc23c644580f",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211w_root_inputs",
+   "theorem_id": "3ad62eda-3f5b-556a-9744-0a853e80a773",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4015,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_sign_class",
+   "theorem_id": "9dba04d8-5155-5f2a-ac9f-05a176d2c726",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_head",
+   "theorem_id": "d4e53d25-14ea-5483-bd19-b1ca637b689c",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4014,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_i1",
+   "theorem_id": "e6144628-9bde-531b-9ac0-020ef0733d31",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3997,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_i2",
+   "theorem_id": "b9210afc-3d3f-5777-8277-9b4531120ba8",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3994,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j1",
+   "theorem_id": "2cfeadab-3e89-5a3e-a3c8-c128a8c4ad65",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4004,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j2",
+   "theorem_id": "7b26eea1-a06a-5371-bd63-3de3d2cd2fe5",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4001,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j3",
+   "theorem_id": "0fe20776-a2a4-5633-8341-9568f92ef143",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 4000,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j4",
+   "theorem_id": "c5169148-11a5-596d-9967-fba782d00502",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3999,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j5",
+   "theorem_id": "e89d8c4f-ec8a-5650-9f0a-e9803ed358d1",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3998,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j6",
+   "theorem_id": "1fb0ba0b-0364-562b-a4dc-43db047a7d0f",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3997,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j7",
+   "theorem_id": "eab1b973-2d20-5ac8-85c9-71ee29dbcd5b",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3996,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j8",
+   "theorem_id": "3a49a0e3-a154-5a98-ace6-0d877084d8e8",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3995,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "WilliamsVariants.p211w_top_j9",
+   "theorem_id": "db53473d-30f1-5f85-94c0-b2586811835c",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3994,
+   "full_closure_has_grh_theorem": true
+  }
+ ],
+ "abcarmichael-omega": [
+  {
+   "name": "ABCarmichaelOmega.scale_count",
+   "theorem_id": "fded2fad-28aa-5d6d-a255-63b28fcdcb66",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 64,
+   "grh_named_in_closure": [],
+   "closure_full": 64,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.count_of_supply",
+   "theorem_id": "8dcbd8a3-d38a-5635-97b8-def682dbd59b",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 66,
+   "grh_named_in_closure": [],
+   "closure_full": 66,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.count_beta0",
+   "theorem_id": "857e512f-4186-5672-b985-435c9bdbf451",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 129,
+   "grh_named_in_closure": [],
+   "closure_full": 129,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.count_rad",
+   "theorem_id": "c72b96ef-997f-5012-bd10-0e5cf6abcb27",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3654,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ABCarmichaelOmega.prescribed_factor",
+   "theorem_id": "baf4dd2f-6cd5-565a-b227-a07ff4c7155d",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 128,
+   "grh_named_in_closure": [],
+   "closure_full": 128,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.binomial_mode",
+   "theorem_id": "03a1c384-65fc-5b92-9bc5-e564e3cde038",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.mean_of_product",
+   "theorem_id": "4667e299-d154-5625-82dc-c76a38fd57b6",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 3,
+   "grh_named_in_closure": [],
+   "closure_full": 3,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.weighted_correction_primes",
+   "theorem_id": "e24f9dfa-2e38-53df-8fc0-5260df1a1c74",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 32,
+   "grh_named_in_closure": [],
+   "closure_full": 32,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.exact_size_fourier",
+   "theorem_id": "48de7513-c598-52e1-b3eb-deff23c422de",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 8,
+   "grh_named_in_closure": [],
+   "closure_full": 8,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.counting_proposition_exact",
+   "theorem_id": "a6ea7f35-feaf-5085-b7fc-b4fed1a4dffd",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 65,
+   "grh_named_in_closure": [],
+   "closure_full": 65,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.larsen_wright_theorem_1",
+   "theorem_id": "e24b1d6a-0b4b-5694-9568-0c3757d970af",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 2483,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ABCarmichaelOmega.aghs_every_k",
+   "theorem_id": "4f5d0baf-38a8-5ac1-b1a7-e2dc0433cbbd",
+   "status": "Open",
+   "group": "not-proved"
+  },
+  {
+   "name": "ABCarmichaelOmega.aghs_10333229505_factors",
+   "theorem_id": "c6491681-4455-51ff-90b9-69cb715cf9de",
+   "status": "Open",
+   "group": "not-proved"
+  },
+  {
+   "name": "ABCarmichaelOmega.p212b_gaussian",
+   "theorem_id": "02b96d0e-aa2b-5d2c-bd3b-9e0148f28ca9",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212b_one_factor",
+   "theorem_id": "664a14d6-2069-5758-bfd1-1cdc0777db03",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212c_average_good_tuple",
+   "theorem_id": "6dd23155-f078-529a-9022-77dcdbcad113",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212c_weighted_selection",
+   "theorem_id": "7e327897-a224-5795-8df5-d2eb478d6936",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 2,
+   "grh_named_in_closure": [],
+   "closure_full": 2,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_class_b",
+   "theorem_id": "61b619ce-cc6a-5bd6-85d3-bf284bb67ccd",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_class_c",
+   "theorem_id": "736e4cd4-4325-5dc4-ba29-0f81a6bd9545",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_main_term",
+   "theorem_id": "a85086ab-5c96-58bc-b71b-f33ae7134998",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 3,
+   "grh_named_in_closure": [],
+   "closure_full": 3,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_size_integral",
+   "theorem_id": "9e516cda-fdb1-5c5a-bdc1-b95744fb1377",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_size_orthogonality",
+   "theorem_id": "fac7caae-cb48-53e2-a2a6-01336b2d18b1",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_arith",
+   "theorem_id": "3ad7b977-99e9-51dc-bfc5-a0e2c4890778",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 7,
+   "grh_named_in_closure": [],
+   "closure_full": 7,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_assemble",
+   "theorem_id": "82d1e9ba-6638-5968-8001-e33eecef858e",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 4,
+   "grh_named_in_closure": [],
+   "closure_full": 4,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_count",
+   "theorem_id": "d1506d05-1760-55f3-9c85-b9d0380c2a46",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_engine",
+   "theorem_id": "926fc651-de21-5eba-9ae5-efce3abe2f28",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 47,
+   "grh_named_in_closure": [],
+   "closure_full": 47,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_facts_a",
+   "theorem_id": "cbebbc18-5f3d-5855-b65e-601bb80fed7d",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_facts_b",
+   "theorem_id": "26fedf65-6ea4-55bd-b535-06cc996ab67b",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_final",
+   "theorem_id": "9a1048e2-bf4d-5b74-abd2-f0eeeebdbb99",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_numk",
+   "theorem_id": "0f870ad3-6831-5077-bbdf-bd0e35d51254",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_numl",
+   "theorem_id": "828fbf1e-c447-5d1e-9639-e70dc341aa3a",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_pairs",
+   "theorem_id": "c5710baa-7f7f-5ae2-95bd-751ba7821cdb",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_pool",
+   "theorem_id": "39b5e28c-fd8a-530e-8271-3d612833c0a6",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 4,
+   "grh_named_in_closure": [],
+   "closure_full": 4,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_sums",
+   "theorem_id": "54750d55-037d-5d1e-a075-d35360855d06",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 5,
+   "grh_named_in_closure": [],
+   "closure_full": 5,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.scale_count_wide",
+   "theorem_id": "f53c4ab1-03b9-5685-8c8a-8250d77d943d",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 65,
+   "grh_named_in_closure": [],
+   "closure_full": 65,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.whole_range_count",
+   "theorem_id": "f89809cd-9a39-5301-9c94-6c023d0a98fd",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 66,
+   "grh_named_in_closure": [],
+   "closure_full": 66,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.conj2b_in_range",
+   "theorem_id": "19bd3883-84ea-5a6b-b3f3-da301424ab7e",
+   "status": "Proved",
+   "group": "grh-proof",
+   "closure_full": 3657,
+   "full_closure_has_grh_theorem": true
+  },
+  {
+   "name": "ABCarmichaelOmega.least_exact_omega",
+   "theorem_id": "47b909ce-c815-540a-94ac-51c42ac22629",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 70,
+   "grh_named_in_closure": [],
+   "closure_full": 70,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.least_exact_omega_parity",
+   "theorem_id": "99411dd7-cea0-56e7-95b2-ac1586212371",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 133,
+   "grh_named_in_closure": [],
+   "closure_full": 133,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.least_exact_omega_log_loss",
+   "theorem_id": "cd9fd931-1d4f-5729-a1b6-08c8caaa1a6c",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 67,
+   "grh_named_in_closure": [],
+   "closure_full": 67,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.extremal_carmichael",
+   "theorem_id": "14cdb0fe-224e-5491-8e98-cabc4d766142",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 131,
+   "grh_named_in_closure": [],
+   "closure_full": 131,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_arith",
+   "theorem_id": "5c7ff860-d813-5b32-a69f-c5c1b40abcb2",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 7,
+   "grh_named_in_closure": [],
+   "closure_full": 7,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_assemble",
+   "theorem_id": "e1c6196a-8d89-539e-be67-d34d979ec279",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 4,
+   "grh_named_in_closure": [],
+   "closure_full": 4,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_facts_b",
+   "theorem_id": "1a564568-a026-53cc-bd4d-89e568c513be",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_facts_c",
+   "theorem_id": "6da86d22-3fa5-5af0-9a67-7707ec36ad58",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217a_final",
+   "theorem_id": "6d90c66e-df49-50d9-8887-0caf1732cedb",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217b_exists",
+   "theorem_id": "46207180-73b3-5f62-b27f-4f75a2c70e38",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 68,
+   "grh_named_in_closure": [],
+   "closure_full": 68,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217b_lower",
+   "theorem_id": "cb4bcd79-dbb4-5060-92db-55c0d8cb0be6",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217b_member",
+   "theorem_id": "3a539aa9-9023-597f-ab46-54174d2d7e5c",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217b_scale",
+   "theorem_id": "7a92383c-70b5-597c-8592-a790f9359890",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217c_omega_upper",
+   "theorem_id": "261e5b56-d693-586f-bdbe-27c83a74b4ce",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217c_upper_exponent",
+   "theorem_id": "e0f3c1c1-f41c-5618-bdc0-b33d67a36715",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 3,
+   "grh_named_in_closure": [],
+   "closure_full": 3,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217d_carmichael_family",
+   "theorem_id": "46bb409f-ec0c-53bc-8e82-a566834b8f8c",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 128,
+   "grh_named_in_closure": [],
+   "closure_full": 128,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217d_largest_prime_lower",
+   "theorem_id": "5890511b-bfc9-5cc8-a92e-879844149703",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217d_omega_upper",
+   "theorem_id": "0e3d353a-33ad-5aeb-a954-70a33aebb542",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_arith",
+   "theorem_id": "e882114f-8aa1-56d9-9e0b-1c3f60da6576",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 7,
+   "grh_named_in_closure": [],
+   "closure_full": 7,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_facts",
+   "theorem_id": "c7722abf-e10c-589d-90a0-9dfce8719f2e",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_far",
+   "theorem_id": "239e0542-df9f-594b-b0c3-f87052d016f7",
+   "status": "Proved",
+   "group": "grh-hypothesis",
+   "closure_release": 61,
+   "grh_named_in_closure": [],
+   "closure_full": 61,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_kbound",
+   "theorem_id": "2772bae6-7289-5bf6-bb6e-b3c50f5a09e6",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_numk",
+   "theorem_id": "85f3ece0-03a7-5181-8bdc-b89f4877334a",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_scale",
+   "theorem_id": "bad8d0db-0413-5a08-ae8b-cddcffa87fdb",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  },
+  {
+   "name": "ABCarmichaelOmega.p217e_theta_ge",
+   "theorem_id": "f963fee2-0959-5642-80bc-f6b1fcd20b8a",
+   "status": "Proved",
+   "group": "unconditional",
+   "closure_release": 1,
+   "grh_named_in_closure": [],
+   "closure_full": 1,
+   "full_closure_has_grh_theorem": false
+  }
+ ]
+}
