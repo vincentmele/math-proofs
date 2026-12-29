@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.sign_pattern_constraints`, Prove2Me theorem 0dc0cb9a-e5ff-5ad4-9f54-bcd33eb37532
+  https://prove2.me/theorems/0dc0cb9a-e5ff-5ad4-9f54-bcd33eb37532
+Submission cce72035-57fa-4531-8543-c7781132a2bd by vincentmele,
+  submitted 2026-12-24 19:31 UTC, accepted 2026-12-24 19:31 UTC.
+Statement by vincentmele, published 2026-12-24 16:50 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 19:31 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_sign_pattern_constraints`;
+  8 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_WilliamsVariants

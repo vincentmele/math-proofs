@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cq_Q_small`, Prove2Me theorem 6b5837ab-7a1f-5c57-9b38-d7b2e5ff1777
+  https://prove2.me/theorems/6b5837ab-7a1f-5c57-9b38-d7b2e5ff1777
+Submission 7e851663-a655-436d-bf51-108bd62aa927 by vincentmele,
+  submitted 2026-12-23 05:23 UTC, accepted 2026-12-23 05:25 UTC.
+Statement by vincentmele, published 2026-12-23 05:17 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 05:25 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cq_Q_small`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_p186cq_Q_lower

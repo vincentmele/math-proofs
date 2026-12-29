@@ -1,0 +1,20 @@
+{
+ "theorem_id": "babf4935-1e96-5884-9090-f9a0f33c2c25",
+ "theorem_name": "GP2aLowerHalf.p244d_cheb",
+ "theorem_title": "Chebyshev's upper bound for the prime counting function",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244d_cheb : ∃ Cπ : ℝ, 1 ≤ Cπ ∧\n    ∀ t : ℝ, 2 ≤ t → (Nat.primeCounting ⌊t⌋₊ : ℝ) ≤ Cπ * t / Real.log t := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "There is an absolute constant $C_\\pi\\ge1$ such that for every real $t\\ge2$ the number $\\pi(\\lfloor t\\rfloor)$ of primes up to $t$ satisfies $$\\pi(\\lfloor t\\rfloor)\\le C_\\pi\\,\\frac{t}{\\log t}.$$ This is Chebyshev's upper bound; it is the input $C_\\pi$ of the lemma on admissible scales. Proof idea: Mathlib's `Chebyshev.eventually_primeCounting_le` gives the bound with $C_\\pi=\\log4+1$ for all large $t$, and for the remaining bounded range one has $\\pi(\\lfloor t\\rfloor)\\le t+1\\le 2t\\le 2\\log T\\cdot t/\\log t$.",
+ "created_at": "2026-12-27T00:55:09.731883+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.core_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

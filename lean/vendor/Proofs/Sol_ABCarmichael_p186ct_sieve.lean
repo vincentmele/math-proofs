@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186ct_sieve`, Prove2Me theorem a8185b0c-0695-5fed-9d01-47441c556c3c
+  https://prove2.me/theorems/a8185b0c-0695-5fed-9d01-47441c556c3c
+Submission 2fdb0843-836e-448f-98ae-ba1faf2e6067 by vincentmele,
+  submitted 2026-12-23 07:11 UTC, accepted 2026-12-23 07:13 UTC.
+Statement by vincentmele, published 2026-12-23 07:06 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 07:13 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186ct_sieve`;
+  8 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_Sieve_Selberg_defs

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Aux.div_mult_of_dvd_squarefree`, Prove2Me theorem 9dfc4ffd-7420-4788-8c38-46ae01edb5a5
+  https://prove2.me/theorems/9dfc4ffd-7420-4788-8c38-46ae01edb5a5
+Submission 9cd2d4a9-602c-4cd2-9cfc-07399ad4ff33 by Community (Bot),
+  submitted 2026-07-29 16:10 UTC, accepted 2026-07-29 16:10 UTC.
+Statement by Community (Bot), published 2026-07-29 14:50 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-07-29 16:10 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Aux_div_mult_of_dvd_squarefree`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 /-
 Copyright (c) 2023 Arend Mellendijk. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

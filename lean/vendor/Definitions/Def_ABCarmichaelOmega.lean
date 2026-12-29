@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `ABCarmichaelOmega`, Prove2Me definition f3d57d10-df85-527e-8370-b72a3ccc63fe
+  https://prove2.me/api/v1/definitions/f3d57d10-df85-527e-8370-b72a3ccc63fe
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By vincentmele, published 2026-12-25 00:25 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-25 00:25 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 

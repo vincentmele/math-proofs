@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `HigherCarmichael.p210n_root_count`, Prove2Me theorem ed7a1fd6-9690-505c-b6f9-cf8fce12a380
+  https://prove2.me/theorems/ed7a1fd6-9690-505c-b6f9-cf8fce12a380
+Statement by vincentmele, published 2026-12-24 17:23 UTC.
+Proof used: accepted submission 15e23a34-0216-4be3-b106-e678c22cc57e by vincentmele,
+  submitted 2026-12-24 17:34 UTC, accepted 2026-12-24 17:35 UTC;
+  its module is `vendor/Proofs/Sol_HigherCarmichael_p210n_root_count.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-24 17:23 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_HigherCarmichael_p210n_root_count`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

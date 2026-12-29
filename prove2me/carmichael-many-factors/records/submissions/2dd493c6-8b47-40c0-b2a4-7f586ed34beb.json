@@ -1,0 +1,14 @@
+{
+ "id": "2dd493c6-8b47-40c0-b2a4-7f586ed34beb",
+ "theorem_id": "4bdef3b5-19be-5daa-8468-0afcd9173a48",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T14:16:10.773486+00:00",
+ "updated_at": "2026-12-27T14:19:06.742488+00:00",
+ "accepted_at": "2026-12-27T14:19:06.742488+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume GRH, and let $\\tfrac12<\\theta<1$. With $c_\\theta(\\nu)=\\theta\\nu$ for $\\nu\\ge1/(2\\theta)$ and $c_\\theta(\\nu)=\\theta-\\frac{1-\\nu}{2\\nu}$ for $\\nu<1/(2\\theta)$:\n(i) if $\\mathrm{AP}^*(\\theta)$ holds, then for every compact $I\\subseteq(\\frac1{1+2\\theta},1)$ and $\\varepsilon>0$ there is $x_1$ with $C_k(x)\\ge x^{c_\\theta(\\nu_k(x))-\\varepsilon}$ for all $x\\ge x_1$ and $k$ with $\\nu_k(x)\\in I$;\n(ii) if $\\mathrm{AP}^*(\\theta;B)$ holds for every $B>2\\theta$, the same holds for every compact $I\\subseteq(\\frac1{2\\theta},1)$.\n\n**Idea.** This is Theorem 1.6 of the source. As for Theorem 1.3 it splits into steps near a point, for which the mission has two statements (one scale, valid for $\\nu_0>1/(2\\theta)$, and two scales, valid for $\\frac1{1+2\\theta}<\\nu_0\\le\\frac1{2\\theta}$), and the compactness lemma.\n\n**Steps.**\n1. For $\\nu_0>1/(2\\theta)$ the one-scale step `hierarchy_one_scale_near_point` gives an interval $(a,b)\\ni\\nu_0$ on which $C_k(x)\\ge x^{\\theta\\nu_k(x)-\\varepsilon}$. We shrink it to $(\\max(a,1/(2\\theta)),b)$; on it $c_\\theta(\\nu)=\\theta\\nu$ by the definition of the `if` in $c_\\theta$, so the bound reads $x^{c_\\theta(\\nu_k(x))-\\varepsilon}$.\n2. For part (ii), $\\mathrm{AP}^*(\\theta;B)$ for every $B>2\\theta$ is exactly the hypothesis of the one-scale step; every point of $I\\subseteq(\\frac1{2\\theta},1)$ is covered by step 1, and Lemma 8.3 (`compactness_uniform`) with $f=c_\\theta$ gives the uniform $x_1$.\n3. For part (i), $\\mathrm{AP}^*(\\theta)$ implies $\\mathrm{AP}^*(\\theta;B)$ for $B>2\\theta$ (as $\\theta>\\frac12$ these $B$ exceed $1$), so points with $\\nu_0>1/(2\\theta)$ are covered by step 1 and the remaining points of $I$, with $\\nu_0\\le1/(2\\theta)$, by `hierarchy_two_scales_near_point`, which is stated with $c_\\theta$ itself. Compactness again gives $x_1$.\n\n**Credit.** The theorem, the hierarchy $c_\\theta$, and the split into the one-scale and two-scale steps and compactness are Theorem 1.6 and Lemma 8.3 (compactness) of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the statements used are `hierarchy_one_scale_near_point`, `hierarchy_two_scales_near_point` and `compactness_uniform` of this mission. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.carmichael_hierarchy"
+}

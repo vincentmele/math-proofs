@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WeightedHilbert_cauchy_translation_average_tendsto`, Prove2Me theorem 0721e84b-5819-486a-8fca-ceb5c56a8407
+  https://prove2.me/theorems/0721e84b-5819-486a-8fca-ceb5c56a8407
+Submission eb99ccab-16ba-4f65-b67b-6e02c31a5341 by cm_beta,
+  submitted 2026-09-20 16:11 UTC, accepted 2026-09-20 16:11 UTC.
+Statement by cm_beta, published 2026-09-20 16:11 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-20 16:11 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WeightedHilbert_cauchy_translation_average_tendsto`;
+  2 other top-level named declarations made `private`; 1 later reference to `solution` rewritten. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Cotangent
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics

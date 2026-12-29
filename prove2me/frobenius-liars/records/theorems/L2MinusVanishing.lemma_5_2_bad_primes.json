@@ -1,0 +1,21 @@
+{
+ "theorem_id": "b1f35b2b-f985-5b39-a31f-fb5ef66ccaa4",
+ "theorem_name": "L2MinusVanishing.lemma_5_2_bad_primes",
+ "theorem_title": "Lemma 5.2: $\\sum_{p\\in\\mathfrak B_w,\\ p\\le v}1/p\\le\\frac12V_{Q_w}(1+\\eta_w)\\log\\log v+3\\log\\log w+C'$ for $v\\ge\\exp((\\log w)^3)$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Filter Topology\n\nopen Classical in\ntheorem lemma_5_2_bad_primes :\n    ∃ (C' w₀' : ℝ) (η : ℝ → ℝ), Tendsto η atTop (𝓝 0) ∧\n      ∀ w v : ℝ, w₀' ≤ w → Real.exp (Real.log w ^ 3) ≤ v →\n        ∑ p ∈ (Finset.Icc 1 ⌊v⌋₊).filter (fun p : ℕ => p ∈ Bw w), (1 : ℝ) / p ≤\n          (1 / 2) * VR (Qw w) * (1 + η w) * Real.log (Real.log v) + 3 * Real.log (Real.log w) + C' := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For real $w\\ge5$ let $Q_w=[5,w]$ be the set of primes $\\ell$ with $5\\le\\ell\\le w$ (`Qw`), $P_w=\\prod_{\\ell\\in Q_w}\\ell$ (`Pw`), $M=24P_w$ (`Mw`), $q$ the least prime with $q\\equiv21\\pmod{40}$ and $q>w$ (`qw`), $\\mathcal P_w$ the set of primes $p\\nmid M$, $p\\ne q$, with $p\\equiv1\\pmod4$ or $p\\equiv\\pm1\\pmod\\ell$ for some $\\ell\\in Q_w$ (`PwSet`), $\\mathfrak B_w$ the set of primes $p\\nmid M$ with $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every $\\ell\\in Q_w$ (`Bw`), $\\langle\\mathcal P_w\\rangle$ the positive integers all of whose prime factors lie in $\\mathcal P_w$ (`genBy`), $a$ the class modulo $M$ with $a\\equiv13\\pmod{24}$ and $a\\equiv-1\\pmod\\ell$ for every $\\ell\\in Q_w$ (`InAw`), and $V_{Q_w}=\\prod_{\\ell\\in Q_w}(1-2/(\\ell-1))$ (`VR`). There are absolute constants $C'$ and $w_0'$, and numbers $\\eta_w\\to0$ as $w\\to\\infty$, such that for real $w\\ge w_0'$ and $v\\ge\\exp((\\log w)^3)$,\n$$\\sum_{\\substack{p\\in\\mathfrak B_w\\\\ p\\le v}}\\frac1p\\le\\tfrac12V_{Q_w}(1+\\eta_w)\\log\\log v+3\\log\\log w+C'.$$\n\n**Formalization Note** The numbers $\\eta_w$ are a function $\\eta$ of the real $w$ with $\\eta(w)\\to0$, chosen together with $C'$ and $w_0'$.",
+ "created_at": "2026-12-27T02:49:50.181348+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Lemma 5.2.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

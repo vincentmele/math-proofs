@@ -1,0 +1,20 @@
+{
+ "theorem_id": "0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25",
+ "theorem_name": "GP2aLowerHalf.one_multiplier",
+ "theorem_title": "Lemma 5.7: one multiplier $h$ serves a fraction $T_0/Y$ of the pairs $(d,p)$ with $p\\equiv1\\pmod d$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem one_multiplier (Y T₀ : ℝ) (hY : 2 ≤ Y) (hT₀ : 1 ≤ T₀) (hT₀Y : T₀ < Y) (Ds : Finset ℕ)\n    (hDs : ∀ d ∈ Ds, T₀ ≤ d) (Rd : ℕ → Finset ℕ)\n    (hRd : ∀ d ∈ Ds, ∀ p ∈ Rd d, p.Prime ∧ (p : ℝ) ≤ Y ∧ p ≡ 1 [MOD d]) :\n    ∃ h : ℕ, 1 ≤ h ∧ (h : ℝ) ≤ Y / T₀ ∧\n      T₀ / Y * ∑ d ∈ Ds, ((Rd d).card : ℝ) ≤ ((Ds.filter fun d => d * h + 1 ∈ Rd d).card : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $Y\\ge2$ and $1\\le T_0<Y$ be real, let $\\mathcal D$ be a finite set of integers $d\\ge T_0$, and for every $d\\in\\mathcal D$ let $\\mathcal R_d$ be a set of primes $p\\le Y$ with $p\\equiv1\\pmod d$. Then there is an integer $1\\le h\\le Y/T_0$ such that\n$$\\#\\{d\\in\\mathcal D:\\ dh+1\\in\\mathcal R_d\\}\\ \\ge\\ \\frac{T_0}{Y}\\sum_{d\\in\\mathcal D}|\\mathcal R_d|.$$\n\nThe pigeonhole step of the construction of Alford, Granville and Pomerance.\n\n**Formalization Note** $\\mathcal D$ and the $\\mathcal R_d$ are finite sets of natural numbers (`Ds`, `Rd d`); the congruence is `Nat.ModEq`.",
+ "created_at": "2026-12-27T02:19:17.847094+00:00",
+ "vote_count": 0,
+ "tags": [
+  "combinatorics",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 5.7, p. 21.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

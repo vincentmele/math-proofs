@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichaelOmega.p212c_weighted_selection`, Prove2Me theorem 7e327897-a224-5795-8df5-d2eb478d6936
+  https://prove2.me/theorems/7e327897-a224-5795-8df5-d2eb478d6936
+Statement by vincentmele, published 2026-12-25 00:33 UTC.
+Proof used: accepted submission dff01f1c-64ad-455f-b73a-a5db04ad7184 by vincentmele,
+  submitted 2026-12-25 00:42 UTC, accepted 2026-12-25 00:43 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichaelOmega_p212c_weighted_selection.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-25 00:33 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichaelOmega_p212c_weighted_selection`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import P2MRelease.Close
 import Proofs.Sol_ABCarmichaelOmega_p212c_weighted_selection

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cq_charsum_Q`, Prove2Me theorem b6e3003f-6bb5-54f6-ad99-ca57bac08dd8
+  https://prove2.me/theorems/b6e3003f-6bb5-54f6-ad99-ca57bac08dd8
+Submission a2b52bc1-558c-4ae5-9e8d-ba4aad1ced29 by vincentmele,
+  submitted 2026-12-23 05:21 UTC, accepted 2026-12-23 05:21 UTC.
+Statement by vincentmele, published 2026-12-23 05:16 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 05:21 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cq_charsum_Q`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_p186cq_orth_sum

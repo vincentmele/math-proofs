@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WeightedHilbert_cotangent_bound_of_real`, Prove2Me theorem 50fb08ae-4896-4acf-bd70-d515c929f92e
+  https://prove2.me/theorems/50fb08ae-4896-4acf-bd70-d515c929f92e
+Submission 669336da-80bb-456a-9243-7d1f491c70c8 by cm_beta,
+  submitted 2026-09-20 16:41 UTC, accepted 2026-09-20 16:42 UTC.
+Statement by cm_beta, published 2026-09-20 16:41 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-20 16:41 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WeightedHilbert_cotangent_bound_of_real`;
+  6 other top-level named declarations made `private`; 1 later reference to `solution` rewritten. Otherwise the accepted text, byte for byte.
+-/
 import Theorems.Thm_WeightedHilbert_cauchy_translation_average_tendsto
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FieldSimp

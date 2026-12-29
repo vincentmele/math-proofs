@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `SWPort.Davenport.siegel_walfisz_ap`, Prove2Me theorem 49f1274c-362f-4657-98b2-44f7ce4ae50e
+  https://prove2.me/theorems/49f1274c-362f-4657-98b2-44f7ce4ae50e
+Submission 81593c60-fedd-42b2-9d93-584a56da2a6e by dbenbenn,
+  submitted 2026-10-08 20:43 UTC, accepted 2026-10-08 20:46 UTC.
+Statement by dbenbenn, published 2026-10-08 19:23 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_SWPort_Davenport_siegel_walfisz_ap`;
+  9 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Batteries.Tactic.Lemma
 import Definitions.Def_SWPort_001

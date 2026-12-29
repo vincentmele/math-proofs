@@ -1,0 +1,14 @@
+{
+ "id": "4b6b18e4-7dfb-4b9e-bcab-9929bc1d7ac6",
+ "theorem_id": "247c7867-7d33-59be-955c-cd574b75e91f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:27.493487+00:00",
+ "updated_at": "2026-12-27T10:42:04.676988+00:00",
+ "accepted_at": "2026-12-27T01:55:35.6848+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\kappa>0$ and $A_1,A_2\\ge1$. There are $K_b$ (for each natural $b$), $\\kappa_1$ and $c_W>0$, depending only on $\\kappa,A_1,A_2$, such that for every $\\omega$ with $(\\Omega_1)$ and $(\\Omega_2(\\kappa))$: $W(z')\\le K_bW(z)$ whenever $2\\le z'\\le z\\le z'^b$, and $W(z)\\ge c_W\\log^{-\\kappa_1}z$ for $z\\ge2$.\n\n**Idea.** By $(\\Omega_2)$ the mass $\\sum\\omega(p)/p$ over a dyadic-in-the-exponent window $[w,w^2)$ is bounded; iterate over squarings, and use $1-x\\ge e^{-A_1x}$.\n\n**Proof.** By $(\\Omega_2(\\kappa))$, $\\sum_{w\\le p<w^2}\\omega(p)/p\\le\\kappa+A_2/\\log2$ (partial summation from the $\\log p/p$-weighted bound). For $z'\\le z\\le z'^b$ the window $[z',z)$ is covered by $b$ squarings, so $\\sum_{z'\\le p<z}\\omega(p)/p\\le b(\\kappa+A_2/\\log2)$ and, with $1-x\\ge e^{-A_1x}$ for $0\\le x\\le1-1/A_1$ (from $(\\Omega_1)$), $W(z')/W(z)\\le e^{A_1b(\\kappa+A_2/\\log2)}=:K_b$. The lower bound for $W(z)$ follows by iterating the same estimate from $2$ to $z$ over about $\\log_2\\log z$ squarings, which gives $W(z)\\ge c_W\\log^{-\\kappa_1}z$ with $c_W$ and $\\kappa_1$ depending only on $\\kappa,A_1,A_2$.\n\n**Use.** Lemma 4.2, bounded-$u$ range ([p245e_fl_upper](p2m:theorem/452beff1-7e5f-51d5-92eb-bc5ad5b535e7)) and the large-$u$ glue ([p245e_fl_core](p2m:theorem/691cccfb-e2a7-52b3-b813-d88c7fd5e2c3)).\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The estimates are those of Halberstam-Richert's (3.5) in weak form. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_fl_w"
+}

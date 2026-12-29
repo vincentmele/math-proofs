@@ -1,0 +1,14 @@
+{
+ "id": "509e150f-e09a-45a1-82f7-812ee057c9a5",
+ "theorem_id": "e6d92436-8fae-5f2b-b171-285ec37c562e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:29:07.989088+00:00",
+ "updated_at": "2026-12-27T02:29:58.470948+00:00",
+ "accepted_at": "2026-12-27T02:29:58.470948+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nAssume Hypothesis U (no hypothesis on GRH). For every compact $I\\subset(\\frac12,1)$ and $\\varepsilon>0$ there is $x_1$ with $C_k(x)\\ge x^{\\nu_k(x)-\\varepsilon}$ for every real $x\\ge x_1$ and every integer $k$ with $\\nu_k(x)\\in I$.\n\n## Proof\n\nTheorem 1.2 (`carmichael_lower_half`) takes GRH, as the statement `ABCarmichael.GRHStatement` ($L(s,\\chi)\\ne0$ for $\\operatorname{Re}s>\\frac12$, except at the pole), as a hypothesis. The platform theorem `GRH.dirichlet_zero_free_bound` states exactly that $L(s,\\chi)\\ne0$ for $\\operatorname{Re}s>\\frac12$ and $(\\chi,s)\\ne(1,1)$, so the hypothesis is discharged by it: the proof is one application.\n\nThis item is not in the source; it rests on the platform's formal proof of GRH (by another account).\n\n**Credit.** This item combines Theorem 1.2 of the source with the platform theorem `GRH.dirichlet_zero_free_bound`. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.carmichael_lower_half_platform_grh"
+}

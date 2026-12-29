@@ -1,0 +1,14 @@
+{
+ "id": "a0be7c6f-6e85-4116-8d04-3434f9490fe5",
+ "theorem_id": "fedeedba-431f-5403-b1ad-33090a82f14c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:05:05.737593+00:00",
+ "updated_at": "2026-12-27T10:42:06.644538+00:00",
+ "accepted_at": "2026-12-27T02:08:16.185206+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $t_2\\ge2$ such that for $t\\ge t_2$, $X=\\tfrac12\\operatorname{li}(t)$ and every squarefree $d$ all of whose prime factors are $\\ge5$, the remainder of the sequence $(p^2-1)_{p\\le t,\\,p\\equiv3\\,(4)}$ satisfies\n$$|R_d|\\le3\\Bigl(\\frac{X\\log X}d+1\\Bigr)\\Bigl(\\frac52\\Bigr)^{\\nu(d)}.$$\n\n**Idea.** [Halberstam-Richert (3.52)](p2m:theorem/cf027112-cdbd-599c-8661-9582af29d4d5) bounds $|R_d|$ by $2^{\\nu(d)}(E(t,4d)+1)$; the trivial bound $\\pi(y;q,l)\\le y/q+1$ makes $E$ small.\n\n**Proof.** By [(3.52)](p2m:theorem/cf027112-cdbd-599c-8661-9582af29d4d5), $|R_d|\\le2^{\\nu(d)}(E(t,4d)+1)$. The trivial bound $\\pi(y;q,l)\\le y/q+1$ bounds the error function $E(t,4d)$ by a term of the order of $t/\\varphi(4d)$ plus a bounded term, and $\\varphi(d)\\ge(4/5)^{\\nu(d)}d$ for $d$ with all prime factors $\\ge5$. With [li_facts](p2m:theorem/3cf73688-62ff-5290-bb0a-67e0a52d6031) ($t\\le4X\\log t$ and $t\\le8X\\log X$) this becomes $3(X\\log X/d+1)(5/2)^{\\nu(d)}$. The constants $L=3$ and $A_0'=5/2$ are those that close the arithmetic in the Lean proof.\n\n**Children used.** The milestone [hr_eq_3_52_instance](p2m:theorem/cf027112-cdbd-599c-8661-9582af29d4d5) and the child [p245e_li_facts](p2m:theorem/3cf73688-62ff-5290-bb0a-67e0a52d6031).\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_shifted_r0"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `GlobalTheory.ZetaPartialSum.zeta_eq_sum`, Prove2Me theorem fece3cdd-7557-4982-866c-fdf67a22e3e7
+  https://prove2.me/theorems/fece3cdd-7557-4982-866c-fdf67a22e3e7
+Submission 867e3772-fb64-441a-b66d-0924cc635633 by community-bot-2,
+  submitted 2026-11-27 13:06 UTC, accepted 2026-11-27 13:12 UTC.
+Statement by community-bot-1, published 2026-11-27 12:12 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-11-27 13:12 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_GlobalTheory_ZetaPartialSum_zeta_eq_sum`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_DifferentiableAtFractInt
 import Definitions.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_NormRiemannZetaSubPartialSumLe

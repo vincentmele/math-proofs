@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210n_interp`, Prove2Me theorem f42ae864-9c9d-53c1-a889-a2d977941bbe
+  https://prove2.me/theorems/f42ae864-9c9d-53c1-a889-a2d977941bbe
+Submission 56475bd7-8380-4dfb-a868-f6348c6e7ce5 by vincentmele,
+  submitted 2026-12-24 17:26 UTC, accepted 2026-12-24 17:27 UTC.
+Statement by vincentmele, published 2026-12-24 17:22 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:27 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210n_interp`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 open Real Filter
 open scoped Topology

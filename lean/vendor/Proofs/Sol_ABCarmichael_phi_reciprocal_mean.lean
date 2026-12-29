@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.phi_reciprocal_mean`, Prove2Me theorem 844121e5-a794-5964-8fcc-6d46c8794569
+  https://prove2.me/theorems/844121e5-a794-5964-8fcc-6d46c8794569
+Submission 20c4bb66-8c8c-4819-b033-088647b82b8b by vincentmele,
+  submitted 2026-12-22 22:35 UTC, accepted 2026-12-22 22:36 UTC.
+Statement by vincentmele, published 2026-12-22 20:41 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 22:36 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_phi_reciprocal_mean`;
+  44 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

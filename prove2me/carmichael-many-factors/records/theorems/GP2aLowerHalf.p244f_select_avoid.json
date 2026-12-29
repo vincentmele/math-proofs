@@ -1,0 +1,20 @@
+{
+ "theorem_id": "04184818-8653-5f86-bfb3-35acdb24d9bc",
+ "theorem_name": "GP2aLowerHalf.p244f_select_avoid",
+ "theorem_title": "Weighted selection of k distinct, pairwise unrelated elements avoiding a given finite set",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244f_select_avoid {ι : Type*} (k : ℕ) (hk : 1 ≤ k) (Qs Fs : Finset ℕ) (rel : ℕ → ℕ → Prop)\n    (hsymm : ∀ q ∈ Qs, ∀ q' ∈ Qs, rel q q' → rel q' q)\n    (hdeg : ∀ q ∈ Qs, ∃ s : Finset ℕ, s.card ≤ 2 ∧ ∀ q' ∈ Qs, q' ≠ q → rel q q' → q' ∈ s)\n    (hn : 9 * (k : ℝ) ^ 2 + 6 * k * Fs.card ≤ 2 * Qs.card)\n    (Xs : Finset ι) (w : ι → ℝ → ℝ) (g : ι → ℝ → ℕ → ℝ)\n    (hw : ∀ x ∈ Xs, ContinuousOn (w x) (Set.Icc 0 1) ∧ ∀ θ ∈ Set.Icc (0 : ℝ) 1, 0 ≤ w x θ)\n    (hgc : ∀ x ∈ Xs, ∀ q : ℕ, ContinuousOn (fun θ : ℝ => g x θ q) (Set.Icc 0 1))\n    (hg0 : ∀ x θ q, 0 ≤ g x θ q)\n    (hmean : ∀ x ∈ Xs, ∀ θ ∈ Set.Icc (0 : ℝ) 1, ∑ q ∈ Qs, g x θ q ≤ 0.71 * Qs.card) :\n    ∃ qs : Fin k → ℕ, Function.Injective qs ∧ (∀ j, qs j ∈ Qs ∧ qs j ∉ Fs) ∧\n      (∀ i j, i ≠ j → ¬ rel (qs i) (qs j)) ∧\n      ∑ x ∈ Xs, (∫ θ in (0 : ℝ)..1, w x θ * ∏ j, g x θ (qs j)) ≤\n        3 / 2 * (0.71 : ℝ) ^ k * ∑ x ∈ Xs, (∫ θ in (0 : ℝ)..1, w x θ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The averaging step of Lemma 2.7 of the source, in the weighted form with an integral over a phase (as the platform's child p212c_weighted_selection) and with one more bad event. Let $k\\ge1$, $Q_s$ and $F_s$ finite sets of naturals with $9k^2+6k|F_s|\\le2|Q_s|$, and $\\sim$ a relation, symmetric on $Q_s$, under which each element of $Q_s$ is related to at most two others. Let $X_s$ be a finite index set; for $x\\in X_s$ let $w_x\\ge0$ be continuous on $[0,1]$ and $g_x(\\theta,q)\\ge0$ continuous in $\\theta\\in[0,1]$ with $\\sum_{q\\in Q_s}g_x(\\theta,q)\\le0.71|Q_s|$ for $\\theta\\in[0,1]$. Then there are $k$ distinct, pairwise unrelated $q_1,\\dots,q_k\\in Q_s\\setminus F_s$ with $\\sum_{x}\\int_0^1w_x(\\theta)\\prod_jg_x(\\theta,q_j)\\,d\\theta\\le\\frac32(0.71)^k\\sum_x\\int_0^1w_x(\\theta)\\,d\\theta$. Proof: the tuples of $Q_s^k$ with two equal or related entries number at most $\\frac{k^2}2\\cdot3|Q_s|^{k-1}$, those with an entry in $F_s$ at most $k|F_s||Q_s|^{k-1}$; together at most $|Q_s|^k/3$ by the hypothesis. The sum of the functional over all of $Q_s^k$ is at most $(0.71|Q_s|)^k\\sum_x\\int w_x$, so its average over the remaining at least $\\frac23|Q_s|^k$ tuples is at most $\\frac32(0.71)^k\\sum_x\\int w_x$, and some good tuple does at least as well.",
+ "created_at": "2026-12-27T13:00:29.260825+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nopen Real Filter\nopen scoped Topology",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.correction_primes_avoiding`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

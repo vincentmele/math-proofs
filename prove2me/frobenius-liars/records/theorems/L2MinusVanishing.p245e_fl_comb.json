@@ -1,0 +1,21 @@
+{
+ "theorem_id": "91df7f57-0308-5663-9786-8a2a556ef862",
+ "theorem_name": "L2MinusVanishing.p245e_fl_comb",
+ "theorem_title": "The block-product Brun sieve inequalities",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245e_fl_comb (A : Multiset ℤ) (P : Set ℕ) (ω : ℕ → ℝ) (X z : ℝ) (T : Finset ℕ)\n    (blk : ℕ → ℕ) (J : ℕ) (mm : ℕ → ℕ) (Bd : ℕ → ℝ)\n    (hT : ∀ p : ℕ, p ∈ T ↔ p.Prime ∧ p ∈ P ∧ (p : ℝ) < z)\n    (hJ : ∀ p ∈ T, blk p < J) (hmm : ∀ j, Even (mm j) ∧ 0 < mm j) (hBd : ∀ j, 1 ≤ Bd j)\n    (hpB : ∀ p ∈ T, (p : ℝ) ≤ Bd (blk p)) :\n    let B : ℕ → ℝ := fun j => ∑ S ∈ (T.filter (fun p => blk p = j)).powerset with S.card ≤ mm j,\n      (-1 : ℝ) ^ S.card * ∏ p ∈ S, ω p / p\n    let B' : ℕ → ℝ := fun j => ∑ S ∈ (T.filter (fun p => blk p = j)).powerset with S.card ≤ mm j - 1,\n      (-1 : ℝ) ^ S.card * ∏ p ∈ S, ω p / p\n    let Rs : ℝ := ∑ d ∈ (Finset.range (⌊∏ j ∈ Finset.range J, Bd j ^ mm j⌋₊ + 1)).filter\n      (fun d => Squarefree d ∧ SupportedOn P d), |sieveRem A ω X d|\n    (siftedCount A P z : ℝ) ≤ X * ∏ j ∈ Finset.range J, B j + Rs ∧\n      X * (∏ j ∈ Finset.range J, B j -\n          ∑ j ∈ Finset.range J, (B j - B' j) * ∏ i ∈ (Finset.range J).erase j, B i) -\n        (2 * (J : ℝ) + 1) * Rs ≤ (siftedCount A P z : ℝ) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "The two inequalities of a block-product Brun sieve (Brun-Hooley type). Let $T$ be the set of primes $p\\in\\mathfrak P$ with $p<z$, split into blocks $T_j=\\{p\\in T:\\mathrm{blk}(p)=j\\}$, $j<J$, every prime of block $j$ being at most $B_j\\ge1$, and let $m_j$ be even and positive. With $x_p=\\omega(p)/p$, $\\mathcal B_j=\\sum_{S\\subseteq T_j,|S|\\le m_j}(-1)^{|S|}\\prod_{p\\in S}x_p$ and $\\mathcal B'_j$ the same sum with $|S|\\le m_j-1$, and $R=\\sum|R_d|$ over squarefree $d\\le\\prod_{j<J}B_j^{m_j}$ with all prime factors in $\\mathfrak P$:\n$S(\\mathcal A;\\mathfrak P,z)\\le X\\prod_j\\mathcal B_j+R$ and $S(\\mathcal A;\\mathfrak P,z)\\ge X\\bigl(\\prod_j\\mathcal B_j-\\sum_j(\\mathcal B_j-\\mathcal B'_j)\\prod_{i\\ne j}\\mathcal B_i\\bigr)-(2J+1)R$.\nThe weights are Bonferroni truncations on each block (upper with $m_j$, lower with $m_j-1$), combined by $\\prod_jx_j\\ge\\prod_jb_j-\\sum_j(b_j-a_j)\\prod_{i\\ne j}b_i$ for $0\\le a_j\\le x_j\\le b_j$ (Hooley's form of Brun's sieve, the Brun-Hooley sieve).",
+ "created_at": "2026-12-27T01:58:26.405769+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Theorems.Thm_L2MinusVanishing_p245e_fl_bonf",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.p245e_fl_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

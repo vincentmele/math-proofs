@@ -1,0 +1,14 @@
+{
+ "id": "aa0c50c4-d86a-4f05-b27a-a2f6a00c5537",
+ "theorem_id": "cf8547a5-c561-53c6-ac65-caf857899b8e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:27:00.939024+00:00",
+ "updated_at": "2026-12-27T10:42:27.361973+00:00",
+ "accepted_at": "2026-12-27T02:27:55.487404+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For an odd composite $n$, $L_2^-(n)\\neq0$ if and only if (a) $u_p+v_p>0$ for every prime $p\\mid n$, and (b) some $p\\in O$ has $u_p>0$ and $v_p>0$, or the number of $p\\in O$ with $v_p>0$ is odd.\n\n**Idea.** By [Lemma 2.2](p2m:theorem/63b2622a-805f-52e9-8eea-558733a0f593) $L_2^-(n)$ is a product of the non-negative integers $u_p+v_p$ over $E$ times a sum of non-negative products, so it is nonzero exactly when no factor vanishes and some term of the sum is positive.\n\n**Proof.** The product over $E$ is positive iff each $u_p+v_p>0$ ($p\\in E$). A term of the sum, indexed by an odd subset $S\\subseteq O$, is $\\prod_Sv_p\\prod_{O\\setminus S}u_p$ and is positive iff $v_p>0$ on $S$ and $u_p>0$ off $S$. Such an $S$ exists if and only if every $p\\in O$ has $u_p+v_p>0$ and either some $p\\in O$ has both positive (then $p$ may be put in or out of $S$, so the parity can be adjusted) or the set of $p\\in O$ with $v_p>0$ and $u_p=0$ is forced to be $S$ and has odd size. The Lean proof carries out this finite-set parity argument and checks that (a) for $p\\in O$ is equivalent to the existence of a positive term.\n\n**Children used.** The milestone [Lemma 2.2](p2m:theorem/63b2622a-805f-52e9-8eea-558733a0f593).\n\n**Credit.** The mathematics is that of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2, built on the local counts of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002) (Proposition 8, Lemmas 14 and 15, Theorem 16) and on Grantham's Frobenius pseudoprimes (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.thm_2_4_criterion"
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "8c28f1ed-797c-5a62-964c-d991996bbb38",
+ "theorem_name": "L2MinusVanishing.lemma_5_1_siegel_walfisz",
+ "theorem_title": "Lemma 5.1 (Siegel–Walfisz), for a fixed modulus: $\\psi(x;q,a)=x/\\varphi(q)+O(x(\\log x)^{-A})$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_5_1_siegel_walfisz (q : ℕ) (hq : 1 ≤ q) (A : ℝ) (hA : 0 < A) :\n    ∃ C : ℝ, ∀ x : ℝ, 2 ≤ x → ∀ a : ℕ, Nat.Coprime a q →\n      |∑ n ∈ (Finset.Icc 1 ⌊x⌋₊).filter (fun n : ℕ => n ≡ a [MOD q]), (ArithmeticFunction.vonMangoldt n : ℝ) -\n          x / (Nat.totient q : ℝ)| ≤ C * x * Real.log x ^ (-A) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For every natural number $q\\ge1$ and real $A>0$ there is $C$ such that for every real $x\\ge2$ and every natural number $a$ prime to $q$, $\\bigl|\\psi(x;q,a)-x/\\varphi(q)\\bigr|\\le Cx(\\log x)^{-A}$, where $\\psi(x;q,a)=\\sum_{n\\le x,\\ n\\equiv a\\ (q)}\\Lambda(n)$.\n\n**Formalization Note** The manuscript quotes the theorem from Iwaniec and Kowalski with an implied constant depending only on $A$ (uniform in $q$) and applies it with $q=M_k$ and $q=1$ fixed; the case stated is the one used, with $C$ depending on $q$ and $A$.",
+ "created_at": "2026-12-26T20:44:22.554903+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "H. Iwaniec and E. Kowalski, *Analytic Number Theory*, AMS Colloquium Publications 53, 2004, Corollary 5.29, (5.78), p. 124; quoted as Lemma 5.1 of *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

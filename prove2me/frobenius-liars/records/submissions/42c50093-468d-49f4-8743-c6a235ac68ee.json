@@ -1,0 +1,14 @@
+{
+ "id": "42c50093-468d-49f4-8743-c6a235ac68ee",
+ "theorem_id": "cc7e0a00-7998-57b1-bc02-b76f4124bc12",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:19:30.034713+00:00",
+ "updated_at": "2026-12-27T10:42:13.847045+00:00",
+ "accepted_at": "2026-12-27T03:20:38.257892+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For a finite set $s$ of primes, $0<\\sigma<1$ and $y>0$: $\\prod_{p\\in s}(1-1/p)^{-1}\\le\\sum_{m\\le y,\\ \\mathrm{rad}(m)\\mid s}1/m+y^{-\\sigma}\\prod_{p\\in s}(1-p^{\\sigma-1})^{-1}$, and for every $N$, $\\sum_{m\\le N,\\ y<m,\\ \\mathrm{rad}(m)\\mid s}1/m\\le y^{-\\sigma}\\prod_{p\\in s}(1-p^{\\sigma-1})^{-1}$.\n\n**Idea.** Rankin's trick: for $m>y$ one has $1\\le(m/y)^\\sigma$, so the tail of the Euler product is bounded by the Euler product of $m\\mapsto m^{\\sigma-1}$.\n\n**Proof.** The $s$-factored numbers (Mathlib's `Nat.factoredNumbers`) carry the Euler product for the completely multiplicative function $m\\mapsto m^t$, $t<0$, as a `HasSum` (`rankin_euler_hasSum`, from `EulerProduct.summable_and_hasSum_factoredNumbers_prod_filter_prime_geometric`). For $t=-1$ it gives the product $\\prod_{p\\in s}(1-1/p)^{-1}$ as the sum of $1/m$ over $s$-factored $m$; for $t=\\sigma-1$ it gives the second product. Splitting the first sum at $y$, and using $1/m\\le y^{-\\sigma}m^{\\sigma-1}$ for $m>y$ (`rankin_term_le`) together with non-negativity of the terms, gives the two inequalities.\n\n**Use.** Child of Lemma 4.8 ([lemma_4_8_rankin_lower](p2m:theorem/536ac87f-5d97-51b8-9cd2-46921ca22fb9)), and, through its second inequality, of Lemma 4.9 ([lemma_4_9_rankin_upper](p2m:theorem/3b7798e6-459a-55d8-96e9-fcac38da6d9f)).\n\n**Credit.** Rankin's method is R. A. Rankin's (*The difference between consecutive prime numbers*, J. London Math. Soc. 13 (1938), 242-247). The lemmas this serves are Lemmas 4.8 and 4.9 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245h_rankin_split"
+}

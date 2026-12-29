@@ -1,0 +1,14 @@
+{
+ "id": "bb72d7de-8690-4236-be8c-6d693e6e12d8",
+ "theorem_id": "0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:07:16.94849+00:00",
+ "updated_at": "2026-12-27T13:09:12.731489+00:00",
+ "accepted_at": "2026-12-27T13:09:12.731489+00:00",
+ "vote_count": 0,
+ "explanation": "# One multiplier (Lemma 5.7)\n\n**Statement.** Let $Y\\ge2$ and $1\\le T_0<Y$ be real, let $\\mathcal D$ be a finite set of integers $d\\ge T_0$, and for every $d\\in\\mathcal D$ let $\\mathcal R_d$ be a finite set of primes $p\\le Y$ with $p\\equiv1\\pmod d$. Then there is an integer $h$ with\n$$1\\le h\\le Y/T_0\\qquad\\text{and}\\qquad \\#\\{d\\in\\mathcal D:\\ dh+1\\in\\mathcal R_d\\}\\ \\ge\\ \\frac{T_0}{Y}\\sum_{d\\in\\mathcal D}|\\mathcal R_d| .$$\n\n**Idea.** A pigeonhole on the quotient $h=(p-1)/d$.\n\n**Steps.**\n1. Let $S=\\{(d,p): d\\in\\mathcal D,\\ p\\in\\mathcal R_d\\}$ (a finset sigma type, $|S|=\\sum_d|\\mathcal R_d|$). For $(d,p)\\in S$ we have $d\\ge T_0\\ge1$, $p\\ge2$ and $d\\mid p-1$ (the congruence $p\\equiv1\\pmod d$ with $p\\ge1$), so $h(d,p):=(p-1)/d\\ge1$; and $hd\\le p-1<Y$ with $d\\ge T_0$ gives $h\\le Y/T_0$. So $h$ maps $S$ into $\\{1,\\dots,\\lfloor Y/T_0\\rfloor\\}$, a non-empty set of at most $Y/T_0$ elements (non-empty as $Y/T_0>1$).\n2. Mathlib's pigeonhole for real thresholds (`Finset.exists_le_card_fiber_of_nsmul_le_card_of_maps_to`) applied with the threshold $b=\\frac{T_0}{Y}|S|$ (the hypothesis $\\lfloor Y/T_0\\rfloor\\cdot b\\le|S|$ holds since $\\lfloor Y/T_0\\rfloor\\le Y/T_0$) gives a value $h$ taken by at least $b$ pairs of $S$.\n3. For a fixed $h$ the pair is determined by $d$ (since $p=dh+1$), and $dh+1=p\\in\\mathcal R_d$ for every pair in the fibre; so $(d,p)\\mapsto d$ is an injection of the fibre into $\\{d\\in\\mathcal D: dh+1\\in\\mathcal R_d\\}$, whose cardinality is therefore at least $b$.\n\nThe Lean statement is the source's Lemma 5.7 verbatim; no hypothesis beyond those of the statement is used (the bound $T_0<Y$ only makes the range for $h$ non-empty, and $Y\\ge2$ is not needed beyond it).\n\n**Credit.** This is Lemma 5.7 (\"One multiplier\") of the manuscript on Carmichael numbers with $(\\log x)^{\\nu}$ prime factors (version 2, 26 December 2026), whose proof is the pigeonhole above; the idea of obtaining the primes $dh+1$ for one common multiplier $h$ is that of Alford, Granville and Pomerance's construction of many Carmichael numbers. The pigeonhole principle used is Mathlib's. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.one_multiplier"
+}

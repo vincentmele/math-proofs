@@ -1,0 +1,21 @@
+{
+ "theorem_id": "76ff3141-2119-5447-a136-e9951f92c782",
+ "theorem_name": "L2MinusVanishing.p245a_inert_omega",
+ "theorem_title": "Count of the inert Teichmüller solutions",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245a_inert_omega (p r n : ℕ) [Fact p.Prime] (hp2 : p ≠ 2) (hr : r ≠ 0) (hn : 0 < n) (hpn : p ∣ n)\n    (d0 : ZMod p) (hd0 : ¬ IsSquare d0) (D : ZMod (p ^ r))\n    (hD : ZMod.castHom (dvd_pow_self p hr) (ZMod p) D = d0) :\n    Nat.card {α : QuadraticAlgebra (ZMod (p ^ r)) D 0 // α ^ (n ^ 2 - 1) = 1 ∧ α ^ n = star α ∧\n        ZMod.castHom (dvd_pow_self p hr) (ZMod p) α.im ≠ 0} + Nat.gcd (n - 1) (p - 1) =\n      Nat.gcd (p ^ 2 - 1) (n - p) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $p$ be an odd prime, $r\\ge1$, $n\\ge1$ with $p\\mid n$, $d_0$ a non-square modulo $p$ and $D$ a lift of $d_0$ to $\\mathbb Z/p^r$. In $S=(\\mathbb Z/p^r)[\\sqrt D]$ with conjugation $\\bar\\alpha$, the number $N$ of $\\alpha$ with $\\alpha^{n^2-1}=1$, $\\alpha^n=\\bar\\alpha$ and $\\sqrt D$-coordinate a unit satisfies $N+\\gcd(n-1,p-1)=\\gcd(p^2-1,n-p)$. Proof: reduction to $\\mathbb F_p[\\sqrt{d_0}]=\\mathbb F_{p^2}$ is a bijection on torsion of order prime to $p$, conjugation is Frobenius $y\\mapsto y^p$ there, and $y^n=y^p$ means $y^{n-p}=1$ in the cyclic group $\\mathbb F_{p^2}^\\times$.",
+ "created_at": "2026-12-27T01:37:13.777222+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nopen Polynomial",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.fs_lemma_15`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

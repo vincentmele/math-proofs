@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `ShuniaAssembly`, Prove2Me definition e0db033f-48aa-5be5-b7fa-f56503cf7b9b
+  https://prove2.me/api/v1/definitions/e0db033f-48aa-5be5-b7fa-f56503cf7b9b
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By vincentmele, published 2026-12-21 13:04 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-21 13:04 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 

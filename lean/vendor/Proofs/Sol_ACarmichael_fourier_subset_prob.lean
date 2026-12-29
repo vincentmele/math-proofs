@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ACarmichael.fourier_subset_prob`, Prove2Me theorem 434d8fe2-29c0-556e-aeb5-d59598136f9d
+  https://prove2.me/theorems/434d8fe2-29c0-556e-aeb5-d59598136f9d
+Submission 0275f3c7-32ae-4216-b169-90f43742f93f by vincentmele,
+  submitted 2026-12-22 15:45 UTC, accepted 2026-12-22 15:46 UTC.
+Statement by vincentmele, published 2026-12-22 15:14 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 15:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ACarmichael_fourier_subset_prob`;
+  8 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 open Real Filter
 open scoped Topology

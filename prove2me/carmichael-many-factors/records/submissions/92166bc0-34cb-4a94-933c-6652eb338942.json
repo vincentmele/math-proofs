@@ -1,0 +1,14 @@
+{
+ "id": "92166bc0-34cb-4a94-933c-6652eb338942",
+ "theorem_id": "63497858-5d96-5a1e-a9f3-ff8e6d37b57b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:28:55.07806+00:00",
+ "updated_at": "2026-12-27T13:31:13.010331+00:00",
+ "accepted_at": "2026-12-27T13:31:13.010331+00:00",
+ "vote_count": 0,
+ "explanation": "# A weighted sum over primes: upper bound\n\n**Statement.** For real $y\\ge2$ and $1\\le\\lambda\\le\\log y$,\n$$\\sum_{p\\le y}\\frac{\\log p}{p}\\,e^{\\lambda\\log p/\\log y}\\ \\le\\ \\frac{8\\,e^{\\lambda}\\,\\log y}{\\lambda}.$$\n\n**Idea.** The weight $e^{\\lambda\\log p/\\log y}$ grows from $1$ to $e^{\\lambda}$; cut the primes into blocks that halve from the top,\nso that the weights form a geometric series and each block carries a bounded amount of $\\sum\\log p/p$.\n\n**Steps.**\n1. *One block.* For $J\\ge0$ let $a=y/2^{J+1}$, $b=y/2^{J}$. For a prime $p\\in(a,b]$: $1/p<1/a$ and\n   $e^{\\lambda\\log p/\\log y}\\le e^{\\lambda\\log b/\\log y}=e^{\\lambda}r^{J}$ with $r=e^{-\\lambda\\log2/\\log y}$, since $\\log b=\\log y-J\\log2$.\n   With $\\sum_{a<p\\le b}\\log p\\le\\theta(b)\\le b\\log4$ (Chebyshev's bound, Mathlib's `Chebyshev.theta_le_log4_mul_x`) the block\n   contributes at most $(b/a)\\log4\\,e^{\\lambda}r^{J}=2\\log4\\,e^{\\lambda}r^{J}$.\n2. *All blocks.* By induction on $J$, the primes in $(y/2^{J},y]$ contribute at most $2\\log4\\,e^{\\lambda}\\sum_{j<J}r^{j}$; for $2^{J}>y$\n   these are all primes $p\\le y$.\n3. *The geometric series.* $\\sum_{j<J}r^{j}\\le1/(1-r)$, and with $c=\\lambda\\log2/\\log y\\in(0,1]$: $r=e^{-c}\\le1/(1+c)$, so\n   $1-r\\ge c/2$ and $1/(1-r)\\le2\\log y/(\\lambda\\log2)$. Since $\\log4=2\\log2$, the total is at most $8e^{\\lambda}\\log y/\\lambda$.\n\n**Credit.** A lemma in the proof of the upper bound of Lemma 2.9 of the manuscript on Carmichael numbers with $(\\log x)^{\\nu}$ prime factors (version 2, 26 December 2026), which quotes Pollack (arXiv:2606.19132v1, p. 3), who attributes the estimate for $\\Psi$ to de Bruijn and to Canfield, Erdős and Pomerance and the passage to $\\Psi^*$ to Naimi. The block decomposition is the standard elementary use of\nChebyshev's bound $\\theta(x)\\le x\\log4$, which is Mathlib's `Chebyshev.theta_le_log4_mul_x`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244j_theta_upper"
+}

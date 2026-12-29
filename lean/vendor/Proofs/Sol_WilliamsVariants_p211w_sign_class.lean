@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.p211w_sign_class`, Prove2Me theorem 9dba04d8-5155-5f2a-ac9f-05a176d2c726
+  https://prove2.me/theorems/9dba04d8-5155-5f2a-ac9f-05a176d2c726
+Submission 791c3c90-81ab-463b-a713-c49e7e408d09 by vincentmele,
+  submitted 2026-12-24 19:32 UTC, accepted 2026-12-24 19:32 UTC.
+Statement by vincentmele, published 2026-12-24 19:32 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 19:32 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_p211w_sign_class`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 -- Clean-room: written from the paper's mathematics only; the author's Lean (autoresearch@c4f129171efb) was not read.
 import Mathlib
 import Definitions.Def_ShuniaWilliams_G2b5_P02_SignClass

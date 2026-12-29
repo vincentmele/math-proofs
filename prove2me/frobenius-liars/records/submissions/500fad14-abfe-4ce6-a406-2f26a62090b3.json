@@ -1,0 +1,14 @@
+{
+ "id": "500fad14-abfe-4ce6-a406-2f26a62090b3",
+ "theorem_id": "63b2622a-805f-52e9-8eea-558733a0f593",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:23:38.413142+00:00",
+ "updated_at": "2026-12-27T10:41:38.550238+00:00",
+ "accepted_at": "2026-12-27T02:25:44.817318+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every odd composite $n$,\n$$L_2^-(n)=\\prod_{p\\in E}(u_p+v_p)\\sum_{\\substack{S\\subseteq O\\\\|S|\\ \\mathrm{odd}}}\\ \\prod_{p\\in S}v_p\\prod_{p\\in O\\setminus S}u_p,$$\nand for every prime $p\\mid n$: $2u_p=A_p-a_p$, $2v_p=G_p-a_p$, $u_p\\ge0$ and $v_p\\ge0$. In particular $L_2^-(n)$ is a sum of non-negative integers.\n\n**Idea.** In [Theorem 2.1](p2m:theorem/5805378b-c0f7-55ec-a17c-6fa69db0a052) the difference $\\prod_{p\\in O}(u_p+v_p)-\\prod_{p\\in O}(u_p-v_p)$ is twice the sum over odd-size subsets.\n\n**Proof.** Expand both products with `Finset.prod_add`: $\\prod_{p\\in O}(u_p\\pm v_p)=\\sum_{S\\subseteq O}(\\pm1)^{|S|}\\prod_S v_p\\prod_{O\\setminus S}u_p$, so the difference keeps exactly the subsets of odd size, each doubled. Since the primes of $n$ are the disjoint union $E\\sqcup O$, the factor $\\prod_{p\\in E}(u_p+v_p)$ pulls out of the formula of Theorem 2.1, and the factor $\\frac12$ cancels the doubling. The second clause is the child [uv_basic](p2m:theorem/b7980244-d0a5-5b61-8cd4-978bda4bb8fd).\n\n**Children used.** [uv_basic](p2m:theorem/b7980244-d0a5-5b61-8cd4-978bda4bb8fd) and the milestone [Theorem 2.1](p2m:theorem/5805378b-c0f7-55ec-a17c-6fa69db0a052).\n\n**Credit.** The mathematics is that of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2, built on the local counts of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002) (Proposition 8, Lemmas 14 and 15, Theorem 16) and on Grantham's Frobenius pseudoprimes (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_2_2_expansion"
+}

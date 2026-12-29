@@ -1,0 +1,21 @@
+{
+ "theorem_id": "fedeedba-431f-5403-b1ad-33090a82f14c",
+ "theorem_name": "L2MinusVanishing.p245e_shifted_r0",
+ "theorem_title": "Condition (R_0) for the shifted-prime sieve",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_shifted_r0 : ∃ t₂ : ℝ, 2 ≤ t₂ ∧ ∀ t : ℝ, t₂ ≤ t →\n    CondR0 (shiftedSeq t) {p : ℕ | 5 ≤ p} omegaShifted (li t / 2) 3 (5 / 2) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is $t_2\\ge2$ such that for $t\\ge t_2$, $X=\\tfrac12\\mathrm{li}(t)$ and every squarefree $d$ all of whose prime factors are $\\ge5$, the remainder of the sequence $(p^2-1)_{p\\le t,\\,p\\equiv3\\,(4)}$ satisfies $|R_d|\\le3\\,(X\\log X/d+1)(5/2)^{\\nu(d)}$. From Halberstam--Richert (3.52) (the instance $|R_d|\\le2^{\\nu(d)}(E(t,4d)+1)$), the trivial bound $\\pi(y;q,l)\\le y/q+1$, and $\\varphi(d)\\ge(4/5)^{\\nu(d)}d$.",
+ "created_at": "2026-12-27T01:33:54.498907+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_7_shifted_sieve`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

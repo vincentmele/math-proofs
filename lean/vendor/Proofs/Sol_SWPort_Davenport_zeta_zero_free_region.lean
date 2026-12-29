@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `SWPort.Davenport.zeta_zero_free_region`, Prove2Me theorem f054cd95-77a2-429b-8dc8-31b38c607856
+  https://prove2.me/theorems/f054cd95-77a2-429b-8dc8-31b38c607856
+Submission dc0549e1-d469-4a08-a0a3-ec60c0d1b76e by dbenbenn,
+  submitted 2026-10-08 19:24 UTC, accepted 2026-10-08 19:27 UTC.
+Statement by dbenbenn, published 2026-10-08 19:21 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 19:27 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_SWPort_Davenport_zeta_zero_free_region`;
+  20 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Batteries.Tactic.Lemma
 import Definitions.Def_SWPort_001

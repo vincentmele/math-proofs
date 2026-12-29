@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `HigherCarmichael.compatible_subfamily_quartic`, Prove2Me theorem f1892a65-6989-57b8-bacf-4244fc297e66
+  https://prove2.me/theorems/f1892a65-6989-57b8-bacf-4244fc297e66
+Statement by vincentmele, published 2026-12-24 16:25 UTC.
+Proof used: accepted submission e1920c1c-ee4e-4df0-b9d4-78642fb5080f by vincentmele,
+  submitted 2026-12-24 17:12 UTC, accepted 2026-12-24 17:13 UTC;
+  its module is `vendor/Proofs/Sol_HigherCarmichael_compatible_subfamily_quartic.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-24 16:25 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_HigherCarmichael_compatible_subfamily_quartic`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

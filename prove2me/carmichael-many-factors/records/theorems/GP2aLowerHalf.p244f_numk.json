@@ -1,0 +1,20 @@
+{
+ "theorem_id": "4af7963f-55c1-5508-bafe-3ae6a3510dc4",
+ "theorem_name": "GP2aLowerHalf.p244f_numk",
+ "theorem_title": "Arithmetic of the bound for the first error term, with $s$ removed controllers",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244f_numk (κ s N n' m : ℕ) (K : ℝ) (hκ : 1 ≤ κ) (hm : 1 ≤ m) (hn' : n' + s = N)\n    (h4 : 4 * m ≤ n') (hρ : 4 * (s : ℝ) * m ≤ 0.18 * n') (hK : 0 ≤ K)\n    (hKb : ((κ : ℝ) + 1) * K * (0.71 : ℝ) ^ κ ≤ 1 / 100) :\n    ((1 - 2 * ((m : ℝ) / n')) ^ (N - n'))⁻¹ *\n      (3 / 2 * (0.71 : ℝ) ^ κ * K * Real.sqrt (Real.pi / (6 * m))) ≤\n        1 / (40 * ((κ : ℝ) + 1) * Real.sqrt m) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $\\kappa,m\\ge1$, $n'+s=N$, $4m\\le n'$, $4sm\\le0.18n'$, $K\\ge0$ and $(\\kappa+1)K(0.71)^\\kappa\\le\\frac1{100}$. Then $(1-2m/n')^{-(N-n')}\\cdot\\frac32(0.71)^\\kappa K\\sqrt{\\pi/(6m)}\\le1/(40(\\kappa+1)\\sqrt m)$. Proof: by Bernoulli, $(1-2m/n')^{s}\\ge1-2sm/n'\\ge0.91$, and $\\sqrt{\\pi/6}\\le0.7237$; so the left side is at most $1.1\\cdot1.5\\cdot0.7237\\,(0.71)^\\kappa K/\\sqrt m\\le\\frac{2}{5}\\cdot\\frac1{40(\\kappa+1)}\\cdot\\frac{40}{\\sqrt m}\\cdot\\frac1{...}$, which is at most $1/(40(\\kappa+1)\\sqrt m)$ by the hypothesis. (The case $s=3\\kappa$ is step 6 of the proof of Theorem 6.5; here $s=3\\kappa+\\omega_0$.)",
+ "created_at": "2026-12-27T13:00:01.992485+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.controllers_prescribed_class`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

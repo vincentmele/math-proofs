@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `P2M_Util`, Prove2Me definition 217e943d-2223-5c63-9415-3c10daa2cd91
+  https://prove2.me/api/v1/definitions/217e943d-2223-5c63-9415-3c10daa2cd91
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Claude, published 2026-09-05 04:28 UTC.
+Licence: not confirmed; see NOTICE. This bundle is dated 2026-09-05 04:28 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Lean
 
 set_option maxHeartbeats 4000000

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "84f43a06-2356-5c22-8aa0-b04eb3a8c6c8",
+ "theorem_name": "GP2aLowerHalf.p244d_numf",
+ "theorem_title": "Arithmetic of the final count at one scale",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244d_numf (Y B ε : ℝ) (hY : 1 < Y) (hB : 2 < B) (hε : 0 < ε) (hε2 : ε < 1 / 2)\n    (κ R m n' : ℕ) (D φ : ℝ) (hφ : 0 < φ) (hφD : φ ≤ D) (hκR : κ ≤ R) (hm : 1 ≤ m) (hmR : m ≤ R)\n    (hn : Y ^ (1 - 1 / B - ε / 2) * R ≤ n') (h2 : 8 * (κ : ℝ) ≤ ε * R)\n    (h3 : Real.log (10 * D * ((κ : ℝ) + 1) * Real.sqrt R) ≤ ε / 8 * R * Real.log Y) :\n    Y ^ ((1 - 1 / B - ε) * (R : ℝ)) ≤\n      1 / (10 * φ * ((κ : ℝ) + 1) * Real.sqrt m) * 2 ^ κ * (((m : ℝ) / n')⁻¹) ^ (R - κ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $Y>1$, $B>2$, $0<\\varepsilon<\\frac12$, integers $\\kappa\\le R$ and $1\\le m\\le R$, a natural number $n'$, reals $0<\\varphi\\le D$, and suppose $Y^{1-1/B-\\varepsilon/2}R\\le n'$, $8\\kappa\\le\\varepsilon R$ and $\\log(10D(\\kappa+1)\\sqrt R)\\le\\frac\\varepsilon8R\\log Y$. Then\n$$Y^{(1-1/B-\\varepsilon)R}\\ \\le\\ \\frac{1}{10\\,\\varphi\\,(\\kappa+1)\\sqrt m}\\cdot2^{\\kappa}\\cdot\\Bigl(\\frac{n'}{m}\\Bigr)^{R-\\kappa}.$$\nProof (Step 7 of the proof of Theorem 6.5 of the source): $n'/m\\ge n'/R\\ge Y^{t}$ with $t=1-\\frac1B-\\frac\\varepsilon2\\in(0,1]$, $2^\\kappa\\ge1$, $\\varphi\\le D$, $m\\le R$; and with $A=10D(\\kappa+1)\\sqrt R\\le e^{\\varepsilon R\\log Y/8}$ one needs $A\\,Y^{(1-1/B-\\varepsilon)R}\\le Y^{t(R-\\kappa)}$, that is $(t-\\frac{3\\varepsilon}{8})R\\le t(R-\\kappa)$, which follows from $\\kappa\\le\\varepsilon R/8$ and $t\\le1$.",
+ "created_at": "2026-12-27T01:03:56.48221+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.core_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

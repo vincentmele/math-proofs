@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.grh_prime_sum_twisted`, Prove2Me theorem e52614f9-3836-508b-a10d-c1bec67c1645
+  https://prove2.me/theorems/e52614f9-3836-508b-a10d-c1bec67c1645
+Submission eb103b0a-0ac1-469f-b0c1-45581494ef7f by vincentmele,
+  submitted 2026-12-23 06:26 UTC, accepted 2026-12-23 06:27 UTC.
+Statement by vincentmele, published 2026-12-22 21:23 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 06:27 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_grh_prime_sum_twisted`;
+  34 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

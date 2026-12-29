@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.t12_primes_in_window`, Prove2Me theorem a7cdfa5d-8a0a-52d4-bec4-c1fcf97ab3e9
+  https://prove2.me/theorems/a7cdfa5d-8a0a-52d4-bec4-c1fcf97ab3e9
+Submission f06490ac-ee11-4878-b00e-0b94bdf599d6 by vincentmele,
+  submitted 2026-12-23 05:09 UTC, accepted 2026-12-23 05:11 UTC.
+Statement by vincentmele, published 2026-12-23 04:57 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 05:11 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_t12_primes_in_window`;
+  9 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

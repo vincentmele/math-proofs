@@ -1,0 +1,2 @@
+--- c1e9 run (37 s wall, 8 threads, heavy slot)
+X=1000000000 bigChecks=13491 bigBad=0

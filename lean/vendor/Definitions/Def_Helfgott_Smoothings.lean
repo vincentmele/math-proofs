@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Helfgott_Smoothings`, Prove2Me definition c93ee551-83de-46a2-9f9f-0c5be413d419
+  https://prove2.me/api/v1/definitions/c93ee551-83de-46a2-9f9f-0c5be413d419
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By raresbuhai, published 2026-10-04 21:07 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-10-04 21:07 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc

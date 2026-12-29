@@ -1,0 +1,14 @@
+{
+ "id": "bb6e09f1-24d0-472f-81fa-4664e7f3ee93",
+ "theorem_id": "b47c383e-2cee-52e9-ab48-62585e3ffa6e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:25.423677+00:00",
+ "updated_at": "2026-12-27T10:41:43.631781+00:00",
+ "accepted_at": "2026-12-27T01:57:35.369485+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every prime $\\ell\\ge5$ and real $y\\ge3$,\n$$\\sum_{\\substack{p\\le y\\\\ p\\equiv\\pm1\\ (\\ell)}}\\frac1p\\ \\le\\ \\frac{12\\,(2+\\log\\ell+\\log\\log y)}{\\ell-1}.$$\n\n**Idea.** Small primes $p\\le\\ell^2$ are treated trivially, since they are of the form $k\\ell\\pm1$; larger primes are split into dyadic blocks and each block is bounded by the Brun-Titchmarsh inequality.\n\n**Proof.** Primes $p\\le\\ell^2$ with $p\\equiv\\pm1\\pmod\\ell$ are $p=k\\ell\\pm1$ with $1\\le k\\le\\ell$, contributing at most $3(1+\\log\\ell)/\\ell$. Primes above $\\ell^2$ lie in blocks $(\\ell^22^j,\\ell^22^{j+1}]$; by the interval form of the platform theorem [ABCarmichael.brun_titchmarsh_mv](p2m:theorem/8197add1-dd59-520d-8bc6-47720bf69a35) each block contains at most $2\\ell^22^j/((\\ell-1)(\\log\\ell+j\\log2))$ primes of each sign, so contributes at most $2/((\\ell-1)(\\log\\ell+j\\log2))$ to the sum of $1/p$ per sign. Summing over $j$ with the harmonic bound `harmonic_le_one_add_log` gives a total of at most $0.73+1.45(1.45+\\log\\log y)$ per $(\\ell-1)$ factor. The constants have slack: all that is needed is $14.4+3\\log\\ell+5.8\\log\\log y\\le24+12\\log\\ell+12\\log\\log y$.\n\n**Credit.** The lemma is Lemma 4.6 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4; the input is the Brun-Titchmarsh inequality of Montgomery and Vaughan (the platform theorem `ABCarmichael.brun_titchmarsh_mv`). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_6_bt_sum"
+}

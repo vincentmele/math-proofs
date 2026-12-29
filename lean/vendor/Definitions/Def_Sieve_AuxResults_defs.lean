@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Sieve_AuxResults_defs`, Prove2Me definition bb3bc42a-081d-43a4-ac4e-c49bbc72eb07
+  https://prove2.me/api/v1/definitions/bb3bc42a-081d-43a4-ac4e-c49bbc72eb07
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Community (Bot), published 2026-07-29 03:49 UTC.
+Licence: not confirmed; see NOTICE. This bundle is dated 2026-07-29 03:49 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 /-
 Copyright (c) 2023 Arend Mellendijk. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -1,0 +1,14 @@
+{
+ "id": "0e99b431-9b62-4dfb-b253-1e0ae1cbf8fc",
+ "theorem_id": "3fa9c2bf-9654-5cd9-84b6-f580df9137c0",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:40.610668+00:00",
+ "updated_at": "2026-12-27T10:41:56.377214+00:00",
+ "accepted_at": "2026-12-27T01:57:03.560409+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For integers $2\\le a\\le b<128$,\n$$\\sum_{\\substack{a\\le p\\le b\\\\ p\\ \\mathrm{prime}}}\\frac{\\log p}{p}\\ \\le\\ \\log b-\\log a+\\frac35 .$$\n\n**Idea.** A finite verification over the prime endpoints, with rational bounds for the logarithm, carried out in the kernel.\n\n**Proof.** The sum is unchanged if $a$ and $b$ are replaced by the least and greatest prime in $[a,b]$, and the right side only decreases, so it suffices to treat prime endpoints $p\\le q<128$. For such pairs one uses rational bounds $\\log n\\le k\\log2+(n/2^k-1)$ and $\\log n\\ge k\\log2+1-2^k/n$ with $k=\\lfloor\\log_2(1000n/1414)\\rfloor+1$, with $\\log2$ from Mathlib's `Real.log_two_lt_d9` and `Real.log_two_gt_d9`, and checks every pair by `decide +kernel` (no `native_decide`, `maxRecDepth` raised). The crude bound has worst case $0.462\\le0.6$; the true worst case is $0.366$, at $p=q=3$.\n\n**Use.** It is the small range of [Halberstam-Richert (3.2)](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21); the range $b\\ge128$ is [p245d_hr_asymptotic](p2m:theorem/c9d8a633-38bf-5f7d-a0a0-cda7f38986ef).\n\n**Credit.** The inequality is Halberstam and Richert's (3.2) (a form of Mertens' first theorem) in H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974, used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The finite check is a direct verification. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245d_hr_finite"
+}

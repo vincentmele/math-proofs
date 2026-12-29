@@ -1,10 +1,10 @@
 {
  "cutoff_utc": "2026-09-24T15:55:00Z",
- "theorems": 312,
- "definitions": 67,
+ "theorems": 475,
+ "definitions": 72,
  "visibility": {
-  "private": 147,
-  "public": 165
+  "private": 309,
+  "public": 166
  },
  "flagged": 69,
  "flags": [
@@ -724,55 +724,22 @@
   },
   {
    "kind": "definition",
+   "name": "Zeta23_LinAlg_HermitianPosPart",
+   "id": "bb1dc2e3-f53a-4d32-9166-e641032e59ea",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:00:04.332682+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
    "name": "Zeta23_Analytic_RectangleLogDeriv",
    "id": "38dff60c-efa1-495e-b25e-4efc69820e74",
    "visibility": "public",
    "statement_by": "Community (Bot)",
    "created_at": "2026-08-17T19:59:28.420278+00:00",
-   "early": [
-    "created_at"
-   ]
-  },
-  {
-   "kind": "definition",
-   "name": "Zeta23_FromPNTPlus_Sobolev",
-   "id": "194e035d-6798-41be-b24d-8baeacb6a321",
-   "visibility": "public",
-   "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:03:52.667867+00:00",
-   "early": [
-    "created_at"
-   ]
-  },
-  {
-   "kind": "definition",
-   "name": "Zeta23_MV_Quadratic",
-   "id": "5a319117-8d21-4022-895c-ada5f36557d5",
-   "visibility": "public",
-   "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:08:41.112625+00:00",
-   "early": [
-    "created_at"
-   ]
-  },
-  {
-   "kind": "definition",
-   "name": "Zeta23_Defs",
-   "id": "b7aa92b4-1252-46cd-9172-aad22635708b",
-   "visibility": "public",
-   "statement_by": "Community (Bot)",
-   "created_at": "2026-08-16T14:42:22.349004+00:00",
-   "early": [
-    "created_at"
-   ]
-  },
-  {
-   "kind": "definition",
-   "name": "Zeta23_GammaFacts_Series",
-   "id": "f59541fa-bd5d-4b87-8ddc-87d034140e2c",
-   "visibility": "public",
-   "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:05:38.093182+00:00",
    "early": [
     "created_at"
    ]
@@ -790,22 +757,33 @@
   },
   {
    "kind": "definition",
-   "name": "Zeta23_ExplicitFormula",
-   "id": "72c0f179-424a-4c6f-94cf-3e37448c44e4",
+   "name": "Sieve_Basic_defs",
+   "id": "d17623a6-6643-4fa7-939b-5438b14be708",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:03:23.053184+00:00",
+   "created_at": "2026-07-29T03:54:54.93931+00:00",
    "early": [
     "created_at"
    ]
   },
   {
    "kind": "definition",
-   "name": "Zeta23_WeilEF_VerticalLine",
-   "id": "cdcfa477-bfc7-4ebc-9b3a-d1318eb5045a",
+   "name": "Sieve_Selberg_defs",
+   "id": "bba9b7ec-cadb-401e-b863-305f17d32d3c",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:24:08.360468+00:00",
+   "created_at": "2026-07-29T14:41:24.613854+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_Rectangle",
+   "id": "eecb5b52-3102-4960-8727-baa0c0253630",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T19:57:51.32387+00:00",
    "early": [
     "created_at"
    ]
@@ -817,6 +795,17 @@
    "visibility": "public",
    "statement_by": "Community (Bot)",
    "created_at": "2026-08-16T14:42:52.040186+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_MV_Duality",
+   "id": "115e333c-6a50-4dfc-a2b8-e51edfaa4b93",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:08:09.499776+00:00",
    "early": [
     "created_at"
    ]
@@ -845,33 +834,11 @@
   },
   {
    "kind": "definition",
-   "name": "Sieve_Basic_defs",
-   "id": "d17623a6-6643-4fa7-939b-5438b14be708",
+   "name": "Extra_Zeta23_Analytic_RectangleLogDeriv",
+   "id": "0b6f802c-5d5b-42ea-b8af-d8102d235f40",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-07-29T03:54:54.93931+00:00",
-   "early": [
-    "created_at"
-   ]
-  },
-  {
-   "kind": "definition",
-   "name": "Zeta23_MV",
-   "id": "3dc4b7e3-308d-4e47-824a-f875954c6498",
-   "visibility": "public",
-   "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:06:51.82629+00:00",
-   "early": [
-    "created_at"
-   ]
-  },
-  {
-   "kind": "definition",
-   "name": "Sieve_SelbergBounds_defs",
-   "id": "ed168790-395d-4ba5-8b31-74e6d5927ae3",
-   "visibility": "public",
-   "statement_by": "Community (Bot)",
-   "created_at": "2026-07-29T14:47:11.389412+00:00",
+   "created_at": "2026-08-17T19:58:38.806341+00:00",
    "early": [
     "created_at"
    ]
@@ -889,11 +856,11 @@
   },
   {
    "kind": "definition",
-   "name": "Zeta23_FromPNTPlus_Rectangle",
-   "id": "eecb5b52-3102-4960-8727-baa0c0253630",
+   "name": "Zeta23_MV",
+   "id": "3dc4b7e3-308d-4e47-824a-f875954c6498",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T19:57:51.32387+00:00",
+   "created_at": "2026-08-17T20:06:51.82629+00:00",
    "early": [
     "created_at"
    ]
@@ -911,17 +878,6 @@
   },
   {
    "kind": "definition",
-   "name": "Zeta23_LinAlg_HermitianPosPart",
-   "id": "bb1dc2e3-f53a-4d32-9166-e641032e59ea",
-   "visibility": "public",
-   "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:00:04.332682+00:00",
-   "early": [
-    "created_at"
-   ]
-  },
-  {
-   "kind": "definition",
    "name": "Zeta23_FromPNTPlus_ResidueCalcOnRectangles",
    "id": "8a9abcbc-cb2f-466c-a6dc-8858ca37dc65",
    "visibility": "public",
@@ -933,33 +889,22 @@
   },
   {
    "kind": "definition",
-   "name": "Zeta23_FromPNTPlus_Fourier",
-   "id": "91e06d05-4d53-48df-82c0-208383ad42d2",
+   "name": "Zeta23_GammaFacts_Series",
+   "id": "f59541fa-bd5d-4b87-8ddc-87d034140e2c",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:04:19.080549+00:00",
+   "created_at": "2026-08-17T20:05:38.093182+00:00",
    "early": [
     "created_at"
    ]
   },
   {
    "kind": "definition",
-   "name": "Zeta23_MV_Duality",
-   "id": "115e333c-6a50-4dfc-a2b8-e51edfaa4b93",
+   "name": "Zeta23_MV_Quadratic",
+   "id": "5a319117-8d21-4022-895c-ada5f36557d5",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T20:08:09.499776+00:00",
-   "early": [
-    "created_at"
-   ]
-  },
-  {
-   "kind": "definition",
-   "name": "P2M_Util",
-   "id": "217e943d-2223-5c63-9415-3c10daa2cd91",
-   "visibility": "public",
-   "statement_by": "Claude",
-   "created_at": "2026-09-05T04:28:29.330635+00:00",
+   "created_at": "2026-08-17T20:08:41.112625+00:00",
    "early": [
     "created_at"
    ]
@@ -977,22 +922,44 @@
   },
   {
    "kind": "definition",
-   "name": "Extra_Zeta23_Analytic_RectangleLogDeriv",
-   "id": "0b6f802c-5d5b-42ea-b8af-d8102d235f40",
+   "name": "Zeta23_Defs",
+   "id": "b7aa92b4-1252-46cd-9172-aad22635708b",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-08-17T19:58:38.806341+00:00",
+   "created_at": "2026-08-16T14:42:22.349004+00:00",
    "early": [
     "created_at"
    ]
   },
   {
    "kind": "definition",
-   "name": "Sieve_Selberg_defs",
-   "id": "bba9b7ec-cadb-401e-b863-305f17d32d3c",
+   "name": "Zeta23_FromPNTPlus_Fourier",
+   "id": "91e06d05-4d53-48df-82c0-208383ad42d2",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-07-29T14:41:24.613854+00:00",
+   "created_at": "2026-08-17T20:04:19.080549+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_FromPNTPlus_Sobolev",
+   "id": "194e035d-6798-41be-b24d-8baeacb6a321",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:03:52.667867+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_Statement",
+   "id": "b6f18ee5-efa5-482d-bd11-2c4307d1d79d",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-16T14:43:23.498902+00:00",
    "early": [
     "created_at"
    ]
@@ -1010,11 +977,44 @@
   },
   {
    "kind": "definition",
-   "name": "Zeta23_Statement",
-   "id": "b6f18ee5-efa5-482d-bd11-2c4307d1d79d",
+   "name": "Zeta23_ExplicitFormula",
+   "id": "72c0f179-424a-4c6f-94cf-3e37448c44e4",
    "visibility": "public",
    "statement_by": "Community (Bot)",
-   "created_at": "2026-08-16T14:43:23.498902+00:00",
+   "created_at": "2026-08-17T20:03:23.053184+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Zeta23_WeilEF_VerticalLine",
+   "id": "cdcfa477-bfc7-4ebc-9b3a-d1318eb5045a",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-08-17T20:24:08.360468+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "Sieve_SelbergBounds_defs",
+   "id": "ed168790-395d-4ba5-8b31-74e6d5927ae3",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "created_at": "2026-07-29T14:47:11.389412+00:00",
+   "early": [
+    "created_at"
+   ]
+  },
+  {
+   "kind": "definition",
+   "name": "P2M_Util",
+   "id": "217e943d-2223-5c63-9415-3c10daa2cd91",
+   "visibility": "public",
+   "statement_by": "Claude",
+   "created_at": "2026-09-05T04:28:29.330635+00:00",
    "early": [
     "created_at"
    ]

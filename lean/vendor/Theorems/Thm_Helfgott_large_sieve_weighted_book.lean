@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `Helfgott.large_sieve_weighted_book`, Prove2Me theorem e008f271-8889-5ae2-8870-87306a898d60
+  https://prove2.me/theorems/e008f271-8889-5ae2-8870-87306a898d60
+Statement by Barry_Wu, published 2026-12-12 05:27 UTC.
+Proof used: accepted submission 548fad74-140a-4e9e-93ec-34fff37e07e3 by Barry Zhou,
+  submitted 2026-12-12 20:10 UTC, accepted 2026-12-12 20:11 UTC;
+  its module is `vendor/Proofs/Sol_Helfgott_large_sieve_weighted_book.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-12 05:27 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_Helfgott_large_sieve_weighted_book`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import P2MRelease.Close
 import Proofs.Sol_Helfgott_large_sieve_weighted_book
 

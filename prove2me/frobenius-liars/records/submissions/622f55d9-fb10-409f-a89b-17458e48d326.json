@@ -1,0 +1,14 @@
+{
+ "id": "622f55d9-fb10-409f-a89b-17458e48d326",
+ "theorem_id": "b7c50742-a7bd-591d-bbac-a6e9784d6a4f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:15:59.110571+00:00",
+ "updated_at": "2026-12-27T10:42:14.376944+00:00",
+ "accepted_at": "2026-12-27T03:17:47.749485+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Partial summation with weight $1/k$. Let $c_k\\ge0$ and $3\\le a\\le v$, $K\\ge0$, with $\\sum_{k\\le t}c_k\\le Kt/\\log t$ for $a\\le t\\le v$. Then $\\sum_{\\lfloor a\\rfloor<k\\le\\lfloor v\\rfloor}c_k/k\\le K/\\log v+K(\\log\\log v-\\log\\log a)$.\n\n**Idea.** Abel's summation formula $\\sum c_k/k=C(v)/v-C(a)/a+\\int_a^vC(t)\\,t^{-2}\\,dt$ with $C(t)=\\sum_{k\\le t}c_k$.\n\n**Proof.** The boundary term $C(v)/v\\le K/\\log v$, the term $-C(a)/a\\le0$, and the integral is at most $K\\int_a^v\\frac{dt}{t\\log t}=K(\\log\\log v-\\log\\log a)$. The Lean file applies Mathlib's Abel summation (`sum_mul_eq_sub_sub_integral_mul`) and the integral of $1/(t\\log t)$.\n\n**Use.** Child of Lemma 5.2 ([lemma_5_2_bad_primes](p2m:theorem/b1f35b2b-f985-5b39-a31f-fb5ef66ccaa4)), where $c_k$ is the indicator of the bad primes. It is the upper-bound counterpart of the lower-bound Abel summation `p245f_abel`.\n\n**Credit.** Abel summation is classical; the lemma it serves is Lemma 5.2 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_abel_upper"
+}

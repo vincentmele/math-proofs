@@ -1,0 +1,20 @@
+{
+ "theorem_id": "7c112bc5-958a-5a6c-9573-5eb3c6c1c899",
+ "theorem_name": "GP2aLowerHalf.p244g_count",
+ "theorem_title": "Proposition 8.2 as a lower bound for the count with small lambda",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_count (hGRH : ABCarmichael.GRHStatement) :\n    ∃ C₁ X₀ : ℝ, 1 ≤ C₁ ∧ ∀ (Y η : ℝ) (P : Finset ℕ) (M R : ℕ), CtrlHyp C₁ X₀ Y η P M R →\n      ∀ (P₁ : Finset ℕ) (m₁ : ℕ), (∀ p ∈ P₁, p.Prime ∧ Y < p ∧ (p - 1) ∣ M ∧ ¬ p ∣ M) →\n        1 ≤ m₁ → 2 * m₁ ≤ P₁.card →\n        ∀ x β Y₁ K W : ℝ, (∀ p ∈ P₁, (p : ℝ) ≤ Y₁) → Y₁ ^ m₁ * Y ^ R ≤ x →\n          (ctrlKappa Y η P.card : ℝ) ≤ K → Real.log (ctrlD Y η P.card M) ≤ W → W ≤ β * Real.log x →\n          Real.exp (m₁ * Real.log (P₁.card / (2 * m₁)) -\n              (Real.log 10 + W + Real.log (K + 1) + Real.log R / 2)) ≤\n            carmichaelCountFlat (m₁ + R) x β := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Proposition 8.2 as a lower bound for $C^\\flat$. Assume GRH. There are $C_1\\ge1$ and $X_0$ such that: if `CtrlHyp C₁ X₀ Y η P M R` holds, $\\mathcal P_1$ is a set of primes $p>Y$ with $p-1\\mid M$, $p\\nmid M$, $1\\le m_1$, $2m_1\\le|\\mathcal P_1|$, and $x,\\beta,Y_1,K,W$ are reals with $p\\le Y_1$ for $p\\in\\mathcal P_1$, $Y_1^{m_1}Y^R\\le x$, $\\kappa\\le K$, $\\log D\\le W\\le\\beta\\log x$, then $C^\\flat_{m_1+R}(x;\\beta)\\ge\\exp\\bigl(m_1\\log(|\\mathcal P_1|/(2m_1))-(\\log10+W+\\log(K+1)+\\frac12\\log R)\\bigr)$. Proof idea: Proposition 8.2 (`two_scales_count`) gives the Carmichael numbers with $\\lambda(n)\\mid L'\\le D$; $\\binom{n_1}{m_1}\\ge(n_1/(2m_1))^{m_1}$; $(n'/R)^{R-\\kappa}\\ge1$ by (C3).",
+ "created_at": "2026-12-27T13:01:30.668644+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.grh_alone_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

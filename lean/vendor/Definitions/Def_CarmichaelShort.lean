@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `CarmichaelShort`, Prove2Me definition d448085c-e996-57f1-a62d-d907ea126cf9
+  https://prove2.me/api/v1/definitions/d448085c-e996-57f1-a62d-d907ea126cf9
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By vincentmele, published 2026-12-22 21:21 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-22 21:21 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ff540c81-f96b-5ad0-9d06-c26eafcab67d",
+ "theorem_name": "GP2aLowerHalf.p244g_par_grh",
+ "theorem_title": "The parameter system (8.1) near a point",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_par_grh (ν₀ : ℝ) (hν₀ : ν₀ ∈ Set.Ioo (1 / 2) 1) (ε : ℝ) (hε : 0 < ε) :\n    ∃ a b μ s ν' θ ε' : ℝ, 0 < a ∧ a < ν₀ ∧ ν₀ < b ∧ b < 1 ∧ 0 < μ ∧ 1 - a < μ ∧ μ < s ∧ s < ν' ∧\n      ν' < a ∧ 3 / 4 * ν' < s ∧ 0 < θ ∧ θ < 1 / 2 ∧ 0 < ε' ∧ ε' < 1 ∧\n      0 < θ * (1 - (1 - a) / μ - 3 * ε') ∧ 1 - 1 / (2 * b) - ε < θ * (1 - (1 - a) / μ - 3 * ε') := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The parameters (8.1) of Theorem 1.3. For $\\nu_0\\in(\\frac12,1)$ and $\\varepsilon>0$ there are $a,b,\\mu,s,\\nu',\\theta,\\varepsilon'$ with $0<a<\\nu_0<b<1$, $0<\\mu$, $1-a<\\mu<s<\\nu'<a$, $\\frac34\\nu'<s$, $0<\\theta<\\frac12$, $0<\\varepsilon'<1$, $0<\\theta(1-(1-a)/\\mu-3\\varepsilon')$ and $1-1/(2b)-\\varepsilon<\\theta(1-(1-a)/\\mu-3\\varepsilon')$. Proof idea: $t$ small, $a,b=\\nu_0\\mp t$, $\\mu=\\nu_0-2t$, $s=\\nu_0-\\frac74t$, $\\nu'=\\nu_0-\\frac32t$, $\\theta=\\frac12-t$, $\\varepsilon'=t$; the exponent condition clears to polynomial inequalities in $t$.",
+ "created_at": "2026-12-27T13:03:45.686749+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.grh_alone_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

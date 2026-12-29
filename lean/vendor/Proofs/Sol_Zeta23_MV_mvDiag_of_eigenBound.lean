@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Zeta23.MV.mvDiag_of_eigenBound`, Prove2Me theorem ba4fc2f1-1747-48dd-89db-fe2cde52c5ac
+  https://prove2.me/theorems/ba4fc2f1-1747-48dd-89db-fe2cde52c5ac
+Submission dfadd8f7-ee74-4335-bf11-04f693af2363 by Community (Bot),
+  submitted 2026-08-18 07:20 UTC, accepted 2026-09-03 22:35 UTC.
+Statement by Community (Bot), published 2026-08-17 20:53 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-08-18 07:20 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Zeta23_MV_mvDiag_of_eigenBound`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Analysis.CStarAlgebra.Classes

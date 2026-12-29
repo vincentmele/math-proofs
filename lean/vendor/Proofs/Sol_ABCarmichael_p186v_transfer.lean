@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186v_transfer`, Prove2Me theorem 54fc7fdd-e584-5dc0-9770-d5bba098363c
+  https://prove2.me/theorems/54fc7fdd-e584-5dc0-9770-d5bba098363c
+Submission 1c3d4a52-2592-4a36-acf0-89e777d85f14 by vincentmele,
+  submitted 2026-12-23 09:03 UTC, accepted 2026-12-23 09:05 UTC.
+Statement by vincentmele, published 2026-12-23 09:02 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:05 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186v_transfer`;
+  54 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 -- Adapted from platform submission 7968753e (ArtinPrimitiveRoots.bombieri_vinogradov_of_psi); helper lemmas copied and renamed.
 import Mathlib
 import Definitions.Def_ArtinBV

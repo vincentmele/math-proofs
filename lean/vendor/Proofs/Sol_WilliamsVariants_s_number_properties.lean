@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.s_number_properties`, Prove2Me theorem a222efb7-9a73-5177-8adf-3d9b7b1d29c2
+  https://prove2.me/theorems/a222efb7-9a73-5177-8adf-3d9b7b1d29c2
+Submission 99451a6c-6a03-479c-975e-58e7977c33e6 by vincentmele,
+  submitted 2026-12-24 20:08 UTC, accepted 2026-12-24 20:09 UTC.
+Statement by vincentmele, published 2026-12-24 16:49 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 20:09 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_s_number_properties`;
+  8 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_WilliamsVariants

@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.p186cu_zsum`, Prove2Me theorem 9d6628aa-546b-5ac1-8fed-650722ba9ebf
+  https://prove2.me/theorems/9d6628aa-546b-5ac1-8fed-650722ba9ebf
+Statement by vincentmele, published 2026-12-23 07:50 UTC.
+Proof used: accepted submission 7243c05c-76fb-404b-bb36-73f5dc568859 by vincentmele,
+  submitted 2026-12-23 07:54 UTC, accepted 2026-12-23 07:56 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_p186cu_zsum.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-23 07:50 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_p186cu_zsum`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

@@ -1,0 +1,14 @@
+{
+ "id": "fd80f0b8-93a2-48c6-abfc-dd7638e552ed",
+ "theorem_id": "8e1e4d12-cf55-569a-9df3-73591d74b2c6",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:19:18.324912+00:00",
+ "updated_at": "2026-12-27T13:21:45.220803+00:00",
+ "accepted_at": "2026-12-27T13:21:45.220803+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\frac12<\\theta<1$, $\\nu_0\\in(1/(1+2\\theta),1/(2\\theta)]$ and $\\varepsilon>0$. There are reals $a,b,\\mu,\\nu',B_1,B_2$ with $0<a<\\nu_0<b<1$, $B_2>2$, $\\theta(1-1/B_2)>\\frac12$, $0<\\mu<1$, $1-a<\\mu$, $\\mu(1-1/B_2)<\\nu'<a$, $\\nu'+\\mu/B_2<1$, $\\mu/B_2<1-b$, $B_1>1$, $B_1(1-a)<\\mu$ and\n$$\\theta+\\tfrac12-\\frac1{2b}-\\frac\\varepsilon2\\ <\\ \\theta\\Bigl(1-\\frac1{B_1}\\Bigr).$$\n\n**Idea.** This is the choice of parameters (8.2) in the two-scale case of the proof of Theorem 1.6 of the source, at the endpoints of $\\bar J=[a,b]$: $B_2$ just above $\\beta_0=2\\theta/(2\\theta-1)$, $\\mu$ just below $2\\theta\\nu_0$ and $B_1$ just below $\\mu/(1-\\nu_0)$, so that $\\theta(1-1/B_1)$ is close to $\\theta-(1-\\nu_0)/(2\\nu_0)=\\theta+\\frac12-\\frac1{2\\nu_0}$.\n\n**Steps.** With $\\beta_0(2\\theta-1)=2\\theta$ (so $\\beta_0>2$ and $2\\theta\\nu_0(\\beta_0-1)=\\nu_0\\beta_0$), take $a=\\nu_0-t$, $b=\\nu_0+t$, $\\mu=2\\theta\\nu_0-(\\beta_0+1)t$, $B_2=\\beta_0+t$, $\\nu'=(\\mu(1-1/B_2)+a)/2$, $1/B_1=(1-a)/\\mu+t$, for $t$ below six explicit bounds. Then:\n1. $\\mu(1-1/B_2)<a$: the difference $a(\\beta_0+t)-\\mu(\\beta_0-1+t)$ is $t(\\beta_0^2-\\beta_0-1-(2\\theta-1)\\nu_0)+\\beta_0t^2>0$.\n2. $\\mu/B_2\\le\\nu_0(2\\theta-1)$, so $\\nu'+\\mu/B_2<2\\theta\\nu_0-t\\le1$; and $(1-b)B_2-\\mu=\\beta_0(1-2\\theta\\nu_0)+t(2-\\nu_0-t)>0$, which uses $\\nu_0\\le1/(2\\theta)$.\n3. $1-1/B_2>1-1/\\beta_0$, and $\\theta(1-1/\\beta_0)=\\frac12$.\n4. With $u=(1-\\nu_0)/(2\\theta\\nu_0)<1$ (as $\\nu_0(1+2\\theta)>1$), $(1-a)/\\mu\\le u+Kt$ for $K=(\\beta_0+3)/(\\theta\\nu_0)$, and $\\frac1{2\\nu_0}-\\frac1{2b}\\le t/(2\\nu_0^2)$; since $\\theta u=\\frac1{2\\nu_0}-\\frac12$, the exponent condition follows from $4t(1/(2\\nu_0^2)+\\theta(K+1))\\le\\varepsilon$.\n\n**Credit.** The parameter system (8.2) of the proof of Theorem 1.6 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026),. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_par_hier"
+}

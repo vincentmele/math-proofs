@@ -21,7 +21,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -46,7 +47,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -71,7 +73,8 @@
    "privatized": 12,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -100,7 +103,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -124,7 +128,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -152,7 +157,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -174,7 +180,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -196,7 +203,8 @@
    "privatized": 20,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -218,7 +226,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -242,7 +251,8 @@
    "privatized": 12,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -264,7 +274,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -288,7 +299,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -312,7 +324,8 @@
    "privatized": 40,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -334,7 +347,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -358,7 +372,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -382,7 +397,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -407,7 +423,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -429,7 +446,8 @@
    "privatized": 13,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -451,7 +469,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -473,7 +492,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -503,7 +523,8 @@
    "privatized": 14,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -528,7 +549,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -550,7 +572,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -572,7 +595,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -594,7 +618,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -618,7 +643,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -643,7 +669,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -667,7 +694,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -691,7 +719,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -713,7 +742,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -735,7 +765,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -757,7 +788,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -779,7 +811,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -803,7 +836,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -825,7 +859,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -849,7 +884,8 @@
    "privatized": 10,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -873,7 +909,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -895,7 +932,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -924,7 +962,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -949,7 +988,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -974,7 +1014,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1003,7 +1044,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1027,7 +1069,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1051,7 +1094,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1075,7 +1119,8 @@
    "privatized": 9,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1099,7 +1144,8 @@
    "privatized": 9,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1121,7 +1167,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1143,7 +1190,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1167,7 +1215,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1191,7 +1240,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1213,7 +1263,8 @@
    "privatized": 19,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1240,7 +1291,8 @@
    "privatized": 16,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1265,7 +1317,8 @@
    "privatized": 15,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1287,7 +1340,8 @@
    "privatized": 12,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1309,7 +1363,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1334,7 +1389,8 @@
    "privatized": 60,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1360,7 +1416,8 @@
    "privatized": 32,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1382,7 +1439,8 @@
    "privatized": 54,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1404,7 +1462,8 @@
    "privatized": 44,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1429,7 +1488,8 @@
    "privatized": 14,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1454,7 +1514,8 @@
    "privatized": 7,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1478,7 +1539,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1508,7 +1570,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1532,7 +1595,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1554,7 +1618,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1579,7 +1644,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1603,7 +1669,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1627,7 +1694,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1655,7 +1723,8 @@
    "privatized": 13,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1681,7 +1750,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1706,7 +1776,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1735,7 +1806,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1760,7 +1832,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1785,7 +1858,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1807,7 +1881,8 @@
    "privatized": 9,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1829,7 +1904,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1851,7 +1927,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1875,7 +1952,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1897,7 +1975,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1919,7 +1998,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1944,7 +2024,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1966,7 +2047,8 @@
    "privatized": 7,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -1988,7 +2070,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2016,7 +2099,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2042,7 +2126,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2064,7 +2149,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2092,7 +2178,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2114,7 +2201,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2136,7 +2224,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2158,7 +2247,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2180,7 +2270,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2202,7 +2293,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2224,7 +2316,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2248,7 +2341,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2272,7 +2366,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2300,7 +2395,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2326,7 +2422,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2348,7 +2445,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2370,7 +2468,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2392,7 +2491,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2418,7 +2518,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2440,7 +2541,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2462,7 +2564,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2484,7 +2587,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2506,7 +2610,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2531,7 +2636,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2556,7 +2662,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2578,7 +2685,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2600,7 +2708,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2628,7 +2737,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2650,7 +2760,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2679,7 +2790,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2701,7 +2813,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2723,7 +2836,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2745,7 +2859,8 @@
    "privatized": 9,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2767,7 +2882,8 @@
    "privatized": 10,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2792,7 +2908,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2821,7 +2938,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2851,7 +2969,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2879,7 +2998,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2903,7 +3023,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2925,7 +3046,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2947,7 +3069,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2969,7 +3092,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -2994,7 +3118,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3016,7 +3141,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3038,7 +3164,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3060,7 +3187,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3082,7 +3210,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3107,7 +3236,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3129,7 +3259,8 @@
    "privatized": 29,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3153,7 +3284,31 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "fe3358fb-cb55-41dd-b18d-946e48527d97",
+  "name": "ArtinPrimitiveRoots.mertens_product",
+  "created_by": "dbenbenn",
+  "created_at": "2026-10-08T09:27:21.145978+00:00",
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "584271d4-3eca-4590-8f1e-6dc4c721ef0e",
+  "submission_author": "dbenbenn",
+  "submitted_at": "2026-10-08T10:57:18.306113+00:00",
+  "accepted_at": "2026-10-08T10:59:54.237228+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 113,
+   "global_simp_attrs": 2,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3177,7 +3332,8 @@
    "privatized": 9,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3203,7 +3359,8 @@
    "privatized": 31,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3228,7 +3385,8 @@
    "privatized": 62,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3252,7 +3410,8 @@
    "privatized": 14,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3276,7 +3435,8 @@
    "privatized": 16,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3300,7 +3460,8 @@
    "privatized": 19,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3322,7 +3483,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3344,7 +3506,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3368,7 +3531,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3390,7 +3554,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3414,7 +3579,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3438,7 +3604,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3460,7 +3627,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3482,7 +3650,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3506,7 +3675,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3528,7 +3698,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3550,7 +3721,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3575,7 +3747,8 @@
    "privatized": 85,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3597,7 +3770,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3621,7 +3795,8 @@
    "privatized": 47,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3646,7 +3821,8 @@
    "privatized": 34,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3668,7 +3844,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3694,7 +3871,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3719,7 +3897,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3746,7 +3925,8 @@
    "privatized": 31,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3773,7 +3953,8 @@
    "privatized": 61,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3801,7 +3982,8 @@
    "privatized": 45,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3825,7 +4007,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3847,7 +4030,8 @@
    "privatized": 24,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3871,7 +4055,8 @@
    "privatized": 9,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3893,7 +4078,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3920,7 +4106,8 @@
    "privatized": 13,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3942,7 +4129,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3966,7 +4154,8 @@
    "privatized": 7,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -3990,7 +4179,8 @@
    "privatized": 9,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4014,7 +4204,8 @@
    "privatized": 12,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4036,7 +4227,8 @@
    "privatized": 55,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4060,7 +4252,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4082,7 +4275,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 1
+   "solution_refs_rewritten": 1,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4104,7 +4298,8 @@
    "privatized": 20,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4126,7 +4321,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4148,7 +4344,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4170,7 +4367,2146 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b859d8a8-34ca-5c65-8530-ceb43d8b3e96",
+  "name": "GP2aLowerHalf.admissible_consequences",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:11:24.892975+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "a6e5eed1-9532-4efb-a4aa-994977c81d2b",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:55.845472+00:00",
+  "accepted_at": "2026-12-27T01:58:08.755072+00:00",
+  "rank": 2,
+  "deps": [
+   "534ee954-8313-5a6e-8415-cc4cae398ced"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 10,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "5c8e6b08-a72b-5274-8baa-2dc08e656389",
+  "name": "GP2aLowerHalf.below_half_near_point",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:21:22.273345+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "d0ed5f62-65de-4e7d-8389-2198ec0a533d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T14:10:24.066402+00:00",
+  "accepted_at": "2026-12-27T14:13:32.799479+00:00",
+  "rank": 16,
+  "deps": [
+   "96b0d3d1-b736-5094-bc8f-9710f30bf35d",
+   "47422fb5-3565-5b8d-bf8a-c3dbc37e16a1",
+   "21e5217c-9c0d-5731-b40f-d54695f40c6e"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "fa574581-3ae1-512e-b3c4-e62681fcb456",
+  "name": "GP2aLowerHalf.carmichael_below_half",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:20:26.343248+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "d27217a8-efeb-46f3-91cd-7e2543fe020d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T14:16:09.714482+00:00",
+  "accepted_at": "2026-12-27T14:19:47.961478+00:00",
+  "rank": 17,
+  "deps": [
+   "640e7d54-46cf-586a-ab89-7f82b8c3ed4f",
+   "5c8e6b08-a72b-5274-8baa-2dc08e656389"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4bdef3b5-19be-5daa-8468-0afcd9173a48",
+  "name": "GP2aLowerHalf.carmichael_hierarchy",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:27:34.994839+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "2dd493c6-8b47-40c0-b2a4-7f586ed34beb",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T14:16:10.773486+00:00",
+  "accepted_at": "2026-12-27T14:19:06.742488+00:00",
+  "rank": 17,
+  "deps": [
+   "640e7d54-46cf-586a-ab89-7f82b8c3ed4f",
+   "bdf5a6e1-4721-502c-8195-6a868acfbce5",
+   "56799af9-f559-59c5-9b30-76ad811458cc"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "180bc7fc-0804-54ba-bc74-1169de3b73ce",
+  "name": "GP2aLowerHalf.carmichael_lower_half",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:17:54.529553+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "d35501b2-4d6f-4439-8fe5-a17c4b5dd74c",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:24:47.778616+00:00",
+  "accepted_at": "2026-12-27T02:26:43.776602+00:00",
+  "rank": 15,
+  "deps": [
+   "d0f03a36-50c0-527c-b81a-192c23bf66e7",
+   "d5bc783e-96bf-5592-a22e-15ef50d5498b"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "6d88daea-6484-596e-9507-e7fb99993f8e",
+  "name": "GP2aLowerHalf.carmichael_montgomery",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:24:24.724359+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "ca331970-9f36-4d62-8e42-c4857b6fd119",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T14:19:57.31204+00:00",
+  "accepted_at": "2026-12-27T14:22:56.489542+00:00",
+  "rank": 18,
+  "deps": [
+   "f291e720-83e0-5974-b22b-63f4cac50a0d",
+   "4bdef3b5-19be-5daa-8468-0afcd9173a48"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "d0f03a36-50c0-527c-b81a-192c23bf66e7",
+  "name": "GP2aLowerHalf.carmichael_one_supply",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:17:09.796486+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "134d2b7a-b7a5-403f-b216-ef0f64f67523",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:23:04.64995+00:00",
+  "accepted_at": "2026-12-27T02:24:37.750066+00:00",
+  "rank": 14,
+  "deps": [
+   "4ec79cee-89f6-5a08-b390-be76e4acef25"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3cf7118f-53e0-5c51-87a1-34bb5b20cd75",
+  "name": "GP2aLowerHalf.carmichael_upper_bound",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:20:44.021199+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "074b594e-fb93-43bd-b6f1-738915d7002b",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:42:11.385783+00:00",
+  "accepted_at": "2026-12-27T13:48:25.931483+00:00",
+  "rank": 4,
+  "deps": [
+   "b057769d-8a85-5c18-9bb5-e6fff970cba7"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "0d7db20c-ad6f-5ca8-b817-91a04b1a3e51",
+  "name": "GP2aLowerHalf.cauchy_bound_size",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:04:36.38769+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "ba38d2f9-2c04-45af-bcdd-4c937fd8783f",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:58:23.674236+00:00",
+  "accepted_at": "2026-12-27T02:04:02.434482+00:00",
+  "rank": 2,
+  "deps": [
+   "661f685a-045b-5a28-a879-28b908f149b1"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "afde1476-ed80-5a41-a45a-4fbf786c5eff",
+  "name": "GP2aLowerHalf.central_binomial_lower",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:04:05.265483+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "82b0968c-f566-4677-86c8-b9fd4cfd3381",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:22:07.617483+00:00",
+  "accepted_at": "2026-12-27T01:25:29.959485+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "640e7d54-46cf-586a-ab89-7f82b8c3ed4f",
+  "name": "GP2aLowerHalf.compactness_uniform",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:19:38.971305+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "02a1e879-8d3a-4b68-8fda-a5df80122903",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:39:33.361429+00:00",
+  "accepted_at": "2026-12-27T02:41:59.726789+00:00",
+  "rank": 2,
+  "deps": [
+   "948db423-41c0-5c4e-8a4c-016a6aaabfd9"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "948db423-41c0-5c4e-8a4c-016a6aaabfd9",
+  "name": "GP2aLowerHalf.compactness_uniform_general",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:37:43.317799+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "b377ff55-21de-42f9-ba40-5d112fdfe240",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:37:49.579267+00:00",
+  "accepted_at": "2026-12-27T02:39:15.533481+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4fe4b458-d25f-570d-b9f6-4b55fe9fcc76",
+  "name": "GP2aLowerHalf.conj2a_lower_half",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:19:12.851617+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4e94b53c-6786-4de7-945e-9f690a79f9d7",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:28:53.441022+00:00",
+  "accepted_at": "2026-12-27T02:30:16.097193+00:00",
+  "rank": 16,
+  "deps": [
+   "180bc7fc-0804-54ba-bc74-1169de3b73ce"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "7c5b6eed-f86d-5589-9dda-53aa1b57dc6b",
+  "name": "GP2aLowerHalf.controllers_prescribed_class",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:23:17.826647+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "7cb7d27f-1a32-4152-aa2f-fa482038dccb",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:42:09.814489+00:00",
+  "accepted_at": "2026-12-27T13:47:52.636978+00:00",
+  "rank": 12,
+  "deps": [
+   "5a53b3d8-d80a-56e5-a68e-60364d8e367d",
+   "58a0d2a5-b8f3-582e-b8d9-e63805cbacfe",
+   "4af7963f-55c1-5508-bafe-3ae6a3510dc4",
+   "dc8240fa-ba2e-50cb-b830-63d1c41f4050",
+   "fea372d1-c7c5-5cf2-befb-75ce9b25c737",
+   "120dfc86-32b2-5e6d-8fda-76a62bf34664",
+   "3ad99f2c-6483-5713-b02d-e47300bda06f",
+   "d1506d05-1760-55f3-9c85-b9d0380c2a46"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b86ab881-570d-52b1-95ea-3bcefa17f892",
+  "name": "GP2aLowerHalf.core_count",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:13:11.267499+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "45624cb8-e9d9-4558-8fc3-28288c605325",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:17:33.121931+00:00",
+  "accepted_at": "2026-12-27T02:21:00.29511+00:00",
+  "rank": 12,
+  "deps": [
+   "b859d8a8-34ca-5c65-8530-ceb43d8b3e96",
+   "babf4935-1e96-5884-9090-f9a0f33c2c25",
+   "865d06b9-6a7d-5e6e-b2b2-d127f5de0a37",
+   "1f822485-0551-5021-b9b0-518b992f5664",
+   "adfa61e2-625e-534f-8ce7-1028fd87dfb1",
+   "3ad99f2c-6483-5713-b02d-e47300bda06f",
+   "84f43a06-2356-5c22-8aa0-b04eb3a8c6c8",
+   "d1506d05-1760-55f3-9c85-b9d0380c2a46",
+   "c5710baa-7f7f-5ae2-95bd-751ba7821cdb"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4d276033-4290-5074-b2f8-2b5fb10a8e08",
+  "name": "GP2aLowerHalf.correction_primes_avoiding",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:18:30.12503+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "061a8eb2-0a3b-4e0b-9f55-0671683228e7",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:24:35.101202+00:00",
+  "accepted_at": "2026-12-27T13:26:42.198105+00:00",
+  "rank": 10,
+  "deps": [
+   "3faa251d-94bd-5d76-b22c-6dbba600cdfb",
+   "33884a50-dff5-5f38-96b5-e706bf76a760",
+   "47b31a6d-2e6d-5766-aaf7-8c1137d62449",
+   "6b5837ab-7a1f-5c57-9b38-d7b2e5ff1777",
+   "04184818-8653-5f86-bfb3-35acdb24d9bc"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4ec79cee-89f6-5a08-b390-be76e4acef25",
+  "name": "GP2aLowerHalf.count_at_one_scale",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:15:48.09116+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "20763f88-db9e-4d61-acc8-b9aba408fdd3",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:21:42.271808+00:00",
+  "accepted_at": "2026-12-27T02:23:01.825655+00:00",
+  "rank": 13,
+  "deps": [
+   "b86ab881-570d-52b1-95ea-3bcefa17f892",
+   "4a926558-9af0-5a05-8f62-0966ee70a916"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "13ff3f83-2ad4-5eae-b6c2-db7d0cb80142",
+  "name": "GP2aLowerHalf.divisors_in_interval",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:22:33.325972+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "78ac7d9f-bae6-4cc8-a4bb-923e48f6742d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:24:39.263011+00:00",
+  "accepted_at": "2026-12-27T13:27:05.900482+00:00",
+  "rank": 3,
+  "deps": [
+   "534ee954-8313-5a6e-8415-cc4cae398ced",
+   "d56a4248-98fb-5562-b49f-4a875da786ac",
+   "26a56f4b-204e-51f0-8605-18a351a3ab11"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 10,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "e9392eba-5986-5b3e-a41f-9cef87a31301",
+  "name": "GP2aLowerHalf.divisors_of_modulus",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:21:32.015489+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "62ff9226-58ed-440a-a926-d349df945248",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:48:29.313166+00:00",
+  "accepted_at": "2026-12-27T01:50:21.933123+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 8,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "ad9c5a3d-8ab1-5785-a170-bbf7c9b3a08a",
+  "name": "GP2aLowerHalf.exact_size_fourier_cauchy",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:05:33.714669+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "41084a64-1393-4343-bbf0-3afb47e0c5ec",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:09:43.120985+00:00",
+  "accepted_at": "2026-12-27T02:11:50.286483+00:00",
+  "rank": 3,
+  "deps": [
+   "03a1c384-65fc-5b92-9bc5-e564e3cde038",
+   "9e516cda-fdb1-5c5a-bdc1-b95744fb1377",
+   "fac7caae-cb48-53e2-a2a6-01336b2d18b1",
+   "736e4cd4-4325-5dc4-ba29-0f81a6bd9545",
+   "afde1476-ed80-5a41-a45a-4fbf786c5eff",
+   "0d7db20c-ad6f-5ca8-b817-91a04b1a3e51",
+   "661f685a-045b-5a28-a879-28b908f149b1"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 15,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "0743545c-1f3d-5905-a828-cfe987a80c61",
+  "name": "GP2aLowerHalf.grh_primes_one_mod",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:18:55.042603+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e9ef8f00-91f0-48be-91e3-7d680cacd036",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:07:14.8167+00:00",
+  "accepted_at": "2026-12-27T13:11:20.997509+00:00",
+  "rank": 10,
+  "deps": [
+   "1a54d1ee-c1f9-53ea-9031-a65697c5626f"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 6,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "bdf5a6e1-4721-502c-8195-6a868acfbce5",
+  "name": "GP2aLowerHalf.hierarchy_one_scale_near_point",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:28:12.403946+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "690419b8-fe36-425c-890a-239235c3b3eb",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:59:41.5517+00:00",
+  "accepted_at": "2026-12-27T14:02:46.592128+00:00",
+  "rank": 15,
+  "deps": [
+   "19c94f41-dfef-549a-bec1-c2ddb503c490"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "56799af9-f559-59c5-9b30-76ad811458cc",
+  "name": "GP2aLowerHalf.hierarchy_two_scales_near_point",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:28:29.354875+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "63e77489-b20f-474d-8579-1c7847b812b5",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T14:10:18.473462+00:00",
+  "accepted_at": "2026-12-27T14:15:55.602315+00:00",
+  "rank": 16,
+  "deps": [
+   "db168f2e-aaab-529a-92a8-b41f22177a07",
+   "8e1e4d12-cf55-569a-9df3-73591d74b2c6",
+   "21e5217c-9c0d-5731-b40f-d54695f40c6e"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "d5bc783e-96bf-5592-a22e-15ef50d5498b",
+  "name": "GP2aLowerHalf.hypothesisU_VS",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:08:39.9092+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "1807a7ee-bae5-4d0d-80d3-ddc98d9a24f5",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:01:49.037768+00:00",
+  "accepted_at": "2026-12-27T02:07:42.504145+00:00",
+  "rank": 2,
+  "deps": [
+   "534ee954-8313-5a6e-8415-cc4cae398ced"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 5,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "96b0d3d1-b736-5094-bc8f-9710f30bf35d",
+  "name": "GP2aLowerHalf.hypothesisU_VS_all",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:18:40.703957+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "ae8c316b-da5f-4288-a8dd-0bf255de5560",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:24:37.474126+00:00",
+  "accepted_at": "2026-12-27T13:30:21.878635+00:00",
+  "rank": 3,
+  "deps": [
+   "534ee954-8313-5a6e-8415-cc4cae398ced",
+   "26a56f4b-204e-51f0-8605-18a351a3ab11"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 10,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4a926558-9af0-5a05-8f62-0966ee70a916",
+  "name": "GP2aLowerHalf.large_scales_admissible",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:10:29.570044+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "3c8da822-26a5-4b2b-b715-b449bf31ce7f",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:53:15.692814+00:00",
+  "accepted_at": "2026-12-27T02:01:28.510161+00:00",
+  "rank": 2,
+  "deps": [
+   "534ee954-8313-5a6e-8415-cc4cae398ced"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 24,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "534ee954-8313-5a6e-8415-cc4cae398ced",
+  "name": "GP2aLowerHalf.lcmUpTo_facts",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:06:40.295624+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "33560de8-66f7-4976-83c1-87d9c59f7673",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:08:06.432802+00:00",
+  "accepted_at": "2026-12-27T01:11:32.69627+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 7,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "f291e720-83e0-5974-b22b-63f4cac50a0d",
+  "name": "GP2aLowerHalf.montgomery_APstar",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:23:00.766228+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "f8248348-be61-49fe-892f-4a90c5234fb9",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:32:16.897485+00:00",
+  "accepted_at": "2026-12-27T13:34:58.406773+00:00",
+  "rank": 4,
+  "deps": [
+   "13ff3f83-2ad4-5eae-b6c2-db7d0cb80142",
+   "e4cbba3b-dca9-5e58-9c83-044c259ba7e7",
+   "82964e10-673d-591d-bd32-fce0295176ab"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 15,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25",
+  "name": "GP2aLowerHalf.one_multiplier",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:19:17.847094+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "bb72d7de-8690-4236-be8c-6d693e6e12d8",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:07:16.94849+00:00",
+  "accepted_at": "2026-12-27T13:09:12.731489+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "19c94f41-dfef-549a-bec1-c2ddb503c490",
+  "name": "GP2aLowerHalf.one_scale_level",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:24:08.062405+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "06ff263f-c802-40a8-9d09-848137751664",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:55:31.930703+00:00",
+  "accepted_at": "2026-12-27T13:59:22.705097+00:00",
+  "rank": 14,
+  "deps": [
+   "ba6d0bab-087b-52b6-ac8f-6fb847eb7b69"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "661f685a-045b-5a28-a879-28b908f149b1",
+  "name": "GP2aLowerHalf.p244a_coeff_integral",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T00:58:23.737635+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "609167cd-92f0-4355-b10f-8ffc52a4294d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:18:41.845332+00:00",
+  "accepted_at": "2026-12-27T01:22:01.811969+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "babf4935-1e96-5884-9090-f9a0f33c2c25",
+  "name": "GP2aLowerHalf.p244d_cheb",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T00:55:09.731883+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "466831ff-ac86-48c8-a4fb-faf25656de8f",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:11:51.172757+00:00",
+  "accepted_at": "2026-12-27T01:14:21.626482+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "1f822485-0551-5021-b9b0-518b992f5664",
+  "name": "GP2aLowerHalf.p244d_combin",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T00:57:17.697347+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "c557a278-3df3-4825-9ae6-984021546749",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:14:35.135321+00:00",
+  "accepted_at": "2026-12-27T01:18:23.739858+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "865d06b9-6a7d-5e6e-b2b2-d127f5de0a37",
+  "name": "GP2aLowerHalf.p244d_engine",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:01:33.472606+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "d40a1f6a-7453-475e-827e-f003666c9758",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:13:30.640869+00:00",
+  "accepted_at": "2026-12-27T02:17:07.545902+00:00",
+  "rank": 11,
+  "deps": [
+   "e24f9dfa-2e38-53df-8fc0-5260df1a1c74",
+   "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+   "39b5e28c-fd8a-530e-8271-3d612833c0a6",
+   "ad9c5a3d-8ab1-5785-a170-bbf7c9b3a08a",
+   "c0c02283-7471-51b5-8d56-ed74cad8be9b"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "84f43a06-2356-5c22-8aa0-b04eb3a8c6c8",
+  "name": "GP2aLowerHalf.p244d_numf",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:03:56.48221+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "df87d867-ee27-432a-b5dc-ff81131ef028",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:38:09.289237+00:00",
+  "accepted_at": "2026-12-27T01:42:16.033486+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "adfa61e2-625e-534f-8ce7-1028fd87dfb1",
+  "name": "GP2aLowerHalf.p244d_numk",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:05:08.981783+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "c4b4d2a8-3121-4d6a-8e5d-f993f09bd3e7",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:42:35.678145+00:00",
+  "accepted_at": "2026-12-27T01:46:20.391463+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3ad99f2c-6483-5713-b02d-e47300bda06f",
+  "name": "GP2aLowerHalf.p244d_numt",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:06:30.264483+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4e1f32c4-4336-4c58-9905-2119f57a1f2e",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:46:41.103891+00:00",
+  "accepted_at": "2026-12-27T01:48:26.43166+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "c0c02283-7471-51b5-8d56-ed74cad8be9b",
+  "name": "GP2aLowerHalf.p244d_sums",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:00:27.451699+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "15daf53b-4d6c-448a-89d8-78ad043e9128",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:25:32.403681+00:00",
+  "accepted_at": "2026-12-27T01:37:52.886889+00:00",
+  "rank": 4,
+  "deps": [
+   "39b5e28c-fd8a-530e-8271-3d612833c0a6"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "e4cbba3b-dca9-5e58-9c83-044c259ba7e7",
+  "name": "GP2aLowerHalf.p244e_divbound",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:57:53.897484+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "abd98d1f-1c39-4ace-adfc-fa017d421ac4",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:07:13.776663+00:00",
+  "accepted_at": "2026-12-27T13:09:46.827486+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "82964e10-673d-591d-bd32-fce0295176ab",
+  "name": "GP2aLowerHalf.p244e_psi_lower",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:57:57.30072+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "48b767c3-8e0f-4218-a1bd-f34c1007af07",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:07:15.880829+00:00",
+  "accepted_at": "2026-12-27T13:09:49.098996+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "d56a4248-98fb-5562-b49f-4a875da786ac",
+  "name": "GP2aLowerHalf.p244e_psmooth_lower",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:57:49.968475+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "10ab6b72-980e-40ef-a75c-7fa09ea52d8b",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:09:20.460586+00:00",
+  "accepted_at": "2026-12-27T13:11:20.386729+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 15,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "26a56f4b-204e-51f0-8605-18a351a3ab11",
+  "name": "GP2aLowerHalf.p244e_psmooth_upper",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:58:17.394677+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "93654bad-33f8-445c-b71b-4f484996d87d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:09:59.440482+00:00",
+  "accepted_at": "2026-12-27T13:14:22.27527+00:00",
+  "rank": 2,
+  "deps": [
+   "babf4935-1e96-5884-9090-f9a0f33c2c25"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 12,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "120dfc86-32b2-5e6d-8fda-76a62bf34664",
+  "name": "GP2aLowerHalf.p244f_c4",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:58:31.776709+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4c453c58-c775-4e9b-824a-8ea71f082e41",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:10:01.352499+00:00",
+  "accepted_at": "2026-12-27T13:11:43.084607+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "f012d4c9-34ee-50a2-aa5f-d9ca2f1a336f",
+  "name": "GP2aLowerHalf.p244f_comb",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:58:38.011674+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4f4cb62c-04d7-4536-a593-91d1287919ce",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:14:05.335725+00:00",
+  "accepted_at": "2026-12-27T13:15:44.763547+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "58a0d2a5-b8f3-582e-b8d9-e63805cbacfe",
+  "name": "GP2aLowerHalf.p244f_combin",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:58:48.876483+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "65a4bdc8-cf29-456c-8919-80a5e4c173ed",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:11:24.82398+00:00",
+  "accepted_at": "2026-12-27T13:14:10.962384+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "a13c7b4f-5f9a-5a64-b275-666aefdb4d2e",
+  "name": "GP2aLowerHalf.p244f_ctrl_ev",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:59:30.448088+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "025eb026-613d-4e45-9be6-f7ea733ef8d0",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:11:44.899284+00:00",
+  "accepted_at": "2026-12-27T13:17:35.694996+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "5a53b3d8-d80a-56e5-a68e-60364d8e367d",
+  "name": "GP2aLowerHalf.p244f_engine",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:59:18.406937+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "01f4d2b4-b248-4781-b59f-8b23d82cef30",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:32:12.891741+00:00",
+  "accepted_at": "2026-12-27T13:36:09.660573+00:00",
+  "rank": 11,
+  "deps": [
+   "4d276033-4290-5074-b2f8-2b5fb10a8e08",
+   "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+   "39b5e28c-fd8a-530e-8271-3d612833c0a6",
+   "ad9c5a3d-8ab1-5785-a170-bbf7c9b3a08a",
+   "c0c02283-7471-51b5-8d56-ed74cad8be9b"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "dc8240fa-ba2e-50cb-b830-63d1c41f4050",
+  "name": "GP2aLowerHalf.p244f_kappa",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:59:39.003015+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "bf4b8c87-cbff-4246-a539-22dc24d8fdf1",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:12:46.124176+00:00",
+  "accepted_at": "2026-12-27T13:15:07.848138+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "27562e59-4923-5489-93ea-8a0b1d2e4de7",
+  "name": "GP2aLowerHalf.p244f_numf2",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:59:59.4159+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "16273d5f-bc7d-4539-ac64-39ee4c07c4fc",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:14:27.807862+00:00",
+  "accepted_at": "2026-12-27T13:16:14.793896+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4af7963f-55c1-5508-bafe-3ae6a3510dc4",
+  "name": "GP2aLowerHalf.p244f_numk",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:00:01.992485+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "35ee6a21-7baa-4a8c-a51f-953aee9f540d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:14:29.648215+00:00",
+  "accepted_at": "2026-12-27T13:17:07.840345+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "fea372d1-c7c5-5cf2-befb-75ce9b25c737",
+  "name": "GP2aLowerHalf.p244f_omega",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:00:16.033589+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4038c054-e02c-46c6-a453-c9a4531f7383",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:15:10.37776+00:00",
+  "accepted_at": "2026-12-27T13:17:17.175491+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "ba6d0bab-087b-52b6-ac8f-6fb847eb7b69",
+  "name": "GP2aLowerHalf.p244f_scale_count",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:01:23.273162+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "5d160de8-e412-43a9-8cde-9a628d3fc48e",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:48:42.35678+00:00",
+  "accepted_at": "2026-12-27T13:55:30.746488+00:00",
+  "rank": 13,
+  "deps": [
+   "7c5b6eed-f86d-5589-9dda-53aa1b57dc6b",
+   "dc1be83d-c1ee-5ff6-9e0b-e8b25f0de176",
+   "a13c7b4f-5f9a-5a64-b275-666aefdb4d2e",
+   "27562e59-4923-5489-93ea-8a0b1d2e4de7",
+   "babf4935-1e96-5884-9090-f9a0f33c2c25",
+   "534ee954-8313-5a6e-8415-cc4cae398ced",
+   "c5710baa-7f7f-5ae2-95bd-751ba7821cdb"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "04184818-8653-5f86-bfb3-35acdb24d9bc",
+  "name": "GP2aLowerHalf.p244f_select_avoid",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:00:29.260825+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "b14b4a72-4e3d-4bac-9787-d0dbc4d49e3b",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:16:33.99539+00:00",
+  "accepted_at": "2026-12-27T13:18:05.22211+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 6,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "dc1be83d-c1ee-5ff6-9e0b-e8b25f0de176",
+  "name": "GP2aLowerHalf.p244f_supply",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:00:42.380502+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "013686b2-f81d-46cf-8380-fb4ac855332b",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:32:14.068238+00:00",
+  "accepted_at": "2026-12-27T13:34:15.860177+00:00",
+  "rank": 4,
+  "deps": [
+   "13ff3f83-2ad4-5eae-b6c2-db7d0cb80142",
+   "0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "db168f2e-aaab-529a-92a8-b41f22177a07",
+  "name": "GP2aLowerHalf.p244g_agp",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:01:05.033312+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "3fa565a9-9807-4761-83b5-09cb59acdd55",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:32:15.209233+00:00",
+  "accepted_at": "2026-12-27T13:34:37.019487+00:00",
+  "rank": 4,
+  "deps": [
+   "0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25",
+   "13ff3f83-2ad4-5eae-b6c2-db7d0cb80142"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "84343cb7-38bc-5ddf-a168-9de906ecf2c1",
+  "name": "GP2aLowerHalf.p244g_asym",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:01:42.511353+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "dc7d9e6e-9884-4bf2-902c-fb1a7ec5e40e",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:17:14.366713+00:00",
+  "accepted_at": "2026-12-27T13:18:57.856763+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "7c112bc5-958a-5a6c-9573-5eb3c6c1c899",
+  "name": "GP2aLowerHalf.p244g_count",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:01:30.668644+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "006bc82e-4e94-4bdd-a2f4-831f430ef1f0",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:55:32.854485+00:00",
+  "accepted_at": "2026-12-27T13:59:24.483129+00:00",
+  "rank": 14,
+  "deps": [
+   "4d935b73-827b-56d4-a84c-bc484b7de45d"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "2c5c9f6c-f57f-59be-ae35-f54d8876f2e7",
+  "name": "GP2aLowerHalf.p244g_ctrl_polylog",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:02:06.931186+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e74be09b-2b6c-46a6-8f31-070e0ea651f1",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:24:40.522579+00:00",
+  "accepted_at": "2026-12-27T13:27:51.797619+00:00",
+  "rank": 2,
+  "deps": [
+   "84343cb7-38bc-5ddf-a168-9de906ecf2c1",
+   "e0f613f2-c8fd-59d5-b802-08894c327a02"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "8c8a3909-0908-5c46-a4f6-ef57a68b59f0",
+  "name": "GP2aLowerHalf.p244g_ctrl_power",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:02:05.527835+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "1f3aaf87-6711-495c-a533-623616945fa3",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:26:58.964537+00:00",
+  "accepted_at": "2026-12-27T13:30:02.870502+00:00",
+  "rank": 2,
+  "deps": [
+   "84343cb7-38bc-5ddf-a168-9de906ecf2c1",
+   "e0f613f2-c8fd-59d5-b802-08894c327a02"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "e0f613f2-c8fd-59d5-b802-08894c327a02",
+  "name": "GP2aLowerHalf.p244g_ctrlhyp",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:02:19.801487+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "c6e0c0ee-11f0-4f17-af43-fccbb3abf9c0",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:17:34.461005+00:00",
+  "accepted_at": "2026-12-27T13:19:14.924235+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "12991643-b214-54e5-ab86-ecbf5f9b3b8a",
+  "name": "GP2aLowerHalf.p244g_final",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:02:42.762623+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "48022518-9b6e-4669-8a8c-f72fb7d56fe6",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:27:24.930472+00:00",
+  "accepted_at": "2026-12-27T13:28:50.6927+00:00",
+  "rank": 2,
+  "deps": [
+   "84343cb7-38bc-5ddf-a168-9de906ecf2c1"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "21e5217c-9c0d-5731-b40f-d54695f40c6e",
+  "name": "GP2aLowerHalf.p244g_glue_poly",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:02:57.098702+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "56567eee-9107-4a45-8b98-a05a6a4529f8",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:59:39.832809+00:00",
+  "accepted_at": "2026-12-27T14:05:38.016638+00:00",
+  "rank": 15,
+  "deps": [
+   "84343cb7-38bc-5ddf-a168-9de906ecf2c1",
+   "7c112bc5-958a-5a6c-9573-5eb3c6c1c899",
+   "2c5c9f6c-f57f-59be-ae35-f54d8876f2e7",
+   "12991643-b214-54e5-ab86-ecbf5f9b3b8a"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 5,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "409e59a2-48eb-54de-ada6-570f36c78f24",
+  "name": "GP2aLowerHalf.p244g_grhpass",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:03:16.914579+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "a7c6b0a3-6011-4e06-bee0-e01299d6a1de",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:34:17.247863+00:00",
+  "accepted_at": "2026-12-27T13:36:16.140158+00:00",
+  "rank": 11,
+  "deps": [
+   "0743545c-1f3d-5905-a828-cfe987a80c61",
+   "0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25",
+   "13ff3f83-2ad4-5eae-b6c2-db7d0cb80142",
+   "84343cb7-38bc-5ddf-a168-9de906ecf2c1"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "47422fb5-3565-5b8d-bf8a-c3dbc37e16a1",
+  "name": "GP2aLowerHalf.p244g_par_below",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:03:20.794807+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4808df5a-fa07-44df-b740-457a5cdc0d85",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:17:56.364957+00:00",
+  "accepted_at": "2026-12-27T13:19:43.95109+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "ff540c81-f96b-5ad0-9d06-c26eafcab67d",
+  "name": "GP2aLowerHalf.p244g_par_grh",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:03:45.686749+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "64d29e90-472a-4c10-af2e-cca1e79ab3e4",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:18:19.41549+00:00",
+  "accepted_at": "2026-12-27T13:20:10.295477+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "8e1e4d12-cf55-569a-9df3-73591d74b2c6",
+  "name": "GP2aLowerHalf.p244g_par_hier",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:04:07.054971+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "fd80f0b8-93a2-48c6-abfc-dd7638e552ed",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:19:18.324912+00:00",
+  "accepted_at": "2026-12-27T13:21:45.220803+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "18903327-074a-5d8d-ba43-cb98db5e8631",
+  "name": "GP2aLowerHalf.p244h_core_count_flat",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:03:58.993806+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "25850996-a51b-4769-9faf-4b6f55d57fdc",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:19:19.288242+00:00",
+  "accepted_at": "2026-12-27T13:23:29.407533+00:00",
+  "rank": 12,
+  "deps": [
+   "b859d8a8-34ca-5c65-8530-ceb43d8b3e96",
+   "babf4935-1e96-5884-9090-f9a0f33c2c25",
+   "865d06b9-6a7d-5e6e-b2b2-d127f5de0a37",
+   "1f822485-0551-5021-b9b0-518b992f5664",
+   "adfa61e2-625e-534f-8ce7-1028fd87dfb1",
+   "3ad99f2c-6483-5713-b02d-e47300bda06f",
+   "84f43a06-2356-5c22-8aa0-b04eb3a8c6c8",
+   "d1506d05-1760-55f3-9c85-b9d0380c2a46"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "7cd3fade-1c33-5d23-a4e1-9cbd0ca5748f",
+  "name": "GP2aLowerHalf.p244h_flat_one_scale",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:04:28.571396+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "07691140-cd77-47ef-ab54-2e552161ecfa",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:29:11.453274+00:00",
+  "accepted_at": "2026-12-27T13:30:56.228788+00:00",
+  "rank": 13,
+  "deps": [
+   "18903327-074a-5d8d-ba43-cb98db5e8631",
+   "4a926558-9af0-5a05-8f62-0966ee70a916",
+   "b859d8a8-34ca-5c65-8530-ceb43d8b3e96",
+   "babf4935-1e96-5884-9090-f9a0f33c2c25"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "ede8162e-4575-556e-9689-6f1939ba483d",
+  "name": "GP2aLowerHalf.p244h_flat_u_near_point",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:04:33.1604+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "f5a2e3bd-b454-478d-bf07-fcd562c4716c",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:34:38.798996+00:00",
+  "accepted_at": "2026-12-27T13:37:00.956128+00:00",
+  "rank": 14,
+  "deps": [
+   "7cd3fade-1c33-5d23-a4e1-9cbd0ca5748f",
+   "d5bc783e-96bf-5592-a22e-15ef50d5498b"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "8e1a29d1-0378-56a2-97b0-fe00371572c5",
+  "name": "GP2aLowerHalf.p244i_divisor_sum",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T12:57:01.517521+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "099b7970-3982-464a-878a-a4dd81badd21",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:20:00.374438+00:00",
+  "accepted_at": "2026-12-27T13:21:46.07916+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 7,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "bc50bbbb-1792-52ca-911c-da76a5d2157d",
+  "name": "GP2aLowerHalf.p244i_large_prime",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:04:48.690128+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "9b589820-a194-4ca8-a82a-61118c98d8df",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:20:24.384515+00:00",
+  "accepted_at": "2026-12-27T13:22:03.356922+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "05b197d1-ba78-5c59-a250-28b6da41d114",
+  "name": "GP2aLowerHalf.p244i_mid_range",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:04:54.96084+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "3bd2f05e-d6ff-4d85-b940-2dd317e036b9",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:22:02.103963+00:00",
+  "accepted_at": "2026-12-27T13:23:32.330481+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "9ab0370a-14a5-53d9-84a9-f1d9c0e77169",
+  "name": "GP2aLowerHalf.p244j_lower_induction",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:28:21.682577+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "2656702d-3dcb-4d32-bd9b-23b0d3c8d36e",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:33:01.503627+00:00",
+  "accepted_at": "2026-12-27T13:36:30.264488+00:00",
+  "rank": 2,
+  "deps": [
+   "3729a01a-86df-5e88-9dd3-8014ecf29d9c",
+   "230d41fb-935b-526f-8e8e-4bb68c6f5b22"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 13,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "230d41fb-935b-526f-8e8e-4bb68c6f5b22",
+  "name": "GP2aLowerHalf.p244j_powersmooth_recursion",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:28:09.024315+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e9a31664-ecfd-4fd6-8b74-feb9e3068eab",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:31:17.126762+00:00",
+  "accepted_at": "2026-12-27T13:32:48.863732+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 8,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "9de5bca5-8ec5-583a-894f-bd719d2e8152",
+  "name": "GP2aLowerHalf.p244j_smooth_recursion",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:27:48.019618+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e79ec45b-6618-465a-98bb-12ad596ea427",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:28:52.081758+00:00",
+  "accepted_at": "2026-12-27T13:30:59.564398+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3729a01a-86df-5e88-9dd3-8014ecf29d9c",
+  "name": "GP2aLowerHalf.p244j_theta_lower",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:27:46.927548+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "8c2bd82c-08bc-4eaa-8fda-8dbd15d890b0",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:28:53.309021+00:00",
+  "accepted_at": "2026-12-27T13:31:40.171914+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "63497858-5d96-5a1e-a9f3-ff8e6d37b57b",
+  "name": "GP2aLowerHalf.p244j_theta_upper",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:27:46.632074+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "92166bc0-34cb-4a94-933c-6652eb338942",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:28:55.07806+00:00",
+  "accepted_at": "2026-12-27T13:31:13.010331+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "6c6ce99f-281d-50cc-b246-f4df24b5b19d",
+  "name": "GP2aLowerHalf.p244j_upper_induction",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T13:28:23.509977+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "497b0679-7e56-407d-86e0-7c274f1f2d4a",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:33:00.146562+00:00",
+  "accepted_at": "2026-12-27T13:37:25.756115+00:00",
+  "rank": 2,
+  "deps": [
+   "63497858-5d96-5a1e-a9f3-ff8e6d37b57b",
+   "9de5bca5-8ec5-583a-894f-bd719d2e8152"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 14,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "fda95fc2-f6ca-5035-8896-7da031a2b020",
+  "name": "GP2aLowerHalf.powersmooth_count",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:22:09.194153+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "c01262ce-3189-41ea-9630-cc8e7dd693cb",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:37:46.827808+00:00",
+  "accepted_at": "2026-12-27T13:41:06.854926+00:00",
+  "rank": 3,
+  "deps": [
+   "6c6ce99f-281d-50cc-b246-f4df24b5b19d",
+   "9ab0370a-14a5-53d9-84a9-f1d9c0e77169"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 7,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "55ad6f16-8f64-559e-a6b3-85253730eba7",
+  "name": "GP2aLowerHalf.rankin_lambda_sum",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:25:23.2302+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "ec20c2bd-afc8-4c8a-a85f-b3ebb0f14b3c",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:30:08.695687+00:00",
+  "accepted_at": "2026-12-27T13:32:01.324484+00:00",
+  "rank": 2,
+  "deps": [
+   "8e1a29d1-0378-56a2-97b0-fe00371572c5"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 5,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "ad9a6ce7-e916-5709-b4b7-ba6443b44d23",
+  "name": "GP2aLowerHalf.small_lambda_lower_U",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:26:36.535475+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "2fb00dd6-64d2-4cfe-a5b0-61f2ee567c34",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:42:08.604586+00:00",
+  "accepted_at": "2026-12-27T13:45:18.059662+00:00",
+  "rank": 15,
+  "deps": [
+   "948db423-41c0-5c4e-8a4c-016a6aaabfd9",
+   "ede8162e-4575-556e-9689-6f1939ba483d"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "e3cf9b60-ed7e-547d-964b-05ee68335ce5",
+  "name": "GP2aLowerHalf.small_lambda_upper",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:26:01.634059+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "b9ce84d5-33f8-4fd4-a987-7a18961a6ca4",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:35:01.507752+00:00",
+  "accepted_at": "2026-12-27T13:38:39.115486+00:00",
+  "rank": 3,
+  "deps": [
+   "55ad6f16-8f64-559e-a6b3-85253730eba7"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "385130a7-4aa2-54b4-8ca2-b3c279b9f72a",
+  "name": "GP2aLowerHalf.supply_korselt_modulus",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T21:21:52.571293+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "9b08f3fd-733e-4ff5-af8f-c9cbb73eda88",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:04:10.841514+00:00",
+  "accepted_at": "2026-12-27T02:06:47.994872+00:00",
+  "rank": 2,
+  "deps": [
+   "e9392eba-5986-5b3e-a41f-9cef87a31301"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4d935b73-827b-56d4-a84c-bc484b7de45d",
+  "name": "GP2aLowerHalf.two_scales_count",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:23:55.441899+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e9c8b6db-2f02-4603-b470-269686b84f3a",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:48:41.356486+00:00",
+  "accepted_at": "2026-12-27T13:54:15.974485+00:00",
+  "rank": 13,
+  "deps": [
+   "7c5b6eed-f86d-5589-9dda-53aa1b57dc6b",
+   "f012d4c9-34ee-50a2-aa5f-d9ca2f1a336f",
+   "dc8240fa-ba2e-50cb-b830-63d1c41f4050"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b057769d-8a85-5c18-9bb5-e6fff970cba7",
+  "name": "GP2aLowerHalf.upper_bound_three_classes",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:21:36.479724+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "a5c0c2e0-4beb-4aab-a071-f8b5c478bfa5",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T13:36:20.06777+00:00",
+  "accepted_at": "2026-12-27T13:42:06.475323+00:00",
+  "rank": 3,
+  "deps": [
+   "55ad6f16-8f64-559e-a6b3-85253730eba7",
+   "bc50bbbb-1792-52ca-911c-da76a5d2157d",
+   "05b197d1-ba78-5c59-a250-28b6da41d114"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4198,7 +6534,8 @@
    "privatized": 51,
    "global_simp_attrs": 2,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4222,7 +6559,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4244,7 +6582,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4266,7 +6605,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4288,7 +6628,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4314,7 +6655,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4340,7 +6682,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4362,7 +6705,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4387,7 +6731,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4409,7 +6754,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4431,7 +6777,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4455,7 +6802,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4477,7 +6825,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4502,7 +6851,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4526,7 +6876,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4550,7 +6901,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4575,7 +6927,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4597,7 +6950,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4623,7 +6977,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4650,7 +7005,8 @@
    "privatized": 51,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4674,7 +7030,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4696,7 +7053,8 @@
    "privatized": 41,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4718,7 +7076,8 @@
    "privatized": 12,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 1
+   "solution_refs_rewritten": 1,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4744,7 +7103,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4768,7 +7128,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4794,7 +7155,8 @@
    "privatized": 21,
    "global_simp_attrs": 6,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4820,7 +7182,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4846,7 +7209,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4870,7 +7234,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4892,7 +7257,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4917,7 +7283,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4939,7 +7306,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4965,7 +7333,8 @@
    "privatized": 7,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -4989,7 +7358,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5016,7 +7386,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5043,7 +7414,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5067,7 +7439,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5092,7 +7465,8 @@
    "privatized": 7,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5118,7 +7492,8 @@
    "privatized": 10,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5140,7 +7515,8 @@
    "privatized": 19,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5162,7 +7538,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5184,7 +7561,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5208,7 +7586,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5230,7 +7609,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5256,7 +7636,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5278,7 +7659,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5300,7 +7682,8 @@
    "privatized": 58,
    "global_simp_attrs": 6,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5322,7 +7705,8 @@
    "privatized": 44,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5344,7 +7728,8 @@
    "privatized": 7,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5366,7 +7751,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5388,7 +7774,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5412,7 +7799,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5434,7 +7822,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5461,7 +7850,8 @@
    "privatized": 7,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5486,7 +7876,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5513,7 +7904,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5538,7 +7930,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5563,7 +7956,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5585,7 +7979,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5609,7 +8004,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5634,7 +8030,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5659,7 +8056,1917 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "70fecee6-2b97-58c0-9036-147c76ccab57",
+  "name": "L2MinusVanishing.cor_2_5",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:13:47.550644+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "d57cddf4-17bd-4524-8469-05a9f7aa55bf",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:29:06.25906+00:00",
+  "accepted_at": "2026-12-27T02:30:10.990909+00:00",
+  "rank": 8,
+  "deps": [
+   "63b2622a-805f-52e9-8eea-558733a0f593",
+   "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+   "cf8547a5-c561-53c6-ac65-caf857899b8e"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 16,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "88558f87-8dc9-5c00-a630-fb59bba43e4e",
+  "name": "L2MinusVanishing.fs_lemma_14",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:02:10.015997+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "1f5ba041-4ed6-43c9-985a-187d93b6328d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:12:21.306328+00:00",
+  "accepted_at": "2026-12-27T02:14:43.894609+00:00",
+  "rank": 3,
+  "deps": [
+   "e2d2fae9-99eb-5b80-a417-3255c9591f6b",
+   "3499c62d-2574-5619-9acb-07d4b534f292",
+   "b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57",
+   "98e5d729-53e0-55d3-9bd5-b2c43caf4274"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "1f58a4fd-3683-5d2e-8ecd-d793b1c453a8",
+  "name": "L2MinusVanishing.fs_lemma_15",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:03:59.175212+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "73584f84-d692-4499-86fe-9543611634da",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:17:43.643374+00:00",
+  "accepted_at": "2026-12-27T02:20:09.366868+00:00",
+  "rank": 4,
+  "deps": [
+   "e2d2fae9-99eb-5b80-a417-3255c9591f6b",
+   "3499c62d-2574-5619-9acb-07d4b534f292",
+   "b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57",
+   "44c0210d-4958-564c-a40a-f379e496f50b"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 5,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "6b50a53c-4a54-56a9-9bfb-c0825ca69277",
+  "name": "L2MinusVanishing.fs_prop_8",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:00:09.823271+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "bb934d87-d621-42ab-8ee1-247e694c456d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:21.360805+00:00",
+  "accepted_at": "2026-12-27T01:55:04.509348+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 17,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "ab479a83-7cca-5d87-ae4e-3a992e15d718",
+  "name": "L2MinusVanishing.fs_theorem_16",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:06:27.592497+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "f509c428-854e-485e-8ee2-2f091ceedeef",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:12.316715+00:00",
+  "accepted_at": "2026-12-27T02:08:03.436219+00:00",
+  "rank": 2,
+  "deps": [
+   "6b50a53c-4a54-56a9-9bfb-c0825ca69277",
+   "e2d2fae9-99eb-5b80-a417-3255c9591f6b",
+   "08b6cf22-e010-5632-a394-330a3acfdaa1",
+   "bc7f4566-63dd-5ad0-b508-36762239eb98"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 15,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "cf027112-cdbd-599c-8661-9582af29d4d5",
+  "name": "L2MinusVanishing.hr_eq_3_52_instance",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:42:02.660638+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "7f03ec8a-a665-4b64-be18-d85077124cf6",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:34.409892+00:00",
+  "accepted_at": "2026-12-27T01:56:04.62273+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 18,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "a596f99c-e8e0-5e80-a048-964f35093545",
+  "name": "L2MinusVanishing.kappa0_bounds",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:40:34.257486+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "cf29aa34-8807-4737-b5cb-38433ef6bc2c",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:04:58.814026+00:00",
+  "accepted_at": "2026-12-27T02:09:03.829879+00:00",
+  "rank": 2,
+  "deps": [
+   "c582f877-436b-5940-8293-9ba58f281163",
+   "3bb77d2c-6779-531d-a154-fa63a32d41b6",
+   "83570922-b335-5f49-94ff-d91dcabc0521",
+   "23712509-b23d-54d9-9d1a-0e26436b5e02"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 20,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "63b2622a-805f-52e9-8eea-558733a0f593",
+  "name": "L2MinusVanishing.lemma_2_2_expansion",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:09:46.074879+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "500fad14-abfe-4ce6-a406-2f26a62090b3",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:23:38.413142+00:00",
+  "accepted_at": "2026-12-27T02:25:44.817318+00:00",
+  "rank": 6,
+  "deps": [
+   "5805378b-c0f7-55ec-a17c-6fa69db0a052",
+   "b7980244-d0a5-5b61-8cd4-978bda4bb8fd"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+  "name": "L2MinusVanishing.lemma_2_3_local_factors",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:11:28.683527+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "27e4af36-587d-4fec-888c-ba1c342fbffc",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:01.474737+00:00",
+  "accepted_at": "2026-12-27T02:06:16.238234+00:00",
+  "rank": 2,
+  "deps": [
+   "b7980244-d0a5-5b61-8cd4-978bda4bb8fd"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 10,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b930f034-1d60-535b-afeb-69df87048dcd",
+  "name": "L2MinusVanishing.lemma_4_2_fundamental_lemma",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:33:54.180106+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "168f24d3-3591-4dec-9368-d9fad05282fa",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:17:44.504011+00:00",
+  "accepted_at": "2026-12-27T02:19:03.996184+00:00",
+  "rank": 8,
+  "deps": [
+   "452beff1-7e5f-51d5-92eb-bc5ad5b535e7",
+   "691cccfb-e2a7-52b3-b813-d88c7fd5e2c3"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0",
+  "name": "L2MinusVanishing.lemma_4_3_bombieri_instance",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:34:46.616285+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "96a79acc-6153-4cdb-8666-3e6f53b96a85",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:39.028694+00:00",
+  "accepted_at": "2026-12-27T01:59:59.567659+00:00",
+  "rank": 10,
+  "deps": [
+   "fe3358fb-cb55-41dd-b18d-946e48527d97",
+   "32c69cbe-d8b2-53e2-a695-00a1308241f7"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 16,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "fe24d97a-df52-5459-bad7-64d01a79633d",
+  "name": "L2MinusVanishing.lemma_4_4_brun_titchmarsh",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:36:37.678834+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "43cc8b11-f3b0-4fda-941e-211dbe5c934b",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:36.01477+00:00",
+  "accepted_at": "2026-12-27T01:57:50.592489+00:00",
+  "rank": 8,
+  "deps": [
+   "8197add1-dd59-520d-8bc6-47720bf69a35"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "f9e4fade-a022-59b0-a6c5-d3291c148639",
+  "name": "L2MinusVanishing.lemma_4_5_kappa_limit",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:40:11.978842+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "2c3ba70f-56f7-46f8-a11a-7882471369ec",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:03.727778+00:00",
+  "accepted_at": "2026-12-27T02:08:15.392624+00:00",
+  "rank": 2,
+  "deps": [
+   "fe3358fb-cb55-41dd-b18d-946e48527d97",
+   "c582f877-436b-5940-8293-9ba58f281163"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 10,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c",
+  "name": "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:45:35.677253+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "284c5dfd-0a9e-4b3d-8722-e4db1cb03b73",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:15:58.06641+00:00",
+  "accepted_at": "2026-12-27T03:17:50.940474+00:00",
+  "rank": 7,
+  "deps": [
+   "821f2b17-0a65-4c7b-a7da-9a5ebf37c3fb"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 9,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b47c383e-2cee-52e9-ab48-62585e3ffa6e",
+  "name": "L2MinusVanishing.lemma_4_6_bt_sum",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:41:12.351496+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "bb6e09f1-24d0-472f-81fa-4664e7f3ee93",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:25.423677+00:00",
+  "accepted_at": "2026-12-27T01:57:35.369485+00:00",
+  "rank": 8,
+  "deps": [
+   "8197add1-dd59-520d-8bc6-47720bf69a35"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 7,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "de1a978f-0031-5130-9d11-3441f50c4ae8",
+  "name": "L2MinusVanishing.lemma_4_8_key_step",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:43:12.12247+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "aa3dfe0a-b811-474e-9368-cf7a8f78d031",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:29:03.94931+00:00",
+  "accepted_at": "2026-12-27T02:29:58.576728+00:00",
+  "rank": 8,
+  "deps": [
+   "63b2622a-805f-52e9-8eea-558733a0f593",
+   "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+   "cf8547a5-c561-53c6-ac65-caf857899b8e"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7",
+  "name": "L2MinusVanishing.lemma_5_1_family_qmP",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:49:18.025586+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4be2ea1b-48d5-478f-b951-908f0dc1d0a4",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:26:14.749345+00:00",
+  "accepted_at": "2026-12-27T03:28:03.042544+00:00",
+  "rank": 9,
+  "deps": [
+   "63b2622a-805f-52e9-8eea-558733a0f593",
+   "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+   "cf8547a5-c561-53c6-ac65-caf857899b8e",
+   "f3279ec0-80bc-523d-8b11-970cfdef0554"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 9,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "8c28f1ed-797c-5a62-964c-d991996bbb38",
+  "name": "L2MinusVanishing.lemma_5_1_siegel_walfisz",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:44:22.554903+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "8aaeb62e-05d1-41f9-9073-53252d9a2b76",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:45.991182+00:00",
+  "accepted_at": "2026-12-27T02:03:15.092663+00:00",
+  "rank": 8,
+  "deps": [
+   "f3731b95-55e2-4baa-bcb1-af3bf06be634",
+   "602312bc-4b5d-419c-bc5f-dcb64e83f854"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 8,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "395de0d3-2670-5011-80dd-58ab5f7e22af",
+  "name": "L2MinusVanishing.lemma_5_3_family",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:45:50.250371+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "39e77049-9ebb-460e-8b93-6c77d51e2e12",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:29:05.148518+00:00",
+  "accepted_at": "2026-12-27T02:30:00.504209+00:00",
+  "rank": 8,
+  "deps": [
+   "63b2622a-805f-52e9-8eea-558733a0f593",
+   "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+   "cf8547a5-c561-53c6-ac65-caf857899b8e"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 6,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "9713b39a-30ff-525f-bd8c-66db8691a954",
+  "name": "L2MinusVanishing.lemma_6_1_key_step",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:50:54.1344+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e871cb80-2647-4257-a5de-71cae129a781",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:22:43.05134+00:00",
+  "accepted_at": "2026-12-27T03:23:30.151139+00:00",
+  "rank": 8,
+  "deps": [
+   "63b2622a-805f-52e9-8eea-558733a0f593",
+   "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+   "cf8547a5-c561-53c6-ac65-caf857899b8e"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "08b6cf22-e010-5632-a394-330a3acfdaa1",
+  "name": "L2MinusVanishing.p245a_crt_sum",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:15:52.684889+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "702ae0ca-2c2a-45b2-abe6-f1a96fc59671",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:13.237921+00:00",
+  "accepted_at": "2026-12-27T01:54:06.272185+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "8e8ef222-ecf8-5e5c-be33-073b58788a5b",
+  "name": "L2MinusVanishing.p245a_field_count",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:17:30.791619+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "bff444cb-a702-4086-83b7-7fb75307bc79",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:17.60221+00:00",
+  "accepted_at": "2026-12-27T01:55:17.121487+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "44c0210d-4958-564c-a40a-f379e496f50b",
+  "name": "L2MinusVanishing.p245a_inert_count",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:31:26.595904+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4849fb71-b418-47d6-a0c8-000914ec9ff5",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:12:26.661043+00:00",
+  "accepted_at": "2026-12-27T02:15:45.577424+00:00",
+  "rank": 3,
+  "deps": [
+   "3499c62d-2574-5619-9acb-07d4b534f292",
+   "1973f957-81e5-5cb9-87da-b0fcb106a83d",
+   "76ff3141-2119-5447-a136-e9951f92c782"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 22,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "76ff3141-2119-5447-a136-e9951f92c782",
+  "name": "L2MinusVanishing.p245a_inert_omega",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:37:13.777222+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "bafd0d5b-a7d9-4b24-819b-a9b3c2995edd",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:02.743812+00:00",
+  "accepted_at": "2026-12-27T02:08:45.755745+00:00",
+  "rank": 2,
+  "deps": [
+   "3499c62d-2574-5619-9acb-07d4b534f292",
+   "1739220e-dc5c-5766-9737-09e8597a1b58",
+   "8e8ef222-ecf8-5e5c-be33-073b58788a5b",
+   "1973f957-81e5-5cb9-87da-b0fcb106a83d"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 15,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "bc7f4566-63dd-5ad0-b508-36762239eb98",
+  "name": "L2MinusVanishing.p245a_jacobi_factor",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:18:34.066014+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "68843831-dd9c-4da9-8fc7-c5ff99aa7948",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:06.51184+00:00",
+  "accepted_at": "2026-12-27T01:54:26.404958+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "e2d2fae9-99eb-5b80-a417-3255c9591f6b",
+  "name": "L2MinusVanishing.p245a_local_iff",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:19:50.304914+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e7c1d32a-8dd1-43c1-bd0d-51fca5ac7160",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:31.64661+00:00",
+  "accepted_at": "2026-12-27T01:55:53.196492+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 6,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57",
+  "name": "L2MinusVanishing.p245a_range_card",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:21:30.870643+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "5fccff48-bf55-40a0-8336-53a71c503297",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:16.25536+00:00",
+  "accepted_at": "2026-12-27T01:55:12.086817+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "98e5d729-53e0-55d3-9bd5-b2c43caf4274",
+  "name": "L2MinusVanishing.p245a_split_count",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:36:14.323704+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "06212e61-bfbf-4b4c-b7bc-351f1a38a941",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:06.911834+00:00",
+  "accepted_at": "2026-12-27T02:07:44.431711+00:00",
+  "rank": 2,
+  "deps": [
+   "3499c62d-2574-5619-9acb-07d4b534f292",
+   "1739220e-dc5c-5766-9737-09e8597a1b58",
+   "8e8ef222-ecf8-5e5c-be33-073b58788a5b",
+   "1973f957-81e5-5cb9-87da-b0fcb106a83d"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 18,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "1973f957-81e5-5cb9-87da-b0fcb106a83d",
+  "name": "L2MinusVanishing.p245a_sqrt_lift",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:23:11.068129+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "9f0998b5-0d01-4718-a004-8a8bdfcfbf72",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:08.706479+00:00",
+  "accepted_at": "2026-12-27T01:54:07.881705+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "1739220e-dc5c-5766-9737-09e8597a1b58",
+  "name": "L2MinusVanishing.p245a_torsion_bij",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:23:49.916488+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "51d3deba-712d-4a64-81dd-15c289d0e564",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:07.490306+00:00",
+  "accepted_at": "2026-12-27T01:53:55.328288+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3499c62d-2574-5619-9acb-07d4b534f292",
+  "name": "L2MinusVanishing.p245a_unit_iff",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:24:42.468272+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "d6af2249-8216-4272-ab23-a3337a6abd28",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:46:43.946188+00:00",
+  "accepted_at": "2026-12-27T01:49:11.431188+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b7980244-d0a5-5b61-8cd4-978bda4bb8fd",
+  "name": "L2MinusVanishing.p245b_uv_basic",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:25:28.185902+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "580712c5-15d3-4764-9e7d-b0445f801570",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:26.487553+00:00",
+  "accepted_at": "2026-12-27T01:54:22.204319+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "23712509-b23d-54d9-9d1a-0e26436b5e02",
+  "name": "L2MinusVanishing.p245d_euler_gamma",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:26:46.453238+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "3fb7a97c-9b7b-4ceb-b7b5-71973c9755a8",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:19.30923+00:00",
+  "accepted_at": "2026-12-27T01:55:23.47149+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 5,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3fa9c2bf-9654-5cd9-84b6-f580df9137c0",
+  "name": "L2MinusVanishing.p245d_hr_finite",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:30:26.778913+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "0e99b431-9b62-4dfb-b253-1e0ae1cbf8fc",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:40.610668+00:00",
+  "accepted_at": "2026-12-27T01:57:03.560409+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 10,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "c582f877-436b-5940-8293-9ba58f281163",
+  "name": "L2MinusVanishing.p245d_kappa_multipliable",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:31:38.031248+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "7f9c29fa-ed58-42df-8599-9fe38e961930",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:29.545202+00:00",
+  "accepted_at": "2026-12-27T01:54:47.474684+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "83570922-b335-5f49-94ff-d91dcabc0521",
+  "name": "L2MinusVanishing.p245d_kappa_prod_hi",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:33:00.185663+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "d866ca53-7c56-4b39-b76e-784928600746",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:20.395154+00:00",
+  "accepted_at": "2026-12-27T01:55:19.003891+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 12,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3bb77d2c-6779-531d-a154-fa63a32d41b6",
+  "name": "L2MinusVanishing.p245d_kappa_prod_lo",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:34:10.637976+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "7fc6c604-7d20-4082-900b-6b0aa41197dd",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:09.844052+00:00",
+  "accepted_at": "2026-12-27T01:56:01.514639+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 12,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "efe6035b-f37a-5612-9133-6a350a53a878",
+  "name": "L2MinusVanishing.p245e_fl_blocks",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:35:34.502746+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "1296a104-ba48-4eb4-8ac6-4202d02fdaba",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:43.045765+00:00",
+  "accepted_at": "2026-12-27T01:55:50.860974+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "06606e80-7782-5704-a5dd-d59d107e05da",
+  "name": "L2MinusVanishing.p245e_fl_bonf",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:36:43.679142+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "d344f2a8-935e-4d80-bb52-a2d0eae0cdb1",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:32.797504+00:00",
+  "accepted_at": "2026-12-27T01:55:15.674732+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 12,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "91df7f57-0308-5663-9786-8a2a556ef862",
+  "name": "L2MinusVanishing.p245e_fl_comb",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:58:26.405769+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "ef6aa087-2136-4742-9696-8b9211c0330c",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:11.29209+00:00",
+  "accepted_at": "2026-12-27T02:07:50.306576+00:00",
+  "rank": 2,
+  "deps": [
+   "06606e80-7782-5704-a5dd-d59d107e05da"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 19,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "691cccfb-e2a7-52b3-b813-d88c7fd5e2c3",
+  "name": "L2MinusVanishing.p245e_fl_core",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:30:09.372544+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "b312a871-e992-4a2d-b697-5bada479740d",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:12:24.093742+00:00",
+  "accepted_at": "2026-12-27T02:17:26.516817+00:00",
+  "rank": 3,
+  "deps": [
+   "247c7867-7d33-59be-955c-cd574b75e91f",
+   "91df7f57-0308-5663-9786-8a2a556ef862",
+   "1918fba7-a150-50f7-987a-090fce3aa619",
+   "efe6035b-f37a-5612-9133-6a350a53a878",
+   "0b8a03c5-4d71-5315-98e9-572e31cbef23"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 6,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "1918fba7-a150-50f7-987a-090fce3aa619",
+  "name": "L2MinusVanishing.p245e_fl_main",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T02:00:09.044255+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e581e4a6-acce-4d32-9b56-89c3ce9f8abb",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:08.113361+00:00",
+  "accepted_at": "2026-12-27T02:09:20.24685+00:00",
+  "rank": 2,
+  "deps": [
+   "06606e80-7782-5704-a5dd-d59d107e05da"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "0b8a03c5-4d71-5315-98e9-572e31cbef23",
+  "name": "L2MinusVanishing.p245e_fl_param",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:37:51.381653+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "369d2590-7c76-41eb-8664-0c9bf63e7b42",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:24.199931+00:00",
+  "accepted_at": "2026-12-27T02:00:38.351503+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3faa7dea-1e34-58ac-bf21-55ce67f1de7d",
+  "name": "L2MinusVanishing.p245e_fl_polylog",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:38:53.111757+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "ccd736d8-e84f-4cfb-ab86-cf6666c67d7a",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:22.319351+00:00",
+  "accepted_at": "2026-12-27T01:55:31.024496+00:00",
+  "rank": 2,
+  "deps": [
+   "fe3358fb-cb55-41dd-b18d-946e48527d97"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 7,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "708462d5-deab-5bae-8ec5-9ce3e35b8804",
+  "name": "L2MinusVanishing.p245e_fl_rankin",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:39:39.444101+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "ceb13663-ecf3-4f14-b4f7-3ea5cb36691a",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:30.737845+00:00",
+  "accepted_at": "2026-12-27T01:55:54.176488+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 5,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "1da9425f-4517-5a99-a91a-7219635eac32",
+  "name": "L2MinusVanishing.p245e_fl_rem",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:40:33.756778+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "a44c1f75-2f5b-4da3-86ef-20104c7fbaff",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:14.666591+00:00",
+  "accepted_at": "2026-12-27T01:55:15.443195+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "48a9433c-c2df-5a0a-a798-fe6636faef35",
+  "name": "L2MinusVanishing.p245e_fl_sift",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:41:39.121743+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "c77fecb9-0e3b-4429-82b9-57aebfa0b6fe",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:37.664491+00:00",
+  "accepted_at": "2026-12-27T01:54:31.490613+00:00",
+  "rank": 6,
+  "deps": [
+   "0aac556e-9974-4dd0-9f4a-6711cc469190"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 9,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "452beff1-7e5f-51d5-92eb-bc5ad5b535e7",
+  "name": "L2MinusVanishing.p245e_fl_upper",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:35:05.864009+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "210f3606-6250-40b5-bf24-355e12b5dd09",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:10.27856+00:00",
+  "accepted_at": "2026-12-27T02:10:42.749338+00:00",
+  "rank": 7,
+  "deps": [
+   "247c7867-7d33-59be-955c-cd574b75e91f",
+   "708462d5-deab-5bae-8ec5-9ce3e35b8804",
+   "48a9433c-c2df-5a0a-a798-fe6636faef35",
+   "3faa7dea-1e34-58ac-bf21-55ce67f1de7d",
+   "1da9425f-4517-5a99-a91a-7219635eac32"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 5,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "247c7867-7d33-59be-955c-cd574b75e91f",
+  "name": "L2MinusVanishing.p245e_fl_w",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:42:41.733462+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4b6b18e4-7dfb-4b9e-bcab-9929bc1d7ac6",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:27.493487+00:00",
+  "accepted_at": "2026-12-27T01:55:35.6848+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 15,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3cf73688-62ff-5290-bb0a-67e0a52d6031",
+  "name": "L2MinusVanishing.p245e_li_facts",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:42:47.184667+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "c6842b2c-987e-4d46-9a17-c84c25da2be1",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:44.36073+00:00",
+  "accepted_at": "2026-12-27T01:55:10.210281+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "fedeedba-431f-5403-b1ad-33090a82f14c",
+  "name": "L2MinusVanishing.p245e_shifted_r0",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:33:54.498907+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "a0be7c6f-6e85-4116-8d04-3434f9490fe5",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:05.737593+00:00",
+  "accepted_at": "2026-12-27T02:08:16.185206+00:00",
+  "rank": 2,
+  "deps": [
+   "cf027112-cdbd-599c-8661-9582af29d4d5",
+   "3cf73688-62ff-5290-bb0a-67e0a52d6031"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 6,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b9985110-3f3d-577e-bf81-a76648c6719f",
+  "name": "L2MinusVanishing.p245e_shifted_r1",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:26:08.25004+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "f88f773a-3689-46ea-a758-d97a5f1efa83",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:12:27.725138+00:00",
+  "accepted_at": "2026-12-27T02:15:09.673483+00:00",
+  "rank": 11,
+  "deps": [
+   "cf027112-cdbd-599c-8661-9582af29d4d5",
+   "e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0",
+   "3cf73688-62ff-5290-bb0a-67e0a52d6031",
+   "fedeedba-431f-5403-b1ad-33090a82f14c"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 8,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "add2a4c1-8870-5483-8ff9-b08e1036f24d",
+  "name": "L2MinusVanishing.p245e_shifted_setup",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:41:52.174674+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "b8a02092-29a0-45b5-af28-bb75ff353e2e",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:05.284998+00:00",
+  "accepted_at": "2026-12-27T01:54:11.504331+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "2fe1d241-3f9e-5a2c-875a-41422089d028",
+  "name": "L2MinusVanishing.p245e_sift_bound",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:40:30.921536+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "adfe3861-c3d0-46b4-a36a-50f58d14b5ea",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:41.977707+00:00",
+  "accepted_at": "2026-12-27T01:54:35.384488+00:00",
+  "rank": 6,
+  "deps": [
+   "0aac556e-9974-4dd0-9f4a-6711cc469190"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 7,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4c07ff4c-1549-5082-ae5e-f0ea06447e36",
+  "name": "L2MinusVanishing.p245f_abel",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:39:04.919488+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "f8149ecd-6428-4885-969c-ae9f45d282cc",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:23.232587+00:00",
+  "accepted_at": "2026-12-27T01:55:42.559692+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "4f061b92-fa92-51bf-9fea-d7ec60b870f2",
+  "name": "L2MinusVanishing.p245f_n2_cover",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:38:16.27961+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "28d5856b-4bf2-4491-9d08-e16c1495c6c0",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T01:52:12.247976+00:00",
+  "accepted_at": "2026-12-27T01:54:07.614188+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "14790109-903b-5ad5-8612-9664a3f0bc0e",
+  "name": "L2MinusVanishing.p245f_n2_sums",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T01:32:42.315762+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "92cad135-96e5-4bad-85c6-51625375a505",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:05:09.100186+00:00",
+  "accepted_at": "2026-12-27T02:08:50.641568+00:00",
+  "rank": 9,
+  "deps": [
+   "b47c383e-2cee-52e9-ab48-62585e3ffa6e"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 18,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "0a7e7149-27a1-596c-9cc4-6689fc25d5a1",
+  "name": "L2MinusVanishing.p245h_chernoff_markov",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:06:19.810237+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "85d3113c-c81f-4cc3-adcb-949f33cd158e",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:19:22.706043+00:00",
+  "accepted_at": "2026-12-27T03:20:24.686496+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "8fe83b05-b005-5481-8d22-540fc5f3c1ce",
+  "name": "L2MinusVanishing.p245h_rankin_ratio",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:06:20.302893+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "710e1d8d-e3dd-41e2-9146-fe8cb1522a33",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:16:01.29984+00:00",
+  "accepted_at": "2026-12-27T03:17:47.289952+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "cc7e0a00-7998-57b1-bc02-b76f4124bc12",
+  "name": "L2MinusVanishing.p245h_rankin_split",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:06:25.992127+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "42c50093-468d-49f4-8743-c6a235ac68ee",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:19:30.034713+00:00",
+  "accepted_at": "2026-12-27T03:20:38.257892+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 4,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "b7c50742-a7bd-591d-bbac-a6e9784d6a4f",
+  "name": "L2MinusVanishing.p245j_abel_upper",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:06:20.428613+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "622f55d9-fb10-409f-a89b-17458e48d326",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:15:59.110571+00:00",
+  "accepted_at": "2026-12-27T03:17:47.749485+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "f3279ec0-80bc-523d-8b11-970cfdef0554",
+  "name": "L2MinusVanishing.p245j_ap_window",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:19:57.658717+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "a3facea3-fee8-4175-8c64-d195311b2079",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:21:18.877983+00:00",
+  "accepted_at": "2026-12-27T03:22:28.124568+00:00",
+  "rank": 8,
+  "deps": [
+   "f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "18f33366-6564-5a61-9e5c-8cf3530a7753",
+  "name": "L2MinusVanishing.p245j_bracket",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:06:23.971917+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "91da3dfa-ddf8-46d9-942f-96867789dc8c",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:15:57.078279+00:00",
+  "accepted_at": "2026-12-27T03:16:59.998076+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "1cb0cddd-5806-5eb0-9cd1-7d232dbe6d73",
+  "name": "L2MinusVanishing.p245j_crt_class",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:06:24.275631+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "644db50b-6595-4ac4-a665-ac4ff2cd5a0b",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:19:27.952071+00:00",
+  "accepted_at": "2026-12-27T03:20:35.440172+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "98c472fc-fb58-5aa6-861d-ddb3c155cd78",
+  "name": "L2MinusVanishing.p245j_li_bounds",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:07:06.847116+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "79e9909a-40cc-448b-8416-6ecbeac5eb4a",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:16:00.31851+00:00",
+  "accepted_at": "2026-12-27T03:16:53.839093+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 11,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "5c48379d-8142-538b-a2f7-c1a9dbd7a206",
+  "name": "L2MinusVanishing.p245j_pcount",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:20:00.594872+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "7c719b8b-b18a-48a7-9901-a07a227007c9",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:21:19.888692+00:00",
+  "accepted_at": "2026-12-27T03:22:40.343199+00:00",
+  "rank": 8,
+  "deps": [
+   "f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 3,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "5a312c71-cdbe-572c-ab7b-21eedd06b907",
+  "name": "L2MinusVanishing.p245j_qw_bounds",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:23:44.251607+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "56980cbf-fd04-45cb-8afe-2d30617bfa41",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:24:11.491223+00:00",
+  "accepted_at": "2026-12-27T03:26:24.7889+00:00",
+  "rank": 9,
+  "deps": [
+   "f3279ec0-80bc-523d-8b11-970cfdef0554"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 0,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "6f731b2f-2a47-5c46-8217-da82327951a6",
+  "name": "L2MinusVanishing.p245j_v1_lower",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:31:05.074337+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "5592ea27-e245-4e00-9e6c-6f46360678dd",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:31:58.932851+00:00",
+  "accepted_at": "2026-12-27T03:34:43.77115+00:00",
+  "rank": 10,
+  "deps": [
+   "0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7",
+   "5c48379d-8142-538b-a2f7-c1a9dbd7a206",
+   "1cb0cddd-5806-5eb0-9cd1-7d232dbe6d73",
+   "5a312c71-cdbe-572c-ab7b-21eedd06b907"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 7,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3223a617-4eb4-523b-9560-03c4a5082ca4",
+  "name": "L2MinusVanishing.p245k_crt",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:07:05.426982+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "e6799f0e-453b-4da9-a987-f3dbd2911d2f",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:19:25.925792+00:00",
+  "accepted_at": "2026-12-27T03:20:08.29199+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "10000e4b-f180-50e2-9097-bc59e889a79c",
+  "name": "L2MinusVanishing.p245k_smooth_sum",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:07:09.864198+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "1e602cb3-976b-4d70-980e-328f3e7cd226",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:19:24.364483+00:00",
+  "accepted_at": "2026-12-27T03:20:05.202198+00:00",
+  "rank": 1,
+  "deps": [],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "321049bb-22c8-5b18-852c-ef82be678e43",
+  "name": "L2MinusVanishing.p245k_sum_types",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:20:34.525031+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "3b6747f9-7056-46f1-b903-ecfeb623d335",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:21:16.540944+00:00",
+  "accepted_at": "2026-12-27T03:22:27.109054+00:00",
+  "rank": 9,
+  "deps": [
+   "b47c383e-2cee-52e9-ab48-62585e3ffa6e",
+   "10000e4b-f180-50e2-9097-bc59e889a79c"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 21,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "0339f8d7-dadc-5aed-b579-fcb6ae6a5b6b",
+  "name": "L2MinusVanishing.p245k_type_exists",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:24:54.906128+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "acaaf39b-583c-4bdc-9e35-4d8ce04dae95",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:25:21.710891+00:00",
+  "accepted_at": "2026-12-27T03:26:22.412815+00:00",
+  "rank": 9,
+  "deps": [
+   "9713b39a-30ff-525f-bd8c-66db8691a954"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 5,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "d8116c2e-3b7e-549c-9a32-5ecd8b4cb3aa",
+  "name": "L2MinusVanishing.p245m_prog_sift",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-27T03:07:07.053552+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "3cda4c09-a445-4dcd-866e-252bd9987ed9",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T03:19:31.383484+00:00",
+  "accepted_at": "2026-12-27T03:20:16.544483+00:00",
+  "rank": 6,
+  "deps": [
+   "0aac556e-9974-4dd0-9f4a-6711cc469190"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 9,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "effaa358-570e-5bf8-b567-4cbe2a673843",
+  "name": "L2MinusVanishing.prop_3_1_density",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:27:59.503066+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "4a2ebaa2-6e72-49d0-8efd-0e791b8b5704",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:33:07.425233+00:00",
+  "accepted_at": "2026-12-27T02:36:18.056854+00:00",
+  "rank": 10,
+  "deps": [
+   "3be1f904-a8a4-5ff4-bb75-a12b4ca8915c"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 10,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "3be1f904-a8a4-5ff4-bb75-a12b4ca8915c",
+  "name": "L2MinusVanishing.thm_1_2_mod12",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:23:12.587417+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "dfeb250f-a228-4434-9d69-8b52ce1be90b",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:31:06.055271+00:00",
+  "accepted_at": "2026-12-27T02:32:24.106637+00:00",
+  "rank": 9,
+  "deps": [
+   "70fecee6-2b97-58c0-9036-147c76ccab57"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 17,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "5805378b-c0f7-55ec-a17c-6fa69db0a052",
+  "name": "L2MinusVanishing.thm_2_1_product_formula",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:08:00.363823+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "f78c1245-48dc-43a4-bf8a-515009649d16",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:20:39.987482+00:00",
+  "accepted_at": "2026-12-27T02:21:33.910664+00:00",
+  "rank": 5,
+  "deps": [
+   "88558f87-8dc9-5c00-a630-fb59bba43e4e",
+   "1f58a4fd-3683-5d2e-8ecd-d793b1c453a8",
+   "ab479a83-7cca-5d87-ae4e-3a992e15d718"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 2,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
+  }
+ },
+ {
+  "theorem_id": "cf8547a5-c561-53c6-ac65-caf857899b8e",
+  "name": "L2MinusVanishing.thm_2_4_criterion",
+  "created_by": "vincentmele",
+  "created_at": "2026-12-26T20:13:06.54658+00:00",
+  "visibility": "private",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "status": "Proved",
+  "submission_id": "aa0c50c4-d86a-4f05-b27a-a2f6a00c5537",
+  "submission_author": "vincentmele",
+  "submitted_at": "2026-12-27T02:27:00.939024+00:00",
+  "accepted_at": "2026-12-27T02:27:55.487404+00:00",
+  "rank": 7,
+  "deps": [
+   "63b2622a-805f-52e9-8eea-558733a0f593"
+  ],
+  "edits": {
+   "solution_renamed": 1,
+   "privatized": 1,
+   "global_simp_attrs": 0,
+   "global_syntax_cmds": 0,
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5681,7 +9988,8 @@
    "privatized": 125,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5703,7 +10011,8 @@
    "privatized": 67,
    "global_simp_attrs": 4,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5725,7 +10034,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5749,7 +10059,8 @@
    "privatized": 24,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 1
+   "solution_refs_rewritten": 1,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5771,7 +10082,8 @@
    "privatized": 66,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5795,7 +10107,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5820,7 +10133,8 @@
    "privatized": 7,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5849,7 +10163,8 @@
    "privatized": 49,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5873,7 +10188,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5895,7 +10211,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 1
+   "solution_refs_rewritten": 1,
+   "line_ends_normalized": true
   }
  },
  {
@@ -5917,7 +10234,8 @@
    "privatized": 24,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5941,7 +10259,8 @@
    "privatized": 20,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5963,7 +10282,8 @@
    "privatized": 25,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -5987,7 +10307,8 @@
    "privatized": 38,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6009,7 +10330,8 @@
    "privatized": 26,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6031,7 +10353,8 @@
    "privatized": 18,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6053,7 +10376,8 @@
    "privatized": 141,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6079,7 +10403,8 @@
    "privatized": 16,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6105,7 +10430,8 @@
    "privatized": 9,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6129,7 +10455,8 @@
    "privatized": 101,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6155,7 +10482,8 @@
    "privatized": 26,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6177,7 +10505,8 @@
    "privatized": 20,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6201,7 +10530,8 @@
    "privatized": 16,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6223,7 +10553,8 @@
    "privatized": 24,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6249,7 +10580,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6271,7 +10603,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6295,7 +10628,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6319,7 +10653,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6344,7 +10679,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6372,7 +10708,8 @@
    "privatized": 16,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6394,7 +10731,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6416,7 +10754,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6438,7 +10777,8 @@
    "privatized": 33,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6460,7 +10800,8 @@
    "privatized": 69,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6482,7 +10823,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 1
+   "solution_refs_rewritten": 1,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6506,7 +10848,8 @@
    "privatized": 6,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 1
+   "solution_refs_rewritten": 1,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6530,7 +10873,8 @@
    "privatized": 10,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6552,7 +10896,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6576,7 +10921,8 @@
    "privatized": 11,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6601,7 +10947,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6627,7 +10974,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6649,7 +10997,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6671,7 +11020,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6696,7 +11046,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6721,7 +11072,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6745,7 +11097,8 @@
    "privatized": 30,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6767,7 +11120,8 @@
    "privatized": 11,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6789,7 +11143,8 @@
    "privatized": 24,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6811,7 +11166,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6833,7 +11189,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6855,7 +11212,8 @@
    "privatized": 10,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6880,7 +11238,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6902,7 +11261,8 @@
    "privatized": 5,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6926,7 +11286,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6951,7 +11312,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6973,7 +11335,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -6997,7 +11360,8 @@
    "privatized": 8,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7019,7 +11383,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7041,7 +11406,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7063,7 +11429,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7087,7 +11454,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7112,7 +11480,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7136,7 +11505,8 @@
    "privatized": 30,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7158,7 +11528,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7180,7 +11551,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7205,7 +11577,8 @@
    "privatized": 3,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7227,7 +11600,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7251,7 +11625,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7273,7 +11648,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7300,7 +11676,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7325,7 +11702,8 @@
    "privatized": 2,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7353,7 +11731,8 @@
    "privatized": 4,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7375,7 +11754,8 @@
    "privatized": 1,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7397,7 +11777,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  },
  {
@@ -7419,7 +11800,8 @@
    "privatized": 0,
    "global_simp_attrs": 0,
    "global_syntax_cmds": 0,
-   "solution_refs_rewritten": 0
+   "solution_refs_rewritten": 0,
+   "line_ends_normalized": false
   }
  }
 ]

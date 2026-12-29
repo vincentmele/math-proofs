@@ -1,0 +1,14 @@
+{
+ "id": "ec20c2bd-afc8-4c8a-a85f-b3ebb0f14b3c",
+ "theorem_id": "55ad6f16-8f64-559e-a6b3-85253730eba7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:30:08.695687+00:00",
+ "updated_at": "2026-12-27T13:32:01.324484+00:00",
+ "accepted_at": "2026-12-27T13:32:01.324484+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement (Lemma 9.1).** For every $0<\\sigma<1$ there is $c(\\sigma)>0$, bounded on compact subsets of $(0,1)$, such that for all real $x\\ge3$, $1\\le X'\\le x$ and every integer $k\\ge1$\n$$\\sum_{\\substack{m\\le X'\\ \\text{squarefree}\\\\ \\omega(m)\\le k}}\\frac1{\\lambda(m)}\\ \\le\\ (k+1)\\,(1+\\log X')\\,X'^{\\sigma}\\exp\\bigl(c(\\sigma)\\,k\\,(\\log x)^{1-\\sigma}\\bigr),$$\nwhere $\\lambda(m)=\\operatorname{lcm}\\{p-1:p\\mid m\\}$ and $\\lambda(1)=1$.\n\n**Idea.** Rankin's trick: insert the factor $(X'/m)^{\\sigma}\\ge1$, group the integers $m$ by the value $L=\\lambda(m)\\le m\\le X'$, and bound the $m$ in each group by sums over products of at most $k$ distinct primes $p$ with $p-1\\mid L$.\n\n**Steps.**\n1. For $m\\le X'$, $1\\le X'^{\\sigma}m^{-\\sigma}$, so the sum is at most $X'^{\\sigma}\\sum_m m^{-\\sigma}/\\lambda(m)$. A squarefree $m$ has $\\lambda(m)\\le\\prod(p-1)\\le m\\le X'$ and $\\lambda(m)\\ge1$, so $L=\\lambda(m)$ ranges over $\\{1,\\dots,\\lfloor X'\\rfloor\\}$.\n2. Fix $L$. Every prime $p\\mid m$ has $p-1\\mid L$, and $m\\mapsto\\{\\text{prime factors of }m\\}$ is injective on squarefree $m$, so $\\sum_{\\lambda(m)=L}m^{-\\sigma}$ is at most the sum, over sets $F$ of at most $k$ primes $p$ with $p-1\\mid L$, of $\\prod_{p\\in F}p^{-\\sigma}$. Writing $w_p=p^{-\\sigma}$ and $T=\\sum_p w_p$, the sum over sets of exactly $j$ primes is at most $T^{j}$ (induction on the set of primes, inserting one prime at a time), so the total is at most $\\sum_{j\\le k}T^{j}\\le(k+1)S_L^{k}$ with $S_L=\\sum_{d\\mid L}d^{-\\sigma}\\ge\\max(1,T)$, because $p^{-\\sigma}\\le(p-1)^{-\\sigma}$ and $p\\mapsto p-1$ is injective into the divisors of $L$.\n3. By the imported divisor-sum bound (`p244i_divisor_sum`), $S_L\\le\\exp(c(\\sigma)(\\log L)^{1-\\sigma})\\le\\exp(c(\\sigma)(\\log x)^{1-\\sigma})$ since $L\\le X'\\le x$; hence $S_L^{k}\\le\\exp(c(\\sigma)k(\\log x)^{1-\\sigma})$.\n4. Finally $\\sum_{L\\le X'}1/L\\le1+\\log X'$ (Mathlib's bound on the harmonic numbers), which gives the claim.\n\n**Credit.** This is Lemma 9.1 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), proved there by Rankin's trick as written above; the estimate of $\\sum_{d\\mid L}d^{-\\sigma}$ is the private child `GP2aLowerHalf.p244i_divisor_sum`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.rankin_lambda_sum"
+}

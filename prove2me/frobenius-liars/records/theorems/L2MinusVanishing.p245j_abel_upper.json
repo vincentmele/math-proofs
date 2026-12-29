@@ -1,0 +1,21 @@
+{
+ "theorem_id": "b7c50742-a7bd-591d-bbac-a6e9784d6a4f",
+ "theorem_name": "L2MinusVanishing.p245j_abel_upper",
+ "theorem_title": "Partial summation with weight 1/k",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245j_abel_upper (c : ℕ → ℝ) (hc : ∀ k, 0 ≤ c k) (K a v : ℝ) (hK : 0 ≤ K) (ha : 3 ≤ a)\n    (hav : a ≤ v)\n    (hcF : ∀ t : ℝ, a ≤ t → t ≤ v → ∑ k ∈ Finset.Icc 0 ⌊t⌋₊, c k ≤ K * t / Real.log t) :\n    ∑ k ∈ Finset.Ioc ⌊a⌋₊ ⌊v⌋₊, c k / (k : ℝ) ≤\n      K / Real.log v + K * (Real.log (Real.log v) - Real.log (Real.log a)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Partial summation (Abel) with the weight $1/k$. Let $c_k\\ge0$ and $3\\le a\\le v$, $K\\ge0$, with $\\sum_{k\\le t}c_k\\le Kt/\\log t$ for $a\\le t\\le v$. Then $\\sum_{\\lfloor a\\rfloor<k\\le\\lfloor v\\rfloor}c_k/k\\le K/\\log v+K(\\log\\log v-\\log\\log a)$. (Abel's summation formula gives $\\sum c_k/k=C(v)/v-C(a)/a+\\int_a^vC(t)\\,t^{-2}\\,dt$; bound $C(v)/v$ and the integral using $\\int_a^v dt/(t\\log t)=\\log\\log v-\\log\\log a$.)",
+ "created_at": "2026-12-27T03:06:20.428613+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_5_2_bad_primes`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

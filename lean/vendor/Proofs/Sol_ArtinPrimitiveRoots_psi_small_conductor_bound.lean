@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ArtinPrimitiveRoots.psi_small_conductor_bound`, Prove2Me theorem f3731b95-55e2-4baa-bcb1-af3bf06be634
+  https://prove2.me/theorems/f3731b95-55e2-4baa-bcb1-af3bf06be634
+Submission 02080888-e292-49c9-91cc-c87ff4fbc624 by dbenbenn,
+  submitted 2026-10-08 16:44 UTC, accepted 2026-10-08 20:46 UTC.
+Statement by dbenbenn, published 2026-10-08 16:42 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ArtinPrimitiveRoots_psi_small_conductor_bound`;
+  16 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ArtinSieve
 import Theorems.Thm_ArtinPrimitiveRoots_siegel_walfisz

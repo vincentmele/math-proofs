@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ACarmichael.lcm_smooth_bound`, Prove2Me theorem 0e24ee14-c535-5a7c-a38b-1fe733ab100d
+  https://prove2.me/theorems/0e24ee14-c535-5a7c-a38b-1fe733ab100d
+Submission 606ba88b-4f3f-415c-9cf9-11bb1c04c0be by vincentmele,
+  submitted 2026-12-22 16:03 UTC, accepted 2026-12-22 16:03 UTC.
+Statement by vincentmele, published 2026-12-22 15:43 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 16:03 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ACarmichael_lcm_smooth_bound`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 open Real Filter
 open scoped Topology

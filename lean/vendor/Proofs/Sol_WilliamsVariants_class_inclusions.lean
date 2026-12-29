@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.class_inclusions`, Prove2Me theorem f67ea2eb-9387-528d-b3c9-7ef92e067d58
+  https://prove2.me/theorems/f67ea2eb-9387-528d-b3c9-7ef92e067d58
+Submission b7b6bb7d-be83-44b4-b002-60643d7713b7 by vincentmele,
+  submitted 2026-12-24 19:28 UTC, accepted 2026-12-24 19:29 UTC.
+Statement by vincentmele, published 2026-12-24 16:49 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 19:29 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_class_inclusions`;
+  10 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_WilliamsVariants

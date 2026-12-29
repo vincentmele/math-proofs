@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.prescribed_factor`, Prove2Me theorem f6c2a76c-ad3d-5c25-97bb-01c4f1cce50b
+  https://prove2.me/theorems/f6c2a76c-ad3d-5c25-97bb-01c4f1cce50b
+Submission 05f85b26-82da-4f08-ad7d-93afc6db9607 by vincentmele,
+  submitted 2026-12-23 06:27 UTC, accepted 2026-12-23 08:05 UTC.
+Statement by vincentmele, published 2026-12-22 20:43 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 08:05 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_prescribed_factor`;
+  14 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_counting_proposition

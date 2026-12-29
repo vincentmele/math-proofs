@@ -1,0 +1,14 @@
+{
+ "id": "c0781210-e12f-41a6-9d84-bf0ffb941295",
+ "theorem_id": "38482502-d657-53b8-9b63-f9140eb9e447",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:22:41.048559+00:00",
+ "updated_at": "2026-12-27T10:41:40.012463+00:00",
+ "accepted_at": "2026-12-27T03:25:20.844183+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For real $t$ and a finite set $R$ of primes $\\ell\\ge5$ let $S_R(t)$ be the number of primes $p\\le t$ with $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every $\\ell\\in R$, and $V_R=\\prod_{\\ell\\in R}(1-2/(\\ell-1))$. There are absolute $t_1$ and $C$ such that for $t\\ge t_1$, every $z$ with $5<z\\le\\frac12\\operatorname{li}t$ and every set $R$ of primes in $[5,z)$, with $u=\\log(\\frac12\\operatorname{li}t)/\\log z$: $|S_R(t)-\\frac12\\operatorname{li}(t)V_R|\\le C\\cdot\\frac12\\operatorname{li}(t)V_R\\bigl(\\exp\\{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)\\}+1/\\log t\\bigr)$.\n\n**Idea.** The fundamental lemma of sieve theory ([lemma_4_2_fundamental_lemma](p2m:theorem/b930f034-1d60-535b-afeb-69df87048dcd)) applied to the shifted primes $p-1$ with the sifting set restricted to $R$, uniformly in $R$.\n\n**Proof.** The Lean file defines the restricted density $\\omega_R$ (the shifted density $\\omega$ restricted to the primes of $R$), checks that it vanishes off $R$ and satisfies the sieve hypotheses $\\Omega_1$ (`omega1`) and $\\Omega_2$ (`omega2_R`, from [p245e_shifted_omega2](p2m:theorem/96c34314-8be4-50fc-8752-881b6f6cd250)), identifies the sifted set with $S_R(t)$ (`sifted_eq`) and the product $W$ with $V_R$ up to the factor $\\frac12$ (`W_eq`), and bounds the remainder terms of $R_0,R_1$ type through [p245e_shifted_r0](p2m:theorem/fedeedba-431f-5403-b1ad-33090a82f14c) and [p245e_shifted_r1](p2m:theorem/b9985110-3f3d-577e-bf81-a76648c6719f) (`r0_R`, `r1_R`: supported sets inherit the bounds). The constants are fixed before $R$, $z$, $t$, which is the uniformity claimed.\n\n**Credit.** The tool is the fundamental lemma of sieve theory (H. Halberstam and H.-E. Richert, *Sieve Methods*, Theorem 2.5'; Brun's and Selberg's sieves) with the Bombieri-Vinogradov and Brun-Titchmarsh inputs used in the children it imports. The lemma is Lemma 4.11 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_11_shifted_sieve_subsets"
+}

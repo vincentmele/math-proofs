@@ -1,0 +1,21 @@
+{
+ "theorem_id": "98c472fc-fb58-5aa6-861d-ddb3c155cd78",
+ "theorem_name": "L2MinusVanishing.p245j_li_bounds",
+ "theorem_title": "Bounds for the logarithmic integral",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245j_li_bounds :\n    ∃ T : ℝ, ∀ t : ℝ, T ≤ t →\n      li t ≤ t / Real.log t * (1 + 1000 / Real.log t) ∧ Real.sqrt t ≤ li t / 2 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is $T$ such that for all $t\\ge T$: $\\mathrm{li}(t)\\le\\frac t{\\log t}\\bigl(1+\\frac{1000}{\\log t}\\bigr)$ and $\\sqrt t\\le\\frac12\\mathrm{li}(t)$. (The first by comparing the derivative of $G(t)=\\frac t{\\log t}+\\frac{1000\\,t}{\\log^2t}$, namely $G'=\\frac1{\\log t}+\\frac{999}{\\log^2t}-\\frac{2000}{\\log^3t}\\ge\\frac1{\\log t}$ for $t\\ge8$, with $1/\\log t$; the second from $\\mathrm{li}(t)\\ge(t-2)/\\log t$ and $\\log t\\le4t^{1/4}$.)",
+ "created_at": "2026-12-27T03:07:06.847116+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_5_2_bad_primes`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

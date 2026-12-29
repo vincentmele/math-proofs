@@ -1,0 +1,5 @@
+=== RUN   TestSqm1
+    sqm1_test.go:37: 2000000 cases, 1160865 with x^2 >= 2^64
+--- PASS: TestSqm1 (0.51s)
+PASS
+ok  	exact	0.514s

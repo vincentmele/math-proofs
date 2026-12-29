@@ -1,0 +1,14 @@
+{
+ "id": "f78c1245-48dc-43a4-bf8a-515009649d16",
+ "theorem_id": "5805378b-c0f7-55ec-a17c-6fa69db0a052",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:20:39.987482+00:00",
+ "updated_at": "2026-12-27T10:42:26.847094+00:00",
+ "accepted_at": "2026-12-27T02:21:33.910664+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** With $a_p=\\gcd(n-1,p-1)$, $A_p=\\gcd(n^2-1,p-1)$, $G_p=\\gcd(n^2-1,p^2-1,n-p)$, $u_p=(A_p-a_p)/2$, $v_p=(G_p-a_p)/2$, for every odd composite $n$\n$$L_2^-(n)=\\tfrac12\\prod_{p\\mid n}(u_p+v_p)-\\tfrac12\\prod_{p\\in E}(u_p+v_p)\\prod_{p\\in O}(u_p-v_p).$$\n\n**Idea.** Theorem 16 of Fiori and Shallue with the local counts of Lemmas 14 and 15 inserted: $L_2^{-+}(n,p)=u_p$ and $L_2^{--}(n,p)=v_p$.\n\n**Proof.** [Lemma 14](p2m:theorem/88558f87-8dc9-5c00-a630-fb59bba43e4e) gives $L_2^{-+}(n,p)=\\frac12(A_p-a_p)$ and [Lemma 15](p2m:theorem/1f58a4fd-3683-5d2e-8ecd-d793b1c453a8) gives $L_2^{--}(n,p)=\\frac12(G_p-a_p)$ (the two gcds in Lemma 15 are in a different order from the definition of $G_p$, which `Nat.gcd_comm` adjusts). The integer division in the definition of $u_p,v_p$ is exact since $A_p-a_p$ and $G_p-a_p$ are even. Substituting in [Theorem 16](p2m:theorem/ab479a83-7cca-5d87-ae4e-3a992e15d718) gives the formula in $\\mathbb Q$.\n\n**Children used.** The milestones [Lemma 14](p2m:theorem/88558f87-8dc9-5c00-a630-fb59bba43e4e), [Lemma 15](p2m:theorem/1f58a4fd-3683-5d2e-8ecd-d793b1c453a8) and [Theorem 16](p2m:theorem/ab479a83-7cca-5d87-ae4e-3a992e15d718).\n\n**Credit.** The mathematics is that of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2, built on the local counts of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002) (Proposition 8, Lemmas 14 and 15, Theorem 16) and on Grantham's Frobenius pseudoprimes (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.thm_2_1_product_formula"
+}

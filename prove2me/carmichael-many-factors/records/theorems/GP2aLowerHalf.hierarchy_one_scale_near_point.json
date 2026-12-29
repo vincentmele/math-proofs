@@ -1,0 +1,21 @@
+{
+ "theorem_id": "bdf5a6e1-4721-502c-8195-6a868acfbce5",
+ "theorem_name": "GP2aLowerHalf.hierarchy_one_scale_near_point",
+ "theorem_title": "Proof of Theorem 1.6, first case, near a point: $C_k(x)\\ge x^{\\theta\\nu-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac1{2\\theta},1)$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem hierarchy_one_scale_near_point (hGRH : ABCarmichael.GRHStatement) (θ : ℝ) (hθ₀ : 1 / 2 < θ)\n    (hθ₁ : θ < 1) (hAP : ∀ B : ℝ, 2 * θ < B → APStarB θ B)\n    (ν₀ : ℝ) (hν₀ : ν₀ ∈ Set.Ioo (1 / (2 * θ)) 1) (ε : ℝ) (hε : 0 < ε) :\n    ∃ a b : ℝ, a < ν₀ ∧ ν₀ < b ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ k : ℕ, nu k x ∈ Set.Ioo a b →\n      x ^ (θ * nu k x - ε) ≤ carmichaelCount k x := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume GRH. Let $\\frac12<\\theta<1$, and suppose that $\\mathrm{AP}^{*}(\\theta;B)$ holds for every $B>2\\theta$. Let $\\frac1{2\\theta}<\\nu_0<1$ and $\\varepsilon>0$. Then there are $a<\\nu_0<b$ and $x_0$ such that\n$$C_k(x)\\ge x^{\\theta\\nu_k(x)-\\varepsilon}$$\nfor every real $x\\ge x_0$ and every integer $k$ with $a<\\nu_k(x)<b$.\n\nThe case $\\nu_0>\\frac1{2\\theta}$ of the proof of Theorem 1.6: Lemma 8.4 with one $B$ in $(2\\theta/(2\\theta-1),1/(1-\\nu_0))$ chosen so that $\\theta(1-1/B)\\ge\\theta\\nu_0-\\varepsilon$. This is the step \"it suffices to treat a neighbourhood of a point $\\nu_0$\" of the source's proof: with Lemma 8.3 (the milestone `compactness_uniform`) it gives the theorem on every compact set; the interval $(a,b)$ and the threshold $x_0$ are the prover's to choose.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. The hypothesis is the one of Theorem 1.6(ii). $C_k(x)$ is `carmichaelCount k x`: the number of $n\\le x$ with `ABCarmichael.IsABCarmichael 1 1 n` (squarefree, not prime, $n>1$, and $p-1\\mid n-1$ for every prime $p\\mid n$; by Korselt's criterion, exactly the Carmichael numbers) and exactly $k$ distinct prime factors. $\\nu_k(x)$ is `nu k x` $=\\log k/\\log\\log x$; real powers are `Real.rpow`.",
+ "created_at": "2026-12-27T02:28:12.403946+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Section 8.4, proof of Theorem 1.6, first case, p. 33.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

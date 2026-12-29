@@ -1,0 +1,20 @@
+{
+ "theorem_id": "409e59a2-48eb-54de-ada6-570f36c78f24",
+ "theorem_name": "GP2aLowerHalf.p244g_grhpass",
+ "theorem_title": "Passengers under GRH with one multiplier",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_grhpass (hGRH : ABCarmichael.GRHStatement) (θ b₁ b₂ ε : ℝ) (hθ₀ : 0 < θ)\n    (hθ₁ : θ < 1 / 2) (hb₁ : 1 < b₁) (hb₁₂ : b₁ ≤ b₂) (hε₀ : 0 < ε) (hε₁ : ε < 1) :\n    ∃ Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∀ y : ℝ, 1 ≤ y →\n      b₁ ≤ Real.log y / Real.log (Real.log (Y ^ θ)) → Real.log y / Real.log (Real.log (Y ^ θ)) ≤ b₂ →\n      ∃ h : ℕ, 1 ≤ h ∧ (h : ℝ) ≤ Y ^ (1 - θ * (1 - ε)) ∧ ∃ P : Finset ℕ,\n        (∀ p ∈ P, p.Prime ∧ 0.55 * Y < p ∧ (p : ℝ) ≤ Y ∧ (p - 1) ∣ h * lcmUpTo y) ∧\n        Y ^ (θ * (1 - 1 / (Real.log y / Real.log (Real.log (Y ^ θ))) - 3 * ε)) ≤ P.card := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The passengers of Theorem 1.3 under GRH. Let $0<\\theta<\\frac12$, $1<b_1\\le b_2$, $0<\\varepsilon<1$. For all large $Y$ and all $y\\ge1$ with $b=\\log y/\\log\\log(Y^\\theta)\\in[b_1,b_2]$ there are $1\\le h\\le Y^{1-\\theta(1-\\varepsilon)}$ and a set $\\mathcal P$ of primes $p\\in(0.55Y,Y]$ with $p-1\\mid hL_y$ and $|\\mathcal P|\\ge Y^{\\theta(1-1/b-3\\varepsilon)}$. Proof idea: Lemma 5.4 for the divisors of $L_y$ in $(T^{1-\\varepsilon},T]$, $T=Y^\\theta$; Lemma 5.5 (GRH) for the primes $\\equiv1\\pmod d$ in $(0.55Y,0.95Y)$; Lemma 5.7 for one multiplier.",
+ "created_at": "2026-12-27T13:03:16.914579+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.grh_alone_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

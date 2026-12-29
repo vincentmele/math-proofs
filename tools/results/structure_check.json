@@ -1,16 +1,16 @@
 {
- "modules": 692,
+ "modules": 1023,
  "modules_by_kind": {
-  "Theorems": 312,
-  "Definitions": 67,
-  "Proofs": 312,
+  "Theorems": 475,
+  "Definitions": 72,
+  "Proofs": 475,
   "P2MRelease": 1
  },
- "lines_total": 118474,
+ "lines_total": 166478,
  "lines_by_kind": {
-  "Theorems": 7044,
-  "Definitions": 13167,
-  "Proofs": 98245,
+  "Theorems": 16036,
+  "Definitions": 14580,
+  "Proofs": 135844,
   "P2MRelease": 18
  },
  "grh_subtree": {
@@ -21,7 +21,7 @@
   "definitions": 0
  },
  "check_imports_unresolved": [],
- "check_imports_external": 140,
+ "check_imports_external": 150,
  "check_imports_external_missing": [],
  "check_cycles": [],
  "check_duplicate_public_names": {},
@@ -29,5 +29,6 @@
  "unnamed_instances_skipped": 0,
  "check_statements_not_identical": [],
  "check_forbidden_tokens": {},
- "bytes_project": 5573650
+ "check_missing_attribution_header": [],
+ "bytes_project": 8271624
 }

@@ -1,0 +1,14 @@
+{
+ "id": "3b6747f9-7056-46f1-b903-ecfeb623d335",
+ "theorem_id": "321049bb-22c8-5b18-852c-ef82be678e43",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:21:16.540944+00:00",
+ "updated_at": "2026-12-27T10:42:21.001265+00:00",
+ "accepted_at": "2026-12-27T03:22:27.109054+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\mathcal T$ be a finite set of pairs $(n_1,\\Lambda)$ with $n_1\\ge1$ an integer and $\\Lambda$ a finite set of primes such that: every $\\ell\\in\\Lambda$ satisfies $y_1<\\ell\\le T_1$; every prime $p\\mid n_1$ satisfies $t_0<p\\le T_1$ and $p\\equiv\\pm1\\pmod\\ell$ for some $\\ell\\in\\Lambda$; and there is an injective choice $\\ell\\mapsto p_\\ell\\mid n_1$ with $p_\\ell\\equiv\\pm1\\pmod\\ell$. Then, for $x$ large, $\\sum_{(n_1,\\Lambda)\\in\\mathcal T}2^{|\\Lambda|}/(n_1\\prod_{\\ell\\in\\Lambda}\\ell)\\le e$.\n\n**Idea.** Each $\\ell\\in\\Lambda$ is paid for twice: by the factor $1/\\ell$ and by $s_\\ell=\\sum_{p\\le T_1,\\,p\\equiv\\pm1\\,(\\ell)}1/p$, which is $\\ll(\\log\\ell+\\log\\log T_1)/\\ell$ by Lemma 4.7 ([lemma_4_6_bt_sum](p2m:theorem/b47c383e-2cee-52e9-ab48-62585e3ffa6e)).\n\n**Proof.** The sum over $\\mathcal T$ is bounded by the sum over all $(\\Lambda,n_1)$ with the stated divisibility. For fixed $\\Lambda$, the integers $n_1$ whose primes are in the sets $\\{p\\equiv\\pm1\\ (\\ell)\\}$, with an injective choice of rescued primes, are counted through the Euler product bound for integers with prime factors in a given set ([p245k_smooth_sum](p2m:theorem/10000e4b-f180-50e2-9097-bc59e889a79c)), and each chosen $p_\\ell$ contributes at most $s_\\ell$. This gives $\\sum_{n_1}1/n_1\\le\\prod_{\\ell\\in\\Lambda}s_\\ell\\cdot\\prod(\\text{rest})$. Summing over $\\Lambda$ with the expansion $\\prod_\\ell(1+a_\\ell)=\\sum_\\Lambda\\prod_{\\ell\\in\\Lambda}a_\\ell$ and the telescoping tail estimates for $a_\\ell=2s_\\ell/\\ell$ in $y_1<\\ell\\le T_1$ gives total at most $e$ for $x$ large.\n\n**Credit.** Step 3 of the proof of the upper half of Theorem 1.3(ii) in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version); the bound on $s_\\ell$ is the milestone [lemma_4_6_bt_sum](p2m:theorem/b47c383e-2cee-52e9-ab48-62585e3ffa6e) (Lemma 4.7 of the manuscript, a Brun-Titchmarsh-type estimate; the inequality is named after Brun and Titchmarsh). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here. The proof outline in the second paragraph is a reading of the lemma names of a 560-line Lean file, not a full re-derivation; the Lean file is the authority.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245k_sum_types"
+}

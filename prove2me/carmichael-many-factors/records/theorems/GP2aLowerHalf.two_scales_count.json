@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4d935b73-827b-56d4-a84c-bc484b7de45d",
+ "theorem_name": "GP2aLowerHalf.two_scales_count",
+ "theorem_title": "Proposition 8.2: the count at two scales, controllers below $Y$ and passengers above $Y$, under GRH",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem two_scales_count (hGRH : ABCarmichael.GRHStatement) :\n    ∃ C₁ X₀ : ℝ, 1 ≤ C₁ ∧ ∀ (Y η : ℝ) (P : Finset ℕ) (M R : ℕ), CtrlHyp C₁ X₀ Y η P M R →\n      ∀ (P₁ : Finset ℕ) (m₁ : ℕ), (∀ p ∈ P₁, p.Prime ∧ Y < p ∧ (p - 1) ∣ M ∧ ¬ p ∣ M) →\n        1 ≤ m₁ → m₁ ≤ P₁.card →\n        ∃ S : Finset ℕ, ∃ L' : ℕ, 1 ≤ L' ∧ (L' : ℝ) ≤ ctrlD Y η P.card M ∧\n          (P₁.card.choose m₁ : ℝ) * ctrlBound Y η P.card M R ≤ (S.card : ℝ) ∧\n          ∀ n ∈ S, ABCarmichael.IsABCarmichael 1 1 n ∧ n.primeFactors.card = m₁ + R ∧\n            (n.primeFactors ∩ P₁).card = m₁ ∧ (∀ p : ℕ, p ∈ n.primeFactors → p ∉ P₁ → (p : ℝ) ≤ Y) ∧\n            (n : ℝ) ≤ ((P₁.sup id : ℕ) : ℝ) ^ m₁ * Y ^ R ∧ carmLambda n ∣ L' := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume GRH. There are constants $C_1\\ge1$ and $X_0$ (those of Section 2 of the source) with the following property. Let $Y$, $\\eta$, $\\mathcal P$, $M$ and $R$ satisfy the hypotheses of Proposition 8.1, with $\\kappa$, $D$ and $n'$ as there. Let $\\mathcal P_1$ be a set of $n_1$ primes, all larger than $Y$, such that $p-1\\mid M$ and $p\\nmid M$ for every $p\\in\\mathcal P_1$, and let $m_1$ be an integer with $1\\le m_1\\le n_1$. Then there are at least\n$$\\binom{n_1}{m_1}\\cdot\\frac{(n'/R)^{R-\\kappa}}{10D(\\kappa+1)\\sqrt R}$$\nCarmichael numbers $n$ with exactly $m_1+R$ prime factors, of which exactly $m_1$ lie in $\\mathcal P_1$ and the others are at most $Y$. Each of them satisfies $n\\le(\\max\\mathcal P_1)^{m_1}Y^{R}$ and $\\lambda(n)\\mid L'$ for one integer $L'$ with $1\\le L'\\le D$, so $\\lambda(n)\\le D$.\n\nThe passengers in $\\mathcal P_1$ are never tested against a character: they enter only through the target class of Proposition 8.1.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. The Carmichael numbers are a `Finset` $S$ of $(1,1)$-Carmichael numbers in Korselt's form (as in $C_k(x)$); $\\lambda(n)$ is `carmLambda` of `Def_GP2aLowerHalfV2`, and $\\max\\mathcal P_1$ is `P₁.sup id`. The hypotheses of Proposition 8.1 are `CtrlHyp` of `Def_GP2aLowerHalfV2`; the constants are existential. The integer $L'$ is positive; with $L'=0$ every $\\lambda(n)$ would divide it.",
+ "created_at": "2026-12-27T02:23:55.441899+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Proposition 8.2, p. 29.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

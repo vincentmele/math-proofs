@@ -1,0 +1,14 @@
+{
+ "id": "4f4cb62c-04d7-4536-a593-91d1287919ce",
+ "theorem_id": "f012d4c9-34ee-50a2-aa5f-d9ca2f1a336f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:14:05.335725+00:00",
+ "updated_at": "2026-12-27T13:15:44.763547+00:00",
+ "accepted_at": "2026-12-27T13:15:44.763547+00:00",
+ "vote_count": 0,
+ "explanation": "**The product of passengers, controllers and correction primes.** **Statement.** Let $q_1,\\dots,q_\\kappa$ be distinct primes at most $Y$, $P'$ primes at most $Y$ containing no $q_j$ and $P_1$ primes larger than $Y$. For $B_1\\subseteq P_1$, $B\\subseteq P'$ and $I\\subseteq\\{1,\\dots,\\kappa\\}$ the integer $n=\\prod_{B_1}p\\prod_Bp\\prod_{j\\in I}q_j$ is squarefree with prime factors $B_1\\sqcup B\\sqcup\\{q_j\\}_{j\\in I}$, $|B_1|+|B|+|I|$ of them; its prime factors in $P_1$ are exactly $B_1$, those in $P'$ exactly $B$, those in neither exactly the $q_j$, $j\\in I$; and those outside $P_1$ are at most $Y$.\n\n**Proof.** The three sets of primes are pairwise disjoint by size and by hypothesis, so $n$ is the product over their union and the statements follow from $\\operatorname{primeFactors}(\\prod_{p\\in A}p)=A$ for a set $A$ of primes and the squarefreeness of a product of distinct primes. In particular $n$ determines $(B_1,B,I)$: this is the injectivity of step 4 of Proposition 8.1 and of the proof of Proposition 8.2.\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the method is that of A. Granville with Claude (arXiv:2612.25606, Section 2), as in the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), whose lemmas are already on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244f_comb"
+}

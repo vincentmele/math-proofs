@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.whole_range_count`, Prove2Me theorem f89809cd-9a39-5301-9c94-6c023d0a98fd
+  https://prove2.me/theorems/f89809cd-9a39-5301-9c94-6c023d0a98fd
+Submission e6378e93-31b4-43da-a9e0-9bf25fc8ab55 by vincentmele,
+  submitted 2026-12-25 04:40 UTC, accepted 2026-12-25 04:47 UTC.
+Statement by vincentmele, published 2026-12-25 04:31 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 04:47 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_whole_range_count`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

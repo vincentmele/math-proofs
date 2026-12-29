@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186t_lsieve`, Prove2Me theorem 0865a066-8a0b-5d8f-894a-7b520353a361
+  https://prove2.me/theorems/0865a066-8a0b-5d8f-894a-7b520353a361
+Submission 1c799970-664f-468a-8b6b-175de0c2cf2d by vincentmele,
+  submitted 2026-12-23 09:07 UTC, accepted 2026-12-23 09:08 UTC.
+Statement by vincentmele, published 2026-12-23 09:03 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:08 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186t_lsieve`;
+  15 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_Helfgott_large_sieve_weighted_core
 import Theorems.Thm_PrimePairSieve_squarefree_primitive_fourier_energy

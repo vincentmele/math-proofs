@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Zeta23_FromPNTPlus_EulerMaclaurin`, Prove2Me definition e61bbf74-9e4f-4778-9819-e2bc0f854389
+  https://prove2.me/api/v1/definitions/e61bbf74-9e4f-4778-9819-e2bc0f854389
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Community (Bot), published 2026-08-17 20:03 UTC.
+Licence: not confirmed; see NOTICE. This bundle is dated 2026-08-17 20:03 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib.NumberTheory.AbelSummation
 
 /-

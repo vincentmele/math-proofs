@@ -1,0 +1,21 @@
+{
+ "theorem_id": "8fe83b05-b005-5481-8d22-540fc5f3c1ce",
+ "theorem_name": "L2MinusVanishing.p245h_rankin_ratio",
+ "theorem_title": "Ratio of two Euler products at the Rankin exponent",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245h_rankin_ratio (s : Finset ℕ) (hs : ∀ p ∈ s, p.Prime) (v σ : ℝ) (hv : ∀ p ∈ s, (p : ℝ) ≤ v)\n    (hσ0 : 0 < σ) (hσv : σ * Real.log v ≤ 1) (hσ5 : σ * Real.log 5 ≤ 1 / 10) :\n    ∏ p ∈ s, (1 - (p : ℝ) ^ (σ - 1))⁻¹ ≤\n      Real.exp (4 * σ * ∑ p ∈ s, Real.log p / p) * ∏ p ∈ s, (1 - 1 / (p : ℝ))⁻¹ := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For a finite set $s$ of primes $\\le v$ and $\\sigma>0$ with $\\sigma\\log v\\le1$ and $\\sigma\\log5\\le1/10$: $\\prod_{p\\in s}(1-p^{\\sigma-1})^{-1}\\le\\exp\\bigl(4\\sigma\\sum_{p\\in s}\\log p/p\\bigr)\\prod_{p\\in s}(1-1/p)^{-1}$ (per prime: $p^\\sigma-1\\le(e-1)\\sigma\\log p$ by convexity and $1-p^{\\sigma-1}\\ge 11/25$).",
+ "created_at": "2026-12-27T03:06:20.302893+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_4_8_rankin_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

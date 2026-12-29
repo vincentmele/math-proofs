@@ -1,0 +1,14 @@
+{
+ "id": "9b589820-a194-4ca8-a82a-61118c98d8df",
+ "theorem_id": "bc50bbbb-1792-52ca-911c-da76a5d2157d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:20:24.384515+00:00",
+ "updated_at": "2026-12-27T13:22:03.356922+00:00",
+ "accepted_at": "2026-12-27T13:22:03.356922+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $x\\ge1$ and $s$ be real with $x^{s}\\ge2$. The number of Carmichael numbers $n\\le x$ (Korselt's form: $n>1$ squarefree and composite, with $p-1\\mid n-1$ for every prime $p\\mid n$) that have a prime factor $p>x^{s}$ is at most $2x^{1-s}$.\n\n**Idea.** A prime factor $p$ of a Carmichael number $n$ forces $n$ into a single residue class modulo $p(p-1)$, so each $p$ accounts for few $n\\le x$; the sum of $x/(p(p-1))$ over $p>x^{s}$ telescopes.\n\n**Steps.**\n1. Let $p\\mid n$ be prime. Then $n\\equiv0\\pmod p$ and, as $p-1\\mid n-1$ and $p\\equiv1\\pmod{p-1}$, $n\\equiv p\\pmod{p-1}$. Since $p$ and $p-1$ are coprime, $p(p-1)\\mid n-p$. Also $n>p$, because $n$ is composite. Hence $n=p+j\\,p(p-1)$ with $1\\le j\\le x/(p(p-1))$.\n2. So the Carmichael numbers $n\\le x$ with a prime factor $p>x^{s}$ lie in the union, over primes $p$ with $x^{s}<p\\le x$, of the sets $\\{p+jp(p-1):1\\le j\\le\\lfloor x/(p(p-1))\\rfloor\\}$, and their number is at most $\\sum_pc\\,x/(p(p-1))$ with $c=1$.\n3. Let $N=\\lfloor x^{s}\\rfloor\\ge2$. Every such $p$ is an integer $>N$, and $\\sum_{N<n\\le M}\\frac1{n(n-1)}=\\frac1N-\\frac1M\\le\\frac1N$ (telescoping). Hence the count is at most $x/N\\le2x/x^{s}=2x^{1-s}$, since $N>x^{s}-1\\ge x^{s}/2$.\n\n**Credit.** This is the class (E1) of the proof of Theorem 1.9 in V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), which follows the proof of Theorem 7 of Granville and Pomerance, *Two contradictory conjectures concerning Carmichael numbers*, Math. Comp. 71 (2002), 883–908 (the source's reference [GP]) with two parameters $s,t$; the congruence $n\\equiv p\\pmod{p(p-1)}$ and the telescoping sum are written out there. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244i_large_prime"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.davenport_form`, Prove2Me theorem 0f96e101-0635-5b44-b792-7133e6b7adca
+  https://prove2.me/theorems/0f96e101-0635-5b44-b792-7133e6b7adca
+Submission 90fd1fef-e930-4c43-903e-4fece1eb30b6 by vincentmele,
+  submitted 2026-12-24 16:50 UTC, accepted 2026-12-24 17:00 UTC.
+Statement by vincentmele, published 2026-12-24 16:27 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:00 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_davenport_form`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

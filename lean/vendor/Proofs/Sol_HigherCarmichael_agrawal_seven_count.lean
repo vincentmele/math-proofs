@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.agrawal_seven_count`, Prove2Me theorem d2afebd1-f260-5b81-a289-77056f12df7d
+  https://prove2.me/theorems/d2afebd1-f260-5b81-a289-77056f12df7d
+Submission a63f6b8d-4920-46d0-a990-8840cd9c4fac by vincentmele,
+  submitted 2026-12-24 17:37 UTC, accepted 2026-12-24 17:38 UTC.
+Statement by vincentmele, published 2026-12-24 16:26 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:38 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_agrawal_seven_count`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

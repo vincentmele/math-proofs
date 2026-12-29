@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ZeroFreeBridge.log_branch_of_analytic_nonvanishing`, Prove2Me theorem 93118d6a-6a46-42ae-8da5-65aa02895b7d
+  https://prove2.me/theorems/93118d6a-6a46-42ae-8da5-65aa02895b7d
+Statement by Johan Mercedes, published 2026-10-28 07:46 UTC.
+Proof used: accepted submission 08e59a53-e886-490d-a04f-5f119795db5a by Johan Mercedes,
+  submitted 2026-10-28 07:46 UTC, accepted 2026-10-28 07:47 UTC;
+  its module is `vendor/Proofs/Sol_ZeroFreeBridge_log_branch_of_analytic_nonvanishing.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-10-28 07:46 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ZeroFreeBridge_log_branch_of_analytic_nonvanishing`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import P2MRelease.Close
 import Proofs.Sol_ZeroFreeBridge_log_branch_of_analytic_nonvanishing

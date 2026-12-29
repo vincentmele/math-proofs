@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ACarmichael.chernoff_binomial_tail`, Prove2Me theorem 17099cef-8751-5ddc-b2df-c97ee92c2bd7
+  https://prove2.me/theorems/17099cef-8751-5ddc-b2df-c97ee92c2bd7
+Submission 2aad5df4-c054-4870-b174-60cf9c8c67e8 by vincentmele,
+  submitted 2026-12-22 15:33 UTC, accepted 2026-12-22 15:34 UTC.
+Statement by vincentmele, published 2026-12-22 15:14 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 15:34 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ACarmichael_chernoff_binomial_tail`;
+  5 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 open Real Filter
 open scoped Topology

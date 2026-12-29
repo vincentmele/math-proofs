@@ -1,0 +1,20 @@
+{
+ "theorem_id": "56916d5f-3141-5459-9cc4-0840935bbfc5",
+ "theorem_name": "L2MinusVanishing.sec6_step1_exceptional",
+ "theorem_title": "Theorem 1.3(ii), upper half, Step 1 (Section 6): at most $x e^{-\\mathcal L^3/5}$ integers $n\\le x$ have a divisor of $n$ or $n+1$ above $x^{1/4}$ with all prime factors at most $T_1$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem sec6_step1_exceptional :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      (((Finset.Icc 1 ⌊x⌋₊).filter (fun n : ℕ => ∃ d : ℕ, (d ∣ n ∨ d ∣ n + 1) ∧ x ^ (1 / 4 : ℝ) < d ∧\n          (Pplus d : ℝ) ≤ T1 x)).card : ℝ) ≤ x * Real.exp (-(Lx x ^ 3) / 5) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For real $x$ let $\\mathcal L=\\log\\log x$ (`Lx`), $y_1=\\mathcal L^2$ (`y1`), $t_0=\\exp((\\log\\mathcal L)^3)$ (`t0`) and $T_1=x^{1/\\mathcal L^3}$ (`T1`); for $n$ let $R_0(n)$ be the set of primes $\\ell\\in[5,y_1]$ dividing $n+1$ (`R0`); for a set $R$ of primes let $\\mathcal S'(R)$ be the set of primes $p$ with $t_0<p\\le T_1$, $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every $\\ell\\in R$ (`Sprime`), and $V_R=\\prod_{\\ell\\in R}(1-2/(\\ell-1))$ (`VR`); $P^+(d)$ is the largest prime factor of $d$, $P^+(1)=1$ (`Pplus`). There is $x_0$ such that for every real $x\\ge x_0$, the number of integers $1\\le n\\le x$ for which $n$ or $n+1$ has a divisor $d>x^{1/4}$ with $P^+(d)\\le T_1$ is at most $x\\,e^{-\\mathcal L^3/5}$.",
+ "created_at": "2026-12-27T02:51:13.734896+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Section 6, Step 1.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

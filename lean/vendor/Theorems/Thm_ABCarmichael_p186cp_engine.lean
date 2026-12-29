@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.p186cp_engine`, Prove2Me theorem fa7fb127-cf48-5a14-870b-9788ae458358
+  https://prove2.me/theorems/fa7fb127-cf48-5a14-870b-9788ae458358
+Statement by vincentmele, published 2026-12-23 04:40 UTC.
+Proof used: accepted submission a22d09b4-6f1f-419f-a685-dea20438b4d8 by vincentmele,
+  submitted 2026-12-23 04:52 UTC, accepted 2026-12-23 05:27 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_p186cp_engine.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-23 04:40 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_p186cp_engine`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

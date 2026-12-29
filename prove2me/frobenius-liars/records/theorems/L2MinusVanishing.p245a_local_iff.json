@@ -1,0 +1,21 @@
+{
+ "theorem_id": "e2d2fae9-99eb-5b80-a417-3255c9591f6b",
+ "theorem_name": "L2MinusVanishing.p245a_local_iff",
+ "theorem_title": "Local test equals divisibility of x^n+x+a",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245a_local_iff (n p r : ℕ) (a b : ℤ) :\n    LocalMinusTest n p r a b ↔\n      (IsUnit (((a : ZMod (p ^ r)) ^ 2 - 4 * (b : ZMod (p ^ r)))) ∧ ¬ (p : ℤ) ∣ b ∧\n        (X ^ 2 + C (a : ZMod (p ^ r)) * X + C (b : ZMod (p ^ r))) ∣ (X ^ n + X + C (a : ZMod (p ^ r)))) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Local form of Fiori–Shallue's Proposition 8 conditions. For an integer pair $(a,b)$ and $R=\\mathbb Z/p^r$, with $f=x^2+ax+b$ and $\\Delta=a^2-4b$: the conditions (1)–(4) of the local test at $p^r$ hold if and only if $\\Delta$ is a unit of $R$, $p\\nmid b$, and $f$ divides $x^n+x+a$ in $R[x]$. Idea: $f(x^n)-f(x)=(x^n-x)(x^n+x+a)$, and $(2x+a)^2=4f+\\Delta$.",
+ "created_at": "2026-12-27T01:19:50.304914+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nopen Polynomial",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.fs_lemma_14`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

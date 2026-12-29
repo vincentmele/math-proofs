@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.supply_corollary`, Prove2Me theorem 57eada38-4cac-5230-a3ab-07430fbec1e9
+  https://prove2.me/theorems/57eada38-4cac-5230-a3ab-07430fbec1e9
+Submission a3b65dba-eb33-4611-9487-f3a88cacca3a by vincentmele,
+  submitted 2026-12-23 06:16 UTC, accepted 2026-12-23 08:05 UTC.
+Statement by vincentmele, published 2026-12-22 20:42 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 08:05 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_supply_corollary`;
+  6 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_supply_in_class

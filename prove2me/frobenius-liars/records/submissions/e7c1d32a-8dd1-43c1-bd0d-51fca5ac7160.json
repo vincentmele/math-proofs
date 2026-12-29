@@ -1,0 +1,14 @@
+{
+ "id": "e7c1d32a-8dd1-43c1-bd0d-51fca5ac7160",
+ "theorem_id": "e2d2fae9-99eb-5b80-a417-3255c9591f6b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:31.64661+00:00",
+ "updated_at": "2026-12-27T10:41:50.48771+00:00",
+ "accepted_at": "2026-12-27T01:55:53.196492+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $p$ be prime, $r\\ge1$, $R=\\mathbb Z/p^r\\mathbb Z$, $f=x^2+ax+b$ and $\\Delta=a^2-4b$. The four local conditions of Fiori and Shallue's Proposition 8 at $p^r$ (the discriminant is a unit, $p\\nmid b$, $(x^n-x,f)=(1)$, $(x^{n^2}-x,f)=(f)$, $f(x)\\mid f(x^n)$) hold if and only if\n$$\\Delta\\in R^\\times,\\qquad p\\nmid b,\\qquad f\\ \\big|\\ x^n+x+a\\ \\text{ in }R[x].$$\n\n**Idea.** Two identities: $f(x^n)-f(x)=(x^n-x)(x^n+x+a)$ and $(2x+a)^2=4f+\\Delta$.\n\n**Proof.** Modulo $f$ we have $f(x^n)\\equiv f(x^n)-f(x)=(x^n-x)(x^n+x+a)$, so $f\\mid f(x^n)$ is the same as $f\\mid(x^n-x)(x^n+x+a)$. When $\\Delta$ is a unit, $2x+a$ is a unit modulo $f$ by the second identity; and the condition $(x^n-x,f)=(1)$ says that $x^n-x$ is a unit modulo $f$. Together these make $f\\mid(x^n-x)(x^n+x+a)$ equivalent to $f\\mid x^n+x+a$. Conversely $f\\mid x^n+x+a$ gives $x^n\\equiv -x-a$, the other root of $f$ (because $f(-x-a)=f(x)$), hence $f\\mid f(x^n)$ and $x^{n^2}\\equiv x\\pmod f$, and $x^n-x\\equiv -(2x+a)$ is a unit when $\\Delta$ is. These computations are carried out in $R[x]$ in the Lean file.\n\n**Use.** It reduces the five conditions of the local test to a single divisibility, which is what the counts of Lemmas 14 and 15 (roots $\\alpha$ with $\\alpha^n$ the other root) are based on.\n\n**Credit.** This statement is a step in the formalisation of `fs_lemma_14`, a result of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002); it is not claimed to appear in that paper in this form. The notion of Frobenius pseudoprime is Grantham's (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). It is used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245a_local_iff"
+}

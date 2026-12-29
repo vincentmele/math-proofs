@@ -1,0 +1,14 @@
+{
+ "id": "d27217a8-efeb-46f3-91cd-7e2543fe020d",
+ "theorem_id": "fa574581-3ae1-512e-b3c4-e62681fcb456",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T14:16:09.714482+00:00",
+ "updated_at": "2026-12-27T14:19:47.961478+00:00",
+ "accepted_at": "2026-12-27T14:19:47.961478+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume GRH and Pollack's Hypothesis U. For every compact $I\\subseteq(\\frac13,\\frac12]$ and every $\\varepsilon>0$ there is $x_1$ such that\n$$C_k(x)\\ \\ge\\ x^{\\frac{3\\nu_k(x)-1}{2\\nu_k(x)}-\\varepsilon}$$\nfor all real $x\\ge x_1$ and all integers $k$ with $\\nu_k(x)\\in I$.\n\n**Idea.** This is Theorem 1.8 of the source (Carmichael numbers with fewer than $(\\log x)^{1/2}$ prime factors). Its proof is again a bound near a single point followed by compactness; the mission states the first (`below_half_near_point`) and the second (`compactness_uniform`, Lemma 8.3), so this item is a reduction.\n\n**Steps.**\n1. Let $f(\\nu)=(3\\nu-1)/(2\\nu)$. For $\\nu_0\\in I\\subseteq(\\frac13,\\frac12]$ and $\\varepsilon'>0$, `below_half_near_point` (which takes GRH and Hypothesis U as hypotheses) gives $a<\\nu_0<b$ and $x_0$ with $C_k(x)\\ge x^{f(\\nu_k(x))-\\varepsilon'}$ for $x\\ge x_0$ and $\\nu_k(x)\\in(a,b)$.\n2. Restricting to $\\nu_k(x)\\in(a,b)\\cap I$ is a weakening, so this is the hypothesis of `compactness_uniform` at $\\nu_0$.\n3. That lemma, with the compact set $I$ and $f$ above, gives the uniform threshold $x_1$.\n\n**Credit.** The theorem and the argument are Theorem 1.8 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), with Lemma 8.3 for the compactness; the supporting statements `below_half_near_point` and `compactness_uniform` of this mission carry the mathematics. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.carmichael_below_half"
+}

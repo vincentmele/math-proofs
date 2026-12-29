@@ -1,0 +1,14 @@
+{
+ "id": "7c719b8b-b18a-48a7-9901-a07a227007c9",
+ "theorem_id": "5c48379d-8142-538b-a2f7-c1a9dbd7a206",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:21:19.888692+00:00",
+ "updated_at": "2026-12-27T10:42:17.190818+00:00",
+ "accepted_at": "2026-12-27T03:22:40.343199+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $x_1$ such that for $x\\ge x_1$, every modulus $1\\le M\\le\\log x$, every class $c$ prime to $M$ and every $Y$ with $x^{3/5}\\le Y\\le x$, the number of primes $P\\equiv c\\pmod M$ with $\\sqrt x<P\\le Y$ is at least $Y/(4\\varphi(M)\\log x)$.\n\n**Idea.** Siegel-Walfisz ([lemma_4_5_siegel_walfisz_pi](p2m:theorem/f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c)) with $A=3$, uniformly in the modulus $M\\le\\log x$.\n\n**Proof.** $\\pi(Y;M,c)-\\pi(\\sqrt x;M,c)\\ge(\\operatorname{li}Y-\\operatorname{li}\\sqrt x)/\\varphi(M)-O(Y/\\log^3x)$. Since $\\operatorname{li}Y-\\operatorname{li}\\sqrt x\\ge(Y-\\sqrt x)/\\log Y\\ge Y/(2\\log x)$ and $\\varphi(M)\\le M\\le\\log x$, the error $O(Y/\\log^3 x)$ is at most $Y/(4\\varphi(M)\\log x)$ for large $x$, leaving the stated lower bound. The Lean file does these estimates with the bounds on $\\operatorname{li}$.\n\n**Use.** Child of Proposition 5.3 ([prop_5_3_lower](p2m:theorem/ccbb515a-1781-5bff-8f09-3e09d3bafc86)), used in `p245j_v1_lower`.\n\n**Credit.** The input is the Siegel-Walfisz theorem (Siegel, Walfisz), here [lemma_4_5_siegel_walfisz_pi](p2m:theorem/f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c); the statement serves Section 5 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_pcount"
+}

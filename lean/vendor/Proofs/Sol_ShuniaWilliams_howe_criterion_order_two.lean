@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ShuniaWilliams.howe_criterion_order_two`, Prove2Me theorem d5d15a35-9d8e-540e-94aa-586980474f98
+  https://prove2.me/theorems/d5d15a35-9d8e-540e-94aa-586980474f98
+Submission ed597fa5-0926-4410-899b-64522c712565 by vincentmele,
+  submitted 2026-12-21 18:52 UTC, accepted 2026-12-21 18:53 UTC.
+Statement by vincentmele, published 2026-12-21 18:03 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-21 18:53 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ShuniaWilliams_howe_criterion_order_two`;
+  33 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 

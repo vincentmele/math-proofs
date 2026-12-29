@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.exact_moment`, Prove2Me theorem 8d623fe5-b466-5e71-81e4-115b9c9a0169
+  https://prove2.me/theorems/8d623fe5-b466-5e71-81e4-115b9c9a0169
+Submission a71b2b4a-f5b0-4b90-956f-79165a1c3f25 by vincentmele,
+  submitted 2026-12-23 04:01 UTC, accepted 2026-12-23 04:01 UTC.
+Statement by vincentmele, published 2026-12-22 21:25 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 04:01 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_exact_moment`;
+  5 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

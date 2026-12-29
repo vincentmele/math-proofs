@@ -1,0 +1,20 @@
+{
+ "theorem_id": "c0c02283-7471-51b5-8d56-ed74cad8be9b",
+ "theorem_name": "GP2aLowerHalf.p244d_sums",
+ "theorem_title": "Sums over the exceptional characters, for a general threshold",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244d_sums {κ : ℕ} (P : Finset ℕ) (hP : P.Nonempty) (D η : ℝ) (L' : ℕ) (ρ : ℝ)\n    (hρ0 : 0 < ρ) (hρ1 : ρ ≤ 1 / 2) (qs : Fin κ → ℕ) (K B : ℝ)\n    (hK : ((ABCarmichael.exceptionalChars P D η).ncard : ℝ) ≤ K)\n    (hB : Real.sqrt (Real.pi / (8 * ρ * (1 - ρ) * P.card)) ≤ B) :\n    (∑ᶠ x ∈ {x | x ∈ ABCarmichael.exceptionalChars P D η ∧ x.2 ≠ 1 ∧ x.1 ∣ L'},\n        (∫ θ in (0 : ℝ)..1,\n          ABCarmichaelOmega.poolWeight P ρ x θ *\n            ∏ j, ‖(1 + x.2 ((qs j : ℕ) : ZMod x.1) * ABCarmichaelOmega.phase θ) / 2‖) ≤\n      ∑ᶠ x ∈ {x | x ∈ ABCarmichael.exceptionalChars P D η ∧ ¬ x.1 ∣ 1},\n        (∫ θ in (0 : ℝ)..1,\n          ABCarmichaelOmega.poolWeight P ρ x θ *\n            ∏ j, ‖(1 + x.2 ((qs j : ℕ) : ZMod x.1) * ABCarmichaelOmega.phase θ) / 2‖)) ∧\n    (∑ᶠ x ∈ {x | x ∈ ABCarmichael.exceptionalChars P D η ∧ ¬ x.1 ∣ 1},\n        (∫ θ in (0 : ℝ)..1, ABCarmichaelOmega.poolWeight P ρ x θ)) ≤ K * B := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $\\mathcal P$ be a non-empty finite set of natural numbers, $D,\\eta$ real numbers, $L'\\ge1$ an integer, $0<\\rho\\le\\frac12$, $q_1,\\dots,q_\\kappa$ natural numbers, and let $\\mathcal X$ be the set of exceptional characters (primitive Dirichlet characters of conductor at most $D$ with $|\\sum_{p\\in\\mathcal P}\\chi(p)|\\ge\\eta|\\mathcal P|$). Put $\\Phi_\\chi(\\theta)=\\prod_{p\\in\\mathcal P}|1-\\rho+\\rho\\chi(p)e(\\theta)|$ and $\\Psi_\\chi(\\theta)=\\Phi_\\chi(\\theta)\\prod_{j=1}^{\\kappa}|\\frac{1+\\chi(q_j)e(\\theta)}{2}|$. Suppose $|\\mathcal X|\\le K$ and $\\sqrt{\\pi/(8\\rho(1-\\rho)|\\mathcal P|)}\\le B$. Then (i) the sum of $\\int_0^1\\Psi_\\chi\\,d\\theta$ over the non-trivial $\\chi\\in\\mathcal X$ whose conductor divides $L'$ is at most the sum over all non-trivial $\\chi\\in\\mathcal X$ (conductor not dividing $1$), and (ii) the sum of $\\int_0^1\\Phi_\\chi\\,d\\theta$ over the non-trivial $\\chi\\in\\mathcal X$ is at most $KB$. (The set $\\mathcal X$ is finite; the integrands are non-negative; each $\\int_0^1\\Phi_\\chi\\le B$ by the mean of a product.) This is the numerical bookkeeping between Lemma 2.4, Lemma 2.5 and Proposition 4.1 of the source, for a general threshold $\\eta$.",
+ "created_at": "2026-12-27T01:00:27.451699+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Theorems.Thm_ABCarmichaelOmega_p212e_pool",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.core_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

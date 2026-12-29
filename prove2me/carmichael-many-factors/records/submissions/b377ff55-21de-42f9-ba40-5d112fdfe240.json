@@ -1,0 +1,14 @@
+{
+ "id": "b377ff55-21de-42f9-ba40-5d112fdfe240",
+ "theorem_id": "948db423-41c0-5c4e-8a4c-016a6aaabfd9",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:37:49.579267+00:00",
+ "updated_at": "2026-12-27T02:39:15.533481+00:00",
+ "accepted_at": "2026-12-27T02:39:15.533481+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $F(k,x)$ be any real function of an integer $k\\ge0$ and a real $x$ (in this mission, a count of Carmichael numbers such as $C_k(x)$ or $C^{\\flat}_k(x;\\beta)$), let $\\nu_k(x)=\\log k/\\log\\log x$, let $I$ be a compact set of real numbers and $f$ a real function. Suppose that for every $\\nu_0\\in I$ and every $\\varepsilon>0$ there are $a<\\nu_0<b$ and $x_0$ with\n$$F(k,x)\\ge x^{f(\\nu_k(x))-\\varepsilon}\\qquad\\text{for all real }x\\ge x_0\\text{ and all integers }k\\text{ with }\\nu_k(x)\\in(a,b)\\cap I.$$\nThen for every $\\varepsilon>0$ there is $x_1$ with $F(k,x)\\ge x^{f(\\nu_k(x))-\\varepsilon}$ for all real $x\\ge x_1$ and all integers $k$ with $\\nu_k(x)\\in I$.\n\n**Idea.** Fix $\\varepsilon$. The open intervals $(a(\\nu_0),b(\\nu_0))$, one for each $\\nu_0\\in I$, cover the compact set $I$, so finitely many of them do. The largest of their thresholds $x_0$ works for all of $I$.\n\n**Steps.**\n1. For the fixed $\\varepsilon$, choose for each $\\nu_0\\in I$ the interval $(a(\\nu_0),b(\\nu_0))$ and the threshold $x_0(\\nu_0)$ of the hypothesis.\n2. By compactness of $I$, a finite set $t\\subseteq I$ of points has $I\\subseteq\\bigcup_{\\nu\\in t}(a(\\nu),b(\\nu))$.\n3. Put $x_1=\\sum_{\\nu\\in t}|x_0(\\nu)|$, which is at least every $x_0(\\nu)$, $\\nu\\in t$.\n4. For $x\\ge x_1$ and $k$ with $\\nu_k(x)\\in I$, pick $\\nu\\in t$ with $\\nu_k(x)\\in(a(\\nu),b(\\nu))$; then $x\\ge x_0(\\nu)$, and the hypothesis at $\\nu$ gives the bound.\n\nThis is the argument of the source's Lemma 8.3, which is stated there for $C_k(x)$; nothing in it uses what $F$ counts.\n\n**Credit.** This is the general form of Lemma 8.3 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), whose proof is the finite-subcover argument written out here; the source states the lemma for $C_k(x)$, and this form is used for the counts $C^{\\flat}_k(x;\\beta)$ of its Corollary 1.10. The compactness of $I$ is Mathlib's `IsCompact.elim_finite_subcover`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.compactness_uniform_general"
+}

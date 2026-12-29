@@ -1,0 +1,21 @@
+{
+ "theorem_id": "44c0210d-4958-564c-a40a-f379e496f50b",
+ "theorem_name": "L2MinusVanishing.p245a_inert_count",
+ "theorem_title": "Count of inert quadratics passing the local test",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245a_inert_count (p r n : ℕ) [Fact p.Prime] (hp2 : p ≠ 2) (hr : r ≠ 0) (hn : 0 < n) (hpn : p ∣ n) :\n    2 * (Finset.univ.filter fun xy : ZMod (p ^ r) × ZMod (p ^ r) =>\n      IsUnit (xy.1 ^ 2 - 4 * xy.2) ∧\n      ¬ IsSquare (ZMod.castHom (dvd_pow_self p hr) (ZMod p) (xy.1 ^ 2 - 4 * xy.2)) ∧ IsUnit xy.2 ∧\n      (X ^ 2 + C xy.1 * X + C xy.2) ∣ (X ^ n + X + C xy.1)).card + Nat.gcd (n - 1) (p - 1) =\n      Nat.gcd (p ^ 2 - 1) (n - p) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $p$ be an odd prime, $r\\ge1$, $n\\ge1$ with $p\\mid n$. The number $N$ of pairs $(x,y)$ of residues modulo $p^r$ such that $x^2-4y$ is a unit and a non-square modulo $p$, $y$ is a unit and $X^2+xX+y$ divides $X^n+X+x$ in $(\\mathbb Z/p^r)[X]$ satisfies $2N+\\gcd(n-1,p-1)=\\gcd(p^2-1,n-p)$. Proof: such a quadratic is $(X-\\alpha)(X-\\bar\\alpha)$ over $(\\mathbb Z/p^r)[\\sqrt D]$ with $\\alpha^n=\\bar\\alpha$, the map $\\alpha\\mapsto(-2\\Re\\alpha,N\\alpha)$ is two to one onto them, and the solutions $\\alpha$ are counted by the child on the inert Teichmüller solutions.",
+ "created_at": "2026-12-27T01:31:26.595904+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nopen Polynomial",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.fs_lemma_15`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

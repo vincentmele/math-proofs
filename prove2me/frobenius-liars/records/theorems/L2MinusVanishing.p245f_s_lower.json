@@ -1,0 +1,21 @@
+{
+ "theorem_id": "d05a10b2-1d9d-56a1-96c0-170f7ec77917",
+ "theorem_name": "L2MinusVanishing.p245f_s_lower",
+ "theorem_title": "A uniform lower bound for the sifted prime count at z = e^w",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245f_s_lower (δ : ℝ) (h0 : 0 < δ) (h1 : δ < 1) :\n    ∃ Λ : ℝ, ∀ w t : ℝ, Λ ≤ w → Real.exp (w ^ 2) ≤ t →\n      (1 - δ) ^ 2 * (t / (2 * Real.log t)) * Vprod (Real.exp w) ≤ (Ssifted t (Real.exp w) : ℝ) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For every $0<\\delta<1$ there is $\\Lambda$ such that for all real $w\\ge\\Lambda$ and $t\\ge e^{w^2}$, $S(t,e^w)\\ge(1-\\delta)^2\\,\\frac{t}{2\\log t}\\,V(e^w)$, where $S(t,z)$ counts the primes $p\\le t$, $p\\equiv3\\pmod4$, with $\\ell\\nmid p^2-1$ for all primes $5\\le\\ell<z$, and $V(z)=\\prod_{5\\le\\ell<z}(1-2/(\\ell-1))$. This is Lemma 4.7 (the shifted-prime sieve) at $z=e^w$ with $t\\ge e^{w^2}$: then $u=\\log(\\frac12\\operatorname{li}t)/w\\ge w/2$, the error $\\exp\\{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)\\}\\le e^{-w/4}$ for $w$ large, $1/\\log t\\le w^{-2}$, and $\\operatorname{li}t\\ge(t-2)/\\log t\\ge(1-\\delta)t/\\log t$.",
+ "created_at": "2026-12-27T01:25:13.024118+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

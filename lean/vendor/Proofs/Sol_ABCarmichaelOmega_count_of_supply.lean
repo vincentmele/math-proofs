@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.count_of_supply`, Prove2Me theorem 8dcbd8a3-d38a-5635-97b8-def682dbd59b
+  https://prove2.me/theorems/8dcbd8a3-d38a-5635-97b8-def682dbd59b
+Submission d9df5f25-3609-414b-af4d-ffbb77373c3e by vincentmele,
+  submitted 2026-12-25 01:11 UTC, accepted 2026-12-25 01:11 UTC.
+Statement by vincentmele, published 2026-12-25 00:28 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 01:11 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_count_of_supply`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

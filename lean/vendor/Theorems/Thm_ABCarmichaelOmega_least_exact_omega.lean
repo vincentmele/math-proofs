@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichaelOmega.least_exact_omega`, Prove2Me theorem 47b909ce-c815-540a-94ac-51c42ac22629
+  https://prove2.me/theorems/47b909ce-c815-540a-94ac-51c42ac22629
+Statement by vincentmele, published 2026-12-25 04:31 UTC.
+Proof used: accepted submission 56b246a3-86f5-423b-8054-180bb1c04f8d by vincentmele,
+  submitted 2026-12-25 04:41 UTC, accepted 2026-12-25 04:47 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichaelOmega_least_exact_omega.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-25 04:31 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichaelOmega_least_exact_omega`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

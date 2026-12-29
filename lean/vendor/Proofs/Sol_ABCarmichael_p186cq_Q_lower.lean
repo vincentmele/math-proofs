@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cq_Q_lower`, Prove2Me theorem 47b31a6d-2e6d-5766-aaf7-8c1137d62449
+  https://prove2.me/theorems/47b31a6d-2e6d-5766-aaf7-8c1137d62449
+Submission 650341eb-4c28-4284-aceb-0379f0b7c7d9 by vincentmele,
+  submitted 2026-12-23 05:22 UTC, accepted 2026-12-23 05:23 UTC.
+Statement by vincentmele, published 2026-12-23 05:17 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 05:23 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cq_Q_lower`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_p186cq_card_Q

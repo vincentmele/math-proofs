@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.qtwo_iff_quadratic_orders`, Prove2Me theorem fce6a402-6c8c-56b7-b966-ddff72dbf391
+  https://prove2.me/theorems/fce6a402-6c8c-56b7-b966-ddff72dbf391
+Submission 05a1d211-e978-4bc9-880f-0b25c0259b89 by vincentmele,
+  submitted 2026-12-24 20:11 UTC, accepted 2026-12-24 20:12 UTC.
+Statement by vincentmele, published 2026-12-24 16:50 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 20:12 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_qtwo_iff_quadratic_orders`;
+  10 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_WilliamsVariants

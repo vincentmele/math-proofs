@@ -1,0 +1,21 @@
+{
+ "theorem_id": "23712509-b23d-54d9-9d1a-0e26436b5e02",
+ "theorem_name": "L2MinusVanishing.p245d_euler_gamma",
+ "theorem_title": "Euler's constant lies between 0.57703 and 0.57735",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245d_euler_gamma :\n    (57703 / 100000 : ℝ) < Real.eulerMascheroniConstant ∧ Real.eulerMascheroniConstant < 57735 / 100000 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Euler's constant satisfies $0.57703<\\gamma<0.57735$ (from the monotone bounds $H_{4095}-\\log 4096<\\gamma<H_{4096}-\\log 4096$ and $\\log 2\\in(0.6931471803,0.6931471808)$).",
+ "created_at": "2026-12-27T01:26:46.453238+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.kappa0_bounds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

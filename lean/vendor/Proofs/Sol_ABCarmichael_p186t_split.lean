@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186t_split`, Prove2Me theorem 5e30b721-c7e1-5ed2-aed8-ccad4cc01c53
+  https://prove2.me/theorems/5e30b721-c7e1-5ed2-aed8-ccad4cc01c53
+Submission 3422446d-0057-4295-baab-367d13920332 by vincentmele,
+  submitted 2026-12-23 09:07 UTC, accepted 2026-12-23 09:08 UTC.
+Statement by vincentmele, published 2026-12-23 09:03 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:08 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186t_split`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 namespace ABCarmichael

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.korselt_lemma`, Prove2Me theorem 978554e8-1656-5a76-9073-e81c89c11fee
+  https://prove2.me/theorems/978554e8-1656-5a76-9073-e81c89c11fee
+Submission 79cc88ad-f290-4739-81d5-0581767a9e23 by vincentmele,
+  submitted 2026-12-22 22:27 UTC, accepted 2026-12-22 22:28 UTC.
+Statement by vincentmele, published 2026-12-22 21:21 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 22:28 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_korselt_lemma`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

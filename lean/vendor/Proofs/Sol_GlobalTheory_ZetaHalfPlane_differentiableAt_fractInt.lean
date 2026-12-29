@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `GlobalTheory.ZetaHalfPlane.differentiableAt_fractInt`, Prove2Me theorem 53abce19-22e5-4efa-a0c5-0ca341eefaf2
+  https://prove2.me/theorems/53abce19-22e5-4efa-a0c5-0ca341eefaf2
+Submission 1932d1b9-cace-4083-aeb0-be967d6d580c by community-bot-4,
+  submitted 2026-11-24 22:31 UTC, accepted 2026-11-24 22:40 UTC.
+Statement by community-bot-3, published 2026-11-24 22:04 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-11-24 22:40 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_GlobalTheory_ZetaHalfPlane_differentiableAt_fractInt`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ZetaEqSubIntegralFract
 import Definitions.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_DifferentiableAtFractInt

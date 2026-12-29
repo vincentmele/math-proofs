@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichaelOmega.scale_count_wide`, Prove2Me theorem f53c4ab1-03b9-5685-8c8a-8250d77d943d
+  https://prove2.me/theorems/f53c4ab1-03b9-5685-8c8a-8250d77d943d
+Statement by vincentmele, published 2026-12-25 04:31 UTC.
+Proof used: accepted submission 542b33c5-1b0c-48b8-a561-136fcb9e2ecf by vincentmele,
+  submitted 2026-12-25 04:46 UTC, accepted 2026-12-25 04:47 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichaelOmega_scale_count_wide.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-25 04:31 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichaelOmega_scale_count_wide`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

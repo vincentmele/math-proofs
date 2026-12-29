@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `TGRZ_TypeIDefs2`, Prove2Me definition 39a485b6-e479-598f-a234-9f647c807a84
+  https://prove2.me/api/v1/definitions/39a485b6-e479-598f-a234-9f647c807a84
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Barry_Wu, published 2026-12-11 10:14 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-11 10:14 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_Helfgott_ArcCounting
 import Definitions.Def_Helfgott_MinorTotalNumerics

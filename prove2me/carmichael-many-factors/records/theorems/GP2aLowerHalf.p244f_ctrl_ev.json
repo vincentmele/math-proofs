@@ -1,0 +1,20 @@
+{
+ "theorem_id": "a13c7b4f-5f9a-5a64-b275-666aefdb4d2e",
+ "theorem_name": "GP2aLowerHalf.p244f_ctrl_ev",
+ "theorem_title": "Hypotheses (C1)-(C4) of Proposition 8.1 hold for large $Y$ in the one-scale setting",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244f_ctrl_ev (C₁ X₀ γ Cm B a a' : ℝ) (hγ : 0 < γ) (hCm : 1 ≤ Cm) (hB : 2 < B)\n    (ha : B - 1 < a) (haa' : a ≤ a') :\n    ∃ Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∀ (P : Finset ℕ) (M R : ℕ),\n      (∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y) → Y ^ (1 / 2 + 3 * γ) ≤ (P.card : ℝ) →\n      1 ≤ M → (∀ p ∈ P, (p - 1) ∣ M) → Real.log (M : ℝ) ≤ Cm * Real.log Y ^ B →\n      Real.log Y ^ a ≤ (R : ℝ) → (R : ℝ) ≤ Real.log Y ^ a' →\n      CtrlHyp C₁ X₀ Y (Y ^ (-γ)) P M R ∧ (ctrlKappa Y (Y ^ (-γ)) P.card : ℝ) ≤ 7 * Real.log Y ∧\n        Real.log (ctrlD Y (Y ^ (-γ)) P.card M) ≤ (Cm + 7) * Real.log Y ^ B := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Fix $\\gamma>0$, $C_m\\ge1$, $B>2$, $B-1<a\\le a'$ and the constants $C_1,X_0$. There is $Y_0$ such that for every $Y\\ge Y_0$, with $\\lambda=\\log Y$ and $\\eta=Y^{-\\gamma}$, every set $\\mathcal P$ of primes in $(\\sqrt Y,Y]$ with $|\\mathcal P|\\ge Y^{1/2+3\\gamma}$, every integer $M\\ge1$ with $p-1\\mid M$ for $p\\in\\mathcal P$ and $\\log M\\le C_m\\lambda^{B}$, and every integer $R$ with $\\lambda^{a}\\le R\\le\\lambda^{a'}$, the hypotheses of Proposition 8.1 (the predicate `CtrlHyp`) hold. Proof (Lemma 6.3 and Section 8.3 of the source): $K\\le15Y$, so $\\kappa\\le6\\lambda+55\\le7\\lambda$, $\\omega_0\\le2C_m\\lambda^{B-1}$, $\\log D\\le(C_m+7)\\lambda^{B}$; each of (C1)-(C3) compares a power of $\\lambda$ with a power of $Y$ and holds for large $Y$; in (C4) the left side is at most $c\\lambda^{B}$ and the right side at least $\\frac\\gamma4\\lambda^{a+1}$, and $a+1>B$.",
+ "created_at": "2026-12-27T12:59:30.448088+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.one_scale_level`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

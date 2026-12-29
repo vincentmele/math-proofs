@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186t_small`, Prove2Me theorem ab044b55-64e0-5faa-a896-bde0437baf34
+  https://prove2.me/theorems/ab044b55-64e0-5faa-a896-bde0437baf34
+Submission e9de367f-1098-45c7-b750-f291516645dc by vincentmele,
+  submitted 2026-12-23 09:07 UTC, accepted 2026-12-23 09:08 UTC.
+Statement by vincentmele, published 2026-12-23 09:04 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:08 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186t_small`;
+  12 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 namespace ABCarmichael

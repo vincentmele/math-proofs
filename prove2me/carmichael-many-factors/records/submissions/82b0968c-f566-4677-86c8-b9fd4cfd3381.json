@@ -1,0 +1,14 @@
+{
+ "id": "82b0968c-f566-4677-86c8-b9fd4cfd3381",
+ "theorem_id": "afde1476-ed80-5a41-a45a-4fbf786c5eff",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:22:07.617483+00:00",
+ "updated_at": "2026-12-27T01:25:29.959485+00:00",
+ "accepted_at": "2026-12-27T01:25:29.959485+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nFor every integer $k\\ge 0$,\n$$\\binom{k}{\\lfloor k/2\\rfloor}\\ \\ge\\ \\frac{2^{k}}{k+1}.$$\n\n## Idea\n\nThe central binomial coefficient is the largest entry of row $k$ of Pascal's triangle, and the row has $k+1$ entries whose sum is $2^k$.\n\n## Proof\n\n1. By the binomial theorem the entries of row $k$ add up to $\\sum_{i=0}^{k}\\binom ki=2^{k}$ (Mathlib: `Nat.sum_range_choose`).\n2. For every $0\\le i\\le k$ one has $\\binom ki\\le\\binom k{\\lfloor k/2\\rfloor}$ (Mathlib: `Nat.choose_le_middle`).\n3. Hence $2^{k}=\\sum_{i=0}^{k}\\binom ki\\le (k+1)\\binom k{\\lfloor k/2\\rfloor}$, as a statement about natural numbers.\n4. Cast to the reals and divide by $k+1>0$.\n\n**Credit.** This is Lemma 2.3(ii) of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, 26 December 2026), quoted there from Lemma 3.1 of the author's Conjecture 2b paper; the argument is the classical one (the largest of $k+1$ numbers with sum $2^k$ is at least their mean). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.central_binomial_lower"
+}

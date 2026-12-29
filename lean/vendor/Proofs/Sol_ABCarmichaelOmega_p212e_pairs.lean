@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.p212e_pairs`, Prove2Me theorem c5710baa-7f7f-5ae2-95bd-751ba7821cdb
+  https://prove2.me/theorems/c5710baa-7f7f-5ae2-95bd-751ba7821cdb
+Submission 9cc8a6de-48bb-4a0e-a697-ab1048d21b4e by vincentmele,
+  submitted 2026-12-25 01:02 UTC, accepted 2026-12-25 01:03 UTC.
+Statement by vincentmele, published 2026-12-25 00:38 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 01:03 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_p212e_pairs`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

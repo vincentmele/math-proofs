@@ -1,0 +1,14 @@
+{
+ "id": "2c3ba70f-56f7-46f8-a11a-7882471369ec",
+ "theorem_id": "f9e4fade-a022-59b0-a6c5-d3291c148639",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:05:03.727778+00:00",
+ "updated_at": "2026-12-27T10:41:42.593482+00:00",
+ "accepted_at": "2026-12-27T02:08:15.392624+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** With $V(z)=\\prod_{5\\le\\ell<z}(1-2/(\\ell-1))$ and $\\kappa_0$ as above,\n$$(\\log z)^2\\,V(z)\\ \\longrightarrow\\ \\kappa_0\\qquad(z\\to\\infty).$$\n\n**Idea.** $V(z)$ is $9\\,M(n)^2$ times a partial product of the factors of $\\kappa_0$, and Mertens' theorem gives the asymptotics of $M(n)=\\prod_{\\ell\\le n}(1-1/\\ell)$.\n\n**Proof.** For a prime $\\ell\\ge5$ one has the identity $1-2/(\\ell-1)=(\\ell-3)/(\\ell-1)=(1-1/\\ell)^2F(\\ell)$, where $F(\\ell)=\\ell^2(\\ell-3)/(\\ell-1)^3$ is the factor of $\\kappa_0$. Since $(1-1/2)(1-1/3)=1/3$, this gives $V(z)=9\\,M(n)^2\\prod_{5\\le\\ell\\le n}F(\\ell)$ with $n=\\lceil z\\rceil-1$ and $M(n)=\\prod_{\\ell\\le n}(1-1/\\ell)$ the platform's `mertensProduct`. By [Mertens' product theorem](p2m:theorem/fe3358fb-cb55-41dd-b18d-946e48527d97), $\\log n\\cdot M(n)\\to e^{-\\gamma}$, and by [p245d_kappa_multipliable](p2m:theorem/c582f877-436b-5940-8293-9ba58f281163) the partial products converge to $\\prod_{\\ell\\ge5}F(\\ell)$ (`Multipliable.hasProd.tendsto_prod_nat`). Finally $\\log z/\\log n\\to1$, by squeezing between $\\log z/\\log(z-1)$ and $1$. Combining, $(\\log z)^2V(z)\\to9e^{-2\\gamma}\\prod_{\\ell\\ge5}F(\\ell)=\\kappa_0$.\n\n**Children used.** [p245d_kappa_multipliable](p2m:theorem/c582f877-436b-5940-8293-9ba58f281163); the outside theorem is Mertens' product theorem ([ArtinPrimitiveRoots.mertens_product](p2m:theorem/fe3358fb-cb55-41dd-b18d-946e48527d97)).\n\n**Credit.** The lemma is Lemma 4.5 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version); the input is Mertens' product theorem (Mertens; in the form of H. Iwaniec and E. Kowalski, *Analytic Number Theory*, AMS Colloquium Publications 53, 2004, (2.16)). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_5_kappa_limit"
+}

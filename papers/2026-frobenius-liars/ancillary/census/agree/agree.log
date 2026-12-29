@@ -1,0 +1,4 @@
+control: sieve vs ProbablyPrime at n == 1 mod 1009, n <= 10^7: 0 mismatches
+odd composites <= 10^7: 4335421
+q=1009, 10^7 < n <= 1000000000, n == 1 mod q, n odd: 490585 numbers, 440749 composite; 10^7-base + composites = 4776170; + all odd = 4826006
+q=10007, 10^7 < n <= 50000000000, n == 1 mod q, n odd: 2497752 numbers, 2285506 composite; 10^7-base + composites = 6620927; + all odd = 6833173

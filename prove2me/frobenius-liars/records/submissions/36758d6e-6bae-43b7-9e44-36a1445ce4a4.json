@@ -1,0 +1,14 @@
+{
+ "id": "36758d6e-6bae-43b7-9e44-36a1445ce4a4",
+ "theorem_id": "d05a10b2-1d9d-56a1-96c0-170f7ec77917",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:23:39.432504+00:00",
+ "updated_at": "2026-12-27T10:42:10.517873+00:00",
+ "accepted_at": "2026-12-27T02:25:53.149661+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every $0<\\delta<1$ there is $\\Lambda$ such that for all real $w\\ge\\Lambda$ and $t\\ge e^{w^2}$,\n$$S(t,e^w)\\ \\ge\\ (1-\\delta)^2\\,\\frac{t}{2\\log t}\\,V(e^w),$$\nwhere $S(t,z)$ counts the primes $p\\le t$ with $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for all primes $5\\le\\ell<z$, and $V(z)=\\prod_{5\\le\\ell<z}(1-2/(\\ell-1))$.\n\n**Idea.** Apply [Lemma 4.7](p2m:theorem/598acf19-d003-5539-ab37-226fbac97ca9) at $z=e^w$ with $t\\ge e^{w^2}$, where the sieve is deep inside the range in which its error term is small.\n\n**Proof.** Put $u=\\log(\\frac12\\operatorname{li}t)/w$. For $t\\ge e^{w^2}$ one has $u\\ge w/2$, so the error term $\\exp\\{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)\\}$ is at most $e^{-w/4}$ for $w$ large, and $1/\\log t\\le w^{-2}$. Lemma 4.7 therefore gives $S(t,e^w)\\ge(1-\\delta)\\frac12\\operatorname{li}(t)V(e^w)$ for $w\\ge\\Lambda$. Finally $\\operatorname{li}t\\ge(t-2)/\\log t\\ge(1-\\delta)t/\\log t$ for $t\\ge e^{w^2}$, large enough.\n\n**Children used.** The milestone [Lemma 4.7](p2m:theorem/598acf19-d003-5539-ab37-226fbac97ca9).\n\n**Credit.** The mathematics is that of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4.5, with the sieve input of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Theorem 2.5') through its Lemma 4.7 there. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245f_s_lower"
+}

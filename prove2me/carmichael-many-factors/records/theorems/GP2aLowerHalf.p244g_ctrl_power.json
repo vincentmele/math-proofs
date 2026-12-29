@@ -1,0 +1,20 @@
+{
+ "theorem_id": "8c8a3909-0908-5c46-a4f6-ef57a68b59f0",
+ "theorem_name": "GP2aLowerHalf.p244g_ctrl_power",
+ "theorem_title": "The hypotheses of Proposition 8.1 when the modulus and R are powers of Y",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_ctrl_power (C₁ X₀ σ : ℝ) (hC₁ : 1 ≤ C₁) (hσ₀ : 0 ≤ σ) (hσ : σ < 2 / 5) :\n    ∃ Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∀ (P : Finset ℕ) (M R : ℕ),\n      (∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y) → Y ^ (24 / 25 : ℝ) ≤ P.card →\n      1 ≤ M → (∀ p ∈ P, (p - 1) ∣ M) → Real.log M ≤ Y ^ σ →\n      Y ^ (2 / 5 : ℝ) ≤ R → (R : ℝ) ≤ Y ^ (2 / 5 : ℝ) + 1 →\n      CtrlHyp C₁ X₀ Y (Y ^ (-(1 / 100 : ℝ))) P M R ∧\n        (ctrlKappa Y (Y ^ (-(1 / 100 : ℝ))) P.card : ℝ) ≤ 7 * Real.log Y ∧\n        Real.log (ctrlD Y (Y ^ (-(1 / 100 : ℝ))) P.card M) ≤ Y ^ σ + 7 * Real.log Y ^ 2 := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The hypotheses of Proposition 8.1 at a scale where the modulus and $R$ are powers of $Y$. Let $C_1\\ge1$, $0\\le\\sigma<\\frac25$. For all large $Y$, all sets $\\mathcal P$ of primes in $(\\sqrt Y,Y]$ with $|\\mathcal P|\\ge Y^{24/25}$, all $M\\ge1$ with $p-1\\mid M$ ($p\\in\\mathcal P$) and $\\log M\\le Y^\\sigma$, and all $R\\in\\mathbb N$ with $Y^{2/5}\\le R\\le Y^{2/5}+1$: `CtrlHyp C₁ X₀ Y (Y^(-1/100)) P M R`, $\\kappa\\le7\\log Y$ and $\\log D\\le Y^\\sigma+7(\\log Y)^2$. Proof idea: the child `p244g_ctrlhyp`; every left side is at most a constant times $Y^{p}$ and every right side at least $Y^{q}$ with $p<q$.",
+ "created_at": "2026-12-27T13:02:05.527835+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.grh_alone_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

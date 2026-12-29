@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.p217e_scale`, Prove2Me theorem bad8d0db-0413-5a08-ae8b-cddcffa87fdb
+  https://prove2.me/theorems/bad8d0db-0413-5a08-ae8b-cddcffa87fdb
+Submission 1f3d26e8-c6a2-446e-bf89-ccda9228bbad by vincentmele,
+  submitted 2026-12-25 04:43 UTC, accepted 2026-12-25 04:44 UTC.
+Statement by vincentmele, published 2026-12-25 04:39 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 04:44 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_p217e_scale`;
+  9 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 open Filter Topology

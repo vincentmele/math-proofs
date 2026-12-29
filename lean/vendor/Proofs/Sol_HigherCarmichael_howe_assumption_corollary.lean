@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.howe_assumption_corollary`, Prove2Me theorem d0f52ca5-1550-5c7d-97c4-9cab86ba5508
+  https://prove2.me/theorems/d0f52ca5-1550-5c7d-97c4-9cab86ba5508
+Submission 0a474d89-7494-48df-b8f0-9f200f41a7d0 by vincentmele,
+  submitted 2026-12-24 17:09 UTC, accepted 2026-12-24 17:13 UTC.
+Statement by vincentmele, published 2026-12-24 16:26 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:13 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_howe_assumption_corollary`;
+  6 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

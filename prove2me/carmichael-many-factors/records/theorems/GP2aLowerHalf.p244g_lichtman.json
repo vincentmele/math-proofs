@@ -1,0 +1,20 @@
+{
+ "theorem_id": "62080ec7-5e5d-52c9-bfdd-618a2beeab77",
+ "theorem_name": "GP2aLowerHalf.p244g_lichtman",
+ "theorem_title": "Controllers from Lichtman's theorem",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_lichtman :\n    ∃ Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∃ P : Finset ℕ,\n      (∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y ∧\n        (p - 1) ∣ lcmUpTo (Y ^ (3 / 10 : ℝ)) ^ Nat.log 2 ⌊Y⌋₊) ∧\n      Y ^ (24 / 25 : ℝ) ≤ P.card := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Lichtman's controllers. For all large $Y$ there is a set $\\mathcal P$ of primes $p\\in(\\sqrt Y,Y]$ with $|\\mathcal P|\\ge Y^{24/25}$ and $p-1\\mid L_{Y^{3/10}}^{\\lfloor\\log_2\\lfloor Y\\rfloor\\rfloor}$ for every $p\\in\\mathcal P$. Proof idea: Lichtman's theorem (`ABCarmichael.lichtman_theorem_1_1`, $a=1$, exponent $3/10>15/(32\\sqrt e)$) at $x=Y/2$, $c_0(Y/2)/(\\log Y)^C\\ge Y^{24/25}$, and a $z$-smooth $m\\le n$ divides $L_z^{\\lfloor\\log_2 n\\rfloor}$.",
+ "created_at": "2026-12-27T13:03:10.186437+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.grh_alone_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cp_rel`, Prove2Me theorem 3cd6fe2b-f14b-5ee2-819c-b7185d2b1350
+  https://prove2.me/theorems/3cd6fe2b-f14b-5ee2-819c-b7185d2b1350
+Submission cb2a41d4-125a-4070-a6cb-1bd65e9e937a by vincentmele,
+  submitted 2026-12-23 04:53 UTC, accepted 2026-12-23 04:54 UTC.
+Statement by vincentmele, published 2026-12-23 04:47 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 04:54 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cp_rel`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

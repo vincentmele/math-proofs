@@ -1,16 +1,20 @@
 math-proofs
 Copyright 2026 Vincent Mele
 
-The Lean code is licensed under the Apache License, Version 2.0 (LICENSE). The papers under papers/ are
-licensed under CC BY 4.0 (LICENSES/CC-BY-4.0.txt).
+The Lean code is licensed under the Apache License, Version 2.0 (LICENSE). The papers under papers/ (their TeX
+sources and PDFs) are licensed under CC BY 4.0 (LICENSES/CC-BY-4.0.txt). The programs, scripts and logs in
+papers/*/ancillary/ are licensed under the Apache License, Version 2.0 (LICENSE), not under CC BY 4.0.
 
 This repository vendors, under lean/vendor/, theorem statements, accepted proofs and definition bundles
 published on Prove2Me (https://prove2.me) by the users named below. Each is listed with its Prove2Me id,
 its author's username and a link. The vendored Proofs/ and Theorems/ modules carry mechanical edits made
 by tools/generate_lake.py (described there and in README.md). The published statements are verbatim.
-The definition bundles are verbatim except 3 (SWPort_000, SWPort_001, TGRZ_TG17b_Zeta3), in which
-4 names are renamed to remove duplicate declarations; every change is listed in
-lean/vendor/CHANGES-FROM-PROVE2ME.md.
+Every vendored file also begins with a comment that names its Prove2Me item (name, id, link), the author
+and date of its statement or bundle, the accepted submission used (id, author, dates), its licence and its
+mechanical edits (lean/vendor/CHANGES-FROM-PROVE2ME.md).
+Apart from that comment, the definition bundles are verbatim except 3
+(SWPort_000, SWPort_001, TGRZ_TG17b_Zeta3), in which 4 names are renamed to remove duplicate
+declarations; every change is listed in lean/vendor/CHANGES-FROM-PROVE2ME.md.
 
 Licences of the vendored items. Prove2Me's terms place public contributions under Apache-2.0 from
 2026-09-24 15:55 UTC. Items marked [pre-2026-09-24] below carry an earlier date (of the statement, the
@@ -414,6 +418,9 @@ ArtinPrimitiveRoots.bombieri_vinogradov_of_psi
 ArtinPrimitiveRoots.mertens_prime_reciprocals
   theorem 4d30bcc4-4fed-4f27-8016-77311a1cb137, statement by dbenbenn; proof: submission 380347dd-eb82-4ebf-be56-9334e9af5334 by dbenbenn
   https://prove2.me/theorems/4d30bcc4-4fed-4f27-8016-77311a1cb137
+ArtinPrimitiveRoots.mertens_product
+  theorem fe3358fb-cb55-41dd-b18d-946e48527d97, statement by dbenbenn; proof: submission 584271d4-3eca-4590-8f1e-6dc4c721ef0e by dbenbenn
+  https://prove2.me/theorems/fe3358fb-cb55-41dd-b18d-946e48527d97
 ArtinPrimitiveRoots.multiplicative_large_sieve
   theorem bca6f0b1-35e1-4320-ac57-776fa37ee430, statement by dbenbenn; proof: submission 1000a438-323f-412a-9300-1eaf8c3fe01e by dbenbenn
   https://prove2.me/theorems/bca6f0b1-35e1-4320-ac57-776fa37ee430
@@ -543,6 +550,261 @@ Erdos1210.mertens_reciprocal_prime_upper
 Erdos5.SieveAux.prod_factors_sum_pow_compMult
   theorem e099db06-ba9a-51d1-9aac-68e5eae96d3b, statement by Rasmus Østergaard; proof: submission 21df2c0b-a6bc-45a7-878e-a1437df0279d by Rasmus Østergaard
   https://prove2.me/theorems/e099db06-ba9a-51d1-9aac-68e5eae96d3b
+GP2aLowerHalf.admissible_consequences
+  theorem b859d8a8-34ca-5c65-8530-ceb43d8b3e96, statement by vincentmele; proof: submission a6e5eed1-9532-4efb-a4aa-994977c81d2b by vincentmele
+  https://prove2.me/theorems/b859d8a8-34ca-5c65-8530-ceb43d8b3e96
+GP2aLowerHalf.below_half_near_point
+  theorem 5c8e6b08-a72b-5274-8baa-2dc08e656389, statement by vincentmele; proof: submission d0ed5f62-65de-4e7d-8389-2198ec0a533d by vincentmele
+  https://prove2.me/theorems/5c8e6b08-a72b-5274-8baa-2dc08e656389
+GP2aLowerHalf.carmichael_below_half
+  theorem fa574581-3ae1-512e-b3c4-e62681fcb456, statement by vincentmele; proof: submission d27217a8-efeb-46f3-91cd-7e2543fe020d by vincentmele
+  https://prove2.me/theorems/fa574581-3ae1-512e-b3c4-e62681fcb456
+GP2aLowerHalf.carmichael_hierarchy
+  theorem 4bdef3b5-19be-5daa-8468-0afcd9173a48, statement by vincentmele; proof: submission 2dd493c6-8b47-40c0-b2a4-7f586ed34beb by vincentmele
+  https://prove2.me/theorems/4bdef3b5-19be-5daa-8468-0afcd9173a48
+GP2aLowerHalf.carmichael_lower_half
+  theorem 180bc7fc-0804-54ba-bc74-1169de3b73ce, statement by vincentmele; proof: submission d35501b2-4d6f-4439-8fe5-a17c4b5dd74c by vincentmele
+  https://prove2.me/theorems/180bc7fc-0804-54ba-bc74-1169de3b73ce
+GP2aLowerHalf.carmichael_montgomery
+  theorem 6d88daea-6484-596e-9507-e7fb99993f8e, statement by vincentmele; proof: submission ca331970-9f36-4d62-8e42-c4857b6fd119 by vincentmele
+  https://prove2.me/theorems/6d88daea-6484-596e-9507-e7fb99993f8e
+GP2aLowerHalf.carmichael_one_supply
+  theorem d0f03a36-50c0-527c-b81a-192c23bf66e7, statement by vincentmele; proof: submission 134d2b7a-b7a5-403f-b216-ef0f64f67523 by vincentmele
+  https://prove2.me/theorems/d0f03a36-50c0-527c-b81a-192c23bf66e7
+GP2aLowerHalf.carmichael_upper_bound
+  theorem 3cf7118f-53e0-5c51-87a1-34bb5b20cd75, statement by vincentmele; proof: submission 074b594e-fb93-43bd-b6f1-738915d7002b by vincentmele
+  https://prove2.me/theorems/3cf7118f-53e0-5c51-87a1-34bb5b20cd75
+GP2aLowerHalf.cauchy_bound_size
+  theorem 0d7db20c-ad6f-5ca8-b817-91a04b1a3e51, statement by vincentmele; proof: submission ba38d2f9-2c04-45af-bcdd-4c937fd8783f by vincentmele
+  https://prove2.me/theorems/0d7db20c-ad6f-5ca8-b817-91a04b1a3e51
+GP2aLowerHalf.central_binomial_lower
+  theorem afde1476-ed80-5a41-a45a-4fbf786c5eff, statement by vincentmele; proof: submission 82b0968c-f566-4677-86c8-b9fd4cfd3381 by vincentmele
+  https://prove2.me/theorems/afde1476-ed80-5a41-a45a-4fbf786c5eff
+GP2aLowerHalf.compactness_uniform
+  theorem 640e7d54-46cf-586a-ab89-7f82b8c3ed4f, statement by vincentmele; proof: submission 02a1e879-8d3a-4b68-8fda-a5df80122903 by vincentmele
+  https://prove2.me/theorems/640e7d54-46cf-586a-ab89-7f82b8c3ed4f
+GP2aLowerHalf.compactness_uniform_general
+  theorem 948db423-41c0-5c4e-8a4c-016a6aaabfd9, statement by vincentmele; proof: submission b377ff55-21de-42f9-ba40-5d112fdfe240 by vincentmele
+  https://prove2.me/theorems/948db423-41c0-5c4e-8a4c-016a6aaabfd9
+GP2aLowerHalf.conj2a_lower_half
+  theorem 4fe4b458-d25f-570d-b9f6-4b55fe9fcc76, statement by vincentmele; proof: submission 4e94b53c-6786-4de7-945e-9f690a79f9d7 by vincentmele
+  https://prove2.me/theorems/4fe4b458-d25f-570d-b9f6-4b55fe9fcc76
+GP2aLowerHalf.controllers_prescribed_class
+  theorem 7c5b6eed-f86d-5589-9dda-53aa1b57dc6b, statement by vincentmele; proof: submission 7cb7d27f-1a32-4152-aa2f-fa482038dccb by vincentmele
+  https://prove2.me/theorems/7c5b6eed-f86d-5589-9dda-53aa1b57dc6b
+GP2aLowerHalf.core_count
+  theorem b86ab881-570d-52b1-95ea-3bcefa17f892, statement by vincentmele; proof: submission 45624cb8-e9d9-4558-8fc3-28288c605325 by vincentmele
+  https://prove2.me/theorems/b86ab881-570d-52b1-95ea-3bcefa17f892
+GP2aLowerHalf.correction_primes_avoiding
+  theorem 4d276033-4290-5074-b2f8-2b5fb10a8e08, statement by vincentmele; proof: submission 061a8eb2-0a3b-4e0b-9f55-0671683228e7 by vincentmele
+  https://prove2.me/theorems/4d276033-4290-5074-b2f8-2b5fb10a8e08
+GP2aLowerHalf.count_at_one_scale
+  theorem 4ec79cee-89f6-5a08-b390-be76e4acef25, statement by vincentmele; proof: submission 20763f88-db9e-4d61-acc8-b9aba408fdd3 by vincentmele
+  https://prove2.me/theorems/4ec79cee-89f6-5a08-b390-be76e4acef25
+GP2aLowerHalf.divisors_in_interval
+  theorem 13ff3f83-2ad4-5eae-b6c2-db7d0cb80142, statement by vincentmele; proof: submission 78ac7d9f-bae6-4cc8-a4bb-923e48f6742d by vincentmele
+  https://prove2.me/theorems/13ff3f83-2ad4-5eae-b6c2-db7d0cb80142
+GP2aLowerHalf.divisors_of_modulus
+  theorem e9392eba-5986-5b3e-a41f-9cef87a31301, statement by vincentmele; proof: submission 62ff9226-58ed-440a-a926-d349df945248 by vincentmele
+  https://prove2.me/theorems/e9392eba-5986-5b3e-a41f-9cef87a31301
+GP2aLowerHalf.exact_size_fourier_cauchy
+  theorem ad9c5a3d-8ab1-5785-a170-bbf7c9b3a08a, statement by vincentmele; proof: submission 41084a64-1393-4343-bbf0-3afb47e0c5ec by vincentmele
+  https://prove2.me/theorems/ad9c5a3d-8ab1-5785-a170-bbf7c9b3a08a
+GP2aLowerHalf.grh_primes_one_mod
+  theorem 0743545c-1f3d-5905-a828-cfe987a80c61, statement by vincentmele; proof: submission e9ef8f00-91f0-48be-91e3-7d680cacd036 by vincentmele
+  https://prove2.me/theorems/0743545c-1f3d-5905-a828-cfe987a80c61
+GP2aLowerHalf.hierarchy_one_scale_near_point
+  theorem bdf5a6e1-4721-502c-8195-6a868acfbce5, statement by vincentmele; proof: submission 690419b8-fe36-425c-890a-239235c3b3eb by vincentmele
+  https://prove2.me/theorems/bdf5a6e1-4721-502c-8195-6a868acfbce5
+GP2aLowerHalf.hierarchy_two_scales_near_point
+  theorem 56799af9-f559-59c5-9b30-76ad811458cc, statement by vincentmele; proof: submission 63e77489-b20f-474d-8579-1c7847b812b5 by vincentmele
+  https://prove2.me/theorems/56799af9-f559-59c5-9b30-76ad811458cc
+GP2aLowerHalf.hypothesisU_VS
+  theorem d5bc783e-96bf-5592-a22e-15ef50d5498b, statement by vincentmele; proof: submission 1807a7ee-bae5-4d0d-80d3-ddc98d9a24f5 by vincentmele
+  https://prove2.me/theorems/d5bc783e-96bf-5592-a22e-15ef50d5498b
+GP2aLowerHalf.hypothesisU_VS_all
+  theorem 96b0d3d1-b736-5094-bc8f-9710f30bf35d, statement by vincentmele; proof: submission ae8c316b-da5f-4288-a8dd-0bf255de5560 by vincentmele
+  https://prove2.me/theorems/96b0d3d1-b736-5094-bc8f-9710f30bf35d
+GP2aLowerHalf.large_scales_admissible
+  theorem 4a926558-9af0-5a05-8f62-0966ee70a916, statement by vincentmele; proof: submission 3c8da822-26a5-4b2b-b715-b449bf31ce7f by vincentmele
+  https://prove2.me/theorems/4a926558-9af0-5a05-8f62-0966ee70a916
+GP2aLowerHalf.lcmUpTo_facts
+  theorem 534ee954-8313-5a6e-8415-cc4cae398ced, statement by vincentmele; proof: submission 33560de8-66f7-4976-83c1-87d9c59f7673 by vincentmele
+  https://prove2.me/theorems/534ee954-8313-5a6e-8415-cc4cae398ced
+GP2aLowerHalf.montgomery_APstar
+  theorem f291e720-83e0-5974-b22b-63f4cac50a0d, statement by vincentmele; proof: submission f8248348-be61-49fe-892f-4a90c5234fb9 by vincentmele
+  https://prove2.me/theorems/f291e720-83e0-5974-b22b-63f4cac50a0d
+GP2aLowerHalf.one_multiplier
+  theorem 0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25, statement by vincentmele; proof: submission bb72d7de-8690-4236-be8c-6d693e6e12d8 by vincentmele
+  https://prove2.me/theorems/0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25
+GP2aLowerHalf.one_scale_level
+  theorem 19c94f41-dfef-549a-bec1-c2ddb503c490, statement by vincentmele; proof: submission 06ff263f-c802-40a8-9d09-848137751664 by vincentmele
+  https://prove2.me/theorems/19c94f41-dfef-549a-bec1-c2ddb503c490
+GP2aLowerHalf.p244a_coeff_integral
+  theorem 661f685a-045b-5a28-a879-28b908f149b1, statement by vincentmele; proof: submission 609167cd-92f0-4355-b10f-8ffc52a4294d by vincentmele
+  https://prove2.me/theorems/661f685a-045b-5a28-a879-28b908f149b1
+GP2aLowerHalf.p244d_cheb
+  theorem babf4935-1e96-5884-9090-f9a0f33c2c25, statement by vincentmele; proof: submission 466831ff-ac86-48c8-a4fb-faf25656de8f by vincentmele
+  https://prove2.me/theorems/babf4935-1e96-5884-9090-f9a0f33c2c25
+GP2aLowerHalf.p244d_combin
+  theorem 1f822485-0551-5021-b9b0-518b992f5664, statement by vincentmele; proof: submission c557a278-3df3-4825-9ae6-984021546749 by vincentmele
+  https://prove2.me/theorems/1f822485-0551-5021-b9b0-518b992f5664
+GP2aLowerHalf.p244d_engine
+  theorem 865d06b9-6a7d-5e6e-b2b2-d127f5de0a37, statement by vincentmele; proof: submission d40a1f6a-7453-475e-827e-f003666c9758 by vincentmele
+  https://prove2.me/theorems/865d06b9-6a7d-5e6e-b2b2-d127f5de0a37
+GP2aLowerHalf.p244d_numf
+  theorem 84f43a06-2356-5c22-8aa0-b04eb3a8c6c8, statement by vincentmele; proof: submission df87d867-ee27-432a-b5dc-ff81131ef028 by vincentmele
+  https://prove2.me/theorems/84f43a06-2356-5c22-8aa0-b04eb3a8c6c8
+GP2aLowerHalf.p244d_numk
+  theorem adfa61e2-625e-534f-8ce7-1028fd87dfb1, statement by vincentmele; proof: submission c4b4d2a8-3121-4d6a-8e5d-f993f09bd3e7 by vincentmele
+  https://prove2.me/theorems/adfa61e2-625e-534f-8ce7-1028fd87dfb1
+GP2aLowerHalf.p244d_numt
+  theorem 3ad99f2c-6483-5713-b02d-e47300bda06f, statement by vincentmele; proof: submission 4e1f32c4-4336-4c58-9905-2119f57a1f2e by vincentmele
+  https://prove2.me/theorems/3ad99f2c-6483-5713-b02d-e47300bda06f
+GP2aLowerHalf.p244d_sums
+  theorem c0c02283-7471-51b5-8d56-ed74cad8be9b, statement by vincentmele; proof: submission 15daf53b-4d6c-448a-89d8-78ad043e9128 by vincentmele
+  https://prove2.me/theorems/c0c02283-7471-51b5-8d56-ed74cad8be9b
+GP2aLowerHalf.p244e_divbound
+  theorem e4cbba3b-dca9-5e58-9c83-044c259ba7e7, statement by vincentmele; proof: submission abd98d1f-1c39-4ace-adfc-fa017d421ac4 by vincentmele
+  https://prove2.me/theorems/e4cbba3b-dca9-5e58-9c83-044c259ba7e7
+GP2aLowerHalf.p244e_psi_lower
+  theorem 82964e10-673d-591d-bd32-fce0295176ab, statement by vincentmele; proof: submission 48b767c3-8e0f-4218-a1bd-f34c1007af07 by vincentmele
+  https://prove2.me/theorems/82964e10-673d-591d-bd32-fce0295176ab
+GP2aLowerHalf.p244e_psmooth_lower
+  theorem d56a4248-98fb-5562-b49f-4a875da786ac, statement by vincentmele; proof: submission 10ab6b72-980e-40ef-a75c-7fa09ea52d8b by vincentmele
+  https://prove2.me/theorems/d56a4248-98fb-5562-b49f-4a875da786ac
+GP2aLowerHalf.p244e_psmooth_upper
+  theorem 26a56f4b-204e-51f0-8605-18a351a3ab11, statement by vincentmele; proof: submission 93654bad-33f8-445c-b71b-4f484996d87d by vincentmele
+  https://prove2.me/theorems/26a56f4b-204e-51f0-8605-18a351a3ab11
+GP2aLowerHalf.p244f_c4
+  theorem 120dfc86-32b2-5e6d-8fda-76a62bf34664, statement by vincentmele; proof: submission 4c453c58-c775-4e9b-824a-8ea71f082e41 by vincentmele
+  https://prove2.me/theorems/120dfc86-32b2-5e6d-8fda-76a62bf34664
+GP2aLowerHalf.p244f_comb
+  theorem f012d4c9-34ee-50a2-aa5f-d9ca2f1a336f, statement by vincentmele; proof: submission 4f4cb62c-04d7-4536-a593-91d1287919ce by vincentmele
+  https://prove2.me/theorems/f012d4c9-34ee-50a2-aa5f-d9ca2f1a336f
+GP2aLowerHalf.p244f_combin
+  theorem 58a0d2a5-b8f3-582e-b8d9-e63805cbacfe, statement by vincentmele; proof: submission 65a4bdc8-cf29-456c-8919-80a5e4c173ed by vincentmele
+  https://prove2.me/theorems/58a0d2a5-b8f3-582e-b8d9-e63805cbacfe
+GP2aLowerHalf.p244f_ctrl_ev
+  theorem a13c7b4f-5f9a-5a64-b275-666aefdb4d2e, statement by vincentmele; proof: submission 025eb026-613d-4e45-9be6-f7ea733ef8d0 by vincentmele
+  https://prove2.me/theorems/a13c7b4f-5f9a-5a64-b275-666aefdb4d2e
+GP2aLowerHalf.p244f_engine
+  theorem 5a53b3d8-d80a-56e5-a68e-60364d8e367d, statement by vincentmele; proof: submission 01f4d2b4-b248-4781-b59f-8b23d82cef30 by vincentmele
+  https://prove2.me/theorems/5a53b3d8-d80a-56e5-a68e-60364d8e367d
+GP2aLowerHalf.p244f_kappa
+  theorem dc8240fa-ba2e-50cb-b830-63d1c41f4050, statement by vincentmele; proof: submission bf4b8c87-cbff-4246-a539-22dc24d8fdf1 by vincentmele
+  https://prove2.me/theorems/dc8240fa-ba2e-50cb-b830-63d1c41f4050
+GP2aLowerHalf.p244f_numf2
+  theorem 27562e59-4923-5489-93ea-8a0b1d2e4de7, statement by vincentmele; proof: submission 16273d5f-bc7d-4539-ac64-39ee4c07c4fc by vincentmele
+  https://prove2.me/theorems/27562e59-4923-5489-93ea-8a0b1d2e4de7
+GP2aLowerHalf.p244f_numk
+  theorem 4af7963f-55c1-5508-bafe-3ae6a3510dc4, statement by vincentmele; proof: submission 35ee6a21-7baa-4a8c-a51f-953aee9f540d by vincentmele
+  https://prove2.me/theorems/4af7963f-55c1-5508-bafe-3ae6a3510dc4
+GP2aLowerHalf.p244f_omega
+  theorem fea372d1-c7c5-5cf2-befb-75ce9b25c737, statement by vincentmele; proof: submission 4038c054-e02c-46c6-a453-c9a4531f7383 by vincentmele
+  https://prove2.me/theorems/fea372d1-c7c5-5cf2-befb-75ce9b25c737
+GP2aLowerHalf.p244f_scale_count
+  theorem ba6d0bab-087b-52b6-ac8f-6fb847eb7b69, statement by vincentmele; proof: submission 5d160de8-e412-43a9-8cde-9a628d3fc48e by vincentmele
+  https://prove2.me/theorems/ba6d0bab-087b-52b6-ac8f-6fb847eb7b69
+GP2aLowerHalf.p244f_select_avoid
+  theorem 04184818-8653-5f86-bfb3-35acdb24d9bc, statement by vincentmele; proof: submission b14b4a72-4e3d-4bac-9787-d0dbc4d49e3b by vincentmele
+  https://prove2.me/theorems/04184818-8653-5f86-bfb3-35acdb24d9bc
+GP2aLowerHalf.p244f_supply
+  theorem dc1be83d-c1ee-5ff6-9e0b-e8b25f0de176, statement by vincentmele; proof: submission 013686b2-f81d-46cf-8380-fb4ac855332b by vincentmele
+  https://prove2.me/theorems/dc1be83d-c1ee-5ff6-9e0b-e8b25f0de176
+GP2aLowerHalf.p244g_agp
+  theorem db168f2e-aaab-529a-92a8-b41f22177a07, statement by vincentmele; proof: submission 3fa565a9-9807-4761-83b5-09cb59acdd55 by vincentmele
+  https://prove2.me/theorems/db168f2e-aaab-529a-92a8-b41f22177a07
+GP2aLowerHalf.p244g_asym
+  theorem 84343cb7-38bc-5ddf-a168-9de906ecf2c1, statement by vincentmele; proof: submission dc7d9e6e-9884-4bf2-902c-fb1a7ec5e40e by vincentmele
+  https://prove2.me/theorems/84343cb7-38bc-5ddf-a168-9de906ecf2c1
+GP2aLowerHalf.p244g_count
+  theorem 7c112bc5-958a-5a6c-9573-5eb3c6c1c899, statement by vincentmele; proof: submission 006bc82e-4e94-4bdd-a2f4-831f430ef1f0 by vincentmele
+  https://prove2.me/theorems/7c112bc5-958a-5a6c-9573-5eb3c6c1c899
+GP2aLowerHalf.p244g_ctrl_polylog
+  theorem 2c5c9f6c-f57f-59be-ae35-f54d8876f2e7, statement by vincentmele; proof: submission e74be09b-2b6c-46a6-8f31-070e0ea651f1 by vincentmele
+  https://prove2.me/theorems/2c5c9f6c-f57f-59be-ae35-f54d8876f2e7
+GP2aLowerHalf.p244g_ctrl_power
+  theorem 8c8a3909-0908-5c46-a4f6-ef57a68b59f0, statement by vincentmele; proof: submission 1f3aaf87-6711-495c-a533-623616945fa3 by vincentmele
+  https://prove2.me/theorems/8c8a3909-0908-5c46-a4f6-ef57a68b59f0
+GP2aLowerHalf.p244g_ctrlhyp
+  theorem e0f613f2-c8fd-59d5-b802-08894c327a02, statement by vincentmele; proof: submission c6e0c0ee-11f0-4f17-af43-fccbb3abf9c0 by vincentmele
+  https://prove2.me/theorems/e0f613f2-c8fd-59d5-b802-08894c327a02
+GP2aLowerHalf.p244g_final
+  theorem 12991643-b214-54e5-ab86-ecbf5f9b3b8a, statement by vincentmele; proof: submission 48022518-9b6e-4669-8a8c-f72fb7d56fe6 by vincentmele
+  https://prove2.me/theorems/12991643-b214-54e5-ab86-ecbf5f9b3b8a
+GP2aLowerHalf.p244g_glue_poly
+  theorem 21e5217c-9c0d-5731-b40f-d54695f40c6e, statement by vincentmele; proof: submission 56567eee-9107-4a45-8b98-a05a6a4529f8 by vincentmele
+  https://prove2.me/theorems/21e5217c-9c0d-5731-b40f-d54695f40c6e
+GP2aLowerHalf.p244g_grhpass
+  theorem 409e59a2-48eb-54de-ada6-570f36c78f24, statement by vincentmele; proof: submission a7c6b0a3-6011-4e06-bee0-e01299d6a1de by vincentmele
+  https://prove2.me/theorems/409e59a2-48eb-54de-ada6-570f36c78f24
+GP2aLowerHalf.p244g_par_below
+  theorem 47422fb5-3565-5b8d-bf8a-c3dbc37e16a1, statement by vincentmele; proof: submission 4808df5a-fa07-44df-b740-457a5cdc0d85 by vincentmele
+  https://prove2.me/theorems/47422fb5-3565-5b8d-bf8a-c3dbc37e16a1
+GP2aLowerHalf.p244g_par_grh
+  theorem ff540c81-f96b-5ad0-9d06-c26eafcab67d, statement by vincentmele; proof: submission 64d29e90-472a-4c10-af2e-cca1e79ab3e4 by vincentmele
+  https://prove2.me/theorems/ff540c81-f96b-5ad0-9d06-c26eafcab67d
+GP2aLowerHalf.p244g_par_hier
+  theorem 8e1e4d12-cf55-569a-9df3-73591d74b2c6, statement by vincentmele; proof: submission fd80f0b8-93a2-48c6-abfc-dd7638e552ed by vincentmele
+  https://prove2.me/theorems/8e1e4d12-cf55-569a-9df3-73591d74b2c6
+GP2aLowerHalf.p244h_core_count_flat
+  theorem 18903327-074a-5d8d-ba43-cb98db5e8631, statement by vincentmele; proof: submission 25850996-a51b-4769-9faf-4b6f55d57fdc by vincentmele
+  https://prove2.me/theorems/18903327-074a-5d8d-ba43-cb98db5e8631
+GP2aLowerHalf.p244h_flat_one_scale
+  theorem 7cd3fade-1c33-5d23-a4e1-9cbd0ca5748f, statement by vincentmele; proof: submission 07691140-cd77-47ef-ab54-2e552161ecfa by vincentmele
+  https://prove2.me/theorems/7cd3fade-1c33-5d23-a4e1-9cbd0ca5748f
+GP2aLowerHalf.p244h_flat_u_near_point
+  theorem ede8162e-4575-556e-9689-6f1939ba483d, statement by vincentmele; proof: submission f5a2e3bd-b454-478d-bf07-fcd562c4716c by vincentmele
+  https://prove2.me/theorems/ede8162e-4575-556e-9689-6f1939ba483d
+GP2aLowerHalf.p244i_divisor_sum
+  theorem 8e1a29d1-0378-56a2-97b0-fe00371572c5, statement by vincentmele; proof: submission 099b7970-3982-464a-878a-a4dd81badd21 by vincentmele
+  https://prove2.me/theorems/8e1a29d1-0378-56a2-97b0-fe00371572c5
+GP2aLowerHalf.p244i_large_prime
+  theorem bc50bbbb-1792-52ca-911c-da76a5d2157d, statement by vincentmele; proof: submission 9b589820-a194-4ca8-a82a-61118c98d8df by vincentmele
+  https://prove2.me/theorems/bc50bbbb-1792-52ca-911c-da76a5d2157d
+GP2aLowerHalf.p244i_mid_range
+  theorem 05b197d1-ba78-5c59-a250-28b6da41d114, statement by vincentmele; proof: submission 3bd2f05e-d6ff-4d85-b940-2dd317e036b9 by vincentmele
+  https://prove2.me/theorems/05b197d1-ba78-5c59-a250-28b6da41d114
+GP2aLowerHalf.p244j_lower_induction
+  theorem 9ab0370a-14a5-53d9-84a9-f1d9c0e77169, statement by vincentmele; proof: submission 2656702d-3dcb-4d32-bd9b-23b0d3c8d36e by vincentmele
+  https://prove2.me/theorems/9ab0370a-14a5-53d9-84a9-f1d9c0e77169
+GP2aLowerHalf.p244j_powersmooth_recursion
+  theorem 230d41fb-935b-526f-8e8e-4bb68c6f5b22, statement by vincentmele; proof: submission e9a31664-ecfd-4fd6-8b74-feb9e3068eab by vincentmele
+  https://prove2.me/theorems/230d41fb-935b-526f-8e8e-4bb68c6f5b22
+GP2aLowerHalf.p244j_smooth_recursion
+  theorem 9de5bca5-8ec5-583a-894f-bd719d2e8152, statement by vincentmele; proof: submission e79ec45b-6618-465a-98bb-12ad596ea427 by vincentmele
+  https://prove2.me/theorems/9de5bca5-8ec5-583a-894f-bd719d2e8152
+GP2aLowerHalf.p244j_theta_lower
+  theorem 3729a01a-86df-5e88-9dd3-8014ecf29d9c, statement by vincentmele; proof: submission 8c2bd82c-08bc-4eaa-8fda-8dbd15d890b0 by vincentmele
+  https://prove2.me/theorems/3729a01a-86df-5e88-9dd3-8014ecf29d9c
+GP2aLowerHalf.p244j_theta_upper
+  theorem 63497858-5d96-5a1e-a9f3-ff8e6d37b57b, statement by vincentmele; proof: submission 92166bc0-34cb-4a94-933c-6652eb338942 by vincentmele
+  https://prove2.me/theorems/63497858-5d96-5a1e-a9f3-ff8e6d37b57b
+GP2aLowerHalf.p244j_upper_induction
+  theorem 6c6ce99f-281d-50cc-b246-f4df24b5b19d, statement by vincentmele; proof: submission 497b0679-7e56-407d-86e0-7c274f1f2d4a by vincentmele
+  https://prove2.me/theorems/6c6ce99f-281d-50cc-b246-f4df24b5b19d
+GP2aLowerHalf.powersmooth_count
+  theorem fda95fc2-f6ca-5035-8896-7da031a2b020, statement by vincentmele; proof: submission c01262ce-3189-41ea-9630-cc8e7dd693cb by vincentmele
+  https://prove2.me/theorems/fda95fc2-f6ca-5035-8896-7da031a2b020
+GP2aLowerHalf.rankin_lambda_sum
+  theorem 55ad6f16-8f64-559e-a6b3-85253730eba7, statement by vincentmele; proof: submission ec20c2bd-afc8-4c8a-a85f-b3ebb0f14b3c by vincentmele
+  https://prove2.me/theorems/55ad6f16-8f64-559e-a6b3-85253730eba7
+GP2aLowerHalf.small_lambda_lower_U
+  theorem ad9a6ce7-e916-5709-b4b7-ba6443b44d23, statement by vincentmele; proof: submission 2fb00dd6-64d2-4cfe-a5b0-61f2ee567c34 by vincentmele
+  https://prove2.me/theorems/ad9a6ce7-e916-5709-b4b7-ba6443b44d23
+GP2aLowerHalf.small_lambda_upper
+  theorem e3cf9b60-ed7e-547d-964b-05ee68335ce5, statement by vincentmele; proof: submission b9ce84d5-33f8-4fd4-a987-7a18961a6ca4 by vincentmele
+  https://prove2.me/theorems/e3cf9b60-ed7e-547d-964b-05ee68335ce5
+GP2aLowerHalf.supply_korselt_modulus
+  theorem 385130a7-4aa2-54b4-8ca2-b3c279b9f72a, statement by vincentmele; proof: submission 9b08f3fd-733e-4ff5-af8f-c9cbb73eda88 by vincentmele
+  https://prove2.me/theorems/385130a7-4aa2-54b4-8ca2-b3c279b9f72a
+GP2aLowerHalf.two_scales_count
+  theorem 4d935b73-827b-56d4-a84c-bc484b7de45d, statement by vincentmele; proof: submission e9c8b6db-2f02-4603-b470-269686b84f3a by vincentmele
+  https://prove2.me/theorems/4d935b73-827b-56d4-a84c-bc484b7de45d
+GP2aLowerHalf.upper_bound_three_classes
+  theorem b057769d-8a85-5c18-9bb5-e6fff970cba7, statement by vincentmele; proof: submission a5c0c2e0-4beb-4aab-a071-f8b5c478bfa5 by vincentmele
+  https://prove2.me/theorems/b057769d-8a85-5c18-9bb5-e6fff970cba7
 GRH.nonprincipal_corrected_prime_ramp_mellin_inversion_of_zero_free
   theorem d79e18ee-fc32-4c3c-bf2e-8f5561a90c14, statement by GeorgeCoote; proof: submission bfa5d620-a662-4b4c-8d9f-a1649986ea24 by Yi
   https://prove2.me/theorems/d79e18ee-fc32-4c3c-bf2e-8f5561a90c14
@@ -729,6 +991,237 @@ HigherCarmichael.rigid_count_every_order
 HigherCarmichael.rigid_order_three_count
   theorem dc39d492-726b-55b4-851f-ff49d0cb99ff, statement by vincentmele; proof: submission 05e5e51c-0c45-4dc7-9ea4-76f4e1d6951d by vincentmele
   https://prove2.me/theorems/dc39d492-726b-55b4-851f-ff49d0cb99ff
+L2MinusVanishing.cor_2_5
+  theorem 70fecee6-2b97-58c0-9036-147c76ccab57, statement by vincentmele; proof: submission d57cddf4-17bd-4524-8469-05a9f7aa55bf by vincentmele
+  https://prove2.me/theorems/70fecee6-2b97-58c0-9036-147c76ccab57
+L2MinusVanishing.fs_lemma_14
+  theorem 88558f87-8dc9-5c00-a630-fb59bba43e4e, statement by vincentmele; proof: submission 1f5ba041-4ed6-43c9-985a-187d93b6328d by vincentmele
+  https://prove2.me/theorems/88558f87-8dc9-5c00-a630-fb59bba43e4e
+L2MinusVanishing.fs_lemma_15
+  theorem 1f58a4fd-3683-5d2e-8ecd-d793b1c453a8, statement by vincentmele; proof: submission 73584f84-d692-4499-86fe-9543611634da by vincentmele
+  https://prove2.me/theorems/1f58a4fd-3683-5d2e-8ecd-d793b1c453a8
+L2MinusVanishing.fs_prop_8
+  theorem 6b50a53c-4a54-56a9-9bfb-c0825ca69277, statement by vincentmele; proof: submission bb934d87-d621-42ab-8ee1-247e694c456d by vincentmele
+  https://prove2.me/theorems/6b50a53c-4a54-56a9-9bfb-c0825ca69277
+L2MinusVanishing.fs_theorem_16
+  theorem ab479a83-7cca-5d87-ae4e-3a992e15d718, statement by vincentmele; proof: submission f509c428-854e-485e-8ee2-2f091ceedeef by vincentmele
+  https://prove2.me/theorems/ab479a83-7cca-5d87-ae4e-3a992e15d718
+L2MinusVanishing.hr_eq_3_52_instance
+  theorem cf027112-cdbd-599c-8661-9582af29d4d5, statement by vincentmele; proof: submission 7f03ec8a-a665-4b64-be18-d85077124cf6 by vincentmele
+  https://prove2.me/theorems/cf027112-cdbd-599c-8661-9582af29d4d5
+L2MinusVanishing.kappa0_bounds
+  theorem a596f99c-e8e0-5e80-a048-964f35093545, statement by vincentmele; proof: submission cf29aa34-8807-4737-b5cb-38433ef6bc2c by vincentmele
+  https://prove2.me/theorems/a596f99c-e8e0-5e80-a048-964f35093545
+L2MinusVanishing.lemma_2_2_expansion
+  theorem 63b2622a-805f-52e9-8eea-558733a0f593, statement by vincentmele; proof: submission 500fad14-abfe-4ce6-a406-2f26a62090b3 by vincentmele
+  https://prove2.me/theorems/63b2622a-805f-52e9-8eea-558733a0f593
+L2MinusVanishing.lemma_2_3_local_factors
+  theorem 6f4210fc-a96c-56f6-a54a-1515a89dc0ad, statement by vincentmele; proof: submission 27e4af36-587d-4fec-888c-ba1c342fbffc by vincentmele
+  https://prove2.me/theorems/6f4210fc-a96c-56f6-a54a-1515a89dc0ad
+L2MinusVanishing.lemma_4_2_fundamental_lemma
+  theorem b930f034-1d60-535b-afeb-69df87048dcd, statement by vincentmele; proof: submission 168f24d3-3591-4dec-9368-d9fad05282fa by vincentmele
+  https://prove2.me/theorems/b930f034-1d60-535b-afeb-69df87048dcd
+L2MinusVanishing.lemma_4_3_bombieri_instance
+  theorem e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0, statement by vincentmele; proof: submission 96a79acc-6153-4cdb-8666-3e6f53b96a85 by vincentmele
+  https://prove2.me/theorems/e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0
+L2MinusVanishing.lemma_4_4_brun_titchmarsh
+  theorem fe24d97a-df52-5459-bad7-64d01a79633d, statement by vincentmele; proof: submission 43cc8b11-f3b0-4fda-941e-211dbe5c934b by vincentmele
+  https://prove2.me/theorems/fe24d97a-df52-5459-bad7-64d01a79633d
+L2MinusVanishing.lemma_4_5_kappa_limit
+  theorem f9e4fade-a022-59b0-a6c5-d3291c148639, statement by vincentmele; proof: submission 2c3ba70f-56f7-46f8-a11a-7882471369ec by vincentmele
+  https://prove2.me/theorems/f9e4fade-a022-59b0-a6c5-d3291c148639
+L2MinusVanishing.lemma_4_5_siegel_walfisz_pi
+  theorem f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c, statement by vincentmele; proof: submission 284c5dfd-0a9e-4b3d-8722-e4db1cb03b73 by vincentmele
+  https://prove2.me/theorems/f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c
+L2MinusVanishing.lemma_4_6_bt_sum
+  theorem b47c383e-2cee-52e9-ab48-62585e3ffa6e, statement by vincentmele; proof: submission bb6e09f1-24d0-472f-81fa-4664e7f3ee93 by vincentmele
+  https://prove2.me/theorems/b47c383e-2cee-52e9-ab48-62585e3ffa6e
+L2MinusVanishing.lemma_4_8_key_step
+  theorem de1a978f-0031-5130-9d11-3441f50c4ae8, statement by vincentmele; proof: submission aa3dfe0a-b811-474e-9368-cf7a8f78d031 by vincentmele
+  https://prove2.me/theorems/de1a978f-0031-5130-9d11-3441f50c4ae8
+L2MinusVanishing.lemma_5_1_family_qmP
+  theorem 0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7, statement by vincentmele; proof: submission 4be2ea1b-48d5-478f-b951-908f0dc1d0a4 by vincentmele
+  https://prove2.me/theorems/0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7
+L2MinusVanishing.lemma_5_1_siegel_walfisz
+  theorem 8c28f1ed-797c-5a62-964c-d991996bbb38, statement by vincentmele; proof: submission 8aaeb62e-05d1-41f9-9073-53252d9a2b76 by vincentmele
+  https://prove2.me/theorems/8c28f1ed-797c-5a62-964c-d991996bbb38
+L2MinusVanishing.lemma_5_3_family
+  theorem 395de0d3-2670-5011-80dd-58ab5f7e22af, statement by vincentmele; proof: submission 39e77049-9ebb-460e-8b93-6c77d51e2e12 by vincentmele
+  https://prove2.me/theorems/395de0d3-2670-5011-80dd-58ab5f7e22af
+L2MinusVanishing.lemma_6_1_key_step
+  theorem 9713b39a-30ff-525f-bd8c-66db8691a954, statement by vincentmele; proof: submission e871cb80-2647-4257-a5de-71cae129a781 by vincentmele
+  https://prove2.me/theorems/9713b39a-30ff-525f-bd8c-66db8691a954
+L2MinusVanishing.p245a_crt_sum
+  theorem 08b6cf22-e010-5632-a394-330a3acfdaa1, statement by vincentmele; proof: submission 702ae0ca-2c2a-45b2-abe6-f1a96fc59671 by vincentmele
+  https://prove2.me/theorems/08b6cf22-e010-5632-a394-330a3acfdaa1
+L2MinusVanishing.p245a_field_count
+  theorem 8e8ef222-ecf8-5e5c-be33-073b58788a5b, statement by vincentmele; proof: submission bff444cb-a702-4086-83b7-7fb75307bc79 by vincentmele
+  https://prove2.me/theorems/8e8ef222-ecf8-5e5c-be33-073b58788a5b
+L2MinusVanishing.p245a_inert_count
+  theorem 44c0210d-4958-564c-a40a-f379e496f50b, statement by vincentmele; proof: submission 4849fb71-b418-47d6-a0c8-000914ec9ff5 by vincentmele
+  https://prove2.me/theorems/44c0210d-4958-564c-a40a-f379e496f50b
+L2MinusVanishing.p245a_inert_omega
+  theorem 76ff3141-2119-5447-a136-e9951f92c782, statement by vincentmele; proof: submission bafd0d5b-a7d9-4b24-819b-a9b3c2995edd by vincentmele
+  https://prove2.me/theorems/76ff3141-2119-5447-a136-e9951f92c782
+L2MinusVanishing.p245a_jacobi_factor
+  theorem bc7f4566-63dd-5ad0-b508-36762239eb98, statement by vincentmele; proof: submission 68843831-dd9c-4da9-8fc7-c5ff99aa7948 by vincentmele
+  https://prove2.me/theorems/bc7f4566-63dd-5ad0-b508-36762239eb98
+L2MinusVanishing.p245a_local_iff
+  theorem e2d2fae9-99eb-5b80-a417-3255c9591f6b, statement by vincentmele; proof: submission e7c1d32a-8dd1-43c1-bd0d-51fca5ac7160 by vincentmele
+  https://prove2.me/theorems/e2d2fae9-99eb-5b80-a417-3255c9591f6b
+L2MinusVanishing.p245a_range_card
+  theorem b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57, statement by vincentmele; proof: submission 5fccff48-bf55-40a0-8336-53a71c503297 by vincentmele
+  https://prove2.me/theorems/b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57
+L2MinusVanishing.p245a_split_count
+  theorem 98e5d729-53e0-55d3-9bd5-b2c43caf4274, statement by vincentmele; proof: submission 06212e61-bfbf-4b4c-b7bc-351f1a38a941 by vincentmele
+  https://prove2.me/theorems/98e5d729-53e0-55d3-9bd5-b2c43caf4274
+L2MinusVanishing.p245a_sqrt_lift
+  theorem 1973f957-81e5-5cb9-87da-b0fcb106a83d, statement by vincentmele; proof: submission 9f0998b5-0d01-4718-a004-8a8bdfcfbf72 by vincentmele
+  https://prove2.me/theorems/1973f957-81e5-5cb9-87da-b0fcb106a83d
+L2MinusVanishing.p245a_torsion_bij
+  theorem 1739220e-dc5c-5766-9737-09e8597a1b58, statement by vincentmele; proof: submission 51d3deba-712d-4a64-81dd-15c289d0e564 by vincentmele
+  https://prove2.me/theorems/1739220e-dc5c-5766-9737-09e8597a1b58
+L2MinusVanishing.p245a_unit_iff
+  theorem 3499c62d-2574-5619-9acb-07d4b534f292, statement by vincentmele; proof: submission d6af2249-8216-4272-ab23-a3337a6abd28 by vincentmele
+  https://prove2.me/theorems/3499c62d-2574-5619-9acb-07d4b534f292
+L2MinusVanishing.p245b_uv_basic
+  theorem b7980244-d0a5-5b61-8cd4-978bda4bb8fd, statement by vincentmele; proof: submission 580712c5-15d3-4764-9e7d-b0445f801570 by vincentmele
+  https://prove2.me/theorems/b7980244-d0a5-5b61-8cd4-978bda4bb8fd
+L2MinusVanishing.p245d_euler_gamma
+  theorem 23712509-b23d-54d9-9d1a-0e26436b5e02, statement by vincentmele; proof: submission 3fb7a97c-9b7b-4ceb-b7b5-71973c9755a8 by vincentmele
+  https://prove2.me/theorems/23712509-b23d-54d9-9d1a-0e26436b5e02
+L2MinusVanishing.p245d_hr_finite
+  theorem 3fa9c2bf-9654-5cd9-84b6-f580df9137c0, statement by vincentmele; proof: submission 0e99b431-9b62-4dfb-b253-1e0ae1cbf8fc by vincentmele
+  https://prove2.me/theorems/3fa9c2bf-9654-5cd9-84b6-f580df9137c0
+L2MinusVanishing.p245d_kappa_multipliable
+  theorem c582f877-436b-5940-8293-9ba58f281163, statement by vincentmele; proof: submission 7f9c29fa-ed58-42df-8599-9fe38e961930 by vincentmele
+  https://prove2.me/theorems/c582f877-436b-5940-8293-9ba58f281163
+L2MinusVanishing.p245d_kappa_prod_hi
+  theorem 83570922-b335-5f49-94ff-d91dcabc0521, statement by vincentmele; proof: submission d866ca53-7c56-4b39-b76e-784928600746 by vincentmele
+  https://prove2.me/theorems/83570922-b335-5f49-94ff-d91dcabc0521
+L2MinusVanishing.p245d_kappa_prod_lo
+  theorem 3bb77d2c-6779-531d-a154-fa63a32d41b6, statement by vincentmele; proof: submission 7fc6c604-7d20-4082-900b-6b0aa41197dd by vincentmele
+  https://prove2.me/theorems/3bb77d2c-6779-531d-a154-fa63a32d41b6
+L2MinusVanishing.p245e_fl_blocks
+  theorem efe6035b-f37a-5612-9133-6a350a53a878, statement by vincentmele; proof: submission 1296a104-ba48-4eb4-8ac6-4202d02fdaba by vincentmele
+  https://prove2.me/theorems/efe6035b-f37a-5612-9133-6a350a53a878
+L2MinusVanishing.p245e_fl_bonf
+  theorem 06606e80-7782-5704-a5dd-d59d107e05da, statement by vincentmele; proof: submission d344f2a8-935e-4d80-bb52-a2d0eae0cdb1 by vincentmele
+  https://prove2.me/theorems/06606e80-7782-5704-a5dd-d59d107e05da
+L2MinusVanishing.p245e_fl_comb
+  theorem 91df7f57-0308-5663-9786-8a2a556ef862, statement by vincentmele; proof: submission ef6aa087-2136-4742-9696-8b9211c0330c by vincentmele
+  https://prove2.me/theorems/91df7f57-0308-5663-9786-8a2a556ef862
+L2MinusVanishing.p245e_fl_core
+  theorem 691cccfb-e2a7-52b3-b813-d88c7fd5e2c3, statement by vincentmele; proof: submission b312a871-e992-4a2d-b697-5bada479740d by vincentmele
+  https://prove2.me/theorems/691cccfb-e2a7-52b3-b813-d88c7fd5e2c3
+L2MinusVanishing.p245e_fl_main
+  theorem 1918fba7-a150-50f7-987a-090fce3aa619, statement by vincentmele; proof: submission e581e4a6-acce-4d32-9b56-89c3ce9f8abb by vincentmele
+  https://prove2.me/theorems/1918fba7-a150-50f7-987a-090fce3aa619
+L2MinusVanishing.p245e_fl_param
+  theorem 0b8a03c5-4d71-5315-98e9-572e31cbef23, statement by vincentmele; proof: submission 369d2590-7c76-41eb-8664-0c9bf63e7b42 by vincentmele
+  https://prove2.me/theorems/0b8a03c5-4d71-5315-98e9-572e31cbef23
+L2MinusVanishing.p245e_fl_polylog
+  theorem 3faa7dea-1e34-58ac-bf21-55ce67f1de7d, statement by vincentmele; proof: submission ccd736d8-e84f-4cfb-ab86-cf6666c67d7a by vincentmele
+  https://prove2.me/theorems/3faa7dea-1e34-58ac-bf21-55ce67f1de7d
+L2MinusVanishing.p245e_fl_rankin
+  theorem 708462d5-deab-5bae-8ec5-9ce3e35b8804, statement by vincentmele; proof: submission ceb13663-ecf3-4f14-b4f7-3ea5cb36691a by vincentmele
+  https://prove2.me/theorems/708462d5-deab-5bae-8ec5-9ce3e35b8804
+L2MinusVanishing.p245e_fl_rem
+  theorem 1da9425f-4517-5a99-a91a-7219635eac32, statement by vincentmele; proof: submission a44c1f75-2f5b-4da3-86ef-20104c7fbaff by vincentmele
+  https://prove2.me/theorems/1da9425f-4517-5a99-a91a-7219635eac32
+L2MinusVanishing.p245e_fl_sift
+  theorem 48a9433c-c2df-5a0a-a798-fe6636faef35, statement by vincentmele; proof: submission c77fecb9-0e3b-4429-82b9-57aebfa0b6fe by vincentmele
+  https://prove2.me/theorems/48a9433c-c2df-5a0a-a798-fe6636faef35
+L2MinusVanishing.p245e_fl_upper
+  theorem 452beff1-7e5f-51d5-92eb-bc5ad5b535e7, statement by vincentmele; proof: submission 210f3606-6250-40b5-bf24-355e12b5dd09 by vincentmele
+  https://prove2.me/theorems/452beff1-7e5f-51d5-92eb-bc5ad5b535e7
+L2MinusVanishing.p245e_fl_w
+  theorem 247c7867-7d33-59be-955c-cd574b75e91f, statement by vincentmele; proof: submission 4b6b18e4-7dfb-4b9e-bcab-9929bc1d7ac6 by vincentmele
+  https://prove2.me/theorems/247c7867-7d33-59be-955c-cd574b75e91f
+L2MinusVanishing.p245e_li_facts
+  theorem 3cf73688-62ff-5290-bb0a-67e0a52d6031, statement by vincentmele; proof: submission c6842b2c-987e-4d46-9a17-c84c25da2be1 by vincentmele
+  https://prove2.me/theorems/3cf73688-62ff-5290-bb0a-67e0a52d6031
+L2MinusVanishing.p245e_shifted_r0
+  theorem fedeedba-431f-5403-b1ad-33090a82f14c, statement by vincentmele; proof: submission a0be7c6f-6e85-4116-8d04-3434f9490fe5 by vincentmele
+  https://prove2.me/theorems/fedeedba-431f-5403-b1ad-33090a82f14c
+L2MinusVanishing.p245e_shifted_r1
+  theorem b9985110-3f3d-577e-bf81-a76648c6719f, statement by vincentmele; proof: submission f88f773a-3689-46ea-a758-d97a5f1efa83 by vincentmele
+  https://prove2.me/theorems/b9985110-3f3d-577e-bf81-a76648c6719f
+L2MinusVanishing.p245e_shifted_setup
+  theorem add2a4c1-8870-5483-8ff9-b08e1036f24d, statement by vincentmele; proof: submission b8a02092-29a0-45b5-af28-bb75ff353e2e by vincentmele
+  https://prove2.me/theorems/add2a4c1-8870-5483-8ff9-b08e1036f24d
+L2MinusVanishing.p245e_sift_bound
+  theorem 2fe1d241-3f9e-5a2c-875a-41422089d028, statement by vincentmele; proof: submission adfe3861-c3d0-46b4-a36a-50f58d14b5ea by vincentmele
+  https://prove2.me/theorems/2fe1d241-3f9e-5a2c-875a-41422089d028
+L2MinusVanishing.p245f_abel
+  theorem 4c07ff4c-1549-5082-ae5e-f0ea06447e36, statement by vincentmele; proof: submission f8149ecd-6428-4885-969c-ae9f45d282cc by vincentmele
+  https://prove2.me/theorems/4c07ff4c-1549-5082-ae5e-f0ea06447e36
+L2MinusVanishing.p245f_n2_cover
+  theorem 4f061b92-fa92-51bf-9fea-d7ec60b870f2, statement by vincentmele; proof: submission 28d5856b-4bf2-4491-9d08-e16c1495c6c0 by vincentmele
+  https://prove2.me/theorems/4f061b92-fa92-51bf-9fea-d7ec60b870f2
+L2MinusVanishing.p245f_n2_sums
+  theorem 14790109-903b-5ad5-8612-9664a3f0bc0e, statement by vincentmele; proof: submission 92cad135-96e5-4bad-85c6-51625375a505 by vincentmele
+  https://prove2.me/theorems/14790109-903b-5ad5-8612-9664a3f0bc0e
+L2MinusVanishing.p245h_chernoff_markov
+  theorem 0a7e7149-27a1-596c-9cc4-6689fc25d5a1, statement by vincentmele; proof: submission 85d3113c-c81f-4cc3-adcb-949f33cd158e by vincentmele
+  https://prove2.me/theorems/0a7e7149-27a1-596c-9cc4-6689fc25d5a1
+L2MinusVanishing.p245h_rankin_ratio
+  theorem 8fe83b05-b005-5481-8d22-540fc5f3c1ce, statement by vincentmele; proof: submission 710e1d8d-e3dd-41e2-9146-fe8cb1522a33 by vincentmele
+  https://prove2.me/theorems/8fe83b05-b005-5481-8d22-540fc5f3c1ce
+L2MinusVanishing.p245h_rankin_split
+  theorem cc7e0a00-7998-57b1-bc02-b76f4124bc12, statement by vincentmele; proof: submission 42c50093-468d-49f4-8743-c6a235ac68ee by vincentmele
+  https://prove2.me/theorems/cc7e0a00-7998-57b1-bc02-b76f4124bc12
+L2MinusVanishing.p245j_abel_upper
+  theorem b7c50742-a7bd-591d-bbac-a6e9784d6a4f, statement by vincentmele; proof: submission 622f55d9-fb10-409f-a89b-17458e48d326 by vincentmele
+  https://prove2.me/theorems/b7c50742-a7bd-591d-bbac-a6e9784d6a4f
+L2MinusVanishing.p245j_ap_window
+  theorem f3279ec0-80bc-523d-8b11-970cfdef0554, statement by vincentmele; proof: submission a3facea3-fee8-4175-8c64-d195311b2079 by vincentmele
+  https://prove2.me/theorems/f3279ec0-80bc-523d-8b11-970cfdef0554
+L2MinusVanishing.p245j_bracket
+  theorem 18f33366-6564-5a61-9e5c-8cf3530a7753, statement by vincentmele; proof: submission 91da3dfa-ddf8-46d9-942f-96867789dc8c by vincentmele
+  https://prove2.me/theorems/18f33366-6564-5a61-9e5c-8cf3530a7753
+L2MinusVanishing.p245j_crt_class
+  theorem 1cb0cddd-5806-5eb0-9cd1-7d232dbe6d73, statement by vincentmele; proof: submission 644db50b-6595-4ac4-a665-ac4ff2cd5a0b by vincentmele
+  https://prove2.me/theorems/1cb0cddd-5806-5eb0-9cd1-7d232dbe6d73
+L2MinusVanishing.p245j_li_bounds
+  theorem 98c472fc-fb58-5aa6-861d-ddb3c155cd78, statement by vincentmele; proof: submission 79e9909a-40cc-448b-8416-6ecbeac5eb4a by vincentmele
+  https://prove2.me/theorems/98c472fc-fb58-5aa6-861d-ddb3c155cd78
+L2MinusVanishing.p245j_pcount
+  theorem 5c48379d-8142-538b-a2f7-c1a9dbd7a206, statement by vincentmele; proof: submission 7c719b8b-b18a-48a7-9901-a07a227007c9 by vincentmele
+  https://prove2.me/theorems/5c48379d-8142-538b-a2f7-c1a9dbd7a206
+L2MinusVanishing.p245j_qw_bounds
+  theorem 5a312c71-cdbe-572c-ab7b-21eedd06b907, statement by vincentmele; proof: submission 56980cbf-fd04-45cb-8afe-2d30617bfa41 by vincentmele
+  https://prove2.me/theorems/5a312c71-cdbe-572c-ab7b-21eedd06b907
+L2MinusVanishing.p245j_v1_lower
+  theorem 6f731b2f-2a47-5c46-8217-da82327951a6, statement by vincentmele; proof: submission 5592ea27-e245-4e00-9e6c-6f46360678dd by vincentmele
+  https://prove2.me/theorems/6f731b2f-2a47-5c46-8217-da82327951a6
+L2MinusVanishing.p245k_crt
+  theorem 3223a617-4eb4-523b-9560-03c4a5082ca4, statement by vincentmele; proof: submission e6799f0e-453b-4da9-a987-f3dbd2911d2f by vincentmele
+  https://prove2.me/theorems/3223a617-4eb4-523b-9560-03c4a5082ca4
+L2MinusVanishing.p245k_smooth_sum
+  theorem 10000e4b-f180-50e2-9097-bc59e889a79c, statement by vincentmele; proof: submission 1e602cb3-976b-4d70-980e-328f3e7cd226 by vincentmele
+  https://prove2.me/theorems/10000e4b-f180-50e2-9097-bc59e889a79c
+L2MinusVanishing.p245k_sum_types
+  theorem 321049bb-22c8-5b18-852c-ef82be678e43, statement by vincentmele; proof: submission 3b6747f9-7056-46f1-b903-ecfeb623d335 by vincentmele
+  https://prove2.me/theorems/321049bb-22c8-5b18-852c-ef82be678e43
+L2MinusVanishing.p245k_type_exists
+  theorem 0339f8d7-dadc-5aed-b579-fcb6ae6a5b6b, statement by vincentmele; proof: submission acaaf39b-583c-4bdc-9e35-4d8ce04dae95 by vincentmele
+  https://prove2.me/theorems/0339f8d7-dadc-5aed-b579-fcb6ae6a5b6b
+L2MinusVanishing.p245m_prog_sift
+  theorem d8116c2e-3b7e-549c-9a32-5ecd8b4cb3aa, statement by vincentmele; proof: submission 3cda4c09-a445-4dcd-866e-252bd9987ed9 by vincentmele
+  https://prove2.me/theorems/d8116c2e-3b7e-549c-9a32-5ecd8b4cb3aa
+L2MinusVanishing.prop_3_1_density
+  theorem effaa358-570e-5bf8-b567-4cbe2a673843, statement by vincentmele; proof: submission 4a2ebaa2-6e72-49d0-8efd-0e791b8b5704 by vincentmele
+  https://prove2.me/theorems/effaa358-570e-5bf8-b567-4cbe2a673843
+L2MinusVanishing.thm_1_2_mod12
+  theorem 3be1f904-a8a4-5ff4-bb75-a12b4ca8915c, statement by vincentmele; proof: submission dfeb250f-a228-4434-9d69-8b52ce1be90b by vincentmele
+  https://prove2.me/theorems/3be1f904-a8a4-5ff4-bb75-a12b4ca8915c
+L2MinusVanishing.thm_2_1_product_formula
+  theorem 5805378b-c0f7-55ec-a17c-6fa69db0a052, statement by vincentmele; proof: submission f78c1245-48dc-43a4-bf8a-515009649d16 by vincentmele
+  https://prove2.me/theorems/5805378b-c0f7-55ec-a17c-6fa69db0a052
+L2MinusVanishing.thm_2_4_criterion
+  theorem cf8547a5-c561-53c6-ac65-caf857899b8e, statement by vincentmele; proof: submission aa0c50c4-d86a-4f05-b27a-a2f6a00c5537 by vincentmele
+  https://prove2.me/theorems/cf8547a5-c561-53c6-ac65-caf857899b8e
 LandauCriterion.psi_error_of_riemannHypothesis
   theorem 8cd00085-996d-4be2-af04-f32cf7d00bf0, statement by pitimespi; proof: submission af6f4d11-139e-41ce-b643-70975f96f6bd by pitimespi
   https://prove2.me/theorems/8cd00085-996d-4be2-af04-f32cf7d00bf0
@@ -984,6 +1477,10 @@ FCG_Data_Nat_Prime_Composite
   definition 207a3354-0299-58ac-ac7b-d6da4e3d80bd, by Meshaal Alenezi
 FCG_NumberTheory_Carmichael
   definition c1b0900a-b650-5d1b-b300-c51c16d435cd, by Meshaal Alenezi
+GP2aLowerHalf
+  definition 88c32277-b81e-5df6-9c80-cb0f8044dafb, by vincentmele
+GP2aLowerHalfV2
+  definition 992d9b63-7147-551e-aba0-e03d4c45edb7, by vincentmele
 Helfgott_ArcCounting
   definition d8f281fd-86ea-4bd4-9242-bb2be9fd3b1b, by raresbuhai
 Helfgott_MinorTotalNumerics
@@ -996,6 +1493,10 @@ Helfgott_WeightedCounting
   definition efbb429d-4b5d-4867-b8cc-58c6c4781548, by raresbuhai
 HigherCarmichael
   definition 1c5682b6-9964-5a1e-bd45-bec78e37d26f, by vincentmele
+L2MinusVanishing
+  definition 3b356d31-0b96-54a5-94a1-0633fd9b9e68, by vincentmele
+L2MinusVanishingV2
+  definition 7810952e-6ed0-535b-9345-902c3d73b306, by vincentmele
 NearCubicPrimality_Parameters
   definition 19a551e6-12d0-52fa-9291-1f20a259bc8f, by Chengu Wang
 P2M_Util [pre-2026-09-24]
@@ -1048,6 +1549,8 @@ V2T8_S1Lemma
   definition 654067d0-a964-5e48-b4a2-49d041244ca1, by Barry_Wu
 V2T9_T2Defs
   definition 5c214709-49d3-55c5-a94b-fbf875b30543, by Barry_Wu
+WilliamsClasses
+  definition 49765fdb-757a-56ca-b1a5-204fd0dbd09d, by vincentmele
 WilliamsVariants
   definition aeef91b1-990a-59fd-bcb4-17293f11e2b2, by vincentmele
 Zeta23_Analytic_RectangleLogDeriv [pre-2026-09-24]

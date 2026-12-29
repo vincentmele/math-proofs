@@ -1,0 +1,21 @@
+{
+ "theorem_id": "6d621da9-0474-5825-82f9-5577bc99eb50",
+ "theorem_name": "L2MinusVanishing.p245k_decomp",
+ "theorem_title": "The upper bound before the sifting density: V_1(x) is at most the exceptional count plus a sum over R",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245k_decomp : ∃ B x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n    (V1count x : ℝ) ≤ x * Real.exp (-(Lx x ^ 3) / 5) +\n      B * x * ∑ R ∈ (primesIcc5 (y1 x)).powerset, rhoR (y1 x) R *\n        ∏ p ∈ (Finset.Icc 1 ⌊T1 x⌋₊).filter (fun p : ℕ => p ∈ Sprime x R), (1 - 1 / (p : ℝ)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Steps 1 to 3 combined (Section 6). There are an absolute constant $B$ and $x_0$ such that for $x\\ge x_0$, $V_1(x)\\le x\\,e^{-\\mathcal L^3/5}+B\\,x\\sum_{R\\subseteq[5,y_1]}\\varrho(R)\\,\\Pi(R)$, where $\\Pi(R)=\\prod_{p\\in\\mathcal S'(R)}(1-1/p)$. Proof: the counted $n$ with a divisor $d>x^{1/4}$ of $n$ or $n+1$ with $P^+(d)\\le T_1$ number at most $xe^{-\\mathcal L^3/5}$ (Step 1); every other counted $n$ has a type $(R,n_1,\\Lambda)$ (the existence statement), lies in the set counted by the type bound (Step 2), and the pairs $(n_1,\\Lambda)$ arising for a fixed $R$ satisfy the hypotheses of the sum over types (Step 3), whose total is at most $e$.",
+ "created_at": "2026-12-27T03:31:52.203937+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2\nimport Theorems.Thm_L2MinusVanishing_sec6_step1_exceptional\nimport Theorems.Thm_L2MinusVanishing_p245k_type_bound\nimport Theorems.Thm_L2MinusVanishing_p245k_sum_types\nimport Theorems.Thm_L2MinusVanishing_p245k_type_exists",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper_half`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

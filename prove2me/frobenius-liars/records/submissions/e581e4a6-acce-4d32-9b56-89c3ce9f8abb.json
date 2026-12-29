@@ -1,0 +1,14 @@
+{
+ "id": "e581e4a6-acce-4d32-9b56-89c3ce9f8abb",
+ "theorem_id": "1918fba7-a150-50f7-987a-090fce3aa619",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:05:08.113361+00:00",
+ "updated_at": "2026-12-27T10:42:00.767018+00:00",
+ "accepted_at": "2026-12-27T02:09:20.24685+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $T$ be a finite set split into blocks $T_j$ ($j<J$), with weights $0\\le x_p\\le1-1/A_1$ and block sums $\\sum_{p\\in T_j}x_p\\le G$; let $m$ be even and positive, $m_j=m2^j$, $r=eG/m\\le\\frac12$ and $E_r=4e^{A_1G}r^m\\le1$. With $\\mathcal B_j,\\mathcal B_j'$ the Bonferroni sums of [p245e_fl_comb](p2m:theorem/91df7f57-0308-5663-9786-8a2a556ef862) and $W=\\prod_{p\\in T}(1-x_p)$:\n$$\\Bigl|\\prod_j\\mathcal B_j-W\\Bigr|\\le eE_rW,\\qquad\\Bigl|\\prod_j\\mathcal B_j-\\sum_j(\\mathcal B_j-\\mathcal B_j')\\prod_{i\\ne j}\\mathcal B_i-W\\Bigr|\\le eE_rW.$$\n\n**Idea.** Bonferroni on each block, with the first omitted term bounded by $g^n/n!\\le(eg/n)^n$, and a geometric sum over the blocks because the truncation level $m2^j$ grows with $j$.\n\n**Proof.** By [p245e_fl_bonf](p2m:theorem/06606e80-7782-5704-a5dd-d59d107e05da) applied on each block, $\\mathcal B_j=W_j(1+\\eta_j)$ with $W_j=\\prod_{p\\in T_j}(1-x_p)$ and $|\\eta_j|W_j\\le G^{m_j+1}/(m_j+1)!\\le(eG/m_j)^{m_j}\\le r^{m2^j}$, using $g^n/n!\\le(eg/n)^n$ and $m_j=m2^j$. Since $1-x\\ge e^{-A_1x}$ for $0\\le x\\le1-1/A_1$, $W_j\\ge e^{-A_1G}$, so $|\\eta_j|\\le e^{A_1G}r^{m2^j}$. Because $r\\le\\frac12$ the sum $\\sum_j|\\eta_j|$ is a geometric series dominated by $E_r$, and $|\\prod_j(1+\\eta_j)-1|\\le e^{\\sum|\\eta_j|}-1\\le e\\sum_j|\\eta_j|$ when $E_r\\le1$. The second inequality is handled in the same way, the terms $\\mathcal B_j-\\mathcal B_j'$ being the single Bonferroni terms of size at most the same bound.\n\n**Children used.** [p245e_fl_bonf](p2m:theorem/06606e80-7782-5704-a5dd-d59d107e05da).\n\n**Credit.** The sieve results are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Brun's sieve and the fundamental lemma, Theorems 2.1' and 2.5'), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Lemma 4.2. The sieve used here is a block-product form of Brun's sieve (see Halberstam and Richert, *Sieve Methods*, Chapter 2, Brun's sieve, Theorem 2.1'); the Bonferroni inequalities are classical. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_fl_main"
+}

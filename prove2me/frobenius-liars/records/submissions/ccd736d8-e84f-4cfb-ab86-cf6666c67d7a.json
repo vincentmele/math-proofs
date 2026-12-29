@@ -1,0 +1,14 @@
+{
+ "id": "ccd736d8-e84f-4cfb-ab86-cf6666c67d7a",
+ "theorem_id": "3faa7dea-1e34-58ac-bf21-55ce67f1de7d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:22.319351+00:00",
+ "updated_at": "2026-12-27T10:42:01.982677+00:00",
+ "accepted_at": "2026-12-27T01:55:31.024496+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For each natural $m$ there is $M>0$ such that for $y\\ge2$ and every finite set $D$ of squarefree integers $d\\le y$:\n$$\\sum_{d\\in D}\\frac{m^{\\nu(d)}}d\\ \\le\\ M\\log^my .$$\n\n**Idea.** The sum over squarefree $d\\le y$ is at most $\\prod_{p\\le y}(1+m/p)\\le\\prod_{p\\le y}(1-1/p)^{-m}$, and Mertens' product theorem bounds the latter.\n\n**Proof.** Extending the sum from $D$ to all squarefree $d$ with all prime factors $\\le y$ only increases it, and gives $\\prod_{p\\le y}(1+m/p)$. For $m\\ge1$, $1+m/p\\le(1-1/p)^{-m}$ by Bernoulli's inequality. By [Mertens' product theorem](p2m:theorem/fe3358fb-cb55-41dd-b18d-946e48527d97), $\\prod_{p\\le y}(1-1/p)^{-1}\\le c\\log y$ for $y\\ge2$, hence the product is at most $c^m\\log^my$. Take $M=c^m$.\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The input is Mertens' product theorem (platform theorem `ArtinPrimitiveRoots.mertens_product`). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_fl_polylog"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.least_in_class_every_theta`, Prove2Me theorem 8abdaa0c-7c6e-527b-9a89-a5003ea43edb
+  https://prove2.me/theorems/8abdaa0c-7c6e-527b-9a89-a5003ea43edb
+Submission d463eea8-279f-4884-b3e5-7bde4699fc3b by vincentmele,
+  submitted 2026-12-23 06:05 UTC, accepted 2026-12-23 06:06 UTC.
+Statement by vincentmele, published 2026-12-22 21:26 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 06:06 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_least_in_class_every_theta`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.equidistribution`, Prove2Me theorem eb38e7d6-c58e-5b87-b2b1-736e3aa34730
+  https://prove2.me/theorems/eb38e7d6-c58e-5b87-b2b1-736e3aa34730
+Submission 45abbfa8-b7aa-4721-8ecb-bc3817898436 by vincentmele,
+  submitted 2026-12-22 21:25 UTC, accepted 2026-12-22 21:26 UTC.
+Statement by vincentmele, published 2026-12-22 20:39 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 21:26 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_equidistribution`;
+  20 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

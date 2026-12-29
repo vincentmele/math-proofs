@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cp_count`, Prove2Me theorem 711ae822-0d2c-5296-a6a4-b6e4961f5881
+  https://prove2.me/theorems/711ae822-0d2c-5296-a6a4-b6e4961f5881
+Submission d0548502-2ed3-4719-8872-2d993c243dc9 by vincentmele,
+  submitted 2026-12-23 04:48 UTC, accepted 2026-12-23 04:49 UTC.
+Statement by vincentmele, published 2026-12-23 04:40 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 04:49 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cp_count`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ACarmichael_chernoff_binomial_tail

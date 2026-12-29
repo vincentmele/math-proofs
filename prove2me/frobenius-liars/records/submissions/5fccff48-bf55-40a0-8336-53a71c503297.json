@@ -1,0 +1,14 @@
+{
+ "id": "5fccff48-bf55-40a0-8336-53a71c503297",
+ "theorem_id": "b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:16.25536+00:00",
+ "updated_at": "2026-12-27T10:41:51.101133+00:00",
+ "accepted_at": "2026-12-27T01:55:12.086817+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $N\\ge1$ and a predicate $P$ on pairs of residues modulo $N$,\n$$\\#\\{(a,b):0\\le a,b<N,\\ P(a\\bmod N,\\,b\\bmod N)\\}=\\#\\{(\\alpha,\\beta)\\in(\\mathbb Z/N)^2: P(\\alpha,\\beta)\\}.$$\n\n**Idea.** The map $a\\mapsto a \\bmod N$ is a bijection from $\\{0,\\dots,N-1\\}$ onto $\\mathbb Z/N\\mathbb Z$.\n\n**Proof.** The map $(a,b)\\mapsto(a\\bmod N,b\\bmod N)$ from $\\{0,\\dots,N-1\\}^2$ to $(\\mathbb Z/N)^2$ is injective (two numbers below $N$ with the same residue are equal) and both sets have $N^2$ elements, so it is bijective; the count of pairs satisfying $P$ is therefore preserved. The Lean statement uses instance binders, not `Classical`, so that it matches the decidability instances in the definition of the local counts.\n\n**Use.** $L_2^{-+}(n,p)$ and $L_2^{--}(n,p)$ count pairs $0\\le a,b<p^r$; this lemma lets that count be read as a count in $(\\mathbb Z/p^r)^2$.\n\n**Credit.** This statement is a step in the formalisation of `fs_lemma_14`, a result of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002); it is not claimed to appear in that paper in this form. The notion of Frobenius pseudoprime is Grantham's (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). It is used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245a_range_card"
+}

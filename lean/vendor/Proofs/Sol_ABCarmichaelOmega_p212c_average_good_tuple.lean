@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.p212c_average_good_tuple`, Prove2Me theorem 6dd23155-f078-529a-9022-77dcdbcad113
+  https://prove2.me/theorems/6dd23155-f078-529a-9022-77dcdbcad113
+Submission de5d2c17-6162-47ef-9f20-65e21f59429a by vincentmele,
+  submitted 2026-12-25 00:41 UTC, accepted 2026-12-25 00:42 UTC.
+Statement by vincentmele, published 2026-12-25 00:32 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 00:42 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_p212c_average_good_tuple`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 open Real Filter
 open scoped Topology

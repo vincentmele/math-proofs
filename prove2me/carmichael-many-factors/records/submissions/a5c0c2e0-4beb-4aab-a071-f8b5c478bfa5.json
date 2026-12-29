@@ -1,0 +1,14 @@
+{
+ "id": "a5c0c2e0-4beb-4aab-a071-f8b5c478bfa5",
+ "theorem_id": "b057769d-8a85-5c18-9bb5-e6fff970cba7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:36:20.06777+00:00",
+ "updated_at": "2026-12-27T13:42:06.475323+00:00",
+ "accepted_at": "2026-12-27T13:42:06.475323+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement (the display (9.1)).** There is $c:\\mathbb R\\to\\mathbb R$, positive on $(0,1)$ and bounded on compact subsets of $(0,1)$, such that for all $0<\\sigma<1$, real $x\\ge3$, integers $k\\ge1$ and reals $s,t>0$ with $t+s\\le1$ and $x^{s}\\ge2$,\n$$C_k(x)\\le x^{t}+2x^{1-s}+x^{t+s}+(k+1)(1+\\log x)\\,x^{1-t+\\sigma(t+s)}\\exp\\bigl(c(\\sigma)\\,k\\,(\\log x)^{1-\\sigma}\\bigr),$$\nwhere $C_k(x)$ counts Carmichael numbers $n\\le x$ with exactly $k$ prime factors.\n\n**Idea.** Split the Carmichael numbers $n\\le x$ with $k$ prime factors into three classes, as Granville and Pomerance do, and bound each.\n\n**Steps.**\n1. (E0) $n<x^{t}$: at most $x^{t}$ integers.\n2. (E1) $n$ has a prime factor $p>x^{s}$: at most $2x^{1-s}$ numbers, by the private child `GP2aLowerHalf.p244i_large_prime` (here $x^{s}\\ge2$ is used).\n3. (E2) $n\\ge x^{t}$ and every prime factor is at most $x^{s}$: by the private child `GP2aLowerHalf.p244i_mid_range` there are at most $x^{t+s}+x^{1-t}\\sum1/\\lambda(m)$, the sum over squarefree $m\\le x^{t+s}$ with $\\omega(m)\\le k$.\n4. Lemma 9.1 (`GP2aLowerHalf.rankin_lambda_sum`) at $X'=x^{t+s}$, which satisfies $1\\le X'\\le x$ since $0<t+s\\le1$, bounds that sum by $(k+1)(1+\\log X')X'^{\\sigma}\\exp(c(\\sigma)k(\\log x)^{1-\\sigma})$; with $\\log X'\\le\\log x$ and $x^{1-t}X'^{\\sigma}=x^{1-t+\\sigma(t+s)}$ the third class is at most $x^{t+s}$ plus the last term of the display.\n5. Every Carmichael number $n\\le x$ with $k$ prime factors lies in one of the three classes, so adding the three bounds gives the claim.\n\nThe conditions $t+s\\le1$ and $x^{s}\\ge2$ are hypotheses of the display as stated here; the source's display has neither, and they hold in its application.\n\n**Credit.** This is the display (9.1) in the proof of Theorem 1.9 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), whose argument follows the proof of Theorem 7 of Granville and Pomerance, *Two contradictory conjectures concerning Carmichael numbers*, Math. Comp. 71 (2002), 883–908 (the source's reference [GP]) with two parameters $s,t$ in place of theirs, and uses its Lemma 9.1 (a Rankin bound) in place of their estimate for $\\sum1/\\lambda(m)$. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.upper_bound_three_classes"
+}

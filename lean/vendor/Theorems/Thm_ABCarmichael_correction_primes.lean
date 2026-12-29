@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.correction_primes`, Prove2Me theorem cf85a0b4-0bbc-5c64-a4f6-f79e13cea612
+  https://prove2.me/theorems/cf85a0b4-0bbc-5c64-a4f6-f79e13cea612
+Statement by vincentmele, published 2026-12-22 20:38 UTC.
+Proof used: accepted submission 64aec53f-fb1d-4c0c-a835-fefde617ae03 by vincentmele,
+  submitted 2026-12-23 05:26 UTC, accepted 2026-12-23 05:27 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_correction_primes.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-22 20:38 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_correction_primes`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

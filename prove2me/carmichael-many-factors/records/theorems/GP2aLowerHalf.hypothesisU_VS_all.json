@@ -1,0 +1,20 @@
+{
+ "theorem_id": "96b0d3d1-b736-5094-bc8f-9710f30bf35d",
+ "theorem_name": "GP2aLowerHalf.hypothesisU_VS_all",
+ "theorem_title": "Proposition 5.3: Hypothesis U implies $\\mathrm{VS}(B)$ for every $B>1$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem hypothesisU_VS_all (hU : HypothesisU) (B : ℝ) (hB : 1 < B) : VS B := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume Pollack's Hypothesis U. Then for every real $B>1$ the hypothesis $\\mathrm{VS}(B)$ holds: for every $c>0$ there is $Y(c)$ such that\n$$|\\mathcal S(Y,(\\log Y)^{B})|\\ge Y^{1-1/B-c}\\qquad\\text{for every real }Y\\ge Y(c).$$\n\nThe source uses it for $1<B<2$ only, for the passengers in the proof of Theorem 1.8; its proof uses Hypothesis U at $x=Y$ and the unconditional upper bound of Lemma 2.9 at $\\sqrt Y$.\n\n**Formalization Note** `HypothesisU` and `VS` are those of `Def_GP2aLowerHalf`. For $B>2$ this is Proposition 5.2.",
+ "created_at": "2026-12-27T02:18:40.703957+00:00",
+ "vote_count": 0,
+ "tags": [
+  "number-theory",
+  "smooth-numbers"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Proposition 5.3, p. 19. Hypothesis U: P. Pollack, *Small values of Carmichael's $\\lambda$-function*, preprint, arXiv:2606.19132v1 (17 June 2026), p. 3, https://arxiv.org/abs/2606.19132.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

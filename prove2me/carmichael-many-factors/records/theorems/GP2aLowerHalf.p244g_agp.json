@@ -1,0 +1,20 @@
+{
+ "theorem_id": "db168f2e-aaab-529a-92a8-b41f22177a07",
+ "theorem_name": "GP2aLowerHalf.p244g_agp",
+ "theorem_title": "The supply of Alford, Granville and Pomerance at level theta",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_agp (θ B ε : ℝ) (hθ₀ : 0 < θ) (hθ₁ : θ < 1) (hB : 1 < B) (hAP : APStarB θ B)\n    (hε₀ : 0 < ε) (hε₁ : ε < 1) :\n    ∃ Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∃ h : ℕ, 1 ≤ h ∧ (h : ℝ) ≤ Y ^ (1 - θ * (1 - ε)) ∧ ∃ P : Finset ℕ,\n      (∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y ∧ (p - 1) ∣ h * lcmUpTo (Real.log Y ^ B)) ∧\n      Y ^ (θ * (1 - 1 / B) - 3 * ε) ≤ P.card := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The supply of Alford, Granville and Pomerance at level $\\theta$. Let $0<\\theta<1$, $B>1$, $0<\\varepsilon<1$ and assume $\\mathrm{AP}^*(\\theta;B)$. For all large $Y$ there are $1\\le h\\le Y^{1-\\theta(1-\\varepsilon)}$ and a set $\\mathcal P$ of primes $p\\in(\\sqrt Y,Y]$ with $p-1\\mid hL_{(\\log Y)^B}$ and $|\\mathcal P|\\ge Y^{\\theta(1-1/B)-3\\varepsilon}$. Proof idea: Lemma 5.4 for $|\\mathcal D|$, $\\mathrm{AP}^*(\\theta;B)$ for $\\sum_{\\mathcal D}(\\pi(Y;d,1)-\\pi(\\sqrt Y;d,1))$, Lemma 5.7 for one multiplier $h$, and the primes $dh+1$.",
+ "created_at": "2026-12-27T13:01:05.033312+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.hierarchy_two_scales_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.p186cp_count`, Prove2Me theorem 711ae822-0d2c-5296-a6a4-b6e4961f5881
+  https://prove2.me/theorems/711ae822-0d2c-5296-a6a4-b6e4961f5881
+Statement by vincentmele, published 2026-12-23 04:40 UTC.
+Proof used: accepted submission d0548502-2ed3-4719-8872-2d993c243dc9 by vincentmele,
+  submitted 2026-12-23 04:48 UTC, accepted 2026-12-23 04:49 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_p186cp_count.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-23 04:40 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_p186cp_count`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

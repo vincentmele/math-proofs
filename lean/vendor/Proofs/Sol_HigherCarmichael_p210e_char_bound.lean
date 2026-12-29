@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210e_char_bound`, Prove2Me theorem a25236fc-a4f7-5f93-a2b8-83803a14ddcf
+  https://prove2.me/theorems/a25236fc-a4f7-5f93-a2b8-83803a14ddcf
+Submission f662f4e8-aaf9-43ad-aaa0-a9195337ed43 by vincentmele,
+  submitted 2026-12-24 17:09 UTC, accepted 2026-12-24 17:11 UTC.
+Statement by vincentmele, published 2026-12-24 17:08 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:11 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210e_char_bound`;
+  58 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 set_option autoImplicit false
 open Classical

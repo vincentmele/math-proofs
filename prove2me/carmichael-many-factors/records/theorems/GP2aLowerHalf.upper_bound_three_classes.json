@@ -1,0 +1,20 @@
+{
+ "theorem_id": "b057769d-8a85-5c18-9bb5-e6fff970cba7",
+ "theorem_name": "GP2aLowerHalf.upper_bound_three_classes",
+ "theorem_title": "Display (9.1) of the proof of Theorem 1.9: $C_k(x)\\le x^{t}+2x^{1-s}+x^{t+s}+(k+1)(1+\\log x)x^{1-t+\\sigma(t+s)}e^{c(\\sigma)k(\\log x)^{1-\\sigma}}$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem upper_bound_three_classes :\n    ∃ c : ℝ → ℝ, (∀ σ ∈ Set.Ioo (0 : ℝ) 1, 0 < c σ) ∧\n      (∀ K : Set ℝ, K ⊆ Set.Ioo 0 1 → IsCompact K → BddAbove (c '' K)) ∧\n      ∀ σ ∈ Set.Ioo (0 : ℝ) 1, ∀ x : ℝ, 3 ≤ x → ∀ k : ℕ, 1 ≤ k → ∀ s t : ℝ, 0 < s → 0 < t → t + s ≤ 1 →\n        2 ≤ x ^ s →\n        carmichaelCount k x ≤ x ^ t + 2 * x ^ (1 - s) + x ^ (t + s) +\n          ((k : ℝ) + 1) * (1 + Real.log x) * x ^ (1 - t + σ * (t + s)) *\n            Real.exp (c σ * k * Real.log x ^ (1 - σ)) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "There is a function $c(\\sigma)>0$ on $(0,1)$, bounded on compact subsets of $(0,1)$, such that for every $0<\\sigma<1$, every real $x\\ge3$, every integer $k\\ge1$ and all reals $s,t>0$ with $t+s\\le1$ and $x^{s}\\ge2$,\n$$C_k(x)\\le x^{t}+2x^{1-s}+x^{t+s}+(k+1)(1+\\log x)\\,x^{1-t+\\sigma(t+s)}\\exp\\bigl(c(\\sigma)k(\\log x)^{1-\\sigma}\\bigr).$$\n\nThe bound (9.1) in the proof of Theorem 1.9: the proof of Granville and Pomerance's Theorem 7 with three classes, $n<x^{t}$; largest prime factor above $x^{s}$; and $n=mr$ with $m$ the least product of the smallest prime factors with $m\\ge x^{t}$, $r$ in one class modulo $\\lambda(m)$, counted by Lemma 9.1 with $X'=x^{t+s}$.\n\n**Formalization Note** In the source $c(\\sigma)$ is that of Lemma 9.1, and $s$, $t$ are parameters in $(0,1)$; the conditions $t+s\\le1$ (so that $X'=x^{t+s}\\le x$) and $x^{s}\\ge2$ (which gives $x/(x^{s}-1)\\le2x^{1-s}$ in the second class) are the ones the proof uses. Outside these two conditions the display holds trivially, since $C_k(x)\\le x$: $x^{t+s}>x$ when $t+s>1$, and $2x^{1-s}>x$ when $x^{s}<2$. $C_k(x)$ is `carmichaelCount k x`: the number of $n\\le x$ with `ABCarmichael.IsABCarmichael 1 1 n` (squarefree, not prime, $n>1$, and $p-1\\mid n-1$ for every prime $p\\mid n$; by Korselt's criterion, exactly the Carmichael numbers) and exactly $k$ distinct prime factors. $\\nu_k(x)$ is `nu k x` $=\\log k/\\log\\log x$; real powers are `Real.rpow`. The statement is unconditional.",
+ "created_at": "2026-12-27T02:21:36.479724+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), proof of Theorem 1.9, display (9.1), p. 36.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

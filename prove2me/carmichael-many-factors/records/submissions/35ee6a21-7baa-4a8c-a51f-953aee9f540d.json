@@ -1,0 +1,14 @@
+{
+ "id": "35ee6a21-7baa-4a8c-a51f-953aee9f540d",
+ "theorem_id": "4af7963f-55c1-5508-bafe-3ae6a3510dc4",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:14:29.648215+00:00",
+ "updated_at": "2026-12-27T13:17:07.840345+00:00",
+ "accepted_at": "2026-12-27T13:17:07.840345+00:00",
+ "vote_count": 0,
+ "explanation": "**The first error term.** **Statement.** Let $\\kappa,m\\ge1$, $n'+s=N$, $4m\\le n'$, $4sm\\le0.18n'$, $K\\ge0$ and $(\\kappa+1)K(0.71)^\\kappa\\le\\frac1{100}$. Then $(1-2m/n')^{-(N-n')}\\cdot\\frac32(0.71)^\\kappa K\\sqrt{\\pi/(6m)}\\le1/(40(\\kappa+1)\\sqrt m)$.\n\n**Proof.** By Bernoulli's inequality $(1-2m/n')^{s}\\ge1-2sm/n'\\ge0.91$, so the first factor is at most $1.1$; $\\sqrt{\\pi/6}\\le0.7237$ gives $\\sqrt{\\pi/(6m)}\\le0.7237/\\sqrt m$; and $40(\\kappa+1)(0.71)^{\\kappa}K\\le\\frac25$. The case $s=3\\kappa$ is `p244d_numk`; here $s=3\\kappa+\\omega_0$.\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the method is that of A. Granville with Claude (arXiv:2612.25606, Section 2), as in the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), whose lemmas are already on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244f_numk"
+}

@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `WilliamsVariants.p211w_root_conclusion`, Prove2Me theorem a7676714-f90c-59aa-a93c-bc23c644580f
+  https://prove2.me/theorems/a7676714-f90c-59aa-a93c-bc23c644580f
+Statement by vincentmele, published 2026-12-24 19:30 UTC.
+Proof used: accepted submission 2f4603eb-9000-476d-a5c7-865f2706118d by vincentmele,
+  submitted 2026-12-24 19:30 UTC, accepted 2026-12-24 19:31 UTC;
+  its module is `vendor/Proofs/Sol_WilliamsVariants_p211w_root_conclusion.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-24 19:30 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_WilliamsVariants_p211w_root_conclusion`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import P2MRelease.Close

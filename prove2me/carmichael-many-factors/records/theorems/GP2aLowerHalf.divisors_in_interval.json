@@ -1,0 +1,21 @@
+{
+ "theorem_id": "13ff3f83-2ad4-5eae-b6c2-db7d0cb80142",
+ "theorem_name": "GP2aLowerHalf.divisors_in_interval",
+ "theorem_title": "Lemma 5.4: divisors of $L_y$ in $(T^{1-\\varepsilon},T]$ number at least $T^{1-1/b-o(1)}$, $b=\\log y/\\log\\log T$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem divisors_in_interval (b₁ b₂ ε : ℝ) (hb : 1 < b₁) (hbb : b₁ ≤ b₂) (hε₀ : 0 < ε) (hε₁ : ε < 1)\n    (δ : ℝ) (hδ : 0 < δ) :\n    ∃ T₀ : ℝ, ∀ T : ℝ, T₀ ≤ T → ∀ y : ℝ, 1 ≤ y →\n      b₁ ≤ Real.log y / Real.log (Real.log T) → Real.log y / Real.log (Real.log T) ≤ b₂ →\n        T ^ (1 - 1 / (Real.log y / Real.log (Real.log T)) - δ) ≤ ((divisorsIn (lcmUpTo y) T ε).card : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $1<b_1\\le b_2$ and $0<\\varepsilon<1$. For $T\\ge3$ and $y\\ge1$ put $b=\\log y/\\log\\log T$. Then\n$$\\#\\{d\\mid L_y:\\ T^{1-\\varepsilon}<d\\le T\\}\\ \\ge\\ T^{1-1/b-o(1)}\\qquad(T\\to\\infty),$$\nuniformly for $b\\in[b_1,b_2]$: for every $\\delta>0$ there is $T_0$ such that the count is at least $T^{1-1/b-\\delta}$ for every real $T\\ge T_0$ and every real $y\\ge1$ with $b_1\\le b\\le b_2$.\n\nThe supply of Alford, Granville and Pomerance consists of primes $dh+1$ with $d$ in this set of divisors.\n\n**Formalization Note** The set is `divisorsIn (lcmUpTo y) T ε` of `Def_GP2aLowerHalfV2`. The threshold $T_0$ is existential, so the source's $T\\ge3$ (which makes $\\log\\log T>0$) is the prover's to impose.",
+ "created_at": "2026-12-27T02:22:33.325972+00:00",
+ "vote_count": 0,
+ "tags": [
+  "divisors",
+  "number-theory",
+  "smooth-numbers"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 5.4, p. 20.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

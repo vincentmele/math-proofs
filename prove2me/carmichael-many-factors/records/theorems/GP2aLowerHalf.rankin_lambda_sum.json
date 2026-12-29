@@ -1,0 +1,21 @@
+{
+ "theorem_id": "55ad6f16-8f64-559e-a6b3-85253730eba7",
+ "theorem_name": "GP2aLowerHalf.rankin_lambda_sum",
+ "theorem_title": "Lemma 9.1: a Rankin bound for $\\sum1/\\lambda(m)$ over squarefree $m\\le X'$ with at most $k$ prime factors",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem rankin_lambda_sum :\n    ∃ c : ℝ → ℝ, (∀ σ ∈ Set.Ioo (0 : ℝ) 1, 0 < c σ) ∧\n      (∀ K : Set ℝ, K ⊆ Set.Ioo 0 1 → IsCompact K → BddAbove (c '' K)) ∧\n      ∀ σ ∈ Set.Ioo (0 : ℝ) 1, ∀ x : ℝ, 3 ≤ x → ∀ X' : ℝ, 1 ≤ X' → X' ≤ x → ∀ k : ℕ, 1 ≤ k →\n        ∑ m ∈ (Finset.Icc 1 ⌊X'⌋₊).filter (fun m => Squarefree m ∧ m.primeFactors.card ≤ k),\n            (1 : ℝ) / (carmLambda m : ℝ) ≤\n          ((k : ℝ) + 1) * (1 + Real.log X') * X' ^ σ * Real.exp (c σ * k * Real.log x ^ (1 - σ)) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "For every $0<\\sigma<1$ there is $c(\\sigma)>0$, bounded on compact subsets of $(0,1)$, such that for all real $x\\ge3$ and $1\\le X'\\le x$ and every integer $k\\ge1$\n$$\\sum_{\\substack{m\\le X'\\ \\text{squarefree}\\\\ \\omega(m)\\le k}}\\frac1{\\lambda(m)}\\ \\le\\ (k+1)(1+\\log X')\\,X'^{\\sigma}\\exp\\bigl(c(\\sigma)\\,k\\,(\\log x)^{1-\\sigma}\\bigr),$$\nwhere $\\lambda(m)=\\operatorname{lcm}\\{p-1:p\\mid m\\}$ and $\\omega(m)$ is the number of prime factors of $m$.\n\nIt replaces, in the proof of Granville and Pomerance's Theorem 7, their bound for $\\sum1/\\lambda(m)$.\n\n**Formalization Note** $c$ is a function $\\mathbb R\\to\\mathbb R$, positive on $(0,1)$, with bounded image on every compact subset of $(0,1)$; the sum runs over $1\\le m\\le\\lfloor X'\\rfloor$; $\\lambda(m)$ is `carmLambda` of `Def_GP2aLowerHalfV2` and $\\omega(m)$ is `m.primeFactors.card`. The statement is unconditional.",
+ "created_at": "2026-12-27T02:25:23.2302+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "divisors",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 9.1, p. 35.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

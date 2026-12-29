@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `NearCubicPrimality.uniform_character_psi_count`, Prove2Me theorem 32cd1166-e673-5ebd-8d39-cf847ad6113c
+  https://prove2.me/theorems/32cd1166-e673-5ebd-8d39-cf847ad6113c
+Submission 4667c851-bc0b-4c4a-b986-16369f6885be by Chengu Wang,
+  submitted 2026-12-20 07:47 UTC, accepted 2026-12-20 07:48 UTC.
+Statement by Chengu Wang, published 2026-12-20 07:37 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-20 07:48 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_NearCubicPrimality_uniform_character_psi_count`;
+  7 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Theorems.Thm_NearCubicPrimality_uniform_character_ramp_count
 import Theorems.Thm_LandauCriterion_psi_error_of_riemannHypothesis
 import Mathlib.NumberTheory.DirichletCharacter.Bounds

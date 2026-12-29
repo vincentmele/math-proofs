@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210h_power_eq`, Prove2Me theorem e38defbc-05ac-57e5-a193-cbc041ee8f16
+  https://prove2.me/theorems/e38defbc-05ac-57e5-a193-cbc041ee8f16
+Submission 633f2c5e-2b16-4287-8ad4-92ea79060a2a by vincentmele,
+  submitted 2026-12-24 16:58 UTC, accepted 2026-12-24 16:59 UTC.
+Statement by vincentmele, published 2026-12-24 16:57 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 16:59 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210h_power_eq`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 open Polynomial

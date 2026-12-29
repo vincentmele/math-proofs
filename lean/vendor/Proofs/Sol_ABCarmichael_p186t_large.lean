@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186t_large`, Prove2Me theorem 0a0528c6-f967-5d26-9736-9d165440ec2a
+  https://prove2.me/theorems/0a0528c6-f967-5d26-9736-9d165440ec2a
+Submission f49788b6-b8f7-40fc-a289-ed138dbf62cf by vincentmele,
+  submitted 2026-12-23 09:07 UTC, accepted 2026-12-23 09:09 UTC.
+Statement by vincentmele, published 2026-12-23 09:05 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:09 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186t_large`;
+  16 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ABCarmichael_p186t_lsieve
 import Theorems.Thm_ABCarmichael_p186t_split

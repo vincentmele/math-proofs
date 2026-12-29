@@ -1,0 +1,14 @@
+{
+ "id": "79e9909a-40cc-448b-8416-6ecbeac5eb4a",
+ "theorem_id": "98c472fc-fb58-5aa6-861d-ddb3c155cd78",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:16:00.31851+00:00",
+ "updated_at": "2026-12-27T10:42:16.242906+00:00",
+ "accepted_at": "2026-12-27T03:16:53.839093+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $T$ such that for all $t\\ge T$: $\\operatorname{li}(t)\\le\\frac t{\\log t}\\bigl(1+\\frac{1000}{\\log t}\\bigr)$ and $\\sqrt t\\le\\frac12\\operatorname{li}(t)$.\n\n**Idea.** Elementary calculus: the first inequality by comparing derivatives, the second from a crude lower bound for $\\operatorname{li}$.\n\n**Proof.** For the first, let $G(t)=\\frac t{\\log t}+\\frac{1000t}{\\log^2t}$; then $G'(t)=\\frac1{\\log t}+\\frac{999}{\\log^2t}-\\frac{2000}{\\log^3t}\\ge\\frac1{\\log t}$ for $t\\ge8$, so $G-\\operatorname{li}$ is monotone and the inequality follows for large $t$ (the constant at the base point being absorbed in $T$). For the second, $\\operatorname{li}(t)\\ge(t-2)/\\log t$ and $\\log t\\le4t^{1/4}$ give $\\tfrac12\\operatorname{li}(t)\\ge\\sqrt t$ for large $t$.\n\n**Use.** Child of Lemma 5.2 ([lemma_5_2_bad_primes](p2m:theorem/b1f35b2b-f985-5b39-a31f-fb5ef66ccaa4)), which needs both bounds to apply the sieve [lemma_4_11_shifted_sieve_subsets](p2m:theorem/38482502-d657-53b8-9b63-f9140eb9e447) to $\\mathfrak B_w$.\n\n**Credit.** Elementary; it serves Lemma 5.2 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_li_bounds"
+}

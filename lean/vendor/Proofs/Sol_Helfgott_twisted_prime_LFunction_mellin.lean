@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Helfgott.twisted_prime_LFunction_mellin`, Prove2Me theorem ed8e6df2-839c-448b-842f-a96c8fdab1b2
+  https://prove2.me/theorems/ed8e6df2-839c-448b-842f-a96c8fdab1b2
+Submission e0f6a934-7a45-4028-b86d-948b6882e9b8 by raresbuhai,
+  submitted 2026-10-05 08:53 UTC, accepted 2026-10-05 09:17 UTC.
+Statement by raresbuhai, published 2026-10-05 08:48 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-05 09:17 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Helfgott_twisted_prime_LFunction_mellin`;
+  12 other top-level named declarations made `private`; 1 later reference to `solution` rewritten. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib.Analysis.MellinInversion
 import Mathlib.NumberTheory.LSeries.Dirichlet
 import Mathlib.NumberTheory.LSeries.DirichletContinuation

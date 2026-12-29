@@ -1,0 +1,20 @@
+{
+ "theorem_id": "adfa61e2-625e-534f-8ce7-1028fd87dfb1",
+ "theorem_name": "GP2aLowerHalf.p244d_numk",
+ "theorem_title": "Arithmetic of the bound for the first error term",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244d_numk (κ N n' m : ℕ) (K : ℝ) (hκ : 1 ≤ κ) (hm : 1 ≤ m) (hn' : n' + 3 * κ = N)\n    (h4 : 4 * m ≤ n') (hρ : 12 * (κ : ℝ) * m ≤ 0.18 * n') (hK : 0 ≤ K)\n    (hKb : ((κ : ℝ) + 1) * K * (0.71 : ℝ) ^ κ ≤ 1 / 100) :\n    ((1 - 2 * ((m : ℝ) / n')) ^ (N - n'))⁻¹ *\n      (3 / 2 * (0.71 : ℝ) ^ κ * K * Real.sqrt (Real.pi / (6 * m))) ≤\n        1 / (40 * ((κ : ℝ) + 1) * Real.sqrt m) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $\\kappa,m\\ge1$ and $n'\\ge4m$ be integers, $N=n'+3\\kappa$, and $K\\ge0$ a real number with $12\\kappa m\\le0.18\\,n'$ and $(\\kappa+1)K(0.71)^{\\kappa}\\le\\frac1{100}$. Then, with $\\rho=m/n'$,\n$$(1-2\\rho)^{-(N-n')}\\cdot\\tfrac32(0.71)^{\\kappa}K\\sqrt{\\pi/(6m)}\\ \\le\\ \\frac1{40(\\kappa+1)\\sqrt m}.$$\nProof: by Bernoulli's inequality $(1-2\\rho)^{3\\kappa}\\ge1-6\\kappa\\rho\\ge0.91$, so the reciprocal is at most $1.1$; and $\\sqrt{\\pi/6}\\le0.7237$; then $1.1\\cdot1.5\\cdot0.7237\\cdot\\frac1{100}\\cdot\\frac1{\\kappa+1}<\\frac1{40(\\kappa+1)}$. This is the arithmetic of the bound for $\\tau_1$ in Step 6 of the proof of Theorem 6.5 of the source (the constant $0.0130\\ldots\\le\\frac1{40}$).",
+ "created_at": "2026-12-27T01:05:08.981783+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.core_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

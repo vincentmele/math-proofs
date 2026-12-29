@@ -1,0 +1,21 @@
+{
+ "theorem_id": "bc7f4566-63dd-5ad0-b508-36762239eb98",
+ "theorem_name": "L2MinusVanishing.p245a_jacobi_factor",
+ "theorem_title": "Jacobi symbol over the prime factorisation",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245a_jacobi_factor (a : ℤ) (n : ℕ) (hn : n ≠ 0) :\n    jacobiSym a n = ∏ p ∈ n.primeFactors, jacobiSym a p ^ n.factorization p := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For an integer $a$ and $n\\ne0$, the Jacobi symbol is $\\left(\\frac an\\right)=\\prod_{p\\mid n}\\left(\\frac ap\\right)^{v_p(n)}$. Proof: multiplicativity in the lower argument over the factorisation of $n$.",
+ "created_at": "2026-12-27T01:18:34.066014+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nopen Polynomial",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.fs_theorem_16`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

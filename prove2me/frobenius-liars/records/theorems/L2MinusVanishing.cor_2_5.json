@@ -1,0 +1,20 @@
+{
+ "theorem_id": "70fecee6-2b97-58c0-9036-147c76ccab57",
+ "theorem_name": "L2MinusVanishing.cor_2_5",
+ "theorem_title": "Corollary 2.5: $L_2^-(n)\\ge1$ for $n\\equiv3\\ (4)$ or $n\\equiv2\\ (3)$; vanishing for a prime factor with $v_2(p-1)<s$ and $\\gcd(n+1,p^2-1)$ a power of $2$; squares and odd prime powers",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem cor_2_5 (n : ℕ) (hn : IsOddComposite n) :\n    (n % 4 = 3 → 1 ≤ L2minus n) ∧\n    (n % 3 = 2 → 1 ≤ L2minus n) ∧\n    (n % 4 = 1 → (∃ p ∈ n.primeFactors, padicValNat 2 (p - 1) < sval n ∧\n        ∃ j : ℕ, Nat.gcd (n + 1) (p ^ 2 - 1) = 2 ^ j) → L2minus n = 0) ∧\n    (n % 4 = 1 → 3 ∣ n → L2minus n = 0) ∧\n    (n % 12 = 1 → 7 ∣ n → L2minus n = 0) ∧\n    (IsSquare n → L2minus n = 0) ∧\n    (∀ p k : ℕ, p.Prime → 3 ≤ k → Odd k → n = p ^ k → (L2minus n : ℤ) = vP n p ∧ 0 < vP n p) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "An **odd composite** (`IsOddComposite n`) is a natural number $n$ that is odd, greater than $1$ and not prime. For a prime $p\\mid n$ write $a_p=\\gcd(n-1,p-1)$, $A_p=\\gcd(n^2-1,p-1)$, $G_p=\\gcd(n^2-1,p^2-1,n-p)$ (a gcd of integers), $u_p=(A_p-a_p)/2$ and $v_p=(G_p-a_p)/2$ (`aP`, `AP`, `GP`, `uP`, `vP`; $u_p,v_p$ are integers, the division being integer division), $s=v_2(n-1)$ (`sval`), $O$ the set of primes $p\\mid n$ whose exponent in $n$ is odd and $E$ the set of those whose exponent is even (`Opart`, `Epart`). Let $n$ be an odd composite. (i) If $n\\equiv3\\pmod4$ then $L_2^-(n)\\ge1$. (ii) If $n\\equiv2\\pmod3$ then $L_2^-(n)\\ge1$. (iii) If $n\\equiv1\\pmod4$ and $n$ has a prime factor $p$ with $v_2(p-1)<s$ such that $\\gcd(n+1,p^2-1)$ is a power of $2$, then $L_2^-(n)=0$; this applies to $p=3$ when $n\\equiv1\\pmod4$ and $3\\mid n$, and to $p=7$ when $n\\equiv1\\pmod{12}$ and $7\\mid n$, so $L_2^-(n)=0$ in both cases. (iv) If $n$ is a square then $L_2^-(n)=0$; if $n=p^k$ with $p$ prime and $k\\ge3$ odd, then $L_2^-(n)=v_p>0$.\n\n**Formalization Note** \"This applies to $p=3$ … and to $p=7$ …\" is stated through its conclusion $L_2^-(n)=0$.",
+ "created_at": "2026-12-26T20:13:47.550644+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026, Corollary 2.5.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

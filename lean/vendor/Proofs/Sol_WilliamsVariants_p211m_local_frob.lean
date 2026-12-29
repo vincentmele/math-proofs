@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.p211m_local_frob`, Prove2Me theorem 3d1953db-f950-5496-9240-1342839a03a0
+  https://prove2.me/theorems/3d1953db-f950-5496-9240-1342839a03a0
+Submission 1728ad35-f56e-4d48-b15f-115d0c1e968c by vincentmele,
+  submitted 2026-12-24 19:29 UTC, accepted 2026-12-24 19:30 UTC.
+Statement by vincentmele, published 2026-12-24 19:28 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 19:30 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_p211m_local_frob`;
+  5 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 open Polynomial

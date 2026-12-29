@@ -1,0 +1,14 @@
+{
+ "id": "d40a1f6a-7453-475e-827e-f003666c9758",
+ "theorem_id": "865d06b9-6a7d-5e6e-b2b2-d127f5de0a37",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:13:30.640869+00:00",
+ "updated_at": "2026-12-27T02:17:07.545902+00:00",
+ "accepted_at": "2026-12-27T02:17:07.545902+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nSee the statement of the theorem: under GRH, for $X\\ge X_0$ and a supply $\\mathcal P$ of primes in $(\\sqrt X,X]$ satisfying the hypothesis of Lemma 2.2, there are distinct primes $q_1,\\dots,q_\\kappa\\in(0.55X,0.95X)$ such that the probability that $n_{B,I}\\equiv g\\pmod{L'}$ and $|B|+|I|=m+\\lfloor\\kappa/2\\rfloor$ is at least $1/(10\\varphi(L')(\\kappa+1)\\sqrt m)$, for every admissible $L'$ and $\\mathcal P'$.\n\n## Proof\n\n1. Lemma 2.2 (`few_exceptional`) gives at most $K=15X/(\\eta^2|\\mathcal P|\\log X)$ exceptional characters, and Lemma 2.4 gives $\\int_0^1\\Phi_\\chi\\le\\sqrt{\\pi/(6m)}$ for each, since $\\rho(1-\\rho)|\\mathcal P|\\ge\\frac34m$.\n2. Lemma 2.5 (`weighted_correction_primes`) with $k_0=1$, the empty relation and the weights $\\Phi_\\chi$ gives $q_1,\\dots,q_\\kappa$ whose weighted sum is at most $\\frac32(0.71)^\\kappa\\sum_\\chi\\int\\Phi_\\chi$.\n3. Proposition 4.1 (`exact_size_fourier_cauchy`) bounds the probability below by $\\varphi(L')^{-1}(\\frac3{20(\\kappa+1)\\sqrt m}-(1-2\\rho)^{-|\\mathcal P\\setminus\\mathcal P'|}\\tau_1-\\varphi(L')\\tau_2)$.\n4. `p244d_sums` bounds $\\tau_1$ by the product in step 2, and the two numerical hypotheses give $(1-2\\rho)^{-|\\mathcal P\\setminus\\mathcal P'|}\\tau_1\\le u$ and $\\varphi(L')\\tau_2\\le u$ with $u=1/(40(\\kappa+1)\\sqrt m)$ (as $\\varphi(L')\\le D$). Hence the probability is at least $\\varphi(L')^{-1}(\\frac3{20}-\\frac1{40}-\\frac1{40})/((\\kappa+1)\\sqrt m)=1/(10\\varphi(L')(\\kappa+1)\\sqrt m)$.\n\n**Credit.** This is Steps 2, 4 and 6 of the proof of Theorem 6.5 of the source; the structure follows the platform's `p212e_engine`. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244d_engine"
+}

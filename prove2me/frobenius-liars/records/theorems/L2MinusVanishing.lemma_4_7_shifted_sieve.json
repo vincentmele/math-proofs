@@ -1,0 +1,21 @@
+{
+ "theorem_id": "598acf19-d003-5539-ab37-226fbac97ca9",
+ "theorem_name": "L2MinusVanishing.lemma_4_7_shifted_sieve",
+ "theorem_title": "Lemma 4.7: $S(t,z)=\\frac12\\operatorname{li}(t)V(z)\\{1+O(e^{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)}+1/\\log t)\\}$ uniformly for $5<z\\le\\frac12\\operatorname{li}t$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_4_7_shifted_sieve :\n    ∃ t₁ C : ℝ, ∀ t : ℝ, t₁ ≤ t → ∀ z : ℝ, 5 < z → z ≤ li t / 2 →\n      |(Ssifted t z : ℝ) - li t / 2 * Vprod z| ≤\n        C * (li t / 2 * Vprod z) *\n          (Real.exp (-(Real.log (li t / 2) / Real.log z) / 2 *\n              (Real.log (Real.log (li t / 2) / Real.log z) -\n                Real.log (Real.log (3 * (Real.log (li t / 2) / Real.log z))) - Real.log 4 - 2)) +\n            1 / Real.log t) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $S(t,z)$ be the number of primes $p\\le t$ with $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every prime $5\\le\\ell<z$, $V(z)=\\prod_{5\\le\\ell<z}(1-2/(\\ell-1))$ and $\\operatorname{li}t=\\int_2^tds/\\log s$. There are absolute constants $t_1$ and $C$ such that for $t\\ge t_1$ and $5<z\\le\\frac12\\operatorname{li}t$, with $u=\\log(\\frac12\\operatorname{li}t)/\\log z$,\n$$\\Bigl|S(t,z)-\\tfrac12\\operatorname{li}(t)V(z)\\Bigr|\\le C\\cdot\\tfrac12\\operatorname{li}(t)V(z)\\Bigl(\\exp\\bigl\\{-\\tfrac u2(\\log u-\\log\\log3u-\\log4-2)\\bigr\\}+\\frac1{\\log t}\\Bigr).$$",
+ "created_at": "2026-12-26T20:42:27.732022+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026, Lemma 4.7.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

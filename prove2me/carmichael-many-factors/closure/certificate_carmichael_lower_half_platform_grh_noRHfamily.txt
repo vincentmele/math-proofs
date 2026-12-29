@@ -1,0 +1,4 @@
+GP2aLowerHalf.carmichael_lower_half_platform_grh grounded: False
+GP2aLowerHalf.carmichael_lower_half_platform_grh [Proved, 1 accepted]
+  - 509e150f (vincentmele): 5 imports, ungrounded: GRH.dirichlet_zero_free_bound
+    GRH.dirichlet_zero_free_bound: FORBIDDEN

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210c_main`, Prove2Me theorem 03fffdd0-2d21-53db-a045-449beda5ca2d
+  https://prove2.me/theorems/03fffdd0-2d21-53db-a045-449beda5ca2d
+Submission 6874928e-154d-4fe9-b2c4-5a2de26aafae by vincentmele,
+  submitted 2026-12-24 17:10 UTC, accepted 2026-12-24 17:10 UTC.
+Statement by vincentmele, published 2026-12-24 17:03 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:10 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210c_main`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_HigherCarmichael_p210c_colour
 import Theorems.Thm_HigherCarmichael_p210c_crt

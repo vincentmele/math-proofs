@@ -1,0 +1,14 @@
+{
+ "id": "c3514e26-6387-438f-8a77-a3355de3925e",
+ "theorem_id": "62080ec7-5e5d-52c9-bfdd-618a2beeab77",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:28:06.776509+00:00",
+ "updated_at": "2026-12-27T13:31:13.453396+00:00",
+ "accepted_at": "2026-12-27T13:31:13.453396+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For all large $Y$ there is a set $\\mathcal P$ of primes $p\\in(\\sqrt Y,Y]$ with $|\\mathcal P|\\ge Y^{24/25}$ such that every $p\\in\\mathcal P$ satisfies\n$$p-1\\ \\mid\\ L_{Y^{3/10}}^{\\lfloor\\log_2\\lfloor Y\\rfloor\\rfloor},\\qquad L_z=\\operatorname{lcm}\\{1,\\dots,\\lfloor z\\rfloor\\}.$$\n\n**Idea.** These are the controllers of the proof of Theorem 1.3 of the source: Lichtman's theorem (Lemma 2.8) at $x=Y/2$ with $a=1$ and the exponent $\\delta=3/10>15/(32\\sqrt e)$ gives $\\gg(Y/2)/(\\log Y)^{C}$ primes $p\\in(Y/2,Y]$ with $P^+(p-1)\\le(Y/2)^{3/10}$. The source uses the modulus $L^{(\\delta)}=\\prod_{\\ell\\le Y^{\\delta}}\\ell^{\\lfloor\\log Y/\\log\\ell\\rfloor}$; here the larger modulus $L_{Y^{\\delta}}^{\\lfloor\\log_2Y\\rfloor}$, whose logarithm $\\le\\lfloor\\log_2Y\\rfloor\\cdot6Y^{\\delta}$ is still $Y^{\\delta+o(1)}$, which is all the proof uses.\n\n**Steps.**\n1. $15/(32\\sqrt e)<3/10$, since $\\sqrt e>1.6$. Lichtman's theorem gives $C\\ge1$, $c_0>0$, $x_0$ with at least $c_0x/(\\log x)^C$ such primes in $(x,2x]$ for $x\\ge x_0$; at $x=Y/2$ they lie in the set $\\mathcal P$ of primes $p\\le Y$ with $p>Y/2\\ge\\sqrt Y$ (for $Y\\ge4$) whose $p-1$ has all prime factors at most $(Y/2)^{3/10}$.\n2. $c_0(Y/2)/(\\log(Y/2))^C\\ge Y^{24/25}$ for large $Y$, because $(2/c_0)(\\log Y)^C\\le Y^{1/25}$ (child `p244g_asym`, part 2, raised to the power $C$).\n3. If $m\\le n$ and every prime factor $q$ of $m$ is at most $z$, then $m\\mid L_z^{\\lfloor\\log_2n\\rfloor}$: for each prime $q\\mid m$, $v_q(m)\\le\\log_2m\\le\\lfloor\\log_2n\\rfloor$ and $v_q(L_z)=\\lfloor\\log_q\\lfloor z\\rfloor\\rfloor\\ge1$ (Mathlib's `Nat.factorization_lcmUpto`).\n\n**Credit.** Lichtman's theorem: J. D. Lichtman, *Primes in arithmetic progressions to large moduli and shifted primes without large prime factors* (arXiv:2211.09641), Theorem 1.1, as the platform's reference `ABCarmichael.lichtman_theorem_1_1` (Lemma 2.8 of the source). Its use at the scale $Y_2=\\Lambda^{c_2}$ is the proof of Theorem 1.3 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_lichtman"
+}

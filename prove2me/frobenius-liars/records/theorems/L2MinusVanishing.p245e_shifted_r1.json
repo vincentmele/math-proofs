@@ -1,0 +1,21 @@
+{
+ "theorem_id": "b9985110-3f3d-577e-bf81-a76648c6719f",
+ "theorem_name": "L2MinusVanishing.p245e_shifted_r1",
+ "theorem_title": "Condition (R_1(2,1/2)) for the shifted-prime sieve, uniformly in t",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_shifted_r1 : ∃ t₂ : ℝ, 2 ≤ t₂ ∧ ∀ U' : ℝ, 1 ≤ U' → ∃ C₀ K : ℝ, 0 < C₀ ∧ ∀ t : ℝ, t₂ ≤ t →\n    CondR1 (shiftedSeq t) {p : ℕ | 5 ≤ p} omegaShifted (li t / 2) 2 (1 / 2) U' C₀ K := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is $t_2\\ge2$ such that for every $U'\\ge1$ there are $C_0>0$ and $K$ with: for all $t\\ge t_2$, $X=\\tfrac12\\mathrm{li}(t)$, $\\sum_{d<X^{1/2}\\log^{-C_0}X,\\ \\mu^2(d)=1,\\ (d,6)=1\\ \\text{all prime factors}\\ge5}|R_d|\\le KX/\\log^{2+U'}X$. Proof: Halberstam--Richert (3.52) gives $|R_d|\\le2^{\\nu(d)}(E(t,4d)+1)$; Lemma 4.3 (Bombieri's theorem in Halberstam--Richert's form, with $U_1=U'+3$, $C_0=C_1+3$) bounds the sum of $2^{\\nu(d)}E(t,4d)$, and $2^{\\nu(d)}\\le\\sqrt d$ for $d$ with all prime factors $\\ge5$ bounds the rest by $X^{3/4}$; for $t$ below a threshold depending on $U'$ the sum is bounded using $(R_0)$.",
+ "created_at": "2026-12-27T01:26:08.25004+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_7_shifted_sieve`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

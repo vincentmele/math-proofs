@@ -1,0 +1,14 @@
+{
+ "id": "64d29e90-472a-4c10-af2e-cca1e79ab3e4",
+ "theorem_id": "ff540c81-f96b-5ad0-9d06-c26eafcab67d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:18:19.41549+00:00",
+ "updated_at": "2026-12-27T13:20:10.295477+00:00",
+ "accepted_at": "2026-12-27T13:20:10.295477+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\nu_0\\in(\\frac12,1)$ and $\\varepsilon>0$. There are reals $a,b,\\mu,s,\\nu',\\theta,\\varepsilon'$ with $0<a<\\nu_0<b<1$, $0<\\mu$, $1-a<\\mu<s<\\nu'<a$, $\\frac34\\nu'<s$, $0<\\theta<\\frac12$, $0<\\varepsilon'<1$, $e_1:=\\theta\\bigl(1-\\frac{1-a}\\mu-3\\varepsilon'\\bigr)>0$ and\n$$1-\\frac1{2b}-\\varepsilon\\ <\\ e_1.$$\n\n**Idea.** This is the choice of parameters (8.1) in the proof of Theorem 1.3 of the source at the ends of $\\bar J=[a,b]$, with $\\gamma=\\frac1{100}$ and Lichtman's exponent replaced by $\\delta=\\frac3{10}$, $c_2=\\frac52\\nu'$ (so $2\\nu'/(1-4\\gamma)<c_2<\\nu'/\\delta$ and $c_2\\delta=\\frac34\\nu'$), $\\mu$ and $\\nu'$ just below $\\nu_0$, and the passengers at level $\\theta$ just below $\\frac12$, so that $e_1$ is close to $\\frac12\\bigl(1-\\frac{1-\\nu_0}{\\nu_0}\\bigr)=1-\\frac1{2\\nu_0}$. The condition $s>\\max(\\mu,c_2\\delta,1-\\nu)$ is $\\frac34\\nu'<s$ and $\\mu<s$.\n\n**Steps.** Take $t$ below six explicit bounds, $a=\\nu_0-t$, $b=\\nu_0+t$, $\\mu=\\nu_0-2t$, $s=\\nu_0-\\frac74t$, $\\nu'=\\nu_0-\\frac32t$, $\\theta=\\frac12-t$, $\\varepsilon'=t$.\n1. The order conditions are linear in $t$; $1-a<\\mu$ needs $3t<2\\nu_0-1$, and $\\frac34\\nu'<s$ needs $t<\\frac25\\nu_0$.\n2. With $u=(1-\\nu_0)/\\nu_0<1$: $(1-a)/\\mu\\le u+Kt$ for $K=6/\\nu_0$ (clearing denominators, using $\\mu\\ge\\nu_0/2$); and $\\frac12(1-u)=1-\\frac1{2\\nu_0}$. Hence $e_1\\ge1-\\frac1{2\\nu_0}-Gt$ with $G=1+(K+3)/2$.\n3. $\\frac1{2\\nu_0}-\\frac1{2b}\\le t/(2\\nu_0^2)$; the exponent condition follows from $2t(1/(2\\nu_0^2)+G)\\le\\varepsilon$, and $e_1>0$ from $2Gt\\le1-\\frac1{2\\nu_0}$.\n\n**Credit.** The parameter system (8.1) of the proof of Theorem 1.3 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026),. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_par_grh"
+}

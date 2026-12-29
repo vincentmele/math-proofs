@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cq_orth_sum`, Prove2Me theorem 7c603f87-15c6-5d9b-ac19-df83b496f286
+  https://prove2.me/theorems/7c603f87-15c6-5d9b-ac19-df83b496f286
+Submission 7af9dcea-e4c8-4587-a4cc-65160299006f by vincentmele,
+  submitted 2026-12-23 05:17 UTC, accepted 2026-12-23 05:18 UTC.
+Statement by vincentmele, published 2026-12-23 05:15 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 05:18 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cq_orth_sum`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

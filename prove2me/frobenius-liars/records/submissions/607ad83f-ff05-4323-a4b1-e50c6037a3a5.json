@@ -1,0 +1,14 @@
+{
+ "id": "607ad83f-ff05-4323-a4b1-e50c6037a3a5",
+ "theorem_id": "96c34314-8be4-50fc-8752-881b6f6cd250",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:12:22.890781+00:00",
+ "updated_at": "2026-12-27T10:42:06.162416+00:00",
+ "accepted_at": "2026-12-27T02:15:11.513712+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $A_2\\ge1$ such that for $2\\le w\\le z$,\n$$\\sum_{w\\le p<z}\\frac{\\omega(p)\\log p}{p}\\ \\le\\ 2\\log\\frac zw+A_2,$$\nwhere $\\omega(\\ell)=2\\ell/(\\ell-1)$ for $\\ell\\ge5$ and $\\omega(2)=\\omega(3)=0$.\n\n**Idea.** $\\omega(p)/p=2/(p-1)=2/p+2/(p(p-1))$; the main term is controlled by Mertens' first theorem and the rest converges.\n\n**Proof.** The sum is at most $2\\sum_{w\\le p<z}\\log p/p+2\\sum_p\\log p/(p(p-1))$. The first is at most $2(\\log(z/w)+1)$ by [Halberstam-Richert (3.2)](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21), and the second series converges, so $A_2=2+2\\sum_p\\log p/(p(p-1))$ works (made at least $1$).\n\n**Use.** Condition $(\\Omega_2(2))$ of [Lemma 4.7](p2m:theorem/598acf19-d003-5539-ab37-226fbac97ca9).\n\n**Children used.** The milestone [hr_eq_3_2](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21).\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_shifted_omega2"
+}

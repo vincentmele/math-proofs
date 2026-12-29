@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.frobenius_type_seven_count`, Prove2Me theorem 60c270f1-c8f2-5b77-998a-3928dd522412
+  https://prove2.me/theorems/60c270f1-c8f2-5b77-998a-3928dd522412
+Submission 461271c9-c6f7-4f8d-b685-f5a93d919789 by vincentmele,
+  submitted 2026-12-24 17:35 UTC, accepted 2026-12-24 17:36 UTC.
+Statement by vincentmele, published 2026-12-24 16:26 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:36 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_frobenius_type_seven_count`;
+  8 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

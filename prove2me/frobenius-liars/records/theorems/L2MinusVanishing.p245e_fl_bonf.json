@@ -1,0 +1,21 @@
+{
+ "theorem_id": "06606e80-7782-5704-a5dd-d59d107e05da",
+ "theorem_name": "L2MinusVanishing.p245e_fl_bonf",
+ "theorem_title": "Bonferroni's inequalities with the first omitted term",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_fl_bonf (T : Finset ℕ) (m : ℕ) (y : ℕ → ℝ) (hy : ∀ p ∈ T, 0 ≤ y p ∧ y p ≤ 1) :\n    0 ≤ (-1 : ℝ) ^ m * ((∑ S ∈ T.powerset with S.card ≤ m, (-1 : ℝ) ^ S.card * ∏ p ∈ S, y p) -\n        ∏ p ∈ T, (1 - y p)) ∧\n    (-1 : ℝ) ^ m * ((∑ S ∈ T.powerset with S.card ≤ m, (-1 : ℝ) ^ S.card * ∏ p ∈ S, y p) -\n        ∏ p ∈ T, (1 - y p)) ≤ (∑ p ∈ T, y p) ^ (m + 1) / ((m + 1).factorial : ℝ) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Bonferroni's inequalities with the first omitted term. For a finite set $T$ of natural numbers and weights $0\\le y_p\\le1$ ($p\\in T$), let $G_m=\\sum_{S\\subseteq T,\\ |S|\\le m}(-1)^{|S|}\\prod_{p\\in S}y_p$. Then $0\\le(-1)^m\\bigl(G_m-\\prod_{p\\in T}(1-y_p)\\bigr)\\le\\bigl(\\sum_{p\\in T}y_p\\bigr)^{m+1}/(m+1)!$. With $y_p\\in\\{0,1\\}$ this is the sign property behind Brun's pure sieve; with $y_p=\\omega(p)/p$ it bounds the truncation error of the main term by the first omitted elementary symmetric sum.",
+ "created_at": "2026-12-27T01:36:43.679142+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.p245e_fl_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

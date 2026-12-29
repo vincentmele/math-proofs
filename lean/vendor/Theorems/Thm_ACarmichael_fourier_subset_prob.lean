@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ACarmichael.fourier_subset_prob`, Prove2Me theorem 434d8fe2-29c0-556e-aeb5-d59598136f9d
+  https://prove2.me/theorems/434d8fe2-29c0-556e-aeb5-d59598136f9d
+Statement by vincentmele, published 2026-12-22 15:14 UTC.
+Proof used: accepted submission 0275f3c7-32ae-4216-b169-90f43742f93f by vincentmele,
+  submitted 2026-12-22 15:45 UTC, accepted 2026-12-22 15:46 UTC;
+  its module is `vendor/Proofs/Sol_ACarmichael_fourier_subset_prob.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-22 15:14 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ACarmichael_fourier_subset_prob`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import P2MRelease.Close
 import Proofs.Sol_ACarmichael_fourier_subset_prob

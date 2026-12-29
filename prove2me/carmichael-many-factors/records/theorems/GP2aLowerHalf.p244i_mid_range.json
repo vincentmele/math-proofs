@@ -1,0 +1,20 @@
+{
+ "theorem_id": "05b197d1-ba78-5c59-a250-28b6da41d114",
+ "theorem_name": "GP2aLowerHalf.p244i_mid_range",
+ "theorem_title": "Carmichael numbers up to x with all prime factors at most x^s, counted through a divisor m in [x^t, x^{t+s})",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244i_mid_range (x t s : ℝ) (k : ℕ) (hx : 1 < x) (ht : 0 < t) :\n    ({n : ℕ | ABCarmichael.IsABCarmichael 1 1 n ∧ n.primeFactors.card = k ∧ (n : ℝ) ≤ x ∧\n        x ^ t ≤ (n : ℝ) ∧ ∀ p : ℕ, p.Prime → p ∣ n → (p : ℝ) ≤ x ^ s}.ncard : ℝ) ≤\n      x ^ (t + s) + x ^ (1 - t) *\n        ∑ m ∈ (Finset.Icc 1 ⌊x ^ (t + s)⌋₊).filter\n          (fun m => Squarefree m ∧ m.primeFactors.card ≤ k), (1 : ℝ) / (carmLambda m : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $x>1$, $t>0$, $s$ be real and $k\\ge0$ an integer, and $\\lambda(m)=\\operatorname{lcm}\\{p-1:p\\mid m\\}$ (with $\\lambda(1)=1$). The number of Carmichael numbers $n\\le x$ (in Korselt's form) with exactly $k$ prime factors, $n\\ge x^{t}$, and all prime factors at most $x^{s}$, is at most $$x^{t+s}+x^{1-t}\\sum_{\\substack{1\\le m\\le x^{t+s}\\\\ m\\text{ squarefree},\\ \\omega(m)\\le k}}\\frac1{\\lambda(m)},$$ where the sum is over integers $1\\le m\\le\\lfloor x^{t+s}\\rfloor$. Proof idea (Granville and Pomerance's argument in the source): a set of prime factors of $n$ of minimal size whose product $m$ is $\\ge x^{t}$ has $m<x^{t}x^{s}$, $m\\mid n$, and $m$ squarefree with $\\omega(m)\\le k$; writing $n=mr$, Korselt gives $mr\\equiv1\\pmod{\\lambda(m)}$, which confines $r\\le x/m$ to one residue class modulo $\\lambda(m)$, so there are at most $x/(m\\lambda(m))+1\\le x^{1-t}/\\lambda(m)+1$ values of $r$; $n$ is determined by $(m,r)$, and there are at most $x^{t+s}$ values of $m$.",
+ "created_at": "2026-12-27T13:04:54.96084+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.upper_bound_three_classes`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

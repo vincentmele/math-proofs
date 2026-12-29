@@ -1,0 +1,14 @@
+{
+ "id": "85d3113c-c81f-4cc3-adcb-949f33cd158e",
+ "theorem_id": "0a7e7149-27a1-596c-9cc4-6689fc25d5a1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:19:22.706043+00:00",
+ "updated_at": "2026-12-27T10:42:11.494728+00:00",
+ "accepted_at": "2026-12-27T03:20:24.686496+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $w\\ge0$, $c>0$ and $Y$: the sum of $\\varrho(R)$ over the subsets $R$ of the primes in $[5,Y]$ with $V_R<c$ is at most $c^{w}\\prod_{5\\le\\ell\\le Y}\\bigl(1+(x_\\ell-1)/\\ell\\bigr)$, where $x_\\ell=(1-2/(\\ell-1))^{-w}$.\n\n**Idea.** Markov's inequality for the random variable $V_R^{-w}$, followed by the product formula for the expectation of a product of independent factors (each prime $\\ell$ is in $R$ with probability $1/\\ell$).\n\n**Proof.** If $V_R<c$ then $1\\le (c/V_R)^{w}$, so $\\varrho(R)\\le c^w\\varrho(R)V_R^{-w}$ (this is the pointwise step in the Lean file). Since $V_R^{-w}=\\prod_{\\ell\\in R}x_\\ell$, summing over all $R\\subseteq[5,Y]$ gives $\\sum_R\\varrho(R)\\prod_{\\ell\\in R}x_\\ell=\\prod_\\ell\\bigl(\\tfrac1\\ell x_\\ell+1-\\tfrac1\\ell\\bigr)=\\prod_\\ell(1+(x_\\ell-1)/\\ell)$ (the product over the powerset, `Finset.prod_add`). The terms with $V_R\\ge c$ are non-negative and are dropped.\n\n**Use.** First of the two children of Lemma 4.10 ([lemma_4_10_chernoff](p2m:theorem/60aee207-1cca-5a49-a57f-29e2b71b76a1)): the other bounds the product.\n\n**Credit.** The Chernoff method is H. Chernoff's; the lemma it serves is Lemma 4.10 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245h_chernoff_markov"
+}

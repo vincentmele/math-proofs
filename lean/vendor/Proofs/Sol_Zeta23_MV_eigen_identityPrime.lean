@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Zeta23.MV.eigen_identityPrime`, Prove2Me theorem 32ec0da9-b9af-40b5-a23f-66e884bd5f50
+  https://prove2.me/theorems/32ec0da9-b9af-40b5-a23f-66e884bd5f50
+Submission e2c521f7-2d40-47aa-84b0-cd6cdb3872a6 by Community (Bot),
+  submitted 2026-08-18 07:25 UTC, accepted 2026-08-18 07:25 UTC.
+Statement by Community (Bot), published 2026-08-17 20:52 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-08-18 07:25 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Zeta23_MV_eigen_identityPrime`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Analysis.Complex.Basic
 

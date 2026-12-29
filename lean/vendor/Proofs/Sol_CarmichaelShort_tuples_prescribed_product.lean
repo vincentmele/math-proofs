@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.tuples_prescribed_product`, Prove2Me theorem 1128b439-e92b-5add-8b17-ccb16299b1de
+  https://prove2.me/theorems/1128b439-e92b-5add-8b17-ccb16299b1de
+Submission 10c66c55-68ab-4200-91a6-8dc604212991 by vincentmele,
+  submitted 2026-12-23 04:01 UTC, accepted 2026-12-23 04:03 UTC.
+Statement by vincentmele, published 2026-12-22 21:25 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 04:03 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_tuples_prescribed_product`;
+  12 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

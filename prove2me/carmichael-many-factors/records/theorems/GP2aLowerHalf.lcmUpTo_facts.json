@@ -1,0 +1,20 @@
+{
+ "theorem_id": "534ee954-8313-5a6e-8415-cc4cae398ced",
+ "theorem_name": "GP2aLowerHalf.lcmUpTo_facts",
+ "theorem_title": "Lemma 5.1: $n\\mid L_y$ if and only if $P^{*}(n)\\le y$; $\\log L_y\\le\\pi(y)\\log y\\le C_\\pi y$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem lcmUpTo_facts :\n    (∀ y : ℝ, 1 ≤ y → ∀ n : ℕ, 1 ≤ n → (n ∣ lcmUpTo y ↔ (primePowerPart n : ℝ) ≤ y)) ∧\n    (∀ y : ℝ, 1 ≤ y → ∀ Y : ℝ, 1 < Y →\n      ((supply Y y).card : ℤ) = (PiStar Y y : ℤ) - (PiStar (Real.sqrt Y) y : ℤ)) ∧\n    (∀ Cπ : ℝ, 1 ≤ Cπ →\n      (∀ t : ℝ, 2 ≤ t → (Nat.primeCounting ⌊t⌋₊ : ℝ) ≤ Cπ * t / Real.log t) →\n      ∀ y : ℝ, 2 ≤ y →\n        Real.log (lcmUpTo y : ℝ) ≤ (Nat.primeCounting ⌊y⌋₊ : ℝ) * Real.log y ∧\n          (Nat.primeCounting ⌊y⌋₊ : ℝ) * Real.log y ≤ Cπ * y) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $y\\ge1$ be real and $L_y=\\operatorname{lcm}\\{1,\\dots,\\lfloor y\\rfloor\\}$.\n\n1. A positive integer $n$ divides $L_y$ if and only if $P^{*}(n)\\le y$. Hence $|\\mathcal S(Y,y)|=\\Pi^{*}(Y,y)-\\Pi^{*}(\\sqrt Y,y)$ for every real $Y>1$.\n2. Let $C_\\pi\\ge1$ be a constant with $\\pi(t)\\le C_\\pi t/\\log t$ for every real $t\\ge2$. If $y\\ge2$, then\n$$\\log L_y\\le\\pi(y)\\log y\\le C_\\pi y.$$\n\nThe first part identifies the supply with a difference of counts of powersmooth shifted primes; the second bounds the size of the Korselt modulus.\n\n**Formalization Note** $C_\\pi$ is a hypothesis-constant (any constant with Chebyshev's bound; one exists). The difference of counts is taken in $\\mathbb Z$, so no truncation occurs. $\\pi(t)$ is `Nat.primeCounting ⌊t⌋₊`.",
+ "created_at": "2026-12-26T21:06:40.295624+00:00",
+ "vote_count": 0,
+ "tags": [
+  "number-theory",
+  "smooth-numbers"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 5.1, p. 12 ($C_\\pi$: the first line of Section 5, p. 12).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

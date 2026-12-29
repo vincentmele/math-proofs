@@ -1,0 +1,21 @@
+{
+ "theorem_id": "66762bc6-74b3-5a59-89bc-4bc2314cd69f",
+ "theorem_name": "L2MinusVanishing.p245k_rsum",
+ "theorem_title": "The sum over R of the probabilities times exp(-V_R c / 2): splitting by V_R and the Chernoff bound",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245k_rsum : ∃ w₁ : ℝ, ∀ (Y w δ c : ℝ), 5 ≤ Y → w₁ ≤ w → w ≤ Y → 0 < δ → δ < 1 → 0 ≤ c →\n    ∑ R ∈ (primesIcc5 Y).powerset, rhoR Y R * Real.exp (-(1 / 2) * VR R * c) ≤\n      Real.exp (-(1 / 2) * (1 - δ) * VR (primesIcc5 w) * c) + Real.exp (1 - δ * w) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $Y\\ge5$, $0<\\delta<1$, $c\\ge0$ and $w_1\\le w\\le Y$ ($w_1$ from Lemma 4.10). Then $\\sum_{R\\subseteq[5,Y]}\\varrho(R)\\exp(-\\tfrac12V_Rc)\\le\\exp(-\\tfrac12(1-\\delta)V_{[5,w]}\\,c)+e^{1-\\delta w}$. Proof: for the $R$ with $V_R\\ge(1-\\delta)V_{[5,w]}$ bound the exponential by $\\exp(-\\tfrac12(1-\\delta)V_{[5,w]}c)$ and use $\\sum_R\\varrho(R)=\\prod_\\ell(1/\\ell+1-1/\\ell)=1$; for the others bound the exponential by $1$ and use Lemma 4.10.",
+ "created_at": "2026-12-27T03:28:53.916545+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2\nimport Theorems.Thm_L2MinusVanishing_lemma_4_10_chernoff",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper_half`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

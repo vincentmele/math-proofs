@@ -1,0 +1,14 @@
+{
+ "id": "4808df5a-fa07-44df-b740-457a5cdc0d85",
+ "theorem_id": "47422fb5-3565-5b8d-bf8a-c3dbc37e16a1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:17:56.364957+00:00",
+ "updated_at": "2026-12-27T13:19:43.95109+00:00",
+ "accepted_at": "2026-12-27T13:19:43.95109+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\nu_0\\in(\\frac13,\\frac12]$ and $\\varepsilon>0$. There are reals $a,b,\\mu,\\nu',B_1,B_2$ with\n$0<a<\\nu_0<b<1$, $B_2>2$, $0<\\mu<1$, $1-a<\\mu$, $\\mu(1-1/B_2)<\\nu'<a$, $\\nu'+\\mu/B_2<1$, $\\mu/B_2<1-b$, $B_1>1$, $B_1(1-a)<\\mu$ and\n$$\\frac{3b-1}{2b}-\\frac\\varepsilon2\\ <\\ 1-\\frac1{B_1}.$$\n\n**Idea.** This is the choice of parameters (8.3) in the proof of Theorem 1.8 of the source, at the endpoints of $\\bar J=[a,b]$ (every condition of (8.3) is monotone in $\\nu$), with $B_2$ close to $2$, $\\mu$ close to $2\\nu_0$ and $B_1$ close to $\\mu/(1-\\nu_0)$, so that $1-1/B_1$ is close to $(3\\nu_0-1)/(2\\nu_0)$.\n\n**Steps.** Take $t=\\min(1/42,(3\\nu_0-1)/20,\\varepsilon/100)$, $a=\\nu_0-t$, $b=\\nu_0+t$, $\\mu=2\\nu_0-3t$, $B_2=2+t$, $\\nu'=(\\mu(1-1/B_2)+a)/2$ and $1/B_1=(1-a)/\\mu+t$. Then:\n1. $\\mu(1-1/B_2)<a$, since $(2\\nu_0-3t)(1+t)<(\\nu_0-t)(2+t)$ is $t(1-\\nu_0+2t)>0$; so $\\mu(1-1/B_2)<\\nu'<a$.\n2. $\\mu/B_2\\le\\nu_0$, which with $\\nu'<\\nu_0-t$ and $\\nu_0\\le\\frac12$ gives $\\nu'+\\mu/B_2<1$; and $\\mu/B_2<1-b$ reduces to $4\\nu_0-2<t(2-\\nu_0-t)$.\n3. With $u=(1-\\nu_0)/(2\\nu_0)<1$: $(1-a)/\\mu\\le u+14t$ and $(3b-1)/(2b)\\le1-u+5t$ (each by clearing denominators); so $1-1/B_1\\ge1-u-15t$ and the exponent condition follows from $20t<\\varepsilon/2$; $B_1>1$ because $(1-a)/\\mu<1-t$; $B_1(1-a)<\\mu$ because $\\mu/B_1=(1-a)+\\mu t$.\n\n**Credit.** The parameter system (8.3) of the proof of Theorem 1.8 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_par_below"
+}

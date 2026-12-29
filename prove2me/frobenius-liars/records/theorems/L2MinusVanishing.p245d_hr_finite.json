@@ -1,0 +1,21 @@
+{
+ "theorem_id": "3fa9c2bf-9654-5cd9-84b6-f580df9137c0",
+ "theorem_name": "L2MinusVanishing.p245d_hr_finite",
+ "theorem_title": "HR (3.2), finite range below 128",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245d_hr_finite (a b : ℕ) (ha : 2 ≤ a) (hab : a ≤ b) (hb : b < 128) :\n    ∑ p ∈ (Finset.Icc 1 b).filter (fun p : ℕ => p.Prime ∧ a ≤ p), Real.log p / p ≤\n      Real.log b - Real.log a + 3 / 5 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For integers $2\\le a\\le b<128$: $\\sum_{a\\le p\\le b}\\log p/p\\le\\log b-\\log a+3/5$. A finite check over the prime endpoints (rational bounds for $\\log$ from $\\log 2$, $\\log y\\le y-1$ and $\\log y\\ge1-1/y$, by `decide +kernel`).",
+ "created_at": "2026-12-27T01:30:26.778913+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.hr_eq_3_2`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

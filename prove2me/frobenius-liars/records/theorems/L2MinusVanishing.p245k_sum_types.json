@@ -1,0 +1,21 @@
+{
+ "theorem_id": "321049bb-22c8-5b18-852c-ef82be678e43",
+ "theorem_name": "L2MinusVanishing.p245k_sum_types",
+ "theorem_title": "The sum over the types in the upper bound: the rescuer sum",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245k_sum_types : ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ 𝒯 : Finset (ℕ × Finset ℕ),\n    (∀ τ ∈ 𝒯, 1 ≤ τ.1 ∧ (∀ ℓ ∈ τ.2, ℓ.Prime ∧ y1 x < ℓ ∧ (ℓ : ℝ) ≤ T1 x) ∧\n      (∀ p : ℕ, p.Prime → p ∣ τ.1 → t0 x < p ∧ (p : ℝ) ≤ T1 x ∧ ∃ ℓ ∈ τ.2, p % ℓ = 1 ∨ p % ℓ = ℓ - 1) ∧\n      ∃ f : ℕ → ℕ, Set.InjOn f (τ.2 : Set ℕ) ∧\n        ∀ ℓ ∈ τ.2, (f ℓ).Prime ∧ f ℓ ∣ τ.1 ∧ (f ℓ % ℓ = 1 ∨ f ℓ % ℓ = ℓ - 1)) →\n    ∑ τ ∈ 𝒯, (2 : ℝ) ^ τ.2.card / ((τ.1 : ℝ) * ((∏ ℓ ∈ τ.2, ℓ : ℕ) : ℝ)) ≤ Real.exp 1 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $\\mathcal T$ be a finite set of pairs $(n_1,\\Lambda)$, with $n_1\\ge1$ an integer and $\\Lambda$ a finite set of primes, such that: every $\\ell\\in\\Lambda$ is a prime with $y_1<\\ell\\le T_1$; every prime $p\\mid n_1$ satisfies $t_0<p\\le T_1$ and $p\\equiv\\pm1\\pmod\\ell$ for some $\\ell\\in\\Lambda$; and there is an injective choice $\\ell\\mapsto p_\\ell$ of primes $p_\\ell\\mid n_1$ with $p_\\ell\\equiv\\pm1\\pmod\\ell$, $\\ell\\in\\Lambda$. Then, for $x$ large, $\\sum_{(n_1,\\Lambda)\\in\\mathcal T}2^{|\\Lambda|}/(n_1\\prod_{\\ell\\in\\Lambda}\\ell)\\le e$ (Step 3 of the proof of Lemma 6.1 / Theorem 1.3(ii): each $\\ell\\in\\Lambda$ is paid for twice, by $1/\\ell$ and by $s_\\ell=\\sum_{p\\le T_1,\\,p\\equiv\\pm1\\,(\\ell)}1/p$). The proof uses the bound $s_\\ell\\le12(2+\\log\\ell+\\log\\log T_1)/(\\ell-1)$ of Lemma 4.7, the Euler product bound for integers with prime factors in a given set, the expansion $\\prod_\\ell(1+a_\\ell)=\\sum_\\Lambda\\prod_{\\ell\\in\\Lambda}a_\\ell$, and telescoping tail estimates.",
+ "created_at": "2026-12-27T03:20:34.525031+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2\nimport Theorems.Thm_L2MinusVanishing_lemma_4_6_bt_sum\nimport Theorems.Thm_L2MinusVanishing_p245k_smooth_sum",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper_half`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

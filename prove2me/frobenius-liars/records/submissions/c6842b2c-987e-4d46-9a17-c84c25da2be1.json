@@ -1,0 +1,14 @@
+{
+ "id": "c6842b2c-987e-4d46-9a17-c84c25da2be1",
+ "theorem_id": "3cf73688-62ff-5290-bb0a-67e0a52d6031",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:44.36073+00:00",
+ "updated_at": "2026-12-27T10:42:05.159661+00:00",
+ "accepted_at": "2026-12-27T01:55:10.210281+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $t_2\\ge2$ such that for $t\\ge t_2$ and $X=\\tfrac12\\operatorname{li}(t)$: $\\log X\\ge1$, $X\\le t$, $\\tfrac12\\log t\\le\\log X$, $t\\le8X\\log X$ and $t\\le4X\\log t$.\n\n**Idea.** Two elementary bounds for the logarithmic integral, $\\operatorname{li}(t)\\ge(t-2)/\\log t$ and $\\operatorname{li}(t)\\le t/\\log2$, give all five inequalities for large $t$.\n\n**Proof.** $\\operatorname{li}(t)=\\int_2^tds/\\log s$ is at least $(t-2)/\\log t$ (the integrand is at least $1/\\log t$) and at most $(t-2)/\\log2\\le t/\\log2$. Hence $X=\\frac12\\operatorname{li}(t)\\ge(t-2)/(2\\log t)$, which tends to infinity and gives $\\log X\\ge1$ and $\\log X\\ge\\frac12\\log t$ for large $t$ (since $X\\ge t^{1/2}$ eventually); $X\\le t/(2\\log2)\\le t$; and $t\\le4X\\log t$ and $t\\le8X\\log X$ follow from $2X\\log t\\ge t-2$ and $\\log X\\ge\\frac12\\log t$ once $t$ is large. The existence of $t_2$ is proved in the kernel with explicit thresholds.\n\n**Use.** Bookkeeping for the shifted-prime sieve, [Lemma 4.7](p2m:theorem/598acf19-d003-5539-ab37-226fbac97ca9).\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_li_facts"
+}

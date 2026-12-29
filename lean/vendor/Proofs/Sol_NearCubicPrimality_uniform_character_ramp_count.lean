@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `NearCubicPrimality.uniform_character_ramp_count`, Prove2Me theorem bb20b93d-e13d-56e1-891d-b172028fd26b
+  https://prove2.me/theorems/bb20b93d-e13d-56e1-891d-b172028fd26b
+Submission c1fbad35-ecf2-4d76-863e-23c150ac1063 by Chengu Wang,
+  submitted 2026-12-20 07:43 UTC, accepted 2026-12-20 07:47 UTC.
+Statement by Chengu Wang, published 2026-12-20 07:40 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-20 07:47 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_NearCubicPrimality_uniform_character_ramp_count`;
+  49 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_NearCubicPrimality_Parameters
 import Definitions.Def_ArtinBV

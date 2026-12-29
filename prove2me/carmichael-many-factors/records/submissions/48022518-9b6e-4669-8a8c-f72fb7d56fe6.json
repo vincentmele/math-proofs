@@ -1,0 +1,14 @@
+{
+ "id": "48022518-9b6e-4669-8a8c-f72fb7d56fe6",
+ "theorem_id": "12991643-b214-54e5-ab86-ecbf5f9b3b8a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:27:24.930472+00:00",
+ "updated_at": "2026-12-27T13:28:50.6927+00:00",
+ "accepted_at": "2026-12-27T13:28:50.6927+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $E<e_1$ with $0\\le e_1\\le1$, $0\\le b<1$, $\\nu',q\\ge0$ with $\\nu'+q<1$ and $2q<1$, $s<1$ and $C\\ge0$. There is $\\Lambda_0\\ge1$ such that for every $\\Lambda\\ge\\Lambda_0$ and all reals $k,R,\\lambda,W$ with $1\\le k\\le\\Lambda^{b}$, $1\\le R\\le\\Lambda^{\\nu'}+1$, $0\\le\\lambda\\le C\\Lambda^{q}$ and $W\\le C\\Lambda^{s}$,\n$$E\\Lambda\\ \\le\\ e_1(\\Lambda-R\\lambda)-k\\log(2k)-\\Bigl(\\log10+(W+7\\lambda^2)+\\log(7\\lambda+1)+\\tfrac12\\log R\\Bigr).$$\n\n**Idea.** This is the last step of each count at two scales in Section 8 of the source: the logarithm of the number of Carmichael numbers is $e_1(\\Lambda-R\\lambda_2)$ (the passengers' share of $\\log x$) minus losses $k\\log k$, $\\log D$, $\\log\\kappa$, $\\log R$, each of which is a power of $\\Lambda=\\log x$ smaller than $\\Lambda$.\n\n**Steps.** Let $\\delta=(1-b)/2$ and $p^*=\\max(\\nu'+q,\\ b+\\delta,\\ s,\\ 2q)<1$. For $\\Lambda\\ge1$:\n1. $e_1R\\lambda\\le R\\lambda\\le2\\Lambda^{\\nu'}\\cdot C\\Lambda^{q}\\le2C\\Lambda^{p^*}$.\n2. $k\\log(2k)\\le\\Lambda^{b}\\log(2\\Lambda^{b})\\le\\Lambda^{b}(1+\\Lambda^{\\delta}/\\delta)\\le(1+1/\\delta)\\Lambda^{p^*}$, by $\\log\\Lambda\\le\\Lambda^{\\delta}/\\delta$.\n3. $\\log10<3$, $W\\le C\\Lambda^{p^*}$, $7\\lambda^2\\le7C^2\\Lambda^{p^*}$, $\\log(7\\lambda+1)\\le7\\lambda\\le7C\\Lambda^{p^*}$, $\\tfrac12\\log R\\le\\Lambda^{p^*}$.\n4. The losses add up to at most $K'\\Lambda^{p^*}$ with $K'$ depending only on $C$ and $b$; and $K'\\Lambda^{p^*}\\le(e_1-E)\\Lambda$ for large $\\Lambda$ (child `p244g_asym`, part 1).\n\n**Credit.** The final estimate in the proofs of Theorems 1.3, 1.6 and 1.8 (Section 8) of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026). Imported: the child `GP2aLowerHalf.p244g_asym`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_final"
+}

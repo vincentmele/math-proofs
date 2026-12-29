@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.spread_lemma`, Prove2Me theorem 6eb28791-ef1e-58ed-82b4-db8b1701af12
+  https://prove2.me/theorems/6eb28791-ef1e-58ed-82b4-db8b1701af12
+Submission fd87f8c1-2761-425f-b618-a1814e8ab111 by vincentmele,
+  submitted 2026-12-23 10:28 UTC, accepted 2026-12-23 10:29 UTC.
+Statement by vincentmele, published 2026-12-22 21:24 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 10:29 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_spread_lemma`;
+  9 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

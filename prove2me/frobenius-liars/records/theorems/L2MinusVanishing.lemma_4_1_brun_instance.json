@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4d94dbd4-3381-5e51-b934-f453494f03b1",
+ "theorem_name": "L2MinusVanishing.lemma_4_1_brun_instance",
+ "theorem_title": "Lemma 4.1 (Halberstam–Richert Thm 2.2, the case used): $\\#\\{n\\le x:\\ p\\nmid n\\ \\forall p\\in\\mathcal Q\\}\\le B_5\\,x\\prod_{p\\in\\mathcal Q}(1-1/p)$ for every finite set $\\mathcal Q$ of primes below $x$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_4_1_brun_instance :\n    ∃ B₅ : ℝ, ∀ (x : ℝ) (Q : Finset ℕ), 1 ≤ x → (∀ p ∈ Q, p.Prime ∧ (p : ℝ) < x) →\n      (((Finset.Icc 1 ⌊x⌋₊).filter (fun n : ℕ => ∀ p ∈ Q, ¬ p ∣ n)).card : ℝ) ≤\n        B₅ * x * ∏ p ∈ Q, (1 - 1 / (p : ℝ)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is an absolute constant $B_5$ such that for every real $x\\ge1$ and every finite set $\\mathcal Q$ of primes $p<x$, the number of integers $1\\le n\\le x$ divisible by no $p\\in\\mathcal Q$ is at most $B_5\\,x\\prod_{p\\in\\mathcal Q}(1-1/p)$.\n\n**Formalization Note** This is Halberstam and Richert's Theorem 2.2 (Brun's upper bound, (5.1)) in the case in which the manuscript applies it (Section 4.5, the count $N_1$): $\\mathcal A=(n)_{1\\le n\\le x}$, $\\mathfrak P=\\mathcal Q$, $X=x$, $\\omega=1$ on $\\mathcal Q$, $z\\le X$ ($A=1$), so that $(\\Omega_1)$, $(\\Omega_2(1))$ and $(R)$ hold with absolute constants and $B_5$ is absolute. The general form of Lemma 4.1 is not stated.",
+ "created_at": "2026-12-26T20:33:08.677479+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, London, 1974, Theorem 2.2, (5.1), p. 68, and Example 1, p. 16; quoted as Lemma 4.1 of *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 and applied in its Section 4.5.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

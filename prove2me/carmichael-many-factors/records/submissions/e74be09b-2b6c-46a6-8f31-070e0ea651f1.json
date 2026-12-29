@@ -1,0 +1,14 @@
+{
+ "id": "e74be09b-2b6c-46a6-8f31-070e0ea651f1",
+ "theorem_id": "2c5c9f6c-f57f-59be-ae35-f54d8876f2e7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:24:40.522579+00:00",
+ "updated_at": "2026-12-27T13:27:51.797619+00:00",
+ "accepted_at": "2026-12-27T13:27:51.797619+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $C_1\\ge1$, $0<\\gamma\\le\\frac14$, $C\\ge0$, $B>1$, $\\rho>1$ with $B<\\rho+1$. There is $\\ell_0$ such that for every $Y>0$ with $\\lambda:=\\log Y\\ge\\ell_0$, every set $\\mathcal P$ of primes in $(\\sqrt Y,Y]$ with $|\\mathcal P|\\ge Y^{1/2+3\\gamma}$, every integer $M\\ge1$ with $p-1\\mid M$ for $p\\in\\mathcal P$ and $\\log M\\le C\\lambda^{B}$, and every integer $R$ with $\\lambda^{\\rho}\\le R\\le\\lambda^{\\rho}+1$, the hypotheses (C1)–(C4) of Proposition 8.1 hold at $\\eta=Y^{-\\gamma}$, with $\\kappa\\le7\\lambda$ and $\\log D\\le C\\lambda^{B}+7\\lambda^{2}$.\n\n**Idea.** This is the verification of (C1)–(C4) in the proofs of Theorems 1.6 (two scales) and 1.8 of the source, where the modulus and the number $R$ of controllers are powers of $\\lambda=\\log Y$ and the controllers number at least $Y^{1/2+3\\gamma}$: every condition compares a power of $\\lambda$ with a power of $Y=e^{\\lambda}$, except (C4), which compares $C\\lambda^{B}+7\\lambda^{2}$ with $\\frac\\gamma4\\lambda^{\\rho+1}$.\n\n**Steps.**\n1. Put $Q=\\lambda^{B+\\rho+3}$; then $\\lambda,\\lambda^2,\\lambda^3,\\lambda^{B},\\lambda^{\\rho}\\le Q\\le Q^2$ for $\\lambda\\ge1$. With $K_b=10^5C_1C+3\\cdot10^6C_1$, the child `p244g_asym` (part 3) gives $K_bQ^2\\le e^{\\gamma\\lambda}$ for large $\\lambda$; every left side of (C1)–(C3) is at most a constant times $Q^2$, below $K_bQ^2$.\n2. $\\eta N\\ge e^{(1/2+2\\gamma)\\lambda}$, $\\eta^2N\\ge e^{(1/2+\\gamma)\\lambda}$, $\\sqrt Y=e^{\\lambda/2}$, and $N-21\\lambda-2W/\\lambda\\ge N/2$; this gives (C1), (C2) and (C3) through the child `p244g_ctrlhyp`.\n3. (C4): the left side is at most $(9+C)\\lambda^{\\max(B,2)}$ (the logarithms are at most $\\lambda$); the right side is at least $(\\lambda^{\\rho}/2)(\\gamma\\lambda/2)$, as $\\lambda^{\\rho}\\ge18\\lambda$ and $\\gamma\\lambda\\ge2\\log3$; and $(9+C)\\lambda^{\\max(B,2)}\\le\\frac\\gamma4\\lambda^{\\rho+1}$ for large $\\lambda$ since $\\rho+1>\\max(B,2)$ (`p244g_asym`, part 1).\n\n**Credit.** The parameter checks \"for large $x$\" of the proofs of Theorems 1.6 and 1.8 (Section 8) of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), for the hypotheses of its Proposition 8.1. Imported: the children `GP2aLowerHalf.p244g_asym` and `GP2aLowerHalf.p244g_ctrlhyp`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_ctrl_polylog"
+}

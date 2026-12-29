@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cp_PP`, Prove2Me theorem 4e938a44-a951-5018-ba20-7af77d44c4c1
+  https://prove2.me/theorems/4e938a44-a951-5018-ba20-7af77d44c4c1
+Submission bb2260b7-1262-4983-b8cf-0f88429f1455 by vincentmele,
+  submitted 2026-12-23 04:55 UTC, accepted 2026-12-23 04:56 UTC.
+Statement by vincentmele, published 2026-12-23 04:46 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 04:56 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cp_PP`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ACarmichael_card_large_prime_divisors

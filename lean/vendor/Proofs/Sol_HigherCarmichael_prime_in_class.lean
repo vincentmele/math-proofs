@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.prime_in_class`, Prove2Me theorem 997727e7-b8d4-5aff-bbe7-39ece3768761
+  https://prove2.me/theorems/997727e7-b8d4-5aff-bbe7-39ece3768761
+Submission 58518292-c2b2-44ed-aa5c-fed2a577ffee by vincentmele,
+  submitted 2026-12-24 16:46 UTC, accepted 2026-12-24 16:47 UTC.
+Statement by vincentmele, published 2026-12-24 16:24 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 16:47 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_prime_in_class`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_HigherCarmichael

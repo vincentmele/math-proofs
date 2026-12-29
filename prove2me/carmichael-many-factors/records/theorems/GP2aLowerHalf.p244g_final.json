@@ -1,0 +1,20 @@
+{
+ "theorem_id": "12991643-b214-54e5-ab86-ecbf5f9b3b8a",
+ "theorem_name": "GP2aLowerHalf.p244g_final",
+ "theorem_title": "The logarithm of the count at two scales",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_final (E e₁ b ν' q s C : ℝ) (hE : E < e₁) (he₀ : 0 ≤ e₁) (he₁ : e₁ ≤ 1) (hb₀ : 0 ≤ b)\n    (hb : b < 1) (hν' : 0 ≤ ν') (hq₀ : 0 ≤ q) (hνq : ν' + q < 1) (hq : 2 * q < 1) (hs : s < 1)\n    (hC : 0 ≤ C) :\n    ∃ Λ₀ : ℝ, 1 ≤ Λ₀ ∧ ∀ Λ : ℝ, Λ₀ ≤ Λ → ∀ k R lam W : ℝ, 1 ≤ k → k ≤ Λ ^ b → 1 ≤ R →\n      R ≤ Λ ^ ν' + 1 → 0 ≤ lam → lam ≤ C * Λ ^ q → W ≤ C * Λ ^ s →\n      E * Λ ≤ e₁ * (Λ - R * lam) - k * Real.log (2 * k) -\n        (Real.log 10 + (W + 7 * lam ^ 2) + Real.log (7 * lam + 1) + Real.log R / 2) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The logarithm of the count at two scales. Let $E<e_1$, $0\\le e_1\\le1$, $0\\le b<1$, $\\nu',q\\ge0$ with $\\nu'+q<1$, $2q<1$, $s<1$, $C\\ge0$. There is $\\Lambda_0\\ge1$ such that for all $\\Lambda\\ge\\Lambda_0$ and reals $k,R,\\lambda,W$ with $1\\le k\\le\\Lambda^b$, $1\\le R\\le\\Lambda^{\\nu'}+1$, $0\\le\\lambda\\le C\\Lambda^q$, $W\\le C\\Lambda^s$: $E\\Lambda\\le e_1(\\Lambda-R\\lambda)-k\\log(2k)-(\\log10+(W+7\\lambda^2)+\\log(7\\lambda+1)+\\frac12\\log R)$. Proof idea: every subtracted term is at most a constant times $\\Lambda^{p^*}$ with $p^*=\\max(\\nu'+q,(1+b)/2,s,2q)<1$.",
+ "created_at": "2026-12-27T13:02:42.762623+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.grh_alone_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

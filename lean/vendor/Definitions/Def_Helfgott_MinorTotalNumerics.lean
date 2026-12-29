@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Helfgott_MinorTotalNumerics`, Prove2Me definition 7a59bd40-6063-5073-ad62-35f2a89a67ce
+  https://prove2.me/api/v1/definitions/7a59bd40-6063-5073-ad62-35f2a89a67ce
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Barry_Wu, published 2026-12-05 09:03 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-05 09:03 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 
 /-!

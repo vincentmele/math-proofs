@@ -1,0 +1,21 @@
+{
+ "theorem_id": "1da9425f-4517-5a99-a91a-7219635eac32",
+ "theorem_name": "L2MinusVanishing.p245e_fl_rem",
+ "theorem_title": "The remainder sum of Selberg's sieve under (R_0) and (R_1)",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_fl_rem (A : Multiset ℤ) (P : Set ℕ) (ω : ℕ → ℝ) (X L κ α A₀' U' C₀ K y : ℝ) (m : ℕ) (Mc : ℝ)\n    (hX : 1 ≤ Real.log X) (hy2 : 2 ≤ y) (hyX : y ≤ X)\n    (hyr : y < X ^ α * Real.log X ^ (-C₀)) (hL : 1 ≤ L) (hm : 9 * A₀' ≤ m) (hA₀' : 1 ≤ A₀')\n    (hMc : ∀ y' : ℝ, 2 ≤ y' → ∀ D : Finset ℕ, (∀ d ∈ D, Squarefree d ∧ (d : ℝ) ≤ y') →\n      ∑ d ∈ D, (m : ℝ) ^ d.primeFactors.card / d ≤ Mc * Real.log y' ^ m) (hMc0 : 0 < Mc)\n    (hR0 : CondR0 A P ω X L A₀') (hR1 : CondR1 A P ω X κ α U' C₀ K)\n    (Q : Finset ℕ) (hQ : ∀ p ∈ Q, p.Prime ∧ p ∈ P) :\n    ∑ d ∈ (∏ p ∈ Q, p).divisors,\n        (if (d : ℝ) ≤ y then (3 : ℝ) ^ d.primeFactors.card * |sieveRem A ω X d| else 0) ≤\n      Real.sqrt (K * X / Real.log X ^ (κ + U')) * Real.sqrt (2 * L * Mc * X * Real.log X ^ (m + 1)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Under $(R_0)$ with constants $L,A_0'$ and $(R_1)$ at one value $U'$ (constants $C_0,K$), and for $y<X^\\alpha\\log^{-C_0}X$, the sum $\\sum_{d\\mid\\prod Q,\\,d\\le y}3^{\\nu(d)}|R_d|$ over squarefree $d$ supported on $\\mathfrak P$ is at most $\\sqrt{KX/\\log^{\\kappa+U'}X}\\,\\sqrt{2LM_cX\\log^{m+1}X}$, by Cauchy's inequality: the sum of $|R_d|$ is bounded by $(R_1)$ and the sum of $9^{\\nu(d)}|R_d|$ by $(R_0)$ and the polylogarithmic bound $\\sum m^{\\nu(d)}/d\\le M_c\\log^my$ for $m\\ge9A_0'$ (Halberstam--Richert's device in the proof of Theorem 2.5').",
+ "created_at": "2026-12-27T01:40:33.756778+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_2_fundamental_lemma`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

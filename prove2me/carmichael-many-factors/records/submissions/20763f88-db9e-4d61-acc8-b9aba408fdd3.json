@@ -1,0 +1,14 @@
+{
+ "id": "20763f88-db9e-4d61-acc8-b9aba408fdd3",
+ "theorem_id": "4ec79cee-89f6-5a08-b390-be76e4acef25",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:21:42.271808+00:00",
+ "updated_at": "2026-12-27T02:23:01.825655+00:00",
+ "accepted_at": "2026-12-27T02:23:01.825655+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nAssume GRH, let $B>2$ and suppose $\\mathrm{VS}(B)$. For $\\tau>0$ and $\\varepsilon>0$ there is $Y_*$ such that for every real $Y\\ge Y_*$ and every integer $R$ with $(\\log Y)^{B-1+\\tau}\\le R\\le(\\log Y)^{1/\\tau}$,\n$$Y^{(1-1/B-\\varepsilon)R}\\ \\le\\ |\\mathcal N_R(Y)|.$$\n\n## Idea\n\nThis is Theorem 1.5 of the source and is a reduction to the core count (Theorem 6.5) and to the lemma that every large scale is admissible (Lemma 6.3).\n\n## Proof\n\n1. Theorem 6.5 (`core_count`) gives constants $C_1\\ge1$, $X_0$ such that on every admissible scale $Y$ the bound holds for all $R$ between $R_-=(\\log Y)^{B-1+\\tau}$ and $R_+=(\\log Y)^{1/\\tau}$.\n2. Replace $\\varepsilon$ by $\\varepsilon'=\\min(\\varepsilon,\\frac14)<\\frac12$; since $Y\\ge1$ the bound for $\\varepsilon'$ implies the bound for $\\varepsilon$ (the exponent is larger).\n3. Lemma 6.3 (`large_scales_admissible`), applied with these $C_1$, $X_0$, $\\varepsilon'$ and the hypothesis $\\mathrm{VS}(B)$, gives $Y_*$ such that every $Y\\ge Y_*$ is admissible. Take $\\max(Y_*,1)$.\n\n**Credit.** This is Theorem 1.5 of the source; it uses the platform-quoted lemmas through `core_count`. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.count_at_one_scale"
+}

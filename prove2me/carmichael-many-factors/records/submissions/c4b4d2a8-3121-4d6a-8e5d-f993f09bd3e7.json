@@ -1,0 +1,14 @@
+{
+ "id": "c4b4d2a8-3121-4d6a-8e5d-f993f09bd3e7",
+ "theorem_id": "adfa61e2-625e-534f-8ce7-1028fd87dfb1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:42:35.678145+00:00",
+ "updated_at": "2026-12-27T01:46:20.391463+00:00",
+ "accepted_at": "2026-12-27T01:46:20.391463+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nWith $\\rho=m/n'$, $4m\\le n'$, $12\\kappa m\\le0.18n'$ and $(\\kappa+1)K(0.71)^\\kappa\\le\\frac1{100}$: $(1-2\\rho)^{-3\\kappa}\\cdot\\frac32(0.71)^\\kappa K\\sqrt{\\pi/(6m)}\\le\\frac1{40(\\kappa+1)\\sqrt m}$.\n\n## Proof\n\nBernoulli: $(1-2\\rho)^{3\\kappa}\\ge1-6\\kappa\\rho\\ge0.91$, so the first factor is at most $1.1$; $\\sqrt{\\pi/6}\\le0.7237$; then $1.1\\cdot1.5\\cdot0.7237\\cdot\\frac1{100}<\\frac1{40}$.\n\n**Credit.** Step 6 of the proof of Theorem 6.5 of the source (the constant $0.0130\\ldots\\le\\frac1{40}$); the proof follows the platform's `p212e_numk`. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244d_numk"
+}

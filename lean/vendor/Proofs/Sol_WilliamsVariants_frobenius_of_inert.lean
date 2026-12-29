@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.frobenius_of_inert`, Prove2Me theorem b8922364-f7b3-5cfe-9c29-3c8939d2819f
+  https://prove2.me/theorems/b8922364-f7b3-5cfe-9c29-3c8939d2819f
+Submission a2954109-4763-4ba1-a3f3-ee90295596bf by vincentmele,
+  submitted 2026-12-24 20:10 UTC, accepted 2026-12-24 20:11 UTC.
+Statement by vincentmele, published 2026-12-24 16:50 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 20:11 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_frobenius_of_inert`;
+  11 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_WilliamsVariants

@@ -1,0 +1,14 @@
+{
+ "id": "62ff9226-58ed-440a-a926-d349df945248",
+ "theorem_id": "e9392eba-5986-5b3e-a41f-9cef87a31301",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:48:29.313166+00:00",
+ "updated_at": "2026-12-27T01:50:21.933123+00:00",
+ "accepted_at": "2026-12-27T01:50:21.933123+00:00",
+ "vote_count": 0,
+ "explanation": "# Proposition 8.1: divisors of a modulus\n\n**Statement.** Let $A>1$, $C\\ge1$, $\\varepsilon>0$. There is $Y_1$ such that for every real $Y\\ge Y_1$ and every integer $L\\ge1$ with $\\log L\\le C(\\log Y)^{A}$,\n$$\\#\\{d\\mid L:\\ d\\le Y\\}\\ \\le\\ Y^{\\,1-1/A+\\varepsilon}.$$\n\n**Idea (Rankin's trick).** Put $e=\\min(\\varepsilon,1/(2A))$ and $\\sigma=1-1/A+e/2\\in(0,1)$. Since $(Y/d)^\\sigma\\ge1$ for $d\\le Y$,\n$$\\#\\{d\\mid L:d\\le Y\\}\\le Y^{\\sigma}\\sum_{d\\mid L}d^{-\\sigma}\\le Y^{\\sigma}\\prod_{\\ell\\mid L}(1-\\ell^{-\\sigma})^{-1}\\le Y^{\\sigma}\\exp\\Bigl(c_\\sigma\\sum_{\\ell\\mid L}\\ell^{-\\sigma}\\Bigr),$$\nwith $c_\\sigma=(1-2^{-\\sigma})^{-1}$. The sum over the prime divisors of $L$ is split at $z=(\\log Y)^{A}$.\n\n**Steps.**\n1. The divisor sum $\\sum_{d\\mid L}d^{-\\sigma}$ is the value at $L$ of $f*\\zeta$ for the multiplicative function $f(n)=n^{-\\sigma}$. By multiplicativity it is the product over $p^{k}\\,\\|\\,L$ of $\\sum_{i\\le k}p^{-i\\sigma}\\le(1-p^{-\\sigma})^{-1}$ (geometric series).\n2. For $0\\le t\\le t_0<1$: $(1-t)^{-1}=1+t(1-t)^{-1}\\le 1+t(1-t_0)^{-1}\\le\\exp((1-t_0)^{-1}t)$. With $t=p^{-\\sigma}\\le2^{-\\sigma}$ this gives the exponential.\n3. Primes $\\ell\\mid L$ with $\\ell\\le z$: $\\sum_{n\\le z}n^{-\\sigma}\\le z^{1-\\sigma}/(1-\\sigma)$, proved by induction on $N$ using Bernoulli's inequality $(1-1/(N+1))^{q}\\le1-q/(N+1)$ for $q=1-\\sigma$. Primes $\\ell\\mid L$ with $\\ell>z$: there are at most $\\log L/\\log z$ of them (their product divides $L$ and exceeds $z^{k}$), each contributes at most $z^{-\\sigma}$. This avoids Chebyshev's bound used in the written proof: the threshold $z=(\\log Y)^A$ makes both parts at most a constant times $(\\log Y)^{1-Ae/2}$.\n4. Hence $c_\\sigma\\sum_{\\ell\\mid L}\\ell^{-\\sigma}\\le c_\\sigma K(\\log Y)^{1-Ae/2}\\le\\frac e2\\log Y$ for $\\log Y$ large (here $K=1/(1-\\sigma)+C$), so the count is at most $Y^{\\sigma+e/2}=Y^{1-1/A+e}\\le Y^{1-1/A+\\varepsilon}$.\n\n**Deviation from the paper.** The written proof orders the primes and uses Chebyshev's $\\theta(t)\\ge c_0t$ to bound the largest prime factor of $L$; the Lean proof splits at $z=(\\log Y)^A$ instead and counts the large primes through $\\prod\\ell\\mid L$. Same exponents.\n\n**Credit.** Rankin's method (1938) and Proposition 8.1 of V. Mele's manuscript (preprint, version of 26 December 2026); Granville with Claude for the surrounding method. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.divisors_of_modulus"
+}

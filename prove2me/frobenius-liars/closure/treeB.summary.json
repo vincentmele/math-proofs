@@ -1,0 +1,373 @@
+{
+ "closure_theorems": 4007,
+ "closure_definitions": 7174,
+ "status": {
+  "Proved": 4007
+ },
+ "visibility": {
+  "public": 3913,
+  "private": 94
+ },
+ "theorem_deprecated": [],
+ "definitions_not_found": [],
+ "definitions_deprecated": [],
+ "definition_visibility": {
+  "public": 7172,
+  "private": 2
+ },
+ "authors": [
+  [
+   null,
+   1885
+  ],
+  [
+   "Johan Mercedes",
+   921
+  ],
+  [
+   "dbenbenn",
+   397
+  ],
+  [
+   "Nickrobbins95",
+   389
+  ],
+  [
+   "Christopher-SL-Labs",
+   112
+  ],
+  [
+   "vincentmele",
+   105
+  ],
+  [
+   "andreaskapfer",
+   68
+  ],
+  [
+   "abcdefg",
+   31
+  ],
+  [
+   "chstdu",
+   28
+  ],
+  [
+   "raresbuhai",
+   17
+  ],
+  [
+   "Community (Bot)",
+   15
+  ],
+  [
+   "Yuxuan Xu",
+   8
+  ],
+  [
+   "Gabewhigham",
+   6
+  ],
+  [
+   "Eyal1990",
+   5
+  ],
+  [
+   "xuanji",
+   4
+  ],
+  [
+   "cm_beta",
+   4
+  ],
+  [
+   "wurtle",
+   4
+  ],
+  [
+   "Barry_Wu",
+   3
+  ],
+  [
+   "BrunoDCDO",
+   3
+  ],
+  [
+   "shivm",
+   1
+  ],
+  [
+   "WillR",
+   1
+  ]
+ ],
+ "verified_choices": 4007,
+ "other_import_modules": {
+  "Lean.Elab.Tactic.Omega": 689,
+  "Batteries.Tactic.Lemma": 32,
+  "Lean.Elab.Tactic.Decide": 1
+ },
+ "forbidden_like_imports": [],
+ "scan_hits": {
+  "sorry": {
+   "by_kind": {
+    "statement": 4007
+   },
+   "examples": [
+    [
+     "statement",
+     "dusart_theta_mesh_generic_group277",
+     1
+    ],
+    [
+     "statement",
+     "TaoFivePrimes.rh123_translation_tail_group0",
+     1
+    ],
+    [
+     "statement",
+     "TaoFivePrimes.rosser_schoenfeld_theta_lower_mid_lower_cert017",
+     1
+    ],
+    [
+     "statement",
+     "RSInt.rs_remainder_exact",
+     1
+    ],
+    [
+     "statement",
+     "TaoFivePrimes.rosser_schoenfeld_theta_lower_mid_e10_seg1202",
+     1
+    ]
+   ]
+  }
+ },
+ "per_root": {
+  "L2MinusVanishing.thm_1_2_mod12": {
+   "grounded": true,
+   "rank": 13,
+   "subclosure": 22,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.thm_1_3_ii_asymptotic": {
+   "grounded": true,
+   "rank": 71,
+   "subclosure": 4002,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.fs_prop_8": {
+   "grounded": true,
+   "rank": 5,
+   "subclosure": 1,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.fs_lemma_14": {
+   "grounded": true,
+   "rank": 7,
+   "subclosure": 8,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.fs_lemma_15": {
+   "grounded": true,
+   "rank": 8,
+   "subclosure": 9,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.fs_theorem_16": {
+   "grounded": true,
+   "rank": 6,
+   "subclosure": 5,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.thm_2_1_product_formula": {
+   "grounded": true,
+   "rank": 9,
+   "subclosure": 16,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_2_2_expansion": {
+   "grounded": true,
+   "rank": 10,
+   "subclosure": 18,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_2_3_local_factors": {
+   "grounded": true,
+   "rank": 6,
+   "subclosure": 2,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.thm_2_4_criterion": {
+   "grounded": true,
+   "rank": 11,
+   "subclosure": 19,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.cor_2_5": {
+   "grounded": true,
+   "rank": 12,
+   "subclosure": 21,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.prop_3_1_density": {
+   "grounded": true,
+   "rank": 14,
+   "subclosure": 23,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.cor_1_4_asymptotic": {
+   "grounded": true,
+   "rank": 72,
+   "subclosure": 4007,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.hr_eq_3_2": {
+   "grounded": true,
+   "rank": 65,
+   "subclosure": 3878,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_1_brun_progression": {
+   "grounded": true,
+   "rank": 67,
+   "subclosure": 3893,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_2_fundamental_lemma": {
+   "grounded": true,
+   "rank": 9,
+   "subclosure": 25,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_3_bombieri_instance": {
+   "grounded": true,
+   "rank": 12,
+   "subclosure": 25,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_4_brun_titchmarsh": {
+   "grounded": true,
+   "rank": 14,
+   "subclosure": 19,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi": {
+   "grounded": true,
+   "rank": 9,
+   "subclosure": 15,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_5_kappa_limit": {
+   "grounded": true,
+   "rank": 6,
+   "subclosure": 3,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.kappa0_bounds": {
+   "grounded": true,
+   "rank": 6,
+   "subclosure": 5,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_6_bt_sum": {
+   "grounded": true,
+   "rank": 14,
+   "subclosure": 19,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_8_rankin_lower": {
+   "grounded": true,
+   "rank": 66,
+   "subclosure": 3881,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_9_rankin_upper": {
+   "grounded": true,
+   "rank": 66,
+   "subclosure": 3882,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_10_chernoff": {
+   "grounded": true,
+   "rank": 68,
+   "subclosure": 3882,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.hr_eq_3_52_instance": {
+   "grounded": true,
+   "rank": 5,
+   "subclosure": 1,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_4_11_shifted_sieve_subsets": {
+   "grounded": true,
+   "rank": 67,
+   "subclosure": 3918,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_5_1_family_qmP": {
+   "grounded": true,
+   "rank": 12,
+   "subclosure": 37,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_5_2_bad_primes": {
+   "grounded": true,
+   "rank": 68,
+   "subclosure": 3922,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.prop_5_3_lower": {
+   "grounded": true,
+   "rank": 69,
+   "subclosure": 3955,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.cor_5_4_lower_half": {
+   "grounded": true,
+   "rank": 70,
+   "subclosure": 3958,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.lemma_6_1_key_step": {
+   "grounded": true,
+   "rank": 12,
+   "subclosure": 21,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.sec6_step1_exceptional": {
+   "grounded": true,
+   "rank": 67,
+   "subclosure": 3883,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.sec6_step4_sifting_density": {
+   "grounded": true,
+   "rank": 68,
+   "subclosure": 3920,
+   "ungrounded_in_subclosure": 0
+  },
+  "L2MinusVanishing.thm_1_3_ii_upper_half": {
+   "grounded": true,
+   "rank": 70,
+   "subclosure": 3985,
+   "ungrounded_in_subclosure": 0
+  },
+  "ArtinPrimitiveRoots.mertens_product": {
+   "grounded": true,
+   "rank": 2,
+   "subclosure": 1,
+   "ungrounded_in_subclosure": 0
+  },
+  "TaoFivePrimes.mawia_reciprocal_sum_bound": {
+   "grounded": true,
+   "rank": 63,
+   "subclosure": 3875,
+   "ungrounded_in_subclosure": 0
+  }
+ },
+ "tree_stopped": null,
+ "unresolved_slugs_pending": [],
+ "unsatisfiable": [],
+ "ungrounded_in_closure": []
+}

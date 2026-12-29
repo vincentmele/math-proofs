@@ -1,0 +1,14 @@
+{
+ "id": "7a3829ce-71ad-4182-91da-0629fd66a8db",
+ "theorem_id": "271592c8-88f5-5486-8528-1f1f2e8851a6",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:40:23.862417+00:00",
+ "updated_at": "2026-12-27T10:41:34.769504+00:00",
+ "accepted_at": "2026-12-27T03:41:51.441477+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** With $\\kappa_0=9e^{-2\\gamma}\\prod_{\\ell\\ge5}\\ell^2(\\ell-3)/(\\ell-1)^3$: for every real $\\varepsilon>0$ there is $x_0$ such that for every real $x\\ge x_0$, $V_1(x)>0$ and $\\log\\frac x{V_1(x)}\\le\\bigl(\\frac{\\kappa_0}2+\\varepsilon\\bigr)\\frac{\\log\\log x}{(\\log\\log\\log x)^2}$.\n\n**Idea.** Choose $w$ as a function of $\\mathcal L=\\log\\log x$ in Proposition 5.3 ([prop_5_3_lower](p2m:theorem/ccbb515a-1781-5bff-8f09-3e09d3bafc86)) so that the main term $\\frac12V_{Q_w}\\mathcal L$ is $\\frac{\\kappa_0}2\\mathcal L/(\\log\\mathcal L)^2$ up to $1+o(1)$ and the other terms $\\log P_w+C''\\log w$ are $o(\\mathcal L/(\\log\\mathcal L)^2)$.\n\n**Proof.** Take $w_L=L/(\\log L)^3$ (`wL`) with $L=\\mathcal L$, and $z_L=\\lfloor w_L\\rfloor+1$. Then $\\log P_w\\le(\\log4)w_L=o(L/(\\log L)^2)$ (`log_Pw_le`), and $\\log w_L=\\log L-3\\log\\log L\\sim\\log L$ (`tendsto_ratio`). By Lemma 4.6 ([lemma_4_5_kappa_limit](p2m:theorem/f9e4fade-a022-59b0-a6c5-d3291c148639)), $(\\log L)^2V_{Q_w}\\to\\kappa_0$ (`tendsto_LV`), while $\\log P_w\\le\\mathcal L/2$ holds for large $L$. Since $\\eta(w_L)\\to0$, the bound of Proposition 5.3 divided by $L/(\\log L)^2$ tends to $\\kappa_0/2$ (`tendsto_Bf`); so for any $\\varepsilon>0$ it is at most $\\kappa_0/2+\\varepsilon$ once $x$ is large.\n\n**Credit.** The corollary is Corollary 5.4 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version); the limit $\\kappa_0=\\lim(\\log z)^2V(z)$ is the milestone [lemma_4_5_kappa_limit](p2m:theorem/f9e4fade-a022-59b0-a6c5-d3291c148639) (Mertens-type, from F. Mertens' theorem). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.cor_5_4_lower_half"
+}

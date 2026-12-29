@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.exact_size_fourier`, Prove2Me theorem 48de7513-c598-52e1-b3eb-deff23c422de
+  https://prove2.me/theorems/48de7513-c598-52e1-b3eb-deff23c422de
+Submission 51396ab5-a661-4535-914d-7a37446e0ce0 by vincentmele,
+  submitted 2026-12-25 00:49 UTC, accepted 2026-12-25 00:50 UTC.
+Statement by vincentmele, published 2026-12-25 00:27 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 00:50 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_exact_size_fourier`;
+  13 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

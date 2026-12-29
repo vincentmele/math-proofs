@@ -1,0 +1,14 @@
+{
+ "id": "adfe3861-c3d0-46b4-a36a-50f58d14b5ea",
+ "theorem_id": "2fe1d241-3f9e-5a2c-875a-41422089d028",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:41.977707+00:00",
+ "updated_at": "2026-12-27T10:42:08.145498+00:00",
+ "accepted_at": "2026-12-27T01:54:35.384488+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $x\\ge0$, $y\\ge1$ and $Q$ a finite set of primes with product $P$. The number of integers $1\\le n\\le x$ divisible by no prime of $Q$ is at most\n$$\\frac xS+\\sum_{d\\mid P,\\ d\\le y}3^{\\nu(d)},\\qquad S=\\sum_{l\\mid P,\\ l^2\\le y}\\prod_{p\\mid l}\\frac1{p-1},$$\nwhere $\\nu(d)$ is the number of prime factors of $d$.\n\n**Idea.** This is Selberg's sieve applied to the integers $1,\\dots,\\lfloor x\\rfloor$ with density $\\nu(p)=1/p$, for which the remainders satisfy $|R_d|\\le1$.\n\n**Proof.** The platform theorem [SelbergSieve.selberg_bound_simple](p2m:theorem/0aac556e-9974-4dd0-9f4a-6711cc469190) bounds the sifted count by $X/S+\\sum_{d\\mid P,\\,d\\le y}3^{\\nu(d)}|R_d|$ for a sieve problem in Mathlib's `SelbergSieve` structure. Instantiate the structure with the weights $1$ on $1\\le n\\le\\lfloor x\\rfloor$, $X=x$, and the multiplicative density $1/p$ on $Q$; the remainder of the integers divisible by $d$ is $\\lfloor x/d\\rfloor-x/d\\in(-1,0]$, so $|R_d|\\le1$. The Lean file checks the hypotheses of the structure and the identification of the sifted set.\n\n**Use.** Step of [Lemma 4.1](p2m:theorem/4d94dbd4-3381-5e51-b934-f453494f03b1).\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The sieve is Selberg's; the Lean port of Selberg's upper-bound sieve is the platform theorem `SelbergSieve.selberg_bound_simple`. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_sift_bound"
+}

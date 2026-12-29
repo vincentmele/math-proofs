@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ArtinPrimitiveRoots.bombieri_vinogradov`, Prove2Me theorem dbd3ab85-7d0a-428f-82a1-40ed9790e616
+  https://prove2.me/theorems/dbd3ab85-7d0a-428f-82a1-40ed9790e616
+Submission a5d4e8ee-ec45-4da4-b776-0021a44ae312 by dbenbenn,
+  submitted 2026-10-08 16:44 UTC, accepted 2026-10-08 20:46 UTC.
+Statement by dbenbenn, published 2026-10-08 09:27 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ArtinPrimitiveRoots_bombieri_vinogradov`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ArtinSieve
 import Theorems.Thm_ArtinPrimitiveRoots_psi_bombieri_vinogradov

@@ -1,0 +1,14 @@
+{
+ "id": "2fb00dd6-64d2-4cfe-a5b0-61f2ee567c34",
+ "theorem_id": "ad9a6ce7-e916-5709-b4b7-ba6443b44d23",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:42:08.604586+00:00",
+ "updated_at": "2026-12-27T13:45:18.059662+00:00",
+ "accepted_at": "2026-12-27T13:45:18.059662+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume GRH and Pollack's Hypothesis U, and let $\\beta>0$. For every compact $I\\subseteq(\\frac12,1)$ and $\\varepsilon>0$ there is $x_1$ such that\n$$C^{\\flat}_k(x;\\beta)\\ \\ge\\ x^{\\,\\nu_k(x)-\\varepsilon}$$\nfor all real $x\\ge x_1$ and all integers $k$ with $\\nu_k(x)\\in I$, where $C^{\\flat}_k(x;\\beta)$ counts the Carmichael numbers $n\\le x$ with exactly $k$ prime factors and $\\lambda(n)\\le x^{\\beta}$.\n\n**Idea.** This is Corollary 1.10(ii) of the source: the Carmichael numbers constructed in the proof of the lower bound $x^{\\nu-o(1)}$ under GRH and Hypothesis U (Theorem 1.4) have $\\lambda(n)\\mid L'\\le D=x^{o(1)}$ (Remark 6.7), so they are counted by $C^{\\flat}_k(x;\\beta)$ for every fixed $\\beta>0$. As for Theorem 1.3, the argument is a bound near a point followed by compactness.\n\n**Steps.**\n1. The step near a point for $C^{\\flat}$ is the private child `p244h_flat_u_near_point` of this item: for $\\nu_0\\in(\\frac12,1)$ and $\\varepsilon'>0$ it gives $a<\\nu_0<b$ and $x_0$ with $C^{\\flat}_k(x;\\beta)\\ge x^{\\nu_k(x)-\\varepsilon'}$ for $x\\ge x_0$ and $\\nu_k(x)\\in(a,b)$. (Its own proof runs through the count at one scale with $\\lambda(n)\\le (Y^R)^{\\beta}$, `p244h_flat_one_scale`, and Theorem 6.5 with the Carmichael function tracked, `p244h_core_count_flat`.)\n2. This is the hypothesis of the general compactness lemma `compactness_uniform_general` for $F(k,x)=C^{\\flat}_k(x;\\beta)$ and $f(\\nu)=\\nu$.\n3. That lemma gives the uniform $x_1$ on $I$.\n\n**Credit.** Corollary 1.10(ii), Remark 6.7 (the bound $\\lambda(n)\\le D$ for the integers of Theorem 6.5) and the proof by a step near a point and compactness are in V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the statements imported are the child `p244h_flat_u_near_point` and `compactness_uniform_general` (the general form of its Lemma 8.3). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.small_lambda_lower_U"
+}

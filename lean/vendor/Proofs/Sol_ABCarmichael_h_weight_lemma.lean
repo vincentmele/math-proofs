@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.h_weight_lemma`, Prove2Me theorem 6818b84a-23c6-536b-bbab-a1eb92f1c873
+  https://prove2.me/theorems/6818b84a-23c6-536b-bbab-a1eb92f1c873
+Submission 5899a1ba-aba8-4416-a000-9807b9f3edc9 by vincentmele,
+  submitted 2026-12-23 06:17 UTC, accepted 2026-12-23 06:18 UTC.
+Statement by vincentmele, published 2026-12-22 20:41 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 06:18 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_h_weight_lemma`;
+  40 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_phi_reciprocal_mean

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.l22_logDeriv_LFunction_bound`, Prove2Me theorem dcaa333f-35d3-5a4e-ab9b-8fa330b0c45d
+  https://prove2.me/theorems/dcaa333f-35d3-5a4e-ab9b-8fa330b0c45d
+Submission 17cfc8b0-49d1-4660-b4bc-58453ea77810 by vincentmele,
+  submitted 2026-12-23 06:20 UTC, accepted 2026-12-23 06:21 UTC.
+Statement by vincentmele, published 2026-12-23 05:19 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 06:21 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_l22_logDeriv_LFunction_bound`;
+  5 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

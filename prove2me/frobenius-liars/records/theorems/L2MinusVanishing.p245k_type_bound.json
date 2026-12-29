@@ -1,0 +1,21 @@
+{
+ "theorem_id": "e69a62ac-3d16-540c-a4b5-8bd0eee18b0e",
+ "theorem_name": "L2MinusVanishing.p245k_type_bound",
+ "theorem_title": "The number of integers of a given type: the sieve bound of Step 2",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245k_type_bound : ∃ B x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ (R Λ : Finset ℕ) (n1 : ℕ),\n    R ⊆ primesIcc5 (y1 x) → 1 ≤ n1 → (n1 : ℝ) ≤ x ^ (1 / 4 : ℝ) →\n    ((∏ ℓ ∈ Λ, ℓ : ℕ) : ℝ) ≤ x ^ (1 / 4 : ℝ) → (∀ ℓ ∈ Λ, ℓ.Prime ∧ y1 x < ℓ) →\n    (∀ p : ℕ, p.Prime → p ∣ n1 → t0 x < p ∧ (p : ℝ) ≤ T1 x ∧ p ∉ Λ) →\n    (((Finset.Icc 1 ⌊x⌋₊).filter (fun n : ℕ => n % 12 = 1 ∧\n        (∀ ℓ ∈ primesIcc5 (y1 x), (ℓ ∣ n + 1 ↔ ℓ ∈ R)) ∧ (∀ ℓ ∈ Λ, ℓ ∣ n + 1) ∧ n1 ∣ n ∧\n        ∀ p : ℕ, p ∈ Sprime x R → p ∉ Λ → ¬ p ∣ n / n1)).card : ℝ) ≤\n      B * x * rhoR (y1 x) R * 2 ^ Λ.card *\n        (∏ p ∈ (Finset.Icc 1 ⌊T1 x⌋₊).filter (fun p : ℕ => p ∈ Sprime x R), (1 - 1 / (p : ℝ))) /\n        ((n1 : ℝ) * ((∏ ℓ ∈ Λ, ℓ : ℕ) : ℝ)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Step 2 of the proof of Theorem 1.3(ii) (upper bound). Fix $R\\subseteq[5,y_1]$, a finite set $\\Lambda$ of primes $>y_1$ and an integer $n_1\\ge1$ with $n_1\\le x^{1/4}$, $\\prod_{\\ell\\in\\Lambda}\\ell\\le x^{1/4}$, all of whose prime factors $p$ satisfy $t_0<p\\le T_1$ and $p\\notin\\Lambda$. Then, for $x$ large, the number of $n\\le x$ with $n\\equiv1\\pmod{12}$, such that for the primes $\\ell\\in[5,y_1]$ one has $\\ell\\mid n+1$ exactly when $\\ell\\in R$, $\\ell\\mid n+1$ for all $\\ell\\in\\Lambda$, $n_1\\mid n$, and $n/n_1$ has no prime factor in $\\mathcal S'(R)\\setminus\\Lambda$, is at most $B\\,x\\,\\varrho(R)\\,2^{|\\Lambda|}\\,\\Pi(R)/(n_1\\prod_{\\ell\\in\\Lambda}\\ell)$, where $\\Pi(R)=\\prod_{p\\in\\mathcal S'(R)}(1-1/p)$ and $B$ is absolute. Proof: with $q'=12P_{y_1}\\prod_\\Lambda\\ell$, the admissible residue classes of $n$ modulo $q'$ number $\\varrho(R)P_{y_1}$ (Chinese remainder theorem); in each, $n/n_1$ lies in one class modulo $q'$ (as $n_1$ is prime to $q'$), and Lemma 4.1 applies with the sifting set $\\mathcal S'(R)\\setminus\\Lambda$ (of primes below $x/(n_1q')$, using $P_{y_1}\\le4^{y_1}$); removing $\\Lambda$ from the Euler product costs a factor $2$ per prime.",
+ "created_at": "2026-12-27T03:25:54.872355+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2\nimport Theorems.Thm_L2MinusVanishing_lemma_4_1_brun_progression\nimport Theorems.Thm_L2MinusVanishing_p245k_crt",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper_half`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

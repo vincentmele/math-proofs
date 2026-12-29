@@ -1,0 +1,14 @@
+{
+ "id": "4038c054-e02c-46c6-a453-c9a4531f7383",
+ "theorem_id": "fea372d1-c7c5-5cf2-befb-75ce9b25c737",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:15:10.37776+00:00",
+ "updated_at": "2026-12-27T13:17:17.175491+00:00",
+ "accepted_at": "2026-12-27T13:17:17.175491+00:00",
+ "vote_count": 0,
+ "explanation": "**The prime factors of $M$ above $\\sqrt Y$.** **Statement.** For real $Y>1$ and an integer $M\\ge1$, the set of primes $q\\mid M$ with $q>\\sqrt Y$ has at most $\\omega_0=\\lfloor2\\log M/\\log Y\\rfloor$ elements.\n\n**Proof.** Let $F$ be that set with $c$ elements. Distinct primes dividing $M$ have a product dividing $M$, so $(\\sqrt Y)^{c}\\le\\prod_{q\\in F}q\\le M$; taking logarithms $c\\log Y/2\\le\\log M$, and $c\\le\\lfloor2\\log M/\\log Y\\rfloor$ since $c$ is an integer. This is the sentence \"the prime factors of $M$ that exceed $\\sqrt Y$ number at most $\\omega_0$\" in the proof of Proposition 8.1.\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the method is that of A. Granville with Claude (arXiv:2612.25606, Section 2), as in the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), whose lemmas are already on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244f_omega"
+}

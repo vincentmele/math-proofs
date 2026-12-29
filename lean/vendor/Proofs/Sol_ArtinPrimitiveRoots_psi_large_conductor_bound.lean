@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ArtinPrimitiveRoots.psi_large_conductor_bound`, Prove2Me theorem b17838ac-829a-4f78-96b1-3156bd543062
+  https://prove2.me/theorems/b17838ac-829a-4f78-96b1-3156bd543062
+Submission 3c1df7ca-e80b-4ec1-b664-87f4bd23e0e0 by dbenbenn,
+  submitted 2026-10-08 16:47 UTC, accepted 2026-10-08 16:54 UTC.
+Statement by dbenbenn, published 2026-10-08 16:42 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 16:54 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ArtinPrimitiveRoots_psi_large_conductor_bound`;
+  62 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ArtinPrimitiveRoots_multiplicative_large_sieve
 import Theorems.Thm_ArtinPrimitiveRoots_vaughan_identity

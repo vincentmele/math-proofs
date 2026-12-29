@@ -1,0 +1,21 @@
+{
+ "theorem_id": "948db423-41c0-5c4e-8a4c-016a6aaabfd9",
+ "theorem_name": "GP2aLowerHalf.compactness_uniform_general",
+ "theorem_title": "General form of Lemma 8.3 (compactness) for any counting function: lower bounds near every point of a compact set give a uniform lower bound",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem compactness_uniform_general (F : ℕ → ℝ → ℝ) (I : Set ℝ) (hI : IsCompact I) (f : ℝ → ℝ)\n    (hloc : ∀ ν₀ ∈ I, ∀ ε : ℝ, 0 < ε → ∃ a b : ℝ, a < ν₀ ∧ ν₀ < b ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      ∀ k : ℕ, nu k x ∈ Set.Ioo a b ∩ I → x ^ (f (nu k x) - ε) ≤ F k x)\n    (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₁ : ℝ, ∀ x : ℝ, x₁ ≤ x → ∀ k : ℕ, nu k x ∈ I → x ^ (f (nu k x) - ε) ≤ F k x := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $F(k,x)$ be any real function of an integer $k\\ge0$ and a real $x$, let $\\nu_k(x)=\\log k/\\log\\log x$, let $I$ be a compact set of real numbers and $f$ a real function. Suppose that for every $\\nu_0\\in I$ and every $\\varepsilon>0$ there are an open interval $J=(a,b)\\ni\\nu_0$ and a real $x_0$ such that\n$$F(k,x)\\ge x^{f(\\nu_k(x))-\\varepsilon}$$\nfor every real $x\\ge x_0$ and every integer $k$ with $\\nu_k(x)\\in J\\cap I$. Then for every $\\varepsilon>0$ there is $x_1$ such that $F(k,x)\\ge x^{f(\\nu_k(x))-\\varepsilon}$ for every real $x\\ge x_1$ and every integer $k$ with $\\nu_k(x)\\in I$.\n\nThis is the general form of Lemma 8.3 (the paper states it for $C_k$); used for the counts $C^\\flat_k(x;\\beta)$ of Cor 1.10. With $F(k,x)=C_k(x)$, the number of Carmichael numbers up to $x$ with exactly $k$ prime factors, it is the milestone Lemma 8.3 (`compactness_uniform`).\n\n**Formalization Note** $F$ is any function `ℕ → ℝ → ℝ`; $\\nu_k(x)$ is `nu k x` of `Def_GP2aLowerHalf`; the open interval is $(a,b)$ with $a<\\nu_0<b$; real powers are `Real.rpow`. The statement is that of `compactness_uniform` with `carmichaelCount` replaced by $F$.",
+ "created_at": "2026-12-27T02:37:43.317799+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "topology"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 8.3, p. 30 (stated there for $C_k(x)$; its proof uses nothing about what is counted), and the proofs of Corollary 1.10(ii), (iii), p. 37.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "230d41fb-935b-526f-8e8e-4bb68c6f5b22",
+ "theorem_name": "GP2aLowerHalf.p244j_powersmooth_recursion",
+ "theorem_title": "The logarithmic recursion for $\\Psi^*(t,y)$ over large primes",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244j_powersmooth_recursion (y z t : ℝ) (hy : 1 ≤ y) (ht : 1 ≤ t)\n    (hπ : 3 * (Real.log t / Real.log 2) + 3 ≤ (Nat.primeCounting ⌊z⌋₊ : ℝ)) :\n    (1 / 2) * ∑ p ∈ (Finset.Ioc ⌊z⌋₊ ⌊y⌋₊).filter Nat.Prime, Real.log p * (PsiStar (t / p) y : ℝ) ≤\n      (PsiStar t y : ℝ) * Real.log t := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "For real $y\\ge1$, $t\\ge1$ and $z$ with $\\pi(z)\\ge3\\log t/\\log2+3$, $$\\frac12\\sum_{z<p\\le y}\\log p\\;\\Psi^*(t/p,y)\\ \\le\\ \\Psi^*(t,y)\\log t,$$ where $\\Psi^*(t,y)$ counts the integers $1\\le n\\le t$ whose largest prime-power divisor $P^*(n)$ is at most $y$. Proof: $\\log n\\ge\\sum_{p\\mid n,\\,z<p\\le y}\\log p$; multiplying by $p$ maps the $m\\le t/p$ with $P^*(m)\\le y$, $p\\nmid m$ into the multiples of $p$; the $m$ with $p\\mid m$ number at most $\\Psi^*(t/p^2,y)$, and a double count of the pairs $(a,q)$, $q\\le p$ prime, $q\\nmid a$, $a\\mapsto aq$, with $\\omega(n)\\le\\log t/\\log 2$, gives $2\\Psi^*(T/p,y)\\le\\Psi^*(T,y)$ when $\\pi(p)\\ge3\\log t/\\log2+3$.",
+ "created_at": "2026-12-27T13:28:09.024315+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.p244j_lower_induction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

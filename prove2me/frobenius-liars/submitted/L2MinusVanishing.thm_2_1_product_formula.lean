@@ -1,0 +1,52 @@
+import Mathlib
+import Definitions.Def_L2MinusVanishing
+import Theorems.Thm_L2MinusVanishing_fs_lemma_14
+import Theorems.Thm_L2MinusVanishing_fs_lemma_15
+import Theorems.Thm_L2MinusVanishing_fs_theorem_16
+
+open L2MinusVanishing
+
+lemma uP_eq (n p : ℕ) (hn : IsOddComposite n) (hp : p.Prime) (hpn : p ∣ n) :
+    uP n p = (LmPlus n p : ℤ) := by
+  have h14 := fs_lemma_14 n p hn hp hpn
+  have h : (((AP n p : ℤ) - (aP n p : ℤ) : ℤ) : ℚ) = ((2 * (LmPlus n p : ℤ) : ℤ) : ℚ) := by
+    push_cast
+    unfold AP aP
+    linarith [h14]
+  have h' := Int.cast_injective h
+  unfold uP
+  rw [h']
+  omega
+
+lemma vP_eq (n p : ℕ) (hn : IsOddComposite n) (hp : p.Prime) (hpn : p ∣ n) :
+    vP n p = (LmMinus n p : ℤ) := by
+  have h15 := fs_lemma_15 n p hn hp hpn
+  have h : (((GP n p : ℤ) - (aP n p : ℤ) : ℤ) : ℚ) = ((2 * (LmMinus n p : ℤ) : ℤ) : ℚ) := by
+    push_cast
+    unfold GP aP
+    rw [Nat.gcd_comm (n ^ 2 - 1) (p ^ 2 - 1)]
+    linarith [h15]
+  have h' := Int.cast_injective h
+  unfold vP
+  rw [h']
+  omega
+
+theorem solution (n : ℕ) (hn : IsOddComposite n) :
+    (L2minus n : ℚ) =
+      (1 / 2) * ∏ p ∈ n.primeFactors, ((uP n p + vP n p : ℤ) : ℚ) -
+        (1 / 2) * (∏ p ∈ Epart n, ((uP n p + vP n p : ℤ) : ℚ)) *
+          ∏ p ∈ Opart n, ((uP n p - vP n p : ℤ) : ℚ) := by
+  have hmem : ∀ p ∈ n.primeFactors, p.Prime ∧ p ∣ n := fun p hp =>
+    ⟨Nat.prime_of_mem_primeFactors hp, Nat.dvd_of_mem_primeFactors hp⟩
+  have hsum : ∀ p ∈ n.primeFactors, ((uP n p + vP n p : ℤ) : ℚ) = (LmPlus n p : ℚ) + LmMinus n p := by
+    intro p hp
+    rw [uP_eq n p hn (hmem p hp).1 (hmem p hp).2, vP_eq n p hn (hmem p hp).1 (hmem p hp).2]
+    push_cast; ring
+  have hdif : ∀ p ∈ n.primeFactors, ((uP n p - vP n p : ℤ) : ℚ) = (LmPlus n p : ℚ) - LmMinus n p := by
+    intro p hp
+    rw [uP_eq n p hn (hmem p hp).1 (hmem p hp).2, vP_eq n p hn (hmem p hp).1 (hmem p hp).2]
+    push_cast; ring
+  rw [fs_theorem_16 n hn]
+  rw [Finset.prod_congr rfl hsum]
+  rw [Finset.prod_congr rfl (fun p hp => hsum p (Finset.mem_filter.1 hp).1 : ∀ p ∈ Epart n, _ = _)]
+  rw [Finset.prod_congr rfl (fun p hp => hdif p (Finset.mem_filter.1 hp).1 : ∀ p ∈ Opart n, _ = _)]

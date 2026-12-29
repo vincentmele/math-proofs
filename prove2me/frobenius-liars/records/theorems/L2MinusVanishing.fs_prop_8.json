@@ -1,0 +1,20 @@
+{
+ "theorem_id": "6b50a53c-4a54-56a9-9bfb-c0825ca69277",
+ "theorem_name": "L2MinusVanishing.fs_prop_8",
+ "theorem_title": "Fiori–Shallue, Proposition 8: for $(\\Delta\\mid n)=-1$, Grantham's test is equivalent to local conditions at every prime power $p^r\\,\\|\\,n$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem fs_prop_8 (n : ℕ) (hn : IsOddComposite n) (a b : ℤ)\n    (hJ : jacobiSym (quadPoly a b).discr n = -1) :\n    WilliamsClasses.FrobeniusPseudoprime (quadPoly a b) n ↔\n      ∀ p ∈ n.primeFactors, LocalMinusTest n p (n.factorization p) a b := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "An **odd composite** (`IsOddComposite n`) is a natural number $n$ that is odd, greater than $1$ and not prime. Let $n$ be an odd composite and $a,b$ integers with $(\\Delta\\mid n)=-1$ for $\\Delta=a^2-4b$. Then $n$ is a Frobenius pseudoprime with respect to $x^2+ax+b$ if and only if, for every prime $p\\mid n$ with exponent $r$ in $n$, `LocalMinusTest n p r a b` holds: the discriminant is a unit modulo $p^r$, $p\\nmid b$, $(x^n-x,f)=(1)$, $(x^{n^2}-x,f)=(f)$ and $f(x)\\mid f(x^n)$ in $(\\mathbb Z/p^r\\mathbb Z)[x]$.\n\n**Formalization Note** The Frobenius condition (4) of Fiori and Shallue is written $f(x)\\mid f(x^n)$ modulo $p^r$, the form in which their proof uses it. Their sentence \"in particular, these conditions are sufficient to ensure that the gcmds exist modulo $n$\" is part of the proof and is not stated.",
+ "created_at": "2026-12-26T20:00:09.823271+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493–514, arXiv:1707.05002v2, https://arxiv.org/abs/1707.05002 (page numbers of the arXiv version), Proposition 8 (p. 4), with Definition 6 (p. 2).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

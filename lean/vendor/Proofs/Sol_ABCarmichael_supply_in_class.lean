@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.supply_in_class`, Prove2Me theorem fda544bf-1f94-5882-b806-eacd329cc49d
+  https://prove2.me/theorems/fda544bf-1f94-5882-b806-eacd329cc49d
+Submission 49211007-9cb4-4fcf-a4dd-7f7fdddb29a7 by vincentmele,
+  submitted 2026-12-23 07:20 UTC, accepted 2026-12-23 08:05 UTC.
+Statement by vincentmele, published 2026-12-22 20:42 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 08:05 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_supply_in_class`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ArtinSieve

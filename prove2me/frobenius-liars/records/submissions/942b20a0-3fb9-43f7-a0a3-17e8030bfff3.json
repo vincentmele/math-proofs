@@ -1,0 +1,14 @@
+{
+ "id": "942b20a0-3fb9-43f7-a0a3-17e8030bfff3",
+ "theorem_id": "60aee207-1cca-5a49-a57f-29e2b71b76a1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:26:17.42969+00:00",
+ "updated_at": "2026-12-27T10:41:39.610934+00:00",
+ "accepted_at": "2026-12-27T03:27:37.038847+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For a finite set $R$ of primes $\\ell\\ge5$ let $V_R=\\prod_{\\ell\\in R}(1-2/(\\ell-1))$; for $Y\\ge5$ let $R$ be the random subset of the primes in $[5,Y]$ containing each $\\ell$ independently with probability $1/\\ell$, of probability $\\varrho(R)$. There is an absolute $w_1$ such that for $Y\\ge5$, $w_1\\le w\\le Y$ and $0<\\delta<1$: $\\sum_{R\\subseteq[5,Y],\\ V_R<(1-\\delta)V_{[5,w]}}\\varrho(R)\\le e^{1-\\delta w}$.\n\n**Idea.** Chernoff's method with the exponent $w$: Markov's inequality for $V_R^{-w}$ and an Euler-product bound for its expectation.\n\n**Proof.** [p245h_chernoff_markov](p2m:theorem/0a7e7149-27a1-596c-9cc4-6689fc25d5a1) with $c=(1-\\delta)V_{[5,w]}$ bounds the sum by $c^{w}\\prod_\\ell(1+(x_\\ell-1)/\\ell)$; [p245h_chernoff_prod](p2m:theorem/42034ab8-42c9-5ae6-b27c-f98fa73cb722) bounds the product by $e\\,V_{[5,w]}^{-w}$. Hence the sum is at most $(1-\\delta)^w e\\le e\\cdot e^{-\\delta w}$ (as $(1-\\delta)\\le e^{-\\delta}$ and $V_{[5,w]}^{w}V_{[5,w]}^{-w}=1$, using $V_{[5,w]}>0$).\n\n**Credit.** The method is H. Chernoff's. The lemma is Lemma 4.10 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_10_chernoff"
+}

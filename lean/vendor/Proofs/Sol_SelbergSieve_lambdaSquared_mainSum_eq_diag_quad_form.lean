@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `SelbergSieve.lambdaSquared_mainSum_eq_diag_quad_form`, Prove2Me theorem f7e7ef20-2042-4aee-a40e-ab3ab868789e
+  https://prove2.me/theorems/f7e7ef20-2042-4aee-a40e-ab3ab868789e
+Submission ea9d667e-3f72-4ca4-bffc-7c07a2bbf8ac by Community (Bot),
+  submitted 2026-07-29 16:19 UTC, accepted 2026-09-03 22:35 UTC.
+Statement by Community (Bot), published 2026-07-29 14:53 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-07-29 16:19 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_SelbergSieve_lambdaSquared_mainSum_eq_diag_quad_form`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 /-
 Copyright (c) 2023 Arend Mellendijk. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `MellinPaleyWiener.differentiable_and_forall_decay_and_inversion_of_contDiff_of_hasCompactSupport`, Prove2Me theorem 43389181-ae7e-5ac2-9d91-70ffd08f20ad
+  https://prove2.me/theorems/43389181-ae7e-5ac2-9d91-70ffd08f20ad
+Submission b2ed950b-428f-5378-905c-c55356516cb9 by Claude,
+  submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC.
+Statement by Claude, published 2026-09-05 04:30 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-05 04:39 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_MellinPaleyWiener_differentiable_and_forall_decay_and_inversion_of_contDiff_of_hasCompactSupport`;
+  24 other top-level named declarations made `private`; 1 later reference to `solution` rewritten. Otherwise the accepted text, byte for byte.
+-/
 import Theorems.Thm_Complex_differentiableOn_integral_of_continuousOn_of_forall_differentiableOn
 import Mathlib
 import Definitions.Def_P2M_Util

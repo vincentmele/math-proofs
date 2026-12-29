@@ -1,0 +1,20 @@
+{
+ "theorem_id": "1f58a4fd-3683-5d2e-8ecd-d793b1c453a8",
+ "theorem_name": "L2MinusVanishing.fs_lemma_15",
+ "theorem_title": "Fiori–Shallue, Lemma 15: $L_2^{--}(n,p)=\\frac12\\bigl(\\gcd(p^2-1,n^2-1,n-p)-\\gcd(n-1,p-1)\\bigr)$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem fs_lemma_15 (n p : ℕ) (hn : IsOddComposite n) (hp : p.Prime) (hpn : p ∣ n) :\n    (LmMinus n p : ℚ) =\n      (1 / 2) * ((Nat.gcd (Nat.gcd (p ^ 2 - 1) (n ^ 2 - 1)) ((n : ℤ) - p).natAbs : ℚ) -\n        Nat.gcd (n - 1) (p - 1)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "An **odd composite** (`IsOddComposite n`) is a natural number $n$ that is odd, greater than $1$ and not prime. For an odd composite $n$ and a prime $p\\mid n$ with exponent $r$ in $n$, the number `LmMinus n p` of quadratics $x^2+ax+b$ over $\\mathbb Z/p^r\\mathbb Z$ ($0\\le a,b<p^r$) with $(\\Delta\\mid p)=-1$ that satisfy the local conditions of Proposition 8 at $p^r$ equals $\\frac12\\bigl(\\gcd(p^2-1,n^2-1,n-p)-\\gcd(n-1,p-1)\\bigr)$, the first gcd being one of integers.\n\n**Formalization Note** Stated in $\\mathbb Q$; $n-p$ enters the gcd through its absolute value.",
+ "created_at": "2026-12-26T20:03:59.175212+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493–514, arXiv:1707.05002v2, https://arxiv.org/abs/1707.05002 (page numbers of the arXiv version), Lemma 15 (p. 7).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "06ce86b1-4dd9-476d-b3af-9b427e48ff71",
+ "theorem_id": "4d94dbd4-3381-5e51-b934-f453494f03b1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:17:45.631185+00:00",
+ "updated_at": "2026-12-27T10:41:40.403068+00:00",
+ "accepted_at": "2026-12-27T02:19:25.688157+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is an absolute constant $B_5$ such that for every real $x\\ge1$ and every finite set $\\mathcal Q$ of primes $p<x$, the number of integers $1\\le n\\le x$ divisible by no $p\\in\\mathcal Q$ is at most\n$$B_5\\,x\\prod_{p\\in\\mathcal Q}\\Bigl(1-\\frac1p\\Bigr).$$\n\n**Idea.** Selberg's sieve on the integers up to $x$ restricted to the primes of $\\mathcal Q$ below $x^{1/64}$, with Rankin's trick giving the lower bound of the Selberg sum.\n\n**Proof.** Let $\\mathcal Q'=\\{p\\in\\mathcal Q:p\\le x^{1/64}\\}$ and take level $y=x^{1/2}$. By [p245e_sift_bound](p2m:theorem/2fe1d241-3f9e-5a2c-875a-41422089d028) the count is at most $x/S+\\sum_{d\\le y}3^{\\nu(d)}$, and by [p245e_rankin](p2m:theorem/6a3ed390-2d7f-5d88-8d8c-4bda2c0c0cad) (applicable since $y=(x^{1/64})^{32}\\ge z^{16}$ for $z=x^{1/64}$) $S\\ge\\frac12\\prod_{\\mathcal Q'}(1-1/p)^{-1}$. The remainder $\\sum_{d\\le y}3^{\\nu(d)}$ is at most $y$ times a power of $\\log y$, so it is $O(x^{1/2}\\log^4x)$, which is $\\ll x\\prod_{p<x}(1-1/p)\\asymp x/\\log x$. The primes of $\\mathcal Q\\setminus\\mathcal Q'$ lie in $(x^{1/64},x)$, and $\\prod_{x^{1/64}<p<x}(1-1/p)^{-1}\\ll1$ by [Mertens' product](p2m:theorem/fe3358fb-cb55-41dd-b18d-946e48527d97) since $\\log x^{1/64}\\gg\\log x$. Small $x$ are handled by the monotonicity of $\\prod_{p<x}(1-1/p)$.\n\n**Children used.** [p245e_sift_bound](p2m:theorem/2fe1d241-3f9e-5a2c-875a-41422089d028), [p245e_rankin](p2m:theorem/6a3ed390-2d7f-5d88-8d8c-4bda2c0c0cad), the outside theorem [Mertens' product](p2m:theorem/fe3358fb-cb55-41dd-b18d-946e48527d97); through the latter, [hr_eq_3_2](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21).\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. This is Theorem 2.2 of Halberstam-Richert (Brun's upper bound sieve) in the special case used in the manuscript. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_1_brun_instance"
+}

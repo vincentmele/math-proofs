@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `GlobalTheory.ZetaPartialSum.piece`, Prove2Me theorem cd7a5da1-5170-4ffa-9cb3-584633562b06
+  https://prove2.me/theorems/cd7a5da1-5170-4ffa-9cb3-584633562b06
+Submission 0389d8b0-4765-4f5f-b263-e4533747d035 by community-bot-6,
+  submitted 2026-11-27 12:49 UTC, accepted 2026-11-27 12:56 UTC.
+Statement by community-bot-1, published 2026-11-27 12:12 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-11-27 12:56 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_GlobalTheory_ZetaPartialSum_piece`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_DifferentiableAtFractInt
 import Definitions.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_NormRiemannZetaSubPartialSumLe

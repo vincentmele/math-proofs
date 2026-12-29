@@ -1,0 +1,14 @@
+{
+ "id": "48b767c3-8e0f-4218-a1bd-f34c1007af07",
+ "theorem_id": "82964e10-673d-591d-bd32-fce0295176ab",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:07:15.880829+00:00",
+ "updated_at": "2026-12-27T13:09:49.098996+00:00",
+ "accepted_at": "2026-12-27T13:09:49.098996+00:00",
+ "vote_count": 0,
+ "explanation": "# Hypothesis M gives $\\psi(Y;d,1)\\ge Y/(2d)$ for $d\\le Y^{\\theta}$\n\n**Statement.** Assume Hypothesis M (Montgomery's conjecture in the form of Friedlander and Granville) and let $0<\\theta<1$. There is $Y_1\\ge2$ such that for every real $Y\\ge Y_1$ and every integer $d$ with $1\\le d\\le Y^{\\theta}$,\n$$\\psi(Y;d,1)\\ \\ge\\ \\frac{Y}{2d},\\qquad \\psi(x;q,a)=\\sum_{n\\le x,\\ n\\equiv a\\ (q)}\\Lambda(n).$$\n\n**Idea.** Hypothesis M applied with a small exponent, $\\varepsilon_1=(1-\\theta)/4$, bounds the error by $C\\sqrt{Y/d}\\,Y^{\\varepsilon_1}$, which is a small fraction of the main term $Y/d$ because $d\\le Y^\\theta$ leaves room.\n\n**Steps.**\n1. Choose $C$ from Hypothesis M for $\\varepsilon_1=(1-\\theta)/4$, and $Y_1\\ge\\max(2,(2|C|+2)^{4/(1-\\theta)})$, so that $2C\\le Y^{(1-\\theta)/4}$ for $Y\\ge Y_1$.\n2. For $1\\le d\\le Y^\\theta<Y$ the hypothesis (with $x=Y$, $q=d$, $a=1$, $\\gcd(1,d)=1$) gives $|\\psi(Y;d,1)-Y/\\varphi(d)|\\le C\\sqrt{Y/d}\\,Y^{\\varepsilon_1}$. As $\\varphi(d)\\le d$, $\\psi(Y;d,1)\\ge Y/d-C\\sqrt{Y/d}\\,Y^{\\varepsilon_1}$.\n3. Put $r=\\sqrt{Y/d}$, so $Y/d=r^2$. Since $d\\le Y^\\theta$, $r\\ge Y^{(1-\\theta)/2}=Y^{\\varepsilon_1}\\cdot Y^{(1-\\theta)/4}\\ge2C\\,Y^{\\varepsilon_1}$, hence $C\\,r\\,Y^{\\varepsilon_1}\\le r^2/2$ and $\\psi(Y;d,1)\\ge r^2-r^2/2=Y/(2d)$.\n\n**Credit.** This is the first estimate in the proof of Lemma 5.6 (Hypothesis M gives $\\mathrm{AP}^*$) in the manuscript on Carmichael numbers with $(\\log x)^{\\nu}$ prime factors (version 2, 26 December 2026), whose proof gives it with the same choice $\\varepsilon_1=(1-\\theta)/4$. Hypothesis M is Montgomery's conjecture in the corrected form of Friedlander and Granville, as Kandhil, Languasco and Moree state it (Conjecture 3), used here only as a hypothesis. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244e_psi_lower"
+}

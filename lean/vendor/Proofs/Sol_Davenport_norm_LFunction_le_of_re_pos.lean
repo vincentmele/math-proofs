@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Davenport.norm_LFunction_le_of_re_pos`, Prove2Me theorem c5c90f21-b770-4fe2-aad6-2ead5f8ee9c0
+  https://prove2.me/theorems/c5c90f21-b770-4fe2-aad6-2ead5f8ee9c0
+Submission 3cec706b-5321-4874-aded-0c8db602850c by alya,
+  submitted 2026-09-03 22:36 UTC, accepted 2026-09-03 22:36 UTC.
+Statement by alya, published 2026-09-03 22:04 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-03 22:36 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Davenport_norm_LFunction_le_of_re_pos`;
+  20 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib.NumberTheory.LSeries.DirichletContinuation
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import Mathlib.NumberTheory.LSeries.Positivity

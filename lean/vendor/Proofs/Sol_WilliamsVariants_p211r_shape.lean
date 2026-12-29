@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.p211r_shape`, Prove2Me theorem 164999b6-4081-538c-82db-7a602a966ce7
+  https://prove2.me/theorems/164999b6-4081-538c-82db-7a602a966ce7
+Submission 3bd21785-3689-413c-a1ac-9212ac164608 by vincentmele,
+  submitted 2026-12-24 18:57 UTC, accepted 2026-12-24 18:59 UTC.
+Statement by vincentmele, published 2026-12-24 18:49 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 18:59 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_p211r_shape`;
+  24 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 -- Clean-room: written from the paper's mathematics only; the author's Lean (autoresearch@c4f129171efb) was not read.
 import Mathlib
 import Definitions.Def_ShuniaWilliams

@@ -1,0 +1,208 @@
+TaoFivePrimes.mawia_reciprocal_sum_bound grounded: False
+TaoFivePrimes.mawia_reciprocal_sum_bound [Proved, 1 accepted]
+  - 26d686fd (Eyal1990): 2 imports, ungrounded: TaoFivePrimes.mawia_reciprocal_sum_bound_large
+    TaoFivePrimes.mawia_reciprocal_sum_bound_large [Proved, 2 accepted]
+      - 1f8ad9de (go6602): 14 imports, ungrounded: TaoFivePrimes.rosser_schoenfeld_psi_le, OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal, ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights, ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail
+        TaoFivePrimes.rosser_schoenfeld_psi_le [Proved, 2 accepted]
+          - 734bd252 (cm_beta): 1 imports, ungrounded: TaoFivePrimes.rosser_schoenfeld_psi_bound
+            TaoFivePrimes.rosser_schoenfeld_psi_bound [Proved, 1 accepted]
+              - 11751692 (Yuxuan Xu): 2 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_large
+                TaoFivePrimes.schoenfeld_psi_error_large [Proved, 6 accepted]
+                  - 9cfe30f9 (Johan Mercedes): 9 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_middle_of_rh_65k, TaoFivePrimes.schoenfeld_psi_error_above_exp136
+                    TaoFivePrimes.schoenfeld_psi_error_middle_of_rh_65k [Proved, 1 accepted]
+                      - 841af1b2 (Johan Mercedes): 2 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_middle_of_rh_65k_and_sine_weight, TaoFivePrimes.sine_weight_high_zeros_65000
+                        TaoFivePrimes.schoenfeld_psi_error_middle_of_rh_65k_and_sine_weight [Proved, 1 accepted]
+                          - 74e2f129 (Johan Mercedes): 9 imports, ungrounded: TaoFivePrimes.low_zero_reciprocal_weight_65000, TaoFivePrimes.high_zero_reciprocal_cube_weight_65000, TaoFivePrimes.smoothed_zero_sum_65000_of_sine_weight, ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights, ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal, ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail, ExplicitPNT.DusartTable1.Modules.SharpNumericalZeroTail, ExplicitPNT.DusartTable1.Modules.NumericalZeroTail, ExplicitPNT.DusartTable1.Modules.ImprovedRegion
+                            TaoFivePrimes.low_zero_reciprocal_weight_65000 [Proved, 1 accepted]
+                              - 7f656502 (Johan Mercedes): 2 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights, ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal
+                                ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights [Proved, 1 accepted]
+                                  - 398c01e2 (abcdefg): 11 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel
+                                    ExplicitPNT.kadiri_zero_free_region_569693 [Proved, 1 accepted]
+                                      - 6376f9f7 (abcdefg): 2 imports, ungrounded: OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re
+                                        OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                    OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                    ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel [Proved, 1 accepted]
+                                      - a7c26e50 (abcdefg): 11 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.PowerQuarterCount
+                                        ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                        OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                        ExplicitPNT.DusartTable1.Modules.PowerQuarterCount [Proved, 1 accepted]
+                                          - 2f45e58f (abcdefg): 10 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re
+                                            ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                            OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal [Proved, 1 accepted]
+                                  - b30dd665 (abcdefg): 13 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.PowerQuarterCount, ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel, ExplicitPNT.DusartTable1.Modules.RationalLogCertificates
+                                    ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                    OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                    ExplicitPNT.DusartTable1.Modules.PowerQuarterCount: (see above)
+                                    ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel: (see above)
+                                    ExplicitPNT.DusartTable1.Modules.RationalLogCertificates [Proved, 1 accepted]
+                                      - f7e0b285 (abcdefg): 10 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re
+                                        ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                        OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                            TaoFivePrimes.high_zero_reciprocal_cube_weight_65000 [Proved, 1 accepted]
+                              - d6e11295 (Johan Mercedes): 3 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights, ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail, ExplicitPNT.DusartTable1.Modules.NumericalZeroTail
+                                ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights: (see above)
+                                ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail [Proved, 1 accepted]
+                                  - 02bfdf93 (abcdefg): 13 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.Region100, ExplicitPNT.DusartTable1.Modules.ZeroCountIncrement, ExplicitPNT.DusartTable1.Modules.ZeroSumPrimitive
+                                    ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                    OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                    ExplicitPNT.DusartTable1.Modules.Region100 [Proved, 1 accepted] statement imports ungrounded
+                                      ExplicitPNT.DusartTable1.Modules.ImprovedRegion [Proved, 1 accepted] statement imports ungrounded
+                                        OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                        ExplicitPNT.DusartTable1.Modules.TableTail [Proved, 1 accepted] statement imports ungrounded
+                                          ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                          - 34b25382 (abcdefg): 4 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693
+                                            ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                        - 7b6866cc (abcdefg): 5 imports, ungrounded: OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.TableTail
+                                          OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                          ExplicitPNT.DusartTable1.Modules.TableTail: (see above)
+                                      - 28548f65 (abcdefg): 3 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.ImprovedRegion
+                                        ExplicitPNT.DusartTable1.Modules.ImprovedRegion: (see above)
+                                    ExplicitPNT.DusartTable1.Modules.ZeroCountIncrement [Proved, 1 accepted]
+                                      - 7e36b541 (abcdefg): 10 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re
+                                        ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                        OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                    ExplicitPNT.DusartTable1.Modules.ZeroSumPrimitive [Proved, 1 accepted]
+                                      - 3e9cf074 (abcdefg): 11 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel
+                                        ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                        OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                        ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel: (see above)
+                                ExplicitPNT.DusartTable1.Modules.NumericalZeroTail [Proved, 1 accepted]
+                                  - 3dd9dad3 (abcdefg): 11 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.LogarithmicZeroTail
+                                    ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                    OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                    ExplicitPNT.DusartTable1.Modules.LogarithmicZeroTail [Proved, 1 accepted]
+                                      - 70a2a35e (abcdefg): 12 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel, ExplicitPNT.DusartTable1.Modules.LogarithmicZeroCount
+                                        ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                        OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                        ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel: (see above)
+                                        ExplicitPNT.DusartTable1.Modules.LogarithmicZeroCount [Proved, 1 accepted]
+                                          - 15c1b1e3 (abcdefg): 11 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.Region100
+                                            ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                            OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                            ExplicitPNT.DusartTable1.Modules.Region100: (see above)
+                            TaoFivePrimes.smoothed_zero_sum_65000_of_sine_weight [Proved, 1 accepted]
+                              - 2ba2a26a (Johan Mercedes): 3 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.ImprovedRegion, TaoFivePrimes.low_zero_reciprocal_weight_65000
+                                ExplicitPNT.DusartTable1.Modules.ImprovedRegion: (see above)
+                                TaoFivePrimes.low_zero_reciprocal_weight_65000: (see above)
+                            ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights: (see above)
+                            ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal: (see above)
+                            ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail: (see above)
+                            ExplicitPNT.DusartTable1.Modules.SharpNumericalZeroTail [Proved, 1 accepted]
+                              - efa04b31 (abcdefg): 12 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail, ExplicitPNT.DusartTable1.Modules.NumericalZeroTail
+                                ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail: (see above)
+                                ExplicitPNT.DusartTable1.Modules.NumericalZeroTail: (see above)
+                            ExplicitPNT.DusartTable1.Modules.NumericalZeroTail: (see above)
+                            ExplicitPNT.DusartTable1.Modules.ImprovedRegion: (see above)
+                        TaoFivePrimes.sine_weight_high_zeros_65000 [Proved, 1 accepted]
+                          - de997a35 (Johan Mercedes): 5 imports, ungrounded: TaoFivePrimes.sine_weight_positive_bin_bound_65000, TaoFivePrimes.sine_weight_tail_above_297200, ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights
+                            TaoFivePrimes.sine_weight_positive_bin_bound_65000 [Proved, 1 accepted]
+                              - ab90414e (Johan Mercedes): 3 imports, ungrounded: TaoFivePrimes.positive_zero_bin_counts_65000
+                                TaoFivePrimes.positive_zero_bin_counts_65000 [Proved, 1 accepted]
+                                  - 1d11d500 (Johan Mercedes): 2 imports, ungrounded: TaoFivePrimes.positive_zero_bin_count
+                                    TaoFivePrimes.positive_zero_bin_count [Proved, 1 accepted]
+                                      - f9829e6f (Johan Mercedes): 1 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.ZeroCountIncrement
+                                        ExplicitPNT.DusartTable1.Modules.ZeroCountIncrement: (see above)
+                            TaoFivePrimes.sine_weight_tail_above_297200 [Proved, 1 accepted]
+                              - 20f28cc3 (Johan Mercedes): 2 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights, ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail
+                                ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights: (see above)
+                                ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail: (see above)
+                            ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights: (see above)
+                    TaoFivePrimes.schoenfeld_psi_error_above_exp136 [Proved, 1 accepted]
+                      - 1d26cd42 (Johan Mercedes): 2 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.PowerQuarterSmoothed
+                        ExplicitPNT.DusartTable1.Modules.PowerQuarterSmoothed [Proved, 1 accepted]
+                          - 9e2f241c (abcdefg): 12 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.ImprovedRegion, ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights
+                            ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                            OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                            ExplicitPNT.DusartTable1.Modules.ImprovedRegion: (see above)
+                            ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights: (see above)
+                  - be86cfe3 (Johan Mercedes): 9 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_middle_of_rh_75k, TaoFivePrimes.schoenfeld_psi_error_above_exp136
+                    TaoFivePrimes.schoenfeld_psi_error_middle_of_rh_75k [Proved, 1 accepted]
+                      - 918f9dc5 (Johan Mercedes): 6 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights, ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal, ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail, ExplicitPNT.DusartTable1.Modules.SharpNumericalZeroTail, ExplicitPNT.DusartTable1.Modules.NumericalZeroTail, ExplicitPNT.DusartTable1.Modules.ImprovedRegion
+                        ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights: (see above)
+                        ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal: (see above)
+                        ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail: (see above)
+                        ExplicitPNT.DusartTable1.Modules.SharpNumericalZeroTail: (see above)
+                        ExplicitPNT.DusartTable1.Modules.NumericalZeroTail: (see above)
+                        ExplicitPNT.DusartTable1.Modules.ImprovedRegion: (see above)
+                    TaoFivePrimes.schoenfeld_psi_error_above_exp136: (see above)
+                  - 5d50b4c7 (Johan Mercedes): 9 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_above_exp136
+                    TaoFivePrimes.schoenfeld_psi_error_above_exp136: (see above)
+                  - e7e454be (Johan Mercedes): 10 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_above_exp136
+                    TaoFivePrimes.schoenfeld_psi_error_above_exp136: (see above)
+                  - f041d94f (Johan Mercedes): 4 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_middle_of_rh, TaoFivePrimes.schoenfeld_psi_error_above_exp136
+                    TaoFivePrimes.schoenfeld_psi_error_middle_of_rh [Proved, 1 accepted]
+                      - 4d67ecba (Johan Mercedes): 3 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights, ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal, ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel
+                        ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights: (see above)
+                        ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal: (see above)
+                        ExplicitPNT.DusartTable1.Modules.PowerQuarterAbel: (see above)
+                    TaoFivePrimes.schoenfeld_psi_error_above_exp136: (see above)
+                  - d5a70594 (cm_beta): 2 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_excess_upper_large, TaoFivePrimes.schoenfeld_psi_deficit_lower_large
+                    TaoFivePrimes.schoenfeld_psi_excess_upper_large [Proved, 1 accepted]
+                      - ec2a3e04 (mccorvie): 1 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_large
+                        TaoFivePrimes.schoenfeld_psi_error_large: (see above)
+                    TaoFivePrimes.schoenfeld_psi_deficit_lower_large [Proved, 1 accepted]
+                      - 886fdd6f (mccorvie): 1 imports, ungrounded: TaoFivePrimes.schoenfeld_psi_error_large
+                        TaoFivePrimes.schoenfeld_psi_error_large: (see above)
+          - d106d82f (andreaskapfer): 1 imports, ungrounded: TaoFivePrimes.rosser_schoenfeld_psi_bound
+            TaoFivePrimes.rosser_schoenfeld_psi_bound: (see above)
+        OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+        ExplicitPNT.DusartTable1.Modules.LowZeroReciprocal: (see above)
+        ExplicitPNT.DusartTable1.Modules.PowerQuarterWeights: (see above)
+        ExplicitPNT.DusartTable1.Modules.ShiftedLogarithmicTail: (see above)
+      - c454c4d9 (Eyal1990): 2 imports, ungrounded: TaoFivePrimes.mawia_reciprocal_sum_upper_bound_large, TaoFivePrimes.mawia_reciprocal_sum_lower_bound_large
+        TaoFivePrimes.mawia_reciprocal_sum_upper_bound_large [Proved, 3 accepted]
+          - 30f4050f (go6602): 1 imports, ungrounded: TaoFivePrimes.mawia_reciprocal_sum_bound_large
+            TaoFivePrimes.mawia_reciprocal_sum_bound_large: (see above)
+          - f9da6edb (xuanji): 3 imports, ungrounded: TaoFivePrimes.dusart_theta_error_log_four
+            TaoFivePrimes.dusart_theta_error_log_four [Proved, 1 accepted]
+              - 2a2d7fed (Creamycream): 1 imports, ungrounded: TaoFivePrimes.dusart_theta_error_log_four_chebyshev
+                TaoFivePrimes.dusart_theta_error_log_four_chebyshev [Proved, 1 accepted]
+                  - dad977df (Creamycream): 2 imports, ungrounded: TaoFivePrimes.dusart_theta_error_log_four_table_range, TaoFivePrimes.dusart_theta_error_log_four_tail
+                    TaoFivePrimes.dusart_theta_error_log_four_table_range [Proved, 1 accepted]
+                      - 277cbc89 (ichxorya): 13 imports, ungrounded: OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.dusart_table1_psi_power_error
+                        OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                        ExplicitPNT.dusart_table1_psi_power_error [Proved, 2 accepted]
+                          - 7ac22c21 (もち): 3 imports, ungrounded: ExplicitPNT.DusartTable1.Modules.PowerQuarterPsi
+                            ExplicitPNT.DusartTable1.Modules.PowerQuarterPsi [Proved, 1 accepted]
+                              - e6bfa461 (abcdefg): 11 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.PowerQuarterSmoothed
+                                ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                                OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                                ExplicitPNT.DusartTable1.Modules.PowerQuarterSmoothed: (see above)
+                          - 02e65a98 (abcdefg): 11 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693, OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.DusartTable1.Modules.PowerQuarterPsi
+                            ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+                            OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                            ExplicitPNT.DusartTable1.Modules.PowerQuarterPsi: (see above)
+                    TaoFivePrimes.dusart_theta_error_log_four_tail [Proved, 1 accepted]
+                      - f9a68552 (xuanji): 2 imports, ungrounded: TaoFivePrimes.dusart_theta_exponential_error
+                        TaoFivePrimes.dusart_theta_exponential_error [Proved, 1 accepted]
+                          - a71f9d31 (abcdefg): 2 imports, ungrounded: ExplicitPNT.kadiri_zero_free_region_569693
+                            ExplicitPNT.kadiri_zero_free_region_569693: (see above)
+          - 63127b03 (xuanji): 3 imports, ungrounded: TaoFivePrimes.axler_theta_error_log_four
+            TaoFivePrimes.axler_theta_error_log_four [Proved, 1 accepted]
+              - 17b01ede (lt9): 2 imports, ungrounded: TaoFivePrimes.axler_theta_log_four_tail
+                TaoFivePrimes.axler_theta_log_four_tail [Proved, 1 accepted]
+                  - 25ac7bce (Barry Zhou): 14 imports, ungrounded: OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re, ExplicitPNT.dusart_table1_psi_power_error, Helfgott.sum_vonMangoldt_nonprime_lt_book
+                    OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re: FORBIDDEN
+                    ExplicitPNT.dusart_table1_psi_power_error: (see above)
+                    Helfgott.sum_vonMangoldt_nonprime_lt_book [Proved, 1 accepted]
+                      - 6634655b (Barry_Wu): 5 imports, ungrounded: WeakGoldbach.platt_grh_verification, Helfgott.nonprime_lt_large_book, D:TernaryGoldbach_PlattGRH, D:V2T64l_NonprimeMid
+                        WeakGoldbach.platt_grh_verification [Proved, 1 accepted]
+                          - d9cb0ee7 (Barry_Wu): 1 imports, ungrounded: GRH.dirichlet_zero_free_bound
+                            GRH.dirichlet_zero_free_bound: FORBIDDEN
+                        Helfgott.nonprime_lt_large_book [Proved, 1 accepted]
+                          - fc8e4efe (Barry_Wu): 1 imports, ungrounded: TaoFivePrimes.rosser_schoenfeld_psi_le
+                            TaoFivePrimes.rosser_schoenfeld_psi_le: (see above)
+                        [Def TernaryGoldbach_PlattGRH]: imports 1 ungrounded
+                          WeakGoldbach.platt_grh_verification: (see above)
+                        [Def V2T64l_NonprimeMid]: imports 1 ungrounded
+                          [Def TernaryGoldbach_PlattGRH]: (see above)
+        TaoFivePrimes.mawia_reciprocal_sum_lower_bound_large [Proved, 3 accepted]
+          - 0675b97f (go6602): 1 imports, ungrounded: TaoFivePrimes.mawia_reciprocal_sum_bound_large
+            TaoFivePrimes.mawia_reciprocal_sum_bound_large: (see above)
+          - f743167b (xuanji): 3 imports, ungrounded: TaoFivePrimes.dusart_theta_error_log_four
+            TaoFivePrimes.dusart_theta_error_log_four: (see above)
+          - 77ed1925 (xuanji): 3 imports, ungrounded: TaoFivePrimes.axler_theta_error_log_four
+            TaoFivePrimes.axler_theta_error_log_four: (see above)

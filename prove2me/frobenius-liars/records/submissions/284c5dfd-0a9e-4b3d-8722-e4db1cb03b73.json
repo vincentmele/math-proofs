@@ -1,0 +1,14 @@
+{
+ "id": "284c5dfd-0a9e-4b3d-8722-e4db1cb03b73",
+ "theorem_id": "f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:15:58.06641+00:00",
+ "updated_at": "2026-12-27T10:41:43.011591+00:00",
+ "accepted_at": "2026-12-27T03:17:50.940474+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every real $A>0$ there is $C$ such that for every natural number $q\\ge1$, real $x\\ge2$ and integer $a$ with $\\gcd(a,q)=1$: $|\\pi(x;q,a)-\\operatorname{li}(x)/\\varphi(q)|\\le C\\,x/(\\log x)^A$, where $\\operatorname{li}x=\\int_2^x dt/\\log t$.\n\n**Idea.** The platform theorem `ArtinPrimitiveRoots.siegel_walfisz` gives this only for moduli $q\\le(\\log x)^N$; the statement here is uniform in all $q$. Take $N=2A$ for the small moduli and use trivial bounds for the large ones.\n\n**Proof.** Put $T=(\\log x)^A$. If $q\\le T^2=(\\log x)^{2A}$, the platform theorem with $N=2A$ gives the bound with its constant $C_1$ (after identifying $\\pi(x;q,a)$ with the platform's `primeCountingAP x q (a mod q)`, lemmas `piAP_eq`, `coprime_toNat`). If $q>T^2$, then $\\varphi(q)\\ge T/2$ because $q\\le2\\varphi(q)^2$ (`tot_lower2`, proved from the prime-power factorisation), so both terms are small: $\\pi(x;q,a)\\le x/q+1\\le x/(\\log^A2\\cdot T)+1$ (`piAP_le`), $\\operatorname{li}(x)/\\varphi(q)\\le(x/\\log2)\\cdot2/T$ (`li_le`), and $1\\le A^Ax/T$ (`log_pow_le`). The triangle inequality gives the bound with the constant $K=\\log2^{-A}+A^A+2/\\log2$, and the theorem holds with $C=\\max(C_1,K)$. The statement uses $\\operatorname{li}$ instead of $\\operatorname{Li}$, which differs by the constant $\\operatorname{Li}(2)$ and so changes nothing.\n\n**Credit.** The theorem is the Siegel-Walfisz theorem (C. L. Siegel; A. Walfisz), in the form of H. Iwaniec and E. Kowalski, *Analytic Number Theory*, Corollary 5.29, (5.77), as quoted in the statement; the platform theorem used is `ArtinPrimitiveRoots.siegel_walfisz` (moduli up to $(\\log x)^N$). The uniform version is Lemma 4.5 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "062cf6b9-ed70-473a-87e9-0b48fe7a16e3",
+ "theorem_id": "42034ab8-42c9-5ae6-b27c-f98fa73cb722",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:23:14.095684+00:00",
+ "updated_at": "2026-12-27T10:42:11.952645+00:00",
+ "accepted_at": "2026-12-27T03:25:26.175516+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is an absolute $w_1$ such that for $w_1\\le w\\le Y$: $\\prod_{5\\le\\ell\\le Y}\\bigl(1+(x_\\ell-1)/\\ell\\bigr)\\le e\\,V_{[5,w]}^{-w}$, with $x_\\ell=(1-2/(\\ell-1))^{-w}$.\n\n**Idea.** Split the product at $\\ell=w$. For $\\ell\\le w$ the factor is at most $x_\\ell$ (since $x_\\ell\\ge1$), and $\\prod_{\\ell\\le w}x_\\ell=V_{[5,w]}^{-w}$. For $\\ell>w$, $x_\\ell-1\\le 64w/\\ell$, so the factor is at most $\\exp(64w/\\ell^{2})$, and the tail $\\sum_{\\ell>w}\\ell^{-2}\\le4/(w\\log w)$ makes the total at most $e$ once $w$ is large.\n\n**Proof.** The Lean file proves $x_\\ell\\ge1$ (`chp_x_ge_one`), the bound $x_\\ell-1\\le64w/\\ell$ for $\\ell\\ge9$, $w\\le\\ell$ (`chp_big`, from $-\\log(1-2/(\\ell-1))\\le3/\\ell$ and $e^t-1\\le te^t$), the inequality $1+t\\le e^t$ for each factor, and the tail estimate from [p245h_prime_sq_tail](p2m:theorem/e7d96da6-c738-59dc-9fb4-50a9360097ea): $64w\\cdot4/(w\\log w)=256/\\log w\\le1$ for $w\\ge w_1$.\n\n**Use.** Second child of Lemma 4.10 ([lemma_4_10_chernoff](p2m:theorem/60aee207-1cca-5a49-a57f-29e2b71b76a1)).\n\n**Credit.** The method is Chernoff's; the lemma it serves is Lemma 4.10 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245h_chernoff_prod"
+}

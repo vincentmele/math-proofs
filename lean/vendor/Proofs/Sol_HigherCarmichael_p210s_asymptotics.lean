@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210s_asymptotics`, Prove2Me theorem ae315037-c0da-582d-9150-e576e0114cb8
+  https://prove2.me/theorems/ae315037-c0da-582d-9150-e576e0114cb8
+Submission a879ab52-75b2-440c-9155-02dc3c0cb1e1 by vincentmele,
+  submitted 2026-12-24 17:08 UTC, accepted 2026-12-24 17:08 UTC.
+Statement by vincentmele, published 2026-12-24 17:07 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:08 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210s_asymptotics`;
+  6 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 open Real Filter
 open scoped Topology

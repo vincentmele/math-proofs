@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `V2T5e_SmallFsq`, Prove2Me definition ee89055c-3ce9-5419-b1e4-67f86df23a79
+  https://prove2.me/api/v1/definitions/ee89055c-3ce9-5419-b1e4-67f86df23a79
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Barry_Wu, published 2026-12-11 23:33 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-11 23:33 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_V2T5a_SmallFsq
 import Definitions.Def_V2T5b_SmallFsq

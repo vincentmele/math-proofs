@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ArtinPrimitiveRoots.psi_prime_number_theorem`, Prove2Me theorem 602312bc-4b5d-419c-bc5f-dcb64e83f854
+  https://prove2.me/theorems/602312bc-4b5d-419c-bc5f-dcb64e83f854
+Submission 4233ea3d-04ef-409a-9b67-3a76b445e575 by dbenbenn,
+  submitted 2026-10-08 16:44 UTC, accepted 2026-10-08 20:46 UTC.
+Statement by dbenbenn, published 2026-10-08 16:42 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ArtinPrimitiveRoots_psi_prime_number_theorem`;
+  14 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ArtinSieve
 import Theorems.Thm_ArtinPrimitiveRoots_siegel_walfisz

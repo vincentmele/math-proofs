@@ -1,0 +1,20 @@
+{
+ "theorem_id": "f23a2a7e-6e5b-5965-bb78-24bb817daa21",
+ "theorem_name": "L2MinusVanishing.hr_eq_3_2",
+ "theorem_title": "Halberstam–Richert (3.2): $\\sum_{w\\le p\\le z}\\log p/p\\le\\log(z/w)+1$ for $2\\le w\\le z$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem hr_eq_3_2 (w z : ℝ) (hw : 2 ≤ w) (hwz : w ≤ z) :\n    ∑ p ∈ (Finset.Icc 1 ⌊z⌋₊).filter (fun p : ℕ => p.Prime ∧ w ≤ (p : ℝ)), Real.log p / (p : ℝ) ≤\n      Real.log (z / w) + 1 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For real $2\\le w\\le z$, the sum of $\\log p/p$ over the primes $p$ with $w\\le p\\le z$ is at most $\\log(z/w)+1$.",
+ "created_at": "2026-12-26T20:30:05.786483+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, London, 1974, (3.2), p. 52 (Chapter 2); quoted in *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026, Section 4.1.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

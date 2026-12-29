@@ -1,0 +1,29 @@
+# second program vs the first program's logs (run1.log, run2.log, brute.log); key = (bits, B)
+# columns compared: z Dall Deven N M M0 (M, M0 to the printed 0.1)
+12 1.50 brute.log N=97 AGREE N=97
+16 1.50 first-program-log AGREE N=493
+20 1.50 first-program-log AGREE N=2654
+22 1.50 brute.log N=5717 AGREE N=5717
+12 2.00 brute.log N=270 AGREE N=270
+16 2.00 first-program-log AGREE N=1999
+20 2.00 first-program-log AGREE N=14630
+22 2.00 brute.log N=38079 AGREE N=38079
+12 2.50 brute.log N=419 AGREE N=419
+16 2.50 first-program-log AGREE N=3574
+20 2.50 first-program-log AGREE N=31414
+22 2.50 brute.log N=92540 AGREE N=92540
+12 3.00 brute.log N=490 AGREE N=490
+16 3.00 brute.log N=4769 AGREE N=4769
+20 3.00 brute.log N=46736 AGREE N=46736
+22 3.00 brute.log N=147272 AGREE N=147272
+24 1.50 first-program-log AGREE N=13050
+28 1.50 first-program-log AGREE N=63634
+24 2.00 first-program-log AGREE N=103685
+28 2.00 first-program-log AGREE N=743093
+24 2.50 first-program-log AGREE N=274755
+28 2.50 first-program-log AGREE N=2385087
+24 3.00 NOT IN ANY LOG OF THE FIRST PROGRAM N=465109 Deven=3269234 N/M=0.9991 N/M0=1.0929 logN/logY=0.7845
+28 3.00 NOT IN ANY LOG OF THE FIRST PROGRAM N=4607126 Deven=37709951 N/M=0.9997 N/M0=1.1069 logN/logY=0.7906
+32 1.50 first-program-log AGREE N=279609
+32 2.00 first-program-log AGREE N=5242618
+32 2.50 first-program-log AGREE N=20847442

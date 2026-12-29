@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.p212d_size_integral`, Prove2Me theorem 9e516cda-fdb1-5c5a-bdc1-b95744fb1377
+  https://prove2.me/theorems/9e516cda-fdb1-5c5a-bdc1-b95744fb1377
+Submission 91f62644-7a7a-4a64-8a18-5d82629b7637 by vincentmele,
+  submitted 2026-12-25 00:45 UTC, accepted 2026-12-25 00:45 UTC.
+Statement by vincentmele, published 2026-12-25 00:33 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 00:45 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_p212d_size_integral`;
+  7 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.l22_twisted_nonprincipal`, Prove2Me theorem 6330c698-9573-5c83-9b30-65767ed0495a
+  https://prove2.me/theorems/6330c698-9573-5c83-9b30-65767ed0495a
+Submission 1e91e07b-65c9-44a6-ac01-ed3201bfb4dc by vincentmele,
+  submitted 2026-12-23 06:23 UTC, accepted 2026-12-23 06:24 UTC.
+Statement by vincentmele, published 2026-12-23 05:19 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 06:24 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_l22_twisted_nonprincipal`;
+  31 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

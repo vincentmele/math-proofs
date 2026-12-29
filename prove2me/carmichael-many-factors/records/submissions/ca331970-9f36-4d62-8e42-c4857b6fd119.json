@@ -1,0 +1,14 @@
+{
+ "id": "ca331970-9f36-4d62-8e42-c4857b6fd119",
+ "theorem_id": "6d88daea-6484-596e-9507-e7fb99993f8e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T14:19:57.31204+00:00",
+ "updated_at": "2026-12-27T14:22:56.489542+00:00",
+ "accepted_at": "2026-12-27T14:22:56.489542+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume GRH and Hypothesis M (the Montgomery–Friedlander–Granville conjecture on primes in arithmetic progressions, in the form of the source). For every compact $I\\subseteq(\\frac12,1)$ and $\\varepsilon>0$ there is $x_1$ with $C_k(x)\\ge x^{\\nu_k(x)-\\varepsilon}$ for all real $x\\ge x_1$ and all integers $k$ with $\\nu_k(x)\\in I$.\n\n**Idea.** This is Corollary 1.7 of the source. Hypothesis M gives the progression hypotheses $\\mathrm{AP}^*(\\theta;B)$ for every $\\theta<1$ (Lemma 5.6), and Theorem 1.6(ii) with $\\theta$ close to $1$ has exponent $\\theta\\nu\\ge\\nu-\\varepsilon/2$.\n\n**Steps.**\n1. If $I$ is empty there is nothing to prove. Otherwise $\\nu_m=\\min I>\\frac12$ (a compact set has a least element).\n2. Choose $\\theta=\\max(1-\\varepsilon/2,\\ (1+\\frac1{2\\nu_m})/2)<1$. Then $\\theta>\\frac12$, $\\theta\\ge1-\\varepsilon/2$, and $\\frac1{2\\theta}<\\nu_m$ (since $\\frac1{2\\nu_m}<\\theta$), so $I\\subseteq(\\frac1{2\\theta},1)$.\n3. By `montgomery_APstar`, Hypothesis M gives $\\mathrm{AP}^*(\\theta;B)$ for every $B>2\\theta$ (the required $B>\\max(1,2\\theta)$ holds as $2\\theta>1$).\n4. Theorem 1.6(ii) (`carmichael_hierarchy`) with $\\varepsilon/2$ gives $x_1$ with $C_k(x)\\ge x^{c_\\theta(\\nu_k(x))-\\varepsilon/2}$; on $I$ we have $\\nu\\ge1/(2\\theta)$, so $c_\\theta(\\nu)=\\theta\\nu$.\n5. Finally $\\theta\\nu-\\varepsilon/2\\ge\\nu-\\varepsilon$, because $\\theta\\nu-\\nu=-(1-\\theta)\\nu\\ge-(\\varepsilon/2)\\nu\\ge-\\varepsilon/2$ for $\\nu<1$, and $x\\ge1$, so the exponent can be lowered.\n\n**Credit.** The corollary and this derivation are Corollary 1.7 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), using its Lemma 5.6 and Theorem 1.6; the statements imported are `montgomery_APstar` and `carmichael_hierarchy` of this mission. Hypothesis M is the conjecture as stated in the definitions of the mission. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.carmichael_montgomery"
+}

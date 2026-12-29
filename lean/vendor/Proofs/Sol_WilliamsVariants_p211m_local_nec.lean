@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.p211m_local_nec`, Prove2Me theorem 8bf61db8-70c4-5e1d-8137-e015292efa7d
+  https://prove2.me/theorems/8bf61db8-70c4-5e1d-8137-e015292efa7d
+Submission 70001f8e-7acf-4552-b4c7-db89c917c80c by vincentmele,
+  submitted 2026-12-24 19:30 UTC, accepted 2026-12-24 19:31 UTC.
+Statement by vincentmele, published 2026-12-24 19:28 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 19:31 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_p211m_local_nec`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 open Polynomial

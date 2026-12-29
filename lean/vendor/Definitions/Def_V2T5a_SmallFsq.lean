@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `V2T5a_SmallFsq`, Prove2Me definition f9fbfd5c-683a-5e0a-9656-635afc1294c9
+  https://prove2.me/api/v1/definitions/f9fbfd5c-683a-5e0a-9656-635afc1294c9
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Barry_Wu, published 2026-12-11 23:16 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-11 23:16 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 
 theorem ite_eq_left {p : Prop} [Decidable p] {α : Sort*} {a b : α} (h : p) :

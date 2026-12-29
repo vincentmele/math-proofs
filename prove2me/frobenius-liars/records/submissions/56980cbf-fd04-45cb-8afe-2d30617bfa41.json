@@ -1,0 +1,14 @@
+{
+ "id": "56980cbf-fd04-45cb-8afe-2d30617bfa41",
+ "theorem_id": "5a312c71-cdbe-572c-ab7b-21eedd06b907",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:24:11.491223+00:00",
+ "updated_at": "2026-12-27T10:42:17.811011+00:00",
+ "accepted_at": "2026-12-27T03:26:24.7889+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $w$ large, the least prime $q\\equiv21\\pmod{40}$ with $q>w$ exists and satisfies $w<q\\le2w$.\n\n**Idea.** The window result [p245j_ap_window](p2m:theorem/f3279ec0-80bc-523d-8b11-970cfdef0554) with modulus $40$ and class $21$ (prime to $40$) gives a prime of that class in $(w,2w]$; the least such prime above $w$ is then at most $2w$.\n\n**Proof.** `Nat.find` on the non-empty set of primes $q>w$ with $q\\equiv21\\pmod{40}$; the witness from [p245j_ap_window](p2m:theorem/f3279ec0-80bc-523d-8b11-970cfdef0554) gives the upper bound, and minimality gives $q>w$.\n\n**Use.** Child of Proposition 5.3 ([prop_5_3_lower](p2m:theorem/ccbb515a-1781-5bff-8f09-3e09d3bafc86)): it controls the free prime $q=q_w$.\n\n**Credit.** Elementary given [p245j_ap_window](p2m:theorem/f3279ec0-80bc-523d-8b11-970cfdef0554); it serves Section 5 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_qw_bounds"
+}

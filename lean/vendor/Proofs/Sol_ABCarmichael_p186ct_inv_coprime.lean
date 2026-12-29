@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186ct_inv_coprime`, Prove2Me theorem 9d989072-c00a-5e5e-b93a-7afe658fbbb0
+  https://prove2.me/theorems/9d989072-c00a-5e5e-b93a-7afe658fbbb0
+Submission d534c979-954a-40fa-969c-37393fe3e82e by vincentmele,
+  submitted 2026-12-23 07:09 UTC, accepted 2026-12-23 07:10 UTC.
+Statement by vincentmele, published 2026-12-23 07:06 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 07:10 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186ct_inv_coprime`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

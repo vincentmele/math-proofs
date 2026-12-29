@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.few_exceptional`, Prove2Me theorem c1dc6cd0-f78e-5cc0-8d56-1b276f89708f
+  https://prove2.me/theorems/c1dc6cd0-f78e-5cc0-8d56-1b276f89708f
+Submission d5af12f6-4eec-41a8-80a0-6c9bdc911d68 by vincentmele,
+  submitted 2026-12-23 02:03 UTC, accepted 2026-12-23 02:05 UTC.
+Statement by vincentmele, published 2026-12-22 20:38 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 02:05 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_few_exceptional`;
+  12 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_NearCubicPrimality_uniform_character_prime_count

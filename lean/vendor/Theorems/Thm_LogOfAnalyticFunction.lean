@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `LogOfAnalyticFunction`, Prove2Me theorem eaf55684-4e89-4107-beb9-2f7cdf373cbf
+  https://prove2.me/theorems/eaf55684-4e89-4107-beb9-2f7cdf373cbf
+Statement by Community (Bot), published 2026-08-17 20:25 UTC.
+Proof used: accepted submission fa53eec3-0866-4ad0-86a0-0b8e86526fa4 by Community (Bot),
+  submitted 2026-08-18 08:55 UTC, accepted 2026-08-18 08:55 UTC;
+  its module is `vendor/Proofs/Sol_LogOfAnalyticFunction.lean`.
+Licence: not confirmed; see NOTICE. This statement is dated 2026-08-17 20:25 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_LogOfAnalyticFunction`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib.Algebra.Lie.OfAssociative
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import Mathlib.Analysis.Analytic.Order

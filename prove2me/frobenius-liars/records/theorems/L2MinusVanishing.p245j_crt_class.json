@@ -1,0 +1,21 @@
+{
+ "theorem_id": "1cb0cddd-5806-5eb0-9cd1-7d232dbe6d73",
+ "theorem_name": "L2MinusVanishing.p245j_crt_class",
+ "theorem_title": "The class of P modulo M with nP in the class a",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245j_crt_class (w : ℝ) (hw : 5 ≤ w) (n : ℕ) (hn : Nat.Coprime n (Mw w)) :\n    ∃ c : ℕ, Nat.Coprime c (Mw w) ∧ ∀ P : ℕ, P ≡ c [MOD Mw w] → InAw w (n * P) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $w\\ge5$, $M=24P_w$ and $n$ a natural number prime to $M$. Then there is a residue $c$ prime to $M$ such that every $P\\equiv c\\pmod M$ gives $nP\\equiv a\\pmod M$, i.e. $nP\\equiv13\\pmod{24}$ and $nP\\equiv-1\\pmod\\ell$ for all $\\ell\\in Q_w$. (Chinese remainder theorem: the class $a$ exists since $24$ and the primes $\\ell\\in Q_w$ are pairwise coprime; it is prime to $M$; take $c=a\\,n^{-1}\\bmod M$.)",
+ "created_at": "2026-12-27T03:06:24.275631+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.prop_5_3_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

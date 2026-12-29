@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.weight_lemma`, Prove2Me theorem abf7b45a-39ed-5c67-b73a-afb5c9530c8d
+  https://prove2.me/theorems/abf7b45a-39ed-5c67-b73a-afb5c9530c8d
+Submission 70c37f0c-8fbd-427a-9247-58a87d95851c by vincentmele,
+  submitted 2026-12-23 07:17 UTC, accepted 2026-12-23 07:18 UTC.
+Statement by vincentmele, published 2026-12-22 21:24 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 07:18 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_weight_lemma`;
+  55 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

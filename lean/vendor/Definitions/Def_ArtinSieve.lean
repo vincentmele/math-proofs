@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `ArtinSieve`, Prove2Me definition afa4afb0-d3d0-443b-a960-d134ce161bb2
+  https://prove2.me/api/v1/definitions/afa4afb0-d3d0-443b-a960-d134ce161bb2
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By dbenbenn, published 2026-10-08 09:26 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-10-08 09:26 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 
 namespace ArtinPrimitiveRoots

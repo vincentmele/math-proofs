@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ArtinPrimitiveRoots.siegel_walfisz`, Prove2Me theorem 821f2b17-0a65-4c7b-a7da-9a5ebf37c3fb
+  https://prove2.me/theorems/821f2b17-0a65-4c7b-a7da-9a5ebf37c3fb
+Submission 036be4d5-4c6b-41b3-b0f8-53f574da7890 by dbenbenn,
+  submitted 2026-10-08 20:33 UTC, accepted 2026-10-08 20:46 UTC.
+Statement by dbenbenn, published 2026-10-08 09:27 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ArtinPrimitiveRoots_siegel_walfisz`;
+  19 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Batteries.Tactic.Lemma
 import Definitions.Def_ArtinSieve

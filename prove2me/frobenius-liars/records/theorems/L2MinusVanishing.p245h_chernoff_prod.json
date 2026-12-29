@@ -1,0 +1,21 @@
+{
+ "theorem_id": "42034ab8-42c9-5ae6-b27c-f98fa73cb722",
+ "theorem_name": "L2MinusVanishing.p245h_chernoff_prod",
+ "theorem_title": "The Chernoff product over primes is at most e V^{-w}",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245h_chernoff_prod :\n    ∃ w₁ : ℝ, ∀ (Y w : ℝ), w₁ ≤ w → w ≤ Y →\n      ∏ ℓ ∈ primesIcc5 Y, (1 + (((1 - 2 / ((ℓ : ℝ) - 1)) ^ (-w) - 1) / ℓ)) ≤\n        Real.exp 1 * VR (primesIcc5 w) ^ (-w) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is an absolute $w_1$ such that for $w_1\\le w\\le Y$: $\\prod_{5\\le\\ell\\le Y}\\bigl(1+(x_\\ell-1)/\\ell\\bigr)\\le e\\,V_{[5,w]}^{-w}$, $x_\\ell=(1-2/(\\ell-1))^{-w}$ (the factors with $\\ell\\le w$ give $V_{[5,w]}^{-w}$; for $\\ell>w$, $x_\\ell-1\\le64w/\\ell$ and $\\sum_{\\ell>w}\\ell^{-2}\\le4/(w\\log w)$).",
+ "created_at": "2026-12-27T03:07:21.907852+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_4_10_chernoff`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

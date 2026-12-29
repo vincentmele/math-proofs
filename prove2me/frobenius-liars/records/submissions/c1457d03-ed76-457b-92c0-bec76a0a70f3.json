@@ -1,0 +1,14 @@
+{
+ "id": "c1457d03-ed76-457b-92c0-bec76a0a70f3",
+ "theorem_id": "8fed27aa-074a-5a91-aa8f-6aec01875fa5",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:24:13.523755+00:00",
+ "updated_at": "2026-12-27T10:42:18.313806+00:00",
+ "accepted_at": "2026-12-27T03:26:48.250821+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $w\\ge5$ and $p_1\\in\\mathcal P_w$ a prime with $p_1\\equiv3\\pmod4$; let $X$ be large with $y=X/p_1$. Then $\\frac12\\prod_{p\\in\\mathcal P_w,\\,p\\le y^{1/6}}(1-1/p)^{-1}\\le(1+p_1)\\sum_{m\\in\\langle\\mathcal P_w\\rangle,\\,m\\le X,\\,m\\equiv1\\,(4)}1/m$.\n\n**Idea.** Rankin's lower bound ([lemma_4_8_rankin_lower](p2m:theorem/536ac87f-5d97-51b8-9cd2-46921ca22fb9)) for all of $\\langle\\mathcal P_w\\rangle$, then separate the classes modulo $4$: the integers of $\\langle\\mathcal P_w\\rangle$ are odd, those $\\equiv3\\pmod4$ are mapped injectively into the class $1\\pmod4$ by $m\\mapsto p_1m$.\n\n**Proof.** By Lemma 4.8 the product is at most twice $S(y)=\\sum_{m\\in\\langle\\mathcal P_w\\rangle,\\,m\\le y}1/m$. Write $S(y)=S_1+S_3$ by the class of $m$ modulo $4$ (elements of $\\langle\\mathcal P_w\\rangle$ are odd). The map $m\\mapsto p_1m$ sends the $m\\le y$ with $m\\equiv3\\pmod 4$ injectively to integers $\\le X=p_1y$ in the class $1\\pmod 4$ (as $p_1\\equiv3$), and $1/m=p_1/(p_1m)$, so $S_3\\le p_1S_1$ with $S_1$ taken up to $X$. Hence $S(y)\\le(1+p_1)S_1(X)$.\n\n**Use.** Child of Proposition 5.3 ([prop_5_3_lower](p2m:theorem/ccbb515a-1781-5bff-8f09-3e09d3bafc86)).\n\n**Credit.** Uses Rankin's method (R. A. Rankin, J. London Math. Soc. 13 (1938)) through [lemma_4_8_rankin_lower](p2m:theorem/536ac87f-5d97-51b8-9cd2-46921ca22fb9); the statement serves Proposition 5.3 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_s1_lower"
+}

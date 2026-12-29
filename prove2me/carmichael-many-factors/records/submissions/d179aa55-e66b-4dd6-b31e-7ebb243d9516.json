@@ -1,0 +1,14 @@
+{
+ "id": "d179aa55-e66b-4dd6-b31e-7ebb243d9516",
+ "theorem_id": "1e2e5902-4663-53ff-90a7-13fb7142b260",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T14:19:56.36149+00:00",
+ "updated_at": "2026-12-27T14:23:18.96348+00:00",
+ "accepted_at": "2026-12-27T14:23:18.96348+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every compact $I\\subseteq(\\tfrac12,1)$ and $\\varepsilon>0$ there is $x_1$ such that $C_k(x)\\ge x^{1-\\frac1{2\\nu_k(x)}-\\varepsilon}$ for all real $x\\ge x_1$ and all integers $k$ with $\\nu_k(x)\\in I$. There is no hypothesis: GRH is supplied by the platform.\n\n**Idea.** The goal `carmichael_grh_alone` (Theorem 1.3 of the source) takes the generalised Riemann hypothesis as a hypothesis `ABCarmichael.GRHStatement`: for every modulus $q\\ge1$, every Dirichlet character $\\chi$ modulo $q$ and every $s$ with $\\mathrm{Re}\\,s>\\frac12$, except $(\\chi,s)=(1,1)$, $L(s,\\chi)\\ne0$. The platform's theorem `GRH.dirichlet_zero_free_bound` proves this statement in the shape needed (its hypotheses are $\\mathrm{Re}\\,s>\\frac12$ and \"not the pole\"), so the hypothesis can be discharged.\n\n**Steps.**\n1. `ABCarmichael.GRHStatement` unfolds to the quantifier prefix $\\forall q\\,\\chi\\,s$, then the two hypotheses $\\frac12<\\mathrm{Re}\\,s$ and $\\neg(\\chi=1\\wedge s=1)$, then $L(s,\\chi)\\ne0$; this is the shape of the conclusion of `GRH.dirichlet_zero_free_bound χ h1 h2`.\n2. The proof is one term: apply `carmichael_grh_alone` to the function `fun _ _ χ _ h1 h2 => GRH.dirichlet_zero_free_bound χ h1 h2`, which supplies GRH, and then to $I$, its compactness and inclusion, and $\\varepsilon$.\n\nThis item therefore rests on `GRH.dirichlet_zero_free_bound`, a formal proof of GRH on the platform that is not ours; the hypothesis-bearing goal `carmichael_grh_alone` does not.\n\n**Credit.** Theorem 1.3 and its proof are in V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the platform theorem `GRH.dirichlet_zero_free_bound` (not by us) supplies the hypothesis, and the goal `carmichael_grh_alone` of this mission carries the mathematics. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.carmichael_grh_alone_platform_grh"
+}

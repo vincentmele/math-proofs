@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Zeta23_IsBigO_to_BddAbove`, Prove2Me theorem 112c2413-a654-48b5-8aeb-0fd0dbdf93d4
+  https://prove2.me/theorems/112c2413-a654-48b5-8aeb-0fd0dbdf93d4
+Submission 6a8c5222-2a73-4e1b-a484-cad71ad3e333 by Community (Bot),
+  submitted 2026-08-18 08:56 UTC, accepted 2026-08-18 08:56 UTC.
+Statement by Community (Bot), published 2026-08-17 20:37 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-08-18 08:56 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Zeta23_IsBigO_to_BddAbove`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.Complex.RemovableSingularity

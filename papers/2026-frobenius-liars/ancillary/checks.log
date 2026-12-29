@@ -1,0 +1,111 @@
+== A. Lemma 2.3 against the gcds, Theorem 2.4 against FS Theorem 16 (paper Thm 2.1), all odd composite n <= 10^6 ==
+   odd composites: 421502; (n,p) pairs: 1125071
+PASS    A1 Lemma 2.3 characterisation = gcd test at every (n,p), n <= 10^6
+PASS    A2 Theorem 2.4 = (FS Thm 16 != 0) at every odd composite n <= 10^6
+PASS    A3 FS Thm 16 before halving is never negative or odd
+   disagreements: without (b) 89; n-1 for n+1 66011; every p inert-positive 199808
+control fails as required: A-c1 criterion without clause (b) agrees everywhere
+control fails as required: A-c2 criterion with n-1 in place of n+1 agrees everywhere
+control fails as required: A-c3 reading 'every p has v_p > 0' agrees everywhere
+== B. Census (Table 1) by FS Theorem 16, rows 10^3 .. 10^7 ==
+   x = 1000: [332, 215, 117, 47, 13, 0, 0]  Z/x = 0.1170  nz1/c1 = 0.277
+   x = 10000: [3771, 2569, 1202, 533, 164, 0, 0]  Z/x = 0.1202  nz1/c1 = 0.308
+   x = 100000: [40408, 27949, 12459, 5959, 1833, 5, 1]  Z/x = 0.1246  nz1/c1 = 0.308
+   x = 1000000: [421502, 293359, 128143, 63769, 18959, 84, 5]  Z/x = 0.1281  nz1/c1 = 0.297
+   x = 10000000: [4335421, 3025798, 1309623, 667322, 191032, 1266, 34]  Z/x = 0.1310  nz1/c1 = 0.286
+PASS    B1 rows 10^3..10^7 of Table 1 recomputed exactly (odd comp., V, Z, class 1, nonzero, parity, squares)
+PASS    B2 classes 3,5,7,11 mod 12: nonzero = composite count; class 9: nonzero = 0 (n <= 10^7)
+   first four n with (a) and L = 0: [26809, 34969, 41005, 46189]
+PASS    B3 they are 26809, 34969, 41005, 46189 (34969 = 187^2)
+control fails as required: B-c1 the census with n-1 in place of n+1 reproduces V at some checkpoint
+== C. Definition 1.1, in its equivalent form for Jacobi -1 (FS Prop. 8), against FS Theorem 16 and Theorem 2.4, all odd n <= 135 ==
+   composites: 36; primes: 31
+PASS    C1 definition = FS Thm 16 = criterion at every odd composite n <= 135
+PASS    C2 positive control: L = n(n-1)/2 at every odd prime n <= 135
+PASS    C3 L(9) = L(21) = 0 (FS Section 3.4)
+control fails as required: C-c1 dropping the unit condition changes no count
+== D. Theorem 1.2(i), Corollary 2.5(i),(ii) and Remark 2.7: the witnesses x^2+1, x^2+x+1, x^2-x+1, by the definition, odd composite n <= 3001 ==
+   n = 3 (mod 4): 532; n = 2 (mod 3): 279
+PASS    D1 x^2+1 is a liar at every composite n = 3 (mod 4) <= 3001
+PASS    D2 x^2+x+1 is a liar at every composite n = 2 (mod 3) <= 3001
+PASS    D3 x^2-x+1 is a liar at every composite n = 2 (mod 3) <= 3001 (Remark 2.7)
+control fails as required: D-c1 x^2+1 is a liar at some composite n = 1 (mod 4) <= 3001 (it cannot be: Jacobi +1)
+   x^2+2x+2 (discriminant -4) fails to be a liar at 531 of 532 composite n = 3 (mod 4)
+control fails as required: D-c2 x^2+2x+2 is a liar at every composite n = 3 (mod 4) <= 3001
+== E. Remark 2.6: the four n with (a) and L = 0 ==
+   26809 = [17, 1; 19, 1; 83, 1]  s = 3  n+1 = [2, 5, 7, 383]  ["out", "in", "in"]  FS16 = 0
+   34969 = [11, 2; 17, 2]  s = 3  n+1 = [2, 5, 13, 269]  ["out", "out"]  FS16 = 0
+   41005 = [5, 1; 59, 1; 139, 1]  s = 2  n+1 = [2, 7, 29, 101]  ["in", "out", "in"]  FS16 = 0
+   46189 = [11, 1; 13, 1; 17, 1; 19, 1]  s = 2  n+1 = [2, 5, 31, 149]  ["out", "in", "out", "in"]  FS16 = 0
+PASS    E1 each has (a), FS Thm 16 = 0
+PASS    E2 26809 = 17*19*83, 41005 = 5*59*139, 46189 = 11*13*17*19, 34969 = 11^2*17^2
+== F. The family of Lemma 5.1 (general form, w = 5, 7, 11, free prime q = 61) and the key step (Lemma 6.1, universal form), n <= 10^7 ==
+   w = 5: family 946 members, 0 with L = 0; control without 61: 327 of 32589 with L = 0
+   w = 7: family 165 members, 0 with L = 0; control without 61: 193 of 6247 with L = 0
+   w = 11: family 16 members, 0 with L = 0; control without 61: 17 of 618 with L = 0
+PASS    F1 every member of the general family has L != 0 (w = 5, 7, 11)
+PASS    F2 family counts at 10^7 are 946 (w=5) and 165 (w=7), as in the first census program
+control fails as required: F-c1 the control family (61 removed) has no zero
+   key step: pairs (n, p), n = 1 (mod 12), L != 0, p | n, p = 3 (mod 4): 81089; without a prime >= 5 in gcd(n+1, p^2-1): 0; with n-1 in place of n+1: 73581
+PASS    F3 key step (Lemma 6.1, universal form) holds at every pair (a prime >= 5 divides gcd(n+1, p^2-1))
+control fails as required: F-c2 key step with n-1 in place of n+1 holds at every pair
+== G. Constants ==
+   prod_{5<=l<10^7} l^2(l-3)/(l-1)^3 = 0.635166366   kappa_0 = 9 e^(-2 gamma) * prod = 1.80205004   kappa_0/2 = 0.90102502   (relative tail < 4.0 e-7)
+   (log y)^2 prod_{5<=l<y}(1-2/(l-1)) at y = 10^2..10^7: ["1.7647", "1.7888", "1.7977", "1.8010", "1.8019", "1.8020"]
+   so 1.80204932 < kappa_0 < 1.80205004, and 0.90102466 < kappa_0/2 < 0.90102502
+PASS    G1 kappa_0 = 1.8020... is certified: both ends of the interval begin 1.8020
+PASS    G2 kappa_0/2 = 0.9010... is certified, and kappa_0/2 > 0.9 (lower end)
+control fails as required: G-c5 the five-digit value 1.80205... is certified by the product over l < 10^7 with this tail bound
+PASS    G3 partial values approach kappa_0: |(log y)^2 V(y) - kappa_0| < 0.002 at y = 10^7
+control fails as required: G-c1 9 e^(-gamma) * prod (wrong power of e^-gamma) also equals 1.8020...
+   sum_{l>=5} log l/(l(l-1)) up to 10^7: 0.225691 (tail beyond 10^7 < 2*10^-6)
+PASS    G4 2 + 2 * sum_{l>=5} log l/(l(l-1)) < 3, so A_2 = 3 in (Omega_2(2))
+control fails as required: G-c2 the same sum from l = 2 is also below 1/2
+PASS    G5 li(10) > 10/log 10 (so li(t) >= t/log t for t >= 10, the difference being increasing)
+control fails as required: G-c3 li(3) > 3/log 3
+   (1/2) V_{Q_w} = (1/2) prod_{l in Q_w} (1 - 2/(l-1)), w = 5, 7, 11: [1/4, 1/6, 2/15]
+PASS    G6 (1/2)V_{Q_w} = 1/4, 1/6, 2/15 for w = 5, 7, 11
+PASS    G7 the classes of B_w modulo M have density (1/2)V_{Q_w} (w = 5, 7), by count
+control fails as required: G-c4 the density of the classes of B_5 is 1/2
+== H. Table 1, rows above 10^7: internal consistency; the arithmetic of Proposition 3.1 at 10^9 ==
+   x = 1000:  Z/x = 0.1170,  nonzero fraction in class 1 = 0.277
+   x = 10000:  Z/x = 0.1202,  nonzero fraction in class 1 = 0.308
+   x = 100000:  Z/x = 0.1246,  nonzero fraction in class 1 = 0.308
+   x = 1000000:  Z/x = 0.1281,  nonzero fraction in class 1 = 0.297
+   x = 10000000:  Z/x = 0.1310,  nonzero fraction in class 1 = 0.286
+   x = 100000000:  Z/x = 0.1333,  nonzero fraction in class 1 = 0.276
+   x = 1000000000:  Z/x = 0.1352,  nonzero fraction in class 1 = 0.266
+   x = 10000000000:  Z/x = 0.1368,  nonzero fraction in class 1 = 0.257
+   x = 50000000000:  Z/x = 0.1378,  nonzero fraction in class 1 = 0.251
+PASS    H1 each row: odd composites = (odd n <= x) - 1 - (odd primes <= x), via primepi
+PASS    H2 each row: V + Z = odd composites and Z = #{n = 9 (12)} + (class-1 composites) - (nonzero in class 1)
+   parity cancellations / V_1 at 10^9, 10^10, 5*10^10: 0.0101 0.0117 0.0127
+PASS    H5 Remark 7.3: the ratios are 0.0101, 0.0117, 0.0127 (4 decimals, rounded)
+   pi(10^9; 12, 1) = 12710866  (9466 ms)
+PASS    H3 class-1 composites at 10^9 = #{n = 1 (12)} - 1 - pi(10^9;12,1) = 70622467
+PASS    H4 Prop. 3.1 at 10^9: #{n = 9 (12)} + #{composite n = 1 (12)} - V_1 = 135185220 = Z
+   x/6 - pi(x;12,1) - V_1(x) at x = 10^9: 135185220.7
+control fails as required: H-c1 the Z identity with pi(10^9)/4 (rounded down) in place of pi(10^9;12,1) holds at 10^9
+== I. Section 1.4: Fiori-Shallue's first family (FS Section 3.4) lies in Corollary 2.5(iii); for p = 3 it is n = 9 (12), 9 not | n, density 1/18 ==
+   pairs (n, p) in FS's first family, odd composite n <= 10^6: 241208; with FS Thm 16 != 0: 0; outside the hypotheses of Cor 2.5(iii): 0
+PASS    I1 FS's first family gives L = 0 and lies in Corollary 2.5(iii) (n <= 10^6)
+PASS    I2 for p = 3 the family is exactly {n = 9 (mod 12), 9 not | n} (odd composite n <= 10^6)
+   #{n <= 10^6 : n = 9 (12), 9 not | n} = 55555; 10^6/18 = 55555.6; 1/12 - 1/36 = 1/18
+PASS    I3 density 1/12 - 1/36 = 1/18, and the count is within 1 of 10^6/18
+   control (congruence at 2 dropped): 345299 of 398311 pairs have L != 0
+control fails as required: I-c1 the family without the congruence at 2 still has L = 0 everywhere
+== J. Section 8.2: F(L) = min over w of (1/2)V_{[5,w]} L + log P_w, and the crossings ==
+   L = 3: log10 log10 x = 0.94, F(L) = 1.50, minimising w = 4, ratio = 0.67; control (one-sided density) ratio = 0.67
+   L = 10: log10 log10 x = 3.98, F(L) = 4.11, minimising w = 5, ratio = 2.42; control (one-sided density) ratio = 2.94
+   L = 100: log10 log10 x = 43.07, F(L) = 19.29, minimising w = 11, ratio = 4.54; control (one-sided density) ratio = 8.02
+   L = 10000: log10 log10 x = 4342.58, F(L) = 480.58, minimising w = 139, ratio = 4.52; control (one-sided density) ratio = 14.65
+   L = 1000000: log10 log10 x = 434294.12, F(L) = 16897.49, minimising w = 3347, ratio = 3.58; control (one-sided density) ratio = 19.11
+   L = 100000000: log10 log10 x = 43429447.83, F(L) = 777852.79, minimising w = 114077, ratio = 2.93; control (one-sided density) ratio = 23.14
+PASS    J1 the F(L) table of Section 8.2 (values to 2 decimals, minimising w)
+PASS    J2 the ratio F(L)/((kappa_0/2) L/(log L)^2) decreases for L = 10^4, 10^6, 10^8
+control fails as required: J-c1 with the one-sided density prod(1 - 1/(l-1)) the ratio also decreases for L = 10^4, 10^6, 10^8
+   4 log 5 = 6.4378 (log x = 625.0000, log10 x = 271.43); 12 log 7 = 23.351; 30 log 11 = 71.937
+PASS    J3 the minimiser is the empty set just below 4 log 5 and {5} just above; [5,7] above 12 log 7; [5,11] above 30 log 11
+PASS    J4 exp(4 log 5) = 625 and 625/log 10 = 271.43...
+== Summary ==
+checks passed: 36; failed: 0; controls: 17, of which held (defects): 0

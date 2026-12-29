@@ -1,0 +1,20 @@
+{
+ "theorem_id": "21e5217c-9c0d-5731-b40f-d54695f40c6e",
+ "theorem_name": "GP2aLowerHalf.p244g_glue_poly",
+ "theorem_title": "The count at two scales with log Y2 a power of log x",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_glue_poly (hGRH : ABCarmichael.GRHStatement) (a b μ ν' B₁ B₂ γ e₁ E : ℝ)\n    (ha : 0 < a) (hab : a < b) (hb : b < 1) (hB₂ : 2 < B₂) (hμ0 : 0 < μ) (hμ1 : μ < 1)\n    (hμa : 1 - a < μ) (hν'1 : μ * (1 - 1 / B₂) < ν') (hν'a : ν' < a) (hν'q : ν' + μ / B₂ < 1)\n    (hqb : μ / B₂ < 1 - b) (hB₁ : 1 < B₁) (hB₁a : B₁ * (1 - a) < μ) (hγ0 : 0 < γ) (hγ1 : γ ≤ 1 / 4)\n    (hEe : E < e₁) (he0 : 0 < e₁) (he1 : e₁ ≤ 1)\n    (hCtrl : ∃ Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∃ h : ℕ, 1 ≤ h ∧ (h : ℝ) ≤ Y ∧ ∃ P : Finset ℕ,\n      (∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y ∧ (p - 1) ∣ h * lcmUpTo (Real.log Y ^ B₂)) ∧\n      Y ^ (1 / 2 + 3 * γ) ≤ P.card)\n    (hPass : ∃ Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∃ h : ℕ, 1 ≤ h ∧ (h : ℝ) ≤ Real.sqrt Y ∧ ∃ P : Finset ℕ,\n      (∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y ∧ (p - 1) ∣ h * lcmUpTo (Real.log Y ^ B₁)) ∧\n      Y ^ e₁ ≤ P.card) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ k : ℕ, nu k x ∈ Set.Ioo a b → x ^ E ≤ carmichaelCount k x := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The count at two scales with $\\log Y_2=(\\log x)^{\\mu/B_2}$. Assume GRH and the parameter inequalities $0<a<b<1$, $B_2>2$, $0<\\mu<1$, $1-a<\\mu$, $\\mu(1-1/B_2)<\\nu'<a$, $\\nu'+\\mu/B_2<1$, $\\mu/B_2<1-b$, $B_1>1$, $B_1(1-a)<\\mu$, $0<\\gamma\\le\\frac14$, $E<e_1$, $0<e_1\\le1$. If for all large $Y$ there are $1\\le h\\le Y$ and $\\ge Y^{1/2+3\\gamma}$ primes $p\\in(\\sqrt Y,Y]$ with $p-1\\mid hL_{(\\log Y)^{B_2}}$, and for all large $Y$ there are $1\\le h\\le\\sqrt Y$ and $\\ge Y^{e_1}$ primes $p\\in(\\sqrt Y,Y]$ with $p-1\\mid hL_{(\\log Y)^{B_1}}$, then $C_k(x)\\ge x^E$ for all large $x$ and all $k$ with $\\nu_k(x)\\in(a,b)$. Proof idea: Propositions 8.1–8.2 with $\\log Y_2=\\Lambda^{\\mu/B_2}$, $R=\\lceil\\Lambda^{\\nu'}\\rceil$, $\\log Y_1=(\\Lambda-R\\log Y_2)/(k-R)$, $M=h_1h_2L_{\\Lambda^\\mu}$ (children `p244g_count`, `p244g_ctrl_polylog`, `p244g_final`, `p244g_asym`).",
+ "created_at": "2026-12-27T13:02:57.098702+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.below_half_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

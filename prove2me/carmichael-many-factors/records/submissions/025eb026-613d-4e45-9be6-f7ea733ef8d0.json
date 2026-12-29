@@ -1,0 +1,14 @@
+{
+ "id": "025eb026-613d-4e45-9be6-f7ea733ef8d0",
+ "theorem_id": "a13c7b4f-5f9a-5a64-b275-666aefdb4d2e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:11:44.899284+00:00",
+ "updated_at": "2026-12-27T13:17:35.694996+00:00",
+ "accepted_at": "2026-12-27T13:17:35.694996+00:00",
+ "vote_count": 0,
+ "explanation": "**Conditions (C1)-(C4) for large $Y$.** **Statement.** Fix $\\gamma>0$, $C_m\\ge1$, $B>2$, $B-1<a\\le a'$ and constants $C_1,X_0$. For $Y$ large, every set $\\mathcal P$ of primes in $(\\sqrt Y,Y]$ with $|\\mathcal P|\\ge Y^{1/2+3\\gamma}$, every $M\\ge1$ with $p-1\\mid M$ and $\\log M\\le C_m(\\log Y)^B$, and every $R$ with $(\\log Y)^a\\le R\\le(\\log Y)^{a'}$ satisfy the hypotheses of Proposition 8.1 with $\\eta=Y^{-\\gamma}$, and moreover $\\kappa\\le7\\log Y$ and $\\log D\\le(C_m+7)(\\log Y)^B$.\n\n**Proof.** With $\\lambda=\\log Y$: $K\\le15Y$, so $\\kappa\\le6\\lambda+55\\le7\\lambda$; $\\omega_0\\le2C_m\\lambda^{B-1}$; $\\log D=\\log M+\\kappa\\lambda\\le(C_m+7)\\lambda^B$. Each of (C1), (C2), (C3) then compares a constant times a power of $\\lambda$ with a power of $Y$ ($\\eta N\\ge Y^{1/2+2\\gamma}$, $\\eta^2N\\ge Y^{1/2+\\gamma}$, $n'\\ge\\frac34N$), true for large $\\lambda$ because $\\lambda^c=o(Y^b)$; in (C4) the left side is at most $(C_m+2375+a')\\lambda^B$ and the right side at least $\\frac\\gamma4\\lambda^{a+1}$ with $a+1>B$. This is Lemma 6.3 (`large_scales_admissible`) and the paragraph on (C1)-(C4) in the proof of Lemma 8.4, with a general modulus size.\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026) (Lemma 6.3 and the proof of Lemma 8.4); the method is that of A. Granville with Claude (arXiv:2612.25606, Section 2). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244f_ctrl_ev"
+}

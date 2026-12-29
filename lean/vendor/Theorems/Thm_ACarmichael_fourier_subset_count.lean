@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ACarmichael.fourier_subset_count`, Prove2Me theorem 8b162be4-dbd2-5b89-855e-1ea0eaaee970
+  https://prove2.me/theorems/8b162be4-dbd2-5b89-855e-1ea0eaaee970
+Statement by vincentmele, published 2026-12-22 15:15 UTC.
+Proof used: accepted submission e20f9e51-ec52-419e-8840-46f467fb417d by vincentmele,
+  submitted 2026-12-22 15:19 UTC, accepted 2026-12-22 15:46 UTC;
+  its module is `vendor/Proofs/Sol_ACarmichael_fourier_subset_count.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-22 15:15 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ACarmichael_fourier_subset_count`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import P2MRelease.Close
 import Proofs.Sol_ACarmichael_fourier_subset_count

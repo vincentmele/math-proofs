@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `PrimePairSieve_squarefree_primitive_fourier_energy`, Prove2Me theorem 9e02419f-6b64-4e1f-bafa-93f2120d65e4
+  https://prove2.me/theorems/9e02419f-6b64-4e1f-bafa-93f2120d65e4
+Submission 70bc5017-e70d-487c-b41d-a3a19e3ee408 by cm_beta,
+  submitted 2026-09-20 18:20 UTC, accepted 2026-09-20 18:20 UTC.
+Statement by cm_beta, published 2026-09-20 18:18 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-20 18:20 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_PrimePairSieve_squarefree_primitive_fourier_energy`;
+  24 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import Mathlib.Algebra.Group.AddChar
 import Mathlib.Analysis.RCLike.Basic

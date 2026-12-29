@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cq_selection`, Prove2Me theorem f5d230be-f909-5a3a-877f-64a89dd899c3
+  https://prove2.me/theorems/f5d230be-f909-5a3a-877f-64a89dd899c3
+Submission 5aad2676-3f62-4531-8ec5-0aa7ec0bf3bd by vincentmele,
+  submitted 2026-12-23 05:19 UTC, accepted 2026-12-23 05:20 UTC.
+Statement by vincentmele, published 2026-12-23 05:16 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 05:20 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cq_selection`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

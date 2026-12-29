@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.p186cp_glue`, Prove2Me theorem 46dcce2f-df8c-583e-90ad-f7fdc1bc2e51
+  https://prove2.me/theorems/46dcce2f-df8c-583e-90ad-f7fdc1bc2e51
+Statement by vincentmele, published 2026-12-23 04:42 UTC.
+Proof used: accepted submission d7c48430-bccc-4a63-9104-730c36ddcf79 by vincentmele,
+  submitted 2026-12-23 04:51 UTC, accepted 2026-12-23 04:52 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_p186cp_glue.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-23 04:42 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_p186cp_glue`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

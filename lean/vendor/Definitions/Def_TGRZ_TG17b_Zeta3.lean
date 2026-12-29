@@ -1,3 +1,13 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `TGRZ_TG17b_Zeta3`, Prove2Me definition 53b6c720-d6f8-5d4e-9be3-34423f53e8e4
+  https://prove2.me/api/v1/definitions/53b6c720-d6f8-5d4e-9be3-34423f53e8e4
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Barry_Wu, published 2026-12-11 11:49 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-11 11:49 UTC.)
+Mechanical edits: this comment, and the renames of `zeta_three_halves_eq`, `zeta_three_halves_nonneg`, `rpow_three_halves` listed in
+  `lean/vendor/CHANGES-FROM-PROVE2ME.md`. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 open MeasureTheory
 open scoped BigOperators Classical

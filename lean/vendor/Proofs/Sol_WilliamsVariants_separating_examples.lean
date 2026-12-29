@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.separating_examples`, Prove2Me theorem d1bda6c6-1177-5914-9b7d-1f57422bb331
+  https://prove2.me/theorems/d1bda6c6-1177-5914-9b7d-1f57422bb331
+Submission 3b1e0307-a5aa-4db2-bf83-810a5cf7691e by vincentmele,
+  submitted 2026-12-24 19:29 UTC, accepted 2026-12-24 19:29 UTC.
+Statement by vincentmele, published 2026-12-24 16:50 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 19:29 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_separating_examples`;
+  5 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_WilliamsVariants

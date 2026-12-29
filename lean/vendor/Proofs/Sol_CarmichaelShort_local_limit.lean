@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.local_limit`, Prove2Me theorem 73c46099-e39f-5a85-a886-4b762783ee75
+  https://prove2.me/theorems/73c46099-e39f-5a85-a886-4b762783ee75
+Submission da424cab-9904-4022-82f9-cb54de7ba03d by vincentmele,
+  submitted 2026-12-23 07:13 UTC, accepted 2026-12-23 07:16 UTC.
+Statement by vincentmele, published 2026-12-22 21:25 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 07:16 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_local_limit`;
+  24 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

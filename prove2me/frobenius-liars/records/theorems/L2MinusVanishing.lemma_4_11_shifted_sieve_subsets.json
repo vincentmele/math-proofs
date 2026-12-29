@@ -1,0 +1,21 @@
+{
+ "theorem_id": "38482502-d657-53b8-9b63-f9140eb9e447",
+ "theorem_name": "L2MinusVanishing.lemma_4_11_shifted_sieve_subsets",
+ "theorem_title": "Lemma 4.11: $S_R(t)=\\frac12\\operatorname{li}(t)V_R\\{1+O(e^{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)}+1/\\log t)\\}$ uniformly in $5<z\\le\\frac12\\operatorname{li}t$ and $R\\subseteq[5,z)$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_4_11_shifted_sieve_subsets :\n    ∃ t₁ C : ℝ, ∀ t : ℝ, t₁ ≤ t → ∀ z : ℝ, 5 < z → z ≤ li t / 2 →\n      ∀ R : Finset ℕ, (∀ ℓ ∈ R, ℓ.Prime ∧ 5 ≤ ℓ ∧ (ℓ : ℝ) < z) →\n        |(SR t R : ℝ) - li t / 2 * VR R| ≤\n          C * (li t / 2 * VR R) *\n            (Real.exp (-(Real.log (li t / 2) / Real.log z) / 2 *\n                (Real.log (Real.log (li t / 2) / Real.log z) -\n                  Real.log (Real.log (3 * (Real.log (li t / 2) / Real.log z))) - Real.log 4 - 2)) +\n              1 / Real.log t) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For real $t$ and a finite set $R$ of primes $\\ell\\ge5$ let $S_R(t)$ be the number of primes $p\\le t$ with $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every $\\ell\\in R$ (`SR`), and $V_R=\\prod_{\\ell\\in R}(1-2/(\\ell-1))$. There are absolute constants $t_1$ and $C$ such that for $t\\ge t_1$, every real $z$ with $5<z\\le\\frac12\\operatorname{li}t$ and every set $R$ of primes in $[5,z)$, with $u=\\log(\\frac12\\operatorname{li}t)/\\log z$,\n$$\\Bigl|S_R(t)-\\tfrac12\\operatorname{li}(t)V_R\\Bigr|\\le C\\cdot\\tfrac12\\operatorname{li}(t)V_R\\Bigl(\\exp\\bigl\\{-\\tfrac u2(\\log u-\\log\\log3u-\\log4-2)\\bigr\\}+\\frac1{\\log t}\\Bigr).$$\n\n**Formalization Note** $t_1$ and $C$ are chosen before $t$, $z$ and $R$: the constants do not depend on $R$, as the manuscript's proof says.",
+ "created_at": "2026-12-27T02:48:56.171054+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Lemma 4.11.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

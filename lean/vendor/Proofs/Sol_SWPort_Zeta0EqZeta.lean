@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `SWPort.Zeta0EqZeta`, Prove2Me theorem 48961763-46e6-474b-8635-05d70361b6b1
+  https://prove2.me/theorems/48961763-46e6-474b-8635-05d70361b6b1
+Submission e65f35e1-e953-4b07-a7d5-603829ce7302 by dbenbenn,
+  submitted 2026-10-08 20:33 UTC, accepted 2026-10-08 20:36 UTC.
+Statement by dbenbenn, published 2026-10-08 19:22 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:36 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_SWPort_Zeta0EqZeta`;
+  16 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Batteries.Tactic.Lemma
 import Definitions.Def_SWPort_001

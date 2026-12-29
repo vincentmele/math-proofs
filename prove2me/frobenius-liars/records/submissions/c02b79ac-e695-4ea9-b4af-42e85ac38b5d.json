@@ -1,0 +1,14 @@
+{
+ "id": "c02b79ac-e695-4ea9-b4af-42e85ac38b5d",
+ "theorem_id": "889b005d-78d1-570c-b2e0-744aad1a10ac",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:26:16.547096+00:00",
+ "updated_at": "2026-12-27T10:42:24.454222+00:00",
+ "accepted_at": "2026-12-27T03:30:01.485144+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There are a function $\\eta$ with $\\eta(x)\\to0$ and $x_0$ such that for every real $x\\ge x_0$ and every set $R$ of primes in $[5,y_1]$: $\\sum_{p\\in\\mathcal S'(R)}1/p\\ge-1+\\frac12V_R(1-\\eta(x))\\mathcal L''$, with $\\mathcal L''=\\mathcal L-3\\log\\mathcal L-3\\log\\log\\mathcal L$.\n\n**Idea.** The shifted-prime sieve ([lemma_4_11_shifted_sieve_subsets](p2m:theorem/38482502-d657-53b8-9b63-f9140eb9e447)) gives the counting function of $\\mathcal S'(R)$ from below uniformly in $R$ (`pointwise`); Abel summation in its lower-bound form ([p245f_abel](p2m:theorem/4c07ff4c-1549-5082-ae5e-f0ea06447e36)) then turns it into the reciprocal sum, which integrates $\\frac{1}{t\\log t}$ from $t_0=\\exp((\\log\\mathcal L)^3)$ to $T_1=x^{1/\\mathcal L^3}$.\n\n**Proof.** The statement `pointwise` of the Lean file: there are $\\Lambda,C$ such that for $w\\ge\\Lambda$, $t\\ge e^{w^2}$ and every $R$ in $[5,w]$ the sieve count is at least $\\frac12V_R\\frac t{\\log t}(1-\\text{error}(w))$ (the bracket is handled by `bracket`, and $\\operatorname{li}t\\ge(t-2)/\\log t$ by `li_ge`). Apply [p245f_abel](p2m:theorem/4c07ff4c-1549-5082-ae5e-f0ea06447e36) with $a=\\frac12V_R(1-\\text{error})$ between $t_0$ and $T_1$: the result is $a(\\log\\log T_1-\\log\\log t_0)-1$, and $\\log\\log T_1-\\log\\log t_0=\\mathcal L-3\\log\\mathcal L-3\\log\\log\\mathcal L$ exactly ($\\log T_1=e^{\\mathcal L}/\\mathcal L^3$, $\\log t_0=(\\log\\mathcal L)^3$ gives $\\log\\log T_1=\\mathcal L-3\\log\\mathcal L$, $\\log\\log t_0=3\\log\\log\\mathcal L$). The tendsto lemmas (`tendsto_eps`, `tendsto_W`) show the error tends to $0$ with $x$.\n\n**Credit.** The step is Step 4 of Section 6 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version); the sieve is that of [lemma_4_11_shifted_sieve_subsets](p2m:theorem/38482502-d657-53b8-9b63-f9140eb9e447) (Halberstam and Richert, *Sieve Methods*) and the summation is Abel's. The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.sec6_step4_sifting_density"
+}

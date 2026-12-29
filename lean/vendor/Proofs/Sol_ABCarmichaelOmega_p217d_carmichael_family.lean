@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.p217d_carmichael_family`, Prove2Me theorem 46bb409f-ec0c-53bc-8e82-a566834b8f8c
+  https://prove2.me/theorems/46bb409f-ec0c-53bc-8e82-a566834b8f8c
+Submission 8d119677-a2c1-4e41-84e2-48efc972544b by vincentmele,
+  submitted 2026-12-25 04:40 UTC, accepted 2026-12-25 04:47 UTC.
+Statement by vincentmele, published 2026-12-25 04:37 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 04:47 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_p217d_carmichael_family`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

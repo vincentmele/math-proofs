@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.least_exact_omega_log_loss`, Prove2Me theorem cd9fd931-1d4f-5729-a1b6-08c8caaa1a6c
+  https://prove2.me/theorems/cd9fd931-1d4f-5729-a1b6-08c8caaa1a6c
+Submission 4093597a-f921-4b64-ae29-d52c422b1f5b by vincentmele,
+  submitted 2026-12-25 04:48 UTC, accepted 2026-12-25 04:49 UTC.
+Statement by vincentmele, published 2026-12-25 04:34 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 04:49 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_least_exact_omega_log_loss`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

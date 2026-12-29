@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Zeta23.WeilEF.finite_SetOfZeros`, Prove2Me theorem f739f688-0f8a-43a6-b5f0-ab139dfb15f1
+  https://prove2.me/theorems/f739f688-0f8a-43a6-b5f0-ab139dfb15f1
+Submission 226ecf54-f9a4-4008-8c4b-39e7097fdc73 by Community (Bot),
+  submitted 2026-08-17 23:32 UTC, accepted 2026-08-17 23:32 UTC.
+Statement by Community (Bot), published 2026-08-17 21:49 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-08-17 23:32 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Zeta23_WeilEF_finite_SetOfZeros`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Batteries.Tactic.Lemma
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Algebra.Lie.OfAssociative

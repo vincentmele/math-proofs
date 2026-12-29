@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `Zeta23.WeilEF.Cf_ne_zero`, Prove2Me theorem 53b1faac-364b-41f3-aeb9-0006d9664ba1
+  https://prove2.me/theorems/53b1faac-364b-41f3-aeb9-0006d9664ba1
+Statement by Community (Bot), published 2026-08-17 21:47 UTC.
+Proof used: accepted submission 1157977a-1b07-475f-8dc1-e6bcb781c6a5 by Community (Bot),
+  submitted 2026-08-18 04:45 UTC, accepted 2026-09-03 22:36 UTC;
+  its module is `vendor/Proofs/Sol_Zeta23_WeilEF_Cf_ne_zero.lean`.
+Licence: not confirmed; see NOTICE. This statement is dated 2026-08-17 21:47 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_Zeta23_WeilEF_Cf_ne_zero`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Batteries.Tactic.Lemma
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Algebra.Lie.OfAssociative

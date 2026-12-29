@@ -1,0 +1,21 @@
+{
+ "theorem_id": "fe419c54-a20f-52d9-a7ee-627ce635ccb9",
+ "theorem_name": "L2MinusVanishing.lemma_4_1_brun_progression",
+ "theorem_title": "Lemma 4.1 (Halberstam–Richert Theorem 2.2), the case used: integers $n\\le Y$ in one class modulo $q$ sifted by primes $p\\nmid q$ below $Y/q$ number at most $B_5(Y/q)\\prod(1-1/p)$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_4_1_brun_progression :\n    ∃ B₅ : ℝ, ∀ (Y : ℝ) (q b : ℕ) (Q : Finset ℕ), 1 ≤ q → 1 ≤ Y / q →\n      (∀ p ∈ Q, p.Prime ∧ ¬ p ∣ q ∧ (p : ℝ) < Y / q) →\n      (((Finset.Icc 1 ⌊Y⌋₊).filter (fun n : ℕ => n ≡ b [MOD q] ∧ ∀ p ∈ Q, ¬ p ∣ n)).card : ℝ) ≤\n        B₅ * (Y / q) * ∏ p ∈ Q, (1 - 1 / (p : ℝ)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is an absolute constant $B_5$ such that for every real $Y$, natural numbers $q\\ge1$ and $b$ with $Y/q\\ge1$, and every finite set $\\mathcal Q$ of primes $p\\nmid q$ with $p<Y/q$, the number of integers $1\\le n\\le Y$ with $n\\equiv b\\pmod q$ that are divisible by no $p\\in\\mathcal Q$ is at most $B_5\\,(Y/q)\\prod_{p\\in\\mathcal Q}(1-1/p)$.\n\n**Formalization Note** This is Halberstam and Richert's Theorem 2.2 (Brun's upper bound, (5.1)) in the case in which the manuscript applies it (Section 6, Step 2): $\\mathcal A$ the integers $n\\le Y$ in one class modulo $q$, $X=Y/q$, $\\omega=1$ on the sifting primes, which do not divide $q$, so that $|\\mathcal A_d|=X/d+\\vartheta$ with $|\\vartheta|\\le1$ (their Example 2, (3.6)) gives $(R)$; $(\\Omega_1)$ with $A_1=2$, $(\\Omega_2(1))$ with $A_2=1$ by (3.2), and $z\\le X$ ($A=1$), so $B_5$ is absolute. The class $b$ need not be prime to $q$. The condition $Y/q\\ge1$ is Halberstam and Richert's $X>1$ (up to the boundary value, where the claim is immediate). The general form of Lemma 4.1 is not stated.",
+ "created_at": "2026-12-27T02:45:18.454806+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, London, 1974, Theorem 2.2, (5.1), p. 68, and Example 2, (3.6), p. 16; quoted as Lemma 4.1 of *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version) and applied in its Section 6, Step 2.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

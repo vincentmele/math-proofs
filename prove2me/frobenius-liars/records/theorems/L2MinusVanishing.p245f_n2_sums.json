@@ -1,0 +1,21 @@
+{
+ "theorem_id": "14790109-903b-5ad5-8612-9664a3f0bc0e",
+ "theorem_name": "L2MinusVanishing.p245f_n2_sums",
+ "theorem_title": "The sums in the covering bound for N_2 are at most x exp(-c lambda)",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245f_n2_sums (c : ℝ) (h0 : 0 ≤ c) (h1 : c < 1) : ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n    x * (∑ ℓ ∈ (Finset.Icc 1 (⌊Tpar x⌋₊ + 1)).filter (fun ℓ : ℕ => ℓ.Prime ∧ Bpar x ≤ ℓ),\n        (1 / (ℓ : ℝ)) * ∑ p ∈ (Finset.Icc 1 ⌊Tpar x⌋₊).filter\n          (fun p : ℕ => p.Prime ∧ (p % ℓ = 1 ∨ p % ℓ = ℓ - 1)), 1 / (p : ℝ)) +\n    ∑ ℓ ∈ (Finset.Icc 1 (⌊Tpar x⌋₊ + 1)).filter (fun ℓ : ℕ => ℓ.Prime ∧ Bpar x ≤ ℓ),\n        (((Finset.Icc 1 ⌊Tpar x⌋₊).filter\n          (fun p : ℕ => p.Prime ∧ (p % ℓ = 1 ∨ p % ℓ = ℓ - 1))).card : ℝ) ≤\n      x * Real.exp (-c * lam x) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "The right-hand side of the covering bound for $N_2$ (child p245f_n2_cover) is at most $x\\,e^{-c\\lambda}$ for every $0\\le c<1$ and all large $x$, where $\\lambda=(\\log\\log x)^{1/3}$, $B=e^\\lambda$ and $T=x^{1/3}$. Proof: by Lemma 4.6 with $y=T$, $\\frac1\\ell\\sum_{p\\le T,\\,p\\equiv\\pm1\\,(\\ell)}\\frac1p\\le12(2+\\log\\ell+\\log\\log T)/(\\ell(\\ell-1))$; this is telescoped over $\\ell\\ge\\lceil B\\rceil$, the sum being at most $24(4+\\log\\log T+\\lambda)/B\\le24(4+\\lambda^3+\\lambda)e^{-\\lambda}$; the number of pairs is at most $2\\sum_{\\ell\\le T+1}(T/\\ell+1)\\le 4T\\log x$ (harmonic bound); and $48(4+\\lambda^3+\\lambda)\\le e^{(1-c)\\lambda}$, $8\\log^2x\\le T^2$ for large $x$.",
+ "created_at": "2026-12-27T01:32:42.315762+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

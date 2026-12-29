@@ -1,0 +1,20 @@
+{
+ "theorem_id": "88558f87-8dc9-5c00-a630-fb59bba43e4e",
+ "theorem_name": "L2MinusVanishing.fs_lemma_14",
+ "theorem_title": "Fiori–Shallue, Lemma 14: $L_2^{-+}(n,p)=\\frac12\\bigl(\\gcd(n^2-1,p-1)-\\gcd(n-1,p-1)\\bigr)$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem fs_lemma_14 (n p : ℕ) (hn : IsOddComposite n) (hp : p.Prime) (hpn : p ∣ n) :\n    (LmPlus n p : ℚ) = (1 / 2) * ((Nat.gcd (n ^ 2 - 1) (p - 1) : ℚ) - Nat.gcd (n - 1) (p - 1)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "An **odd composite** (`IsOddComposite n`) is a natural number $n$ that is odd, greater than $1$ and not prime. For an odd composite $n$ and a prime $p\\mid n$ with exponent $r$ in $n$, the number `LmPlus n p` of quadratics $x^2+ax+b$ over $\\mathbb Z/p^r\\mathbb Z$ ($0\\le a,b<p^r$) with $(\\Delta\\mid p)=+1$ that satisfy the local conditions of Proposition 8 at $p^r$ equals $\\frac12\\bigl(\\gcd(n^2-1,p-1)-\\gcd(n-1,p-1)\\bigr)$.\n\n**Formalization Note** The equality is stated in $\\mathbb Q$. Fiori and Shallue's \"with $(\\Delta\\mid n)=-1$\" names the case of Proposition 8 whose local conditions are counted.",
+ "created_at": "2026-12-26T20:02:10.015997+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493–514, arXiv:1707.05002v2, https://arxiv.org/abs/1707.05002 (page numbers of the arXiv version), Lemma 14 (p. 7).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210c_lift`, Prove2Me theorem cbaf4b44-2841-5078-b677-61be517a8fb0
+  https://prove2.me/theorems/cbaf4b44-2841-5078-b677-61be517a8fb0
+Submission 3bd8c841-93f2-4d40-bd26-4bdc71bf0286 by vincentmele,
+  submitted 2026-12-24 17:06 UTC, accepted 2026-12-24 17:06 UTC.
+Statement by vincentmele, published 2026-12-24 17:02 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:06 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210c_lift`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 open Real Filter
 open scoped Topology

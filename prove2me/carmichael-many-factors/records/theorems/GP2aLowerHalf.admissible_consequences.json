@@ -1,0 +1,20 @@
+{
+ "theorem_id": "b859d8a8-34ca-5c65-8530-ceb43d8b3e96",
+ "theorem_name": "GP2aLowerHalf.admissible_consequences",
+ "theorem_title": "Lemma 6.4: consequences of admissibility",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem admissible_consequences (C₁ X₀ B τ ε Y : ℝ) (hB : 2 < B) (hτ : 0 < τ) (hε₀ : 0 < ε)\n    (hε₁ : ε < 1 / 2) (Cπ : ℝ) (hCπ : 1 ≤ Cπ)\n    (hCheb : ∀ t : ℝ, 2 ≤ t → (Nat.primeCounting ⌊t⌋₊ : ℝ) ≤ Cπ * t / Real.log t)\n    (hY : Admissible C₁ X₀ B τ ε Y) :\n    ((∀ r : ℕ, r.Prime → Real.sqrt Y < r → smoothY B Y < r) ∧\n      ∀ ℓ ∈ (Lpool B Y).primeFactors, (ℓ : ℝ) ≤ smoothY B Y) ∧\n    (35 ≤ kappa B Y ∧ etaY B Y ≤ 1 / 4 ∧ Y ≤ Dmod B Y ∧\n      Real.log (Dmod B Y) ≤ Cπ * smoothY B Y + (kappa B Y : ℝ) * Real.log Y ∧\n      3 / 4 * (Npool B Y : ℝ) ≤ (nPrime B Y : ℝ) ∧ 9 * (kappa B Y : ℝ) ≤ 3 / 4 * (Npool B Y : ℝ)) ∧\n    ((∀ p ∈ pool B Y, ABCarmichael.IsAdmissible 1 Set.univ p ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y) ∧\n      X₀ ≤ Y ∧ Y ≤ Dmod B Y ∧ 0 < etaY B Y ∧ etaY B Y ≤ 1 / 3 ∧\n      10 ^ 4 * C₁ * (Nat.totient 1 : ℝ) *\n          (Real.sqrt Y * Real.log Y ^ 2 * Real.log (3 * Dmod B Y * 1)) ≤ etaY B Y ^ 2 * (Npool B Y : ℝ)) ∧\n    (((kappa B Y : ℝ) + 1) * Kexc B Y * (0.71 : ℝ) ^ kappa B Y ≤ 1 / 100) ∧\n    (∀ m : ℕ, 3 / 4 * Rminus B τ Y ≤ (m : ℝ) → (m : ℝ) ≤ Rplus τ Y →\n      40 * Real.exp 2 * ((kappa B Y : ℝ) + 1) * Real.sqrt m * Dmod B Y *\n        (3 * etaY B Y) ^ ((m : ℤ) - ⌈(kappa B Y : ℝ) / 2⌉) ≤ 1) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $B>2$, $\\tau>0$, $0<\\varepsilon<\\frac12$, let $C_1$, $X_0$ be reals, let $C_\\pi\\ge1$ be a constant with $\\pi(t)\\le C_\\pi t/\\log t$ for every real $t\\ge2$, and let $Y$ be admissible for $B,\\tau,\\varepsilon$ with the constants $C_1$, $X_0$. With the parameters of Definition 6.1:\n\n1. every prime $r>\\sqrt Y$ satisfies $r>y$, and every prime factor of $L$ is at most $y$;\n2. $\\kappa\\ge35$, $\\eta\\le\\frac14$, $D\\ge Y$, $\\log D\\le C_\\pi y+\\kappa\\lambda$, and $n'\\ge\\frac34N\\ge9\\kappa$;\n3. the setting of Section 2.1 holds with $X=Y$, $k_0=1$, $\\mathcal A=(\\mathbb Z/1\\mathbb Z)^{\\times}$, the $\\mathcal P$ and $D$ of Definition 6.1 and the threshold $\\eta=Y^{-\\gamma}$: every $p\\in\\mathcal P$ is an admissible prime in $(\\sqrt Y,Y]$, $Y\\ge X_0$, $D\\ge Y$, $0<\\eta\\le\\frac13$, and\n$$10^{4}C_1\\varphi(1)\\sqrt Y(\\log Y)^{2}\\log(3D)\\le\\eta^{2}N;$$\n4. $(\\kappa+1)K(0.71)^{\\kappa}\\le1/100$;\n5. for every integer $m$ with $\\frac34R_-\\le m\\le R_+$,\n$$40e^{2}(\\kappa+1)\\sqrt m\\,D\\,(3\\eta)^{m-\\lceil\\kappa/2\\rceil}\\le1.$$\n\nThese are the inequalities that the proof of Theorem 6.5 uses at an admissible scale.\n\n**Formalization Note** In item 3 the conditions of the setting are listed with (2.3) in the form of the platform theorem `ABCarmichael.few_exceptional` ($k_0=1$, `Set.univ`); in item 5 $m$ is a natural number (an integer in that range is positive) and the power is an integer power.",
+ "created_at": "2026-12-26T21:11:24.892975+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 6.4, p. 15 ($C_\\pi$: Section 5, p. 12).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.forced_conditions`, Prove2Me theorem 7b48e8ae-706b-57a4-ad98-11c46becdac9
+  https://prove2.me/theorems/7b48e8ae-706b-57a4-ad98-11c46becdac9
+Submission 3441987f-3f2b-4454-907d-f10f3d85a152 by vincentmele,
+  submitted 2026-12-22 21:23 UTC, accepted 2026-12-22 21:23 UTC.
+Statement by vincentmele, published 2026-12-22 20:30 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 21:23 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_forced_conditions`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

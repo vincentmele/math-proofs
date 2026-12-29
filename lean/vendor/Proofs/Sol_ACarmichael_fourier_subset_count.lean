@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ACarmichael.fourier_subset_count`, Prove2Me theorem 8b162be4-dbd2-5b89-855e-1ea0eaaee970
+  https://prove2.me/theorems/8b162be4-dbd2-5b89-855e-1ea0eaaee970
+Submission e20f9e51-ec52-419e-8840-46f467fb417d by vincentmele,
+  submitted 2026-12-22 15:19 UTC, accepted 2026-12-22 15:46 UTC.
+Statement by vincentmele, published 2026-12-22 15:15 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 15:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ACarmichael_fourier_subset_count`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ACarmichael_chernoff_binomial_tail
 import Theorems.Thm_ACarmichael_fourier_subset_prob

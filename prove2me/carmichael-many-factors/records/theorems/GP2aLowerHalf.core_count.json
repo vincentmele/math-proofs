@@ -1,0 +1,21 @@
+{
+ "theorem_id": "b86ab881-570d-52b1-95ea-3bcefa17f892",
+ "theorem_name": "GP2aLowerHalf.core_count",
+ "theorem_title": "Theorem 6.5: the count $|\\mathcal N_R(Y)|\\ge Y^{(1-1/B-\\varepsilon)R}$ at an admissible scale, under GRH",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem core_count (hGRH : ABCarmichael.GRHStatement) :\n    ∃ C₁ X₀ : ℝ, 1 ≤ C₁ ∧ ∀ B τ ε Y : ℝ, 2 < B → 0 < τ → 0 < ε → ε < 1 / 2 →\n      Admissible C₁ X₀ B τ ε Y → ∀ R : ℕ, Rminus B τ Y ≤ (R : ℝ) → (R : ℝ) ≤ Rplus τ Y →\n        Y ^ ((1 - 1 / B - ε) * R) ≤ ((ABCarmichaelOmega.exactOmegaSet 1 1 1 1 1 Y R).ncard : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume GRH. There are constants $C_1\\ge1$ and $X_0$ (those of Section 2 of the source) with the following property. Let $B>2$, $\\tau>0$ and $0<\\varepsilon<\\frac12$, let $Y$ be admissible for $B,\\tau,\\varepsilon$ with these constants, and let $R$ be an integer with $R_-\\le R\\le R_+$, where $R_-=(\\log Y)^{B-1+\\tau}$ and $R_+=(\\log Y)^{1/\\tau}$. Then\n$$|\\mathcal N_R(Y)|\\ge Y^{(1-1/B-\\varepsilon)R},$$\nwhere $\\mathcal N_R(Y)$ is the set of squarefree integers $n$ with exactly $R$ prime factors such that $\\sqrt Y<p\\le Y$ and $p-1\\mid n-1$ for every prime $p\\mid n$.\n\nThis is the core of the source: the count at one admissible scale, from which Theorem 1.5 and both goals follow.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. $\\mathcal N_R(Y)$ is `ABCarmichaelOmega.exactOmegaSet 1 1 1 1 1 Y R`. The constants are existential because the source takes them from Lemmas 2.1 and 2.2, which give them under GRH. As in the source, the range of $R$ is empty for large $Y$ when $\\tau(B-1+\\tau)>1$; the proof of Theorem 1.4 uses a $\\tau$ for which it is not.",
+ "created_at": "2026-12-26T21:13:11.267499+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Theorem 6.5, p. 16 (Definitions 6.1, 6.2, pp. 13–14; $\\mathcal N_R(Y)$: (1.1), p. 4).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

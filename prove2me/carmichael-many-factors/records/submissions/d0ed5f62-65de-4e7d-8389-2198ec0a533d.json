@@ -1,0 +1,14 @@
+{
+ "id": "d0ed5f62-65de-4e7d-8389-2198ec0a533d",
+ "theorem_id": "5c8e6b08-a72b-5274-8baa-2dc08e656389",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T14:10:24.066402+00:00",
+ "updated_at": "2026-12-27T14:13:32.799479+00:00",
+ "accepted_at": "2026-12-27T14:13:32.799479+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Theorem 1.8 of the source near a point. Assume GRH and Pollack's Hypothesis U. Let $\\nu_0\\in(\\frac13,\\frac12]$ and $\\varepsilon>0$. Then there are $a<\\nu_0<b$ and $x_0$ such that\n$$C_k(x)\\ \\ge\\ x^{\\frac{3\\nu_k(x)-1}{2\\nu_k(x)}-\\varepsilon}\\qquad\\text{for every real }x\\ge x_0\\text{ and every integer }k\\text{ with }\\nu_k(x)\\in(a,b).$$\n\n**Idea.** This is the proof of Theorem 1.8 in Section 8.5 of the source: two scales, with the supplies $\\mathcal S(Y,(\\log Y)^B)$ of primes $p\\in(\\sqrt Y,Y]$ whose $p-1$ is $(\\log Y)^B$-powersmooth both as controllers (at $Y_2$, $B=B_2$ close to $2$) and as passengers (at $Y_1$, $B=B_1<\\mu/(1-\\nu)$). Hypothesis U gives $\\mathrm{VS}(B)$ for every $B>1$ (Proposition 5.3, `GP2aLowerHalf.hypothesisU_VS_all`), that is $|\\mathcal S(Y,(\\log Y)^B)|\\ge Y^{1-1/B-c}$.\n\n**Steps.**\n1. The parameters (8.3) at the ends of $\\bar J=[a,b]$ (child `p244g_par_below`): $B_2>2$, $\\mu$ close to $2\\nu_0$, $\\nu'$, $B_1$, with $(3b-1)/(2b)-\\varepsilon/2<1-1/B_1$.\n2. Put $\\gamma=(\\frac12-\\frac1{B_2})/4$, so that $1-1/B_2-\\gamma=\\frac12+3\\gamma$, and $\\varepsilon'=\\min(\\gamma,\\varepsilon/2,(1-1/B_1)/2)$. $\\mathrm{VS}(B_2)$ with $c=\\gamma$ gives at least $Y^{1/2+3\\gamma}$ controllers; $\\mathrm{VS}(B_1)$ with $c=\\varepsilon'$ gives at least $Y^{e_1}$ passengers, $e_1=1-1/B_1-\\varepsilon'$; both with the multiplier $h=1$.\n3. The count at two scales (child `p244g_glue_poly`) gives $C_k(x)\\ge x^{E}$ with $E=(3b-1)/(2b)-\\varepsilon<e_1$, for large $x$ and $\\nu_k(x)\\in(a,b)$.\n4. As $(3\\nu-1)/(2\\nu)=\\frac32-\\frac1{2\\nu}$ increases with $\\nu$, $x^{(3\\nu-1)/(2\\nu)-\\varepsilon}\\le x^{E}$ for $x\\ge1$ and $\\nu<b$.\n\n**Credit.** Theorem 1.8 and its proof (Section 8.5, with the parameter system (8.3)) of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026). Hypothesis U is P. Pollack's (*Small values of Carmichael's $\\lambda$-function*, arXiv:2606.19132, p. 3). The construction at two scales rests on the correction primes of A. Granville with Claude (arXiv:2612.25606) and on Korselt's criterion. Imported: the mission's `GP2aLowerHalf.hypothesisU_VS_all` (Proposition 5.3) and the children `p244g_par_below`, `p244g_glue_poly`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.below_half_near_point"
+}

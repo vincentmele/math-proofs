@@ -1,0 +1,14 @@
+{
+ "id": "51d3deba-712d-4a64-81dd-15c289d0e564",
+ "theorem_id": "1739220e-dc5c-5766-9737-09e8597a1b58",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:07.490306+00:00",
+ "updated_at": "2026-12-27T10:41:53.064648+00:00",
+ "accepted_at": "2026-12-27T01:53:55.328288+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $S$ be a commutative ring in which $p^r=0$, let $\\pi:S\\to k$ be a surjective ring homomorphism whose kernel lies in $pS$, and let $m\\ge1$ be coprime to $p$. Then $\\pi$ restricts to a bijection\n$$\\{x\\in S: x^m=1\\}\\ \\longrightarrow\\ \\{z\\in k: z^m=1\\}.$$\n\n**Idea.** The kernel of $\\pi$ contributes only $p$-power torsion to the units, which cannot interfere with torsion of order prime to $p$ (Teichmuller lifting).\n\n**Proof.** Injectivity: if $x^m=x'^m=1$ and $\\pi(x)=\\pi(x')$ then $x/x'\\in 1+pS$ and $(x/x')^m=1$. An element $1+py$ has order dividing $p^{r-1}$ because $p^r=0$, and $\\gcd(m,p)=1$, so $x/x'=1$. Surjectivity: given $z$ with $z^m=1$ take any $x_0$ with $\\pi(x_0)=z$ and put $x=x_0^{\\,p^{(r-1)\\varphi(m)}}$. Then $\\pi(x)=z^{p^{(r-1)\\varphi(m)}}=z$ because $z$ has order dividing $m$ and $p^{(r-1)\\varphi(m)}\\equiv1\\pmod m$, and $x^m=1$ because $x_0^m\\in1+pS$ has order dividing $p^{r-1}$.\n\n**Use.** It transfers the count of roots of $z^m=1$ from the residue field to $\\mathbb Z/p^r$ and to $(\\mathbb Z/p^r)[\\sqrt D]$ in Lemmas 14 and 15 of Fiori and Shallue.\n\n**Credit.** This statement is a step in the formalisation of `fs_lemma_14`, a result of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002); it is not claimed to appear in that paper in this form. The notion of Frobenius pseudoprime is Grantham's (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). It is used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245a_torsion_bij"
+}

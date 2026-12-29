@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.weighted_correction_primes`, Prove2Me theorem e24f9dfa-2e38-53df-8fc0-5260df1a1c74
+  https://prove2.me/theorems/e24f9dfa-2e38-53df-8fc0-5260df1a1c74
+Submission fbf5ec51-302a-44ef-9cb1-ad67566d9aab by vincentmele,
+  submitted 2026-12-25 00:43 UTC, accepted 2026-12-25 00:45 UTC.
+Statement by vincentmele, published 2026-12-25 00:27 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 00:45 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_weighted_correction_primes`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

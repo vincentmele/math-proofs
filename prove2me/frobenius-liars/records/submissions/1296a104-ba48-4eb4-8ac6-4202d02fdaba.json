@@ -1,0 +1,14 @@
+{
+ "id": "1296a104-ba48-4eb4-8ac6-4202d02fdaba",
+ "theorem_id": "efe6035b-f37a-5612-9133-6a350a53a878",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:43.045765+00:00",
+ "updated_at": "2026-12-27T10:41:58.43126+00:00",
+ "accepted_at": "2026-12-27T01:55:50.860974+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume $(\\Omega_1)$, $(\\Omega_2(\\kappa))$, $z\\ge2$ and an integer $k\\ge1$. For a prime $p<z$ let $\\ell(p)=\\lfloor\\log_2(\\log z/\\log p)\\rfloor$ and put $p$ in block $\\lfloor\\ell(p)/k\\rfloor$. Then (i) every block index is below $J=\\lfloor\\lfloor\\log_2(\\log z/\\log2)\\rfloor/k\\rfloor+1$; (ii) a prime $p<z$ of block $j$ satisfies $p\\le\\exp(\\log z/2^{kj})$; (iii) for every finite set $Q$ of primes $p<z$ of one block, $\\sum_{p\\in Q}\\omega(p)/p\\le k(2\\kappa+A_2/\\log2)$; (iv) $J\\le3\\log z+1$.\n\n**Idea.** The sifting primes are cut into dyadic levels by $\\log z/\\log p\\in[2^n,2^{n+1})$; each level has bounded mass $\\sum\\omega(p)/p$ by $(\\Omega_2)$, and a block is $k$ consecutive levels.\n\n**Proof.** (i) $\\ell(p)\\le\\lfloor\\log_2(\\log z/\\log2)\\rfloor$ since $p\\ge2$. (ii) A prime $p$ in block $j$ has $\\ell(p)\\ge kj$, so $\\log z/\\log p\\ge2^{kj}$, that is $p\\le\\exp(\\log z/2^{kj})$. (iii) The primes of one dyadic level $n$ form a window of the shape $(w,w^2]$ with $w=z^{1/2^{n+1}}$, on which $\\sum\\omega(p)/p$ is at most $2\\kappa+A_2/\\log2$ by summation by parts from $(\\Omega_2(\\kappa))$; a block consists of $k$ levels. (iv) $\\log_2(\\log z/\\log2)\\le3\\log z$.\n\n**Use.** Main-term bookkeeping in [p245e_fl_core](p2m:theorem/691cccfb-e2a7-52b3-b813-d88c7fd5e2c3).\n\n**Credit.** The sieve results are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Brun's sieve and the fundamental lemma, Theorems 2.1' and 2.5'), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Lemma 4.2. The sieve used here is a block-product form of Brun's sieve (see Halberstam and Richert, *Sieve Methods*, Chapter 2, Brun's sieve, Theorem 2.1'); the Bonferroni inequalities are classical. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_fl_blocks"
+}

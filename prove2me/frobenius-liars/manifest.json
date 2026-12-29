@@ -1,0 +1,2927 @@
+{
+ "paper": "2026-frobenius-liars",
+ "mission_id": "7562bf64-bbd4-403d-9c96-ddb5e8cb0536",
+ "mission_name": "How often $L_2^-(n)$ vanishes: odd composites without quadratic Frobenius liars of Jacobi symbol $-1$",
+ "namespace": "L2MinusVanishing",
+ "exported": "2026-12-27, from GET records read 10:20-10:50 UTC",
+ "visibility": "private",
+ "mission_status": "Proved",
+ "goals": [
+  "L2MinusVanishing.thm_1_2_mod12",
+  "L2MinusVanishing.thm_1_3_ii_asymptotic"
+ ],
+ "definitions": [
+  {
+   "name": "L2MinusVanishing",
+   "definition_id": "3b356d31-0b96-54a5-94a1-0633fd9b9e68",
+   "module": "Definitions.Def_L2MinusVanishing",
+   "visibility_at_export": "private"
+  },
+  {
+   "name": "L2MinusVanishingV2",
+   "definition_id": "7810952e-6ed0-535b-9345-902c3d73b306",
+   "module": "Definitions.Def_L2MinusVanishingV2",
+   "visibility_at_export": "private"
+  }
+ ],
+ "items": [
+  {
+   "name": "L2MinusVanishing.thm_1_2_mod12",
+   "theorem_id": "3be1f904-a8a4-5ff4-bb75-a12b4ca8915c",
+   "role": "goal",
+   "title": "Theorem 1.2 (odd composite $n$): $L_2^-(n)\\ge1$ if $n\\equiv3\\ (4)$ or $n\\equiv2\\ (3)$; $L_2^-(n)=0$ if $n\\equiv1\\ (4)$ and $3\\mid n$, if $n$ is a square, or if $n\\equiv1\\ (12)$ and $7\\mid n$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "dfeb250f-a228-4434-9d69-8b52ce1be90b",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:31:06.055271+00:00",
+     "accepted_at": "2026-12-27T02:32:24.106637+00:00",
+     "sha256": "6371b77653c92f080d93879a10f61aaadd3de4e4f5f8c934bbe58a14b2d195d0"
+    }
+   ],
+   "used_submission": "dfeb250f-a228-4434-9d69-8b52ce1be90b",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.cor_2_5"
+   ],
+   "lines": 226
+  },
+  {
+   "name": "L2MinusVanishing.thm_1_3_ii_asymptotic",
+   "theorem_id": "e17b8619-c000-563f-aa6d-9b5e76a4b811",
+   "role": "goal",
+   "title": "Theorem 1.3(ii): $V_1(x)=x\\exp(-(\\kappa_0/2+o(1))\\log\\log x/(\\log\\log\\log x)^2)$, unconditionally",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "3c1a1357-dba7-4ddb-b549-37aa24894c39",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:43:12.716078+00:00",
+     "accepted_at": "2026-12-27T03:45:42.934223+00:00",
+     "sha256": "1262d91102689b2f9ce5fdc78a82f247a2867da76f048298da1a408bc5439402"
+    }
+   ],
+   "used_submission": "3c1a1357-dba7-4ddb-b549-37aa24894c39",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.cor_5_4_lower_half",
+    "L2MinusVanishing.thm_1_3_ii_upper_half",
+    "L2MinusVanishing.kappa0_bounds"
+   ],
+   "lines": 55
+  },
+  {
+   "name": "L2MinusVanishing.fs_prop_8",
+   "theorem_id": "6b50a53c-4a54-56a9-9bfb-c0825ca69277",
+   "role": "milestone",
+   "title": "Fiori–Shallue, Proposition 8: for $(\\Delta\\mid n)=-1$, Grantham's test is equivalent to local conditions at every prime power $p^r\\,\\|\\,n$",
+   "milestone_title": "Fiori–Shallue, Proposition 8 — Grantham's test for Jacobi symbol $-1$ as local conditions at each $p^r\\,\\|\\,n$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "bb934d87-d621-42ab-8ee1-247e694c456d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:21.360805+00:00",
+     "accepted_at": "2026-12-27T01:55:04.509348+00:00",
+     "sha256": "90893d7bd37ca3a43eff0f06034857eaa0e5ea051b582be6e9a164e2532267c8"
+    }
+   ],
+   "used_submission": "bb934d87-d621-42ab-8ee1-247e694c456d",
+   "imports_platform_theorems": [],
+   "lines": 314
+  },
+  {
+   "name": "L2MinusVanishing.fs_lemma_14",
+   "theorem_id": "88558f87-8dc9-5c00-a630-fb59bba43e4e",
+   "role": "milestone",
+   "title": "Fiori–Shallue, Lemma 14: $L_2^{-+}(n,p)=\\frac12\\bigl(\\gcd(n^2-1,p-1)-\\gcd(n-1,p-1)\\bigr)$",
+   "milestone_title": "Fiori–Shallue, Lemma 14 — the local count $L_2^{-+}(n,p)$ of liars with split discriminant",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "1f5ba041-4ed6-43c9-985a-187d93b6328d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:12:21.306328+00:00",
+     "accepted_at": "2026-12-27T02:14:43.894609+00:00",
+     "sha256": "cd9765c7c64ae636b939b9186b205f49f7c7b765926bfcdcdbfe3504b78a6bdb"
+    }
+   ],
+   "used_submission": "1f5ba041-4ed6-43c9-985a-187d93b6328d",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245a_local_iff",
+    "L2MinusVanishing.p245a_unit_iff",
+    "L2MinusVanishing.p245a_range_card",
+    "L2MinusVanishing.p245a_split_count"
+   ],
+   "lines": 84
+  },
+  {
+   "name": "L2MinusVanishing.fs_lemma_15",
+   "theorem_id": "1f58a4fd-3683-5d2e-8ecd-d793b1c453a8",
+   "role": "milestone",
+   "title": "Fiori–Shallue, Lemma 15: $L_2^{--}(n,p)=\\frac12\\bigl(\\gcd(p^2-1,n^2-1,n-p)-\\gcd(n-1,p-1)\\bigr)$",
+   "milestone_title": "Fiori–Shallue, Lemma 15 — the local count $L_2^{--}(n,p)$ of liars with inert discriminant",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "73584f84-d692-4499-86fe-9543611634da",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:17:43.643374+00:00",
+     "accepted_at": "2026-12-27T02:20:09.366868+00:00",
+     "sha256": "0c1d00343491597678c65961c5707cc37c3b222a4363836886f2750ddf005bd8"
+    }
+   ],
+   "used_submission": "73584f84-d692-4499-86fe-9543611634da",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245a_local_iff",
+    "L2MinusVanishing.p245a_unit_iff",
+    "L2MinusVanishing.p245a_range_card",
+    "L2MinusVanishing.p245a_inert_count"
+   ],
+   "lines": 96
+  },
+  {
+   "name": "L2MinusVanishing.fs_theorem_16",
+   "theorem_id": "ab479a83-7cca-5d87-ae4e-3a992e15d718",
+   "role": "milestone",
+   "title": "Fiori–Shallue, Theorem 16: the product formula for $L_2^-(n)$ in terms of the local counts",
+   "milestone_title": "Fiori–Shallue, Theorem 16 — $L_2^-(n)$ as an antisymmetrized product of local liar counts",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "f509c428-854e-485e-8ee2-2f091ceedeef",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:12.316715+00:00",
+     "accepted_at": "2026-12-27T02:08:03.436219+00:00",
+     "sha256": "4713c72af90cdd313ef5f162f9df6cc1f52a0be00f8579e50eeb14e8f4b9fd13"
+    }
+   ],
+   "used_submission": "f509c428-854e-485e-8ee2-2f091ceedeef",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.fs_prop_8",
+    "L2MinusVanishing.p245a_local_iff",
+    "L2MinusVanishing.p245a_crt_sum",
+    "L2MinusVanishing.p245a_jacobi_factor"
+   ],
+   "lines": 276
+  },
+  {
+   "name": "L2MinusVanishing.thm_2_1_product_formula",
+   "theorem_id": "5805378b-c0f7-55ec-a17c-6fa69db0a052",
+   "role": "milestone",
+   "title": "Theorem 2.1: $L_2^-(n)=\\frac12\\prod_{p\\mid n}(u_p+v_p)-\\frac12\\prod_{p\\in E}(u_p+v_p)\\prod_{p\\in O}(u_p-v_p)$",
+   "milestone_title": "Theorem 2.1 — Fiori and Shallue's formula for $L_2^-(n)$ in the quantities $u_p$, $v_p$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "f78c1245-48dc-43a4-bf8a-515009649d16",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:20:39.987482+00:00",
+     "accepted_at": "2026-12-27T02:21:33.910664+00:00",
+     "sha256": "209fbd8e0a1fc8b79cb466e0a48caec03f1f1509082faa9c333358975d610608"
+    }
+   ],
+   "used_submission": "f78c1245-48dc-43a4-bf8a-515009649d16",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.fs_lemma_14",
+    "L2MinusVanishing.fs_lemma_15",
+    "L2MinusVanishing.fs_theorem_16"
+   ],
+   "lines": 53
+  },
+  {
+   "name": "L2MinusVanishing.lemma_2_2_expansion",
+   "theorem_id": "63b2622a-805f-52e9-8eea-558733a0f593",
+   "role": "milestone",
+   "title": "Lemma 2.2: $L_2^-(n)=\\prod_{p\\in E}(u_p+v_p)\\sum_{S\\subseteq O,\\,|S|\\text{ odd}}\\prod_{p\\in S}v_p\\prod_{p\\in O\\setminus S}u_p$, with $u_p,v_p\\ge0$",
+   "milestone_title": "Lemma 2.2 — expansion of the formula over the odd subsets of $O$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "500fad14-abfe-4ce6-a406-2f26a62090b3",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:23:38.413142+00:00",
+     "accepted_at": "2026-12-27T02:25:44.817318+00:00",
+     "sha256": "917cb69b588855cb24be06308ea77256a0503de19775c11221b511a2f1270f33"
+    }
+   ],
+   "used_submission": "500fad14-abfe-4ce6-a406-2f26a62090b3",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.thm_2_1_product_formula",
+    "L2MinusVanishing.p245b_uv_basic"
+   ],
+   "lines": 73
+  },
+  {
+   "name": "L2MinusVanishing.lemma_2_3_local_factors",
+   "theorem_id": "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+   "role": "milestone",
+   "title": "Lemma 2.3: $u_p>0$ iff $v_2(p-1)>s$ or an odd prime divides $\\gcd(n+1,p-1)$; $v_p>0$ iff $v_2(p-1)=s$ or an odd prime divides $\\gcd(n+1,p+1)$",
+   "milestone_title": "Lemma 2.3 — when the local factors $u_p$ and $v_p$ are positive",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "27e4af36-587d-4fec-888c-ba1c342fbffc",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:01.474737+00:00",
+     "accepted_at": "2026-12-27T02:06:16.238234+00:00",
+     "sha256": "69e2a67b948d1368424cbaeb538ea9517674b217f2b129a990437315923e077c"
+    }
+   ],
+   "used_submission": "27e4af36-587d-4fec-888c-ba1c342fbffc",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245b_uv_basic"
+   ],
+   "lines": 241
+  },
+  {
+   "name": "L2MinusVanishing.thm_2_4_criterion",
+   "theorem_id": "cf8547a5-c561-53c6-ac65-caf857899b8e",
+   "role": "milestone",
+   "title": "Theorem 2.4 (criterion): $L_2^-(n)\\ne0$ iff $u_p+v_p>0$ for all $p\\mid n$, and some $p\\in O$ is free or the number of $p\\in O$ with $v_p>0$ is odd",
+   "milestone_title": "Theorem 2.4 — the criterion for $L_2^-(n)\\ne0$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "aa0c50c4-d86a-4f05-b27a-a2f6a00c5537",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:27:00.939024+00:00",
+     "accepted_at": "2026-12-27T02:27:55.487404+00:00",
+     "sha256": "db832fb64bb0c74206dcbcb750f63f4c4d733057ef2694c99253d6242a6c6e19"
+    }
+   ],
+   "used_submission": "aa0c50c4-d86a-4f05-b27a-a2f6a00c5537",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_2_2_expansion"
+   ],
+   "lines": 135
+  },
+  {
+   "name": "L2MinusVanishing.cor_2_5",
+   "theorem_id": "70fecee6-2b97-58c0-9036-147c76ccab57",
+   "role": "milestone",
+   "title": "Corollary 2.5: $L_2^-(n)\\ge1$ for $n\\equiv3\\ (4)$ or $n\\equiv2\\ (3)$; vanishing for a prime factor with $v_2(p-1)<s$ and $\\gcd(n+1,p^2-1)$ a power of $2$; squares and odd prime powers",
+   "milestone_title": "Corollary 2.5 — consequences of the criterion",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d57cddf4-17bd-4524-8469-05a9f7aa55bf",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:29:06.25906+00:00",
+     "accepted_at": "2026-12-27T02:30:10.990909+00:00",
+     "sha256": "78fbd84c778161f4b90f49762984a05bf79c3ff052f7ac1afcdea197250aa34e"
+    }
+   ],
+   "used_submission": "d57cddf4-17bd-4524-8469-05a9f7aa55bf",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_2_2_expansion",
+    "L2MinusVanishing.lemma_2_3_local_factors",
+    "L2MinusVanishing.thm_2_4_criterion"
+   ],
+   "lines": 352
+  },
+  {
+   "name": "L2MinusVanishing.prop_3_1_density",
+   "theorem_id": "effaa358-570e-5bf8-b567-4cbe2a673843",
+   "role": "milestone",
+   "title": "Proposition 3.1 (Theorem 1.3(i)): $Z(x)=x/6-\\pi(x;12,1)-V_1(x)+O(1)$ and $V^*(x)=x/3-\\pi(x)+\\pi(x;12,1)+V_1(x)+O(1)$",
+   "milestone_title": "Proposition 3.1 — the density identity (Theorem 1.3(i))",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4a2ebaa2-6e72-49d0-8efd-0e791b8b5704",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:33:07.425233+00:00",
+     "accepted_at": "2026-12-27T02:36:18.056854+00:00",
+     "sha256": "647e6d9830ce3751928ced54d02688b9a97c7becc7a5c531adcf173cd1d19c72"
+    }
+   ],
+   "used_submission": "4a2ebaa2-6e72-49d0-8efd-0e791b8b5704",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.thm_1_2_mod12"
+   ],
+   "lines": 210
+  },
+  {
+   "name": "L2MinusVanishing.cor_1_4_asymptotic",
+   "theorem_id": "06895663-f956-5f49-abb4-da23bf5bafe4",
+   "role": "milestone",
+   "title": "Corollary 1.4: $Z(x)=x/6+o(x)$, $V^*(x)=x/3+o(x)$, and $x/6-Z(x)=(1+o(1))V_1(x)=x\\exp(-(\\kappa_0/2+o(1))\\log\\log x/(\\log\\log\\log x)^2)$",
+   "milestone_title": "Corollary 1.4 — $Z(x)\\sim x/6$, and $x/6-Z(x)\\sim V_1(x)=x\\exp(-(\\kappa_0/2+o(1))\\log\\log x/(\\log\\log\\log x)^2)$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "9b390ad4-3249-4a86-986a-560b98f59868",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:47:01.282489+00:00",
+     "accepted_at": "2026-12-27T03:49:37.732855+00:00",
+     "sha256": "80116664868d998c3059d66eec5fedd0cddfba332205a9b78b97e9d78f712815"
+    }
+   ],
+   "used_submission": "9b390ad4-3249-4a86-986a-560b98f59868",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.prop_3_1_density",
+    "L2MinusVanishing.thm_1_3_ii_asymptotic",
+    "L2MinusVanishing.lemma_4_4_brun_titchmarsh",
+    "L2MinusVanishing.kappa0_bounds"
+   ],
+   "lines": 272
+  },
+  {
+   "name": "L2MinusVanishing.hr_eq_3_2",
+   "theorem_id": "f23a2a7e-6e5b-5965-bb78-24bb817daa21",
+   "role": "milestone",
+   "title": "Halberstam–Richert (3.2): $\\sum_{w\\le p\\le z}\\log p/p\\le\\log(z/w)+1$ for $2\\le w\\le z$",
+   "milestone_title": "Halberstam–Richert (3.2) — an explicit Mertens-type bound for $\\sum\\log p/p$ over $[w,z]$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "f26ba787-ec41-4ba8-b3d8-f4cc1c988910",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:00.211734+00:00",
+     "accepted_at": "2026-12-27T02:08:31.528347+00:00",
+     "sha256": "dd2a4fe3a97c7a1b54f63f6f9902b2ce677ee934ec21c30a7b540ae7b1bd6585"
+    }
+   ],
+   "used_submission": "f26ba787-ec41-4ba8-b3d8-f4cc1c988910",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245d_hr_finite",
+    "L2MinusVanishing.p245d_hr_asymptotic"
+   ],
+   "lines": 78
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_1_brun_progression",
+   "theorem_id": "fe419c54-a20f-52d9-a7ee-627ce635ccb9",
+   "role": "milestone",
+   "title": "Lemma 4.1 (Halberstam–Richert Theorem 2.2), the case used: integers $n\\le Y$ in one class modulo $q$ sifted by primes $p\\nmid q$ below $Y/q$ number at most $B_5(Y/q)\\prod(1-1/p)$",
+   "milestone_title": "Lemma 4.1 — Brun's upper bound sieve (Halberstam–Richert Theorem 2.2) for integers in a progression",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "f87d696e-0ebb-458d-9b0d-8dce7e7b67f4",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:22:34.75387+00:00",
+     "accepted_at": "2026-12-27T03:24:17.767024+00:00",
+     "sha256": "e8e13e550085c6828af7376536890fa61b0267a471a7bf1357831376f0398c81"
+    }
+   ],
+   "used_submission": "f87d696e-0ebb-458d-9b0d-8dce7e7b67f4",
+   "imports_platform_theorems": [
+    "ArtinPrimitiveRoots.mertens_product",
+    "L2MinusVanishing.p245m_prog_sift",
+    "L2MinusVanishing.p245e_rankin"
+   ],
+   "lines": 554
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_2_fundamental_lemma",
+   "theorem_id": "b930f034-1d60-535b-afeb-69df87048dcd",
+   "role": "milestone",
+   "title": "Lemma 4.2 (Halberstam–Richert Theorem 2.5′): the fundamental lemma $S(\\mathcal A;\\mathfrak P,z)=XW(z)\\{1+O(e^{-\\alpha u(\\log u-\\log\\log3u-\\log(\\kappa/\\alpha)-2)})+O_U(L\\log^{-U}X)\\}$, uniformly",
+   "milestone_title": "Lemma 4.2 — the fundamental lemma of sieve theory (Halberstam–Richert Theorem 2.5′), uniform in the sieve problem",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "168f24d3-3591-4dec-9368-d9fad05282fa",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:17:44.504011+00:00",
+     "accepted_at": "2026-12-27T02:19:03.996184+00:00",
+     "sha256": "f9869ffb393fef8232aa9324cdddb5726afd8e760168e6550370635f8c2fe494"
+    }
+   ],
+   "used_submission": "168f24d3-3591-4dec-9368-d9fad05282fa",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245e_fl_upper",
+    "L2MinusVanishing.p245e_fl_core"
+   ],
+   "lines": 121
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_3_bombieri_instance",
+   "theorem_id": "e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0",
+   "role": "milestone",
+   "title": "Lemma 4.3 (Halberstam–Richert Lemma 3.5), the case $h=2$, $k=4$: $\\sum_{d<x^{1/2}/(4\\log^{C_1}x)}\\mu^2(d)2^{\\nu(d)}E(x,4d)\\ll_{U_1}x/\\log^{U_1}x$",
+   "milestone_title": "Lemma 4.3 — Bombieri's theorem with the weights $2^{\\nu(d)}$ (Halberstam–Richert Lemma 3.5), modulus $4d$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "96a79acc-6153-4cdb-8666-3e6f53b96a85",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:39.028694+00:00",
+     "accepted_at": "2026-12-27T01:59:59.567659+00:00",
+     "sha256": "f98a6e4443ab4f5fe1787290e37adef89f08d4912f695fba0c026fd614739eed"
+    }
+   ],
+   "used_submission": "96a79acc-6153-4cdb-8666-3e6f53b96a85",
+   "imports_platform_theorems": [
+    "ArtinPrimitiveRoots.mertens_product",
+    "ABCarmichael.bombieri_vinogradov"
+   ],
+   "lines": 489
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_4_brun_titchmarsh",
+   "theorem_id": "fe24d97a-df52-5459-bad7-64d01a79633d",
+   "role": "milestone",
+   "title": "Lemma 4.4 (Halberstam–Richert Theorem 3.7): $\\pi(x;k,l)<3x/(\\varphi(k)\\log(x/k))$ for $1\\le k<x$ and $(k,l)=1$",
+   "milestone_title": "Lemma 4.4 — the Brun–Titchmarsh inequality (Halberstam–Richert Theorem 3.7)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "43cc8b11-f3b0-4fda-941e-211dbe5c934b",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:36.01477+00:00",
+     "accepted_at": "2026-12-27T01:57:50.592489+00:00",
+     "sha256": "57c56a719576d22245474f8eb8f5e1377bf2ec7017c672239ea0ebedb3d220ed"
+    }
+   ],
+   "used_submission": "43cc8b11-f3b0-4fda-941e-211dbe5c934b",
+   "imports_platform_theorems": [
+    "ABCarmichael.brun_titchmarsh_mv"
+   ],
+   "lines": 30
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi",
+   "theorem_id": "f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c",
+   "role": "milestone",
+   "title": "Lemma 4.5 (Siegel–Walfisz, IK (5.77)): $\\pi(x;q,a)=\\operatorname{Li}(x)/\\varphi(q)+O_A(x(\\log x)^{-A})$, uniformly in $q$",
+   "milestone_title": "Lemma 4.5 — the Siegel–Walfisz theorem for $\\pi(x;q,a)$, uniform in the modulus",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "284c5dfd-0a9e-4b3d-8722-e4db1cb03b73",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:15:58.06641+00:00",
+     "accepted_at": "2026-12-27T03:17:50.940474+00:00",
+     "sha256": "aadc2dbfe3832531014a6481f2c7134c0e37779b891395c54667bed2e944df0a"
+    }
+   ],
+   "used_submission": "284c5dfd-0a9e-4b3d-8722-e4db1cb03b73",
+   "imports_platform_theorems": [
+    "ArtinPrimitiveRoots.siegel_walfisz"
+   ],
+   "lines": 260
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_5_kappa_limit",
+   "theorem_id": "f9e4fade-a022-59b0-a6c5-d3291c148639",
+   "role": "milestone",
+   "title": "Lemma 4.5: $(\\log z)^2V(z)\\to\\kappa_0$ as $z\\to\\infty$",
+   "milestone_title": "Lemma 4.6 — the limit $(\\log z)^2V(z)\\to\\kappa_0$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "2c3ba70f-56f7-46f8-a11a-7882471369ec",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:03.727778+00:00",
+     "accepted_at": "2026-12-27T02:08:15.392624+00:00",
+     "sha256": "5adca7d732784426618322c41b1188dd3053056e293fa61778377b7e1ae6fc44"
+    }
+   ],
+   "used_submission": "2c3ba70f-56f7-46f8-a11a-7882471369ec",
+   "imports_platform_theorems": [
+    "ArtinPrimitiveRoots.mertens_product",
+    "L2MinusVanishing.p245d_kappa_multipliable"
+   ],
+   "lines": 173
+  },
+  {
+   "name": "L2MinusVanishing.kappa0_bounds",
+   "theorem_id": "a596f99c-e8e0-5e80-a048-964f35093545",
+   "role": "milestone",
+   "title": "Lemma 4.5, the numerical value to the precision the proofs use: $1.8<\\kappa_0<1.81$",
+   "milestone_title": "Lemma 4.6 (numerical value) — the bounds $1.8<\\kappa_0<1.81$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "cf29aa34-8807-4737-b5cb-38433ef6bc2c",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:04:58.814026+00:00",
+     "accepted_at": "2026-12-27T02:09:03.829879+00:00",
+     "sha256": "b554c50f2813e8877495b64f7c06b104be7a0338d410392c74cd94cce050fb00"
+    }
+   ],
+   "used_submission": "cf29aa34-8807-4737-b5cb-38433ef6bc2c",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245d_kappa_multipliable",
+    "L2MinusVanishing.p245d_kappa_prod_lo",
+    "L2MinusVanishing.p245d_kappa_prod_hi",
+    "L2MinusVanishing.p245d_euler_gamma"
+   ],
+   "lines": 217
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_6_bt_sum",
+   "theorem_id": "b47c383e-2cee-52e9-ab48-62585e3ffa6e",
+   "role": "milestone",
+   "title": "Lemma 4.6: $\\sum_{p\\le y,\\ p\\equiv\\pm1\\ (\\ell)}1/p\\le12(2+\\log\\ell+\\log\\log y)/(\\ell-1)$ for primes $\\ell\\ge5$ and $y\\ge3$",
+   "milestone_title": "Lemma 4.7 — reciprocal sum of primes $\\equiv\\pm1\\pmod\\ell$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "bb6e09f1-24d0-472f-81fa-4664e7f3ee93",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:25.423677+00:00",
+     "accepted_at": "2026-12-27T01:57:35.369485+00:00",
+     "sha256": "db7febf5c02179c9a4f53546025795f069d44cb17407bed521f96a68b3660b1a"
+    }
+   ],
+   "used_submission": "bb6e09f1-24d0-472f-81fa-4664e7f3ee93",
+   "imports_platform_theorems": [
+    "ABCarmichael.brun_titchmarsh_mv"
+   ],
+   "lines": 407
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_8_rankin_lower",
+   "theorem_id": "536ac87f-5d97-51b8-9cd2-46921ca22fb9",
+   "role": "milestone",
+   "title": "Lemma 4.8 (Rankin's method, lower form): $\\sum_{m\\le y,\\ m\\in\\langle\\mathcal P\\rangle}1/m\\ge\\frac12\\prod_{p\\in\\mathcal P,\\ p\\le y^{1/6}}(1-1/p)^{-1}$ for $y\\ge y_0$",
+   "milestone_title": "Lemma 4.8 — Rankin's method, lower form",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "59623e58-d6c1-4004-ab7c-d11ca808eead",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:21:13.279123+00:00",
+     "accepted_at": "2026-12-27T03:22:49.36561+00:00",
+     "sha256": "9c59aa7e6291b0ae368ca5290d6759978acef50950277b7839008cf09894fe33"
+    }
+   ],
+   "used_submission": "59623e58-d6c1-4004-ab7c-d11ca808eead",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.hr_eq_3_2",
+    "L2MinusVanishing.p245h_rankin_split",
+    "L2MinusVanishing.p245h_rankin_ratio"
+   ],
+   "lines": 99
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_9_rankin_upper",
+   "theorem_id": "3b7798e6-459a-55d8-96e9-fcac38da6d9f",
+   "role": "milestone",
+   "title": "Lemma 4.9 (Rankin's method, upper form): $\\sum_{d>Y,\\ P^+(d)\\le z}1/d\\le200\\,e^{-u}\\log z$, $u=\\log Y/\\log z$",
+   "milestone_title": "Lemma 4.9 — Rankin's method, upper form",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4e88387d-57ac-4de3-87bb-16cae4e9922f",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:21:17.853915+00:00",
+     "accepted_at": "2026-12-27T03:22:58.971323+00:00",
+     "sha256": "ffc52c800f2a202375587bfa4aa01a9a25546f3df1baa77579ef5ffa7e7c5211"
+    }
+   ],
+   "used_submission": "4e88387d-57ac-4de3-87bb-16cae4e9922f",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.hr_eq_3_2",
+    "L2MinusVanishing.p245h_rankin_split",
+    "L2MinusVanishing.p245h_rankin_ratio",
+    "ArtinPrimitiveRoots.mertens_product"
+   ],
+   "lines": 153
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_10_chernoff",
+   "theorem_id": "60aee207-1cca-5a49-a57f-29e2b71b76a1",
+   "role": "milestone",
+   "title": "Lemma 4.10 (a large-deviation bound, by Chernoff's method): $\\mathbb P(V_R<(1-\\delta)V_{[5,w]})\\le e^{1-\\delta w}$ for the random set $R$",
+   "milestone_title": "Lemma 4.10 — a large-deviation bound for $V_R$ (Chernoff's method)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "942b20a0-3fb9-43f7-a0a3-17e8030bfff3",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:26:17.42969+00:00",
+     "accepted_at": "2026-12-27T03:27:37.038847+00:00",
+     "sha256": "1b083516b5420fe46e869ab8bcb40298ca4666881b824169a436e2ac15b89c28"
+    }
+   ],
+   "used_submission": "942b20a0-3fb9-43f7-a0a3-17e8030bfff3",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245h_chernoff_markov",
+    "L2MinusVanishing.p245h_chernoff_prod"
+   ],
+   "lines": 49
+  },
+  {
+   "name": "L2MinusVanishing.hr_eq_3_52_instance",
+   "theorem_id": "cf027112-cdbd-599c-8661-9582af29d4d5",
+   "role": "milestone",
+   "title": "Halberstam–Richert (3.52), the case of Lemma 4.7: $|R_d|\\le2^{\\nu(d)}\\{E(t,4d)+1\\}$ for $\\mathcal A_t=(p^2-1)_{p\\le t,\\ p\\equiv3\\ (4)}$",
+   "milestone_title": "Halberstam–Richert (3.52) — the remainder terms of the sieve for $p^2-1$, $p\\equiv3\\pmod4$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "7f03ec8a-a665-4b64-be18-d85077124cf6",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:34.409892+00:00",
+     "accepted_at": "2026-12-27T01:56:04.62273+00:00",
+     "sha256": "c45cae98b298ef3d6ef166e3155b62e9c838cf540a7c14d43762cef1082c47d0"
+    }
+   ],
+   "used_submission": "7f03ec8a-a665-4b64-be18-d85077124cf6",
+   "imports_platform_theorems": [],
+   "lines": 339
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_11_shifted_sieve_subsets",
+   "theorem_id": "38482502-d657-53b8-9b63-f9140eb9e447",
+   "role": "milestone",
+   "title": "Lemma 4.11: $S_R(t)=\\frac12\\operatorname{li}(t)V_R\\{1+O(e^{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)}+1/\\log t)\\}$ uniformly in $5<z\\le\\frac12\\operatorname{li}t$ and $R\\subseteq[5,z)$",
+   "milestone_title": "Lemma 4.11 — a sieve for shifted primes, uniform in the sifting range and in the sifting set",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c0781210-e12f-41a6-9d84-bf0ffb941295",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:22:41.048559+00:00",
+     "accepted_at": "2026-12-27T03:25:20.844183+00:00",
+     "sha256": "63da155d0ea39631babea59501b65d8c3c5f2d502ba987a4838817be345b8e89"
+    }
+   ],
+   "used_submission": "c0781210-e12f-41a6-9d84-bf0ffb941295",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_2_fundamental_lemma",
+    "L2MinusVanishing.p245e_li_facts",
+    "L2MinusVanishing.p245e_shifted_omega2",
+    "L2MinusVanishing.p245e_shifted_r0",
+    "L2MinusVanishing.p245e_shifted_r1"
+   ],
+   "lines": 255
+  },
+  {
+   "name": "L2MinusVanishing.lemma_5_1_family_qmP",
+   "theorem_id": "0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7",
+   "role": "milestone",
+   "title": "Lemma 5.1: for $m\\in\\langle\\mathcal P_w\\rangle$, $m\\equiv1\\ (4)$, and a prime $P>M$ with $P\\equiv a(qm)^{-1}\\ (M)$, the number $n=qmP$ is composite, $n\\equiv1\\ (12)$ and $L_2^-(n)\\ne0$",
+   "milestone_title": "Lemma 5.1 — the family $n=qmP$ with a free prime $q$ that grows with $w$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4be2ea1b-48d5-478f-b951-908f0dc1d0a4",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:26:14.749345+00:00",
+     "accepted_at": "2026-12-27T03:28:03.042544+00:00",
+     "sha256": "23027226de5b2f31b08fff226721457daf98bea85b407d955994a9d4ace00e83"
+    }
+   ],
+   "used_submission": "4be2ea1b-48d5-478f-b951-908f0dc1d0a4",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_2_2_expansion",
+    "L2MinusVanishing.lemma_2_3_local_factors",
+    "L2MinusVanishing.thm_2_4_criterion",
+    "L2MinusVanishing.p245j_ap_window"
+   ],
+   "lines": 213
+  },
+  {
+   "name": "L2MinusVanishing.lemma_5_2_bad_primes",
+   "theorem_id": "b1f35b2b-f985-5b39-a31f-fb5ef66ccaa4",
+   "role": "milestone",
+   "title": "Lemma 5.2: $\\sum_{p\\in\\mathfrak B_w,\\ p\\le v}1/p\\le\\frac12V_{Q_w}(1+\\eta_w)\\log\\log v+3\\log\\log w+C'$ for $v\\ge\\exp((\\log w)^3)$",
+   "milestone_title": "Lemma 5.2 — the bad primes $\\mathfrak B_w$ have reciprocal sum at most about $\\frac12V_{Q_w}\\log\\log v$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c1507a24-3c54-4f72-837f-5c25154a3de0",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:26:15.63164+00:00",
+     "accepted_at": "2026-12-27T03:28:26.334615+00:00",
+     "sha256": "44ae8f94715ff72d84b1a3397ce175870f81c589b85c04a0cbf3f1ac2f0d8572"
+    }
+   ],
+   "used_submission": "c1507a24-3c54-4f72-837f-5c25154a3de0",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_11_shifted_sieve_subsets",
+    "L2MinusVanishing.p245j_li_bounds",
+    "L2MinusVanishing.p245j_bracket",
+    "L2MinusVanishing.p245j_abel_upper",
+    "TaoFivePrimes.mawia_reciprocal_sum_bound"
+   ],
+   "lines": 306
+  },
+  {
+   "name": "L2MinusVanishing.prop_5_3_lower",
+   "theorem_id": "ccbb515a-1781-5bff-8f09-3e09d3bafc86",
+   "role": "milestone",
+   "title": "Proposition 5.3: $\\log(x/V_1(x))\\le\\frac12V_{Q_w}(1+\\eta_w)\\,\\mathcal L+\\log P_w+C''\\log w$ for $w_2\\le w\\le\\mathcal L$ with $\\log P_w\\le\\mathcal L/2$",
+   "milestone_title": "Proposition 5.3 — the count of the family: $\\log(x/V_1(x))\\le\\frac12V_{Q_w}(1+\\eta_w)\\mathcal L+\\log P_w+C''\\log w$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "55b07a91-52ef-4c25-ac72-b53dd0eb928e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:35:12.805491+00:00",
+     "accepted_at": "2026-12-27T03:38:54.029481+00:00",
+     "sha256": "9ceee356325814b2a6b5c04192f50746369d48448a4892eb181bc68abfbc5dbc"
+    }
+   ],
+   "used_submission": "55b07a91-52ef-4c25-ac72-b53dd0eb928e",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_5_2_bad_primes",
+    "L2MinusVanishing.p245j_mertens_p",
+    "L2MinusVanishing.p245j_s1_lower",
+    "L2MinusVanishing.p245j_v1_lower",
+    "L2MinusVanishing.p245j_qw_bounds",
+    "L2MinusVanishing.p245j_ap_window"
+   ],
+   "lines": 339
+  },
+  {
+   "name": "L2MinusVanishing.cor_5_4_lower_half",
+   "theorem_id": "271592c8-88f5-5486-8528-1f1f2e8851a6",
+   "role": "milestone",
+   "title": "Corollary 5.4 (lower half of Theorem 1.3(ii)): $\\log(x/V_1(x))\\le(\\kappa_0/2+o(1))\\log\\log x/(\\log\\log\\log x)^2$",
+   "milestone_title": "Corollary 5.4 — the lower half of Theorem 1.3(ii)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "7a3829ce-71ad-4182-91da-0629fd66a8db",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:40:23.862417+00:00",
+     "accepted_at": "2026-12-27T03:41:51.441477+00:00",
+     "sha256": "5a5a17b2e0502d5271b617bcecc80043de212e20390094890cea8fdc209f1784"
+    }
+   ],
+   "used_submission": "7a3829ce-71ad-4182-91da-0629fd66a8db",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.prop_5_3_lower",
+    "L2MinusVanishing.lemma_4_5_kappa_limit"
+   ],
+   "lines": 252
+  },
+  {
+   "name": "L2MinusVanishing.lemma_6_1_key_step",
+   "theorem_id": "9713b39a-30ff-525f-bd8c-66db8691a954",
+   "role": "milestone",
+   "title": "Lemma 6.1 (key step): if $n\\equiv1\\ (12)$ is composite with $L_2^-(n)\\ne0$ and $p\\in\\mathcal S'(R_0(n))$ divides $n$, some prime $\\ell>y_1$ divides $n+1$ and $p^2-1$",
+   "milestone_title": "Lemma 6.1 — the key step: a prime factor $p\\in\\mathcal S'(R_0(n))$ of $n$ forces a prime $\\ell>y_1$ dividing both $n+1$ and $p^2-1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "e871cb80-2647-4257-a5de-71cae129a781",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:22:43.05134+00:00",
+     "accepted_at": "2026-12-27T03:23:30.151139+00:00",
+     "sha256": "890a71b6262548a926f035bc372233e8e5705b521b9c9d2ed3047984c773474e"
+    }
+   ],
+   "used_submission": "e871cb80-2647-4257-a5de-71cae129a781",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_2_2_expansion",
+    "L2MinusVanishing.lemma_2_3_local_factors",
+    "L2MinusVanishing.thm_2_4_criterion"
+   ],
+   "lines": 74
+  },
+  {
+   "name": "L2MinusVanishing.sec6_step1_exceptional",
+   "theorem_id": "56916d5f-3141-5459-9cc4-0840935bbfc5",
+   "role": "milestone",
+   "title": "Theorem 1.3(ii), upper half, Step 1 (Section 6): at most $x e^{-\\mathcal L^3/5}$ integers $n\\le x$ have a divisor of $n$ or $n+1$ above $x^{1/4}$ with all prime factors at most $T_1$",
+   "milestone_title": "Theorem 1.3(ii), Section 6, Step 1 — exceptional $n$ with a large smooth divisor of $n$ or $n+1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "5dde3a7d-a905-4bdf-923d-891a3e0986d6",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:23:13.092342+00:00",
+     "accepted_at": "2026-12-27T03:24:55.30164+00:00",
+     "sha256": "652b3563e8e6a28e5a1a1342aa6ee27d16d1fe133165c37c07674b900de6cbec"
+    }
+   ],
+   "used_submission": "5dde3a7d-a905-4bdf-923d-891a3e0986d6",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_9_rankin_upper"
+   ],
+   "lines": 178
+  },
+  {
+   "name": "L2MinusVanishing.sec6_step4_sifting_density",
+   "theorem_id": "889b005d-78d1-570c-b2e0-744aad1a10ac",
+   "role": "milestone",
+   "title": "Theorem 1.3(ii), upper half, Step 4 (Section 6): $\\sum_{p\\in\\mathcal S'(R)}1/p\\ge-1+\\frac12V_R(1-\\eta)\\mathcal L''$ uniformly in $R\\subseteq[5,y_1]$",
+   "milestone_title": "Theorem 1.3(ii), Section 6, Step 4 — the sifting density, uniformly in $R$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c02b79ac-e695-4ea9-b4af-42e85ac38b5d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:26:16.547096+00:00",
+     "accepted_at": "2026-12-27T03:30:01.485144+00:00",
+     "sha256": "66c8aefd8def94a7abd69b93d84c59b748b28aeb8668c0fe23c22f486d97e687"
+    }
+   ],
+   "used_submission": "c02b79ac-e695-4ea9-b4af-42e85ac38b5d",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_11_shifted_sieve_subsets",
+    "L2MinusVanishing.p245f_abel"
+   ],
+   "lines": 404
+  },
+  {
+   "name": "L2MinusVanishing.thm_1_3_ii_upper_half",
+   "theorem_id": "c7c69140-2802-56b0-9814-452f961c0dc5",
+   "role": "milestone",
+   "title": "Theorem 1.3(ii), upper half (Section 6): $V_1(x)\\le x\\exp(-(1-2\\delta)\\frac{\\kappa_0}2\\log\\log x/(\\log\\log\\log x)^2)$ for every $\\delta>0$",
+   "milestone_title": "Theorem 1.3(ii), upper half (Section 6, Steps 1–5)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "1edc0d70-0351-48a2-b949-6fb52f9a2fbf",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:35:13.957582+00:00",
+     "accepted_at": "2026-12-27T03:38:22.404253+00:00",
+     "sha256": "9a77f561e95ca264060417b4c161d9a0271929fb9d9e22057df998255cef0a95"
+    }
+   ],
+   "used_submission": "1edc0d70-0351-48a2-b949-6fb52f9a2fbf",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245k_decomp",
+    "L2MinusVanishing.sec6_step4_sifting_density",
+    "L2MinusVanishing.p245k_rsum",
+    "L2MinusVanishing.lemma_4_5_kappa_limit",
+    "L2MinusVanishing.kappa0_bounds"
+   ],
+   "lines": 380
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_1_brun_instance",
+   "theorem_id": "4d94dbd4-3381-5e51-b934-f453494f03b1",
+   "role": "milestone of the first version",
+   "title": "Lemma 4.1 (Halberstam–Richert Thm 2.2, the case used): $\\#\\{n\\le x:\\ p\\nmid n\\ \\forall p\\in\\mathcal Q\\}\\le B_5\\,x\\prod_{p\\in\\mathcal Q}(1-1/p)$ for every finite set $\\mathcal Q$ of primes below $x$",
+   "milestone_title": "Lemma 4.1 of version 1 — Brun's upper bound sieve (Halberstam–Richert Theorem 2.2) for integers sifted by a set of primes",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "06ce86b1-4dd9-476d-b3af-9b427e48ff71",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:17:45.631185+00:00",
+     "accepted_at": "2026-12-27T02:19:25.688157+00:00",
+     "sha256": "4f4321c1c19494a55614f9cda789e5b2272f860b334d7e299ba8b30653fbb0f3"
+    }
+   ],
+   "used_submission": "06ce86b1-4dd9-476d-b3af-9b427e48ff71",
+   "imports_platform_theorems": [
+    "ArtinPrimitiveRoots.mertens_product",
+    "L2MinusVanishing.p245e_sift_bound",
+    "L2MinusVanishing.p245e_rankin"
+   ],
+   "lines": 523
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_7_shifted_sieve",
+   "theorem_id": "598acf19-d003-5539-ab37-226fbac97ca9",
+   "role": "milestone of the first version",
+   "title": "Lemma 4.7: $S(t,z)=\\frac12\\operatorname{li}(t)V(z)\\{1+O(e^{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)}+1/\\log t)\\}$ uniformly for $5<z\\le\\frac12\\operatorname{li}t$",
+   "milestone_title": "Lemma 4.7 of version 1 — a sieve for shifted primes, uniform in the sifting range",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "83c2e02a-cda4-444f-ad59-ac9db40c1338",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:20:38.927815+00:00",
+     "accepted_at": "2026-12-27T02:22:28.526702+00:00",
+     "sha256": "e365929d85e37e36446bf5eb8b4ec200c0358f5216aab7825010f22b713d72f5"
+    }
+   ],
+   "used_submission": "83c2e02a-cda4-444f-ad59-ac9db40c1338",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_2_fundamental_lemma",
+    "L2MinusVanishing.p245e_li_facts",
+    "L2MinusVanishing.p245e_shifted_omega2",
+    "L2MinusVanishing.p245e_shifted_setup",
+    "L2MinusVanishing.p245e_shifted_r0",
+    "L2MinusVanishing.p245e_shifted_r1"
+   ],
+   "lines": 112
+  },
+  {
+   "name": "L2MinusVanishing.lemma_4_8_key_step",
+   "theorem_id": "de1a978f-0031-5130-9d11-3441f50c4ae8",
+   "role": "milestone of the first version",
+   "title": "Lemma 4.8 (key step): if $n\\equiv1\\ (12)$ is composite with $L_2^-(n)\\ne0$ and $p\\in\\mathcal Q$ divides $n$, some prime $\\ell\\ge B$ divides $n+1$ and $p^2-1$",
+   "milestone_title": "Lemma 4.8 of version 1 — the key step: a prime factor in $\\mathcal Q$ forces a large common prime of $n+1$ and $p^2-1$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "aa3dfe0a-b811-474e-9368-cf7a8f78d031",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:29:03.94931+00:00",
+     "accepted_at": "2026-12-27T02:29:58.576728+00:00",
+     "sha256": "a1fe5d226455ef29b429b6ade860b4287fc6b96c12652f05d8ccea058632b205"
+    }
+   ],
+   "used_submission": "aa3dfe0a-b811-474e-9368-cf7a8f78d031",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_2_2_expansion",
+    "L2MinusVanishing.lemma_2_3_local_factors",
+    "L2MinusVanishing.thm_2_4_criterion"
+   ],
+   "lines": 69
+  },
+  {
+   "name": "L2MinusVanishing.lemma_5_1_siegel_walfisz",
+   "theorem_id": "8c28f1ed-797c-5a62-964c-d991996bbb38",
+   "role": "milestone of the first version",
+   "title": "Lemma 5.1 (Siegel–Walfisz), for a fixed modulus: $\\psi(x;q,a)=x/\\varphi(q)+O(x(\\log x)^{-A})$",
+   "milestone_title": "Lemma 5.1 of version 1 — the Siegel–Walfisz theorem for a fixed modulus",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "8aaeb62e-05d1-41f9-9073-53252d9a2b76",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:45.991182+00:00",
+     "accepted_at": "2026-12-27T02:03:15.092663+00:00",
+     "sha256": "dba89fe22889dfd5f7cd9916457fce53a4cf674dc16853466e11363423e58d48"
+    }
+   ],
+   "used_submission": "8aaeb62e-05d1-41f9-9073-53252d9a2b76",
+   "imports_platform_theorems": [
+    "ArtinPrimitiveRoots.psi_small_conductor_bound",
+    "ArtinPrimitiveRoots.psi_prime_number_theorem"
+   ],
+   "lines": 393
+  },
+  {
+   "name": "L2MinusVanishing.lemma_5_2_gk_instance",
+   "theorem_id": "e7a6e36c-a2a8-53e8-b850-d7e69e1e51fc",
+   "role": "milestone of the first version",
+   "title": "Lemma 5.2 (Granville–Koukoulopoulos Theorem 1), the case $K=1$, $A=5/2$: $\\sum_{n\\le x}f(n)=x\\sum_{j\\le2}\\tilde c_j(\\log x)^{\\alpha-j-1}/\\Gamma(\\alpha-j)+O(x(\\log x)^{-5/2})$",
+   "milestone_title": "Lemma 5.2 of version 1 — the Landau–Selberg–Delange method under a weak hypothesis (Granville–Koukoulopoulos Theorem 1)",
+   "status_at_export": "Open",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [],
+   "used_submission": null,
+   "imports_platform_theorems": [],
+   "lines": null
+  },
+  {
+   "name": "L2MinusVanishing.lemma_5_3_family",
+   "theorem_id": "395de0d3-2670-5011-80dd-58ab5f7e22af",
+   "role": "milestone of the first version",
+   "title": "Lemma 5.3: for $m\\in\\mathcal N_k$, $m>1$, $61m\\equiv a_k\\ (M_k)$, the number $n=61m$ is composite, $n\\equiv1\\ (12)$ and $L_2^-(n)\\ne0$",
+   "milestone_title": "Lemma 5.3 of version 1 — the family $n=61m$ with the free prime $61$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "39e77049-9ebb-460e-8b93-6c77d51e2e12",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:29:05.148518+00:00",
+     "accepted_at": "2026-12-27T02:30:00.504209+00:00",
+     "sha256": "eda31c278ca7c734f018f5d350699a391e3b7eaa2b9b549cdc9a487ef38b56fd"
+    }
+   ],
+   "used_submission": "39e77049-9ebb-460e-8b93-6c77d51e2e12",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_2_2_expansion",
+    "L2MinusVanishing.lemma_2_3_local_factors",
+    "L2MinusVanishing.thm_2_4_criterion"
+   ],
+   "lines": 117
+  },
+  {
+   "name": "L2MinusVanishing.prop_5_4_count",
+   "theorem_id": "5cbd707a-7792-574e-b4ed-edf53392d7b8",
+   "role": "milestone of the first version",
+   "title": "Proposition 5.4: $\\#\\{m\\le y:m\\in\\mathcal N_k,\\ m\\equiv b\\ (M_k)\\}=(g_k+o(1))\\,y(\\log y)^{-\\theta_k}$ for every reduced class $b$",
+   "milestone_title": "Proposition 5.4 of version 1 — counting the family in a reduced class modulo $M_k$",
+   "status_at_export": "Open",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [],
+   "used_submission": null,
+   "imports_platform_theorems": [],
+   "lines": null
+  },
+  {
+   "name": "L2MinusVanishing.cor_1_4",
+   "theorem_id": "9b8ee9f0-165d-540f-a62e-1420547f5f39",
+   "role": "milestone of the first version",
+   "title": "Corollary 1.4: $Z(x)=x/6+o(x)$, $V^*(x)=x/3+o(x)$, $x/6-Z(x)=(1+o(1))V_1(x)\\gg_\\varepsilon x(\\log x)^{-\\varepsilon}$",
+   "milestone_title": "Corollary 1.4 of version 1 — $Z(x)\\sim x/6$, and $x/6-Z(x)\\sim V_1(x)$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "54afb041-6746-48b5-b3ab-5d7ea0c767e5",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:37:27.501816+00:00",
+     "accepted_at": "2026-12-27T03:44:31.838405+00:00",
+     "sha256": "c8e218ea367b1f28003900427d28cacd95dd25a9e85f8cdc91415ec0f7ba9ca7"
+    }
+   ],
+   "used_submission": "54afb041-6746-48b5-b3ab-5d7ea0c767e5",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.prop_3_1_density",
+    "L2MinusVanishing.thm_1_3_ii_upper",
+    "L2MinusVanishing.thm_1_3_iii_lower"
+   ],
+   "lines": 226
+  },
+  {
+   "name": "L2MinusVanishing.thm_1_3_ii_upper",
+   "theorem_id": "88d3e365-da12-5a86-a353-03e5295a2b39",
+   "role": "milestone of the first version",
+   "title": "Theorem 1.3(ii): $V_1(x)\\ll_cx\\exp(-c(\\log\\log x)^{1/3})$ for every fixed $c<\\kappa_0/2$, in particular for $c=0.9$",
+   "milestone_title": "Theorem 1.3(ii) of version 1 — the upper bound $V_1(x)\\ll_cx\\exp(-c(\\log\\log x)^{1/3})$ for every fixed $c<\\kappa_0/2$, in particular $c=0.9$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4741c803-48f7-404d-b494-45fd15564019",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:31:07.436506+00:00",
+     "accepted_at": "2026-12-27T02:32:12.478845+00:00",
+     "sha256": "a835897559a0b0eedfd3eeb8b9439a13755eb6cc582dd5f520ebe3103690918b"
+    }
+   ],
+   "used_submission": "4741c803-48f7-404d-b494-45fd15564019",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.kappa0_bounds",
+    "L2MinusVanishing.lemma_4_1_brun_instance",
+    "L2MinusVanishing.lemma_4_8_key_step",
+    "L2MinusVanishing.p245f_n2_cover",
+    "L2MinusVanishing.p245f_n2_sums",
+    "L2MinusVanishing.p245f_sum_lower"
+   ],
+   "lines": 143
+  },
+  {
+   "name": "L2MinusVanishing.thm_1_3_iii_lower",
+   "theorem_id": "432f7e29-022c-56c8-a5d3-fc6edf549e82",
+   "role": "milestone of the first version",
+   "title": "Theorem 1.3(iii): $V_1(x)\\gg_\\varepsilon x(\\log x)^{-\\varepsilon}$ for every $\\varepsilon>0$",
+   "milestone_title": "Theorem 1.3(iii) of version 1 — the lower bound $V_1(x)\\gg_\\varepsilon x(\\log x)^{-\\varepsilon}$ for every $\\varepsilon>0$",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "fe30dc22-c459-47a6-ad1b-d4902856606c",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:43:11.59112+00:00",
+     "accepted_at": "2026-12-27T03:44:31.838405+00:00",
+     "sha256": "62c725057134cfccfcd1d8b30f9ba1581d9760cdfb337cb3a0b339544ec5af5d"
+    }
+   ],
+   "used_submission": "fe30dc22-c459-47a6-ad1b-d4902856606c",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.cor_5_4_lower_half"
+   ],
+   "lines": 55
+  }
+ ],
+ "helpers": [
+  {
+   "name": "L2MinusVanishing.p245a_crt_sum",
+   "theorem_id": "08b6cf22-e010-5632-a394-330a3acfdaa1",
+   "role": "helper (child theorem)",
+   "title": "Chinese remainder re-indexing of a sum over residue pairs",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "702ae0ca-2c2a-45b2-abe6-f1a96fc59671",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:13.237921+00:00",
+     "accepted_at": "2026-12-27T01:54:06.272185+00:00",
+     "sha256": "e6b6be2811ae51176c6496e179a7b6160b5b0e6c2a7aa5c4b05213b0657f7945"
+    }
+   ],
+   "used_submission": "702ae0ca-2c2a-45b2-abe6-f1a96fc59671",
+   "imports_platform_theorems": [],
+   "lines": 93
+  },
+  {
+   "name": "L2MinusVanishing.p245a_field_count",
+   "theorem_id": "8e8ef222-ecf8-5e5c-be33-073b58788a5b",
+   "role": "helper (child theorem)",
+   "title": "Number of solutions of z^d = 1 in a finite field",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "bff444cb-a702-4086-83b7-7fb75307bc79",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:17.60221+00:00",
+     "accepted_at": "2026-12-27T01:55:17.121487+00:00",
+     "sha256": "66b1b77b65e99be61d1c8cf5146855672f642c7ca395a8f7c50ffb0c9c7f4c63"
+    }
+   ],
+   "used_submission": "bff444cb-a702-4086-83b7-7fb75307bc79",
+   "imports_platform_theorems": [],
+   "lines": 20
+  },
+  {
+   "name": "L2MinusVanishing.p245a_inert_count",
+   "theorem_id": "44c0210d-4958-564c-a40a-f379e496f50b",
+   "role": "helper (child theorem)",
+   "title": "Count of inert quadratics passing the local test",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4849fb71-b418-47d6-a0c8-000914ec9ff5",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:12:26.661043+00:00",
+     "accepted_at": "2026-12-27T02:15:45.577424+00:00",
+     "sha256": "3a14ae61e9716c884841dae02d5af0f89d3ea889411d914192e7cb8bd818184c"
+    }
+   ],
+   "used_submission": "4849fb71-b418-47d6-a0c8-000914ec9ff5",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245a_unit_iff",
+    "L2MinusVanishing.p245a_sqrt_lift",
+    "L2MinusVanishing.p245a_inert_omega"
+   ],
+   "lines": 316
+  },
+  {
+   "name": "L2MinusVanishing.p245a_inert_omega",
+   "theorem_id": "76ff3141-2119-5447-a136-e9951f92c782",
+   "role": "helper (child theorem)",
+   "title": "Count of the inert Teichmüller solutions",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "bafd0d5b-a7d9-4b24-819b-a9b3c2995edd",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:02.743812+00:00",
+     "accepted_at": "2026-12-27T02:08:45.755745+00:00",
+     "sha256": "1da6e0dd567f77ee74523edf8c414abb6383f4bddc12cab27911a0df70bf1092"
+    }
+   ],
+   "used_submission": "bafd0d5b-a7d9-4b24-819b-a9b3c2995edd",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245a_unit_iff",
+    "L2MinusVanishing.p245a_torsion_bij",
+    "L2MinusVanishing.p245a_field_count",
+    "L2MinusVanishing.p245a_sqrt_lift"
+   ],
+   "lines": 288
+  },
+  {
+   "name": "L2MinusVanishing.p245a_jacobi_factor",
+   "theorem_id": "bc7f4566-63dd-5ad0-b508-36762239eb98",
+   "role": "helper (child theorem)",
+   "title": "Jacobi symbol over the prime factorisation",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "68843831-dd9c-4da9-8fc7-c5ff99aa7948",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:06.51184+00:00",
+     "accepted_at": "2026-12-27T01:54:26.404958+00:00",
+     "sha256": "d358a83a9a9c041da2b27fea99146a9dfd056eb5eff75d7b8e13785f931c2962"
+    }
+   ],
+   "used_submission": "68843831-dd9c-4da9-8fc7-c5ff99aa7948",
+   "imports_platform_theorems": [],
+   "lines": 21
+  },
+  {
+   "name": "L2MinusVanishing.p245a_local_iff",
+   "theorem_id": "e2d2fae9-99eb-5b80-a417-3255c9591f6b",
+   "role": "helper (child theorem)",
+   "title": "Local test equals divisibility of x^n+x+a",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "e7c1d32a-8dd1-43c1-bd0d-51fca5ac7160",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:31.64661+00:00",
+     "accepted_at": "2026-12-27T01:55:53.196492+00:00",
+     "sha256": "ba67835fdaeb0ec46dfcf43f4871bb01f9c587a11fa73ce6e0c262fb34e8c7b3"
+    }
+   ],
+   "used_submission": "e7c1d32a-8dd1-43c1-bd0d-51fca5ac7160",
+   "imports_platform_theorems": [],
+   "lines": 112
+  },
+  {
+   "name": "L2MinusVanishing.p245a_range_card",
+   "theorem_id": "b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57",
+   "role": "helper (child theorem)",
+   "title": "Counting residues by representatives",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "5fccff48-bf55-40a0-8336-53a71c503297",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:16.25536+00:00",
+     "accepted_at": "2026-12-27T01:55:12.086817+00:00",
+     "sha256": "26af47c49faff860c16efb98036d6e368c6ff64aef745acbaaf00008045c2d4b"
+    }
+   ],
+   "used_submission": "5fccff48-bf55-40a0-8336-53a71c503297",
+   "imports_platform_theorems": [],
+   "lines": 25
+  },
+  {
+   "name": "L2MinusVanishing.p245a_split_count",
+   "theorem_id": "98e5d729-53e0-55d3-9bd5-b2c43caf4274",
+   "role": "helper (child theorem)",
+   "title": "Count of split quadratics passing the local test",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "06212e61-bfbf-4b4c-b7bc-351f1a38a941",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:06.911834+00:00",
+     "accepted_at": "2026-12-27T02:07:44.431711+00:00",
+     "sha256": "17b58eb3e7d7fe493c0c6c0d45a9245513811fe7007547e5b29debaf5f670752"
+    }
+   ],
+   "used_submission": "06212e61-bfbf-4b4c-b7bc-351f1a38a941",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245a_unit_iff",
+    "L2MinusVanishing.p245a_torsion_bij",
+    "L2MinusVanishing.p245a_field_count",
+    "L2MinusVanishing.p245a_sqrt_lift"
+   ],
+   "lines": 305
+  },
+  {
+   "name": "L2MinusVanishing.p245a_sqrt_lift",
+   "theorem_id": "1973f957-81e5-5cb9-87da-b0fcb106a83d",
+   "role": "helper (child theorem)",
+   "title": "Square roots modulo p^r",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "9f0998b5-0d01-4718-a004-8a8bdfcfbf72",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:08.706479+00:00",
+     "accepted_at": "2026-12-27T01:54:07.881705+00:00",
+     "sha256": "c4f54f37bad7bb150707ea855c7dda8821cb9ac3c1396510177acfa3d7db67d2"
+    }
+   ],
+   "used_submission": "9f0998b5-0d01-4718-a004-8a8bdfcfbf72",
+   "imports_platform_theorems": [],
+   "lines": 56
+  },
+  {
+   "name": "L2MinusVanishing.p245a_torsion_bij",
+   "theorem_id": "1739220e-dc5c-5766-9737-09e8597a1b58",
+   "role": "helper (child theorem)",
+   "title": "Torsion lifting along a reduction modulo p",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "51d3deba-712d-4a64-81dd-15c289d0e564",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:07.490306+00:00",
+     "accepted_at": "2026-12-27T01:53:55.328288+00:00",
+     "sha256": "5f3c4f2e917cb0decfbcb30b9dbe680e67181f5ca7206ed572471926376f8692"
+    }
+   ],
+   "used_submission": "51d3deba-712d-4a64-81dd-15c289d0e564",
+   "imports_platform_theorems": [],
+   "lines": 56
+  },
+  {
+   "name": "L2MinusVanishing.p245a_unit_iff",
+   "theorem_id": "3499c62d-2574-5619-9acb-07d4b534f292",
+   "role": "helper (child theorem)",
+   "title": "Units of Z/p^r by reduction mod p",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d6af2249-8216-4272-ab23-a3337a6abd28",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:46:43.946188+00:00",
+     "accepted_at": "2026-12-27T01:49:11.431188+00:00",
+     "sha256": "f4889a049cb531f220134d4ea3d74a512dc45bb7f3d08546184873e47be1cec2"
+    }
+   ],
+   "used_submission": "d6af2249-8216-4272-ab23-a3337a6abd28",
+   "imports_platform_theorems": [],
+   "lines": 21
+  },
+  {
+   "name": "L2MinusVanishing.p245b_uv_basic",
+   "theorem_id": "b7980244-d0a5-5b61-8cd4-978bda4bb8fd",
+   "role": "helper (child theorem)",
+   "title": "The half-differences u_p and v_p are non-negative integers",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "580712c5-15d3-4764-9e7d-b0445f801570",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:26.487553+00:00",
+     "accepted_at": "2026-12-27T01:54:22.204319+00:00",
+     "sha256": "6284c3f07f9e21507ab9571d9a43d67658bc4cd2609fcf9e4c09ff370bfc7255"
+    }
+   ],
+   "used_submission": "580712c5-15d3-4764-9e7d-b0445f801570",
+   "imports_platform_theorems": [],
+   "lines": 79
+  },
+  {
+   "name": "L2MinusVanishing.p245d_euler_gamma",
+   "theorem_id": "23712509-b23d-54d9-9d1a-0e26436b5e02",
+   "role": "helper (child theorem)",
+   "title": "Euler's constant lies between 0.57703 and 0.57735",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "3fb7a97c-9b7b-4ceb-b7b5-71973c9755a8",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:19.30923+00:00",
+     "accepted_at": "2026-12-27T01:55:23.47149+00:00",
+     "sha256": "e4e18cb6c6f37a5b5ca41214759e6938b89577bf71a49302912eaed0408e14ea"
+    }
+   ],
+   "used_submission": "3fb7a97c-9b7b-4ceb-b7b5-71973c9755a8",
+   "imports_platform_theorems": [],
+   "lines": 51
+  },
+  {
+   "name": "L2MinusVanishing.p245d_hr_asymptotic",
+   "theorem_id": "c9d8a633-38bf-5f7d-a0a0-cda7f38986ef",
+   "role": "helper (child theorem)",
+   "title": "HR (3.2), range above 128 from the explicit Mertens bound",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "44c636fe-78e4-499a-b1a4-fea1b48bdd15",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:28.600482+00:00",
+     "accepted_at": "2026-12-27T01:56:35.895011+00:00",
+     "sha256": "6b3f49915c1b20be2321ef06c610df7c1cbad15322fdc60bd7301aac5f60480b"
+    }
+   ],
+   "used_submission": "44c636fe-78e4-499a-b1a4-fea1b48bdd15",
+   "imports_platform_theorems": [
+    "TaoFivePrimes.mawia_reciprocal_sum_bound"
+   ],
+   "lines": 199
+  },
+  {
+   "name": "L2MinusVanishing.p245d_hr_finite",
+   "theorem_id": "3fa9c2bf-9654-5cd9-84b6-f580df9137c0",
+   "role": "helper (child theorem)",
+   "title": "HR (3.2), finite range below 128",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "0e99b431-9b62-4dfb-b253-1e0ae1cbf8fc",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:40.610668+00:00",
+     "accepted_at": "2026-12-27T01:57:03.560409+00:00",
+     "sha256": "1a569b30aac4287b408767a160ea83f0b817e10fb3ffea44685cc753e0e95b88"
+    }
+   ],
+   "used_submission": "0e99b431-9b62-4dfb-b253-1e0ae1cbf8fc",
+   "imports_platform_theorems": [],
+   "lines": 150
+  },
+  {
+   "name": "L2MinusVanishing.p245d_kappa_multipliable",
+   "theorem_id": "c582f877-436b-5940-8293-9ba58f281163",
+   "role": "helper (child theorem)",
+   "title": "The product defining kappa_0 is multipliable",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "7f9c29fa-ed58-42df-8599-9fe38e961930",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:29.545202+00:00",
+     "accepted_at": "2026-12-27T01:54:47.474684+00:00",
+     "sha256": "5422683750fa771709dd81c8cabf6d63221ba2c831ea73bfacf6c775d3df5071"
+    }
+   ],
+   "used_submission": "7f9c29fa-ed58-42df-8599-9fe38e961930",
+   "imports_platform_theorems": [],
+   "lines": 37
+  },
+  {
+   "name": "L2MinusVanishing.p245d_kappa_prod_hi",
+   "theorem_id": "83570922-b335-5f49-94ff-d91dcabc0521",
+   "role": "helper (child theorem)",
+   "title": "The product defining kappa_0 over primes below 1024 is below 0.636",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d866ca53-7c56-4b39-b76e-784928600746",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:20.395154+00:00",
+     "accepted_at": "2026-12-27T01:55:19.003891+00:00",
+     "sha256": "ebbad49345ecd0628a5a7b3f557902373ff894f3fa247a9789675ef994f1998c"
+    }
+   ],
+   "used_submission": "d866ca53-7c56-4b39-b76e-784928600746",
+   "imports_platform_theorems": [],
+   "lines": 95
+  },
+  {
+   "name": "L2MinusVanishing.p245d_kappa_prod_lo",
+   "theorem_id": "3bb77d2c-6779-531d-a154-fa63a32d41b6",
+   "role": "helper (child theorem)",
+   "title": "The product defining kappa_0 over primes below 8192 exceeds 0.6351",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "7fc6c604-7d20-4082-900b-6b0aa41197dd",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:09.844052+00:00",
+     "accepted_at": "2026-12-27T01:56:01.514639+00:00",
+     "sha256": "90ca90d83b40a839e08591e8af3b7f1d3be5c1a025b4c7b002f9c9a71f12e65b"
+    }
+   ],
+   "used_submission": "7fc6c604-7d20-4082-900b-6b0aa41197dd",
+   "imports_platform_theorems": [],
+   "lines": 95
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_blocks",
+   "theorem_id": "efe6035b-f37a-5612-9133-6a350a53a878",
+   "role": "helper (child theorem)",
+   "title": "Dyadic blocks of sifting primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "1296a104-ba48-4eb4-8ac6-4202d02fdaba",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:43.045765+00:00",
+     "accepted_at": "2026-12-27T01:55:50.860974+00:00",
+     "sha256": "241c33cff54cd25c23b29066afe7fd37c484a017f973f221c6537e1b3d01a25c"
+    }
+   ],
+   "used_submission": "1296a104-ba48-4eb4-8ac6-4202d02fdaba",
+   "imports_platform_theorems": [],
+   "lines": 226
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_bonf",
+   "theorem_id": "06606e80-7782-5704-a5dd-d59d107e05da",
+   "role": "helper (child theorem)",
+   "title": "Bonferroni's inequalities with the first omitted term",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d344f2a8-935e-4d80-bb52-a2d0eae0cdb1",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:32.797504+00:00",
+     "accepted_at": "2026-12-27T01:55:15.674732+00:00",
+     "sha256": "c7d169bbe46829ee23d8565aa66e57af250febd3250f32f50def174e632954f5"
+    }
+   ],
+   "used_submission": "d344f2a8-935e-4d80-bb52-a2d0eae0cdb1",
+   "imports_platform_theorems": [],
+   "lines": 190
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_comb",
+   "theorem_id": "91df7f57-0308-5663-9786-8a2a556ef862",
+   "role": "helper (child theorem)",
+   "title": "The block-product Brun sieve inequalities",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.p245e_fl_bonf"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "ef6aa087-2136-4742-9696-8b9211c0330c",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:11.29209+00:00",
+     "accepted_at": "2026-12-27T02:07:50.306576+00:00",
+     "sha256": "2f5eefd2f246a3e7c3052104b1a11b2358c0ef46480ce6451d86a61f0db52c3d"
+    }
+   ],
+   "used_submission": "ef6aa087-2136-4742-9696-8b9211c0330c",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245e_fl_bonf"
+   ],
+   "lines": 524
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_core",
+   "theorem_id": "691cccfb-e2a7-52b3-b813-d88c7fd5e2c3",
+   "role": "helper (child theorem)",
+   "title": "The fundamental lemma for large u (Halberstam-Richert Theorem 2.5', the core)",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "b312a871-e992-4a2d-b697-5bada479740d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:12:24.093742+00:00",
+     "accepted_at": "2026-12-27T02:17:26.516817+00:00",
+     "sha256": "82a5ac1b77ca8e15c8b36a69025d354ee1f4b59a7bb082937c30f7989ba3965a"
+    }
+   ],
+   "used_submission": "b312a871-e992-4a2d-b697-5bada479740d",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245e_fl_w",
+    "L2MinusVanishing.p245e_fl_comb",
+    "L2MinusVanishing.p245e_fl_main",
+    "L2MinusVanishing.p245e_fl_blocks",
+    "L2MinusVanishing.p245e_fl_param"
+   ],
+   "lines": 402
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_main",
+   "theorem_id": "1918fba7-a150-50f7-987a-090fce3aa619",
+   "role": "helper (child theorem)",
+   "title": "The main terms of the block-product Brun sieve",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.p245e_fl_bonf"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "e581e4a6-acce-4d32-9b56-89c3ce9f8abb",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:08.113361+00:00",
+     "accepted_at": "2026-12-27T02:09:20.24685+00:00",
+     "sha256": "83e310ccec8bbe7f94269f018a417004c2f1b02481d3af309c1868b41c967434"
+    }
+   ],
+   "used_submission": "e581e4a6-acce-4d32-9b56-89c3ce9f8abb",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245e_fl_bonf"
+   ],
+   "lines": 289
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_param",
+   "theorem_id": "0b8a03c5-4d71-5315-98e9-572e31cbef23",
+   "role": "helper (child theorem)",
+   "title": "The choice of the block parameters",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "369d2590-7c76-41eb-8664-0c9bf63e7b42",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:24.199931+00:00",
+     "accepted_at": "2026-12-27T02:00:38.351503+00:00",
+     "sha256": "285b90118b432499b4f4037cd8aaf63ff7a82bc227bfe150ab607487be0bfd39"
+    }
+   ],
+   "used_submission": "369d2590-7c76-41eb-8664-0c9bf63e7b42",
+   "imports_platform_theorems": [],
+   "lines": 304
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_polylog",
+   "theorem_id": "3faa7dea-1e34-58ac-bf21-55ce67f1de7d",
+   "role": "helper (child theorem)",
+   "title": "A polylogarithmic bound for sums of m^nu(d)/d over squarefree d",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "ccd736d8-e84f-4cfb-ab86-cf6666c67d7a",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:22.319351+00:00",
+     "accepted_at": "2026-12-27T01:55:31.024496+00:00",
+     "sha256": "6bfee1157eaac37da09f11fa33e3e9d300be3199001202c320025b48cea6c17a"
+    }
+   ],
+   "used_submission": "ccd736d8-e84f-4cfb-ab86-cf6666c67d7a",
+   "imports_platform_theorems": [
+    "ArtinPrimitiveRoots.mertens_product"
+   ],
+   "lines": 175
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_rankin",
+   "theorem_id": "708462d5-deab-5bae-8ec5-9ce3e35b8804",
+   "role": "helper (child theorem)",
+   "title": "Rankin's trick for the Selberg sum of a general sieve function",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "ceb13663-ecf3-4f14-b4f7-3ea5cb36691a",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:30.737845+00:00",
+     "accepted_at": "2026-12-27T01:55:54.176488+00:00",
+     "sha256": "05b88ceadff3cd05e54dd5119dd6d3e1840b8b9437e84ee2a8059e77ec225b12"
+    }
+   ],
+   "used_submission": "ceb13663-ecf3-4f14-b4f7-3ea5cb36691a",
+   "imports_platform_theorems": [],
+   "lines": 260
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_rem",
+   "theorem_id": "1da9425f-4517-5a99-a91a-7219635eac32",
+   "role": "helper (child theorem)",
+   "title": "The remainder sum of Selberg's sieve under (R_0) and (R_1)",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "a44c1f75-2f5b-4da3-86ef-20104c7fbaff",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:14.666591+00:00",
+     "accepted_at": "2026-12-27T01:55:15.443195+00:00",
+     "sha256": "d35ace156223df198be83ffb30d96a68598432d683a9ae14b84eaf40b7a156c4"
+    }
+   ],
+   "used_submission": "a44c1f75-2f5b-4da3-86ef-20104c7fbaff",
+   "imports_platform_theorems": [],
+   "lines": 137
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_sift",
+   "theorem_id": "48a9433c-c2df-5a0a-a798-fe6636faef35",
+   "role": "helper (child theorem)",
+   "title": "Selberg's sieve bound for a general sifting problem",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c77fecb9-0e3b-4429-82b9-57aebfa0b6fe",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:37.664491+00:00",
+     "accepted_at": "2026-12-27T01:54:31.490613+00:00",
+     "sha256": "47e4bc33d0ba4730f9b1309b71dfe35b61202c3120e2d5725b8a17fb31632df8"
+    }
+   ],
+   "used_submission": "c77fecb9-0e3b-4429-82b9-57aebfa0b6fe",
+   "imports_platform_theorems": [
+    "SelbergSieve.selberg_bound_simple"
+   ],
+   "lines": 202
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_upper",
+   "theorem_id": "452beff1-7e5f-51d5-92eb-bc5ad5b535e7",
+   "role": "helper (child theorem)",
+   "title": "The upper-bound sieve under the hypotheses of the fundamental lemma (Halberstam-Richert Theorem 2.2, general form)",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "210f3606-6250-40b5-bf24-355e12b5dd09",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:10.27856+00:00",
+     "accepted_at": "2026-12-27T02:10:42.749338+00:00",
+     "sha256": "ad2441aeb2e26bab76fafb4b7f50991102b358c4cd5cfcf9a3ce7f1a191067a0"
+    }
+   ],
+   "used_submission": "210f3606-6250-40b5-bf24-355e12b5dd09",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245e_fl_w",
+    "L2MinusVanishing.p245e_fl_rankin",
+    "L2MinusVanishing.p245e_fl_sift",
+    "L2MinusVanishing.p245e_fl_polylog",
+    "L2MinusVanishing.p245e_fl_rem"
+   ],
+   "lines": 509
+  },
+  {
+   "name": "L2MinusVanishing.p245e_fl_w",
+   "theorem_id": "247c7867-7d33-59be-955c-cd574b75e91f",
+   "role": "helper (child theorem)",
+   "title": "Consequences of (Omega_1) and (Omega_2(kappa)) for W(z) (Halberstam-Richert (3.5), weak form)",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4b6b18e4-7dfb-4b9e-bcab-9929bc1d7ac6",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:27.493487+00:00",
+     "accepted_at": "2026-12-27T01:55:35.6848+00:00",
+     "sha256": "891ec0a9868ba74b854a788f8a100ec7b8b1f208eb70ea474507fbcbe29ac00a"
+    }
+   ],
+   "used_submission": "4b6b18e4-7dfb-4b9e-bcab-9929bc1d7ac6",
+   "imports_platform_theorems": [],
+   "lines": 293
+  },
+  {
+   "name": "L2MinusVanishing.p245e_li_facts",
+   "theorem_id": "3cf73688-62ff-5290-bb0a-67e0a52d6031",
+   "role": "helper (child theorem)",
+   "title": "Size of the shifted-prime sieve parameter X = li(t)/2",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c6842b2c-987e-4d46-9a17-c84c25da2be1",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:44.36073+00:00",
+     "accepted_at": "2026-12-27T01:55:10.210281+00:00",
+     "sha256": "f934384667785cec4e419470c2880817f22dbf06e7e1e0a2712114f4d0f642e4"
+    }
+   ],
+   "used_submission": "c6842b2c-987e-4d46-9a17-c84c25da2be1",
+   "imports_platform_theorems": [],
+   "lines": 119
+  },
+  {
+   "name": "L2MinusVanishing.p245e_rankin",
+   "theorem_id": "6a3ed390-2d7f-5d88-8d8c-4bda2c0c0cad",
+   "role": "helper (child theorem)",
+   "title": "Rankin's trick: the truncated Selberg sum is at least half of the full product",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "797c51ef-852a-4d23-9779-a09e9cebf63e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:12:25.126376+00:00",
+     "accepted_at": "2026-12-27T02:14:42.48384+00:00",
+     "sha256": "9469c9384158aec7314d9f591bf17db036853bc49d8a6dfbbb81fa00314b8513"
+    }
+   ],
+   "used_submission": "797c51ef-852a-4d23-9779-a09e9cebf63e",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.hr_eq_3_2"
+   ],
+   "lines": 239
+  },
+  {
+   "name": "L2MinusVanishing.p245e_shifted_omega2",
+   "theorem_id": "96c34314-8be4-50fc-8752-881b6f6cd250",
+   "role": "helper (child theorem)",
+   "title": "Condition (Omega_2(2)) for the shifted-prime sieve function",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "607ad83f-ff05-4323-a4b1-e50c6037a3a5",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:12:22.890781+00:00",
+     "accepted_at": "2026-12-27T02:15:11.513712+00:00",
+     "sha256": "e118ece51c31a0713acae73d84a3e5b8faf85de44e7ca07a4c368f5efcb41548"
+    }
+   ],
+   "used_submission": "607ad83f-ff05-4323-a4b1-e50c6037a3a5",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.hr_eq_3_2"
+   ],
+   "lines": 96
+  },
+  {
+   "name": "L2MinusVanishing.p245e_shifted_r0",
+   "theorem_id": "fedeedba-431f-5403-b1ad-33090a82f14c",
+   "role": "helper (child theorem)",
+   "title": "Condition (R_0) for the shifted-prime sieve",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "a0be7c6f-6e85-4116-8d04-3434f9490fe5",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:05.737593+00:00",
+     "accepted_at": "2026-12-27T02:08:16.185206+00:00",
+     "sha256": "93f9dc5c696765a1bff07948c912610019cc068d4feca2ab39b24293100b4a41"
+    }
+   ],
+   "used_submission": "a0be7c6f-6e85-4116-8d04-3434f9490fe5",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.hr_eq_3_52_instance",
+    "L2MinusVanishing.p245e_li_facts"
+   ],
+   "lines": 205
+  },
+  {
+   "name": "L2MinusVanishing.p245e_shifted_r1",
+   "theorem_id": "b9985110-3f3d-577e-bf81-a76648c6719f",
+   "role": "helper (child theorem)",
+   "title": "Condition (R_1(2,1/2)) for the shifted-prime sieve, uniformly in t",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "f88f773a-3689-46ea-a758-d97a5f1efa83",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:12:27.725138+00:00",
+     "accepted_at": "2026-12-27T02:15:09.673483+00:00",
+     "sha256": "a6e14c12acd597b0074f8f84178c4b72bbbf75f276bac7e39aef4d9cfcc43733"
+    }
+   ],
+   "used_submission": "f88f773a-3689-46ea-a758-d97a5f1efa83",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.hr_eq_3_52_instance",
+    "L2MinusVanishing.lemma_4_3_bombieri_instance",
+    "L2MinusVanishing.p245e_li_facts",
+    "L2MinusVanishing.p245e_shifted_r0"
+   ],
+   "lines": 369
+  },
+  {
+   "name": "L2MinusVanishing.p245e_shifted_setup",
+   "theorem_id": "add2a4c1-8870-5483-8ff9-b08e1036f24d",
+   "role": "helper (child theorem)",
+   "title": "Basic properties of the shifted-prime sieve problem",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "b8a02092-29a0-45b5-af28-bb75ff353e2e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:05.284998+00:00",
+     "accepted_at": "2026-12-27T01:54:11.504331+00:00",
+     "sha256": "a49954d5786f3fdbcbacf7b99aab05feb1b180f5e61dbca4982a6d7f5d6a5641"
+    }
+   ],
+   "used_submission": "b8a02092-29a0-45b5-af28-bb75ff353e2e",
+   "imports_platform_theorems": [],
+   "lines": 85
+  },
+  {
+   "name": "L2MinusVanishing.p245e_sift_bound",
+   "theorem_id": "2fe1d241-3f9e-5a2c-875a-41422089d028",
+   "role": "helper (child theorem)",
+   "title": "Selberg's sieve bound for integers free of a finite set of primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "adfe3861-c3d0-46b4-a36a-50f58d14b5ea",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:41.977707+00:00",
+     "accepted_at": "2026-12-27T01:54:35.384488+00:00",
+     "sha256": "3d7872cc2f8dfb8b78f3be3e5039cf955e35d6f376fef0f3649dd5a35afe8e85"
+    }
+   ],
+   "used_submission": "adfe3861-c3d0-46b4-a36a-50f58d14b5ea",
+   "imports_platform_theorems": [
+    "SelbergSieve.selberg_bound_simple"
+   ],
+   "lines": 154
+  },
+  {
+   "name": "L2MinusVanishing.p245f_abel",
+   "theorem_id": "4c07ff4c-1549-5082-ae5e-f0ea06447e36",
+   "role": "helper (child theorem)",
+   "title": "Abel summation for a sum of reciprocals over a set with a counting-function lower bound",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "f8149ecd-6428-4885-969c-ae9f45d282cc",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:23.232587+00:00",
+     "accepted_at": "2026-12-27T01:55:42.559692+00:00",
+     "sha256": "38ad04369c12b170705868725c20efdde66df96e0200101aeb9386cef8c884f8"
+    }
+   ],
+   "used_submission": "f8149ecd-6428-4885-969c-ae9f45d282cc",
+   "imports_platform_theorems": [],
+   "lines": 165
+  },
+  {
+   "name": "L2MinusVanishing.p245f_n2_cover",
+   "theorem_id": "4f061b92-fa92-51bf-9fea-d7ec60b870f2",
+   "role": "helper (child theorem)",
+   "title": "Covering bound for the count N_2 of the upper-bound proof",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "28d5856b-4bf2-4491-9d08-e16c1495c6c0",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:12.247976+00:00",
+     "accepted_at": "2026-12-27T01:54:07.614188+00:00",
+     "sha256": "4887dcfecd65e89cc28ccf1e393bcf7e941d56f80f7b8839a39ee0f5b3e5f843"
+    }
+   ],
+   "used_submission": "28d5856b-4bf2-4491-9d08-e16c1495c6c0",
+   "imports_platform_theorems": [],
+   "lines": 164
+  },
+  {
+   "name": "L2MinusVanishing.p245f_n2_sums",
+   "theorem_id": "14790109-903b-5ad5-8612-9664a3f0bc0e",
+   "role": "helper (child theorem)",
+   "title": "The sums in the covering bound for N_2 are at most x exp(-c lambda)",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "92cad135-96e5-4bad-85c6-51625375a505",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:05:09.100186+00:00",
+     "accepted_at": "2026-12-27T02:08:50.641568+00:00",
+     "sha256": "4740ff58c5cafc61760de637df35249640ff1681ea85956f69e13e0e58e0f079"
+    }
+   ],
+   "used_submission": "92cad135-96e5-4bad-85c6-51625375a505",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_6_bt_sum"
+   ],
+   "lines": 447
+  },
+  {
+   "name": "L2MinusVanishing.p245f_s_lower",
+   "theorem_id": "d05a10b2-1d9d-56a1-96c0-170f7ec77917",
+   "role": "helper (child theorem)",
+   "title": "A uniform lower bound for the sifted prime count at z = e^w",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "36758d6e-6bae-43b7-9e44-36a1445ce4a4",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:23:39.432504+00:00",
+     "accepted_at": "2026-12-27T02:25:53.149661+00:00",
+     "sha256": "4228235ca74a25a4e03181deec96de3ae4227af907d88dd601086108ad746bce"
+    }
+   ],
+   "used_submission": "36758d6e-6bae-43b7-9e44-36a1445ce4a4",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_7_shifted_sieve"
+   ],
+   "lines": 229
+  },
+  {
+   "name": "L2MinusVanishing.p245f_sum_lower",
+   "theorem_id": "36f8e853-05a2-5b1f-bd4a-131ab3607593",
+   "role": "helper (child theorem)",
+   "title": "The reciprocal sum over Q is at least (kappa_0/2 - o(1)) lambda",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "99652e4c-7bef-4bf9-b060-20acf0ce3379",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:27:02.703708+00:00",
+     "accepted_at": "2026-12-27T02:28:04.251389+00:00",
+     "sha256": "3bc89fd058dc007a39d3d91e1c6d684b21108a16714f66c504de1c98cfd985ed"
+    }
+   ],
+   "used_submission": "99652e4c-7bef-4bf9-b060-20acf0ce3379",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.kappa0_bounds",
+    "L2MinusVanishing.lemma_4_5_kappa_limit",
+    "L2MinusVanishing.p245f_abel",
+    "L2MinusVanishing.p245f_s_lower"
+   ],
+   "lines": 202
+  },
+  {
+   "name": "L2MinusVanishing.p245h_chernoff_markov",
+   "theorem_id": "0a7e7149-27a1-596c-9cc4-6689fc25d5a1",
+   "role": "helper (child theorem)",
+   "title": "Markov's inequality for the random set of primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "85d3113c-c81f-4cc3-adcb-949f33cd158e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:19:22.706043+00:00",
+     "accepted_at": "2026-12-27T03:20:24.686496+00:00",
+     "sha256": "d97fd1552b8d05c4755d7f1ded3d2b193d29228b5290156164db7bd57c954580"
+    }
+   ],
+   "used_submission": "85d3113c-c81f-4cc3-adcb-949f33cd158e",
+   "imports_platform_theorems": [],
+   "lines": 82
+  },
+  {
+   "name": "L2MinusVanishing.p245h_chernoff_prod",
+   "theorem_id": "42034ab8-42c9-5ae6-b27c-f98fa73cb722",
+   "role": "helper (child theorem)",
+   "title": "The Chernoff product over primes is at most e V^{-w}",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "062cf6b9-ed70-473a-87e9-0b48fe7a16e3",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:23:14.095684+00:00",
+     "accepted_at": "2026-12-27T03:25:26.175516+00:00",
+     "sha256": "f7913e086002a09dd3d8495430864c9e21a84e439f9ea5d2b1ad7e52e0ca9a10"
+    }
+   ],
+   "used_submission": "062cf6b9-ed70-473a-87e9-0b48fe7a16e3",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245h_prime_sq_tail"
+   ],
+   "lines": 201
+  },
+  {
+   "name": "L2MinusVanishing.p245h_prime_sq_tail",
+   "theorem_id": "e7d96da6-c738-59dc-9fb4-50a9360097ea",
+   "role": "helper (child theorem)",
+   "title": "Tail of the sum of reciprocal prime squares",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "dc3dcb4a-9035-4801-ad79-4ca8d7118a27",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:21:10.666078+00:00",
+     "accepted_at": "2026-12-27T03:22:21.189541+00:00",
+     "sha256": "49c97ab5849cb8851f32ff41ea39f2cfc72c4d4d7cdd171585b9e24360533b88"
+    }
+   ],
+   "used_submission": "dc3dcb4a-9035-4801-ad79-4ca8d7118a27",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.hr_eq_3_2"
+   ],
+   "lines": 118
+  },
+  {
+   "name": "L2MinusVanishing.p245h_rankin_ratio",
+   "theorem_id": "8fe83b05-b005-5481-8d22-540fc5f3c1ce",
+   "role": "helper (child theorem)",
+   "title": "Ratio of two Euler products at the Rankin exponent",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "710e1d8d-e3dd-41e2-9146-fe8cb1522a33",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:16:01.29984+00:00",
+     "accepted_at": "2026-12-27T03:17:47.289952+00:00",
+     "sha256": "b3063aa1b717a528c56a437b87f66b28c820fc2662c6f19f618946912d90f763"
+    }
+   ],
+   "used_submission": "710e1d8d-e3dd-41e2-9146-fe8cb1522a33",
+   "imports_platform_theorems": [],
+   "lines": 107
+  },
+  {
+   "name": "L2MinusVanishing.p245h_rankin_split",
+   "theorem_id": "cc7e0a00-7998-57b1-bc02-b76f4124bc12",
+   "role": "helper (child theorem)",
+   "title": "Rankin's trick over the smooth numbers of a finite set of primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "42c50093-468d-49f4-8743-c6a235ac68ee",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:19:30.034713+00:00",
+     "accepted_at": "2026-12-27T03:20:38.257892+00:00",
+     "sha256": "e5e6a2e3b510211bc80e3da078a3947ab97e23f6377dc8faa724ba4a085b407d"
+    }
+   ],
+   "used_submission": "42c50093-468d-49f4-8743-c6a235ac68ee",
+   "imports_platform_theorems": [],
+   "lines": 129
+  },
+  {
+   "name": "L2MinusVanishing.p245j_abel_upper",
+   "theorem_id": "b7c50742-a7bd-591d-bbac-a6e9784d6a4f",
+   "role": "helper (child theorem)",
+   "title": "Partial summation with weight 1/k",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "622f55d9-fb10-409f-a89b-17458e48d326",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:15:59.110571+00:00",
+     "accepted_at": "2026-12-27T03:17:47.749485+00:00",
+     "sha256": "9f9af2eaa336dd9c4723ba1aef6072b2adeb5e4921cb03877bc0bc2ebabcf2bc"
+    }
+   ],
+   "used_submission": "622f55d9-fb10-409f-a89b-17458e48d326",
+   "imports_platform_theorems": [],
+   "lines": 97
+  },
+  {
+   "name": "L2MinusVanishing.p245j_ap_window",
+   "theorem_id": "f3279ec0-80bc-523d-8b11-970cfdef0554",
+   "role": "helper (child theorem)",
+   "title": "A prime in an arithmetic progression in the window (w, 2w]",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "a3facea3-fee8-4175-8c64-d195311b2079",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:21:18.877983+00:00",
+     "accepted_at": "2026-12-27T03:22:28.124568+00:00",
+     "sha256": "05102b7f3f3e4e9cc7d68ba39f073704598a43537ffc375dabb36891f4e451fc"
+    }
+   ],
+   "used_submission": "a3facea3-fee8-4175-8c64-d195311b2079",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi"
+   ],
+   "lines": 135
+  },
+  {
+   "name": "L2MinusVanishing.p245j_bracket",
+   "theorem_id": "18f33366-6564-5a61-9e5c-8cf3530a7753",
+   "role": "helper (child theorem)",
+   "title": "The bracket of the sieve estimate is at least 1 for large u",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "91da3dfa-ddf8-46d9-942f-96867789dc8c",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:15:57.078279+00:00",
+     "accepted_at": "2026-12-27T03:16:59.998076+00:00",
+     "sha256": "26818f767d8f09ada03e6ad1c95fdf5e66ca9a52a5fd4e5cb8629755467bcc72"
+    }
+   ],
+   "used_submission": "91da3dfa-ddf8-46d9-942f-96867789dc8c",
+   "imports_platform_theorems": [],
+   "lines": 49
+  },
+  {
+   "name": "L2MinusVanishing.p245j_crt_class",
+   "theorem_id": "1cb0cddd-5806-5eb0-9cd1-7d232dbe6d73",
+   "role": "helper (child theorem)",
+   "title": "The class of P modulo M with nP in the class a",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "644db50b-6595-4ac4-a665-ac4ff2cd5a0b",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:19:27.952071+00:00",
+     "accepted_at": "2026-12-27T03:20:35.440172+00:00",
+     "sha256": "340c7038addedf065fced2dd48c96154f6d0e6ef474c2001c78fd4bbfb65b936"
+    }
+   ],
+   "used_submission": "644db50b-6595-4ac4-a665-ac4ff2cd5a0b",
+   "imports_platform_theorems": [],
+   "lines": 114
+  },
+  {
+   "name": "L2MinusVanishing.p245j_li_bounds",
+   "theorem_id": "98c472fc-fb58-5aa6-861d-ddb3c155cd78",
+   "role": "helper (child theorem)",
+   "title": "Bounds for the logarithmic integral",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "79e9909a-40cc-448b-8416-6ecbeac5eb4a",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:16:00.31851+00:00",
+     "accepted_at": "2026-12-27T03:16:53.839093+00:00",
+     "sha256": "8386204291a2ea6087381faca46e8a8495f67c3ff3c3aae9811bc15a5456841a"
+    }
+   ],
+   "used_submission": "79e9909a-40cc-448b-8416-6ecbeac5eb4a",
+   "imports_platform_theorems": [],
+   "lines": 191
+  },
+  {
+   "name": "L2MinusVanishing.p245j_mertens_p",
+   "theorem_id": "26890679-8188-5e23-b68d-98d26a3cd468",
+   "role": "helper (child theorem)",
+   "title": "Reciprocal sum over the good primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "7f68c463-2f13-4ecb-b570-7b29759e2ec2",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:15:56.047847+00:00",
+     "accepted_at": "2026-12-27T03:18:11.56046+00:00",
+     "sha256": "130da0a428149604173dcf35780d8e2d91dd0e5be951f14d94d2c6ededf6cdfd"
+    }
+   ],
+   "used_submission": "7f68c463-2f13-4ecb-b570-7b29759e2ec2",
+   "imports_platform_theorems": [
+    "TaoFivePrimes.mawia_reciprocal_sum_bound"
+   ],
+   "lines": 154
+  },
+  {
+   "name": "L2MinusVanishing.p245j_pcount",
+   "theorem_id": "5c48379d-8142-538b-a2f7-c1a9dbd7a206",
+   "role": "helper (child theorem)",
+   "title": "Primes in a class modulo M above the square root",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "7c719b8b-b18a-48a7-9901-a07a227007c9",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:21:19.888692+00:00",
+     "accepted_at": "2026-12-27T03:22:40.343199+00:00",
+     "sha256": "45f2df52b682d95b88d47a1e6b0e520bc3fdc5fb456325b4c1e6372a90d9f618"
+    }
+   ],
+   "used_submission": "7c719b8b-b18a-48a7-9901-a07a227007c9",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi"
+   ],
+   "lines": 182
+  },
+  {
+   "name": "L2MinusVanishing.p245j_qw_bounds",
+   "theorem_id": "5a312c71-cdbe-572c-ab7b-21eedd06b907",
+   "role": "helper (child theorem)",
+   "title": "The prime q lies in (w, 2w]",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.p245j_ap_window"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "56980cbf-fd04-45cb-8afe-2d30617bfa41",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:24:11.491223+00:00",
+     "accepted_at": "2026-12-27T03:26:24.7889+00:00",
+     "sha256": "cbadf1ba51989181e3656d93cdfb14203f1c4db856f19cd0967bfe4a1bfe5d48"
+    }
+   ],
+   "used_submission": "56980cbf-fd04-45cb-8afe-2d30617bfa41",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.p245j_ap_window"
+   ],
+   "lines": 24
+  },
+  {
+   "name": "L2MinusVanishing.p245j_s1_lower",
+   "theorem_id": "8fed27aa-074a-5a91-aa8f-6aec01875fa5",
+   "role": "helper (child theorem)",
+   "title": "The sum S_1 over m = 1 mod 4 from Rankin's lower bound",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.lemma_4_8_rankin_lower"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "c1457d03-ed76-457b-92c0-bec76a0a70f3",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:24:13.523755+00:00",
+     "accepted_at": "2026-12-27T03:26:48.250821+00:00",
+     "sha256": "acbb18757f2da55d9b6194c493fa57b95d373c8dbffffa0393013b68f52e80f2"
+    }
+   ],
+   "used_submission": "c1457d03-ed76-457b-92c0-bec76a0a70f3",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_8_rankin_lower"
+   ],
+   "lines": 100
+  },
+  {
+   "name": "L2MinusVanishing.p245j_v1_lower",
+   "theorem_id": "6f731b2f-2a47-5c46-8217-da82327951a6",
+   "role": "helper (child theorem)",
+   "title": "The count of V_1 from the family",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.lemma_5_1_family_qmP",
+    "L2MinusVanishing.p245j_pcount",
+    "L2MinusVanishing.p245j_crt_class",
+    "L2MinusVanishing.p245j_qw_bounds"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "5592ea27-e245-4e00-9e6c-6f46360678dd",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:31:58.932851+00:00",
+     "accepted_at": "2026-12-27T03:34:43.77115+00:00",
+     "sha256": "aa29ed952593cbb2747106e966456ceab71a81569fe0bc2629c7ee5ebb2ce9ac"
+    }
+   ],
+   "used_submission": "5592ea27-e245-4e00-9e6c-6f46360678dd",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_5_1_family_qmP",
+    "L2MinusVanishing.p245j_pcount",
+    "L2MinusVanishing.p245j_crt_class",
+    "L2MinusVanishing.p245j_qw_bounds"
+   ],
+   "lines": 253
+  },
+  {
+   "name": "L2MinusVanishing.p245k_crt",
+   "theorem_id": "3223a617-4eb4-523b-9560-03c4a5082ca4",
+   "role": "helper (child theorem)",
+   "title": "Counting residues with prescribed residues modulo pairwise coprime moduli",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "e6799f0e-453b-4da9-a987-f3dbd2911d2f",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:19:25.925792+00:00",
+     "accepted_at": "2026-12-27T03:20:08.29199+00:00",
+     "sha256": "c9725c0ede340a9f8ea7c4433934651f61eaacdf44e904e92048263064f0ca07"
+    }
+   ],
+   "used_submission": "e6799f0e-453b-4da9-a987-f3dbd2911d2f",
+   "imports_platform_theorems": [],
+   "lines": 84
+  },
+  {
+   "name": "L2MinusVanishing.p245k_decomp",
+   "theorem_id": "6d621da9-0474-5825-82f9-5577bc99eb50",
+   "role": "helper (child theorem)",
+   "title": "The upper bound before the sifting density: V_1(x) is at most the exceptional count plus a sum over R",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.sec6_step1_exceptional",
+    "L2MinusVanishing.p245k_type_bound",
+    "L2MinusVanishing.p245k_sum_types",
+    "L2MinusVanishing.p245k_type_exists"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "0eb49e91-d333-471c-8104-aad80a79a428",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:31:59.959869+00:00",
+     "accepted_at": "2026-12-27T03:34:36.17235+00:00",
+     "sha256": "c496673545229e972b57bc9a948bf62b97529a373e6abed3edab82a2e4ebe8f2"
+    }
+   ],
+   "used_submission": "0eb49e91-d333-471c-8104-aad80a79a428",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.sec6_step1_exceptional",
+    "L2MinusVanishing.p245k_type_bound",
+    "L2MinusVanishing.p245k_sum_types",
+    "L2MinusVanishing.p245k_type_exists"
+   ],
+   "lines": 201
+  },
+  {
+   "name": "L2MinusVanishing.p245k_rsum",
+   "theorem_id": "66762bc6-74b3-5a59-89bc-4bc2314cd69f",
+   "role": "helper (child theorem)",
+   "title": "The sum over R of the probabilities times exp(-V_R c / 2): splitting by V_R and the Chernoff bound",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.lemma_4_10_chernoff"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "97cf2248-145e-4977-99b8-8703e2030ded",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:29:03.987483+00:00",
+     "accepted_at": "2026-12-27T03:31:34.678698+00:00",
+     "sha256": "c0aefc59d1cfbc68dc49ec7e7ab81c206d0115f5ef869bd04b41bcf517e19c4c"
+    }
+   ],
+   "used_submission": "97cf2248-145e-4977-99b8-8703e2030ded",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_10_chernoff"
+   ],
+   "lines": 88
+  },
+  {
+   "name": "L2MinusVanishing.p245k_smooth_sum",
+   "theorem_id": "10000e4b-f180-50e2-9097-bc59e889a79c",
+   "role": "helper (child theorem)",
+   "title": "Euler product bound for the reciprocal sum over integers whose prime factors lie in a finite set of primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "1e602cb3-976b-4d70-980e-328f3e7cd226",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:19:24.364483+00:00",
+     "accepted_at": "2026-12-27T03:20:05.202198+00:00",
+     "sha256": "425fb8bc343aecde8e0754a73490b67cd985c885b0c233b4e3efa7884610f401"
+    }
+   ],
+   "used_submission": "1e602cb3-976b-4d70-980e-328f3e7cd226",
+   "imports_platform_theorems": [],
+   "lines": 107
+  },
+  {
+   "name": "L2MinusVanishing.p245k_sum_types",
+   "theorem_id": "321049bb-22c8-5b18-852c-ef82be678e43",
+   "role": "helper (child theorem)",
+   "title": "The sum over the types in the upper bound: the rescuer sum",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.lemma_4_6_bt_sum",
+    "L2MinusVanishing.p245k_smooth_sum"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "3b6747f9-7056-46f1-b903-ecfeb623d335",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:21:16.540944+00:00",
+     "accepted_at": "2026-12-27T03:22:27.109054+00:00",
+     "sha256": "b539872bbadf043bb349b7ebb5bdecd0a74c594d1edd7fcadf15c9d5e2d76ac0"
+    }
+   ],
+   "used_submission": "3b6747f9-7056-46f1-b903-ecfeb623d335",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_6_bt_sum",
+    "L2MinusVanishing.p245k_smooth_sum"
+   ],
+   "lines": 562
+  },
+  {
+   "name": "L2MinusVanishing.p245k_type_bound",
+   "theorem_id": "e69a62ac-3d16-540c-a4b5-8bd0eee18b0e",
+   "role": "helper (child theorem)",
+   "title": "The number of integers of a given type: the sieve bound of Step 2",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.lemma_4_1_brun_progression",
+    "L2MinusVanishing.p245k_crt"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "4e238132-c5c6-4106-aab4-247f73d56ce7",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:26:18.503684+00:00",
+     "accepted_at": "2026-12-27T03:28:08.691563+00:00",
+     "sha256": "cc993071fc3afdac946c78eb13c3171dfb440daf31dd44398cf787b95cfd0cb3"
+    }
+   ],
+   "used_submission": "4e238132-c5c6-4106-aab4-247f73d56ce7",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_4_1_brun_progression",
+    "L2MinusVanishing.p245k_crt"
+   ],
+   "lines": 551
+  },
+  {
+   "name": "L2MinusVanishing.p245k_type_exists",
+   "theorem_id": "0339f8d7-dadc-5aed-b579-fcb6ae6a5b6b",
+   "role": "helper (child theorem)",
+   "title": "The type of a counted integer: the decomposition n = n1 n2 and the rescuing primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "L2MinusVanishing.lemma_6_1_key_step"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "acaaf39b-583c-4bdc-9e35-4d8ce04dae95",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:25:21.710891+00:00",
+     "accepted_at": "2026-12-27T03:26:22.412815+00:00",
+     "sha256": "5b56cda16f14085ab0373451363ff884a7dbdb224dd9784d155494322e67de2e"
+    }
+   ],
+   "used_submission": "acaaf39b-583c-4bdc-9e35-4d8ce04dae95",
+   "imports_platform_theorems": [
+    "L2MinusVanishing.lemma_6_1_key_step"
+   ],
+   "lines": 238
+  },
+  {
+   "name": "L2MinusVanishing.p245m_prog_sift",
+   "theorem_id": "d8116c2e-3b7e-549c-9a32-5ecd8b4cb3aa",
+   "role": "helper (child theorem)",
+   "title": "Selberg's sieve bound for an arithmetic progression free of a finite set of primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "3cda4c09-a445-4dcd-866e-252bd9987ed9",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T03:19:31.383484+00:00",
+     "accepted_at": "2026-12-27T03:20:16.544483+00:00",
+     "sha256": "a2f9b6d126df4f6252e188d4825f9763451539f4a2973faa3821b7e05e975006"
+    }
+   ],
+   "used_submission": "3cda4c09-a445-4dcd-866e-252bd9987ed9",
+   "imports_platform_theorems": [
+    "SelbergSieve.selberg_bound_simple"
+   ],
+   "lines": 224
+  }
+ ],
+ "references": [
+  {
+   "name": "ArtinPrimitiveRoots.mertens_product",
+   "theorem_id": "fe3358fb-cb55-41dd-b18d-946e48527d97",
+   "role": "reference (public platform theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "proved_by": [
+    "dbenbenn"
+   ],
+   "imported_by": [
+    "L2MinusVanishing.lemma_4_1_brun_instance",
+    "L2MinusVanishing.lemma_4_1_brun_progression",
+    "L2MinusVanishing.lemma_4_3_bombieri_instance",
+    "L2MinusVanishing.lemma_4_5_kappa_limit",
+    "L2MinusVanishing.lemma_4_9_rankin_upper",
+    "L2MinusVanishing.p245e_fl_polylog"
+   ]
+  },
+  {
+   "name": "TaoFivePrimes.mawia_reciprocal_sum_bound",
+   "theorem_id": "a182289a-f875-49fa-b946-9402fe0a3503",
+   "role": "reference (public platform theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "proved_by": [
+    "Eyal1990"
+   ],
+   "imported_by": [
+    "L2MinusVanishing.lemma_5_2_bad_primes",
+    "L2MinusVanishing.p245d_hr_asymptotic",
+    "L2MinusVanishing.p245j_mertens_p"
+   ]
+  },
+  {
+   "name": "ABCarmichael.bombieri_vinogradov",
+   "theorem_id": "32c69cbe-d8b2-53e2-a695-00a1308241f7",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "L2MinusVanishing.lemma_4_3_bombieri_instance"
+   ]
+  },
+  {
+   "name": "ABCarmichael.brun_titchmarsh_mv",
+   "theorem_id": "8197add1-dd59-520d-8bc6-47720bf69a35",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "L2MinusVanishing.lemma_4_4_brun_titchmarsh",
+    "L2MinusVanishing.lemma_4_6_bt_sum"
+   ]
+  },
+  {
+   "name": "ArtinPrimitiveRoots.psi_prime_number_theorem",
+   "theorem_id": "602312bc-4b5d-419c-bc5f-dcb64e83f854",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "L2MinusVanishing.lemma_5_1_siegel_walfisz"
+   ]
+  },
+  {
+   "name": "ArtinPrimitiveRoots.psi_small_conductor_bound",
+   "theorem_id": "f3731b95-55e2-4baa-bcb1-af3bf06be634",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "L2MinusVanishing.lemma_5_1_siegel_walfisz"
+   ]
+  },
+  {
+   "name": "ArtinPrimitiveRoots.siegel_walfisz",
+   "theorem_id": "821f2b17-0a65-4c7b-a7da-9a5ebf37c3fb",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi"
+   ]
+  },
+  {
+   "name": "SelbergSieve.selberg_bound_simple",
+   "theorem_id": "0aac556e-9974-4dd0-9f4a-6711cc469190",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "L2MinusVanishing.p245e_fl_sift",
+    "L2MinusVanishing.p245e_sift_bound",
+    "L2MinusVanishing.p245m_prog_sift"
+   ]
+  }
+ ]
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cu_pairs`, Prove2Me theorem 4f158828-dacd-5166-9a38-22a348d98233
+  https://prove2.me/theorems/4f158828-dacd-5166-9a38-22a348d98233
+Submission 08cbc07b-cfbe-4dab-b639-ce671f13e6df by vincentmele,
+  submitted 2026-12-23 07:51 UTC, accepted 2026-12-23 07:52 UTC.
+Statement by vincentmele, published 2026-12-23 07:49 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 07:52 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cu_pairs`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

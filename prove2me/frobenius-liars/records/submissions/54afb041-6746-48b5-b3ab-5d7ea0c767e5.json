@@ -1,0 +1,14 @@
+{
+ "id": "54afb041-6746-48b5-b3ab-5d7ea0c767e5",
+ "theorem_id": "9b8ee9f0-165d-540f-a62e-1420547f5f39",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:37:27.501816+00:00",
+ "updated_at": "2026-12-27T10:41:32.870017+00:00",
+ "accepted_at": "2026-12-27T03:44:31.838405+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** As $x\\to\\infty$: $(Z(x)-x/6)/x\\to0$; $(V^*(x)-x/3)/x\\to0$; $(x/6-Z(x))/V_1(x)\\to1$; and for every $\\varepsilon>0$ there are $c>0$ and $x_0$ with $x/6-Z(x)\\ge c\\,x(\\log x)^{-\\varepsilon}$ for $x\\ge x_0$.\n\n**Idea.** Combine the exact identities of [Proposition 3.1](p2m:theorem/effaa358-570e-5bf8-b567-4cbe2a673843) with the upper bound for $V_1(x)$ ([Theorem 1.3(ii)](p2m:theorem/88d3e365-da12-5a86-a353-03e5295a2b39)) and its lower bound ([Theorem 1.3(iii)](p2m:theorem/432f7e29-022c-56c8-a5d3-fc6edf549e82)).\n\n**Proof.** By Proposition 3.1, $Z(x)=x/6-\\pi(x;12,1)-V_1(x)+O(1)$ and $V^*(x)=x/3-\\pi(x)+\\pi(x;12,1)+V_1(x)+O(1)$. Chebyshev's bound $\\pi(x)=O(x/\\log x)$ (from Mathlib) and $V_1(x)=O(x\\,e^{-0.9(\\log\\log x)^{1/3}})=o(x)$ give the first two limits. For the ratio, $x/6-Z(x)=\\pi(x;12,1)+V_1(x)+O(1)$ and $\\pi(x;12,1)=O(x/\\log x)$ is $o(V_1(x))$ because $V_1(x)\\gg_\\varepsilon x(\\log x)^{-\\varepsilon}$ by the lower bound with $\\varepsilon<1$. The final statement follows from $x/6-Z(x)\\ge V_1(x)-O(1)$.\n\n**Children used.** The milestones [Proposition 3.1](p2m:theorem/effaa358-570e-5bf8-b567-4cbe2a673843), [Theorem 1.3(ii)](p2m:theorem/88d3e365-da12-5a86-a353-03e5295a2b39) and [Theorem 1.3(iii)](p2m:theorem/432f7e29-022c-56c8-a5d3-fc6edf549e82). The last has no proof yet, so this submission is a reduction: it is accepted as a sketch, and becomes Proved when its child is.\n\n**Credit.** The corollary is Corollary 1.4 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.cor_1_4"
+}

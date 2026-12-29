@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `WilliamsVariants.p211r_rows`, Prove2Me theorem 8af8179f-e6fe-5f26-826d-b601cba46881
+  https://prove2.me/theorems/8af8179f-e6fe-5f26-826d-b601cba46881
+Statement by vincentmele, published 2026-12-24 18:49 UTC.
+Proof used: accepted submission 49198f16-c7be-4abe-9d63-e5197cb7d0ff by vincentmele,
+  submitted 2026-12-24 18:54 UTC, accepted 2026-12-24 18:56 UTC;
+  its module is `vendor/Proofs/Sol_WilliamsVariants_p211r_rows.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-24 18:49 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_WilliamsVariants_p211r_rows`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ShuniaAssembly

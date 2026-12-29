@@ -1,0 +1,20 @@
+{
+ "theorem_id": "4a926558-9af0-5a05-8f62-0966ee70a916",
+ "theorem_name": "GP2aLowerHalf.large_scales_admissible",
+ "theorem_title": "Lemma 6.3: under $\\mathrm{VS}(B)$ every large scale is admissible",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem large_scales_admissible (C₁ X₀ : ℝ) (hC₁ : 1 ≤ C₁) (B τ ε : ℝ) (hB : 2 < B)\n    (hτ : 0 < τ) (hε₀ : 0 < ε) (hε₁ : ε < 1 / 2) (hVS : VS B) :\n    ∃ Ystar : ℝ, ∀ Y : ℝ, Ystar ≤ Y → Admissible C₁ X₀ B τ ε Y := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $B>2$, $\\tau>0$ and $0<\\varepsilon<\\frac12$ be reals, and let $C_1\\ge1$ and $X_0$ be reals (in the source, the constants of Section 2). Suppose that $\\mathrm{VS}(B)$ holds. Then there is $Y_{*}$ such that\n$$\\text{every real }Y\\ge Y_{*}\\text{ is admissible for }B,\\ \\tau,\\ \\varepsilon,$$\nin the sense of Definition 6.2 (conditions (U1)–(U6) of the bundle's `Admissible`, with the constants $C_1$, $X_0$).\n\nThe threshold depends on $B$, $\\tau$, $\\varepsilon$, $C_1$, $X_0$ and on the function $c\\mapsto Y(c)$ of $\\mathrm{VS}(B)$; it is not computed.\n\n**Formalization Note** The statement is for all reals $C_1\\ge1$ and $X_0$; the source's proof uses of them only that they are fixed.",
+ "created_at": "2026-12-26T21:10:29.570044+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 6.3, p. 14 (Definitions 6.1 and 6.2, pp. 13–14).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

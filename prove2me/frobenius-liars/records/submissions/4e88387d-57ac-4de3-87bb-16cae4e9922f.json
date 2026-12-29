@@ -1,0 +1,14 @@
+{
+ "id": "4e88387d-57ac-4de3-87bb-16cae4e9922f",
+ "theorem_id": "3b7798e6-459a-55d8-96e9-fcac38da6d9f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:21:17.853915+00:00",
+ "updated_at": "2026-12-27T10:41:45.800476+00:00",
+ "accepted_at": "2026-12-27T03:22:58.971323+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is an absolute $z_0$ such that for real $z\\ge z_0$ and $Y\\ge z$, with $u=\\log Y/\\log z$ and every natural number $N$: $\\sum_{Y<d\\le N,\\ P^+(d)\\le z}1/d\\le200\\,e^{-u}\\log z$, where $P^+(d)$ is the largest prime factor of $d$.\n\n**Idea.** Rankin's method (upper form) with the exponent $\\sigma=1/\\log z$: the numbers $d>Y$ with all prime factors $\\le z$ are bounded by $Y^{-\\sigma}$ times the Euler product at exponent $\\sigma-1$, which is within a constant of the full product $\\prod_{p\\le z}(1-1/p)^{-1}\\le 2\\log z$ (Mertens).\n\n**Proof.** The Lean file takes $z_0=\\max(z_1,e^{20})$, with $z_1$ from Mertens (below). Let $s$ be the primes $\\le z$, $H=\\prod_{p\\in s}(1-1/p)^{-1}$ and $K=\\prod_{p\\in s}(1-p^{\\sigma-1})^{-1}$. [p245h_rankin_split](p2m:theorem/cc7e0a00-7998-57b1-bc02-b76f4124bc12) (second inequality) bounds the sum by $Y^{-\\sigma}K=e^{-u}K$. [p245h_rankin_ratio](p2m:theorem/8fe83b05-b005-5481-8d22-540fc5f3c1ce) gives $K\\le\\exp(4\\sigma\\sum_{p\\le z}\\log p/p)\\,H$, and $\\sum_{p\\le z}\\log p/p\\le\\log z+1$ ([hr_eq_3_2](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21)) makes the exponent at most $4.2$ ($\\sigma\\le1/20$), with $e^{4.2}\\le100$ (`rankin_up_exp`). Finally Mertens' theorem $\\prod_{p\\le z}(1-1/p)\\log z\\to e^{-\\gamma}$ (the platform theorem `ArtinPrimitiveRoots.mertens_product`), with $e^{-\\gamma}>1/2$ (from $\\gamma<2/3$ in Mathlib), gives $H\\le2\\log z$ for $z\\ge z_1$ (`rankin_up_mertens`). So the sum is at most $e^{-u}\\cdot100\\cdot2\\log z=200\\,e^{-u}\\log z$.\n\n**Credit.** Rankin's method is R. A. Rankin's (*The difference between consecutive prime numbers*, J. London Math. Soc. 13 (1938), 242-247); the product asymptotic is F. Mertens', here the platform theorem `ArtinPrimitiveRoots.mertens_product`. The lemma is Lemma 4.9 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_9_rankin_upper"
+}

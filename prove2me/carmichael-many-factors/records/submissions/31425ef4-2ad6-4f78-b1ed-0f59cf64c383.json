@@ -1,0 +1,14 @@
+{
+ "id": "31425ef4-2ad6-4f78-b1ed-0f59cf64c383",
+ "theorem_id": "a4a68acb-b4c7-5bf7-82c5-2f95b1c9b72b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T14:16:12.076693+00:00",
+ "updated_at": "2026-12-27T14:18:56.651077+00:00",
+ "accepted_at": "2026-12-27T14:18:56.651077+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume the generalised Riemann hypothesis (the hypothesis `hGRH`). Let $I$ be a compact subset of $(\\tfrac12,1)$ and $\\varepsilon>0$. Then there is $x_1$ such that\n$$C_k(x)\\ \\ge\\ x^{\\,1-\\frac1{2\\nu_k(x)}-\\varepsilon}$$\nfor every real $x\\ge x_1$ and every integer $k$ with $\\nu_k(x)=\\log k/\\log\\log x\\in I$, where $C_k(x)$ counts the Carmichael numbers $n\\le x$ with exactly $k$ prime factors.\n\n**Idea.** This is Theorem 1.3 of the source, proved there in two moves: a bound near a single point $\\nu_0\\in I$, and compactness of $I$ to pass from \"near every point\" to \"uniformly on $I$\". The mission already has both moves as statements, so the proof is a reduction.\n\n**Steps.**\n1. The step near a point (`grh_alone_near_point`, the proof of Theorem 1.3 at a point) gives, for every $\\nu_0\\in(\\tfrac12,1)$, every $\\varepsilon'>0$ and every $\\beta>0$, numbers $a<\\nu_0<b$ and $x_0$ with $C^{\\flat}_k(x;\\beta)\\ge x^{1-1/(2\\nu_k(x))-\\varepsilon'}$ whenever $x\\ge x_0$ and $\\nu_k(x)\\in(a,b)$. We take $\\beta=1$.\n2. Dropping the condition $\\lambda(n)\\le x^{\\beta}$ can only enlarge the set that is counted, so $C^{\\flat}_k(x;1)\\le C_k(x)$ (the small lemma `p244h_flat_le_count`: the first set is a subset of the second, and the second is finite because its elements are at most $x$).\n3. Hence the hypothesis of Lemma 8.3 (`compactness_uniform`), with $f(\\nu)=1-\\frac1{2\\nu}$, holds at every point of $I\\subseteq(\\tfrac12,1)$, and that lemma gives the uniform $x_1$.\n\n**Credit.** The theorem and its two-step proof (a step near a point, then compactness) are Theorem 1.3 and Lemma 8.3 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the milestones used here are the statements `grh_alone_near_point` and `compactness_uniform` of this mission, which carry the mathematics. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.carmichael_grh_alone"
+}

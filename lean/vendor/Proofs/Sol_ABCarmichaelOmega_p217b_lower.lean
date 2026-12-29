@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.p217b_lower`, Prove2Me theorem cb4bcd79-dbb4-5060-92db-55c0d8cb0be6
+  https://prove2.me/theorems/cb4bcd79-dbb4-5060-92db-55c0d8cb0be6
+Submission b0724525-e70b-46eb-9635-1f622d3c641e by vincentmele,
+  submitted 2026-12-25 04:38 UTC, accepted 2026-12-25 04:39 UTC.
+Statement by vincentmele, published 2026-12-25 04:34 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 04:39 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_p217b_lower`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 namespace ABCarmichaelOmega

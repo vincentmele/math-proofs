@@ -1,0 +1,20 @@
+{
+ "theorem_id": "d56a4248-98fb-5562-b49f-4a875da786ac",
+ "theorem_name": "GP2aLowerHalf.p244e_psmooth_lower",
+ "theorem_title": "Lower bound for the number of integers with $P^*(n)\\le y$, $y$ between $(\\log x)^{b_1}$ and $(\\log x)^{b_2}$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244e_psmooth_lower (b₁ b₂ δ : ℝ) (hb₁ : 1 < b₁) (hb₂ : b₁ ≤ b₂) (hδ : 0 < δ) :\n    ∃ M : ℝ, ∀ x y : ℝ, M ≤ x → Real.log x ^ b₁ ≤ y → y ≤ Real.log x ^ b₂ →\n      x * Real.exp (-((1 + δ) * (Real.log x / Real.log y) * Real.log (Real.log x / Real.log y))) ≤\n        (PsiStar x y : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $1<b_1\\le b_2$ and $\\delta>0$. There is $M$ such that for all real $x\\ge M$ and $y$ with $(\\log x)^{b_1}\\le y\\le(\\log x)^{b_2}$, writing $u=\\log x/\\log y$, $$\\Psi^*(x,y)\\ \\ge\\ x\\,e^{-(1+\\delta)\\,u\\log u},$$ where $\\Psi^*(x,y)$ is the number of integers $1\\le n\\le x$ whose largest prime power divisor is at most $y$. This is the lower bound of Lemma 2.9 in the range in which the manuscript uses it. Proof: the squarefree products of $k=\\lfloor u\\rfloor$ distinct primes $\\le y$ are at most $y^k\\le x$ and have $P^*\\le y$, and distinct sets give distinct products; there are $\\binom{\\pi(y)}{k}\\ge(\\pi(y)/2k)^k\\ge(y/(4uL))^{k}$ of them with $L=\\log y$ (Chebyshev's lower bound $\\pi(y)\\ge y/(2\\log y)$), and $(y/(4uL))^{k}\\ge x\\,e^{-(1+\\delta)u\\log u}$ because $L+u\\log(4L)=o(u\\log u)$ when $L\\asymp\\log\\log x$.",
+ "created_at": "2026-12-27T12:57:49.968475+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.powersmooth_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

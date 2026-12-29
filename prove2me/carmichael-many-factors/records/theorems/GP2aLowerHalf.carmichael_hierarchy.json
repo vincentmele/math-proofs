@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4bdef3b5-19be-5daa-8468-0afcd9173a48",
+ "theorem_name": "GP2aLowerHalf.carmichael_hierarchy",
+ "theorem_title": "Theorem 1.6: a hierarchy of hypotheses, $C_k(x)\\ge x^{c_\\theta(\\nu)-o(1)}$ under GRH and $\\mathrm{AP}^{*}(\\theta)$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem carmichael_hierarchy (hGRH : ABCarmichael.GRHStatement) (θ : ℝ) (hθ₀ : 1 / 2 < θ) (hθ₁ : θ < 1) :\n    (APStar θ → ∀ I : Set ℝ, IsCompact I → I ⊆ Set.Ioo (1 / (1 + 2 * θ)) 1 → ∀ ε : ℝ, 0 < ε →\n      ∃ x₁ : ℝ, ∀ x : ℝ, x₁ ≤ x → ∀ k : ℕ, nu k x ∈ I →\n        x ^ (cTheta θ (nu k x) - ε) ≤ carmichaelCount k x) ∧\n    ((∀ B : ℝ, 2 * θ < B → APStarB θ B) → ∀ I : Set ℝ, IsCompact I → I ⊆ Set.Ioo (1 / (2 * θ)) 1 →\n      ∀ ε : ℝ, 0 < ε → ∃ x₁ : ℝ, ∀ x : ℝ, x₁ ≤ x → ∀ k : ℕ, nu k x ∈ I →\n        x ^ (cTheta θ (nu k x) - ε) ≤ carmichaelCount k x) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $C_k(x)$ be the number of Carmichael numbers up to $x$ with exactly $k$ prime factors, and $\\nu_k(x)=\\log k/\\log\\log x$. Assume GRH, and let $\\frac12<\\theta<1$. Put\n$$c_\\theta(\\nu)=\\begin{cases}\\theta\\nu,&\\frac1{2\\theta}\\le\\nu<1,\\\\ \\theta-\\dfrac{1-\\nu}{2\\nu},&\\frac1{1+2\\theta}<\\nu<\\frac1{2\\theta}.\\end{cases}$$\n\n1. If $\\mathrm{AP}^{*}(\\theta)$ holds, then for every compact subset $I$ of $(\\frac1{1+2\\theta},1)$ and every $\\varepsilon>0$ there is $x_1$ with $C_k(x)\\ge x^{c_\\theta(\\nu_k(x))-\\varepsilon}$ for every real $x\\ge x_1$ and every integer $k$ with $\\nu_k(x)\\in I$.\n2. On compact subsets of $(\\frac1{2\\theta},1)$ the conclusion of 1 holds as soon as $\\mathrm{AP}^{*}(\\theta;B)$ holds for every $B$ with $2\\theta<B<\\infty$.\n\nThe function $c_\\theta$ is continuous, with $c_\\theta(\\frac1{2\\theta})=\\frac12$ and $c_\\theta(\\frac1{1+2\\theta})=0$; at $\\theta=\\frac12$ its formula gives the exponent of Theorem 1.3, and as $\\theta\\to1$ it tends to that of Theorem 1.4 on $(\\frac12,1)$ and to that of Theorem 1.8 below $\\frac12$.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. $\\mathrm{AP}^{*}(\\theta)$ and $\\mathrm{AP}^{*}(\\theta;B)$ are hypotheses (`APStar θ`, `APStarB θ B` of `Def_GP2aLowerHalfV2`); under GRH the first holds for $\\theta<\\frac12$, and for $\\theta\\ge\\frac12$ it is open. The two parts are the two conjuncts of the statement. $C_k(x)$ is `carmichaelCount k x`: the number of $n\\le x$ with `ABCarmichael.IsABCarmichael 1 1 n` (squarefree, not prime, $n>1$, and $p-1\\mid n-1$ for every prime $p\\mid n$; by Korselt's criterion, exactly the Carmichael numbers) and exactly $k$ distinct prime factors. $\\nu_k(x)$ is `nu k x` $=\\log k/\\log\\log x$; real powers are `Real.rpow`. \"$\\log C_k(x)/\\log x\\ge e(\\nu_k(x))-o(1)$ uniformly\" is stated as: for every $\\varepsilon>0$ there is $x_1$ with $C_k(x)\\ge x^{e(\\nu_k(x))-\\varepsilon}$ for all $x\\ge x_1$ and all integers $k$ with $\\nu_k(x)\\in I$; the two are the same statement, and this form does not take $\\log 0$.",
+ "created_at": "2026-12-27T02:27:34.994839+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Theorem 1.6, p. 5 (proof: Section 8.4, pp. 32–34).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

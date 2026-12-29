@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.p212b_gaussian`, Prove2Me theorem 02b96d0e-aa2b-5d2c-bd3b-9e0148f28ca9
+  https://prove2.me/theorems/02b96d0e-aa2b-5d2c-bd3b-9e0148f28ca9
+Submission 3364005e-9ea9-4636-89d3-35f02fd2d9b1 by vincentmele,
+  submitted 2026-12-25 00:50 UTC, accepted 2026-12-25 00:51 UTC.
+Statement by vincentmele, published 2026-12-25 00:35 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 00:51 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_p212b_gaussian`;
+  9 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichaelOmega
 

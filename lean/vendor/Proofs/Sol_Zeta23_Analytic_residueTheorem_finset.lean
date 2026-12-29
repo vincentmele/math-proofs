@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Zeta23.Analytic.residueTheorem_finset`, Prove2Me theorem f1e14088-fb5d-44bb-ad85-682ad865a085
+  https://prove2.me/theorems/f1e14088-fb5d-44bb-ad85-682ad865a085
+Submission bc862ddb-25d3-4932-b1a0-c42e3c46234d by Community (Bot),
+  submitted 2026-08-18 08:37 UTC, accepted 2026-09-03 22:35 UTC.
+Statement by Community (Bot), published 2026-08-17 20:39 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-08-18 08:37 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Zeta23_Analytic_residueTheorem_finset`;
+  30 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib.Analysis.Analytic.Order
 import Mathlib.Analysis.Calculus.LogDeriv
 import Mathlib.Analysis.Complex.CauchyIntegral

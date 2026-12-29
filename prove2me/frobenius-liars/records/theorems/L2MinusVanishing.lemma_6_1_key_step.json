@@ -1,0 +1,20 @@
+{
+ "theorem_id": "9713b39a-30ff-525f-bd8c-66db8691a954",
+ "theorem_name": "L2MinusVanishing.lemma_6_1_key_step",
+ "theorem_title": "Lemma 6.1 (key step): if $n\\equiv1\\ (12)$ is composite with $L_2^-(n)\\ne0$ and $p\\in\\mathcal S'(R_0(n))$ divides $n$, some prime $\\ell>y_1$ divides $n+1$ and $p^2-1$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_6_1_key_step :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ n p : ℕ, 1 < n → ¬ n.Prime → n % 12 = 1 → L2minus n ≠ 0 →\n      p ∈ Sprime x (R0 x n) → p ∣ n → ∃ ℓ : ℕ, ℓ.Prime ∧ y1 x < ℓ ∧ ℓ ∣ n + 1 ∧ ℓ ∣ p ^ 2 - 1 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "A **liar of Jacobi symbol $-1$** for a natural number $n$ is an integer pair $(a,b)$ such that the discriminant $\\Delta=a^2-4b$ of $f=x^2+ax+b$ (`Polynomial.discr`) has Jacobi symbol $(\\Delta\\mid n)=-1$ and $n$ is a Frobenius pseudoprime with respect to $f$ in Grantham's sense (`WilliamsClasses.FrobeniusPseudoprime`: $n$ is not prime, $n$ is odd, $n>1$, $\\gcd(n,f(0)\\Delta)=1$, and Grantham's factorization, Frobenius and Jacobi conditions hold over $\\mathbb Z/n\\mathbb Z$). $L_2^-(n)$ (`L2minus n`) is the number of liars $(a,b)$ with $0\\le a,b<n$, that is, of liars $f$ over $\\mathbb Z/n\\mathbb Z$. For real $x$ let $\\mathcal L=\\log\\log x$ (`Lx`), $y_1=\\mathcal L^2$ (`y1`), $t_0=\\exp((\\log\\mathcal L)^3)$ (`t0`) and $T_1=x^{1/\\mathcal L^3}$ (`T1`); for $n$ let $R_0(n)$ be the set of primes $\\ell\\in[5,y_1]$ dividing $n+1$ (`R0`); for a set $R$ of primes let $\\mathcal S'(R)$ be the set of primes $p$ with $t_0<p\\le T_1$, $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every $\\ell\\in R$ (`Sprime`), and $V_R=\\prod_{\\ell\\in R}(1-2/(\\ell-1))$ (`VR`); $P^+(d)$ is the largest prime factor of $d$, $P^+(1)=1$ (`Pplus`). There is $x_0$ such that for every real $x\\ge x_0$: if $n\\equiv1\\pmod{12}$ is composite with $L_2^-(n)\\ne0$ and $p\\in\\mathcal S'(R_0(n))$ divides $n$, then some prime $\\ell>y_1$ divides both $n+1$ and $p^2-1$.\n\n**Formalization Note** \"Let $x$ be large\" (Section 6) is the threshold $x_0$; the proof uses no largeness.",
+ "created_at": "2026-12-27T02:50:54.1344+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Section 6, Lemma 6.1.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

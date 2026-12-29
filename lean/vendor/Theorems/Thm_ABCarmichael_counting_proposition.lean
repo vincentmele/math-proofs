@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.counting_proposition`, Prove2Me theorem ed65fcc6-708e-5ae2-a553-23e299fe6a08
+  https://prove2.me/theorems/ed65fcc6-708e-5ae2-a553-23e299fe6a08
+Statement by vincentmele, published 2026-12-22 20:39 UTC.
+Proof used: accepted submission ea07ae11-f5b2-453d-96ad-a5de4b51aed5 by vincentmele,
+  submitted 2026-12-23 05:03 UTC, accepted 2026-12-23 05:27 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_counting_proposition.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-22 20:39 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_counting_proposition`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

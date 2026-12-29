@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `ShuniaWilliams_G2b5_P01_FiniteGlue`, Prove2Me definition b9b32348-2545-5832-b0dd-2e22fa8ff13f
+  https://prove2.me/api/v1/definitions/b9b32348-2545-5832-b0dd-2e22fa8ff13f
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By vincentmele, published 2026-12-22 01:20 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-12-22 01:20 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ShuniaAssembly

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cu_Rlim`, Prove2Me theorem 68218c1c-bb4c-5b26-899e-7db9906c8c58
+  https://prove2.me/theorems/68218c1c-bb4c-5b26-899e-7db9906c8c58
+Submission b4073935-4517-49cb-bcc0-42a1c3d61f49 by vincentmele,
+  submitted 2026-12-23 07:58 UTC, accepted 2026-12-23 07:59 UTC.
+Statement by vincentmele, published 2026-12-23 07:51 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 07:59 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cu_Rlim`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ArtinPrimitiveRoots_mertens_prime_reciprocals
 open Real Filter

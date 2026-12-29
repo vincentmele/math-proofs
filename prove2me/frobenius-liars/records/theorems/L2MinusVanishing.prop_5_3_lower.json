@@ -1,0 +1,21 @@
+{
+ "theorem_id": "ccbb515a-1781-5bff-8f09-3e09d3bafc86",
+ "theorem_name": "L2MinusVanishing.prop_5_3_lower",
+ "theorem_title": "Proposition 5.3: $\\log(x/V_1(x))\\le\\frac12V_{Q_w}(1+\\eta_w)\\,\\mathcal L+\\log P_w+C''\\log w$ for $w_2\\le w\\le\\mathcal L$ with $\\log P_w\\le\\mathcal L/2$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Filter Topology\n\ntheorem prop_5_3_lower :\n    ∃ η : ℝ → ℝ, Tendsto η atTop (𝓝 0) ∧ ∃ w₂ x₀ C'' : ℝ, ∀ x w : ℝ, x₀ ≤ x → w₂ ≤ w →\n      w ≤ Real.log (Real.log x) → Real.log (Pw w) ≤ Real.log (Real.log x) / 2 →\n        0 < (V1count x : ℝ) ∧\n          Real.log (x / (V1count x : ℝ)) ≤\n            (1 / 2) * VR (Qw w) * (1 + η w) * Real.log (Real.log x) + Real.log (Pw w) +\n              C'' * Real.log w := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "$Z(x)$ (`Zcount x`) is the number of odd composite $n\\le x$ with $L_2^-(n)=0$; $V_1(x)$ (`V1count x`) is the number of composite $n\\le x$ with $n\\equiv1\\pmod{12}$ and $L_2^-(n)\\ne0$; $V^*(x)$ (`Vstar x`) is the number of odd composite $n\\le x$ with $L_2^-(n)\\ne0$; $\\pi(x;q,a)$ (`piAP x q a`) is the number of primes $p\\le x$ with $p\\equiv a\\pmod q$. Here $x$ is real and $n\\le x$ means $n\\le\\lfloor x\\rfloor$. For real $w\\ge5$ let $Q_w=[5,w]$ be the set of primes $\\ell$ with $5\\le\\ell\\le w$ (`Qw`), $P_w=\\prod_{\\ell\\in Q_w}\\ell$ (`Pw`), $M=24P_w$ (`Mw`), $q$ the least prime with $q\\equiv21\\pmod{40}$ and $q>w$ (`qw`), $\\mathcal P_w$ the set of primes $p\\nmid M$, $p\\ne q$, with $p\\equiv1\\pmod4$ or $p\\equiv\\pm1\\pmod\\ell$ for some $\\ell\\in Q_w$ (`PwSet`), $\\mathfrak B_w$ the set of primes $p\\nmid M$ with $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every $\\ell\\in Q_w$ (`Bw`), $\\langle\\mathcal P_w\\rangle$ the positive integers all of whose prime factors lie in $\\mathcal P_w$ (`genBy`), $a$ the class modulo $M$ with $a\\equiv13\\pmod{24}$ and $a\\equiv-1\\pmod\\ell$ for every $\\ell\\in Q_w$ (`InAw`), and $V_{Q_w}=\\prod_{\\ell\\in Q_w}(1-2/(\\ell-1))$ (`VR`). Let $\\mathcal L=\\log\\log x$. There are a function $\\eta$ with $\\eta(w)\\to0$ as $w\\to\\infty$ and absolute constants $w_2$, $x_0$, $C''$ such that for all reals $x\\ge x_0$ and $w$ with $w_2\\le w\\le\\mathcal L$ and $\\log P_w\\le\\mathcal L/2$: $V_1(x)>0$ and\n$$\\log\\frac x{V_1(x)}\\le\\tfrac12V_{Q_w}(1+\\eta(w))\\,\\mathcal L+\\log P_w+C''\\log w.$$\n\n**Formalization Note** The manuscript takes $\\eta_w$ from Lemma 5.2; a separate statement cannot name that function, so $\\eta$ is existential here, with the property ($\\eta\\to0$) that Corollary 5.4 uses. $V_1(x)>0$ is stated explicitly: the manuscript's $\\log(x/V_1(x))$ presupposes it, and in Lean $\\log 0=0$ would otherwise make the inequality trivial.",
+ "created_at": "2026-12-27T02:50:16.362469+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Proposition 5.3.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.mean_of_product`, Prove2Me theorem 4667e299-d154-5625-82dc-c76a38fd57b6
+  https://prove2.me/theorems/4667e299-d154-5625-82dc-c76a38fd57b6
+Submission 1f8be9d8-a624-4e69-97ec-6e5a74ff0408 by vincentmele,
+  submitted 2026-12-25 00:51 UTC, accepted 2026-12-25 00:52 UTC.
+Statement by vincentmele, published 2026-12-25 00:26 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 00:52 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_mean_of_product`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

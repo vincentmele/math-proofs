@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4c07ff4c-1549-5082-ae5e-f0ea06447e36",
+ "theorem_name": "L2MinusVanishing.p245f_abel",
+ "theorem_title": "Abel summation for a sum of reciprocals over a set with a counting-function lower bound",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245f_abel (P : ℕ → Prop) (dP : DecidablePred P) (a t₀ T : ℝ) (ha : 0 ≤ a) (h3 : 3 ≤ t₀)\n    (hT : t₀ ≤ T)\n    (hS : ∀ t : ℝ, t₀ ≤ t → t ≤ T → a * t / Real.log t ≤ (((Finset.Icc 1 ⌊t⌋₊).filter P).card : ℝ)) :\n    a * (Real.log (Real.log T) - Real.log (Real.log t₀)) - 1 ≤\n      ∑ k ∈ (Finset.Icc 1 ⌊T⌋₊).filter (fun k : ℕ => P k ∧ t₀ < (k : ℝ)), 1 / (k : ℝ) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $P$ be a decidable predicate on $\\mathbb N$, $a\\ge0$ and $3\\le t_0\\le T$ real numbers, and suppose that $\\#\\{1\\le k\\le t: P(k)\\}\\ge a\\,t/\\log t$ for every real $t\\in[t_0,T]$. Then $\\sum_{t_0<k\\le T,\\,P(k)}1/k\\ge a(\\log\\log T-\\log\\log t_0)-1$. This is Abel summation with $f(t)=1/t$ (Mathlib's `sum_mul_eq_sub_sub_integral_mul`): the sum equals $S(T)/T-S(t_0)/t_0+\\int_{t_0}^T S(t)\\,t^{-2}\\,dt$, where $S(t)$ is the counting function, and $S(t_0)\\le t_0$, $\\int_{t_0}^T dt/(t\\log t)=\\log\\log T-\\log\\log t_0$.",
+ "created_at": "2026-12-27T01:39:04.919488+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

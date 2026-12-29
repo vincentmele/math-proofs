@@ -1,0 +1,14 @@
+{
+ "id": "3bd2f05e-d6ff-4d85-b940-2dd317e036b9",
+ "theorem_id": "05b197d1-ba78-5c59-a250-28b6da41d114",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:22:02.103963+00:00",
+ "updated_at": "2026-12-27T13:23:32.330481+00:00",
+ "accepted_at": "2026-12-27T13:23:32.330481+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $x>1$, $t>0$ and $s$ be real, $k\\ge0$ an integer, and $\\lambda(m)=\\operatorname{lcm}\\{p-1:p\\mid m\\}$ with $\\lambda(1)=1$. The number of Carmichael numbers $n\\le x$ (Korselt's form) with exactly $k$ prime factors, with $n\\ge x^{t}$ and with every prime factor at most $x^{s}$, is at most\n$$x^{t+s}+x^{1-t}\\sum_{\\substack{1\\le m\\le x^{t+s}\\\\ m\\text{ squarefree},\\ \\omega(m)\\le k}}\\frac1{\\lambda(m)}.$$\n\n**Idea.** Find a divisor $m$ of $n$ in $[x^{t},x^{t+s})$; Korselt's condition puts the cofactor $r=n/m$ into one residue class modulo $\\lambda(m)$, so $n$ is counted by the pair $(m,r)$ with few $r$ for each $m$.\n\n**Steps.**\n1. Among the subsets $S$ of the prime factors of $n$ with $\\prod_{p\\in S}p\\ge x^{t}$ (the whole set qualifies since $n\\ge x^{t}$) take one of least size, and put $m=\\prod_{p\\in S}p$. It is nonempty since $x^{t}>1$. Removing a prime $p\\in S$ gives a product $<x^{t}$ by minimality, so $m<x^{t}\\cdot p\\le x^{t+s}$. Moreover $m\\mid n$, $m$ is squarefree and $\\omega(m)=|S|\\le k$.\n2. Write $n=mr$. For each prime $p\\mid m$, $p-1\\mid n-1$, hence $\\lambda(m)\\mid n-1$ and $mr\\equiv1\\pmod{\\lambda(m)}$. This forces $\\gcd(m,\\lambda(m))=1$ and puts $r$ into one residue class modulo $\\lambda(m)$ (cancel $m$).\n3. A residue class modulo $\\Lambda$ contains at most $\\lfloor N/\\Lambda\\rfloor+1$ integers in $[1,N]$ (the map $r\\mapsto\\lfloor r/\\Lambda\\rfloor$ is injective on it). With $N=\\lfloor x/m\\rfloor$ and $m\\ge x^{t}$ this gives at most $x^{1-t}/\\lambda(m)+1$ values of $r$ for each $m$.\n4. The integer $n=mr$ is determined by $(m,r)$. Summing over the admissible $m$ (at most $\\lfloor x^{t+s}\\rfloor\\le x^{t+s}$ of them) gives $x^{1-t}\\sum_m1/\\lambda(m)+x^{t+s}$.\n\n**Credit.** This is the class (E2) of the proof of Theorem 1.9 in V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), which follows Granville and Pomerance's proof of their Theorem 7 (*Two contradictory conjectures concerning Carmichael numbers*, Math. Comp. 71 (2002), 883–908), with the divisor $m=p_1\\cdots p_j$ of least size that reaches $x^{t}$; the choice of $S$ by minimal cardinality is a way of writing the same divisor without ordering the primes. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244i_mid_range"
+}

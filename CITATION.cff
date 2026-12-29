@@ -15,6 +15,7 @@ keywords:
   - Prove2Me
   - formal verification
   - Carmichael numbers
+  - Frobenius pseudoprimes
   - generalised Riemann hypothesis
 references:
   - type: unpublished
@@ -57,3 +58,19 @@ references:
         orcid: "https://orcid.org/0009-0003-1099-9225"
     year: 2026
     notes: "Manuscript, papers/2026-prescribed-omega/. The text is licensed CC BY 4.0. Prove2Me mission b6c50f1a-86a4-429c-8c5c-cc563437ce8e."
+  - type: unpublished
+    title: "Odd composites without quadratic Frobenius liars of Jacobi symbol -1"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-frobenius-liars/. The text is licensed CC BY 4.0. Prove2Me mission 7562bf64-bbd4-403d-9c96-ddb5e8cb0536."
+  - type: unpublished
+    title: "Carmichael numbers with (log x)^nu prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-carmichael-many-factors/. The text is licensed CC BY 4.0. Prove2Me mission 2ab9b785-f68c-4693-8ebb-33a16141967d."

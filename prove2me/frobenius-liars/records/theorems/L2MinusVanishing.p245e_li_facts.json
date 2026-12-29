@@ -1,0 +1,21 @@
+{
+ "theorem_id": "3cf73688-62ff-5290-bb0a-67e0a52d6031",
+ "theorem_name": "L2MinusVanishing.p245e_li_facts",
+ "theorem_title": "Size of the shifted-prime sieve parameter X = li(t)/2",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_li_facts : ∃ t₂ : ℝ, 2 ≤ t₂ ∧ ∀ t : ℝ, t₂ ≤ t →\n    1 ≤ Real.log (li t / 2) ∧ li t / 2 ≤ t ∧ Real.log t / 2 ≤ Real.log (li t / 2) ∧\n      t ≤ 8 * (li t / 2 * Real.log (li t / 2)) ∧ t ≤ 4 * (li t / 2) * Real.log t := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is $t_2\\ge2$ such that for $t\\ge t_2$ and $X=\\tfrac12\\mathrm{li}(t)$: $\\log X\\ge1$, $X\\le t$, $\\tfrac12\\log t\\le\\log X$, $t\\le 8X\\log X$ and $t\\le4X\\log t$. (From $\\mathrm{li}(t)\\ge(t-2)/\\log t$ and $\\mathrm{li}(t)\\le t/\\log 2$.)",
+ "created_at": "2026-12-27T01:42:47.184667+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_7_shifted_sieve`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

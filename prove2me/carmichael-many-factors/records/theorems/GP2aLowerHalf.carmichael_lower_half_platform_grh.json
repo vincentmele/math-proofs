@@ -1,0 +1,21 @@
+{
+ "theorem_id": "e6d92436-8fae-5f2b-b171-285ec37c562e",
+ "theorem_name": "GP2aLowerHalf.carmichael_lower_half_platform_grh",
+ "theorem_title": "Theorem 1.2 with GRH taken from the platform theorem `GRH.dirichlet_zero_free_bound` (not in the paper)",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem carmichael_lower_half_platform_grh (hU : HypothesisU)\n    (I : Set ℝ) (hI : IsCompact I) (hIsub : I ⊆ Set.Ioo (1 / 2) 1) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₁ : ℝ, ∀ x : ℝ, x₁ ≤ x → ∀ k : ℕ, nu k x ∈ I →\n      x ^ (nu k x - ε) ≤ carmichaelCount k x := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume Pollack's Hypothesis U. Let $I$ be a compact subset of $(\\frac12,1)$. Then for every $\\varepsilon>0$ there is $x_1$ such that\n$$C_k(x)\\ge x^{\\nu_k(x)-\\varepsilon}$$\nfor every real $x\\ge x_1$ and every integer $k$ with $\\nu_k(x)\\in I$.\n\nThis statement is not in the source: it is Theorem 1.2 there (the goal of this mission) with the hypothesis GRH removed, as the platform theorem `GRH.dirichlet_zero_free_bound` states GRH in exactly the form of `ABCarmichael.GRHStatement`. It rests on that theorem, a formal proof of GRH by another account, which the source does not use.\n\n**Formalization Note** The statement has no GRH hypothesis: GRH enters its proof through `GRH.dirichlet_zero_free_bound`, a formal proof of GRH by another account; read alone, the statement asserts more than the paper proves. Hypothesis U is the bundle's `HypothesisU`. $C_k(x)$ is `carmichaelCount k x`: the number of $n\\le x$ with `ABCarmichael.IsABCarmichael 1 1 n` (squarefree, not prime, $n>1$, and $p-1\\mid n-1$ for every prime $p\\mid n$; by Korselt's criterion, exactly the Carmichael numbers) and exactly $k$ distinct prime factors. $\\nu_k(x)$ is `nu k x` $=\\log k/\\log\\log x$; real powers are `Real.rpow`.",
+ "created_at": "2026-12-26T21:21:10.865132+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "Not in the source. It combines Theorem 1.2 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet) (p. 4) with the platform theorem `GRH.dirichlet_zero_free_bound` (id 12cefa1f-e95a-4331-ab94-b8cd47b2d55c, proved by another account).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

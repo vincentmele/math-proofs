@@ -1,0 +1,14 @@
+{
+ "id": "4e1f32c4-4336-4c58-9905-2119f57a1f2e",
+ "theorem_id": "3ad99f2c-6483-5713-b02d-e47300bda06f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:46:41.103891+00:00",
+ "updated_at": "2026-12-27T01:48:26.43166+00:00",
+ "accepted_at": "2026-12-27T01:48:26.43166+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nWith $0<\\eta\\le\\frac14$, $m^2\\le5\\eta^2n'$ and $40e^2(\\kappa+1)\\sqrt m D(3\\eta)^{m-\\lceil\\kappa/2\\rceil}\\le1$: $40(\\kappa+1)D\\sqrt m(3\\eta)^{m-\\lceil\\kappa/2\\rceil}\\exp(\\frac43\\rho m+\\frac{m^2}{5\\eta^2n'})\\le1$ for $\\rho=m/n'$.\n\n## Proof\n\n$\\frac43\\rho m=\\frac43m^2/n'\\le\\frac43\\cdot5\\eta^2\\le1$ and $m^2/(5\\eta^2n')\\le1$, so the exponential is at most $e^2$.\n\n**Credit.** Step 6 of the proof of Theorem 6.5 of the source ($\\tau_2\\le e^2(3\\eta)^{m-\\lceil\\kappa/2\\rceil}$). The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244d_numt"
+}

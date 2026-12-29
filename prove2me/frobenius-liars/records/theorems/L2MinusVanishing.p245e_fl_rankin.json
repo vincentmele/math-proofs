@@ -1,0 +1,21 @@
+{
+ "theorem_id": "708462d5-deab-5bae-8ec5-9ce3e35b8804",
+ "theorem_name": "L2MinusVanishing.p245e_fl_rankin",
+ "theorem_title": "Rankin's trick for the Selberg sum of a general sieve function",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_fl_rankin (κ A₁ A₂ : ℝ) (hκ : 0 < κ) (hA₁ : 1 ≤ A₁) (hA₂ : 1 ≤ A₂) :\n    ∃ Y : ℝ, 1 ≤ Y ∧ ∀ ω : ℕ → ℝ, Omega1 ω A₁ → Omega2 ω κ A₂ → ∀ Q : Finset ℕ,\n      (∀ p ∈ Q, p.Prime) → ∀ z y : ℝ, 2 ≤ z → (∀ p ∈ Q, (p : ℝ) < z) → z ^ Y ≤ y →\n      (1 / 2 : ℝ) * ∏ p ∈ Q, (1 - ω p / p)⁻¹ ≤\n        ∑ l ∈ (∏ p ∈ Q, p).divisors,\n          if (l : ℝ) ^ 2 ≤ y then ∏ p ∈ l.primeFactors, ω p / ((p : ℝ) - ω p) else 0 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $\\kappa>0$, $A_1,A_2\\ge1$. There is $Y\\ge1$ (depending only on $\\kappa,A_2$) such that for every $\\omega$ satisfying $(\\Omega_1),(\\Omega_2(\\kappa))$, every finite set $Q$ of primes below $z\\ge2$ and every $y\\ge z^Y$: $\\sum_{l\\mid\\prod Q,\\ l^2\\le y}\\prod_{p\\mid l}\\omega(p)/(p-\\omega(p))\\ge\\frac12\\prod_{p\\in Q}(1-\\omega(p)/p)^{-1}$. The tail $l^2>y$ is bounded by Rankin's trick with $\\varepsilon=1/\\log z$.",
+ "created_at": "2026-12-27T01:39:39.444101+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_2_fundamental_lemma`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

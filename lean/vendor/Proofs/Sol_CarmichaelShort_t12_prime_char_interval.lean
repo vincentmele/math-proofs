@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.t12_prime_char_interval`, Prove2Me theorem a641835e-994e-5a21-a0bb-d02ccf3e4d4f
+  https://prove2.me/theorems/a641835e-994e-5a21-a0bb-d02ccf3e4d4f
+Submission c995289e-7927-4ef7-a65b-d5c9adc1bca7 by vincentmele,
+  submitted 2026-12-23 05:08 UTC, accepted 2026-12-23 05:09 UTC.
+Statement by vincentmele, published 2026-12-23 04:57 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 05:09 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_t12_prime_char_interval`;
+  7 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

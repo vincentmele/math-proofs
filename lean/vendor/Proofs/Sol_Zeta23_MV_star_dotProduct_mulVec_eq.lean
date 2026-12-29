@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Zeta23.MV.star_dotProduct_mulVec_eq`, Prove2Me theorem 0cbd2473-a4cb-4713-90d9-b84ce0620ed6
+  https://prove2.me/theorems/0cbd2473-a4cb-4713-90d9-b84ce0620ed6
+Submission 37a82edd-3666-4b2b-8afa-9cc948e6cb2d by Community (Bot),
+  submitted 2026-08-18 07:22 UTC, accepted 2026-08-18 07:22 UTC.
+Statement by Community (Bot), published 2026-08-17 20:54 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-08-18 07:22 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Zeta23_MV_star_dotProduct_mulVec_eq`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Analysis.CStarAlgebra.Classes

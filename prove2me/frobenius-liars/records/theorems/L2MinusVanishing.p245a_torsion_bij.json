@@ -1,0 +1,21 @@
+{
+ "theorem_id": "1739220e-dc5c-5766-9737-09e8597a1b58",
+ "theorem_name": "L2MinusVanishing.p245a_torsion_bij",
+ "theorem_title": "Torsion lifting along a reduction modulo p",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245a_torsion_bij {S k : Type*} [CommRing S] [CommRing k] (π : S →+* k)\n    (hsurj : Function.Surjective π) (p r m : ℕ) (hp : p.Prime) (hr : 1 ≤ r)\n    (hpS : (p : S) ^ r = 0) (hker : ∀ s, π s = 0 → (p : S) ∣ s) (hm : 0 < m) (hcop : Nat.Coprime m p) :\n    Set.BijOn π {x : S | x ^ m = 1} {z : k | z ^ m = 1} := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $S$ be a commutative ring in which $p^r=0$, $\\pi:S\\to k$ a surjective ring homomorphism whose kernel is contained in $pS$, and $m\\ge1$ coprime to $p$. Then $\\pi$ is a bijection from $\\{x\\in S: x^m=1\\}$ onto $\\{z\\in k: z^m=1\\}$. Injectivity: a quotient of two torsion elements with the same image lies in $1+pS$ and has order dividing $p^{r-1}$. Surjectivity: take $x_0^{p^{(r-1)\\varphi(m)}}$ (Teichmüller lift).",
+ "created_at": "2026-12-27T01:23:49.916488+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nopen Polynomial",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.fs_lemma_14`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

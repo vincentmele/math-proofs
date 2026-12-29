@@ -1,0 +1,14 @@
+{
+ "id": "d35501b2-4d6f-4439-8fe5-a17c4b5dd74c",
+ "theorem_id": "180bc7fc-0804-54ba-bc74-1169de3b73ce",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:24:47.778616+00:00",
+ "updated_at": "2026-12-27T02:26:43.776602+00:00",
+ "accepted_at": "2026-12-27T02:26:43.776602+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nAssume GRH and Hypothesis U. For every compact $I\\subset(\\frac12,1)$ and $\\varepsilon>0$ there is $x_1$ with $C_k(x)\\ge x^{\\nu_k(x)-\\varepsilon}$ for every real $x\\ge x_1$ and every integer $k$ with $\\nu_k(x)\\in I$.\n\n## Idea\n\nTheorem 1.2 of the source: cover $I$ by finitely many short pieces $J_i$, and on each piece use Theorem 1.4 with its own $B_i$; Hypothesis U gives $\\mathrm{VS}(B_i)$ (Proposition 5.2).\n\n## Proof\n\n1. For empty $I$ there is nothing to prove. Let $\\nu_\\pm=\\sup,\\inf I\\in I$ and $h=\\min(\\frac\\varepsilon2,\\nu_--\\frac12)>0$. For $i\\ge0$ put $J_i=I\\cap[\\nu_-+ih,\\nu_-+(i+1)h]$ (compact), $b_i=\\nu_-+ih-\\frac h2$ and $B_i=1/(1-b_i)$.\n2. If $J_i\\ne\\emptyset$ then $\\frac12<b_i<1$, so $B_i>2$ and $1-1/B_i=b_i$, and $J_i\\subset(b_i,1)$. Proposition 5.2 (`hypothesisU_VS`) gives $\\mathrm{VS}(B_i)$, and Theorem 1.4 (`carmichael_one_supply`) with $B_i$, $J_i$ and $\\varepsilon/4$ gives $x_{(i)}$ with $C_k(x)\\ge x^{b_i-\\varepsilon/4}$ for $x\\ge x_{(i)}$, $\\nu_k(x)\\in J_i$.\n3. The pieces with $i\\le N=\\lceil(\\nu_+-\\nu_-)/h\\rceil$ cover $I$ (the index of $\\nu$ is $\\lfloor(\\nu-\\nu_-)/h\\rfloor$). Take $x_1=1+\\sum_{i\\le N}|x_{(i)}|$.\n4. For $\\nu=\\nu_k(x)\\in J_i$: $\\nu\\le\\nu_-+(i+1)h=b_i+\\frac32h$, so $b_i-\\frac\\varepsilon4\\ge\\nu-\\frac34\\varepsilon-\\frac\\varepsilon4=\\nu-\\varepsilon$; and $x^t$ is non-decreasing in $t$ for $x\\ge1$.\n\n**Credit.** This is Theorem 1.2 of the source; Hypothesis U is Pollack's, and Proposition 5.2 is the milestone `hypothesisU_VS`. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.carmichael_lower_half"
+}

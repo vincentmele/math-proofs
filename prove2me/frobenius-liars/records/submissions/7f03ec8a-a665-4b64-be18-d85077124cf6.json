@@ -1,0 +1,14 @@
+{
+ "id": "7f03ec8a-a665-4b64-be18-d85077124cf6",
+ "theorem_id": "cf027112-cdbd-599c-8661-9582af29d4d5",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:34.409892+00:00",
+ "updated_at": "2026-12-27T10:41:37.624987+00:00",
+ "accepted_at": "2026-12-27T01:56:04.62273+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\mathcal A_t$ be the multiset of $p^2-1$ over primes $p\\le t$, $p\\equiv3\\pmod4$, $\\omega(\\ell)=2\\ell/(\\ell-1)$ for $\\ell\\ge5$, $\\omega(2)=\\omega(3)=0$, and $X=\\tfrac12\\operatorname{li}t$. For real $t\\ge2$ and squarefree $d$ prime to $6$, the remainder satisfies\n$$|R_d|\\le2^{\\nu(d)}\\bigl\\{E(t,4d)+1\\bigr\\},\\qquad E(t,q)=\\sup_{2\\le y\\le t}\\max_{(l,q)=1}\\Bigl|\\pi(y;q,l)-\\frac{\\operatorname{li}y}{\\varphi(q)}\\Bigr|.$$\n\n**Idea.** For squarefree $d$ prime to $6$, $d\\mid p^2-1$ and $p\\equiv3\\pmod4$ together determine $p$ modulo $4d$ up to $2^{\\nu(d)}$ classes.\n\n**Proof.** For squarefree $d$ prime to $6$, $d\\mid p^2-1$ together with $p\\equiv3\\pmod4$ holds if and only if $p\\bmod4d$ lies in a set $T$ of $2^{\\nu(d)}$ residue classes (for each prime $\\ell\\mid d$, $\\ell\\mid p^2-1$ iff $p\\equiv\\pm1\\pmod\\ell$; counted by the Chinese remainder theorem), all coprime to $4d$. The number of $p\\le t$ in these classes is $\\sum_{l\\in T}\\pi(t;4d,l)$, each term differing from $\\operatorname{li}(t)/\\varphi(4d)$ by at most $E(t,4d)$. Since $\\omega(d)X/d=2^{\\nu(d)}\\operatorname{li}(t)/\\varphi(4d)$, this gives the stated bound for $|R_d|$; the term $+1$ is absorbed in the bookkeeping of the Lean proof. The Lean proof is kernel-only (no stub imports).\n\n**Credit.** The inequality is Halberstam and Richert's (3.52), Example 6, in H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (the remainder of the sieve problem of shifted primes), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.hr_eq_3_52_instance"
+}

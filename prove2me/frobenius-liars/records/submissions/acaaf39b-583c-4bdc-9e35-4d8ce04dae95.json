@@ -1,0 +1,14 @@
+{
+ "id": "acaaf39b-583c-4bdc-9e35-4d8ce04dae95",
+ "theorem_id": "0339f8d7-dadc-5aed-b579-fcb6ae6a5b6b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:25:21.710891+00:00",
+ "updated_at": "2026-12-27T10:42:22.131971+00:00",
+ "accepted_at": "2026-12-27T03:26:22.412815+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $x$ large, let $n\\equiv1\\pmod{12}$ be composite with $L_2^-(n)\\ne0$ and not exceptional (that is, $n$ and $n+1$ have no divisor $d>x^{1/4}$ with $P^+(d)\\le T_1$). Let $R=R_0(n)$, let $n_1$ be the product of the prime powers $p^e\\,\\|\\,n$ with $p\\in\\mathcal S'(R)$, and for each such $p$ let $\\ell_p$ be the least prime $\\ell>y_1$ with $\\ell\\mid n+1$, $\\ell\\mid p^2-1$; let $\\Lambda=\\{\\ell_p\\}$. Then $(R,n_1,\\Lambda)$ has all the properties used by the type bound `p245k_type_bound` and the sum over types [p245k_sum_types](p2m:theorem/321049bb-22c8-5b18-852c-ef82be678e43).\n\n**Idea.** The existence of $\\ell_p$ is Lemma 6.1 ([lemma_6_1_key_step](p2m:theorem/9713b39a-30ff-525f-bd8c-66db8691a954)). The size bounds $n_1\\le x^{1/4}$ and $\\prod_{\\ell\\in\\Lambda}\\ell\\le x^{1/4}$ come from $n$ and $n+1$ being non-exceptional.\n\n**Proof.** The Lean file constructs $(R,n_1,\\Lambda)$ as above and verifies each listed property: $R\\subseteq[5,y_1]$; $n_1\\mid n$ with $n_1$ a product of primes in $(t_0,T_1]$, so $n_1\\le x^{1/4}$ by non-exceptionality; $\\Lambda$'s primes divide $n+1$, are $>y_1$ and $\\le T_1$ (as $\\ell_p\\mid p^2-1$ with $p\\le T_1$), and their product is a divisor of $n+1$ with all prime factors $\\le T_1$, hence at most $x^{1/4}$; the injective choice $\\ell\\mapsto p_\\ell$ comes from $\\ell_p$ being the least prime for $p$; and $n/n_1$ has no prime factor in $\\mathcal S'(R)\\setminus\\Lambda$ by construction of $n_1$.\n\n**Credit.** Step of the decomposition in the proof of the upper half of Theorem 1.3(ii) in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here. The verification list is read from the statement; the individual size bounds are paraphrased and the Lean file is the authority.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245k_type_exists"
+}

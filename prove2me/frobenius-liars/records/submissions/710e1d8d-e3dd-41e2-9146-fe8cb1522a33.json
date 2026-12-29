@@ -1,0 +1,14 @@
+{
+ "id": "710e1d8d-e3dd-41e2-9146-fe8cb1522a33",
+ "theorem_id": "8fe83b05-b005-5481-8d22-540fc5f3c1ce",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:16:01.29984+00:00",
+ "updated_at": "2026-12-27T10:42:13.100511+00:00",
+ "accepted_at": "2026-12-27T03:17:47.289952+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For a finite set $s$ of primes $\\le v$ and $\\sigma>0$ with $\\sigma\\log v\\le1$ and $\\sigma\\log5\\le1/10$: $\\prod_{p\\in s}(1-p^{\\sigma-1})^{-1}\\le\\exp\\bigl(4\\sigma\\sum_{p\\in s}\\log p/p\\bigr)\\prod_{p\\in s}(1-1/p)^{-1}$.\n\n**Idea.** Compare the two Euler factors prime by prime: the ratio $(1-1/p)/(1-p^{\\sigma-1})$ is at most $\\exp(4\\sigma\\log p/p)$.\n\n**Proof.** Put $t=\\sigma\\log p\\le\\sigma\\log v\\le1$. Then $p^{\\sigma}=e^{t}\\le1+1.72\\,t$ by convexity of $\\exp$ on $[0,1]$ (`ratio_exp_chord`, using $e<2.7182819$), so $p^\\sigma-1\\le1.72\\,\\sigma\\log p$. Also $p^{\\sigma-1}\\le14/25$ for all $p\\le v$ (`ratio_a_le`: for $p\\ge7$ from $e^t\\le e$, for $p\\in\\{2,3,5\\}$ from $\\sigma\\log5\\le1/10$ and $e^{1/10}\\le1.12$), so $1-p^{\\sigma-1}\\ge11/25$. Hence $\\frac{1-1/p}{1-p^{\\sigma-1}}=1+\\frac{p^{\\sigma-1}(\\ldots)}{1-p^{\\sigma-1}}\\le 1+\\frac{25}{11}\\cdot1.72\\,\\sigma\\log p/p\\le\\exp(4\\sigma\\log p/p)$, and the product over $s$ is taken.\n\n**Use.** Child of Lemma 4.8 ([lemma_4_8_rankin_lower](p2m:theorem/536ac87f-5d97-51b8-9cd2-46921ca22fb9)).\n\n**Credit.** Rankin's method is R. A. Rankin's (*The difference between consecutive prime numbers*, J. London Math. Soc. 13 (1938), 242-247). The lemma this serves is Lemma 4.8 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245h_rankin_ratio"
+}

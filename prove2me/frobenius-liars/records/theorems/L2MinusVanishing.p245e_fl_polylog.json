@@ -1,0 +1,21 @@
+{
+ "theorem_id": "3faa7dea-1e34-58ac-bf21-55ce67f1de7d",
+ "theorem_name": "L2MinusVanishing.p245e_fl_polylog",
+ "theorem_title": "A polylogarithmic bound for sums of m^nu(d)/d over squarefree d",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_fl_polylog (m : ℕ) : ∃ M : ℝ, 0 < M ∧ ∀ y : ℝ, 2 ≤ y → ∀ D : Finset ℕ,\n    (∀ d ∈ D, Squarefree d ∧ (d : ℝ) ≤ y) →\n      ∑ d ∈ D, (m : ℝ) ^ d.primeFactors.card / d ≤ M * Real.log y ^ m := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For each natural $m$ there is $M>0$ such that for $y\\ge2$ and every finite set $D$ of squarefree integers $d\\le y$: $\\sum_{d\\in D}m^{\\nu(d)}/d\\le M\\log^my$. From $\\sum_d\\prod_{p\\mid d}(m/p)\\le\\prod_{p\\le y}(1+m/p)\\le\\prod_{p\\le y}(1-1/p)^{-m}$ and Mertens's product formula.",
+ "created_at": "2026-12-27T01:38:53.111757+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_2_fundamental_lemma`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

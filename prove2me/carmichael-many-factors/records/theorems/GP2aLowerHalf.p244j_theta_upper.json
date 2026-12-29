@@ -1,0 +1,20 @@
+{
+ "theorem_id": "63497858-5d96-5a1e-a9f3-ff8e6d37b57b",
+ "theorem_name": "GP2aLowerHalf.p244j_theta_upper",
+ "theorem_title": "Weighted prime sum $\\sum_{p\\le y}\\frac{\\log p}{p}\\,e^{\\lambda\\log p/\\log y}\\le 8e^{\\lambda}\\log y/\\lambda$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244j_theta_upper (y lam : ℝ) (hy : 2 ≤ y) (hl1 : 1 ≤ lam) (hl2 : lam ≤ Real.log y) :\n    ∑ p ∈ (Finset.Ioc 0 ⌊y⌋₊).filter Nat.Prime,\n        Real.log p / p * Real.exp (lam * Real.log p / Real.log y) ≤\n      8 * Real.exp lam * Real.log y / lam := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "For real $y\\ge2$ and $1\\le\\lambda\\le\\log y$, $$\\sum_{p\\le y}\\frac{\\log p}{p}\\,e^{\\lambda\\log p/\\log y}\\ \\le\\ \\frac{8\\,e^{\\lambda}\\log y}{\\lambda},$$ the sum over primes $p\\le y$. Proof: split the primes into the blocks $(y/2^{j+1},y/2^j]$; on a block the weight is at most $e^{\\lambda}r^j$ with $r=2^{-\\lambda/\\log y}$ and $\\sum\\log p/p\\le\\theta(y/2^j)\\,2^{j+1}/y\\le2\\log4$ (Chebyshev's bound $\\theta(x)\\le x\\log4$); sum the geometric series, $1/(1-r)\\le2\\log y/(\\lambda\\log2)$.",
+ "created_at": "2026-12-27T13:27:46.632074+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.p244j_upper_induction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

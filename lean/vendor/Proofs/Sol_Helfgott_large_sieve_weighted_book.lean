@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Helfgott.large_sieve_weighted_book`, Prove2Me theorem e008f271-8889-5ae2-8870-87306a898d60
+  https://prove2.me/theorems/e008f271-8889-5ae2-8870-87306a898d60
+Submission 548fad74-140a-4e9e-93ec-34fff37e07e3 by Barry Zhou,
+  submitted 2026-12-12 20:10 UTC, accepted 2026-12-12 20:11 UTC.
+Statement by Barry_Wu, published 2026-12-12 05:27 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-12 20:11 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Helfgott_large_sieve_weighted_book`;
+  51 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 -- Proof by OpenAI Codex for Barry Zhou. SPDX-License-Identifier: Apache-2.0
 -- New: sharp midpoint and jump estimates for the one- and two-pole kernels,
 -- their finite packing argument, improved Hilbert constants and transfer to

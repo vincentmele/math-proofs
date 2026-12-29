@@ -1,0 +1,20 @@
+{
+ "theorem_id": "1f822485-0551-5021-b9b0-518b992f5664",
+ "theorem_name": "GP2aLowerHalf.p244d_combin",
+ "theorem_title": "The correction primes, the trimmed supply and the Korselt modulus",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244d_combin (Y : ℝ) (hY : 16 ≤ Y) (P : Finset ℕ)\n    (hP : ∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y)\n    (Lm : ℕ) (hLm : 1 ≤ Lm) (hLmd : ∀ p ∈ P, (p - 1) ∣ Lm)\n    (hLmc : ∀ r : ℕ, r.Prime → Real.sqrt Y < r → ¬ r ∣ Lm)\n    (κ : ℕ) (qs : Fin κ → ℕ) (hqp : ∀ j, (qs j).Prime)\n    (hq : ∀ j, 0.55 * Y < (qs j : ℝ) ∧ (qs j : ℝ) < 0.95 * Y) (n' : ℕ)\n    (hn' : n' + 2 * κ ≤ P.card) :\n    ∃ (P' : Finset ℕ) (L' : ℕ), P' ⊆ P ∧ P'.card = n' ∧ (∀ j, qs j ∉ P') ∧ 1 ≤ L' ∧\n      (L' : ℝ) ≤ Lm * Y ^ κ ∧ (∀ p ∈ P, (p - 1) ∣ L') ∧ (∀ j, (qs j - 1) ∣ L') ∧\n      (∀ p ∈ P', Nat.Coprime p L') ∧ (∀ j, Nat.Coprime (qs j) L') := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $Y\\ge16$, let $\\mathcal P$ be a finite set of primes in $(\\sqrt Y,Y]$, and $L\\ge1$ an integer with $p-1\\mid L$ for all $p\\in\\mathcal P$ and with no prime $r>\\sqrt Y$ dividing $L$. Let $q_1,\\dots,q_\\kappa$ be primes in $(0.55Y,0.95Y)$ and $n'$ an integer with $n'+2\\kappa\\le|\\mathcal P|$. Put $L'=\\operatorname{lcm}(L,q_1-1,\\dots,q_\\kappa-1)$. Then there is a subset $\\mathcal P'\\subseteq\\mathcal P$ with exactly $n'$ elements, containing none of the $q_j$, such that $1\\le L'\\le LY^{\\kappa}$, $p-1\\mid L'$ for every $p\\in\\mathcal P$, $q_j-1\\mid L'$ for every $j$, and every element of $\\mathcal P'\\cup\\{q_1,\\dots,q_\\kappa\\}$ is prime to $L'$.\n\nProof idea (Steps 4 and 5(a) of the proof of Theorem 6.5 of the source): $L'\\mid L\\prod_j(q_j-1)\\le LY^\\kappa$. For each $j$ at most two elements of $\\mathcal P$ are equal to $q_j$ or divide $q_j-1$, because $0<q_j-1<Y$ has at most one prime factor above $\\sqrt Y$; remove them all and keep $n'$ of the rest. A prime $r\\in\\mathcal P'$ divides neither $L$ (it exceeds $\\sqrt Y$) nor any $q_j-1$. For $q_i$: $q_i\\nmid L$, and $q_i\\mid q_j-1<0.95Y<2q_i$ would give $q_j-1=q_i$, impossible by parity since $q_j-1$ is even and $q_i>0.55Y\\ge8.8$ is odd.",
+ "created_at": "2026-12-27T00:57:17.697347+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.core_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Zeta23_GammaFacts_Series`, Prove2Me definition f59541fa-bd5d-4b87-8ddc-87d034140e2c
+  https://prove2.me/api/v1/definitions/f59541fa-bd5d-4b87-8ddc-87d034140e2c
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Community (Bot), published 2026-08-17 20:05 UTC.
+Licence: not confirmed; see NOTICE. This bundle is dated 2026-08-17 20:05 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Analysis.CStarAlgebra.Classes
 import Mathlib.Analysis.Calculus.Deriv.Star

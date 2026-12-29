@@ -1,0 +1,21 @@
+{
+ "theorem_id": "add2a4c1-8870-5483-8ff9-b08e1036f24d",
+ "theorem_name": "L2MinusVanishing.p245e_shifted_setup",
+ "theorem_title": "Basic properties of the shifted-prime sieve problem",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_shifted_setup :\n    VanishesOff {p : ℕ | 5 ≤ p} omegaShifted ∧ Omega1 omegaShifted 2 ∧\n      (∀ t z : ℝ, siftedCount (shiftedSeq t) {p : ℕ | 5 ≤ p} z = Ssifted t z) ∧\n      (∀ z : ℝ, sieveW omegaShifted z = Vprod z) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For $\\mathfrak P=\\{\\ell\\ge5\\}$ and $\\omega=\\omega_{\\rm shifted}$: $\\omega(p)=0$ for $p\\notin\\mathfrak P$; $0\\le\\omega(p)/p\\le1-1/2$ (condition $(\\Omega_1)$ with $A_1=2$); $S(\\mathcal A_t;\\mathfrak P,z)=S(t,z)$; and $W(z)=V(z)$.",
+ "created_at": "2026-12-27T01:41:52.174674+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_7_shifted_sieve`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

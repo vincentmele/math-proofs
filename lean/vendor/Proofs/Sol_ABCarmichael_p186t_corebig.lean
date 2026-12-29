@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186t_corebig`, Prove2Me theorem 4fd1f5a0-72f4-53ca-a1c9-d6af0f9df2e3
+  https://prove2.me/theorems/4fd1f5a0-72f4-53ca-a1c9-d6af0f9df2e3
+Submission 8774d338-97d4-4975-b3df-8dae024234d4 by vincentmele,
+  submitted 2026-12-23 09:07 UTC, accepted 2026-12-23 09:09 UTC.
+Statement by vincentmele, published 2026-12-23 09:04 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:09 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186t_corebig`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_Helfgott_sum_weighted_mu_sq_div_totient_book
 

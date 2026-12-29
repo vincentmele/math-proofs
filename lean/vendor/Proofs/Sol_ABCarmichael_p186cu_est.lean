@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cu_est`, Prove2Me theorem f99be554-c22f-5d64-9598-c645b19fba9c
+  https://prove2.me/theorems/f99be554-c22f-5d64-9598-c645b19fba9c
+Submission 728d3b4a-54f3-4fb8-9830-b844862a0c27 by vincentmele,
+  submitted 2026-12-23 07:13 UTC, accepted 2026-12-23 07:14 UTC.
+Statement by vincentmele, published 2026-12-23 07:12 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 07:14 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cu_est`;
+  9 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_h_weight_lemma

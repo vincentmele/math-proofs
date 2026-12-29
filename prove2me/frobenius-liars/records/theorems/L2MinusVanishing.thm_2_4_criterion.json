@@ -1,0 +1,20 @@
+{
+ "theorem_id": "cf8547a5-c561-53c6-ac65-caf857899b8e",
+ "theorem_name": "L2MinusVanishing.thm_2_4_criterion",
+ "theorem_title": "Theorem 2.4 (criterion): $L_2^-(n)\\ne0$ iff $u_p+v_p>0$ for all $p\\mid n$, and some $p\\in O$ is free or the number of $p\\in O$ with $v_p>0$ is odd",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem thm_2_4_criterion (n : ℕ) (hn : IsOddComposite n) :\n    L2minus n ≠ 0 ↔\n      (∀ p ∈ n.primeFactors, 0 < uP n p + vP n p) ∧\n        ((∃ p ∈ Opart n, 0 < uP n p ∧ 0 < vP n p) ∨\n          Odd ((Opart n).filter (fun p : ℕ => 0 < vP n p)).card) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "An **odd composite** (`IsOddComposite n`) is a natural number $n$ that is odd, greater than $1$ and not prime. For a prime $p\\mid n$ write $a_p=\\gcd(n-1,p-1)$, $A_p=\\gcd(n^2-1,p-1)$, $G_p=\\gcd(n^2-1,p^2-1,n-p)$ (a gcd of integers), $u_p=(A_p-a_p)/2$ and $v_p=(G_p-a_p)/2$ (`aP`, `AP`, `GP`, `uP`, `vP`; $u_p,v_p$ are integers, the division being integer division), $s=v_2(n-1)$ (`sval`), $O$ the set of primes $p\\mid n$ whose exponent in $n$ is odd and $E$ the set of those whose exponent is even (`Opart`, `Epart`). For an odd composite $n$, $L_2^-(n)\\ne0$ if and only if (a) $u_p+v_p>0$ for every prime $p\\mid n$, and (b) some $p\\in O$ has $u_p>0$ and $v_p>0$, or the number of $p\\in O$ with $v_p>0$ is odd.",
+ "created_at": "2026-12-26T20:13:06.54658+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026, Theorem 2.4.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "dc3dcb4a-9035-4801-ad79-4ca8d7118a27",
+ "theorem_id": "e7d96da6-c738-59dc-9fb4-50a9360097ea",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:21:10.666078+00:00",
+ "updated_at": "2026-12-27T10:42:12.48248+00:00",
+ "accepted_at": "2026-12-27T03:22:21.189541+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For real $w\\ge3$ and every $N$: $\\sum_{w<p\\le N,\\ p\\text{ prime}}p^{-2}\\le 4/(w\\log w)$.\n\n**Idea.** Cut the primes above $w$ into dyadic blocks $2^kw<p\\le 2^{k+1}w$ and use, on each block, the Mertens-type bound $\\sum_{a\\le p\\le2a}\\log p/p\\le\\log 2+1$ (the milestone [hr_eq_3_2](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21), Halberstam-Richert's (3.2)).\n\n**Proof.** On a block $a<p\\le2a$ one has $1/p^2\\le\\frac1{a\\log a}\\cdot\\frac{\\log p}{p}$, so the block contributes at most $2/(a\\log a)$. With $a=2^kw$ this is at most $2/(2^kw\\log w)$, and the geometric series over $k\\ge0$ has sum $4/(w\\log w)$. The Lean file does the block bound (`sqtail_block`), the $K$-block version (`sqtail_K`) and passes to every $N$.\n\n**Use.** Child of Lemma 4.10: it controls the tail $\\ell>w$ in the product bounded by [p245h_chernoff_prod](p2m:theorem/42034ab8-42c9-5ae6-b27c-f98fa73cb722).\n\n**Credit.** The bound on $\\sum_{a\\le p\\le 2a}\\log p/p$ is a Mertens-type estimate of F. Mertens (taken here from the milestone [hr_eq_3_2](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21), that is, Halberstam and Richert, *Sieve Methods*, (3.2), as the manuscript quotes it). The lemma it serves is Lemma 4.10 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245h_prime_sq_tail"
+}

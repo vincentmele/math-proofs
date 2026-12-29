@@ -1,0 +1,21 @@
+{
+ "theorem_id": "96c34314-8be4-50fc-8752-881b6f6cd250",
+ "theorem_name": "L2MinusVanishing.p245e_shifted_omega2",
+ "theorem_title": "Condition (Omega_2(2)) for the shifted-prime sieve function",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_shifted_omega2 : ∃ A₂ : ℝ, 1 ≤ A₂ ∧ Omega2 omegaShifted 2 A₂ := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is $A_2\\ge1$ such that $\\sum_{w\\le p<z}\\omega(p)\\log p/p\\le2\\log(z/w)+A_2$ for $2\\le w\\le z$, where $\\omega(\\ell)=2\\ell/(\\ell-1)$ for $\\ell\\ge5$ and $\\omega(2)=\\omega(3)=0$. Uses $\\sum_{w\\le p\\le z}\\log p/p\\le\\log(z/w)+1$ and $\\sum_p\\log p/(p(p-1))<\\infty$.",
+ "created_at": "2026-12-27T01:27:20.574679+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_7_shifted_sieve`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

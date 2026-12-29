@@ -1,0 +1,14 @@
+{
+ "id": "02a1e879-8d3a-4b68-8fda-a5df80122903",
+ "theorem_id": "640e7d54-46cf-586a-ab89-7f82b8c3ed4f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:39:33.361429+00:00",
+ "updated_at": "2026-12-27T02:41:59.726789+00:00",
+ "accepted_at": "2026-12-27T02:41:59.726789+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Lemma 8.3 of the source: let $I$ be a compact set of real numbers and $f$ a real function on $I$. If for every $\\nu_0\\in I$ and every $\\varepsilon>0$ there are an open interval $J=(a,b)\\ni\\nu_0$ and a real $x_0$ with\n$$C_k(x)\\ge x^{f(\\nu_k(x))-\\varepsilon}\\qquad\\text{for all real }x\\ge x_0\\text{ and all integers }k\\text{ with }\\nu_k(x)\\in J\\cap I,$$\nthen for every $\\varepsilon>0$ there is $x_1$ with $C_k(x)\\ge x^{f(\\nu_k(x))-\\varepsilon}$ for all real $x\\ge x_1$ and all integers $k$ with $\\nu_k(x)\\in I$; that is, $\\log C_k(x)/\\log x\\ge f(\\nu_k(x))-o(1)$ uniformly for the integers $k$ with $\\nu_k(x)\\in I$. Here $C_k(x)$ is the number of Carmichael numbers up to $x$ with exactly $k$ prime factors and $\\nu_k(x)=\\log k/\\log\\log x$.\n\n**Idea.** This is the case $F(k,x)=C_k(x)$ of the general form of the lemma, `GP2aLowerHalf.compactness_uniform_general`, which holds for any function $F$ of $k$ and $x$ by a finite subcover of $I$.\n\n**Steps.** Apply `compactness_uniform_general` with $F=$ `carmichaelCount` (the count $C_k(x)$), the same compact set $I$, the same function $f$, the hypothesis as given, and the given $\\varepsilon$. The two statements then agree word for word.\n\n**Credit.** This is Lemma 8.3 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), proved by its finite-subcover argument through the mission's general form `GP2aLowerHalf.compactness_uniform_general`; the compactness is Mathlib's `IsCompact.elim_finite_subcover`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.compactness_uniform"
+}

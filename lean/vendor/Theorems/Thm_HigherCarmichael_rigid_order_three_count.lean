@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `HigherCarmichael.rigid_order_three_count`, Prove2Me theorem dc39d492-726b-55b4-851f-ff49d0cb99ff
+  https://prove2.me/theorems/dc39d492-726b-55b4-851f-ff49d0cb99ff
+Statement by vincentmele, published 2026-12-24 16:26 UTC.
+Proof used: accepted submission 05e5e51c-0c45-4dc7-9ea4-76f4e1d6951d by vincentmele,
+  submitted 2026-12-24 17:38 UTC, accepted 2026-12-24 17:39 UTC;
+  its module is `vendor/Proofs/Sol_HigherCarmichael_rigid_order_three_count.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-24 16:26 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_HigherCarmichael_rigid_order_three_count`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

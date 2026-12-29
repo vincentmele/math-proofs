@@ -1,0 +1,40 @@
+round 0: closure 118 thm / 39 defs; to fetch: 0 thm, 0 texts, 0 defs, 0 slugs; ungrounded in closure 15; calls 0; 15:31:18
+VERIFIED (no optimism): closure 118 defs 39 ungrounded 15 pending slugs 0 unsatisfiable 0 calls 0
+ root L2MinusVanishing.thm_1_2_mod12 grounded True rank 13
+ root L2MinusVanishing.thm_1_3_ii_asymptotic grounded False rank None
+ root L2MinusVanishing.fs_prop_8 grounded True rank 5
+ root L2MinusVanishing.fs_lemma_14 grounded True rank 7
+ root L2MinusVanishing.fs_lemma_15 grounded True rank 8
+ root L2MinusVanishing.fs_theorem_16 grounded True rank 6
+ root L2MinusVanishing.thm_2_1_product_formula grounded True rank 9
+ root L2MinusVanishing.lemma_2_2_expansion grounded True rank 10
+ root L2MinusVanishing.lemma_2_3_local_factors grounded True rank 6
+ root L2MinusVanishing.thm_2_4_criterion grounded True rank 11
+ root L2MinusVanishing.cor_2_5 grounded True rank 12
+ root L2MinusVanishing.prop_3_1_density grounded True rank 14
+ root L2MinusVanishing.cor_1_4_asymptotic grounded False rank None
+ root L2MinusVanishing.hr_eq_3_2 grounded False rank None
+ root L2MinusVanishing.lemma_4_1_brun_progression grounded False rank None
+ root L2MinusVanishing.lemma_4_2_fundamental_lemma grounded True rank 9
+ root L2MinusVanishing.lemma_4_3_bombieri_instance grounded True rank 12
+ root L2MinusVanishing.lemma_4_4_brun_titchmarsh grounded True rank 14
+ root L2MinusVanishing.lemma_4_5_siegel_walfisz_pi grounded True rank 9
+ root L2MinusVanishing.lemma_4_5_kappa_limit grounded True rank 6
+ root L2MinusVanishing.kappa0_bounds grounded True rank 6
+ root L2MinusVanishing.lemma_4_6_bt_sum grounded True rank 14
+ root L2MinusVanishing.lemma_4_8_rankin_lower grounded False rank None
+ root L2MinusVanishing.lemma_4_9_rankin_upper grounded False rank None
+ root L2MinusVanishing.lemma_4_10_chernoff grounded False rank None
+ root L2MinusVanishing.hr_eq_3_52_instance grounded True rank 5
+ root L2MinusVanishing.lemma_4_11_shifted_sieve_subsets grounded False rank None
+ root L2MinusVanishing.lemma_5_1_family_qmP grounded True rank 12
+ root L2MinusVanishing.lemma_5_2_bad_primes grounded False rank None
+ root L2MinusVanishing.prop_5_3_lower grounded False rank None
+ root L2MinusVanishing.cor_5_4_lower_half grounded False rank None
+ root L2MinusVanishing.lemma_6_1_key_step grounded True rank 12
+ root L2MinusVanishing.sec6_step1_exceptional grounded False rank None
+ root L2MinusVanishing.sec6_step4_sifting_density grounded False rank None
+ root L2MinusVanishing.thm_1_3_ii_upper_half grounded False rank None
+ root ArtinPrimitiveRoots.mertens_product grounded True rank 2
+ root TaoFivePrimes.mawia_reciprocal_sum_bound grounded False rank None
+exit=0

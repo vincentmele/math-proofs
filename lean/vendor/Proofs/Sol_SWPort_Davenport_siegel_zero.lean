@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `SWPort.Davenport.siegel_zero`, Prove2Me theorem 703d9f34-e4b4-4bcb-9450-6a3b28aa0d64
+  https://prove2.me/theorems/703d9f34-e4b4-4bcb-9450-6a3b28aa0d64
+Submission 65e29b83-d7b9-466d-8a52-9bab89bd3b95 by dbenbenn,
+  submitted 2026-10-08 20:33 UTC, accepted 2026-10-08 20:39 UTC.
+Statement by dbenbenn, published 2026-10-08 19:21 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:39 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_SWPort_Davenport_siegel_zero`;
+  101 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Batteries.Tactic.Lemma
 import Definitions.Def_SWPort_001

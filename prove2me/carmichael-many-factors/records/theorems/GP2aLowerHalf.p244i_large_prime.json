@@ -1,0 +1,20 @@
+{
+ "theorem_id": "bc50bbbb-1792-52ca-911c-da76a5d2157d",
+ "theorem_name": "GP2aLowerHalf.p244i_large_prime",
+ "theorem_title": "Carmichael numbers up to x with a prime factor larger than x^s",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244i_large_prime (x s : ℝ) (hx : 1 ≤ x) (h2 : 2 ≤ x ^ s) :\n    ({n : ℕ | ABCarmichael.IsABCarmichael 1 1 n ∧ (n : ℝ) ≤ x ∧\n        ∃ p : ℕ, p.Prime ∧ p ∣ n ∧ x ^ s < (p : ℝ)}.ncard : ℝ) ≤ 2 * x ^ (1 - s) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $x\\ge1$ and $s$ be real numbers with $x^{s}\\ge2$. The number of Carmichael numbers $n\\le x$ (in Korselt's form: squarefree, composite, with $p-1\\mid n-1$ for every prime $p\\mid n$) that have a prime factor $p>x^{s}$ is at most $2x^{1-s}$. Proof idea: for a Carmichael number $n$ and a prime $p\\mid n$ one has $n\\equiv p\\pmod{p(p-1)}$ and $n>p$, so there are at most $x/(p(p-1))$ such $n\\le x$ for each $p$; and $\\sum_{x^{s}<p\\le x}x/(p(p-1))\\le x/\\lfloor x^{s}\\rfloor\\le2x^{1-s}$ by telescoping, since $\\lfloor x^{s}\\rfloor\\ge x^{s}/2$.",
+ "created_at": "2026-12-27T13:04:48.690128+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.upper_bound_three_classes`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

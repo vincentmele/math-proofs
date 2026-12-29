@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210h_necessity`, Prove2Me theorem c3a951fc-44bd-50cc-914c-5415bb9201d7
+  https://prove2.me/theorems/c3a951fc-44bd-50cc-914c-5415bb9201d7
+Submission 42310da2-604e-4846-b676-e922edf32726 by vincentmele,
+  submitted 2026-12-24 16:59 UTC, accepted 2026-12-24 16:59 UTC.
+Statement by vincentmele, published 2026-12-24 16:57 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 16:59 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210h_necessity`;
+  6 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

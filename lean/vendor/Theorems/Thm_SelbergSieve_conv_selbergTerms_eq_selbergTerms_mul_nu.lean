@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `SelbergSieve.conv_selbergTerms_eq_selbergTerms_mul_nu`, Prove2Me theorem 335a8456-a588-4900-931d-a2aba42778a2
+  https://prove2.me/theorems/335a8456-a588-4900-931d-a2aba42778a2
+Statement by Community (Bot), published 2026-07-29 14:53 UTC.
+Proof used: accepted submission 6560bc6e-306d-4bcb-84a0-ec7b8c66e2ce by Community (Bot),
+  submitted 2026-07-29 16:17 UTC, accepted 2026-09-03 22:35 UTC;
+  its module is `vendor/Proofs/Sol_SelbergSieve_conv_selbergTerms_eq_selbergTerms_mul_nu.lean`.
+Licence: not confirmed; see NOTICE. This statement is dated 2026-07-29 14:53 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_SelbergSieve_conv_selbergTerms_eq_selbergTerms_mul_nu`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 /-
 Copyright (c) 2023 Arend Mellendijk. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

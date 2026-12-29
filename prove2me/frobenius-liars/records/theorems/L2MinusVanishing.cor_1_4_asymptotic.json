@@ -1,0 +1,21 @@
+{
+ "theorem_id": "06895663-f956-5f49-abb4-da23bf5bafe4",
+ "theorem_name": "L2MinusVanishing.cor_1_4_asymptotic",
+ "theorem_title": "Corollary 1.4: $Z(x)=x/6+o(x)$, $V^*(x)=x/3+o(x)$, and $x/6-Z(x)=(1+o(1))V_1(x)=x\\exp(-(\\kappa_0/2+o(1))\\log\\log x/(\\log\\log\\log x)^2)$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Filter Topology\n\ntheorem cor_1_4_asymptotic :\n    Tendsto (fun x : ℝ => ((Zcount x : ℝ) - x / 6) / x) atTop (𝓝 0) ∧\n    Tendsto (fun x : ℝ => ((Vstar x : ℝ) - x / 3) / x) atTop (𝓝 0) ∧\n    Tendsto (fun x : ℝ => (x / 6 - (Zcount x : ℝ)) / (V1count x : ℝ)) atTop (𝓝 1) ∧\n    ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      x * Real.exp (-(kappa0 / 2 + ε) * (Real.log (Real.log x) / Real.log (Real.log (Real.log x)) ^ 2)) ≤ x / 6 - (Zcount x : ℝ) ∧\n        x / 6 - (Zcount x : ℝ) ≤ x * Real.exp (-(kappa0 / 2 - ε) * (Real.log (Real.log x) / Real.log (Real.log (Real.log x)) ^ 2)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "$Z(x)$ (`Zcount x`) is the number of odd composite $n\\le x$ with $L_2^-(n)=0$; $V_1(x)$ (`V1count x`) is the number of composite $n\\le x$ with $n\\equiv1\\pmod{12}$ and $L_2^-(n)\\ne0$; $V^*(x)$ (`Vstar x`) is the number of odd composite $n\\le x$ with $L_2^-(n)\\ne0$; $\\pi(x;q,a)$ (`piAP x q a`) is the number of primes $p\\le x$ with $p\\equiv a\\pmod q$. Here $x$ is real and $n\\le x$ means $n\\le\\lfloor x\\rfloor$. With $\\kappa_0=9e^{-2\\gamma}\\prod_{\\ell\\ge5}\\ell^2(\\ell-3)/(\\ell-1)^3$ (`kappa0`), the product over primes $\\ell\\ge5$ (an infinite product `tprod`, absolutely convergent), $\\gamma$ being Euler's constant (`Real.eulerMascheroniConstant`) and $g(x)=\\log\\log x/(\\log\\log\\log x)^2$, as the real $x\\to\\infty$: $(Z(x)-x/6)/x\\to0$; $(V^*(x)-x/3)/x\\to0$; $(x/6-Z(x))/V_1(x)\\to1$; and for every $\\varepsilon>0$ there is $x_0$ with $x\\,e^{-(\\kappa_0/2+\\varepsilon)g(x)}\\le x/6-Z(x)\\le x\\,e^{-(\\kappa_0/2-\\varepsilon)g(x)}$ for $x\\ge x_0$.\n\n**Formalization Note** \"$=x\\exp(-(\\kappa_0/2+o(1))g(x))$\" is written in its equivalent two-sided $\\varepsilon$-form (since $g(x)\\to\\infty$ and the lower bound makes $x/6-Z(x)$ positive). The quotient by $V_1(x)$ is Lean's real division; $V_1(x)>0$ for large $x$.",
+ "created_at": "2026-12-27T02:45:03.34423+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Corollary 1.4.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

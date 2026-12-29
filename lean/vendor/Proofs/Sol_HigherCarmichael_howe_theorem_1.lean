@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.howe_theorem_1`, Prove2Me theorem cdf5d56b-8534-570e-8340-a72558d27dd3
+  https://prove2.me/theorems/cdf5d56b-8534-570e-8340-a72558d27dd3
+Submission a9d95572-37fb-40b4-9be4-efa87bffeb22 by vincentmele,
+  submitted 2026-12-24 17:00 UTC, accepted 2026-12-24 17:00 UTC.
+Statement by vincentmele, published 2026-12-24 16:22 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:00 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_howe_theorem_1`;
+  10 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

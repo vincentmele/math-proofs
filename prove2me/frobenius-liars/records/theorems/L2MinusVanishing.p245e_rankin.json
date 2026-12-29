@@ -1,0 +1,21 @@
+{
+ "theorem_id": "6a3ed390-2d7f-5d88-8d8c-4bda2c0c0cad",
+ "theorem_name": "L2MinusVanishing.p245e_rankin",
+ "theorem_title": "Rankin's trick: the truncated Selberg sum is at least half of the full product",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_rankin (Q : Finset ℕ) (hQ : ∀ p ∈ Q, p.Prime) (z y : ℝ) (hz : 2 ≤ z)\n    (hQz : ∀ p ∈ Q, (p : ℝ) < z) (hy : z ^ 16 ≤ y) :\n    (1 / 2 : ℝ) * ∏ p ∈ Q, (1 + 1 / ((p : ℝ) - 1)) ≤\n      ∑ l ∈ (∏ p ∈ Q, p).divisors,\n        if (l : ℝ) ^ 2 ≤ y then ∏ p ∈ l.primeFactors, (1 : ℝ) / ((p : ℝ) - 1) else 0 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $Q$ be a finite set of primes, all below $z\\ge2$, and $y\\ge z^{16}$. Then $\\sum_{l\\mid\\prod Q,\\ l^2\\le y}\\prod_{p\\mid l}1/(p-1)\\ge\\frac12\\prod_{p\\in Q}\\bigl(1+1/(p-1)\\bigr)$. The tail $l^2>y$ is bounded by Rankin's trick with $\\varepsilon=1/\\log z$ and Mertens's first theorem in the form $\\sum_{p\\le z}\\log p/p\\le\\log(z/2)+1$ (Halberstam--Richert (3.2)).",
+ "created_at": "2026-12-27T01:28:33.504584+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_1_brun_instance`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

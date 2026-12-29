@@ -1,0 +1,14 @@
+{
+ "id": "3fb7a97c-9b7b-4ceb-b7b5-71973c9755a8",
+ "theorem_id": "23712509-b23d-54d9-9d1a-0e26436b5e02",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:19.30923+00:00",
+ "updated_at": "2026-12-27T10:41:54.840555+00:00",
+ "accepted_at": "2026-12-27T01:55:23.47149+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Euler's constant satisfies $0.57703<\\gamma<0.57735$.\n\n**Idea.** Mathlib's monotone bounds $H_{n}-\\log(n+1)<\\gamma<H_{n}-\\log n$ (as $n$ varies) at $n=4095,4096$, with explicit values of $H_n$ and of $\\log2$.\n\n**Proof.** Mathlib provides the bounds $\\gamma<H_{4096}-\\log4096$ and $H_{4095}-\\log4096<\\gamma$ in a monotone form. $H_{4095}$ and $H_{4096}$ are exact rationals, evaluated in the kernel; $\\log4096=12\\log2$, with $\\log2$ between $0.6931471803$ and $0.6931471808$ (`Real.log_two_gt_d9`, `Real.log_two_lt_d9`). A rational comparison finishes.\n\n**Use.** It supplies the factor $e^{-2\\gamma}$ in the numerical bounds of [kappa0_bounds](p2m:theorem/a596f99c-e8e0-5e80-a048-964f35093545).\n\n**Credit.** The numerical bounds for $\\kappa_0$ are used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4 (the value of $\\kappa_0$ in Lemma 4.5); the proof of this bound is a direct computation from Mathlib's bounds for Euler's constant. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245d_euler_gamma"
+}

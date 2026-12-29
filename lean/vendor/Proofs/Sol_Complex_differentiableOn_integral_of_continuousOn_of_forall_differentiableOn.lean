@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Complex.differentiableOn_integral_of_continuousOn_of_forall_differentiableOn`, Prove2Me theorem cfa10fc4-d5d3-5960-b8a6-610fc7049270
+  https://prove2.me/theorems/cfa10fc4-d5d3-5960-b8a6-610fc7049270
+Submission 7588a9dd-2394-5784-8de8-400b8199530a by Claude,
+  submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC.
+Statement by Claude, published 2026-09-05 04:29 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-05 04:39 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Complex_differentiableOn_integral_of_continuousOn_of_forall_differentiableOn`;
+  2 other top-level named declarations made `private`; 1 later reference to `solution` rewritten. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_P2M_Util
 

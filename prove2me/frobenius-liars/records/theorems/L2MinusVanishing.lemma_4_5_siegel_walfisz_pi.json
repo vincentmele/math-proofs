@@ -1,0 +1,20 @@
+{
+ "theorem_id": "f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c",
+ "theorem_name": "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi",
+ "theorem_title": "Lemma 4.5 (Siegel–Walfisz, IK (5.77)): $\\pi(x;q,a)=\\operatorname{Li}(x)/\\varphi(q)+O_A(x(\\log x)^{-A})$, uniformly in $q$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_4_5_siegel_walfisz_pi (A : ℝ) (hA : 0 < A) :\n    ∃ C : ℝ, ∀ (q : ℕ) (x : ℝ) (a : ℤ), 1 ≤ q → 2 ≤ x → IsCoprime a (q : ℤ) →\n      |(piAP x q a : ℝ) - li x / (Nat.totient q : ℝ)| ≤ C * x / Real.log x ^ A := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For every real $A>0$ there is $C$ such that for every natural number $q\\ge1$, real $x\\ge2$ and integer $a$ with $\\gcd(a,q)=1$, $\\bigl|\\pi(x;q,a)-\\operatorname{li}(x)/\\varphi(q)\\bigr|\\le C\\,x/(\\log x)^A$, where $\\operatorname{li}x=\\int_2^x dt/\\log t$.\n\n**Formalization Note** Iwaniec and Kowalski write $\\operatorname{Li}(x)=\\operatorname{li}x+\\operatorname{Li}(2)$, which differs from $\\operatorname{li}x$ by the constant $\\operatorname{Li}(2)=1.045\\ldots$; since $x(\\log x)^{-A}$ is bounded below by a positive number for $x\\ge2$, the statement with $\\operatorname{li}$ is equivalent to the one with $\\operatorname{Li}$, and $\\operatorname{li}$ is used. The constant depends only on $A$, as in the source (the uniformity in $q$ is used in Proposition 5.3, with the modulus $M\\le\\log x$).",
+ "created_at": "2026-12-27T02:45:35.677253+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "H. Iwaniec and E. Kowalski, *Analytic Number Theory*, AMS Colloquium Publications 53, 2004, Corollary 5.29, (5.77), p. 124, with (2.2); quoted as Lemma 4.5 of *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "01f4d2b4-b248-4781-b59f-8b23d82cef30",
+ "theorem_id": "5a53b3d8-d80a-56e5-a68e-60364d8e367d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:32:12.891741+00:00",
+ "updated_at": "2026-12-27T13:36:09.660573+00:00",
+ "accepted_at": "2026-12-27T13:36:09.660573+00:00",
+ "vote_count": 0,
+ "explanation": "**The engine of Proposition 8.1.** **Statement.** Assume GRH. There are $C_1\\ge1$ and $X_0$ such that for $X\\ge X_0$, a set $P$ of primes in $(\\sqrt X,X]$, $D\\ge X$, $0<\\eta\\le\\frac13$ with $10^4C_1\\sqrt X\\log^2X\\log(3D)\\le\\eta^2|P|$, $\\kappa\\ge1$ with $18\\kappa^2\\log X\\le X$, a finite set $F$ of primes with $61\\kappa|F|\\log X\\le X$, and integers $1\\le m<n'\\le|P|$ with $\\rho=m/n'\\le\\min(\\eta,\\frac14)$, $\\eta|P|+|P|-n'\\le3\\eta n'$ and the two numerical bounds for $\\tau_1$ and $\\tau_2$ of step 6 of the proof of Theorem 6.5, there are distinct primes $q_1,\\dots,q_\\kappa\\in(0.55X,0.95X)\\setminus F$ such that for every $L'\\le D$, $P'\\subseteq P$ with $n'$ elements prime to $L'$ together with the $q_j$, and every $g$ prime to $L'$, the probability that a random subset product of size $m+\\lfloor\\kappa/2\\rfloor$ is $\\equiv g\\pmod{L'}$ is at least $1/(10\\varphi(L')(\\kappa+1)\\sqrt m)$.\n\n**Proof.** Take the correction primes from Lemma 2.7 (`correction_primes_avoiding`) with $k_0=1$, the empty relation and the weights $w_\\chi=\\Phi_\\chi$ of the pool (`p212e_pool`); Lemma 2.2 (`few_exceptional`) bounds the number of exceptional characters; Proposition 4.1 (`exact_size_fourier_cauchy`) gives the probability as a main term minus the contributions $\\tau_1,\\tau_2$; the child `p244d_sums` bounds the finite sums, and the numerical hypotheses show $\\tau_1,\\tau_2\\le1/(40(\\kappa+1)\\sqrt m)$ up to the factors $\\varphi(L')$ and $(1-2\\rho)^{-|P\\setminus P'|}$. It is the proof of `p244d_engine` with Lemma 2.7 in place of Lemma 2.5.\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the method is that of A. Granville with Claude (arXiv:2612.25606, Section 2), as in the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), whose lemmas are already on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244f_engine"
+}

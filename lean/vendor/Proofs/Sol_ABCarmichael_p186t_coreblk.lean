@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186t_coreblk`, Prove2Me theorem 2b677bad-57d1-5b69-83ca-5e6aaaedf508
+  https://prove2.me/theorems/2b677bad-57d1-5b69-83ca-5e6aaaedf508
+Submission 1f3f58ca-914a-4b5a-aad9-15fc517bd190 by vincentmele,
+  submitted 2026-12-23 09:07 UTC, accepted 2026-12-23 09:08 UTC.
+Statement by vincentmele, published 2026-12-23 09:04 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:08 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186t_coreblk`;
+  19 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 namespace ABCarmichael

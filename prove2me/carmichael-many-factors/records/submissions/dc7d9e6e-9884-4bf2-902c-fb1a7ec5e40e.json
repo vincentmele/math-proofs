@@ -1,0 +1,14 @@
+{
+ "id": "dc7d9e6e-9884-4bf2-902c-fb1a7ec5e40e",
+ "theorem_id": "84343cb7-38bc-5ddf-a168-9de906ecf2c1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:17:14.366713+00:00",
+ "updated_at": "2026-12-27T13:18:57.856763+00:00",
+ "accepted_at": "2026-12-27T13:18:57.856763+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Three comparisons for large real $t$:\n1. if $p<q$ then for every $K$ there is $T\\ge1$ with $Kt^{p}\\le t^{q}$ for all $t\\ge T$;\n2. if $q>0$ then for every $K$ there is $T\\ge1$ with $K\\log t\\le t^{q}$ for all $t\\ge T$;\n3. if $c>0$ then for all $K,p$ there is $T\\ge1$ with $Kt^{p}\\le e^{ct}$ for all $t\\ge T$.\n\n**Idea.** These are the three kinds of \"for large $x$\" comparison that the parameter checks of Section 8 of the source make: a smaller power of $\\log x$ against a larger one, a logarithm against a power, and a power against an exponential.\n\n**Steps.**\n1. Put $d=q-p>0$ and $T=\\max(1,|K|^{1/d})$. For $t\\ge T$, $t^{d}\\ge|K|$, so $Kt^{p}\\le|K|t^{p}\\le t^{d}t^{p}=t^{q}$.\n2. By Mathlib's `Real.log_le_rpow_div`, $\\log t\\le t^{q/2}/(q/2)$ for $t\\ge0$; so $K\\log t\\le|K|(2/q)t^{q/2}$ for $t\\ge1$, and part 1 with the exponents $q/2<q$ finishes.\n3. Mathlib's `isLittleO_rpow_exp_pos_mul_atTop` says $t^{p}=o(e^{ct})$; its bound with the constant $1/(|K|+1)$ gives $(|K|+1)t^{p}\\le e^{ct}$ for large $t$.\n\n**Credit.** Elementary facts used throughout the proofs of Section 8 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the little-o estimate is Mathlib's `isLittleO_rpow_exp_pos_mul_atTop`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_asym"
+}

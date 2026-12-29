@@ -130,6 +130,168 @@ import MathProofs.ABCarmichaelOmega.p217e_kbound
 import MathProofs.ABCarmichaelOmega.p217e_numk
 import MathProofs.ABCarmichaelOmega.p217e_scale
 import MathProofs.ABCarmichaelOmega.p217e_theta_ge
+import MathProofs.L2MinusVanishing.thm_1_2_mod12
+import MathProofs.L2MinusVanishing.fs_prop_8
+import MathProofs.L2MinusVanishing.fs_lemma_14
+import MathProofs.L2MinusVanishing.fs_lemma_15
+import MathProofs.L2MinusVanishing.fs_theorem_16
+import MathProofs.L2MinusVanishing.thm_2_1_product_formula
+import MathProofs.L2MinusVanishing.lemma_2_2_expansion
+import MathProofs.L2MinusVanishing.lemma_2_3_local_factors
+import MathProofs.L2MinusVanishing.thm_2_4_criterion
+import MathProofs.L2MinusVanishing.cor_2_5
+import MathProofs.L2MinusVanishing.prop_3_1_density
+import MathProofs.L2MinusVanishing.lemma_4_2_fundamental_lemma
+import MathProofs.L2MinusVanishing.lemma_4_3_bombieri_instance
+import MathProofs.L2MinusVanishing.lemma_4_4_brun_titchmarsh
+import MathProofs.L2MinusVanishing.lemma_4_5_siegel_walfisz_pi
+import MathProofs.L2MinusVanishing.lemma_4_5_kappa_limit
+import MathProofs.L2MinusVanishing.kappa0_bounds
+import MathProofs.L2MinusVanishing.lemma_4_6_bt_sum
+import MathProofs.L2MinusVanishing.hr_eq_3_52_instance
+import MathProofs.L2MinusVanishing.lemma_5_1_family_qmP
+import MathProofs.L2MinusVanishing.lemma_6_1_key_step
+import MathProofs.L2MinusVanishing.lemma_4_8_key_step
+import MathProofs.L2MinusVanishing.lemma_5_1_siegel_walfisz
+import MathProofs.L2MinusVanishing.lemma_5_3_family
+import MathProofs.L2MinusVanishing.p245a_crt_sum
+import MathProofs.L2MinusVanishing.p245a_field_count
+import MathProofs.L2MinusVanishing.p245a_inert_count
+import MathProofs.L2MinusVanishing.p245a_inert_omega
+import MathProofs.L2MinusVanishing.p245a_jacobi_factor
+import MathProofs.L2MinusVanishing.p245a_local_iff
+import MathProofs.L2MinusVanishing.p245a_range_card
+import MathProofs.L2MinusVanishing.p245a_split_count
+import MathProofs.L2MinusVanishing.p245a_sqrt_lift
+import MathProofs.L2MinusVanishing.p245a_torsion_bij
+import MathProofs.L2MinusVanishing.p245a_unit_iff
+import MathProofs.L2MinusVanishing.p245b_uv_basic
+import MathProofs.L2MinusVanishing.p245d_euler_gamma
+import MathProofs.L2MinusVanishing.p245d_hr_finite
+import MathProofs.L2MinusVanishing.p245d_kappa_multipliable
+import MathProofs.L2MinusVanishing.p245d_kappa_prod_hi
+import MathProofs.L2MinusVanishing.p245d_kappa_prod_lo
+import MathProofs.L2MinusVanishing.p245e_fl_blocks
+import MathProofs.L2MinusVanishing.p245e_fl_bonf
+import MathProofs.L2MinusVanishing.p245e_fl_comb
+import MathProofs.L2MinusVanishing.p245e_fl_core
+import MathProofs.L2MinusVanishing.p245e_fl_main
+import MathProofs.L2MinusVanishing.p245e_fl_param
+import MathProofs.L2MinusVanishing.p245e_fl_polylog
+import MathProofs.L2MinusVanishing.p245e_fl_rankin
+import MathProofs.L2MinusVanishing.p245e_fl_rem
+import MathProofs.L2MinusVanishing.p245e_fl_sift
+import MathProofs.L2MinusVanishing.p245e_fl_upper
+import MathProofs.L2MinusVanishing.p245e_fl_w
+import MathProofs.L2MinusVanishing.p245e_li_facts
+import MathProofs.L2MinusVanishing.p245e_shifted_r0
+import MathProofs.L2MinusVanishing.p245e_shifted_r1
+import MathProofs.L2MinusVanishing.p245e_shifted_setup
+import MathProofs.L2MinusVanishing.p245e_sift_bound
+import MathProofs.L2MinusVanishing.p245f_abel
+import MathProofs.L2MinusVanishing.p245f_n2_cover
+import MathProofs.L2MinusVanishing.p245f_n2_sums
+import MathProofs.L2MinusVanishing.p245h_chernoff_markov
+import MathProofs.L2MinusVanishing.p245h_rankin_ratio
+import MathProofs.L2MinusVanishing.p245h_rankin_split
+import MathProofs.L2MinusVanishing.p245j_abel_upper
+import MathProofs.L2MinusVanishing.p245j_ap_window
+import MathProofs.L2MinusVanishing.p245j_bracket
+import MathProofs.L2MinusVanishing.p245j_crt_class
+import MathProofs.L2MinusVanishing.p245j_li_bounds
+import MathProofs.L2MinusVanishing.p245j_pcount
+import MathProofs.L2MinusVanishing.p245j_qw_bounds
+import MathProofs.L2MinusVanishing.p245j_v1_lower
+import MathProofs.L2MinusVanishing.p245k_crt
+import MathProofs.L2MinusVanishing.p245k_smooth_sum
+import MathProofs.L2MinusVanishing.p245k_sum_types
+import MathProofs.L2MinusVanishing.p245k_type_exists
+import MathProofs.L2MinusVanishing.p245m_prog_sift
+import MathProofs.GP2aLowerHalf.carmichael_below_half
+import MathProofs.GP2aLowerHalf.carmichael_hierarchy
+import MathProofs.GP2aLowerHalf.carmichael_lower_half
+import MathProofs.GP2aLowerHalf.carmichael_upper_bound
+import MathProofs.GP2aLowerHalf.central_binomial_lower
+import MathProofs.GP2aLowerHalf.correction_primes_avoiding
+import MathProofs.GP2aLowerHalf.powersmooth_count
+import MathProofs.GP2aLowerHalf.cauchy_bound_size
+import MathProofs.GP2aLowerHalf.exact_size_fourier_cauchy
+import MathProofs.GP2aLowerHalf.lcmUpTo_facts
+import MathProofs.GP2aLowerHalf.hypothesisU_VS
+import MathProofs.GP2aLowerHalf.hypothesisU_VS_all
+import MathProofs.GP2aLowerHalf.divisors_in_interval
+import MathProofs.GP2aLowerHalf.grh_primes_one_mod
+import MathProofs.GP2aLowerHalf.montgomery_APstar
+import MathProofs.GP2aLowerHalf.one_multiplier
+import MathProofs.GP2aLowerHalf.large_scales_admissible
+import MathProofs.GP2aLowerHalf.admissible_consequences
+import MathProofs.GP2aLowerHalf.core_count
+import MathProofs.GP2aLowerHalf.count_at_one_scale
+import MathProofs.GP2aLowerHalf.carmichael_one_supply
+import MathProofs.GP2aLowerHalf.conj2a_lower_half
+import MathProofs.GP2aLowerHalf.controllers_prescribed_class
+import MathProofs.GP2aLowerHalf.two_scales_count
+import MathProofs.GP2aLowerHalf.compactness_uniform
+import MathProofs.GP2aLowerHalf.one_scale_level
+import MathProofs.GP2aLowerHalf.carmichael_montgomery
+import MathProofs.GP2aLowerHalf.rankin_lambda_sum
+import MathProofs.GP2aLowerHalf.small_lambda_upper
+import MathProofs.GP2aLowerHalf.small_lambda_lower_U
+import MathProofs.GP2aLowerHalf.divisors_of_modulus
+import MathProofs.GP2aLowerHalf.supply_korselt_modulus
+import MathProofs.GP2aLowerHalf.below_half_near_point
+import MathProofs.GP2aLowerHalf.compactness_uniform_general
+import MathProofs.GP2aLowerHalf.hierarchy_one_scale_near_point
+import MathProofs.GP2aLowerHalf.hierarchy_two_scales_near_point
+import MathProofs.GP2aLowerHalf.p244a_coeff_integral
+import MathProofs.GP2aLowerHalf.p244d_cheb
+import MathProofs.GP2aLowerHalf.p244d_combin
+import MathProofs.GP2aLowerHalf.p244d_engine
+import MathProofs.GP2aLowerHalf.p244d_numf
+import MathProofs.GP2aLowerHalf.p244d_numk
+import MathProofs.GP2aLowerHalf.p244d_numt
+import MathProofs.GP2aLowerHalf.p244d_sums
+import MathProofs.GP2aLowerHalf.p244e_divbound
+import MathProofs.GP2aLowerHalf.p244e_psi_lower
+import MathProofs.GP2aLowerHalf.p244e_psmooth_lower
+import MathProofs.GP2aLowerHalf.p244e_psmooth_upper
+import MathProofs.GP2aLowerHalf.p244f_c4
+import MathProofs.GP2aLowerHalf.p244f_comb
+import MathProofs.GP2aLowerHalf.p244f_combin
+import MathProofs.GP2aLowerHalf.p244f_ctrl_ev
+import MathProofs.GP2aLowerHalf.p244f_engine
+import MathProofs.GP2aLowerHalf.p244f_kappa
+import MathProofs.GP2aLowerHalf.p244f_numf2
+import MathProofs.GP2aLowerHalf.p244f_numk
+import MathProofs.GP2aLowerHalf.p244f_omega
+import MathProofs.GP2aLowerHalf.p244f_scale_count
+import MathProofs.GP2aLowerHalf.p244f_select_avoid
+import MathProofs.GP2aLowerHalf.p244f_supply
+import MathProofs.GP2aLowerHalf.p244g_agp
+import MathProofs.GP2aLowerHalf.p244g_asym
+import MathProofs.GP2aLowerHalf.p244g_count
+import MathProofs.GP2aLowerHalf.p244g_ctrl_polylog
+import MathProofs.GP2aLowerHalf.p244g_ctrl_power
+import MathProofs.GP2aLowerHalf.p244g_ctrlhyp
+import MathProofs.GP2aLowerHalf.p244g_final
+import MathProofs.GP2aLowerHalf.p244g_glue_poly
+import MathProofs.GP2aLowerHalf.p244g_grhpass
+import MathProofs.GP2aLowerHalf.p244g_par_below
+import MathProofs.GP2aLowerHalf.p244g_par_grh
+import MathProofs.GP2aLowerHalf.p244g_par_hier
+import MathProofs.GP2aLowerHalf.p244h_core_count_flat
+import MathProofs.GP2aLowerHalf.p244h_flat_one_scale
+import MathProofs.GP2aLowerHalf.p244h_flat_u_near_point
+import MathProofs.GP2aLowerHalf.p244i_divisor_sum
+import MathProofs.GP2aLowerHalf.p244i_large_prime
+import MathProofs.GP2aLowerHalf.p244i_mid_range
+import MathProofs.GP2aLowerHalf.p244j_lower_induction
+import MathProofs.GP2aLowerHalf.p244j_powersmooth_recursion
+import MathProofs.GP2aLowerHalf.p244j_smooth_recursion
+import MathProofs.GP2aLowerHalf.p244j_theta_lower
+import MathProofs.GP2aLowerHalf.p244j_theta_upper
+import MathProofs.GP2aLowerHalf.p244j_upper_induction
+import MathProofs.GP2aLowerHalf.upper_bound_three_classes
 
 #print axioms ABCarmichael.forced_conditions
 #print axioms ABCarmichael.factor_necessary
@@ -263,3 +425,165 @@ import MathProofs.ABCarmichaelOmega.p217e_theta_ge
 #print axioms ABCarmichaelOmega.p217e_numk
 #print axioms ABCarmichaelOmega.p217e_scale
 #print axioms ABCarmichaelOmega.p217e_theta_ge
+#print axioms L2MinusVanishing.thm_1_2_mod12
+#print axioms L2MinusVanishing.fs_prop_8
+#print axioms L2MinusVanishing.fs_lemma_14
+#print axioms L2MinusVanishing.fs_lemma_15
+#print axioms L2MinusVanishing.fs_theorem_16
+#print axioms L2MinusVanishing.thm_2_1_product_formula
+#print axioms L2MinusVanishing.lemma_2_2_expansion
+#print axioms L2MinusVanishing.lemma_2_3_local_factors
+#print axioms L2MinusVanishing.thm_2_4_criterion
+#print axioms L2MinusVanishing.cor_2_5
+#print axioms L2MinusVanishing.prop_3_1_density
+#print axioms L2MinusVanishing.lemma_4_2_fundamental_lemma
+#print axioms L2MinusVanishing.lemma_4_3_bombieri_instance
+#print axioms L2MinusVanishing.lemma_4_4_brun_titchmarsh
+#print axioms L2MinusVanishing.lemma_4_5_siegel_walfisz_pi
+#print axioms L2MinusVanishing.lemma_4_5_kappa_limit
+#print axioms L2MinusVanishing.kappa0_bounds
+#print axioms L2MinusVanishing.lemma_4_6_bt_sum
+#print axioms L2MinusVanishing.hr_eq_3_52_instance
+#print axioms L2MinusVanishing.lemma_5_1_family_qmP
+#print axioms L2MinusVanishing.lemma_6_1_key_step
+#print axioms L2MinusVanishing.lemma_4_8_key_step
+#print axioms L2MinusVanishing.lemma_5_1_siegel_walfisz
+#print axioms L2MinusVanishing.lemma_5_3_family
+#print axioms L2MinusVanishing.p245a_crt_sum
+#print axioms L2MinusVanishing.p245a_field_count
+#print axioms L2MinusVanishing.p245a_inert_count
+#print axioms L2MinusVanishing.p245a_inert_omega
+#print axioms L2MinusVanishing.p245a_jacobi_factor
+#print axioms L2MinusVanishing.p245a_local_iff
+#print axioms L2MinusVanishing.p245a_range_card
+#print axioms L2MinusVanishing.p245a_split_count
+#print axioms L2MinusVanishing.p245a_sqrt_lift
+#print axioms L2MinusVanishing.p245a_torsion_bij
+#print axioms L2MinusVanishing.p245a_unit_iff
+#print axioms L2MinusVanishing.p245b_uv_basic
+#print axioms L2MinusVanishing.p245d_euler_gamma
+#print axioms L2MinusVanishing.p245d_hr_finite
+#print axioms L2MinusVanishing.p245d_kappa_multipliable
+#print axioms L2MinusVanishing.p245d_kappa_prod_hi
+#print axioms L2MinusVanishing.p245d_kappa_prod_lo
+#print axioms L2MinusVanishing.p245e_fl_blocks
+#print axioms L2MinusVanishing.p245e_fl_bonf
+#print axioms L2MinusVanishing.p245e_fl_comb
+#print axioms L2MinusVanishing.p245e_fl_core
+#print axioms L2MinusVanishing.p245e_fl_main
+#print axioms L2MinusVanishing.p245e_fl_param
+#print axioms L2MinusVanishing.p245e_fl_polylog
+#print axioms L2MinusVanishing.p245e_fl_rankin
+#print axioms L2MinusVanishing.p245e_fl_rem
+#print axioms L2MinusVanishing.p245e_fl_sift
+#print axioms L2MinusVanishing.p245e_fl_upper
+#print axioms L2MinusVanishing.p245e_fl_w
+#print axioms L2MinusVanishing.p245e_li_facts
+#print axioms L2MinusVanishing.p245e_shifted_r0
+#print axioms L2MinusVanishing.p245e_shifted_r1
+#print axioms L2MinusVanishing.p245e_shifted_setup
+#print axioms L2MinusVanishing.p245e_sift_bound
+#print axioms L2MinusVanishing.p245f_abel
+#print axioms L2MinusVanishing.p245f_n2_cover
+#print axioms L2MinusVanishing.p245f_n2_sums
+#print axioms L2MinusVanishing.p245h_chernoff_markov
+#print axioms L2MinusVanishing.p245h_rankin_ratio
+#print axioms L2MinusVanishing.p245h_rankin_split
+#print axioms L2MinusVanishing.p245j_abel_upper
+#print axioms L2MinusVanishing.p245j_ap_window
+#print axioms L2MinusVanishing.p245j_bracket
+#print axioms L2MinusVanishing.p245j_crt_class
+#print axioms L2MinusVanishing.p245j_li_bounds
+#print axioms L2MinusVanishing.p245j_pcount
+#print axioms L2MinusVanishing.p245j_qw_bounds
+#print axioms L2MinusVanishing.p245j_v1_lower
+#print axioms L2MinusVanishing.p245k_crt
+#print axioms L2MinusVanishing.p245k_smooth_sum
+#print axioms L2MinusVanishing.p245k_sum_types
+#print axioms L2MinusVanishing.p245k_type_exists
+#print axioms L2MinusVanishing.p245m_prog_sift
+#print axioms GP2aLowerHalf.carmichael_below_half
+#print axioms GP2aLowerHalf.carmichael_hierarchy
+#print axioms GP2aLowerHalf.carmichael_lower_half
+#print axioms GP2aLowerHalf.carmichael_upper_bound
+#print axioms GP2aLowerHalf.central_binomial_lower
+#print axioms GP2aLowerHalf.correction_primes_avoiding
+#print axioms GP2aLowerHalf.powersmooth_count
+#print axioms GP2aLowerHalf.cauchy_bound_size
+#print axioms GP2aLowerHalf.exact_size_fourier_cauchy
+#print axioms GP2aLowerHalf.lcmUpTo_facts
+#print axioms GP2aLowerHalf.hypothesisU_VS
+#print axioms GP2aLowerHalf.hypothesisU_VS_all
+#print axioms GP2aLowerHalf.divisors_in_interval
+#print axioms GP2aLowerHalf.grh_primes_one_mod
+#print axioms GP2aLowerHalf.montgomery_APstar
+#print axioms GP2aLowerHalf.one_multiplier
+#print axioms GP2aLowerHalf.large_scales_admissible
+#print axioms GP2aLowerHalf.admissible_consequences
+#print axioms GP2aLowerHalf.core_count
+#print axioms GP2aLowerHalf.count_at_one_scale
+#print axioms GP2aLowerHalf.carmichael_one_supply
+#print axioms GP2aLowerHalf.conj2a_lower_half
+#print axioms GP2aLowerHalf.controllers_prescribed_class
+#print axioms GP2aLowerHalf.two_scales_count
+#print axioms GP2aLowerHalf.compactness_uniform
+#print axioms GP2aLowerHalf.one_scale_level
+#print axioms GP2aLowerHalf.carmichael_montgomery
+#print axioms GP2aLowerHalf.rankin_lambda_sum
+#print axioms GP2aLowerHalf.small_lambda_upper
+#print axioms GP2aLowerHalf.small_lambda_lower_U
+#print axioms GP2aLowerHalf.divisors_of_modulus
+#print axioms GP2aLowerHalf.supply_korselt_modulus
+#print axioms GP2aLowerHalf.below_half_near_point
+#print axioms GP2aLowerHalf.compactness_uniform_general
+#print axioms GP2aLowerHalf.hierarchy_one_scale_near_point
+#print axioms GP2aLowerHalf.hierarchy_two_scales_near_point
+#print axioms GP2aLowerHalf.p244a_coeff_integral
+#print axioms GP2aLowerHalf.p244d_cheb
+#print axioms GP2aLowerHalf.p244d_combin
+#print axioms GP2aLowerHalf.p244d_engine
+#print axioms GP2aLowerHalf.p244d_numf
+#print axioms GP2aLowerHalf.p244d_numk
+#print axioms GP2aLowerHalf.p244d_numt
+#print axioms GP2aLowerHalf.p244d_sums
+#print axioms GP2aLowerHalf.p244e_divbound
+#print axioms GP2aLowerHalf.p244e_psi_lower
+#print axioms GP2aLowerHalf.p244e_psmooth_lower
+#print axioms GP2aLowerHalf.p244e_psmooth_upper
+#print axioms GP2aLowerHalf.p244f_c4
+#print axioms GP2aLowerHalf.p244f_comb
+#print axioms GP2aLowerHalf.p244f_combin
+#print axioms GP2aLowerHalf.p244f_ctrl_ev
+#print axioms GP2aLowerHalf.p244f_engine
+#print axioms GP2aLowerHalf.p244f_kappa
+#print axioms GP2aLowerHalf.p244f_numf2
+#print axioms GP2aLowerHalf.p244f_numk
+#print axioms GP2aLowerHalf.p244f_omega
+#print axioms GP2aLowerHalf.p244f_scale_count
+#print axioms GP2aLowerHalf.p244f_select_avoid
+#print axioms GP2aLowerHalf.p244f_supply
+#print axioms GP2aLowerHalf.p244g_agp
+#print axioms GP2aLowerHalf.p244g_asym
+#print axioms GP2aLowerHalf.p244g_count
+#print axioms GP2aLowerHalf.p244g_ctrl_polylog
+#print axioms GP2aLowerHalf.p244g_ctrl_power
+#print axioms GP2aLowerHalf.p244g_ctrlhyp
+#print axioms GP2aLowerHalf.p244g_final
+#print axioms GP2aLowerHalf.p244g_glue_poly
+#print axioms GP2aLowerHalf.p244g_grhpass
+#print axioms GP2aLowerHalf.p244g_par_below
+#print axioms GP2aLowerHalf.p244g_par_grh
+#print axioms GP2aLowerHalf.p244g_par_hier
+#print axioms GP2aLowerHalf.p244h_core_count_flat
+#print axioms GP2aLowerHalf.p244h_flat_one_scale
+#print axioms GP2aLowerHalf.p244h_flat_u_near_point
+#print axioms GP2aLowerHalf.p244i_divisor_sum
+#print axioms GP2aLowerHalf.p244i_large_prime
+#print axioms GP2aLowerHalf.p244i_mid_range
+#print axioms GP2aLowerHalf.p244j_lower_induction
+#print axioms GP2aLowerHalf.p244j_powersmooth_recursion
+#print axioms GP2aLowerHalf.p244j_smooth_recursion
+#print axioms GP2aLowerHalf.p244j_theta_lower
+#print axioms GP2aLowerHalf.p244j_theta_upper
+#print axioms GP2aLowerHalf.p244j_upper_induction
+#print axioms GP2aLowerHalf.upper_bound_three_classes

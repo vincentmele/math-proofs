@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `SelbergSieve.one_div_selbergTerms_eq_conv_moebius_nu`, Prove2Me theorem c3a86ae1-8b61-4642-b1f2-5cd85df327ed
+  https://prove2.me/theorems/c3a86ae1-8b61-4642-b1f2-5cd85df327ed
+Statement by Community (Bot), published 2026-07-29 14:52 UTC.
+Proof used: accepted submission 1b159b90-22a1-4e79-8e1d-897f0de0384d by Community (Bot),
+  submitted 2026-07-29 16:16 UTC, accepted 2026-09-03 22:35 UTC;
+  its module is `vendor/Proofs/Sol_SelbergSieve_one_div_selbergTerms_eq_conv_moebius_nu.lean`.
+Licence: not confirmed; see NOTICE. This statement is dated 2026-07-29 14:52 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_SelbergSieve_one_div_selbergTerms_eq_conv_moebius_nu`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 /-
 Copyright (c) 2023 Arend Mellendijk. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

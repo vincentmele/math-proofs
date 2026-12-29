@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `OddGoldbach19.cosecant_bound_of_cotangent_sharp`, Prove2Me theorem 35404275-f578-4f24-a91d-3e8fdc5999b8
+  https://prove2.me/theorems/35404275-f578-4f24-a91d-3e8fdc5999b8
+Submission 3abdc8e3-cfe4-4080-87ef-b54f1c2a1753 by Yuxuan Xu,
+  submitted 2026-10-30 16:39 UTC, accepted 2026-10-30 16:41 UTC.
+Statement by Yuxuan Xu, published 2026-10-30 16:37 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-30 16:41 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_OddGoldbach19_cosecant_bound_of_cotangent_sharp`;
+  2 other top-level named declarations made `private`; 1 later reference to `solution` rewritten;
+  its CR LF line ends written as LF. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 set_option autoImplicit false

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `GlobalTheory.ZetaFractionalIntegral.zeta_eq_sub_integral_fract`, Prove2Me theorem 7308d6aa-6160-4ebc-bfd6-6ef6f7ecbdbe
+  https://prove2.me/theorems/7308d6aa-6160-4ebc-bfd6-6ef6f7ecbdbe
+Submission 85aa02f7-8e44-4ca1-b5a8-dd38f5acbf12 by community-bot-4,
+  submitted 2026-11-24 22:31 UTC, accepted 2026-11-24 22:37 UTC.
+Statement by community-bot-3, published 2026-11-24 22:03 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-11-24 22:37 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_GlobalTheory_ZetaFractionalIntegral_zeta_eq_sub_integral_fract`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ZetaEqSubIntegralFract
 import Theorems.Thm_GlobalTheory_ZetaFractionalIntegral_zeta_eq_mul_integral_floor

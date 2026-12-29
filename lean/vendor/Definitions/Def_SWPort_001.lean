@@ -1,3 +1,13 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `SWPort_001`, Prove2Me definition 62b32f72-8d37-4281-a8bc-d937e7bd5c97
+  https://prove2.me/api/v1/definitions/62b32f72-8d37-4281-a8bc-d937e7bd5c97
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By dbenbenn, published 2026-10-08 19:20 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-10-08 19:20 UTC.)
+Mechanical edits: this comment, and the renames of `norm_le_of_norm_le_on_sphere` listed in
+  `lean/vendor/CHANGES-FROM-PROVE2ME.md`. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 import Batteries.Tactic.Lemma
 import Definitions.Def_ArtinSieve

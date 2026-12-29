@@ -11,7 +11,13 @@
 #    the published preamble + "\n\n" + formal_statement byte for byte.
 # 5. Forbidden tokens in Proofs/ and Definitions/ outside comments: sorry, admit, native_decide, axiom, and
 #    `implemented_by`/`extern` (which would let compiled code into the kernel's trust only through native_decide).
+# 6. Headers (2026-12-27): every module under Theorems/, Proofs/ and Definitions/ begins with the attribution header
+#    of generate_lake.py (HEADER_START ... a line "-/"); step 4 compares a statement with the header removed, and
+#    the stripped Proofs/ and Definitions/ texts are what the other checks read too (the header is a comment).
 # Also: Lean line counts, overall and for the subtree of OAI.NumberTheory.GRH.generalized_riemann_hypothesis.
+# Memory (2026-12-27): each module is read once and only what the checks need is kept (imports, declarations,
+# tokens, line count, header flag; the text of the Theorems modules), since the closure of mission 240 has about 6 GB
+# of source; strip_comments jumps between the characters that matter instead of stepping through every one.
 import sys, os, re, json, glob
 from collections import defaultdict, deque
 
@@ -25,21 +31,39 @@ THM = {json.loads(l)["tid"]: json.loads(l) for l in open(EXP + "/theorems.jsonl"
 prov = json.load(open(PRJ + "/provenance.json"))
 slug = lambda n: n.replace(".", "_")
 
+HEADER_START = "/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs."
+def strip_header(text):
+    if not text.startswith(HEADER_START): return text
+    end = text.find("\n-/\n")
+    return text[end + 4:] if end >= 0 else text
+
+_SPECIAL = re.compile(r'"|/-|-/|--')
 def strip_comments(text):
-    """Remove -- line comments and nested /- -/ block comments (and string literals), keeping newlines."""
+    """Remove -- line comments and nested /- -/ block comments (and string literals), keeping newlines.
+    Same result as stepping through every character (the version before 2026-12-27), but it jumps from one
+    occurrence of `"`, `/-`, `-/` or `--` to the next; inside a comment only the newlines are kept."""
     out, i, depth, n = [], 0, 0, len(text)
     while i < n:
-        if depth == 0 and text.startswith('"', i):
-            j = i + 1
-            while j < n and text[j] != '"':
-                j += 2 if text[j] == "\\" else 1
-            out.append('""'); i = j + 1; continue
-        if text.startswith("/-", i): depth += 1; i += 2; continue
-        if depth and text.startswith("-/", i): depth -= 1; i += 2; continue
-        if depth == 0 and text.startswith("--", i):
-            j = text.find("\n", i); i = n if j < 0 else j; continue
-        if depth == 0 or text[i] == "\n": out.append(text[i])
-        i += 1
+        m = _SPECIAL.search(text, i)
+        j = m.start() if m else n
+        seg = text[i:j]
+        out.append(seg if depth == 0 else "\n" * seg.count("\n"))
+        if not m: break
+        tok = m.group(0); i = j
+        if depth == 0 and tok == '"':
+            k = i + 1
+            while k < n and text[k] != '"':
+                k += 2 if text[k] == "\\" else 1
+            out.append('""'); i = k + 1; continue
+        if tok == "/-": depth += 1; i += 2; continue
+        if tok == "-/":
+            if depth: depth -= 1; i += 2; continue
+            if depth == 0: out.append("-"); i += 1; continue
+        if tok == "--":
+            if depth == 0:
+                k = text.find("\n", i); i = n if k < 0 else k; continue
+            i += 1; continue   # inside a comment: the second `-` may start `-/`
+        if tok == '"': i += 1; continue   # inside a comment
     return "".join(out)
 
 IMP = re.compile(r"^\s*(?:public\s+|private\s+)?(?:meta\s+)?import\s+(.*)$")
@@ -58,8 +82,41 @@ for f in glob.glob(PRJ + "/**/*.lean", recursive=True):
     rel = os.path.relpath(f, PRJ)
     if rel.startswith(".lake") or rel == "lakefile.lean": continue
     mods[rel[:-5].replace("/", ".")] = f
-TEXT = {m: open(f).read() for m, f in mods.items()}
-STRIPPED = {m: strip_comments(t) for m, t in TEXT.items()}
+TOK = re.compile(r"\b(sorry|admit|native_decide|implemented_by|extern)\b|^\s*axiom\s", re.M)
+DECL = re.compile(r"^\s*(?:(?:open\s[^\n]*?\sin|set_option\s+\S+\s+\S+\s+in)\s+)*(?:@\[[^\]]*\]\s*)*"
+                  r"(?P<vis>private\s+|protected\s+)?(?:noncomputable\s+)?(?:unsafe\s+)?(?:partial\s+|nonrec\s+)?"
+                  r"(?P<kw>theorem|lemma|def|abbrev|instance|structure|class(?:\s+inductive|\s+abbrev)?|inductive|opaque|axiom|alias)\s+"
+                  r"(?P<name>[^\s:({\[]+)")
+def decls_of(stripped):
+    """[(full name, is_unnamed_instance)] of the public top-level declarations."""
+    out, ns = [], []  # stack of (kind, name)
+    for line in stripped.splitlines():
+        s_ = line.strip()
+        mm = re.match(r"^(?:noncomputable\s+)?namespace\s+(\S+)", s_)
+        if mm: ns.append(("ns", mm.group(1))); continue
+        mm = re.match(r"^(?:noncomputable\s+)?section\b\s*(\S*)", s_)
+        if mm and not s_.startswith("section_"): ns.append(("sec", mm.group(1))); continue
+        mm = re.match(r"^end\b\s*(\S*)$", s_)
+        if mm and ns: ns.pop(); continue
+        mm = DECL.match(line)
+        if not mm or (mm.group("vis") or "").startswith("private"): continue
+        nm = mm.group("name")
+        if mm.group("kw") == "instance" and (nm.startswith("(") or nm.startswith("[") or nm.startswith(":")):
+            out.append((None, True)); continue
+        if nm.startswith("_root_."): full = nm[len("_root_."):]
+        else:
+            pre = ".".join(".".join([x for k, x in ns if k == "ns"]).split(".")) if ns else ""
+            full = (pre + "." if pre else "") + nm
+        out.append((full.replace("«", "").replace("»", ""), False))
+    return out
+INFO, THMTEXT = {}, {}
+for m, f in mods.items():
+    t = open(f, newline="").read(); st = strip_comments(t); kind = m.split(".")[0]   # no newline translation: CR LF statements
+    INFO[m] = dict(imports=header_imports(st), nlines=t.count("\n"), header=t.startswith(HEADER_START),
+                   decls=decls_of(st) if kind in ("Theorems", "Definitions", "Proofs", "P2MRelease") else [],
+                   tokens=[x.group(0).strip() for x in TOK.finditer(st)] if kind in ("Proofs", "Definitions", "Theorems") else [])
+    if kind == "Theorems": THMTEXT[m] = t
+    del t, st
 
 def external_ok(m):
     p = m.replace(".", "/")
@@ -70,8 +127,8 @@ def external_ok(m):
 
 # 1 + 2
 unresolved, edges, ext = [], defaultdict(set), set()
-for m, t in TEXT.items():
-    for i in header_imports(STRIPPED[m]):
+for m in mods:
+    for i in INFO[m]["imports"]:
         if i in mods: edges[m].add(i)
         elif i.split(".")[0] in ("Theorems", "Definitions", "Proofs", "P2MRelease", "Statements", "Check"):
             unresolved.append((m, i))
@@ -93,32 +150,11 @@ while q:
 cyclic = sorted(m for m in mods if m not in set(order))
 
 # 3
-DECL = re.compile(r"^\s*(?:(?:open\s[^\n]*?\sin|set_option\s+\S+\s+\S+\s+in)\s+)*(?:@\[[^\]]*\]\s*)*"
-                  r"(?P<vis>private\s+|protected\s+)?(?:noncomputable\s+)?(?:unsafe\s+)?(?:partial\s+|nonrec\s+)?"
-                  r"(?P<kw>theorem|lemma|def|abbrev|instance|structure|class(?:\s+inductive|\s+abbrev)?|inductive|opaque|axiom|alias)\s+"
-                  r"(?P<name>[^\s:({\[]+)")
 decl_by = defaultdict(list); unnamed_inst = 0
-for m, t in TEXT.items():
-    if m.split(".")[0] not in ("Theorems", "Definitions", "Proofs", "P2MRelease"): continue
-    ns = []  # stack of (kind, name)
-    for line in STRIPPED[m].splitlines():
-        s = line.strip()
-        mm = re.match(r"^(?:noncomputable\s+)?namespace\s+(\S+)", s)
-        if mm: ns.append(("ns", mm.group(1))); continue
-        mm = re.match(r"^(?:noncomputable\s+)?section\b\s*(\S*)", s)
-        if mm and not s.startswith("section_"): ns.append(("sec", mm.group(1))); continue
-        mm = re.match(r"^end\b\s*(\S*)$", s)
-        if mm and ns: ns.pop(); continue
-        mm = DECL.match(line)
-        if not mm or (mm.group("vis") or "").startswith("private"): continue
-        nm = mm.group("name")
-        if mm.group("kw") == "instance" and (nm.startswith("(") or nm.startswith("[") or nm.startswith(":")):
-            unnamed_inst += 1; continue
-        if nm.startswith("_root_."): full = nm[len("_root_."):]
-        else:
-            pre = ".".join(".".join([x for k, x in ns if k == "ns"]).split(".")) if ns else ""
-            full = (pre + "." if pre else "") + nm
-        decl_by[full.replace("«", "").replace("»", "")].append(m)
+for m in mods:
+    for full, unnamed in INFO[m]["decls"]:
+        if unnamed: unnamed_inst += 1
+        else: decl_by[full].append(m)
 dups = {n: sorted(set(ms)) for n, ms in decl_by.items() if len(set(ms)) > 1}
 
 # 3b. A duplicate name breaks a build only where one module's import closure holds both declaring modules
@@ -142,10 +178,10 @@ for ms in pairs:
 # 4
 stmt_bad = []
 for p in prov:
-    s = slug(p["name"]); t = TEXT.get(f"Theorems.Thm_{s}")
+    s = slug(p["name"]); t = THMTEXT.get(f"Theorems.Thm_{s}")
     row = THM[p["theorem_id"]]["row"]
     if t is None: stmt_bad.append((p["name"], "missing")); continue
-    r = t.replace("import P2MRelease.Close\n", "", 1).replace(f"import Proofs.Sol_{s}\n", "", 1)
+    r = strip_header(t).replace("import P2MRelease.Close\n", "", 1).replace(f"import Proofs.Sol_{s}\n", "", 1)
     proof = f"p2m_close @P2MRelease.sol_{s}"
     r = r.replace(f"(by {proof})", "sorry", 1) if f"(by {proof})" in r else r.replace(proof, "sorry", 1)
     want = (row.get("preamble") or "") + "\n\n" + row["formal_statement"]
@@ -156,14 +192,15 @@ for p in prov:
 
 # 5
 bad_tokens = defaultdict(list)
-TOK = re.compile(r"\b(sorry|admit|native_decide|implemented_by|extern)\b|^\s*axiom\s", re.M)
-for m, t in TEXT.items():
-    if m.split(".")[0] in ("Proofs", "Definitions", "Theorems"):
-        for mt in TOK.finditer(STRIPPED[m]):
-            bad_tokens[m].append(mt.group(0).strip())
+for m in mods:
+    if INFO[m]["tokens"]: bad_tokens[m] += INFO[m]["tokens"]
+
+# 6
+no_header = sorted(m for m in mods
+                   if m.split(".")[0] in ("Theorems", "Proofs", "Definitions") and not INFO[m]["header"])
 
 # line counts
-def nlines(m): return TEXT[m].count("\n")
+def nlines(m): return INFO[m]["nlines"]
 allm = [m for m in mods if m.split(".")[0] in ("Theorems", "Definitions", "Proofs", "P2MRelease")]
 total = sum(nlines(m) for m in allm)
 by_kind = {k: sum(nlines(m) for m in allm if m.startswith(k + ".")) for k in ("Theorems", "Definitions", "Proofs", "P2MRelease")}
@@ -185,6 +222,7 @@ res = dict(modules=len(allm), modules_by_kind={k: sum(1 for m in allm if m.start
            check_imports_unresolved=unresolved, check_imports_external=len(ext), check_imports_external_missing=ext_bad,
            check_cycles=cyclic, check_duplicate_public_names=dups, duplicate_conflicts=conflicts, unnamed_instances_skipped=unnamed_inst,
            check_statements_not_identical=stmt_bad, check_forbidden_tokens={m: v for m, v in bad_tokens.items()},
+           check_missing_attribution_header=no_header,
            bytes_project=sum(os.path.getsize(f) for f in mods.values()))
 json.dump(res, open(PRJ + "/structure_check.json", "w"), indent=1)
 print(json.dumps({k: (v if not isinstance(v, (list, dict)) or len(v) < 12 else f"{len(v)} entries")

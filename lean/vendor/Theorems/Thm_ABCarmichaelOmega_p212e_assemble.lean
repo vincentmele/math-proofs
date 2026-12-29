@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichaelOmega.p212e_assemble`, Prove2Me theorem 82d1e9ba-6638-5968-8001-e33eecef858e
+  https://prove2.me/theorems/82d1e9ba-6638-5968-8001-e33eecef858e
+Statement by vincentmele, published 2026-12-25 00:39 UTC.
+Proof used: accepted submission 92dbe673-430b-44cb-9e3e-359694977e37 by vincentmele,
+  submitted 2026-12-25 01:07 UTC, accepted 2026-12-25 01:08 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichaelOmega_p212e_assemble.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-25 00:39 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichaelOmega_p212e_assemble`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

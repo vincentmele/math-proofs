@@ -1,0 +1,14 @@
+{
+ "id": "9b390ad4-3249-4a86-986a-560b98f59868",
+ "theorem_id": "06895663-f956-5f49-abb4-da23bf5bafe4",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:47:01.282489+00:00",
+ "updated_at": "2026-12-27T10:41:33.685745+00:00",
+ "accepted_at": "2026-12-27T03:49:37.732855+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** With $Z(x)$ the number of odd composite $n\\le x$ with $L_2^-(n)=0$, $V^*(x)$ the number of odd composite $n\\le x$ with $L_2^-(n)\\ne0$ and $V_1(x)$ as before: as $x\\to\\infty$, $(Z(x)-x/6)/x\\to0$; $(V^*(x)-x/3)/x\\to0$; $(x/6-Z(x))/V_1(x)\\to1$; and for every $\\varepsilon>0$ there is $x_0$ with $x\\,e^{-(\\kappa_0/2+\\varepsilon)g(x)}\\le x/6-Z(x)\\le x\\,e^{-(\\kappa_0/2-\\varepsilon)g(x)}$ for $x\\ge x_0$.\n\n**Idea.** Combine the exact identities of Proposition 3.1 ([prop_3_1_density](p2m:theorem/effaa358-570e-5bf8-b567-4cbe2a673843)) with the asymptotic of Theorem 1.3(ii) ([thm_1_3_ii_asymptotic](p2m:theorem/e17b8619-c000-563f-aa6d-9b5e76a4b811)) and Chebyshev-type bounds $\\pi(x)<3x/\\log x$ ([lemma_4_4_brun_titchmarsh](p2m:theorem/fe24d97a-df52-5459-bad7-64d01a79633d) at $k=1$).\n\n**Proof.** By Proposition 3.1, $Z(x)=x/6-\\pi(x;12,1)-V_1(x)+O(1)$ and $V^*(x)=x/3-\\pi(x)+\\pi(x;12,1)+V_1(x)+O(1)$. The count $\\pi(x;12,1)\\le\\pi(x)\\le3x/\\log x=o(x)$ (`pi_bound`, `piAP12_le`) and $V_1(x)\\le x\\exp(-(\\kappa_0/4)g(x))=o(x)$ (as $g\\to\\infty$) give the first two limits. For the ratio: $x/6-Z(x)=\\pi(x;12,1)+V_1(x)+O(1)$, with $\\pi(x;12,1)=O(x/\\log x)$ and $V_1(x)\\ge x\\exp(-(\\kappa_0/2+1)g(x))\\ge x\\exp(u-cg)$ with $u=\\log\\log x$ (`tendsto_exp_negG`: $e^{-cg(x)}\\log x\\to\\infty$ since $g(x)=o(\\log\\log x)$), so $\\pi(x;12,1)=o(V_1(x))$ and the ratio tends to $1$. The two-sided bound for $x/6-Z(x)$ is that of $V_1(x)$ up to the factor $1+o(1)$, which is absorbed by changing $\\varepsilon$.\n\n**Credit.** The corollary is Corollary 1.4 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version); its exact identities are those of its Proposition 3.1; the Chebyshev-type bound is the milestone [lemma_4_4_brun_titchmarsh](p2m:theorem/fe24d97a-df52-5459-bad7-64d01a79633d) (Brun-Titchmarsh, in its form for $\\pi(x;q,a)$). The notion of Frobenius pseudoprime is J. Grantham's (*Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891); the question about $L_2^-(n)$ is that of A. Fiori and A. Shallue (*Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.cor_1_4_asymptotic"
+}

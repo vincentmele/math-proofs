@@ -1,0 +1,14 @@
+{
+ "id": "f8149ecd-6428-4885-969c-ae9f45d282cc",
+ "theorem_id": "4c07ff4c-1549-5082-ae5e-f0ea06447e36",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:23.232587+00:00",
+ "updated_at": "2026-12-27T10:42:08.856998+00:00",
+ "accepted_at": "2026-12-27T01:55:42.559692+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $P$ be a decidable predicate on $\\mathbb N$, $a\\ge0$ and $3\\le t_0\\le T$ real. If $\\#\\{1\\le k\\le t:P(k)\\}\\ge a\\,t/\\log t$ for every real $t\\in[t_0,T]$, then\n$$\\sum_{\\substack{t_0<k\\le T\\\\ P(k)}}\\frac1k\\ \\ge\\ a\\,(\\log\\log T-\\log\\log t_0)-1 .$$\n\n**Idea.** Abel summation with $f(t)=1/t$, applied to the counting function $S(t)=\\#\\{k\\le t:P(k)\\}$.\n\n**Proof.** Mathlib's `sum_mul_eq_sub_sub_integral_mul` gives\n$$\\sum_{t_0<k\\le T,\\,P(k)}\\frac1k=\\frac{S(T)}T-\\frac{S(t_0)}{t_0}+\\int_{t_0}^T\\frac{S(t)}{t^2}\\,dt .$$\nHere $S(T)/T\\ge0$, and $S(t_0)\\le t_0$ gives $-S(t_0)/t_0\\ge-1$; by hypothesis the integral is at least $a\\int_{t_0}^Tdt/(t\\log t)=a(\\log\\log T-\\log\\log t_0)$.\n\n**Use.** It converts the lower bound for the counting function of sifted primes ([child on a lower bound](p2m:theorem/d05a10b2-1d9d-56a1-96c0-170f7ec77917)) into the lower bound for $\\sum1/p$ used in the proof of the upper bound for $V_1(x)$.\n\n**Credit.** The method is Abel (partial) summation, as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4.5. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245f_abel"
+}

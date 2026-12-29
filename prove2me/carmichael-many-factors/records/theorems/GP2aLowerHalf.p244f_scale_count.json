@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ba6d0bab-087b-52b6-ac8f-6fb847eb7b69",
+ "theorem_name": "GP2aLowerHalf.p244f_scale_count",
+ "theorem_title": "The count at one scale from a supply at level $\\theta$: $|\\mathcal N_R(Y)|\\ge Y^{(\\theta(1-1/B)-\\varepsilon)R}$ for $(\\log Y)^{a}\\le R\\le(\\log Y)^{a'}$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244f_scale_count (hGRH : ABCarmichael.GRHStatement) (θ B : ℝ) (hθ₀ : 1 / 2 < θ) (hθ₁ : θ < 1)\n    (hB : 1 < B) (hθB : 1 / 2 < θ * (1 - 1 / B)) (hAP : APStarB θ B) (a a' : ℝ) (ha : B - 1 < a)\n    (haa' : a ≤ a') (ε : ℝ) (hε : 0 < ε) :\n    ∃ Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∀ R : ℕ, Real.log Y ^ a ≤ (R : ℝ) → (R : ℝ) ≤ Real.log Y ^ a' →\n      Y ^ ((θ * (1 - 1 / B) - ε) * (R : ℝ)) ≤ ((ABCarmichaelOmega.exactOmegaSet 1 1 1 1 1 Y R).ncard : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume GRH and $\\mathrm{AP}^*(\\theta;B)$, with $\\frac12<\\theta<1$, $B>1$, $\\theta(1-1/B)>\\frac12$, $B-1<a\\le a'$ and $\\varepsilon>0$. There is $Y_0$ such that for every $Y\\ge Y_0$ and every integer $R$ with $(\\log Y)^{a}\\le R\\le(\\log Y)^{a'}$, the number of squarefree integers with exactly $R$ prime factors in $(\\sqrt Y,Y]$, each $p$ with $p-1\\mid n-1$ (the set $\\mathcal N_R(Y)$), is at least $Y^{(\\theta(1-1/B)-\\varepsilon)R}$. Proof (the proof of Lemma 8.4 of the source): the supply of the previous child gives $\\mathcal P$ and $M=hL_y$; Proposition 8.1 at $g=1$ with $\\eta=Y^{-\\gamma}$, $\\gamma=(\\theta(1-1/B)-\\frac12)/4$ and $R$ gives pairs $(B',I)$ with $n_{B',I}\\equiv1\\pmod{L'}$; their number is at least $(n'/R)^{R-\\kappa}/(10D(\\kappa+1)\\sqrt R)\\ge Y^{(\\theta(1-1/B)-\\varepsilon)R}$ by the arithmetic of step 7 of Theorem 6.5, and they are elements of $\\mathcal N_R(Y)$ by Korselt's criterion.",
+ "created_at": "2026-12-27T13:01:23.273162+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.one_scale_level`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

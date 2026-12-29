@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `HigherCarmichael.character_gap`, Prove2Me theorem c1a6e844-6e3d-572a-bfa1-980529c69a4c
+  https://prove2.me/theorems/c1a6e844-6e3d-572a-bfa1-980529c69a4c
+Statement by vincentmele, published 2026-12-24 16:24 UTC.
+Proof used: accepted submission 8669f7a8-bc2e-4a30-b2a1-19a7f87ebd13 by vincentmele,
+  submitted 2026-12-24 17:11 UTC, accepted 2026-12-24 17:13 UTC;
+  its module is `vendor/Proofs/Sol_HigherCarmichael_character_gap.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-24 16:24 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_HigherCarmichael_character_gap`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

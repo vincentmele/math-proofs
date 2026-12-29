@@ -1,0 +1,14 @@
+{
+ "id": "5592ea27-e245-4e00-9e6c-6f46360678dd",
+ "theorem_id": "6f731b2f-2a47-5c46-8217-da82327951a6",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:31:58.932851+00:00",
+ "updated_at": "2026-12-27T10:42:18.736811+00:00",
+ "accepted_at": "2026-12-27T03:34:43.77115+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There are $w_1,x_1$ such that for $x\\ge x_1$ and $w_1\\le w\\le\\mathcal L=\\log\\log x$ with $\\log P_w\\le\\mathcal L/2$: $V_1(x)\\ge\\frac{x}{4q\\varphi(M)\\log x}\\sum_{m\\in\\langle\\mathcal P_w\\rangle,\\,m\\le x^{1/3},\\,m\\equiv1\\,(4)}1/m$.\n\n**Idea.** Count the integers $n=qmP$ of the family of Lemma 5.1 ([lemma_5_1_family_qmP](p2m:theorem/0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7)): for each $m$ in the sum, every prime $P>\\sqrt x$ in the right class modulo $M$ gives an $n\\le x$ in the counted set (composite, $n\\equiv1\\pmod{12}$, $L_2^-(n)\\ne0$).\n\n**Proof.** The class of $P$ modulo $M$ is given by [p245j_crt_class](p2m:theorem/1cb0cddd-5806-5eb0-9cd1-7d232dbe6d73); the number of primes $P$ in it with $\\sqrt x<P\\le x/(qm)$ is at least $x/(qm\\cdot4\\varphi(M)\\log x)$ by [p245j_pcount](p2m:theorem/5c48379d-8142-538b-a2f7-c1a9dbd7a206) (with $M\\le\\log x$ since $\\log P_w\\le\\mathcal L/2$, and $x/(qm)\\ge x^{3/5}$ since $m\\le x^{1/3}$ and $q\\le2w$ is small), and $q$ is in $(w,2w]$ by [p245j_qw_bounds](p2m:theorem/5a312c71-cdbe-572c-ab7b-21eedd06b907). Distinct pairs $(m,P)$ give distinct $n$, since $P$ is the only prime factor of $n=qmP$ above $\\sqrt x$ (the primes of $m$ and $q$ are below $x^{1/3}$ or $2w$). Summing over $m$ gives the stated inequality.\n\n**Use.** Child of Proposition 5.3 ([prop_5_3_lower](p2m:theorem/ccbb515a-1781-5bff-8f09-3e09d3bafc86)).\n\n**Credit.** The family and the counting are from Section 5 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version); the notion of Frobenius pseudoprime is J. Grantham's (*Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891); the question about $L_2^-(n)$ is that of A. Fiori and A. Shallue (*Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_v1_lower"
+}

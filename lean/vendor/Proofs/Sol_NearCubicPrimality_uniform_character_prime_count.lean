@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `NearCubicPrimality.uniform_character_prime_count`, Prove2Me theorem 3faa251d-94bd-5d76-b22c-6dbba600cdfb
+  https://prove2.me/theorems/3faa251d-94bd-5d76-b22c-6dbba600cdfb
+Submission 47166142-465c-4ecf-9a91-70c44c56d473 by Chengu Wang,
+  submitted 2026-12-20 07:38 UTC, accepted 2026-12-20 07:48 UTC.
+Statement by Chengu Wang, published 2026-12-20 07:28 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-20 07:48 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_NearCubicPrimality_uniform_character_prime_count`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Theorems.Thm_NearCubicPrimality_uniform_character_theta_count
 import Mathlib.NumberTheory.AbelSummation
 

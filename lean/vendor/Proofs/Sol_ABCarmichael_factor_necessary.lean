@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.factor_necessary`, Prove2Me theorem 38196c90-a743-5aeb-9e9a-8e1966192215
+  https://prove2.me/theorems/38196c90-a743-5aeb-9e9a-8e1966192215
+Submission 05552171-cb8f-4522-8497-8a2ab0d077b1 by vincentmele,
+  submitted 2026-12-22 21:23 UTC, accepted 2026-12-22 21:24 UTC.
+Statement by vincentmele, published 2026-12-22 20:38 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-22 21:24 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_factor_necessary`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 open Real Filter

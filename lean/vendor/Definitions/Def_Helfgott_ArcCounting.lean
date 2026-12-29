@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Helfgott_ArcCounting`, Prove2Me definition d8f281fd-86ea-4bd4-9242-bb2be9fd3b1b
+  https://prove2.me/api/v1/definitions/d8f281fd-86ea-4bd4-9242-bb2be9fd3b1b
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By raresbuhai, published 2026-10-04 23:08 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-10-04 23:08 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Definitions.Def_Helfgott_Smoothings
 import Definitions.Def_Helfgott_WeightedCounting
 import Definitions.Def_Helfgott_PrimePowerRemoval

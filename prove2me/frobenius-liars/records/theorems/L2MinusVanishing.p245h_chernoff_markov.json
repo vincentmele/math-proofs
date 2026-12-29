@@ -1,0 +1,21 @@
+{
+ "theorem_id": "0a7e7149-27a1-596c-9cc4-6689fc25d5a1",
+ "theorem_name": "L2MinusVanishing.p245h_chernoff_markov",
+ "theorem_title": "Markov's inequality for the random set of primes",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245h_chernoff_markov (Y w c : ℝ) (hw : 0 ≤ w) (hc : 0 < c) :\n    ∑ R ∈ (primesIcc5 Y).powerset, (if VR R < c then rhoR Y R else 0) ≤\n      c ^ w * ∏ ℓ ∈ primesIcc5 Y, (1 + (((1 - 2 / ((ℓ : ℝ) - 1)) ^ (-w) - 1) / ℓ)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For $w\\ge0$ and $c>0$: $\\sum_{R\\subseteq[5,Y],\\ V_R<c}\\varrho(R)\\le c^{w}\\prod_{5\\le\\ell\\le Y}\\bigl(1+(x_\\ell-1)/\\ell\\bigr)$ with $x_\\ell=(1-2/(\\ell-1))^{-w}$ (Markov's inequality for $V_R^{-w}$, and the product formula for the expectation of a product of independent factors).",
+ "created_at": "2026-12-27T03:06:19.810237+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_4_10_chernoff`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

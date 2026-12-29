@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.least_exact_omega_parity`, Prove2Me theorem 99411dd7-cea0-56e7-95b2-ac1586212371
+  https://prove2.me/theorems/99411dd7-cea0-56e7-95b2-ac1586212371
+Submission 52aecd00-58d3-4a56-8534-dc4da9bf77aa by vincentmele,
+  submitted 2026-12-25 04:42 UTC, accepted 2026-12-25 04:47 UTC.
+Statement by vincentmele, published 2026-12-25 04:32 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 04:47 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_least_exact_omega_parity`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

@@ -1,0 +1,187 @@
+== A. Lemma 3.1: the constants of the proof ==
+PASS    A1 1/(1-1/4) = 4/3 (so s <= 4 rho/3 for rho <= 1/4)
+PASS    A2 (4/3)*rho/(3 eta) <= 4/9 for rho <= eta
+PASS    A3 1/(2(1-4/9)) = 9/10
+PASS    A4 1/(9 (3/4)^2) = 16/81 < 1/5
+PASS    A5 (1+r)/2 <= r for r in [1, 100]
+PASS    A6 R - kappa = m - ceil(kappa/2), all m <= 50, kappa <= 60
+PASS    A7 log|1+v| <= Re v + |v|^2 for 20000 random |v| <= 4/9
+control fails as required: A-c1 log|1+v| <= Re v (drop the square term)
+control fails as required: A-c2 1/(9(1-rho)^2) < 1/5 at rho = 1/2 (needs rho <= 1/4)
+control fails as required: A-c3 (4/3) rho/(3 eta) <= 4/9 with rho = 2 eta
+== B. Lemma 3.1: test instances (Remark 3.2) ==
+      control set 1 zeta=+1: ratio to the bound 410.8
+      control set 1 zeta=-1: ratio to the bound 0.8335
+      control set 1 zeta=random: ratio to the bound 148.3
+   set 1: n'=4000 m=8 kappa=4 eta=0.0800 rho=0.00200 m^2/(5eta^2 n')=0.500
+      control set 2 zeta=+1: ratio to the bound 2.480 e4
+      control set 2 zeta=-1: ratio to the bound 2.643
+      control set 2 zeta=random: ratio to the bound 446.4
+   set 2: n'=8000 m=10 kappa=6 eta=0.0500 rho=0.00125 m^2/(5eta^2 n')=1.000
+   set 3: n'=2000 m=6 kappa=3 eta=0.3333 rho=0.00300 m^2/(5eta^2 n')=0.032
+      control set 4 zeta=+1: ratio to the bound 0.4415
+      control set 4 zeta=-1: ratio to the bound 5.541 e-8
+      control set 4 zeta=random: ratio to the bound 0.0002326
+   set 4: n'=1000 m=50 kappa=7 eta=0.1000 rho=0.05000 m^2/(5eta^2 n')=50.000
+      control set 5 zeta=+1: ratio to the bound 2.018 e-39
+      control set 5 zeta=-1: ratio to the bound 6.753 e-49
+      control set 5 zeta=random: ratio to the bound 2.608 e-44
+   set 5: n'=400 m=100 kappa=10 eta=0.2500 rho=0.25000 m^2/(5eta^2 n')=80.000
+      control set 6 zeta=+1: ratio to the bound 2.471 e8
+      control set 6 zeta=-1: ratio to the bound 12.72
+      control set 6 zeta=random: ratio to the bound 4.954 e5
+   set 6: n'=20000 m=16 kappa=10 eta=0.0400 rho=0.00080 m^2/(5eta^2 n')=1.600
+      control set 7 zeta=+1: ratio to the bound 6.067 e12
+      control set 7 zeta=-1: ratio to the bound 2.112 e4
+      control set 7 zeta=random: ratio to the bound 1.048 e8
+   set 7: n'=50000 m=20 kappa=12 eta=0.0300 rho=0.00040 m^2/(5eta^2 n')=1.778
+      control set 8 zeta=+1: ratio to the bound 2.734 e8
+      control set 8 zeta=-1: ratio to the bound 2.734 e8
+      control set 8 zeta=random: ratio to the bound 2.734 e8
+   set 8: n'=10000 m=12 kappa=0 eta=0.0500 rho=0.00120 m^2/(5eta^2 n')=1.152
+      control set 9 zeta=+1: ratio to the bound 1.707 e3
+      control set 9 zeta=-1: ratio to the bound 0.5922
+      control set 9 zeta=random: ratio to the bound 19.89
+   set 9: n'=6000 m=9 kappa=5 eta=0.0600 rho=0.00150 m^2/(5eta^2 n')=0.750
+   instances meeting the hypotheses: 243; above the bound: 0; largest ratio to the bound: 0.14610795086907752518 (set 3 ones-zeros zeta=+1)
+   control z_i = 1: 16 of 24 instances exceed the bound; in the sets with m^2/(5 eta^2 n') <= 2: 16 of 18
+PASS    B1 Lemma 3.1 holds on every instance meeting its hypotheses
+PASS    B2 the counts quoted in Remark 3.2: 243 instances, largest ratio 0.146
+PASS    B3 the control count quoted in Remark 3.2: 16 of the 18 instances with m^2/(5 eta^2 n') <= 2
+control fails as required: B-c1 control z_i = 1 stays within the bound in the sets with m^2/(5 eta^2 n') <= 2
+== C. Proposition 4.1 and Step 6 of Theorem 6.5: constants ==
+PASS    C1 3/20 - 1/40 - 1/40 = 1/10
+PASS    C2 1.2 * 1.5 * (pi/6)^(1/2)/100 = 0.0130... <= 1/40
+PASS    C3 exp(0.18) <= 1.2
+PASS    C4 -log(1-t) <= 2t on [0, 1/2] (grid of 10^4)
+PASS    C5 (4/3)*5*eta^2 <= 1 at eta = 1/4
+PASS    C6 3 kappa + 9 eta kappa <= 6 kappa for eta <= 1/3
+PASS    C7 max_k (k+1) 0.71^(k/2) = 2.548... at k = 5, <= 3
+PASS    C8 0.71^(1/2) = 0.8426... <= exp(-1/6) = 0.8464...
+PASS    C9 0.71^2 = 0.5041 >= 0.5002
+PASS    C10 ceil(6 log 300) = 35
+PASS    C11 m = R - floor(k/2) >= 3R/4 when R >= 2k (all R <= 400)
+PASS    C12 rho(1-rho)N >= 3m/4 when rho <= 1/4, N >= n' (pi/(8*3m/4) = pi/(6m))
+control fails as required: C-c1 3/20 - 1/20 - 1/20 = 1/10 (class terms 1/20 each)
+control fails as required: C-c2 1.2 * 1.5 * (pi/6)^(1/2)/100 <= 1/100
+control fails as required: C-c3 m >= 3R/4 when only R >= k
+== D. Lemma 6.3 and Lemma 6.4: numbers ==
+PASS    D1 6 log(4500) + 1 <= 52
+PASS    D2 300 * 15 = 4500
+PASS    D3 6 lambda + 52 <= 7 lambda for lambda >= 52
+PASS    D4 18 * 7^2 = 882
+PASS    D5 3 kappa <= eta N <= N/4 gives n' >= 3N/4 >= 9 kappa
+PASS    D6 gamma = (1/2-1/B)/4: 1-1/B = 1/2+4gamma, 0<gamma<1/8, 6(1/B+2gamma) = 3/2+3/B > 1, exponents of Lemma 6.3 (B = 2.01..40)
+control fails as required: D-c1 with gamma = (1/2-1/B)/2 the exponent 1-1/B-2gamma still exceeds 1/2
+== E. Exponent algebra ==
+   nu = 0.55  log x = 1. e10  u log u/log Y = 0.370625  (1 - nu = 0.45)
+   nu = 0.55  log x = 1. e40  u log u/log Y = 0.422171  (1 - nu = 0.45)
+   nu = 0.55  log x = 1. e160  u log u/log Y = 0.441079  (1 - nu = 0.45)
+   nu = 0.75  log x = 1. e10  u log u/log Y = 0.139085  (1 - nu = 0.25)
+   nu = 0.75  log x = 1. e40  u log u/log Y = 0.211843  (1 - nu = 0.25)
+   nu = 0.75  log x = 1. e160  u log u/log Y = 0.237819  (1 - nu = 0.25)
+   nu = 0.95  log x = 1. e10  u log u/log Y = -0.092456  (1 - nu = 0.05)
+   nu = 0.95  log x = 1. e40  u log u/log Y = 0.001514  (1 - nu = 0.05)
+   nu = 0.95  log x = 1. e160  u log u/log Y = 0.034559  (1 - nu = 0.05)
+PASS    E1 u log u/log Y within 0.03 of 1 - nu at log x = 10^160
+control fails as required: E-c1 u log u/log Y within 0.03 of nu (the wrong exponent) at log x = 10^160
+PASS    E2 Prop 5.2: u log u = (1/B + o(1)) log Y; Remark 5.3: Pi*(sqrt Y) exponent (1-1/B)/2 (log Y = 10^200)
+PASS    E3 Prop 5.2: 1 - 1/B - c'/2 - 1/2 >= 2c' - c'/2 > 0 for c' = (1/2-1/B)/2
+PASS    E4 log Y = (log x)^(1-nu) and (log Y)^(A-1) = k, A = 1/(1-nu)
+PASS    E5 the choice of tau in the proof of Theorem 1.4 (20000 random cases)
+control fails as required: E-c2 tau = A_- - B + 0.1 keeps B - 1 + tau <= A_- - 1
+PASS    E6 the cover of I in the proof of Theorem 1.2 (102000 points)
+control fails as required: E-c3 the same with h = eps (instead of eps/2) gives b_i - eps/4 >= nu - eps
+PASS    E7 the exponent of Step 7 (100000 random B > 2, eps < 1/2)
+control fails as required: E-c4 the same with 1 - 1/B - eps/2 on the right
+PASS    E8 A(1 - sigma) = 1 - A eps/2, 0 < sigma < 1 (1000 random A > 1, eps < 1/A)
+PASS    E9 1/log(1/0.71) = 2.92 >= 2.9; 2.9(1/2 - 2*0.07) > 1; 15*9 = 135
+control fails as required: E-c5 2.9(1/2 - 2 eps) > 1 at eps = 0.1
+PASS    E10 Remark 8.5: exponent 2 - 1/nu, gap (1-nu)^2/nu, A - 1 > 2 iff nu > 2/3
+PASS    E11 phi(n) >= sqrt(n/2), n <= 10^6
+control fails as required: E-c6 phi(n) >= sqrt(n), n <= 10^6
+== F. Census recount (Section 9) for Y = 2^16, 2^20, 2^24 ==
+   2^16 B=1.5 y=36 Dall=2419 Deven=1654 N=493 M=516.6 M0=367.9 N/M=0.9543 N/M0=1.3400 logN/logY=0.5591  agrees with the logs
+   2^16 B=2.0 y=122 Dall=13044 Deven=8027 N=1999 M=2013.2 M0=1676.6 N/M=0.9930 N/M0=1.1923 logN/logY=0.6853  agrees with the logs
+   2^16 B=2.5 y=409 Dall=27652 Deven=15847 N=3574 M=3610.0 M0=3243.9 N/M=0.9900 N/M0=1.1017 logN/logY=0.7377  agrees with the logs
+   2^16 B=3.0 y=1364 Dall=39751 Deven=21907 N=4769 M=4783.6 M0=4449.1 N/M=0.9969 N/M0=1.0719 logN/logY=0.7637  agrees with the logs
+   2^20 B=1.5 y=51 Dall=15883 Deven=10985 N=2654 M=2709.9 M0=1892.6 N/M=0.9794 N/M0=1.4023 logN/logY=0.5687  agrees with the logs
+   2^20 B=2.0 y=192 Dall=117225 Deven=73505 N=14630 M=14663.5 M0=11977.9 N/M=0.9977 N/M0=1.2214 logN/logY=0.6918  agrees with the logs
+   2^20 B=2.5 y=715 Dall=295600 Deven=173472 N=31414 M=31444.2 M0=27765.9 N/M=0.9990 N/M0=1.1314 logN/logY=0.7470  agrees with the logs
+   2^20 B=3.0 y=2664 Dall=488476 Deven=271454 N=46736 M=46768.1 M0=43093.0 N/M=0.9993 N/M0=1.0845 logN/logY=0.7756  agrees with the logs
+   2^24 B=1.5 y=67 Dall=90425 Deven=64678 N=13050 M=13161.6 M0=9074.5 N/M=0.9915 N/M0=1.4381 logN/logY=0.5697  agrees with the logs
+   2^24 B=2.0 y=276 Dall=984545 Deven=627252 N=103685 M=104134.6 M0=83613.0 N/M=0.9957 N/M0=1.2401 logN/logY=0.6942  agrees with the logs
+   2^24 B=2.5 y=1128 Dall=3090879 Deven=1823318 N=274755 M=275036.7 M0=239262.6 N/M=0.9990 N/M0=1.1483 logN/logY=0.7528  agrees with the logs
+   2^24 B=3.0 y=4603 Dall=5808855 Deven=3269234 N=465109 M=465524.7 M0=425588.3 N/M=0.9991 N/M0=1.0929 logN/logY=0.7845  agrees with the logs
+PASS    F1 PARI/GP recount agrees with the committed logs in all 12 rows (z, Dall, Deven, N exactly; M, M0 to 0.06)
+   control 2^16 B=2.0 without the prime 3: N=746 (true 1999)
+   control 2^16 B=3.0 without the prime 3: N=2134 (true 4769)
+   control 2^20 B=2.0 without the prime 3: N=5346 (true 14630)
+   control 2^20 B=3.0 without the prime 3: N=20662 (true 46736)
+control fails as required: F-c1 the recount without the prime 3 still agrees with the logs
+PASS    F2 model M0 (no local factors) is off by more than 5% in every recounted row
+== G. Table 1: derived columns and summary claims (counts from the committed logs) ==
+PASS    G1 floor((log Y)^B) and the quoted ratios N/M, N/M0, log N/log Y of Table 1 (14 rows)
+   u = log Y/log y ranges over [1.758, 5.177]
+PASS    G2 u <= 5.2 in every row
+PASS    G3 N/M within 0.25% of 1 from Y = 2^28 on
+PASS    G4 N/M within 0.1% of 1 from Y = 2^28 on for B >= 2
+PASS    G5 B = 1.5: N/M = 0.9976, 0.9987, 0.9992 at 2^28, 2^32, 2^36
+   N/M0 ranges over [1.0845, 1.5389]
+PASS    G6 M0 off by 8 to 54 per cent
+PASS    G7 log N/log Y > 1 - 1/B in every row
+control fails as required: G-c1 N/M within 0.1% of 1 from 2^28 on for every B (B = 1.5 included)
+control fails as required: G-c2 N/M within 0.25% of 1 already at Y = 2^20
+== H. Version 2: the exponents and constants of Sections 2, 8, 9 and 10 ==
+   bad tuples <= 0.277870, forbidden set <= 0.054663, sum 0.332533 (1/3 = 0.333333); with 60: 0.333444
+PASS    H1 Lemma 2.7: (3/2)/(18*0.2999) = 0.2778..., 1/(61*0.2999) = 0.0546..., sum 0.3325... < 1/3
+control fails as required: H-c1 Lemma 2.7 with 60 in place of 61 (the sum stays below 1/3)
+PASS    H2 delta = 0.2844 > 15/(32 sqrt e) = 0.28431...; delta < 1/2 - 2 gamma; 2/(1-4 gamma) = 2.083... < 1/delta = 3.516...
+control fails as required: H-c2 the interval for c2 is non-empty with delta = 1/2 (the level-1/2 controller)
+   Thm 1.3: nu = 0.55  grid best 0.09015  1 - 1/(2nu) = 0.09091
+   Thm 1.3: nu = 0.60  grid best 0.16608  1 - 1/(2nu) = 0.16667
+   Thm 1.3: nu = 0.70  grid best 0.28535  1 - 1/(2nu) = 0.28571
+   Thm 1.3: nu = 0.80  grid best 0.37477  1 - 1/(2nu) = 0.37500
+   Thm 1.3: nu = 0.90  grid best 0.44429  1 - 1/(2nu) = 0.44444
+   Thm 1.3: nu = 0.95  grid best 0.47356  1 - 1/(2nu) = 0.47368
+PASS    H3 Theorem 1.3: the grid over (8.1) approaches 1 - 1/(2 nu) from below (six values of nu)
+control fails as required: H-c3 Theorem 1.3's constraints admit parameters at nu = 0.45
+   Thm 1.6 (two scales): theta = 0.60 nu = 0.5492 grid best 0.18883 c_theta = 0.18966
+   Thm 1.6 (two scales): theta = 0.60 nu = 0.6439 grid best 0.32321 c_theta = 0.32353
+   Thm 1.6 (two scales): theta = 0.60 nu = 0.7386 grid best 0.42258 c_theta = 0.42308
+   Thm 1.6 (two scales): theta = 0.60 nu = 0.8333 grid best 0.49979 c_theta = 0.50000
+   Thm 1.6 (two scales): theta = 0.75 nu = 0.4667 grid best 0.17672 c_theta = 0.17857
+   Thm 1.6 (two scales): theta = 0.75 nu = 0.5333 grid best 0.31128 c_theta = 0.31250
+   Thm 1.6 (two scales): theta = 0.75 nu = 0.6000 grid best 0.41585 c_theta = 0.41667
+   Thm 1.6 (two scales): theta = 0.75 nu = 0.6667 grid best 0.49946 c_theta = 0.50000
+   Thm 1.6 (two scales): theta = 0.90 nu = 0.4067 grid best 0.16829 c_theta = 0.17073
+   Thm 1.6 (two scales): theta = 0.90 nu = 0.4563 grid best 0.30165 c_theta = 0.30435
+   Thm 1.6 (two scales): theta = 0.90 nu = 0.5060 grid best 0.41017 c_theta = 0.41176
+   Thm 1.6 (two scales): theta = 0.90 nu = 0.5556 grid best 0.49911 c_theta = 0.50000
+PASS    H4a c_theta is continuous at 1/(2 theta) (value 1/2) and vanishes at 1/(1 + 2 theta)
+PASS    H4b Theorem 1.6 (two scales): the grid over (8.2) approaches c_theta from below (12 cases)
+control fails as required: H-c4 the constraints (8.2) admit parameters at nu = 1/(1 + 2 theta) - 0.01 (theta = 0.75)
+PASS    H5 branch 1 of Theorem 1.6: feasible iff nu > 1/(2 theta); its B exceed 2 theta/(2 theta - 1) > 2 theta
+   theta = 0.90 nu = 0.45: passengers' B1 < 1.4709, 2 theta = 1.80
+control fails as required: H-c5 the passengers of branch 2 always have B1 > 2 theta (so that Lemma 5.6, as stated, would apply to them)
+   Thm 1.8: nu = 0.35 grid best 0.06833 (3nu-1)/(2nu) = 0.07143
+   Thm 1.8: nu = 0.40 grid best 0.24784 (3nu-1)/(2nu) = 0.25000
+   Thm 1.8: nu = 0.45 grid best 0.38734 (3nu-1)/(2nu) = 0.38889
+   Thm 1.8: nu = 0.50 grid best 0.49887 (3nu-1)/(2nu) = 0.50000
+PASS    H7 Theorem 1.8: the grid over (8.3) approaches (3 nu - 1)/(2 nu) from below (four values)
+control fails as required: H-c6 the constraints (8.3) admit parameters at nu = 0.33 < 1/3
+   Thm 1.9: nu = 0.01 grid min 0.67000 2/(3-nu) = 0.66890
+   Thm 1.9: nu = 0.25 grid min 0.72750 2/(3-nu) = 0.72727
+   Thm 1.9: nu = 0.50 grid min 0.80000 2/(3-nu) = 0.80000
+   Thm 1.9: nu = 0.75 grid min 0.89000 2/(3-nu) = 0.88889
+   Thm 1.9: nu = 0.95 grid min 0.97625 2/(3-nu) = 0.97561
+PASS    H8a Theorem 1.9: 1 - s = t + s = 1 - t + nu(t + s) = 2/(3 - nu) exactly (five rational nu)
+PASS    H8b Theorem 1.9: no grid choice of (s, t) beats 2/(3 - nu)
+control fails as required: H-c7 the same balance with sigma = 1 (no Rankin bound) gives an exponent below 1
+PASS    H8c values: 2/(3 - 1/2) = 0.8; 1 - 1/1.4 = 0.286; 1 - 1/1.8 = 0.444
+PASS    H9 Remark 10.6: nu + 2 nu (1 - sigma) = 1 exactly at sigma = (3 nu - 1)/(2 nu); (3/4)(1/4) = 3/16
+PASS    H10 Lemma 5.6: 1 - theta/B > 1/2 for B > 2 theta (grid); (3/8)(5/6) = 5/16 >= 1/5
+PASS    Z every check of groups A-H ran (60 checks, 24 controls before this line)
+== summary ==
+checks: 61 pass, 0 fail; controls: 24 of 24 fail as required
+total failures: 0

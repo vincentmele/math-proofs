@@ -1,0 +1,20 @@
+{
+ "theorem_id": "2c5c9f6c-f57f-59be-ae35-f54d8876f2e7",
+ "theorem_name": "GP2aLowerHalf.p244g_ctrl_polylog",
+ "theorem_title": "The hypotheses of Proposition 8.1 at a polylogarithmic modulus",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_ctrl_polylog (C₁ X₀ γ C B ρ : ℝ) (hC₁ : 1 ≤ C₁) (hγ₀ : 0 < γ) (hγ₁ : γ ≤ 1 / 4)\n    (hC : 0 ≤ C) (hB : 1 < B) (hρ : 1 < ρ) (hρB : B < ρ + 1) :\n    ∃ ℓ₀ : ℝ, ∀ Y : ℝ, 0 < Y → ℓ₀ ≤ Real.log Y → ∀ (P : Finset ℕ) (M R : ℕ),\n      (∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y) → Y ^ (1 / 2 + 3 * γ) ≤ P.card →\n      1 ≤ M → (∀ p ∈ P, (p - 1) ∣ M) → Real.log M ≤ C * Real.log Y ^ B →\n      Real.log Y ^ ρ ≤ R → (R : ℝ) ≤ Real.log Y ^ ρ + 1 →\n      CtrlHyp C₁ X₀ Y (Y ^ (-γ)) P M R ∧ (ctrlKappa Y (Y ^ (-γ)) P.card : ℝ) ≤ 7 * Real.log Y ∧\n        Real.log (ctrlD Y (Y ^ (-γ)) P.card M) ≤ C * Real.log Y ^ B + 7 * Real.log Y ^ 2 := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The hypotheses of Proposition 8.1 at a scale whose modulus and number of factors are powers of $\\log Y$. Let $C_1\\ge1$, $0<\\gamma\\le\\frac14$, $C\\ge0$, $B>1$, $\\rho>1$, $B<\\rho+1$. There is $\\ell_0$ such that for all $Y>0$ with $\\log Y\\ge\\ell_0$, all sets $\\mathcal P$ of primes in $(\\sqrt Y,Y]$ with $|\\mathcal P|\\ge Y^{1/2+3\\gamma}$, all $M\\ge1$ with $p-1\\mid M$ ($p\\in\\mathcal P$) and $\\log M\\le C(\\log Y)^B$, and all $R\\in\\mathbb N$ with $(\\log Y)^\\rho\\le R\\le(\\log Y)^\\rho+1$: `CtrlHyp C₁ X₀ Y (Y^(-γ)) P M R`, $\\kappa\\le7\\log Y$ and $\\log D\\le C(\\log Y)^B+7(\\log Y)^2$. Proof idea: the child `p244g_ctrlhyp`; every left side is a power of $\\log Y$, every right side a power of $Y$, except (C4), where $\\rho+1>\\max(B,2)$.",
+ "created_at": "2026-12-27T13:02:06.931186+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.below_half_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

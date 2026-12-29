@@ -1,0 +1,14 @@
+{
+ "id": "65a4bdc8-cf29-456c-8919-80a5e4c173ed",
+ "theorem_id": "58a0d2a5-b8f3-582e-b8d9-e63805cbacfe",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:11:24.82398+00:00",
+ "updated_at": "2026-12-27T13:14:10.962384+00:00",
+ "accepted_at": "2026-12-27T13:14:10.962384+00:00",
+ "vote_count": 0,
+ "explanation": "**Trimming the controllers.** **Statement.** Let $Y\\ge16$, $P$ primes in $(\\sqrt Y,Y]$, $M\\ge1$ with $p-1\\mid M$ for $p\\in P$, and primes $q_1,\\dots,q_\\kappa\\in(0.55Y,0.95Y)$ none dividing $M$. If at most $\\omega$ elements of $P$ divide $M$ and $n'+2\\kappa+\\omega\\le|P|$, there is $P'\\subseteq P$ with $n'$ elements, no $q_j$ in it, such that $L'=\\operatorname{lcm}(M,q_1-1,\\dots,q_\\kappa-1)$ satisfies $1\\le L'\\le MY^{\\kappa}$, and every $r\\in P'$ and every $q_j$ is prime to $L'$ with $r-1\\mid L'$, $q_j-1\\mid L'$.\n\n**Proof.** Remove from $P$ the $q_j$, the primes dividing some $q_j-1$ (at most one for each $j$, since $0<q_j-1<Y$ has at most one prime factor above $\\sqrt Y$) and the primes dividing $M$; at least $n'$ primes remain. A prime dividing $L'$ divides $M$ or some $q_j-1$ (as $L'\\mid M\\prod(q_j-1)$), which excludes the remaining primes of $P$; and $q_i\\nmid q_j-1$ for $j\\ne i$ because $0<q_j-1<0.95Y<2q_i$ forces $q_j-1=q_i$, impossible by parity. This is Steps 3 and 4 of the proof of Proposition 8.1 (and Steps 4 and 5(a) of Theorem 6.5), as in `p244d_combin`.\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the method is that of A. Granville with Claude (arXiv:2612.25606, Section 2), as in the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), whose lemmas are already on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244f_combin"
+}

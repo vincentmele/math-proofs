@@ -1,0 +1,21 @@
+{
+ "theorem_id": "0b8a03c5-4d71-5315-98e9-572e31cbef23",
+ "theorem_name": "L2MinusVanishing.p245e_fl_param",
+ "theorem_title": "The choice of the block parameters",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_fl_param (κ α A₁ c₁ : ℝ) (hκ : 0 < κ) (hα : 0 < α) (hα1 : α ≤ 1) (hA₁ : 1 ≤ A₁)\n    (hc₁ : 1 ≤ c₁) :\n    ∃ u₀ : ℝ, 3 ≤ u₀ ∧ ∀ u : ℝ, u₀ ≤ u → ∃ k m : ℕ, 2 ≤ k ∧ Even m ∧ 0 < m ∧\n      (m : ℝ) * (1 + 4 / 2 ^ k) ≤ α * u - α * u / (2 * Real.log u) ∧\n      Real.exp 1 * (k * c₁) / m ≤ 1 / 2 ∧\n      Real.exp 1 * (4 * Real.exp (A₁ * (k * c₁)) * (Real.exp 1 * (k * c₁) / m) ^ m) ≤\n        Real.exp (-α * u * (Real.log u - Real.log (Real.log (3 * u)) - Real.log (κ / α) - 2)) ∧\n      Real.exp (-α * u * (Real.log u - Real.log (Real.log (3 * u)) - Real.log (κ / α) - 2)) ≤ 1 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "The choice of the block parameters (pure real analysis). Let $\\kappa,\\alpha>0$, $\\alpha\\le1$, $A_1,c_1\\ge1$. There is $u_0\\ge3$ such that for every $u\\ge u_0$ there are integers $k\\ge2$ and $m>0$ even with: the sieve level $m(1+4/2^k)\\le\\alpha u-\\alpha u/(2\\log u)$; $r=e\\,kc_1/m\\le\\frac12$; $e\\cdot4e^{A_1kc_1}r^m\\le\\exp\\{-\\alpha u(\\log u-\\log\\log3u-\\log(\\kappa/\\alpha)-2)\\}$; and the right side is at most $1$. One takes $k=\\lceil\\log_2\\log u\\rceil+2$ and $m=2\\lceil\\alpha u(1-2/\\log u)/2\\rceil$; the term $\\alpha u\\log\\log 3u$ of the target absorbs $m\\log(ekc_1)=O(u\\log\\log\\log u)$.",
+ "created_at": "2026-12-27T01:37:51.381653+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.p245e_fl_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "15daf53b-4d6c-448a-89d8-78ad043e9128",
+ "theorem_id": "c0c02283-7471-51b5-8d56-ed74cad8be9b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:25:32.403681+00:00",
+ "updated_at": "2026-12-27T01:37:52.886889+00:00",
+ "accepted_at": "2026-12-27T01:37:52.886889+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nFor a non-empty finite set $\\mathcal P$, $D,\\eta$, $L'$, $0<\\rho\\le\\frac12$, $q_1,\\dots,q_\\kappa$, with at most $K$ exceptional characters and $\\sqrt{\\pi/(8\\rho(1-\\rho)|\\mathcal P|)}\\le B$: the sum of $\\int_0^1\\Phi_\\chi\\prod_j|\\frac{1+\\chi(q_j)e(\\theta)}2|$ over the non-trivial exceptional $\\chi$ of conductor dividing $L'$ is at most the sum over all non-trivial exceptional $\\chi$, and the sum of $\\int_0^1\\Phi_\\chi$ over the latter is at most $KB$.\n\n## Proof\n\nThe set of exceptional characters is finite (finitely many conductors $\\le D$, finitely many characters of each). The integrands are non-negative, a non-trivial $\\chi$ has conductor not dividing $1$, and $\\int_0^1\\Phi_\\chi\\le B$ by the mean of a product (Lemma 2.4, through `p212e_pool`).\n\n**Credit.** This is the bookkeeping between Lemma 2.4, Lemma 2.5 and Proposition 4.1 of the source, with a general threshold $\\eta$; the proof is the platform's `p212e_sums`, generalised. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244d_sums"
+}

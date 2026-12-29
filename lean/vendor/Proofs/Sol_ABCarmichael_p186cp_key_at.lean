@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cp_key_at`, Prove2Me theorem e267d558-23b4-51f1-ab1e-26937b2b7178
+  https://prove2.me/theorems/e267d558-23b4-51f1-ab1e-26937b2b7178
+Submission e3703433-2031-4288-a856-621acf503471 by vincentmele,
+  submitted 2026-12-23 04:59 UTC, accepted 2026-12-23 05:02 UTC.
+Statement by vincentmele, published 2026-12-23 04:43 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 05:02 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cp_key_at`;
+  14 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_p186cp_Kbound

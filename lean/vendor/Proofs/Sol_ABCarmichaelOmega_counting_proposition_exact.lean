@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.counting_proposition_exact`, Prove2Me theorem a6ea7f35-feaf-5085-b7fc-b4fed1a4dffd
+  https://prove2.me/theorems/a6ea7f35-feaf-5085-b7fc-b4fed1a4dffd
+Submission 8daed520-252d-4dec-b78b-835b57d42e61 by vincentmele,
+  submitted 2026-12-25 01:09 UTC, accepted 2026-12-25 01:11 UTC.
+Statement by vincentmele, published 2026-12-25 00:27 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 01:11 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_counting_proposition_exact`;
+  6 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

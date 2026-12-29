@@ -1,0 +1,20 @@
+{
+ "theorem_id": "82964e10-673d-591d-bd32-fce0295176ab",
+ "theorem_name": "GP2aLowerHalf.p244e_psi_lower",
+ "theorem_title": "Hypothesis M gives $\\psi(Y;d,1)\\ge Y/(2d)$ for $d\\le Y^{\\theta}$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244e_psi_lower (hM : HypothesisM) (θ : ℝ) (hθ₀ : 0 < θ) (hθ₁ : θ < 1) :\n    ∃ Y₁ : ℝ, 2 ≤ Y₁ ∧ ∀ Y : ℝ, Y₁ ≤ Y → ∀ d : ℕ, 1 ≤ d → (d : ℝ) ≤ Y ^ θ →\n      Y / (2 * d) ≤ psiAP Y d 1 := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume Hypothesis M and let $0<\\theta<1$. There is $Y_1\\ge2$ such that for every real $Y\\ge Y_1$ and every integer $1\\le d\\le Y^{\\theta}$, $$\\psi(Y;d,1)\\ \\ge\\ \\frac{Y}{2d}.$$ This is the first estimate in the proof that Hypothesis M implies $\\mathrm{AP}^*(\\theta;B)$ (Lemma 5.6). Proof: Hypothesis M with $\\varepsilon=(1-\\theta)/4$, $x=Y$, $q=d<Y$, $a=1$ gives $\\psi(Y;d,1)\\ge Y/\\varphi(d)-C\\sqrt{Y/d}\\,Y^{(1-\\theta)/4}\\ge Y/d-C\\sqrt{Y/d}\\,Y^{(1-\\theta)/4}$, and $\\sqrt{Y/d}\\ge Y^{(1-\\theta)/2}$, so the error is at most $\\frac12\\,Y/d$ as soon as $2C\\le Y^{(1-\\theta)/4}$.",
+ "created_at": "2026-12-27T12:57:57.30072+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.montgomery_APstar`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

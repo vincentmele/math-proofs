@@ -1,0 +1,21 @@
+{
+ "theorem_id": "0339f8d7-dadc-5aed-b579-fcb6ae6a5b6b",
+ "theorem_name": "L2MinusVanishing.p245k_type_exists",
+ "theorem_title": "The type of a counted integer: the decomposition n = n1 n2 and the rescuing primes",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245k_type_exists : ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ n : ℕ, 1 < n → ¬ n.Prime → n % 12 = 1 →\n    L2minus n ≠ 0 →\n    (¬ ∃ d : ℕ, (d ∣ n ∨ d ∣ n + 1) ∧ x ^ (1 / 4 : ℝ) < d ∧ (Pplus d : ℝ) ≤ T1 x) →\n    ∃ (R Λ : Finset ℕ) (n1 : ℕ), R ⊆ primesIcc5 (y1 x) ∧ 1 ≤ n1 ∧ (n1 : ℝ) ≤ x ^ (1 / 4 : ℝ) ∧\n      ((∏ ℓ ∈ Λ, ℓ : ℕ) : ℝ) ≤ x ^ (1 / 4 : ℝ) ∧ (∀ ℓ ∈ Λ, ℓ.Prime ∧ y1 x < ℓ ∧ (ℓ : ℝ) ≤ T1 x) ∧\n      (∀ p : ℕ, p.Prime → p ∣ n1 →\n        t0 x < p ∧ (p : ℝ) ≤ T1 x ∧ p ∉ Λ ∧ ∃ ℓ ∈ Λ, p % ℓ = 1 ∨ p % ℓ = ℓ - 1) ∧\n      (∃ f : ℕ → ℕ, Set.InjOn f (Λ : Set ℕ) ∧\n        ∀ ℓ ∈ Λ, (f ℓ).Prime ∧ f ℓ ∣ n1 ∧ (f ℓ % ℓ = 1 ∨ f ℓ % ℓ = ℓ - 1)) ∧\n      (∀ ℓ ∈ primesIcc5 (y1 x), (ℓ ∣ n + 1 ↔ ℓ ∈ R)) ∧ (∀ ℓ ∈ Λ, ℓ ∣ n + 1) ∧ n1 ∣ n ∧\n      ∀ p : ℕ, p ∈ Sprime x R → p ∉ Λ → ¬ p ∣ n / n1 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "The decomposition of the upper bound (Section 6). For $x$ large, let $n\\equiv1\\pmod{12}$ be composite with $L_2^-(n)\\ne0$, not exceptional (that is, $n$ and $n+1$ have no divisor $d>x^{1/4}$ with $P^+(d)\\le T_1$). Let $R=R_0(n)$, let $n_1$ be the product of the prime powers $p^e\\,\\|\\,n$ with $p\\in\\mathcal S'(R)$, and for each such $p$ let $\\ell_p$ be the least prime $\\ell>y_1$ with $\\ell\\mid n+1$, $\\ell\\mid p^2-1$ (it exists by Lemma 6.1); let $\\Lambda=\\{\\ell_p\\}$. Then: $R\\subseteq[5,y_1]$; $1\\le n_1\\le x^{1/4}$ and $\\prod_{\\ell\\in\\Lambda}\\ell\\le x^{1/4}$; every $\\ell\\in\\Lambda$ is a prime with $y_1<\\ell\\le T_1$; every prime $p\\mid n_1$ satisfies $t_0<p\\le T_1$, $p\\notin\\Lambda$ and $p\\equiv\\pm1\\pmod\\ell$ for some $\\ell\\in\\Lambda$; there is an injective choice of primes $p_\\ell\\mid n_1$, $p_\\ell\\equiv\\pm1\\pmod\\ell$; for primes $\\ell\\in[5,y_1]$, $\\ell\\mid n+1$ exactly when $\\ell\\in R$; $\\ell\\mid n+1$ for $\\ell\\in\\Lambda$; $n_1\\mid n$; and $n/n_1$ has no prime factor in $\\mathcal S'(R)\\setminus\\Lambda$. The statement is the existence of such $(R,n_1,\\Lambda)$.",
+ "created_at": "2026-12-27T03:24:54.906128+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2\nimport Theorems.Thm_L2MinusVanishing_lemma_6_1_key_step",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper_half`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

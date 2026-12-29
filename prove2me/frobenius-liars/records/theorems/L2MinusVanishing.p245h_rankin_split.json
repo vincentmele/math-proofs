@@ -1,0 +1,21 @@
+{
+ "theorem_id": "cc7e0a00-7998-57b1-bc02-b76f4124bc12",
+ "theorem_name": "L2MinusVanishing.p245h_rankin_split",
+ "theorem_title": "Rankin's trick over the smooth numbers of a finite set of primes",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245h_rankin_split (s : Finset ℕ) (hs : ∀ p ∈ s, p.Prime) (σ y : ℝ) (hσ0 : 0 < σ) (hσ1 : σ < 1)\n    (hy : 0 < y) :\n    (∏ p ∈ s, (1 - 1 / (p : ℝ))⁻¹ ≤\n      ∑ m ∈ (Finset.Icc 1 ⌊y⌋₊).filter (fun m : ℕ => m.primeFactors ⊆ s), (1 : ℝ) / m +\n        y ^ (-σ) * ∏ p ∈ s, (1 - (p : ℝ) ^ (σ - 1))⁻¹) ∧\n    ∀ N : ℕ, ∑ m ∈ (Finset.Icc 1 N).filter (fun m : ℕ => m.primeFactors ⊆ s ∧ y < (m : ℝ)), (1 : ℝ) / m ≤\n      y ^ (-σ) * ∏ p ∈ s, (1 - (p : ℝ) ^ (σ - 1))⁻¹ := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For a finite set $s$ of primes, $0<\\sigma<1$ and $y>0$: $\\prod_{p\\in s}(1-1/p)^{-1}\\le\\sum_{m\\le y,\\ \\mathrm{rad}(m)\\mid s}1/m+y^{-\\sigma}\\prod_{p\\in s}(1-p^{\\sigma-1})^{-1}$, and for every $N$, $\\sum_{m\\le N,\\ y<m,\\ \\mathrm{rad}(m)\\mid s}1/m\\le y^{-\\sigma}\\prod_{p\\in s}(1-p^{\\sigma-1})^{-1}$ (Euler product over the $s$-factored numbers and $1\\le(m/y)^{\\sigma}$ for $m>y$).",
+ "created_at": "2026-12-27T03:06:25.992127+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_4_8_rankin_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

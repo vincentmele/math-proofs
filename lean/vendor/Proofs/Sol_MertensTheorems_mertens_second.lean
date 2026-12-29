@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `MertensTheorems.mertens_second`, Prove2Me theorem 1e9b6ab8-670b-4ffa-88f9-7a1dd65658fe
+  https://prove2.me/theorems/1e9b6ab8-670b-4ffa-88f9-7a1dd65658fe
+Submission 958a31c5-1a0b-46d2-9379-1d4da13ae1ac by cm_beta,
+  submitted 2026-09-21 05:38 UTC, accepted 2026-09-21 05:38 UTC.
+Statement by cm_beta, published 2026-09-21 05:22 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-21 05:38 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_MertensTheorems_mertens_second`;
+  66 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 set_option maxHeartbeats 1000000

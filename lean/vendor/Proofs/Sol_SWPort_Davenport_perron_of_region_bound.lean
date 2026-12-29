@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `SWPort.Davenport.perron_of_region_bound`, Prove2Me theorem 3cce0198-9332-42a6-a2c0-c2adea90714a
+  https://prove2.me/theorems/3cce0198-9332-42a6-a2c0-c2adea90714a
+Submission 959c9a32-b729-4d67-b579-0793a944a079 by dbenbenn,
+  submitted 2026-10-08 20:33 UTC, accepted 2026-10-08 20:41 UTC.
+Statement by dbenbenn, published 2026-10-08 19:22 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:41 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_SWPort_Davenport_perron_of_region_bound`;
+  141 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_SWPort_001
 

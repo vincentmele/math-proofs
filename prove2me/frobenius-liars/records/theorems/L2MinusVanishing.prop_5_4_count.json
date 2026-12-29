@@ -1,0 +1,20 @@
+{
+ "theorem_id": "5cbd707a-7792-574e-b4ed-edf53392d7b8",
+ "theorem_name": "L2MinusVanishing.prop_5_4_count",
+ "theorem_title": "Proposition 5.4: $\\#\\{m\\le y:m\\in\\mathcal N_k,\\ m\\equiv b\\ (M_k)\\}=(g_k+o(1))\\,y(\\log y)^{-\\theta_k}$ for every reduced class $b$",
+ "status": "Open",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Filter Topology\n\nopen Classical in\ntheorem prop_5_4_count (k : ℕ) (hk : 1 ≤ k) :\n    ∃ g : ℝ, 0 < g ∧ ∀ b : ℕ, Nat.Coprime b (Mk k) →\n      Tendsto (fun y : ℝ =>\n          (((Finset.Icc 1 ⌊y⌋₊).filter (fun m : ℕ => m ∈ Nk k ∧ m ≡ b [MOD Mk k])).card : ℝ) /\n            (y * Real.log y ^ (-thetak k))) atTop (𝓝 g) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Fix $k\\ge1$, with $Q_k$, $M_k$, $\\mathcal N_k$ as in Lemma 5.3 and $\\theta_k=\\frac12\\prod_{\\ell\\in Q_k}(1-2/(\\ell-1))$. There is $g_k>0$ such that for every natural number $b$ prime to $M_k$, $\\#\\{m\\le y:m\\in\\mathcal N_k,\\ m\\equiv b\\pmod{M_k}\\}\\big/\\bigl(y(\\log y)^{-\\theta_k}\\bigr)\\to g_k$ as the real $y\\to\\infty$.",
+ "created_at": "2026-12-26T20:46:54.821753+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026, Proposition 5.4.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

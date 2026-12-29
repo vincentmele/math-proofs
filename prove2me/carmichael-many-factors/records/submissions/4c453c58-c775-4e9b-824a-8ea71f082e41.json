@@ -1,0 +1,14 @@
+{
+ "id": "4c453c58-c775-4e9b-824a-8ea71f082e41",
+ "theorem_id": "120dfc86-32b2-5e6d-8fda-76a62bf34664",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:10:01.352499+00:00",
+ "updated_at": "2026-12-27T13:11:43.084607+00:00",
+ "accepted_at": "2026-12-27T13:11:43.084607+00:00",
+ "vote_count": 0,
+ "explanation": "**From (C4) to a power bound.** **Statement.** Let $m+\\lfloor\\kappa/2\\rfloor=R\\ge2\\kappa$, $0<\\eta\\le\\frac14$, $D>0$ and suppose $\\log(40e^2(\\kappa+1))+\\log D+\\frac12\\log R\\le(\\frac34R-\\frac\\kappa2-1)(\\log(1/\\eta)-\\log3)$. Then $40e^2(\\kappa+1)\\sqrt m\\,D\\,(3\\eta)^{m-\\lceil\\kappa/2\\rceil}\\le1$.\n\n**Proof.** Put $t=\\log(1/\\eta)-\\log3>0$. Since $m\\ge R-\\kappa/2$ and $\\lceil\\kappa/2\\rceil<\\kappa/2+1$, $m-\\lceil\\kappa/2\\rceil\\ge R-\\kappa-1\\ge\\frac34R-\\frac\\kappa2-1$ (as $R\\ge2\\kappa$), so $(3\\eta)^{m-\\lceil\\kappa/2\\rceil}=e^{-(m-\\lceil\\kappa/2\\rceil)t}\\le e^{-(\\frac34R-\\frac\\kappa2-1)t}$; and $40e^2(\\kappa+1)\\sqrt mD\\le\\exp(\\log(40e^2(\\kappa+1))+\\log D+\\frac12\\log R)\\le e^{(\\frac34R-\\frac\\kappa2-1)t}$ since $m\\le R$. This is step 5 of the proof of Proposition 8.1 (the logarithm of the product is at most the left side of (C4) minus its right side).\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the method is that of A. Granville with Claude (arXiv:2612.25606, Section 2), as in the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), whose lemmas are already on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244f_c4"
+}

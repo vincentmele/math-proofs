@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ArtinPrimitiveRoots.psi_bombieri_vinogradov`, Prove2Me theorem 6744b61a-9e9c-454b-a283-d7da0c6e3c81
+  https://prove2.me/theorems/6744b61a-9e9c-454b-a283-d7da0c6e3c81
+Submission 5cef7639-0a6a-4df5-bbd6-e9fdceda4360 by dbenbenn,
+  submitted 2026-10-08 16:47 UTC, accepted 2026-10-08 20:46 UTC.
+Statement by dbenbenn, published 2026-10-08 16:42 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 20:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ArtinPrimitiveRoots_psi_bombieri_vinogradov`;
+  31 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ArtinPrimitiveRoots_psi_large_conductor_bound
 import Theorems.Thm_ArtinPrimitiveRoots_psi_small_conductor_bound

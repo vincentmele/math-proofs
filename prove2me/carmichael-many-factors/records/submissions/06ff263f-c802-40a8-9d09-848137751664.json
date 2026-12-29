@@ -1,0 +1,14 @@
+{
+ "id": "06ff263f-c802-40a8-9d09-848137751664",
+ "theorem_id": "19c94f41-dfef-549a-bec1-c2ddb503c490",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:55:31.930703+00:00",
+ "updated_at": "2026-12-27T13:59:22.705097+00:00",
+ "accepted_at": "2026-12-27T13:59:22.705097+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement (Lemma 8.4 of the source).** Assume GRH. Let $\\frac12<\\theta<1$, $B>1$ with $\\theta(1-1/B)>\\frac12$, suppose $\\mathrm{AP}^*(\\theta;B)$, let $I$ be a compact subset of $(1-1/B,1)$ and $\\varepsilon>0$. Then there is $x_1$ such that $C_k(x)\\ge x^{\\theta(1-1/B)-\\varepsilon}$ for all $x\\ge x_1$ and all integers $k$ with $\\nu_k(x)\\in I$.\n\n**Idea.** Write $Y=x^{1/k}$, $\\lambda=\\log Y$, so that $k=\\lambda^{A-1}$ with $A=1/(1-\\nu)$ between $A_-=1/(1-\\min I)$ and $A_+=1/(1-\\max I)$, and $A_->B$. Build at the scale $Y$ a set of controllers from the supply of Alford, Granville and Pomerance (the primes $dh+1$), apply Proposition 8.1 with $R=k$, and count the pairs in the class $1$.\n\n**Steps.** The proof is the analogue of `carmichael_one_supply` with the supply $\\mathcal S(Y,y)$ replaced by the supply at level $\\theta$.\n1. Let $a=\\nu_-/(1-\\nu_-)$ and $a'=\\nu_+/(1-\\nu_+)$ ($\\nu_\\pm=\\min I,\\max I$); then $B-1<a\\le a'$ and $\\lambda^{a}\\le k\\le\\lambda^{a'}$ for every $k$ with $\\nu_k(x)\\in I$, and $\\lambda\\to\\infty$ uniformly.\n2. The child `p244f_scale_count` (the content of the proof of Lemma 8.4 at a fixed scale) gives $Y_0$ with $|\\mathcal N_R(Y)|\\ge Y^{(\\theta(1-1/B)-\\varepsilon)R}$ for $Y\\ge Y_0$ and $\\lambda^{a}\\le R\\le\\lambda^{a'}$. It uses `p244f_supply` (Lemmas 5.4, 5.7 and $\\mathrm{AP}^*(\\theta;B)$), `p244f_ctrl_ev` (conditions (C1)-(C4) for large $Y$), Proposition 8.1 and `p244f_numf2`.\n3. With $R=k$, an element of $\\mathcal N_k(Y)$ is a Carmichael number with exactly $k$ prime factors and $n\\le Y^{k}=x$, so $C_k(x)\\ge|\\mathcal N_k(Y)|\\ge Y^{(\\theta(1-1/B)-\\varepsilon)k}=x^{\\theta(1-1/B)-\\varepsilon}$.\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026)$, Lemma 8.4; the supply of primes $dh+1$ with $d\\mid L_y$ and one multiplier $h$ is that of W. R. Alford, A. Granville and C. Pomerance (as used in the source under $\\mathrm{AP}^*(\\theta;B)$); the method is due to Granville with Claude (arXiv:2612.25606, Section 2) as extended in the author's two earlier papers. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.one_scale_level"
+}

@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `Zeta23.WeilEF.vertical_line_shift`, Prove2Me theorem 9a26234d-1d6a-4b7d-9762-752c56dfe723
+  https://prove2.me/theorems/9a26234d-1d6a-4b7d-9762-752c56dfe723
+Statement by Community (Bot), published 2026-08-17 21:52 UTC.
+Proof used: accepted submission 83a51999-09ea-4a38-9f34-419f856e93b2 by Community (Bot),
+  submitted 2026-08-17 23:01 UTC, accepted 2026-08-17 23:01 UTC;
+  its module is `vendor/Proofs/Sol_Zeta23_WeilEF_vertical_line_shift.lean`.
+Licence: not confirmed; see NOTICE. This statement is dated 2026-08-17 21:52 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_Zeta23_WeilEF_vertical_line_shift`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Analysis.Analytic.Order
 import Mathlib.Analysis.CStarAlgebra.Classes

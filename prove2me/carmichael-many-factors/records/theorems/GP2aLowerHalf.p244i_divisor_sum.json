@@ -1,0 +1,20 @@
+{
+ "theorem_id": "8e1a29d1-0378-56a2-97b0-fe00371572c5",
+ "theorem_name": "GP2aLowerHalf.p244i_divisor_sum",
+ "theorem_title": "A Rankin bound for the sum of d^{-sigma} over the divisors of L",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244i_divisor_sum : ∃ c : ℝ → ℝ, (∀ σ ∈ Set.Ioo (0 : ℝ) 1, 0 < c σ) ∧\n    (∀ K : Set ℝ, K ⊆ Set.Ioo 0 1 → IsCompact K → BddAbove (c '' K)) ∧\n    ∀ σ ∈ Set.Ioo (0 : ℝ) 1, ∀ L : ℕ, 1 ≤ L →\n      ∑ d ∈ L.divisors, (d : ℝ) ^ (-σ) ≤ Real.exp (c σ * Real.log L ^ (1 - σ)) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "There is a function $c:\\mathbb R\\to\\mathbb R$ with $c(\\sigma)>0$ for $0<\\sigma<1$, bounded on every compact subset of $(0,1)$, such that for every $0<\\sigma<1$ and every integer $L\\ge1$ $$\\sum_{d\\mid L}d^{-\\sigma}\\le\\exp\\bigl(c(\\sigma)(\\log L)^{1-\\sigma}\\bigr).$$ Proof idea: the sum is a multiplicative function of $L$, so it is at most $\\prod_{\\ell\\mid L}(1-\\ell^{-\\sigma})^{-1}\\le\\exp(c_\\sigma\\sum_{\\ell\\mid L}\\ell^{-\\sigma})$ with $c_\\sigma=(1-2^{-\\sigma})^{-1}$; the $s$ distinct prime factors of $L$ satisfy $2^s\\le L$, so $s\\le2\\log L$, and splitting the primes at $s$ gives $\\sum_{\\ell\\mid L}\\ell^{-\\sigma}\\le 2s^{1-\\sigma}/(1-\\sigma)\\le4(\\log L)^{1-\\sigma}/(1-\\sigma)$. Take $c(\\sigma)=4/((1-2^{-\\sigma})(1-\\sigma))$.",
+ "created_at": "2026-12-27T12:57:01.517521+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.rankin_lambda_sum`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

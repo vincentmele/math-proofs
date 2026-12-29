@@ -1,0 +1,14 @@
+{
+ "id": "59623e58-d6c1-4004-ab7c-d11ca808eead",
+ "theorem_id": "536ac87f-5d97-51b8-9cd2-46921ca22fb9",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:21:13.279123+00:00",
+ "updated_at": "2026-12-27T10:41:45.190557+00:00",
+ "accepted_at": "2026-12-27T03:22:49.36561+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is an absolute $y_0$ such that for every set $\\mathcal P$ of primes and every real $y\\ge y_0$: $\\sum_{m\\le y,\\ m\\in\\langle\\mathcal P\\rangle}1/m\\ge\\frac12\\prod_{p\\in\\mathcal P,\\ p\\le y^{1/6}}(1-1/p)^{-1}$, where $\\langle\\mathcal P\\rangle$ is the set of integers whose prime factors lie in $\\mathcal P$.\n\n**Idea.** Rankin's method (lower form). Apply the Euler-product splitting [p245h_rankin_split](p2m:theorem/cc7e0a00-7998-57b1-bc02-b76f4124bc12) to the set $s=\\{p\\in\\mathcal P:p\\le v\\}$, $v=y^{1/6}$, with the exponent $\\sigma=1/\\log v$.\n\n**Proof.** The Lean file takes $y_0=e^{120}$, so $\\log v\\ge20$, $\\sigma\\le1/20$, $\\sigma\\log5\\le1/10$ and $\\sigma\\log v=1$. Write $H=\\prod_{p\\in s}(1-1/p)^{-1}$ and $K=\\prod_{p\\in s}(1-p^{\\sigma-1})^{-1}$. By [p245h_rankin_split](p2m:theorem/cc7e0a00-7998-57b1-bc02-b76f4124bc12) (with this $y$), $H\\le\\sum_{m\\le y,\\ \\mathrm{rad}(m)\\mid s}1/m+y^{-\\sigma}K$. By [p245h_rankin_ratio](p2m:theorem/8fe83b05-b005-5481-8d22-540fc5f3c1ce), $K\\le\\exp(4\\sigma\\sum_{p\\in s}\\log p/p)\\,H$, and $\\sum_{p\\in s}\\log p/p\\le\\log v+1$ by [hr_eq_3_2](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21) (with $w=2$), so $4\\sigma\\sum\\le4(1+\\sigma)\\le4.2$. Since $y=v^6$, $y^{-\\sigma}=e^{-6}$, and $e^{-6}e^{4.2}\\le\\frac12$, the second term is at most $\\frac12H$. Hence $\\frac12H\\le\\sum_{m\\le y,\\ \\mathrm{rad}(m)\\mid s}1/m$, and the integers with $\\mathrm{rad}(m)\\mid s$ are among those of $\\langle\\mathcal P\\rangle$.\n\n**Credit.** Rankin's method is R. A. Rankin's (*The difference between consecutive prime numbers*, J. London Math. Soc. 13 (1938), 242-247); the Mertens-type input is the milestone [hr_eq_3_2](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21) (Halberstam and Richert, *Sieve Methods*). The lemma is Lemma 4.8 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_8_rankin_lower"
+}

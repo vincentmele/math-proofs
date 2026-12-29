@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4fe4b458-d25f-570d-b9f6-4b55fe9fcc76",
+ "theorem_name": "GP2aLowerHalf.conj2a_lower_half",
+ "theorem_title": "Corollary 1.3: at least $x^{\\nu-o(1)}$ Carmichael numbers with $k=(\\log x)^{\\nu+o(1)}$ prime factors",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem conj2a_lower_half (hGRH : ABCarmichael.GRHStatement) (hU : HypothesisU)\n    (ν : ℝ) (hν₀ : 1 / 2 < ν) (hν₁ : ν < 1) (k : ℝ → ℕ)\n    (hk : Filter.Tendsto (fun x => nu (k x) x) Filter.atTop (nhds ν)) (ε : ℝ) (hε : 0 < ε) :\n    ∀ᶠ x in Filter.atTop, x ^ (ν - ε) ≤ carmichaelCount (k x) x := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume GRH and Pollack's Hypothesis U, and let $\\frac12<\\nu<1$. Let $k=k(x)$ be an integer-valued function with $k(x)=(\\log x)^{\\nu+o(1)}$ as $x\\to\\infty$, that is, $\\log k(x)/\\log\\log x\\to\\nu$. Then there are at least $x^{\\nu-o(1)}$ Carmichael numbers up to $x$ with exactly $k(x)$ prime factors: for every $\\varepsilon>0$,\n$$C_{k(x)}(x)\\ge x^{\\nu-\\varepsilon}\\qquad\\text{for all sufficiently large }x.$$\n\nThis is the form of Conjecture 2a's lower half for one function $k(x)$.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. $k$ is a function `ℝ → ℕ`; the hypothesis is `Filter.Tendsto (fun x => nu (k x) x) atTop (nhds ν)`. $C_k(x)$ is `carmichaelCount k x`: the number of $n\\le x$ with `ABCarmichael.IsABCarmichael 1 1 n` (squarefree, not prime, $n>1$, and $p-1\\mid n-1$ for every prime $p\\mid n$; by Korselt's criterion, exactly the Carmichael numbers) and exactly $k$ distinct prime factors. $\\nu_k(x)$ is `nu k x` $=\\log k/\\log\\log x$; real powers are `Real.rpow`.",
+ "created_at": "2026-12-26T21:19:12.851617+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Corollary 1.3, p. 4.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

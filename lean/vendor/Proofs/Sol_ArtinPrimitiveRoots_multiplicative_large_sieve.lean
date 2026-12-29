@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ArtinPrimitiveRoots.multiplicative_large_sieve`, Prove2Me theorem bca6f0b1-35e1-4320-ac57-776fa37ee430
+  https://prove2.me/theorems/bca6f0b1-35e1-4320-ac57-776fa37ee430
+Submission 1000a438-323f-412a-9300-1eaf8c3fe01e by dbenbenn,
+  submitted 2026-10-08 16:44 UTC, accepted 2026-10-08 16:46 UTC.
+Statement by dbenbenn, published 2026-10-08 16:44 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 16:46 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ArtinPrimitiveRoots_multiplicative_large_sieve`;
+  9 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ArtinBV
 import Theorems.Thm_LargeSieve_analytic_large_sieve

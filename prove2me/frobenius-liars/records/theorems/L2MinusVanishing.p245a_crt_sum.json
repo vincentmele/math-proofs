@@ -1,0 +1,21 @@
+{
+ "theorem_id": "08b6cf22-e010-5632-a394-330a3acfdaa1",
+ "theorem_name": "L2MinusVanishing.p245a_crt_sum",
+ "theorem_title": "Chinese remainder re-indexing of a sum over residue pairs",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245a_crt_sum (n : ℕ) (hn : 0 < n) (H : (↥n.primeFactors → ℕ × ℕ) → ℚ) :\n    ∑ x ∈ Finset.range n ×ˢ Finset.range n,\n      H (fun p => (x.1 % p.1 ^ n.factorization p.1, x.2 % p.1 ^ n.factorization p.1)) =\n    ∑ y ∈ Fintype.piFinset (fun p : ↥n.primeFactors =>\n      Finset.range (p.1 ^ n.factorization p.1) ×ˢ Finset.range (p.1 ^ n.factorization p.1)), H y := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For $n\\ge1$ with prime factors $p$ and exponents $v_p$, summing a function of the tuple of residues $(a \\bmod p^{v_p},b\\bmod p^{v_p})_p$ over $0\\le a,b<n$ equals summing that function over all tuples of residue pairs, $0\\le a_p,b_p<p^{v_p}$. Proof: the residue map is injective by the Chinese remainder theorem and the two sets both have $n^2$ elements.",
+ "created_at": "2026-12-27T01:15:52.684889+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nopen Polynomial",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.fs_theorem_16`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "691cccfb-e2a7-52b3-b813-d88c7fd5e2c3",
+ "theorem_name": "L2MinusVanishing.p245e_fl_core",
+ "theorem_title": "The fundamental lemma for large u (Halberstam-Richert Theorem 2.5', the core)",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_fl_core (κ α A₁ A₂ A₀' U : ℝ) (C₀ K : ℝ → ℝ)\n    (hκ : 0 < κ) (hα : 0 < α) (hα1 : α ≤ 1) (hA₁ : 1 ≤ A₁) (hA₂ : 1 ≤ A₂) (hA₀' : 1 ≤ A₀')\n    (hU : 1 ≤ U) :\n    ∃ u₀ C : ℝ, ∀ (A : Multiset ℤ) (P : Set ℕ) (ω : ℕ → ℝ) (X L : ℝ),\n      1 < X → 1 ≤ L → VanishesOff P ω → Omega1 ω A₁ → Omega2 ω κ A₂ → CondR0 A P ω X L A₀' →\n      (∀ U' : ℝ, 1 ≤ U' → 0 < C₀ U' ∧ CondR1 A P ω X κ α U' (C₀ U') (K U')) →\n      ∀ z : ℝ, 2 ≤ z → z ≤ X → u₀ ≤ Real.log X / Real.log z →\n        |(siftedCount A P z : ℝ) - X * sieveW ω z| ≤\n          C * (X * sieveW ω z) *\n            (Real.exp (-α * (Real.log X / Real.log z) *\n                (Real.log (Real.log X / Real.log z) -\n                  Real.log (Real.log (3 * (Real.log X / Real.log z))) - Real.log (κ / α) - 2)) +\n              L * Real.log X ^ (-U)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Lemma 4.2 restricted to $u=\\log X/\\log z\\ge u_0$, for some $u_0$ depending only on the constants. This is the large-$u$ part of Halberstam and Richert's Theorem 2.5', in the form used here. It is proved by a block-product Brun sieve (Hooley's form of Brun's sieve): the sifting primes are cut into dyadic blocks, each block gets a Bonferroni truncation, and the remainder sum is bounded by $(R_1)$ at a suitable $U'$. The bounded-$u$ range is the child p245e_fl_upper.",
+ "created_at": "2026-12-27T01:30:09.372544+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_2_fundamental_lemma`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

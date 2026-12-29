@@ -1,0 +1,14 @@
+{
+ "id": "c557a278-3df3-4825-9ae6-984021546749",
+ "theorem_id": "1f822485-0551-5021-b9b0-518b992f5664",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:14:35.135321+00:00",
+ "updated_at": "2026-12-27T01:18:23.739858+00:00",
+ "accepted_at": "2026-12-27T01:18:23.739858+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nFor $Y\\ge16$, a supply $\\mathcal P$ of primes in $(\\sqrt Y,Y]$, $L$ with $p-1\\mid L$ for $p\\in\\mathcal P$ and no prime above $\\sqrt Y$ dividing $L$, primes $q_1,\\dots,q_\\kappa\\in(0.55Y,0.95Y)$ and $n'+2\\kappa\\le|\\mathcal P|$: there are $\\mathcal P'\\subseteq\\mathcal P$ with $|\\mathcal P'|=n'$ avoiding the $q_j$ and $L'=\\operatorname{lcm}(L,q_j-1)\\le LY^\\kappa$ such that $\\mathcal P'\\cup\\{q_j\\}$ is prime to $L'$.\n\n## Proof\n\n$L'\\mid L\\prod_j(q_j-1)$, so $L'\\le LY^\\kappa$. For each $j$ at most one prime of $\\mathcal P$ divides $q_j-1$ ($0<q_j-1<Y$, and two distinct primes above $\\sqrt Y$ have product above $Y$), so at most two elements of $\\mathcal P$ equal $q_j$ or divide $q_j-1$; delete them and pick $n'$ of the remaining $\\ge|\\mathcal P|-2\\kappa$. An element $r$ of $\\mathcal P'$ does not divide $L$ ($r>\\sqrt Y$) nor any $q_j-1$. For $q_i$: $q_i>0.55Y>\\sqrt Y$ does not divide $L$, and $q_i\\mid q_j-1<0.95Y<2q_i$ would force $q_j-1=q_i$, impossible because $q_j-1$ is even and $q_i$ is odd.\n\n**Credit.** This is Steps 4 and 5(a) of the proof of Theorem 6.5 of the source. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244d_combin"
+}

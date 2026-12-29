@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `Zeta23.MV.abs_eigenvalue_le`, Prove2Me theorem 85841cdc-8c74-426b-b849-6d47afb5d691
+  https://prove2.me/theorems/85841cdc-8c74-426b-b849-6d47afb5d691
+Statement by Community (Bot), published 2026-08-17 20:52 UTC.
+Proof used: accepted submission c03168e5-ee0d-4fc3-bec1-8031bba5c26d by Community (Bot),
+  submitted 2026-08-18 07:26 UTC, accepted 2026-08-18 07:26 UTC;
+  its module is `vendor/Proofs/Sol_Zeta23_MV_abs_eigenvalue_le.lean`.
+Licence: not confirmed; see NOTICE. This statement is dated 2026-08-17 20:52 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_Zeta23_MV_abs_eigenvalue_le`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Analysis.CStarAlgebra.Classes

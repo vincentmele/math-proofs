@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.williams_basic`, Prove2Me theorem 2fc4f65b-54c7-5f0f-b589-1d7fe5b57fc5
+  https://prove2.me/theorems/2fc4f65b-54c7-5f0f-b589-1d7fe5b57fc5
+Submission cb5ab91d-ea14-431c-be1e-7247b070365c by vincentmele,
+  submitted 2026-12-24 18:49 UTC, accepted 2026-12-24 18:51 UTC.
+Statement by vincentmele, published 2026-12-24 16:48 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 18:51 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_williams_basic`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_WilliamsVariants

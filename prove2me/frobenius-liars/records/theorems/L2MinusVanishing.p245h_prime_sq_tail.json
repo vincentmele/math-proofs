@@ -1,0 +1,21 @@
+{
+ "theorem_id": "e7d96da6-c738-59dc-9fb4-50a9360097ea",
+ "theorem_name": "L2MinusVanishing.p245h_prime_sq_tail",
+ "theorem_title": "Tail of the sum of reciprocal prime squares",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245h_prime_sq_tail (w : ℝ) (hw : 3 ≤ w) (N : ℕ) :\n    ∑ p ∈ (Finset.Icc 1 N).filter (fun p : ℕ => p.Prime ∧ w < (p : ℝ)), (1 : ℝ) / (p : ℝ) ^ 2 ≤\n      4 / (w * Real.log w) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For real $w\\ge3$ and every $N$: $\\sum_{w<p\\le N,\\ p\\text{ prime}}p^{-2}\\le 4/(w\\log w)$ (dyadic blocks $2^kw<p\\le2^{k+1}w$ and the bound $\\sum_{a\\le p\\le2a}\\log p/p\\le\\log2+1$).",
+ "created_at": "2026-12-27T03:07:06.371147+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_4_10_chernoff`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

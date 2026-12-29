@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.agrawal_count_every_r`, Prove2Me theorem 4ef4f6ef-46f6-5e58-9286-2e741f29a89b
+  https://prove2.me/theorems/4ef4f6ef-46f6-5e58-9286-2e741f29a89b
+Submission e778d638-7f4c-43fa-9f90-1699cf3eed39 by vincentmele,
+  submitted 2026-12-24 17:35 UTC, accepted 2026-12-24 17:36 UTC.
+Statement by vincentmele, published 2026-12-24 16:25 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:36 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_agrawal_count_every_r`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

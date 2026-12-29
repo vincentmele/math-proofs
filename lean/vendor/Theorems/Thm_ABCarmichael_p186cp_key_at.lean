@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.p186cp_key_at`, Prove2Me theorem e267d558-23b4-51f1-ab1e-26937b2b7178
+  https://prove2.me/theorems/e267d558-23b4-51f1-ab1e-26937b2b7178
+Statement by vincentmele, published 2026-12-23 04:43 UTC.
+Proof used: accepted submission e3703433-2031-4288-a856-621acf503471 by vincentmele,
+  submitted 2026-12-23 04:59 UTC, accepted 2026-12-23 05:02 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_p186cp_key_at.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-23 04:43 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_p186cp_key_at`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

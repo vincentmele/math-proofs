@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `CarmichaelShort.few_exceptional_cells`, Prove2Me theorem d3e65c7e-56c0-5a7f-b9ff-7dbe99434515
+  https://prove2.me/theorems/d3e65c7e-56c0-5a7f-b9ff-7dbe99434515
+Statement by vincentmele, published 2026-12-22 21:23 UTC.
+Proof used: accepted submission cf95a4c0-0e42-4241-adfc-e0a468d3acf2 by vincentmele,
+  submitted 2026-12-23 07:11 UTC, accepted 2026-12-23 07:13 UTC;
+  its module is `vendor/Proofs/Sol_CarmichaelShort_few_exceptional_cells.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-22 21:23 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_CarmichaelShort_few_exceptional_cells`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

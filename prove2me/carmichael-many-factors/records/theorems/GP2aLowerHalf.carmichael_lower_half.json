@@ -1,0 +1,21 @@
+{
+ "theorem_id": "180bc7fc-0804-54ba-bc74-1169de3b73ce",
+ "theorem_name": "GP2aLowerHalf.carmichael_lower_half",
+ "theorem_title": "Theorem 1.2: the lower half of Granville–Pomerance Conjecture 2a for $\\frac12<\\nu<1$, under GRH and Hypothesis U",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem carmichael_lower_half (hGRH : ABCarmichael.GRHStatement) (hU : HypothesisU)\n    (I : Set ℝ) (hI : IsCompact I) (hIsub : I ⊆ Set.Ioo (1 / 2) 1) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₁ : ℝ, ∀ x : ℝ, x₁ ≤ x → ∀ k : ℕ, nu k x ∈ I →\n      x ^ (nu k x - ε) ≤ carmichaelCount k x := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $C_k(x)$ be the number of Carmichael numbers up to $x$ with exactly $k$ prime factors, and $\\nu_k(x)=\\log k/\\log\\log x$, so that $k=(\\log x)^{\\nu_k(x)}$. Assume GRH and Pollack's Hypothesis U. Let $I$ be a compact subset of the open interval $(\\frac12,1)$. Then for every $\\varepsilon>0$ there is $x_1$ such that\n$$C_k(x)\\ge x^{\\nu_k(x)-\\varepsilon}$$\nfor every real $x\\ge x_1$ and every integer $k$ with $\\nu_k(x)\\in I$; that is, $\\log C_k(x)/\\log x\\ge\\nu_k(x)-o(1)$ uniformly for the integers $k$ with $\\nu_k(x)\\in I$.\n\nThis is the lower half of Conjecture 2a of Granville and Pomerance (Math. Comp. 71 (2002), p. 886) for $\\frac12<\\nu<1$, uniformly on compact subsets of the range.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. Hypothesis U is the bundle's `HypothesisU` (two-sided form). $C_k(x)$ is `carmichaelCount k x`: the number of $n\\le x$ with `ABCarmichael.IsABCarmichael 1 1 n` (squarefree, not prime, $n>1$, and $p-1\\mid n-1$ for every prime $p\\mid n$; by Korselt's criterion, exactly the Carmichael numbers) and exactly $k$ distinct prime factors. $\\nu_k(x)$ is `nu k x` $=\\log k/\\log\\log x$; real powers are `Real.rpow`.",
+ "created_at": "2026-12-26T21:17:54.529553+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Theorem 1.2, p. 4. Hypothesis U: P. Pollack, *Small values of Carmichael's $\\lambda$-function*, preprint, arXiv:2606.19132v1 (17 June 2026), p. 3, https://arxiv.org/abs/2606.19132.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "58a0d2a5-b8f3-582e-b8d9-e63805cbacfe",
+ "theorem_name": "GP2aLowerHalf.p244f_combin",
+ "theorem_title": "Trimming the controllers and the modulus $L'=\\operatorname{lcm}(M,q_1-1,\\dots,q_\\kappa-1)$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244f_combin (Y : ℝ) (hY : 16 ≤ Y) (P : Finset ℕ)\n    (hP : ∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y)\n    (M : ℕ) (hM : 1 ≤ M) (hMd : ∀ p ∈ P, (p - 1) ∣ M)\n    (κ : ℕ) (qs : Fin κ → ℕ) (hqp : ∀ j, (qs j).Prime)\n    (hq : ∀ j, 0.55 * Y < (qs j : ℝ) ∧ (qs j : ℝ) < 0.95 * Y) (hqM : ∀ j, ¬ qs j ∣ M)\n    (ω n' : ℕ) (hω : (P.filter fun p => p ∣ M).card ≤ ω) (hn' : n' + 2 * κ + ω ≤ P.card) :\n    ∃ P' : Finset ℕ, P' ⊆ P ∧ P'.card = n' ∧ (∀ j, qs j ∉ P') ∧ 1 ≤ ctrlLprime M qs ∧\n      (ctrlLprime M qs : ℝ) ≤ M * Y ^ κ ∧\n      (∀ p ∈ P', Nat.Coprime p (ctrlLprime M qs) ∧ (p - 1) ∣ ctrlLprime M qs) ∧\n      (∀ j, Nat.Coprime (qs j) (ctrlLprime M qs) ∧ (qs j - 1) ∣ ctrlLprime M qs) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $Y\\ge16$, $P$ a set of primes in $(\\sqrt Y,Y]$, $M\\ge1$ with $p-1\\mid M$ for $p\\in P$, and distinct-or-not primes $q_1,\\dots,q_\\kappa\\in(0.55Y,0.95Y)$ none dividing $M$ (`ctrlLprime M qs` is $L'=\\operatorname{lcm}(M,q_1-1,\\dots,q_\\kappa-1)$). If at most $\\omega$ elements of $P$ divide $M$ and $n'+2\\kappa+\\omega\\le|P|$, there is $P'\\subseteq P$ with $n'$ elements, none of them a $q_j$, such that $1\\le L'\\le MY^\\kappa$, every $r\\in P'$ and every $q_j$ is prime to $L'$ and $r-1\\mid L'$, $q_j-1\\mid L'$. Proof: remove the $q_j$ (one each), the primes of $P$ dividing some $q_j-1$ (at most one each: $q_j-1<Y$ has at most one prime factor above $\\sqrt Y$) and the primes of $P$ dividing $M$ (at most $\\omega$); coprimality to $M$ and to each $q_j-1$ gives coprimality to $L'$; $q_i\\nmid q_j-1$ by size and parity (step 5(a) of the proof of Theorem 6.5).",
+ "created_at": "2026-12-27T12:58:48.876483+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.controllers_prescribed_class`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "1807a7ee-bae5-4d0d-80d3-ddc98d9a24f5",
+ "theorem_id": "d5bc783e-96bf-5592-a22e-15ef50d5498b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:01:49.037768+00:00",
+ "updated_at": "2026-12-27T02:07:42.504145+00:00",
+ "accepted_at": "2026-12-27T02:07:42.504145+00:00",
+ "vote_count": 0,
+ "explanation": "# Proposition 5.2: Hypothesis U implies $\\mathrm{VS}(B)$ for $B>2$\n\n**Statement.** Assume Pollack's Hypothesis U (in the two-sided form of the definitions bundle). For every real $B>2$ and every $c>0$ there is $Y(c)$ with\n$$|\\mathcal S(Y,(\\log Y)^{B})|\\ \\ge\\ Y^{1-1/B-c}\\qquad(Y\\ge Y(c)).$$\n\n**Idea.** Apply Hypothesis U with $\\varepsilon=B-1$ at $x=Y$, $y=\\lambda^{B}$, $\\lambda=\\log Y$, so $y=(\\log x)^{1+\\varepsilon}$ and $u=\\log Y/\\log y=\\lambda/(B\\log\\lambda)\\to\\infty$. Then $u\\log u\\le u\\log\\lambda=\\lambda/B$ (because $u\\le\\lambda$), so the lower half of U gives $\\Pi^{*}(Y,y)\\ge\\pi(Y)\\,Y^{-(1+\\delta)/B}$. A Chebyshev lower bound $\\pi(Y)\\ge Y/(2\\log Y)\\ge Y^{1-\\eta}$ then gives $\\Pi^{*}(Y,y)\\ge Y^{1-1/B-\\eta-\\delta/B}$. By Lemma 5.1, $|\\mathcal S(Y,y)|=\\Pi^{*}(Y,y)-\\Pi^{*}(\\sqrt Y,y)$ and $\\Pi^{*}(\\sqrt Y,y)\\le\\sqrt Y$.\n\n**Steps.**\n1. Put $g=\\frac12-\\frac1B>0$ and $c'=\\min(c,g/2)$; take $\\eta=c'/4$ and $\\delta=Bc'/4$, so $\\eta+\\delta/B=c'/2$.\n2. For $\\lambda$ large (all explicit: $\\lambda\\ge24$, $\\lambda\\ge M'$, $\\lambda\\ge(2BM')^2$, $\\lambda\\ge8/\\eta^2$, where $M$ is the constant of U and $M'=\\max(M,1)$) the hypotheses of U hold: $Y\\ge M$ since $Y\\ge\\lambda+1$; $y=\\lambda^{B}\\ge\\lambda\\ge M$; $u\\ge M$ since $\\log\\lambda\\le2\\sqrt\\lambda$ gives $u\\ge\\sqrt\\lambda/(2B)$.\n3. $\\pi(Y)\\ge\\bigl((Y-1)\\log2-\\log(Y+2)\\bigr)/\\log Y\\ge Y/(2\\log Y)$ for $Y\\ge144$ (Mathlib's `Chebyshev.pi_ge'`), and $Y^{\\eta}=e^{\\eta\\lambda}\\ge(\\eta\\lambda/2)^2\\ge2\\lambda$ for $\\lambda\\ge8/\\eta^2$, so $\\pi(Y)\\ge Y^{1-\\eta}$.\n4. Hence $\\Pi^{*}(Y,y)\\ge W:=Y^{1-1/B-c'/2}$. For $\\log Y\\ge2/c'$, $Y^{c'/2}\\ge2$; since $g-c'/2\\ge c'/2$, $\\sqrt Y\\le W/2$ and $Y^{1-1/B-c'}\\le W/2$. Therefore $|\\mathcal S|\\ge W-\\sqrt Y\\ge W/2\\ge Y^{1-1/B-c'}\\ge Y^{1-1/B-c}$.\n\n**What it rests on.** Lemma 5.1 (`GP2aLowerHalf.lcmUpTo_facts`, second part), imported as a platform theorem: this is a reduction until that item is Proved. No platform theorem rests on a formal proof of GRH.\n\n**Credit.** Proposition 5.2 of V. Mele's manuscript (preprint, version of 26 December 2026), whose proof is the same argument; Hypothesis U is Pollack's (arXiv:2606.19132); Chebyshev's bound is Mathlib's. Granville with Claude for the method. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.hypothesisU_VS"
+}

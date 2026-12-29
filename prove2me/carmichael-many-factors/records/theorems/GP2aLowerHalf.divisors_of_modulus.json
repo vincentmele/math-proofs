@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e9392eba-5986-5b3e-a41f-9cef87a31301",
+ "theorem_name": "GP2aLowerHalf.divisors_of_modulus",
+ "theorem_title": "Proposition 8.1: a modulus $L$ with $\\log L\\le C(\\log Y)^{A}$ has at most $Y^{1-1/A+\\varepsilon}$ divisors up to $Y$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem divisors_of_modulus (A C ε : ℝ) (hA : 1 < A) (hC : 1 ≤ C) (hε : 0 < ε) :\n    ∃ Y₁ : ℝ, ∀ Y : ℝ, Y₁ ≤ Y → ∀ L : ℕ, 1 ≤ L → Real.log (L : ℝ) ≤ C * Real.log Y ^ A →\n      ((L.divisors.filter fun d : ℕ => (d : ℝ) ≤ Y).card : ℝ) ≤ Y ^ (1 - 1 / A + ε) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $A>1$, $C\\ge1$ and $\\varepsilon>0$. There is $Y_1$ such that for every real $Y\\ge Y_1$ and every integer $L\\ge1$ with $\\log L\\le C(\\log Y)^{A}$,\n$$\\#\\{d\\mid L:\\ d\\le Y\\}\\le Y^{1-1/A+\\varepsilon}.$$\n\nBy Rankin's method. In the source it shows that a supply whose Korselt modulus has logarithm $O((\\log Y)^{A})$ has at most $Y^{1-1/A+o(1)}$ elements, the reason the method stops at $\\nu=\\frac12$.\n\n**Formalization Note** The divisors are those of `L.divisors` that are at most $Y$ as real numbers.",
+ "created_at": "2026-12-26T21:21:32.015489+00:00",
+ "vote_count": 0,
+ "tags": [
+  "divisors",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Proposition 8.1, p. 19.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

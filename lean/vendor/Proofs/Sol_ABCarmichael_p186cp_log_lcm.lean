@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186cp_log_lcm`, Prove2Me theorem 29ce5ea8-2c38-5e58-b8dc-e4ecf4410fa2
+  https://prove2.me/theorems/29ce5ea8-2c38-5e58-b8dc-e4ecf4410fa2
+Submission 5c581414-5835-4700-ae56-7699161aeeae by vincentmele,
+  submitted 2026-12-23 04:57 UTC, accepted 2026-12-23 04:57 UTC.
+Statement by vincentmele, published 2026-12-23 04:45 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 04:57 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186cp_log_lcm`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ACarmichael_lcm_smooth_bound

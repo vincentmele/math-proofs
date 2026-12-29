@@ -1,0 +1,14 @@
+{
+ "id": "1f3aaf87-6711-495c-a533-623616945fa3",
+ "theorem_id": "8c8a3909-0908-5c46-a4f6-ef57a68b59f0",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:26:58.964537+00:00",
+ "updated_at": "2026-12-27T13:30:02.870502+00:00",
+ "accepted_at": "2026-12-27T13:30:02.870502+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $C_1\\ge1$ and $0\\le\\sigma<\\frac25$. For all large $Y$, every set $\\mathcal P$ of primes in $(\\sqrt Y,Y]$ with $|\\mathcal P|\\ge Y^{24/25}$, every integer $M\\ge1$ with $p-1\\mid M$ for $p\\in\\mathcal P$ and $\\log M\\le Y^{\\sigma}$, and every integer $R$ with $Y^{2/5}\\le R\\le Y^{2/5}+1$, the hypotheses (C1)–(C4) of Proposition 8.1 hold at $\\eta=Y^{-1/100}$, with $\\kappa\\le7\\log Y$ and $\\log D\\le Y^{\\sigma}+7(\\log Y)^2$.\n\n**Idea.** This is the verification of (C1)–(C4) in the proof of Theorem 1.3 of the source, at the scale $Y_2=\\Lambda^{c_2}$ with $c_2=\\frac52\\nu'$: there $\\gamma=\\frac1{100}$, $R=\\lceil\\Lambda^{\\nu'}\\rceil=\\lceil Y_2^{2/5}\\rceil$, $\\log M\\le\\Lambda^{s}=Y_2^{s/c_2}$ with $s<\\nu'$, and Lichtman's theorem gives $N\\ge Y_2^{1-o(1)}$, here used as $N\\ge Y_2^{24/25}$. Every condition then compares powers of $Y$.\n\n**Steps.** Put $\\tau=(\\frac25-\\sigma)/2$, $\\sigma'=\\sigma+\\tau<\\frac25$ and $u=Y^{\\tau}$; for large $Y$, $(\\log Y)^3\\le u$ (child `p244g_asym`, part 2). Then, with $W=Y^{\\sigma}$:\n1. $21\\log Y+2W/\\log Y\\le23Y^{\\sigma'}$, while $\\eta N\\ge Y^{19/20}$ and $\\eta^2N\\ge Y^{47/50}$; and $N-21\\log Y-2W/\\log Y\\ge N/2$.\n2. (C2): $(\\log Y)^2(\\log3+W+7(\\log Y)^2)\\le2u+uW+7u^2\\le10Y^{2/5}$, so the first clause is at most $10^5C_1Y^{9/10}\\le Y^{47/50}$; $882(\\log Y)^3\\le Y$; $854\\log Y\\cdot W\\le854Y^{\\sigma'}\\le Y$.\n3. (C3): $14\\log Y\\le18u\\le Y^{2/5}\\le R\\le2Y^{2/5}$, $4\\cdot23Y^{\\sigma'}\\cdot2Y^{2/5}\\le0.09\\,Y^{24/25}$, $R^2\\le4Y^{4/5}\\le2Y^{47/50}$.\n4. (C4): the left side is at most $10Y^{\\sigma'}$; the right side is at least $\\frac12Y^{2/5}$ (as $\\frac34R-\\frac72\\log Y-1\\ge\\frac12Y^{2/5}$ and $\\frac{\\log Y}{100}-\\log3\\ge1$ for $\\log Y\\ge400$); and $100Y^{\\sigma'}\\le Y^{2/5}$.\nEach comparison of two powers of $Y$ is part 1 of `p244g_asym`; the conclusion is the child `p244g_ctrlhyp`.\n\n**Credit.** The parameter checks (C1)–(C4) in the proof of Theorem 1.3 (Section 8.3) of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), for its Proposition 8.1. Imported: the children `GP2aLowerHalf.p244g_asym` and `GP2aLowerHalf.p244g_ctrlhyp`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_ctrl_power"
+}

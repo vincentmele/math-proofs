@@ -1,0 +1,14 @@
+{
+ "id": "a44c1f75-2f5b-4da3-86ef-20104c7fbaff",
+ "theorem_id": "1da9425f-4517-5a99-a91a-7219635eac32",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:14.666591+00:00",
+ "updated_at": "2026-12-27T10:42:03.179482+00:00",
+ "accepted_at": "2026-12-27T01:55:15.443195+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Under $(R_0)$ with constants $L,A_0'$, $(R_1)$ at one value $U'$ (constants $C_0,K$), and for $y<X^\\alpha\\log^{-C_0}X$, the sum $\\sum_{d\\mid\\prod Q,\\,d\\le y}3^{\\nu(d)}|R_d|$ over squarefree $d$ supported on $\\mathfrak P$ is at most\n$$\\sqrt{\\frac{KX}{\\log^{\\kappa+U'}X}}\\ \\sqrt{2LM_cX\\log^{m+1}X}.$$\n\n**Idea.** Cauchy's inequality: $\\sum3^{\\nu}|R_d|\\le(\\sum|R_d|)^{1/2}(\\sum9^{\\nu(d)}|R_d|)^{1/2}$; the first sum is controlled by $(R_1)$, the second by $(R_0)$ and a polylogarithmic bound.\n\n**Proof.** $\\sum_{d\\le y}|R_d|\\le KX/\\log^{\\kappa+U'}X$ is $(R_1)$, as $y<X^\\alpha\\log^{-C_0}X$. By $(R_0)$, $|R_d|\\le L(X\\log X/d+1)A_0'^{\\nu(d)}$, so $\\sum_{d\\le y}9^{\\nu(d)}|R_d|$ is controlled by $\\sum_{d\\le y}(9A_0')^{\\nu(d)}/d$, which with $m=\\lceil9A_0'\\rceil$ is at most $M_c\\log^my$ by [p245e_fl_polylog](p2m:theorem/3faa7dea-1e34-58ac-bf21-55ce67f1de7d). The two bounds combine by Cauchy's inequality into the stated product of square roots.\n\n**Children used.** [p245e_fl_polylog](p2m:theorem/3faa7dea-1e34-58ac-bf21-55ce67f1de7d).\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The device is Cauchy's inequality between $(R_0)$ and $(R_1)$. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_fl_rem"
+}

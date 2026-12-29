@@ -1,0 +1,14 @@
+{
+ "id": "96a79acc-6153-4cdb-8666-3e6f53b96a85",
+ "theorem_id": "e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:39.028694+00:00",
+ "updated_at": "2026-12-27T10:41:41.769482+00:00",
+ "accepted_at": "2026-12-27T01:59:59.567659+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every $U_1>0$ there are $C_1>0$ and $K$ such that for every real $x\\ge2$ with $4\\le\\log^2x$,\n$$\\sum_{\\substack{d<x^{1/2}/(4\\log^{C_1}x)\\\\ d\\ \\text{squarefree}}}2^{\\nu(d)}E(x,4d)\\ \\le\\ \\frac{Kx}{\\varphi(4)\\log^{U_1}x}.$$\n\n**Idea.** Cauchy's inequality separates $2^{\\nu(d)}$ from $E(x,4d)$; the trivial bound controls one factor and the Bombieri-Vinogradov theorem the other.\n\n**Proof.** By Cauchy, $\\sum2^{\\nu(d)}E\\le(\\sum E)^{1/2}(\\sum4^{\\nu(d)}E)^{1/2}$. The trivial bound $E(x,q)\\le4x/\\varphi(q)$ for $q\\le x$, together with $\\sum_{d\\le y}4^{\\nu(d)}/\\varphi(d)\\le\\prod_{p\\le y}(1-1/p)^{-4}\\ll\\log^4y$ ([Mertens' product](p2m:theorem/fe3358fb-cb55-41dd-b18d-946e48527d97)), bounds the second factor by $x\\log^4x$ (up to a constant). The platform's [Bombieri-Vinogradov theorem](p2m:theorem/32c69cbe-d8b2-53e2-a695-00a1308241f7) with $A=2U_1+4$ bounds the first sum by $x/\\log^Ax$, the supremum in $E$ being absorbed by a slack of $x/(\\log^Ax\\cdot N)$ per modulus. Multiplying, the geometric mean is $\\ll x/\\log^{U_1}x$.\n\n**Credit.** The lemma is Halberstam and Richert's Lemma 3.5 in H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (the case $h=2$, $k=4$), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4; the input is the Bombieri-Vinogradov theorem (Bombieri, A. I. Vinogradov; platform theorem `ABCarmichael.bombieri_vinogradov`) and Mertens' product theorem. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_4_3_bombieri_instance"
+}

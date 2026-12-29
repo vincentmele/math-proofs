@@ -1,0 +1,2555 @@
+{
+ "paper": "2026-carmichael-many-factors",
+ "mission_id": "2ab9b785-f68c-4693-8ebb-33a16141967d",
+ "mission_name": "Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound",
+ "namespace": "GP2aLowerHalf",
+ "exported": "2026-12-27, from GET records read 17:32-17:35 UTC (statuses re-read by GET later the same day)",
+ "visibility": "private",
+ "mission_status": "Proved",
+ "goals": [
+  "GP2aLowerHalf.carmichael_grh_alone",
+  "GP2aLowerHalf.carmichael_lower_half",
+  "GP2aLowerHalf.carmichael_hierarchy",
+  "GP2aLowerHalf.carmichael_below_half",
+  "GP2aLowerHalf.carmichael_upper_bound"
+ ],
+ "definitions": [
+  {
+   "name": "GP2aLowerHalf",
+   "definition_id": "88c32277-b81e-5df6-9c80-cb0f8044dafb",
+   "module": "Definitions.Def_GP2aLowerHalf",
+   "visibility_at_export": "private"
+  },
+  {
+   "name": "GP2aLowerHalfV2",
+   "definition_id": "992d9b63-7147-551e-aba0-e03d4c45edb7",
+   "module": "Definitions.Def_GP2aLowerHalfV2",
+   "visibility_at_export": "private"
+  }
+ ],
+ "items": [
+  {
+   "name": "GP2aLowerHalf.carmichael_below_half",
+   "theorem_id": "fa574581-3ae1-512e-b3c4-e62681fcb456",
+   "role": "goal",
+   "title": "Theorem 1.8: $C_k(x)\\ge x^{(3\\nu-1)/(2\\nu)-o(1)}$ for $\\frac13<\\nu\\le\\frac12$, under GRH and Hypothesis U",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d27217a8-efeb-46f3-91cd-7e2543fe020d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:16:09.714482+00:00",
+     "accepted_at": "2026-12-27T14:19:47.961478+00:00",
+     "sha256": "5250b911e72281d96663338d449c4d59587acf1379dad037a41eab5deb792052"
+    }
+   ],
+   "used_submission": "d27217a8-efeb-46f3-91cd-7e2543fe020d",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.compactness_uniform",
+    "GP2aLowerHalf.below_half_near_point"
+   ],
+   "lines": 20
+  },
+  {
+   "name": "GP2aLowerHalf.carmichael_grh_alone",
+   "theorem_id": "a4a68acb-b4c7-5bf7-82c5-2f95b1c9b72b",
+   "role": "goal",
+   "title": "Theorem 1.3: $C_k(x)\\ge x^{1-1/(2\\nu)-o(1)}$ for $\\frac12<\\nu<1$, under GRH alone",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "31425ef4-2ad6-4f78-b1ed-0f59cf64c383",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:16:12.076693+00:00",
+     "accepted_at": "2026-12-27T14:18:56.651077+00:00",
+     "sha256": "d958ab1518f9bd4d92fea5f3c4ededc090ebc3265f38243368223fe0362d4aa3"
+    }
+   ],
+   "used_submission": "31425ef4-2ad6-4f78-b1ed-0f59cf64c383",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.compactness_uniform",
+    "GP2aLowerHalf.grh_alone_near_point"
+   ],
+   "lines": 31
+  },
+  {
+   "name": "GP2aLowerHalf.carmichael_hierarchy",
+   "theorem_id": "4bdef3b5-19be-5daa-8468-0afcd9173a48",
+   "role": "goal",
+   "title": "Theorem 1.6: a hierarchy of hypotheses, $C_k(x)\\ge x^{c_\\theta(\\nu)-o(1)}$ under GRH and $\\mathrm{AP}^{*}(\\theta)$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "2dd493c6-8b47-40c0-b2a4-7f586ed34beb",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:16:10.773486+00:00",
+     "accepted_at": "2026-12-27T14:19:06.742488+00:00",
+     "sha256": "6f1a0104a17eec21ceb52a965bb5c6182e449b6a52dcbe49dd7e35e6247cb994"
+    }
+   ],
+   "used_submission": "2dd493c6-8b47-40c0-b2a4-7f586ed34beb",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.compactness_uniform",
+    "GP2aLowerHalf.hierarchy_one_scale_near_point",
+    "GP2aLowerHalf.hierarchy_two_scales_near_point"
+   ],
+   "lines": 51
+  },
+  {
+   "name": "GP2aLowerHalf.carmichael_lower_half",
+   "theorem_id": "180bc7fc-0804-54ba-bc74-1169de3b73ce",
+   "role": "goal",
+   "title": "Theorem 1.2: the lower half of Granville–Pomerance Conjecture 2a for $\\frac12<\\nu<1$, under GRH and Hypothesis U",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d35501b2-4d6f-4439-8fe5-a17c4b5dd74c",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:24:47.778616+00:00",
+     "accepted_at": "2026-12-27T02:26:43.776602+00:00",
+     "sha256": "5464e54da018275746659c90dfcfc36dd53f878813392148d4d3b5b83db05b3b"
+    }
+   ],
+   "used_submission": "d35501b2-4d6f-4439-8fe5-a17c4b5dd74c",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.carmichael_one_supply",
+    "GP2aLowerHalf.hypothesisU_VS"
+   ],
+   "lines": 98
+  },
+  {
+   "name": "GP2aLowerHalf.carmichael_upper_bound",
+   "theorem_id": "3cf7118f-53e0-5c51-87a1-34bb5b20cd75",
+   "role": "goal",
+   "title": "Theorem 1.9: unconditionally $C_k(x)\\le x^{2/(3-\\nu)+o(1)}$ for $0<\\nu<1$, and $C_k(x)\\le x^{2/3+o(1)}$ for $3\\le k\\le(\\log x)^{o(1)}$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "074b594e-fb93-43bd-b6f1-738915d7002b",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:42:11.385783+00:00",
+     "accepted_at": "2026-12-27T13:48:25.931483+00:00",
+     "sha256": "133fcc03742ebcadbd61992ed9c183b16f7772a64f5f65163bce52f8b06e840a"
+    }
+   ],
+   "used_submission": "074b594e-fb93-43bd-b6f1-738915d7002b",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.upper_bound_three_classes"
+   ],
+   "lines": 287
+  },
+  {
+   "name": "GP2aLowerHalf.central_binomial_lower",
+   "theorem_id": "afde1476-ed80-5a41-a45a-4fbf786c5eff",
+   "role": "milestone",
+   "title": "Lemma 2.3(ii): $\\binom{k}{\\lfloor k/2\\rfloor}\\ge2^{k}/(k+1)$",
+   "milestone_title": "Lemma 2.3(ii) (the central binomial coefficient)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "82b0968c-f566-4677-86c8-b9fd4cfd3381",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:22:07.617483+00:00",
+     "accepted_at": "2026-12-27T01:25:29.959485+00:00",
+     "sha256": "f213d91b8f9d53bfb48066697f11e7a5da5c132e603062d5c8e68505d661531b"
+    }
+   ],
+   "used_submission": "82b0968c-f566-4677-86c8-b9fd4cfd3381",
+   "imports_platform_theorems": [],
+   "lines": 15
+  },
+  {
+   "name": "GP2aLowerHalf.correction_primes_avoiding",
+   "theorem_id": "4d276033-4290-5074-b2f8-2b5fb10a8e08",
+   "role": "milestone",
+   "title": "Lemma 2.7: correction primes with weights that avoid a given finite set of primes, under GRH",
+   "milestone_title": "Lemma 2.7 (correction primes that avoid a given set)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "061a8eb2-0a3b-4e0b-9f55-0671683228e7",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:24:35.101202+00:00",
+     "accepted_at": "2026-12-27T13:26:42.198105+00:00",
+     "sha256": "3770ba4c0a67d5680dfd7c037222911d0d19e78464ad913733c8341821868f99"
+    }
+   ],
+   "used_submission": "061a8eb2-0a3b-4e0b-9f55-0671683228e7",
+   "imports_platform_theorems": [
+    "NearCubicPrimality.uniform_character_prime_count",
+    "ABCarmichael.p186cq_window",
+    "ABCarmichael.p186cq_Q_lower",
+    "ABCarmichael.p186cq_Q_small",
+    "GP2aLowerHalf.p244f_select_avoid"
+   ],
+   "lines": 274
+  },
+  {
+   "name": "GP2aLowerHalf.powersmooth_count",
+   "theorem_id": "fda95fc2-f6ca-5035-8896-7da031a2b020",
+   "role": "milestone",
+   "title": "Lemma 2.9: counts of powersmooth and smooth integers, $\\Psi^{*}(x,y)$ and $\\Psi(x,y)$, for $y\\ge(\\log x)^{1+\\varepsilon}$",
+   "milestone_title": "Lemma 2.9 (powersmooth and smooth integers)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c01262ce-3189-41ea-9630-cc8e7dd693cb",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:37:46.827808+00:00",
+     "accepted_at": "2026-12-27T13:41:06.854926+00:00",
+     "sha256": "5df578cac5d215ba7e9efb28d0d99b57f54a5a70322f87f7566091dde8db1c1a"
+    }
+   ],
+   "used_submission": "c01262ce-3189-41ea-9630-cc8e7dd693cb",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244j_upper_induction",
+    "GP2aLowerHalf.p244j_lower_induction"
+   ],
+   "lines": 215
+  },
+  {
+   "name": "GP2aLowerHalf.cauchy_bound_size",
+   "theorem_id": "0d7db20c-ad6f-5ca8-b817-91a04b1a3e51",
+   "role": "milestone",
+   "title": "Lemma 3.1: a Cauchy bound for the coefficient of $w^{R}$ in the size variable",
+   "milestone_title": "Lemma 3.1 (a Cauchy bound in the size variable)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "ba38d2f9-2c04-45af-bcdd-4c937fd8783f",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:58:23.674236+00:00",
+     "accepted_at": "2026-12-27T02:04:02.434482+00:00",
+     "sha256": "6e2bc1730e895d4ca3130fcc7125eaccd88402ad6843286098bdb8da6a798c94"
+    }
+   ],
+   "used_submission": "ba38d2f9-2c04-45af-bcdd-4c937fd8783f",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244a_coeff_integral"
+   ],
+   "lines": 222
+  },
+  {
+   "name": "GP2aLowerHalf.exact_size_fourier_cauchy",
+   "theorem_id": "ad9c5a3d-8ab1-5785-a170-bbf7c9b3a08a",
+   "role": "milestone",
+   "title": "Proposition 4.1: subset products with a prescribed number of factors, with the Cauchy bound for class (b)",
+   "milestone_title": "Proposition 4.1 (subset products with a prescribed number of factors)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "41084a64-1393-4343-bbf0-3afb47e0c5ec",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:09:43.120985+00:00",
+     "accepted_at": "2026-12-27T02:11:50.286483+00:00",
+     "sha256": "e48c4308c00a39831609e3a68fad7a80b26dfbb8d34d671538055302e453e90b"
+    }
+   ],
+   "used_submission": "41084a64-1393-4343-bbf0-3afb47e0c5ec",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega.binomial_mode",
+    "ABCarmichaelOmega.p212d_size_integral",
+    "ABCarmichaelOmega.p212d_size_orthogonality",
+    "ABCarmichaelOmega.p212d_class_c",
+    "GP2aLowerHalf.central_binomial_lower",
+    "GP2aLowerHalf.cauchy_bound_size",
+    "GP2aLowerHalf.p244a_coeff_integral"
+   ],
+   "lines": 494
+  },
+  {
+   "name": "GP2aLowerHalf.lcmUpTo_facts",
+   "theorem_id": "534ee954-8313-5a6e-8415-cc4cae398ced",
+   "role": "milestone",
+   "title": "Lemma 5.1: $n\\mid L_y$ if and only if $P^{*}(n)\\le y$; $\\log L_y\\le\\pi(y)\\log y\\le C_\\pi y$",
+   "milestone_title": "Lemma 5.1 (divisors of $L_y$ and the size of $L_y$)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "33560de8-66f7-4976-83c1-87d9c59f7673",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:08:06.432802+00:00",
+     "accepted_at": "2026-12-27T01:11:32.69627+00:00",
+     "sha256": "778da46ac403ec813bb94d156567c19ad51eea031999f0db87add99fe7b6ce93"
+    }
+   ],
+   "used_submission": "33560de8-66f7-4976-83c1-87d9c59f7673",
+   "imports_platform_theorems": [],
+   "lines": 136
+  },
+  {
+   "name": "GP2aLowerHalf.hypothesisU_VS",
+   "theorem_id": "d5bc783e-96bf-5592-a22e-15ef50d5498b",
+   "role": "milestone",
+   "title": "Proposition 5.2: Hypothesis U implies $\\mathrm{VS}(B)$ for every $B>2$",
+   "milestone_title": "Proposition 5.2 (Hypothesis U implies $\\mathrm{VS}(B)$ for $B>2$)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "1807a7ee-bae5-4d0d-80d3-ddc98d9a24f5",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:01:49.037768+00:00",
+     "accepted_at": "2026-12-27T02:07:42.504145+00:00",
+     "sha256": "7973d5a79458de173244c829af828057cabba72dc86b6aaafe18bccbece4cee1"
+    }
+   ],
+   "used_submission": "1807a7ee-bae5-4d0d-80d3-ddc98d9a24f5",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.lcmUpTo_facts"
+   ],
+   "lines": 225
+  },
+  {
+   "name": "GP2aLowerHalf.hypothesisU_VS_all",
+   "theorem_id": "96b0d3d1-b736-5094-bc8f-9710f30bf35d",
+   "role": "milestone",
+   "title": "Proposition 5.3: Hypothesis U implies $\\mathrm{VS}(B)$ for every $B>1$",
+   "milestone_title": "Proposition 5.3 (Hypothesis U implies $\\mathrm{VS}(B)$ for $B>1$)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "ae8c316b-da5f-4288-a8dd-0bf255de5560",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:24:37.474126+00:00",
+     "accepted_at": "2026-12-27T13:30:21.878635+00:00",
+     "sha256": "bc47212b6903c495675f7061fd3bcaf44d8607bf72af4f663a60ddfe11e1a406"
+    }
+   ],
+   "used_submission": "ae8c316b-da5f-4288-a8dd-0bf255de5560",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.lcmUpTo_facts",
+    "GP2aLowerHalf.p244e_psmooth_upper"
+   ],
+   "lines": 439
+  },
+  {
+   "name": "GP2aLowerHalf.divisors_in_interval",
+   "theorem_id": "13ff3f83-2ad4-5eae-b6c2-db7d0cb80142",
+   "role": "milestone",
+   "title": "Lemma 5.4: divisors of $L_y$ in $(T^{1-\\varepsilon},T]$ number at least $T^{1-1/b-o(1)}$, $b=\\log y/\\log\\log T$",
+   "milestone_title": "Lemma 5.4 (divisors of $L_y$ in an interval)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "78ac7d9f-bae6-4cc8-a4bb-923e48f6742d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:24:39.263011+00:00",
+     "accepted_at": "2026-12-27T13:27:05.900482+00:00",
+     "sha256": "04ccb1d7257bc99aa4fa6acbe878ed7281751d5983b965234ae86fbcf8906cbb"
+    }
+   ],
+   "used_submission": "78ac7d9f-bae6-4cc8-a4bb-923e48f6742d",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.lcmUpTo_facts",
+    "GP2aLowerHalf.p244e_psmooth_lower",
+    "GP2aLowerHalf.p244e_psmooth_upper"
+   ],
+   "lines": 381
+  },
+  {
+   "name": "GP2aLowerHalf.grh_primes_one_mod",
+   "theorem_id": "0743545c-1f3d-5905-a828-cfe987a80c61",
+   "role": "milestone",
+   "title": "Lemma 5.5: under GRH, primes $p\\equiv1\\pmod d$ in $(0.55Y,0.95Y)$ for every $d\\le Y^{\\theta}$, $\\theta<\\frac12$",
+   "milestone_title": "Lemma 5.5 (primes $\\equiv1\\pmod d$ under GRH)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "e9ef8f00-91f0-48be-91e3-7d680cacd036",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:07:14.8167+00:00",
+     "accepted_at": "2026-12-27T13:11:20.997509+00:00",
+     "sha256": "825f8fe95ecbb1e0aa5784de8e3468b7ae816611612ba9ab520d2564459ae38d"
+    }
+   ],
+   "used_submission": "e9ef8f00-91f0-48be-91e3-7d680cacd036",
+   "imports_platform_theorems": [
+    "ABCarmichael.grh_prime_sum"
+   ],
+   "lines": 334
+  },
+  {
+   "name": "GP2aLowerHalf.montgomery_APstar",
+   "theorem_id": "f291e720-83e0-5974-b22b-63f4cac50a0d",
+   "role": "milestone",
+   "title": "Lemma 5.6: Hypothesis M implies $\\mathrm{AP}^{*}(\\theta;B)$ for $0<\\theta<1$ and $B>\\max(1,2\\theta)$",
+   "milestone_title": "Lemma 5.6 (Hypothesis M gives $\\mathrm{AP}^{*}$)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "f8248348-be61-49fe-892f-4a90c5234fb9",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:32:16.897485+00:00",
+     "accepted_at": "2026-12-27T13:34:58.406773+00:00",
+     "sha256": "24f3dc02a4166097d045e55fcb37a6d8a2d4a053b4491b7e841b0d1928452e20"
+    }
+   ],
+   "used_submission": "f8248348-be61-49fe-892f-4a90c5234fb9",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.divisors_in_interval",
+    "GP2aLowerHalf.p244e_divbound",
+    "GP2aLowerHalf.p244e_psi_lower"
+   ],
+   "lines": 567
+  },
+  {
+   "name": "GP2aLowerHalf.one_multiplier",
+   "theorem_id": "0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25",
+   "role": "milestone",
+   "title": "Lemma 5.7: one multiplier $h$ serves a fraction $T_0/Y$ of the pairs $(d,p)$ with $p\\equiv1\\pmod d$",
+   "milestone_title": "Lemma 5.7 (one multiplier)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "bb72d7de-8690-4236-be8c-6d693e6e12d8",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:07:16.94849+00:00",
+     "accepted_at": "2026-12-27T13:09:12.731489+00:00",
+     "sha256": "d903ca9890df6c2ab375a0c76dc7d70ef1bcda1cb0e6bdfaefa00d5c97a2e1e2"
+    }
+   ],
+   "used_submission": "bb72d7de-8690-4236-be8c-6d693e6e12d8",
+   "imports_platform_theorems": [],
+   "lines": 119
+  },
+  {
+   "name": "GP2aLowerHalf.large_scales_admissible",
+   "theorem_id": "4a926558-9af0-5a05-8f62-0966ee70a916",
+   "role": "milestone",
+   "title": "Lemma 6.3: under $\\mathrm{VS}(B)$ every large scale is admissible",
+   "milestone_title": "Lemma 6.3 (large scales are admissible)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "3c8da822-26a5-4b2b-b715-b449bf31ce7f",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:53:15.692814+00:00",
+     "accepted_at": "2026-12-27T02:01:28.510161+00:00",
+     "sha256": "a15d0cb9740231415915f14a18a4b09d68e95e03060a79266e6dfcb7148ddfee"
+    }
+   ],
+   "used_submission": "3c8da822-26a5-4b2b-b715-b449bf31ce7f",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.lcmUpTo_facts"
+   ],
+   "lines": 538
+  },
+  {
+   "name": "GP2aLowerHalf.admissible_consequences",
+   "theorem_id": "b859d8a8-34ca-5c65-8530-ceb43d8b3e96",
+   "role": "milestone",
+   "title": "Lemma 6.4: consequences of admissibility",
+   "milestone_title": "Lemma 6.4 (consequences of admissibility)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "a6e5eed1-9532-4efb-a4aa-994977c81d2b",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:52:55.845472+00:00",
+     "accepted_at": "2026-12-27T01:58:08.755072+00:00",
+     "sha256": "376edcfa79f80034a29288072ce78e45a7b095308d8e50f8abb7924ec79fc828"
+    }
+   ],
+   "used_submission": "a6e5eed1-9532-4efb-a4aa-994977c81d2b",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.lcmUpTo_facts"
+   ],
+   "lines": 235
+  },
+  {
+   "name": "GP2aLowerHalf.core_count",
+   "theorem_id": "b86ab881-570d-52b1-95ea-3bcefa17f892",
+   "role": "milestone",
+   "title": "Theorem 6.5: the count $|\\mathcal N_R(Y)|\\ge Y^{(1-1/B-\\varepsilon)R}$ at an admissible scale, under GRH",
+   "milestone_title": "Theorem 6.5 (the core count at an admissible scale)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "45624cb8-e9d9-4558-8fc3-28288c605325",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:17:33.121931+00:00",
+     "accepted_at": "2026-12-27T02:21:00.29511+00:00",
+     "sha256": "238952d3343d387be69c4510fd1e28e2ce85eccab3537b0e2cd90273f286a673"
+    }
+   ],
+   "used_submission": "45624cb8-e9d9-4558-8fc3-28288c605325",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.admissible_consequences",
+    "GP2aLowerHalf.p244d_cheb",
+    "GP2aLowerHalf.p244d_engine",
+    "GP2aLowerHalf.p244d_combin",
+    "GP2aLowerHalf.p244d_numk",
+    "GP2aLowerHalf.p244d_numt",
+    "GP2aLowerHalf.p244d_numf",
+    "ABCarmichaelOmega.p212e_count",
+    "ABCarmichaelOmega.p212e_pairs"
+   ],
+   "lines": 201
+  },
+  {
+   "name": "GP2aLowerHalf.count_at_one_scale",
+   "theorem_id": "4ec79cee-89f6-5a08-b390-be76e4acef25",
+   "role": "milestone",
+   "title": "Theorem 1.5: the count at one scale, under GRH and $\\mathrm{VS}(B)$",
+   "milestone_title": "Theorem 1.12 (the count at one scale)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "20763f88-db9e-4d61-acc8-b9aba408fdd3",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:21:42.271808+00:00",
+     "accepted_at": "2026-12-27T02:23:01.825655+00:00",
+     "sha256": "0e00c92c269e2ae1cea067ac64548414ac66043f1d200eb524285f441d992f56"
+    }
+   ],
+   "used_submission": "20763f88-db9e-4d61-acc8-b9aba408fdd3",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.core_count",
+    "GP2aLowerHalf.large_scales_admissible"
+   ],
+   "lines": 30
+  },
+  {
+   "name": "GP2aLowerHalf.carmichael_one_supply",
+   "theorem_id": "d0f03a36-50c0-527c-b81a-192c23bf66e7",
+   "role": "milestone",
+   "title": "Theorem 1.4: $C_k(x)\\ge x^{1-1/B-o(1)}$ for $\\nu_k(x)$ in a compact subset of $(1-1/B,1)$, under GRH and $\\mathrm{VS}(B)$",
+   "milestone_title": "Theorem 1.11 (one supply)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "134d2b7a-b7a5-403f-b216-ef0f64f67523",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:23:04.64995+00:00",
+     "accepted_at": "2026-12-27T02:24:37.750066+00:00",
+     "sha256": "f0395d5f98c06df8519d0532e1d216b19e12298573d6d8708977b4e9c7687d29"
+    }
+   ],
+   "used_submission": "134d2b7a-b7a5-403f-b216-ef0f64f67523",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.count_at_one_scale"
+   ],
+   "lines": 186
+  },
+  {
+   "name": "GP2aLowerHalf.conj2a_lower_half",
+   "theorem_id": "4fe4b458-d25f-570d-b9f6-4b55fe9fcc76",
+   "role": "milestone",
+   "title": "Corollary 1.3: at least $x^{\\nu-o(1)}$ Carmichael numbers with $k=(\\log x)^{\\nu+o(1)}$ prime factors",
+   "milestone_title": "Corollary 1.5 (the lower half of Conjecture 2a for one function $k(x)$)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4e94b53c-6786-4de7-945e-9f690a79f9d7",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:28:53.441022+00:00",
+     "accepted_at": "2026-12-27T02:30:16.097193+00:00",
+     "sha256": "38b90b4b2c4707535e0e4045e2297ccf8a5173c4ec542963795e6643c23741fc"
+    }
+   ],
+   "used_submission": "4e94b53c-6786-4de7-945e-9f690a79f9d7",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.carmichael_lower_half"
+   ],
+   "lines": 30
+  },
+  {
+   "name": "GP2aLowerHalf.controllers_prescribed_class",
+   "theorem_id": "7c5b6eed-f86d-5589-9dda-53aa1b57dc6b",
+   "role": "milestone",
+   "title": "Proposition 8.1: controllers whose $p-1$ divide a modulus $M$ give every class modulo $L'$, with $R$ factors, under GRH",
+   "milestone_title": "Proposition 8.1 (a prescribed class from a set of controllers)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "7cb7d27f-1a32-4152-aa2f-fa482038dccb",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:42:09.814489+00:00",
+     "accepted_at": "2026-12-27T13:47:52.636978+00:00",
+     "sha256": "4eced0bc5d51d5c46d9b2512d7d3472c3e2637edddc901486605b506a94a0609"
+    }
+   ],
+   "used_submission": "7cb7d27f-1a32-4152-aa2f-fa482038dccb",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244f_engine",
+    "GP2aLowerHalf.p244f_combin",
+    "GP2aLowerHalf.p244f_numk",
+    "GP2aLowerHalf.p244f_kappa",
+    "GP2aLowerHalf.p244f_omega",
+    "GP2aLowerHalf.p244f_c4",
+    "GP2aLowerHalf.p244d_numt",
+    "ABCarmichaelOmega.p212e_count"
+   ],
+   "lines": 237
+  },
+  {
+   "name": "GP2aLowerHalf.two_scales_count",
+   "theorem_id": "4d935b73-827b-56d4-a84c-bc484b7de45d",
+   "role": "milestone",
+   "title": "Proposition 8.2: the count at two scales, controllers below $Y$ and passengers above $Y$, under GRH",
+   "milestone_title": "Proposition 8.2 (two scales)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "e9c8b6db-2f02-4603-b470-269686b84f3a",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:48:41.356486+00:00",
+     "accepted_at": "2026-12-27T13:54:15.974485+00:00",
+     "sha256": "19175723daccf76bac6cfacef22d912311986d1a9193cd4f9f6c10c033bd6b32"
+    }
+   ],
+   "used_submission": "e9c8b6db-2f02-4603-b470-269686b84f3a",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.controllers_prescribed_class",
+    "GP2aLowerHalf.p244f_comb",
+    "GP2aLowerHalf.p244f_kappa"
+   ],
+   "lines": 243
+  },
+  {
+   "name": "GP2aLowerHalf.compactness_uniform",
+   "theorem_id": "640e7d54-46cf-586a-ab89-7f82b8c3ed4f",
+   "role": "milestone",
+   "title": "Lemma 8.3 (compactness): lower bounds near every point of a compact set give a uniform lower bound",
+   "milestone_title": "Lemma 8.3 (compactness)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "02a1e879-8d3a-4b68-8fda-a5df80122903",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:39:33.361429+00:00",
+     "accepted_at": "2026-12-27T02:41:59.726789+00:00",
+     "sha256": "b3697f1708c5530c7c5c12b24b85db699d14b5475cb7dd28ee1e0c15f5290ce7"
+    }
+   ],
+   "used_submission": "02a1e879-8d3a-4b68-8fda-a5df80122903",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.compactness_uniform_general"
+   ],
+   "lines": 16
+  },
+  {
+   "name": "GP2aLowerHalf.one_scale_level",
+   "theorem_id": "19c94f41-dfef-549a-bec1-c2ddb503c490",
+   "role": "milestone",
+   "title": "Lemma 8.4: one scale with a supply at level $\\theta$ gives $C_k(x)\\ge x^{\\theta(1-1/B)-o(1)}$, under GRH and $\\mathrm{AP}^{*}(\\theta;B)$",
+   "milestone_title": "Lemma 8.4 (one scale with a supply at level $\\theta$)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "06ff263f-c802-40a8-9d09-848137751664",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:55:31.930703+00:00",
+     "accepted_at": "2026-12-27T13:59:22.705097+00:00",
+     "sha256": "7d28534fd3ee4b2745e92e84895adf13ff56bafbe44b64200da3b0b275fed565"
+    }
+   ],
+   "used_submission": "06ff263f-c802-40a8-9d09-848137751664",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244f_scale_count"
+   ],
+   "lines": 184
+  },
+  {
+   "name": "GP2aLowerHalf.carmichael_montgomery",
+   "theorem_id": "6d88daea-6484-596e-9507-e7fb99993f8e",
+   "role": "milestone",
+   "title": "Corollary 1.7: $C_k(x)\\ge x^{\\nu-o(1)}$ for $\\frac12<\\nu<1$, under GRH and Montgomery's conjecture (Hypothesis M)",
+   "milestone_title": "Corollary 1.7 (Montgomery's conjecture in place of Hypothesis U)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "ca331970-9f36-4d62-8e42-c4857b6fd119",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:19:57.31204+00:00",
+     "accepted_at": "2026-12-27T14:22:56.489542+00:00",
+     "sha256": "f8b7c8b02249808a62728accadd0caf45ef161aff4e7f2c0a1980a47e81abc11"
+    }
+   ],
+   "used_submission": "ca331970-9f36-4d62-8e42-c4857b6fd119",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.montgomery_APstar",
+    "GP2aLowerHalf.carmichael_hierarchy"
+   ],
+   "lines": 50
+  },
+  {
+   "name": "GP2aLowerHalf.rankin_lambda_sum",
+   "theorem_id": "55ad6f16-8f64-559e-a6b3-85253730eba7",
+   "role": "milestone",
+   "title": "Lemma 9.1: a Rankin bound for $\\sum1/\\lambda(m)$ over squarefree $m\\le X'$ with at most $k$ prime factors",
+   "milestone_title": "Lemma 9.1 (a Rankin bound for $\\sum1/\\lambda(m)$)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "ec20c2bd-afc8-4c8a-a85f-b3ebb0f14b3c",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:30:08.695687+00:00",
+     "accepted_at": "2026-12-27T13:32:01.324484+00:00",
+     "sha256": "81ac4be60a7c6fdce5a326ec89ff4d90f5dc9f305f1faffacaad36e7db3c39b8"
+    }
+   ],
+   "used_submission": "ec20c2bd-afc8-4c8a-a85f-b3ebb0f14b3c",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244i_divisor_sum"
+   ],
+   "lines": 256
+  },
+  {
+   "name": "GP2aLowerHalf.small_lambda_upper",
+   "theorem_id": "e3cf9b60-ed7e-547d-964b-05ee68335ce5",
+   "role": "milestone",
+   "title": "Corollary 1.10(i): unconditionally, Carmichael numbers with $\\lambda(n)\\le x^{\\beta}$ and $k$ prime factors number at most $x^{\\nu+\\beta+o(1)}$",
+   "milestone_title": "Corollary 1.10(i) (an unconditional bound for small $\\lambda(n)$)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "b9ce84d5-33f8-4fd4-a987-7a18961a6ca4",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:35:01.507752+00:00",
+     "accepted_at": "2026-12-27T13:38:39.115486+00:00",
+     "sha256": "721e4386c08d309476af33e3dd3c5aca18cf39205c92f8453195869b17c5aedf"
+    }
+   ],
+   "used_submission": "b9ce84d5-33f8-4fd4-a987-7a18961a6ca4",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.rankin_lambda_sum"
+   ],
+   "lines": 215
+  },
+  {
+   "name": "GP2aLowerHalf.small_lambda_lower_U",
+   "theorem_id": "ad9a6ce7-e916-5709-b4b7-ba6443b44d23",
+   "role": "milestone",
+   "title": "Corollary 1.10(ii): under GRH and Hypothesis U, $C^{\\flat}_k(x;\\beta)\\ge x^{\\nu-o(1)}$ for $\\frac12<\\nu<1$",
+   "milestone_title": "Corollary 1.10(ii) (small $\\lambda(n)$ under GRH and Hypothesis U)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "2fb00dd6-64d2-4cfe-a5b0-61f2ee567c34",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:42:08.604586+00:00",
+     "accepted_at": "2026-12-27T13:45:18.059662+00:00",
+     "sha256": "8f83b8088cfc7a3cababaace48c58500950452867edbdbb623a369cab6639418"
+    }
+   ],
+   "used_submission": "2fb00dd6-64d2-4cfe-a5b0-61f2ee567c34",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.compactness_uniform_general",
+    "GP2aLowerHalf.p244h_flat_u_near_point"
+   ],
+   "lines": 20
+  },
+  {
+   "name": "GP2aLowerHalf.small_lambda_lower_grh",
+   "theorem_id": "88fabf25-1db0-527e-9149-5821fe8ab6ce",
+   "role": "milestone",
+   "title": "Corollary 1.10(iii): under GRH alone, $C^{\\flat}_k(x;\\beta)\\ge x^{1-1/(2\\nu)-o(1)}$ for $\\frac12<\\nu<1$",
+   "milestone_title": "Corollary 1.10(iii) (small $\\lambda(n)$ under GRH alone)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "7bb391b5-59ef-4b99-8acc-5f009c99a152",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:16:14.006994+00:00",
+     "accepted_at": "2026-12-27T14:19:29.566695+00:00",
+     "sha256": "42587c193f4ba53864db8ef3dc60b1d7519cac436900e34cec223e6d98f4d854"
+    }
+   ],
+   "used_submission": "7bb391b5-59ef-4b99-8acc-5f009c99a152",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.compactness_uniform_general",
+    "GP2aLowerHalf.grh_alone_near_point"
+   ],
+   "lines": 20
+  },
+  {
+   "name": "GP2aLowerHalf.divisors_of_modulus",
+   "theorem_id": "e9392eba-5986-5b3e-a41f-9cef87a31301",
+   "role": "milestone",
+   "title": "Proposition 8.1: a modulus $L$ with $\\log L\\le C(\\log Y)^{A}$ has at most $Y^{1-1/A+\\varepsilon}$ divisors up to $Y$",
+   "milestone_title": "Proposition 10.1 (divisors of a modulus)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "62ff9226-58ed-440a-a926-d349df945248",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:48:29.313166+00:00",
+     "accepted_at": "2026-12-27T01:50:21.933123+00:00",
+     "sha256": "21a856006e6dfee30e1aecb6816bcc920c2315ae1aba4498a3a2c7fd3491002b"
+    }
+   ],
+   "used_submission": "62ff9226-58ed-440a-a926-d349df945248",
+   "imports_platform_theorems": [],
+   "lines": 328
+  },
+  {
+   "name": "GP2aLowerHalf.supply_korselt_modulus",
+   "theorem_id": "385130a7-4aa2-54b4-8ca2-b3c279b9f72a",
+   "role": "milestone",
+   "title": "Proposition 8.2: a supply and its Korselt modulus",
+   "milestone_title": "Proposition 10.2 (a supply and its Korselt modulus)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "9b08f3fd-733e-4ff5-af8f-c9cbb73eda88",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:04:10.841514+00:00",
+     "accepted_at": "2026-12-27T02:06:47.994872+00:00",
+     "sha256": "416e5e68979de2c22ef33200ee5ce0f3511d970c356b680ce64d24fca1634e5b"
+    }
+   ],
+   "used_submission": "9b08f3fd-733e-4ff5-af8f-c9cbb73eda88",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.divisors_of_modulus"
+   ],
+   "lines": 66
+  },
+  {
+   "name": "GP2aLowerHalf.carmichael_lower_half_platform_grh",
+   "theorem_id": "e6d92436-8fae-5f2b-b171-285ec37c562e",
+   "role": "milestone not in the paper",
+   "title": "Theorem 1.2 with GRH taken from the platform theorem `GRH.dirichlet_zero_free_bound` (not in the paper)",
+   "milestone_title": "Theorem 1.4, with GRH from the platform (not in the paper)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "509e150f-e09a-45a1-82f7-812ee057c9a5",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:29:07.989088+00:00",
+     "accepted_at": "2026-12-27T02:29:58.470948+00:00",
+     "sha256": "59ba6edd7787fc0856214adcb5b29758323999e95749213400fa9f8f9b8ef00b"
+    }
+   ],
+   "used_submission": "509e150f-e09a-45a1-82f7-812ee057c9a5",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.carmichael_lower_half",
+    "GRH.dirichlet_zero_free_bound"
+   ],
+   "lines": 16
+  },
+  {
+   "name": "GP2aLowerHalf.carmichael_grh_alone_platform_grh",
+   "theorem_id": "1e2e5902-4663-53ff-90a7-13fb7142b260",
+   "role": "milestone not in the paper",
+   "title": "Theorem 1.3 with GRH taken from the platform theorem `GRH.dirichlet_zero_free_bound` (not in the paper)",
+   "milestone_title": "Theorem 1.3, with GRH from the platform (not in the paper)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d179aa55-e66b-4dd6-b31e-7ebb243d9516",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:19:56.36149+00:00",
+     "accepted_at": "2026-12-27T14:23:18.96348+00:00",
+     "sha256": "b7c49f9080717fabc715e65dc5c3a5edf4de99860af943aa7b29c182d5031a0a"
+    }
+   ],
+   "used_submission": "d179aa55-e66b-4dd6-b31e-7ebb243d9516",
+   "imports_platform_theorems": [
+    "GRH.dirichlet_zero_free_bound",
+    "GP2aLowerHalf.carmichael_grh_alone"
+   ],
+   "lines": 17
+  }
+ ],
+ "helpers": [
+  {
+   "name": "GP2aLowerHalf.below_half_near_point",
+   "theorem_id": "5c8e6b08-a72b-5274-8baa-2dc08e656389",
+   "role": "helper (child theorem)",
+   "title": "Proof of Theorem 1.8, near a point: $C_k(x)\\ge x^{(3\\nu-1)/(2\\nu)-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac13,\\frac12]$, under GRH and U",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d0ed5f62-65de-4e7d-8389-2198ec0a533d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:10:24.066402+00:00",
+     "accepted_at": "2026-12-27T14:13:32.799479+00:00",
+     "sha256": "c893396e542f5c9177445766fae96a7ca4372aec16b0a2ee432858e60286ff3e"
+    }
+   ],
+   "used_submission": "d0ed5f62-65de-4e7d-8389-2198ec0a533d",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.hypothesisU_VS_all",
+    "GP2aLowerHalf.p244g_par_below",
+    "GP2aLowerHalf.p244g_glue_poly"
+   ],
+   "lines": 81
+  },
+  {
+   "name": "GP2aLowerHalf.compactness_uniform_general",
+   "theorem_id": "948db423-41c0-5c4e-8a4c-016a6aaabfd9",
+   "role": "helper (child theorem)",
+   "title": "General form of Lemma 8.3 (compactness) for any counting function: lower bounds near every point of a compact set give a uniform lower bound",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "b377ff55-21de-42f9-ba40-5d112fdfe240",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:37:49.579267+00:00",
+     "accepted_at": "2026-12-27T02:39:15.533481+00:00",
+     "sha256": "41bf021d43c9cfab72486277ea7401e8c7f0dae671ffa42c6a7cce64c46864fc"
+    }
+   ],
+   "used_submission": "b377ff55-21de-42f9-ba40-5d112fdfe240",
+   "imports_platform_theorems": [],
+   "lines": 26
+  },
+  {
+   "name": "GP2aLowerHalf.grh_alone_near_point",
+   "theorem_id": "a0faa802-2102-5eee-a7f7-39bfe606af73",
+   "role": "helper (child theorem)",
+   "title": "Proof of Theorem 1.3, near a point: GRH alone gives $C^{\\flat}_k(x;\\beta)\\ge x^{1-1/(2\\nu)-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac12,1)$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "1a98ca1e-bc31-4d1b-b312-538df5690850",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:10:21.97926+00:00",
+     "accepted_at": "2026-12-27T14:13:16.35878+00:00",
+     "sha256": "5aed22cb633ce92307c22906e04b0e26e6f2383d945302039aca5baf7346be3d"
+    }
+   ],
+   "used_submission": "1a98ca1e-bc31-4d1b-b312-538df5690850",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244g_par_grh",
+    "GP2aLowerHalf.p244g_glue_grh"
+   ],
+   "lines": 28
+  },
+  {
+   "name": "GP2aLowerHalf.hierarchy_one_scale_near_point",
+   "theorem_id": "bdf5a6e1-4721-502c-8195-6a868acfbce5",
+   "role": "helper (child theorem)",
+   "title": "Proof of Theorem 1.6, first case, near a point: $C_k(x)\\ge x^{\\theta\\nu-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac1{2\\theta},1)$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "690419b8-fe36-425c-890a-239235c3b3eb",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:59:41.5517+00:00",
+     "accepted_at": "2026-12-27T14:02:46.592128+00:00",
+     "sha256": "be4556e8bc95a5eff4e57b75fb5028c03f20f48cf7f1e37cb85bdb3251e51d6f"
+    }
+   ],
+   "used_submission": "690419b8-fe36-425c-890a-239235c3b3eb",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.one_scale_level"
+   ],
+   "lines": 75
+  },
+  {
+   "name": "GP2aLowerHalf.hierarchy_two_scales_near_point",
+   "theorem_id": "56799af9-f559-59c5-9b30-76ad811458cc",
+   "role": "helper (child theorem)",
+   "title": "Proof of Theorem 1.6, two scales, near a point: $C_k(x)\\ge x^{c_\\theta(\\nu)-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac1{1+2\\theta},\\frac1{2\\theta}]$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "63e77489-b20f-474d-8579-1c7847b812b5",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T14:10:18.473462+00:00",
+     "accepted_at": "2026-12-27T14:15:55.602315+00:00",
+     "sha256": "6d615af413ece56b37565f96098fd8affac57b3e05cb300d14bb51a93b87666f"
+    }
+   ],
+   "used_submission": "63e77489-b20f-474d-8579-1c7847b812b5",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244g_agp",
+    "GP2aLowerHalf.p244g_par_hier",
+    "GP2aLowerHalf.p244g_glue_poly"
+   ],
+   "lines": 97
+  },
+  {
+   "name": "GP2aLowerHalf.p244a_coeff_integral",
+   "theorem_id": "661f685a-045b-5a28-a879-28b908f149b1",
+   "role": "helper (child theorem)",
+   "title": "The coefficient of a complex polynomial as a Fourier integral on the unit circle",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "609167cd-92f0-4355-b10f-8ffc52a4294d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:18:41.845332+00:00",
+     "accepted_at": "2026-12-27T01:22:01.811969+00:00",
+     "sha256": "1ada3ecb5cd44baa97b771166bf6f8169f12a121f716abdc391da13f87295eb6"
+    }
+   ],
+   "used_submission": "609167cd-92f0-4355-b10f-8ffc52a4294d",
+   "imports_platform_theorems": [],
+   "lines": 74
+  },
+  {
+   "name": "GP2aLowerHalf.p244d_cheb",
+   "theorem_id": "babf4935-1e96-5884-9090-f9a0f33c2c25",
+   "role": "helper (child theorem)",
+   "title": "Chebyshev's upper bound for the prime counting function",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "466831ff-ac86-48c8-a4fb-faf25656de8f",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:11:51.172757+00:00",
+     "accepted_at": "2026-12-27T01:14:21.626482+00:00",
+     "sha256": "854e265cdeb516e59392e496515078e553311fd373ecc4f2a81c4e52d9b2ff7f"
+    }
+   ],
+   "used_submission": "466831ff-ac86-48c8-a4fb-faf25656de8f",
+   "imports_platform_theorems": [],
+   "lines": 28
+  },
+  {
+   "name": "GP2aLowerHalf.p244d_combin",
+   "theorem_id": "1f822485-0551-5021-b9b0-518b992f5664",
+   "role": "helper (child theorem)",
+   "title": "The correction primes, the trimmed supply and the Korselt modulus",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c557a278-3df3-4825-9ae6-984021546749",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:14:35.135321+00:00",
+     "accepted_at": "2026-12-27T01:18:23.739858+00:00",
+     "sha256": "1bf60facc048b0e564cdec2818cdc296c0c986c8f5d2241e493eb9493d3a04d2"
+    }
+   ],
+   "used_submission": "c557a278-3df3-4825-9ae6-984021546749",
+   "imports_platform_theorems": [],
+   "lines": 164
+  },
+  {
+   "name": "GP2aLowerHalf.p244d_engine",
+   "theorem_id": "865d06b9-6a7d-5e6e-b2b2-d127f5de0a37",
+   "role": "helper (child theorem)",
+   "title": "The correction primes and the probability bound at one scale",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "d40a1f6a-7453-475e-827e-f003666c9758",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T02:13:30.640869+00:00",
+     "accepted_at": "2026-12-27T02:17:07.545902+00:00",
+     "sha256": "37106c979feb8ec467399aca7510cfc7cd84dd2be599785ee875f3888c8ce9bf"
+    }
+   ],
+   "used_submission": "d40a1f6a-7453-475e-827e-f003666c9758",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega.weighted_correction_primes",
+    "ABCarmichael.few_exceptional",
+    "ABCarmichaelOmega.p212e_pool",
+    "GP2aLowerHalf.exact_size_fourier_cauchy",
+    "GP2aLowerHalf.p244d_sums"
+   ],
+   "lines": 179
+  },
+  {
+   "name": "GP2aLowerHalf.p244d_numf",
+   "theorem_id": "84f43a06-2356-5c22-8aa0-b04eb3a8c6c8",
+   "role": "helper (child theorem)",
+   "title": "Arithmetic of the final count at one scale",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "df87d867-ee27-432a-b5dc-ff81131ef028",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:38:09.289237+00:00",
+     "accepted_at": "2026-12-27T01:42:16.033486+00:00",
+     "sha256": "7a44367c1e2635d0e855c29d21bc7eac10627a8870b5d50f51b1ac2faa2c034d"
+    }
+   ],
+   "used_submission": "df87d867-ee27-432a-b5dc-ff81131ef028",
+   "imports_platform_theorems": [],
+   "lines": 77
+  },
+  {
+   "name": "GP2aLowerHalf.p244d_numk",
+   "theorem_id": "adfa61e2-625e-534f-8ce7-1028fd87dfb1",
+   "role": "helper (child theorem)",
+   "title": "Arithmetic of the bound for the first error term",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c4b4d2a8-3121-4d6a-8e5d-f993f09bd3e7",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:42:35.678145+00:00",
+     "accepted_at": "2026-12-27T01:46:20.391463+00:00",
+     "sha256": "c059a0da48160e613f7d5f6ee99b7996c26a76fda57c2716d7bed4491b7f6e90"
+    }
+   ],
+   "used_submission": "c4b4d2a8-3121-4d6a-8e5d-f993f09bd3e7",
+   "imports_platform_theorems": [],
+   "lines": 81
+  },
+  {
+   "name": "GP2aLowerHalf.p244d_numt",
+   "theorem_id": "3ad99f2c-6483-5713-b02d-e47300bda06f",
+   "role": "helper (child theorem)",
+   "title": "Arithmetic of the bound for the second error term",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4e1f32c4-4336-4c58-9905-2119f57a1f2e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:46:41.103891+00:00",
+     "accepted_at": "2026-12-27T01:48:26.43166+00:00",
+     "sha256": "a74cd7059d0fcfe20838388587cb5a7e36fa37cac285916efe5f3f69081a467b"
+    }
+   ],
+   "used_submission": "4e1f32c4-4336-4c58-9905-2119f57a1f2e",
+   "imports_platform_theorems": [],
+   "lines": 30
+  },
+  {
+   "name": "GP2aLowerHalf.p244d_sums",
+   "theorem_id": "c0c02283-7471-51b5-8d56-ed74cad8be9b",
+   "role": "helper (child theorem)",
+   "title": "Sums over the exceptional characters, for a general threshold",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [
+    "ABCarmichaelOmega.p212e_pool"
+   ],
+   "accepted_submissions": [
+    {
+     "submission_id": "15daf53b-4d6c-448a-89d8-78ad043e9128",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T01:25:32.403681+00:00",
+     "accepted_at": "2026-12-27T01:37:52.886889+00:00",
+     "sha256": "a49c4b43835583ede784411482cf1660f569f42c55e546c384bb7a1d1d89a791"
+    }
+   ],
+   "used_submission": "15daf53b-4d6c-448a-89d8-78ad043e9128",
+   "imports_platform_theorems": [
+    "ABCarmichaelOmega.p212e_pool"
+   ],
+   "lines": 75
+  },
+  {
+   "name": "GP2aLowerHalf.p244e_divbound",
+   "theorem_id": "e4cbba3b-dca9-5e58-9c83-044c259ba7e7",
+   "role": "helper (child theorem)",
+   "title": "The divisor bound $\\tau(n)\\le C_\\eta n^{\\eta}$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "abd98d1f-1c39-4ace-adfc-fa017d421ac4",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:07:13.776663+00:00",
+     "accepted_at": "2026-12-27T13:09:46.827486+00:00",
+     "sha256": "0926fb8f3ba71c5e8648d03ec0e93de3fd2f96d52532c90719aaaf86a85a1efa"
+    }
+   ],
+   "used_submission": "abd98d1f-1c39-4ace-adfc-fa017d421ac4",
+   "imports_platform_theorems": [],
+   "lines": 103
+  },
+  {
+   "name": "GP2aLowerHalf.p244e_psi_lower",
+   "theorem_id": "82964e10-673d-591d-bd32-fce0295176ab",
+   "role": "helper (child theorem)",
+   "title": "Hypothesis M gives $\\psi(Y;d,1)\\ge Y/(2d)$ for $d\\le Y^{\\theta}$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "48b767c3-8e0f-4218-a1bd-f34c1007af07",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:07:15.880829+00:00",
+     "accepted_at": "2026-12-27T13:09:49.098996+00:00",
+     "sha256": "6b97b67849277f4ddeda885117fada0ae3611946c076ea95e47cccc3d2029280"
+    }
+   ],
+   "used_submission": "48b767c3-8e0f-4218-a1bd-f34c1007af07",
+   "imports_platform_theorems": [],
+   "lines": 75
+  },
+  {
+   "name": "GP2aLowerHalf.p244e_psmooth_lower",
+   "theorem_id": "d56a4248-98fb-5562-b49f-4a875da786ac",
+   "role": "helper (child theorem)",
+   "title": "Lower bound for the number of integers with $P^*(n)\\le y$, $y$ between $(\\log x)^{b_1}$ and $(\\log x)^{b_2}$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "10ab6b72-980e-40ef-a75c-7fa09ea52d8b",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:09:20.460586+00:00",
+     "accepted_at": "2026-12-27T13:11:20.386729+00:00",
+     "sha256": "6d530a0739d1c30aa372bbe0802ec44ed93db0a9e046d030bbe56a21730580ef"
+    }
+   ],
+   "used_submission": "10ab6b72-980e-40ef-a75c-7fa09ea52d8b",
+   "imports_platform_theorems": [],
+   "lines": 409
+  },
+  {
+   "name": "GP2aLowerHalf.p244e_psmooth_upper",
+   "theorem_id": "26a56f4b-204e-51f0-8605-18a351a3ab11",
+   "role": "helper (child theorem)",
+   "title": "Upper bound for the number of smooth integers, $y$ between $(\\log x)^{b_1}$ and $(\\log x)^{b_2}$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "93654bad-33f8-445c-b71b-4f484996d87d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:09:59.440482+00:00",
+     "accepted_at": "2026-12-27T13:14:22.27527+00:00",
+     "sha256": "75fe63260793912813cbaa4d96743396bf4370586ea513eb3d04d97f3e46f61a"
+    }
+   ],
+   "used_submission": "93654bad-33f8-445c-b71b-4f484996d87d",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244d_cheb"
+   ],
+   "lines": 475
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_c4",
+   "theorem_id": "120dfc86-32b2-5e6d-8fda-76a62bf34664",
+   "role": "helper (child theorem)",
+   "title": "From the logarithmic form (C4) to the bound $40e^2(\\kappa+1)\\sqrt m\\,D\\,(3\\eta)^{m-\\lceil\\kappa/2\\rceil}\\le1$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4c453c58-c775-4e9b-824a-8ea71f082e41",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:10:01.352499+00:00",
+     "accepted_at": "2026-12-27T13:11:43.084607+00:00",
+     "sha256": "56622c7797412ac9e0bbe4ea4a360a30807e565932b130dd85d79a35c4c467fc"
+    }
+   ],
+   "used_submission": "4c453c58-c775-4e9b-824a-8ea71f082e41",
+   "imports_platform_theorems": [],
+   "lines": 72
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_comb",
+   "theorem_id": "f012d4c9-34ee-50a2-aa5f-d9ca2f1a336f",
+   "role": "helper (child theorem)",
+   "title": "The primes, the squarefreeness and the recovery of the parts of a product of passengers, controllers and correction primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4f4cb62c-04d7-4536-a593-91d1287919ce",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:14:05.335725+00:00",
+     "accepted_at": "2026-12-27T13:15:44.763547+00:00",
+     "sha256": "95977d50acf38d28db341ae5f42339c51cda0382301e811f5d3ae65cf4856ece"
+    }
+   ],
+   "used_submission": "4f4cb62c-04d7-4536-a593-91d1287919ce",
+   "imports_platform_theorems": [],
+   "lines": 93
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_combin",
+   "theorem_id": "58a0d2a5-b8f3-582e-b8d9-e63805cbacfe",
+   "role": "helper (child theorem)",
+   "title": "Trimming the controllers and the modulus $L'=\\operatorname{lcm}(M,q_1-1,\\dots,q_\\kappa-1)$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "65a4bdc8-cf29-456c-8919-80a5e4c173ed",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:11:24.82398+00:00",
+     "accepted_at": "2026-12-27T13:14:10.962384+00:00",
+     "sha256": "cd05431e0d75f7f1055297f947add46d1a9f7d1c531ef9aa97ea0fe5c1988316"
+    }
+   ],
+   "used_submission": "65a4bdc8-cf29-456c-8919-80a5e4c173ed",
+   "imports_platform_theorems": [],
+   "lines": 179
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_ctrl_ev",
+   "theorem_id": "a13c7b4f-5f9a-5a64-b275-666aefdb4d2e",
+   "role": "helper (child theorem)",
+   "title": "Hypotheses (C1)-(C4) of Proposition 8.1 hold for large $Y$ in the one-scale setting",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "025eb026-613d-4e45-9be6-f7ea733ef8d0",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:11:44.899284+00:00",
+     "accepted_at": "2026-12-27T13:17:35.694996+00:00",
+     "sha256": "3e0788c85628a5e7f6438858aea29bc512f2084b11698ea524d503fe4b8a82c4"
+    }
+   ],
+   "used_submission": "025eb026-613d-4e45-9be6-f7ea733ef8d0",
+   "imports_platform_theorems": [],
+   "lines": 380
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_engine",
+   "theorem_id": "5a53b3d8-d80a-56e5-a68e-60364d8e367d",
+   "role": "helper (child theorem)",
+   "title": "The engine of Proposition 8.1: correction primes that avoid a given finite set, and the probability bound for a subset product of prescribed size",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "01f4d2b4-b248-4781-b59f-8b23d82cef30",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:32:12.891741+00:00",
+     "accepted_at": "2026-12-27T13:36:09.660573+00:00",
+     "sha256": "2fa17aff7a6b2200af8f43f2c54d459dee0827893f694a05ccac0f8804c47791"
+    }
+   ],
+   "used_submission": "01f4d2b4-b248-4781-b59f-8b23d82cef30",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.correction_primes_avoiding",
+    "ABCarmichael.few_exceptional",
+    "ABCarmichaelOmega.p212e_pool",
+    "GP2aLowerHalf.exact_size_fourier_cauchy",
+    "GP2aLowerHalf.p244d_sums"
+   ],
+   "lines": 182
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_kappa",
+   "theorem_id": "dc8240fa-ba2e-50cb-b830-63d1c41f4050",
+   "role": "helper (child theorem)",
+   "title": "The number of correction primes is at least 35 and $(\\kappa+1)K(0.71)^\\kappa\\le1/100$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "bf4b8c87-cbff-4246-a539-22dc24d8fdf1",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:12:46.124176+00:00",
+     "accepted_at": "2026-12-27T13:15:07.848138+00:00",
+     "sha256": "6a6a8006a9466596d1b7292df1d4f9f76b5728000207a78de178774891129e8d"
+    }
+   ],
+   "used_submission": "bf4b8c87-cbff-4246-a539-22dc24d8fdf1",
+   "imports_platform_theorems": [],
+   "lines": 76
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_numf2",
+   "theorem_id": "27562e59-4923-5489-93ea-8a0b1d2e4de7",
+   "role": "helper (child theorem)",
+   "title": "The exponent of the count at one scale: $Y^{(w-\\varepsilon)R}\\le(n'/R)^{R-\\kappa}/(10D(\\kappa+1)\\sqrt R)$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "16273d5f-bc7d-4539-ac64-39ee4c07c4fc",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:14:27.807862+00:00",
+     "accepted_at": "2026-12-27T13:16:14.793896+00:00",
+     "sha256": "84a65b99bd52e8f9f462a401718f8ee8c12950f01d19ca069d800e7c14925109"
+    }
+   ],
+   "used_submission": "16273d5f-bc7d-4539-ac64-39ee4c07c4fc",
+   "imports_platform_theorems": [],
+   "lines": 53
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_numk",
+   "theorem_id": "4af7963f-55c1-5508-bafe-3ae6a3510dc4",
+   "role": "helper (child theorem)",
+   "title": "Arithmetic of the bound for the first error term, with $s$ removed controllers",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "35ee6a21-7baa-4a8c-a51f-953aee9f540d",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:14:29.648215+00:00",
+     "accepted_at": "2026-12-27T13:17:07.840345+00:00",
+     "sha256": "cbd100a63378d2e040f4a4ffedbdbd4a54b7c07bfac731480191af8178991939"
+    }
+   ],
+   "used_submission": "35ee6a21-7baa-4a8c-a51f-953aee9f540d",
+   "imports_platform_theorems": [],
+   "lines": 84
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_omega",
+   "theorem_id": "fea372d1-c7c5-5cf2-befb-75ce9b25c737",
+   "role": "helper (child theorem)",
+   "title": "The number of prime factors of $M$ above $\\sqrt Y$ is at most $\\omega_0=\\lfloor2\\log M/\\log Y\\rfloor$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4038c054-e02c-46c6-a453-c9a4531f7383",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:15:10.37776+00:00",
+     "accepted_at": "2026-12-27T13:17:17.175491+00:00",
+     "sha256": "99f4e839aefb6e2392e1574ebff266f22a55a0ddc876a74e6d87b00029504009"
+    }
+   ],
+   "used_submission": "4038c054-e02c-46c6-a453-c9a4531f7383",
+   "imports_platform_theorems": [],
+   "lines": 42
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_scale_count",
+   "theorem_id": "ba6d0bab-087b-52b6-ac8f-6fb847eb7b69",
+   "role": "helper (child theorem)",
+   "title": "The count at one scale from a supply at level $\\theta$: $|\\mathcal N_R(Y)|\\ge Y^{(\\theta(1-1/B)-\\varepsilon)R}$ for $(\\log Y)^{a}\\le R\\le(\\log Y)^{a'}$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "5d160de8-e412-43a9-8cde-9a628d3fc48e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:48:42.35678+00:00",
+     "accepted_at": "2026-12-27T13:55:30.746488+00:00",
+     "sha256": "6fa16d36282344e7ece12bedec1d958bfa4fb55d3f849f94b79c5d254463a39f"
+    }
+   ],
+   "used_submission": "5d160de8-e412-43a9-8cde-9a628d3fc48e",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.controllers_prescribed_class",
+    "GP2aLowerHalf.p244f_supply",
+    "GP2aLowerHalf.p244f_ctrl_ev",
+    "GP2aLowerHalf.p244f_numf2",
+    "GP2aLowerHalf.p244d_cheb",
+    "GP2aLowerHalf.lcmUpTo_facts",
+    "ABCarmichaelOmega.p212e_pairs"
+   ],
+   "lines": 274
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_select_avoid",
+   "theorem_id": "04184818-8653-5f86-bfb3-35acdb24d9bc",
+   "role": "helper (child theorem)",
+   "title": "Weighted selection of k distinct, pairwise unrelated elements avoiding a given finite set",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "b14b4a72-4e3d-4bac-9787-d0dbc4d49e3b",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:16:33.99539+00:00",
+     "accepted_at": "2026-12-27T13:18:05.22211+00:00",
+     "sha256": "35ce5d16f610f593b1a824bde798bc6f8b90942af434dfc966a9ee7aa396dce2"
+    }
+   ],
+   "used_submission": "b14b4a72-4e3d-4bac-9787-d0dbc4d49e3b",
+   "imports_platform_theorems": [],
+   "lines": 356
+  },
+  {
+   "name": "GP2aLowerHalf.p244f_supply",
+   "theorem_id": "dc1be83d-c1ee-5ff6-9e0b-e8b25f0de176",
+   "role": "helper (child theorem)",
+   "title": "The supply at level $\\theta$ from $\\mathrm{AP}^{*}(\\theta;B)$: a multiplier $h$ and a set of primes $dh+1$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "013686b2-f81d-46cf-8380-fb4ac855332b",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:32:14.068238+00:00",
+     "accepted_at": "2026-12-27T13:34:15.860177+00:00",
+     "sha256": "deacdece7551620810c9c8100a9078057ff5e45f8c4da19b0d84f622adad3b8c"
+    }
+   ],
+   "used_submission": "013686b2-f81d-46cf-8380-fb4ac855332b",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.divisors_in_interval",
+    "GP2aLowerHalf.one_multiplier"
+   ],
+   "lines": 206
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_agp",
+   "theorem_id": "db168f2e-aaab-529a-92a8-b41f22177a07",
+   "role": "helper (child theorem)",
+   "title": "The supply of Alford, Granville and Pomerance at level theta",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "3fa565a9-9807-4761-83b5-09cb59acdd55",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:32:15.209233+00:00",
+     "accepted_at": "2026-12-27T13:34:37.019487+00:00",
+     "sha256": "203f03f59f3e980a445398c12abae10f77f63d63af224f57d418c6d898bf81d5"
+    }
+   ],
+   "used_submission": "3fa565a9-9807-4761-83b5-09cb59acdd55",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.one_multiplier",
+    "GP2aLowerHalf.divisors_in_interval"
+   ],
+   "lines": 160
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_asym",
+   "theorem_id": "84343cb7-38bc-5ddf-a168-9de906ecf2c1",
+   "role": "helper (child theorem)",
+   "title": "Three comparisons for large t: powers, logarithms and exponentials",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "dc7d9e6e-9884-4bf2-902c-fb1a7ec5e40e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:17:14.366713+00:00",
+     "accepted_at": "2026-12-27T13:18:57.856763+00:00",
+     "sha256": "f0355583eba5e89d28ac2882740291579c31611e0504d912d1aea6f50291dd0b"
+    }
+   ],
+   "used_submission": "dc7d9e6e-9884-4bf2-902c-fb1a7ec5e40e",
+   "imports_platform_theorems": [],
+   "lines": 65
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_count",
+   "theorem_id": "7c112bc5-958a-5a6c-9573-5eb3c6c1c899",
+   "role": "helper (child theorem)",
+   "title": "Proposition 8.2 as a lower bound for the count with small lambda",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "006bc82e-4e94-4bdd-a2f4-831f430ef1f0",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:55:32.854485+00:00",
+     "accepted_at": "2026-12-27T13:59:24.483129+00:00",
+     "sha256": "41d6b6607af6bde0cc3f9533bcc42eb9b06c1aa65f6582dbda0e36fdd3f6eaca"
+    }
+   ],
+   "used_submission": "006bc82e-4e94-4bdd-a2f4-831f430ef1f0",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.two_scales_count"
+   ],
+   "lines": 139
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_ctrl_polylog",
+   "theorem_id": "2c5c9f6c-f57f-59be-ae35-f54d8876f2e7",
+   "role": "helper (child theorem)",
+   "title": "The hypotheses of Proposition 8.1 at a polylogarithmic modulus",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "e74be09b-2b6c-46a6-8f31-070e0ea651f1",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:24:40.522579+00:00",
+     "accepted_at": "2026-12-27T13:27:51.797619+00:00",
+     "sha256": "ae304af2193dec7dd784539b2858246b6109e1edd7479555f4654c3684328fb9"
+    }
+   ],
+   "used_submission": "e74be09b-2b6c-46a6-8f31-070e0ea651f1",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244g_asym",
+    "GP2aLowerHalf.p244g_ctrlhyp"
+   ],
+   "lines": 233
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_ctrl_power",
+   "theorem_id": "8c8a3909-0908-5c46-a4f6-ef57a68b59f0",
+   "role": "helper (child theorem)",
+   "title": "The hypotheses of Proposition 8.1 when the modulus and R are powers of Y",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "1f3aaf87-6711-495c-a533-623616945fa3",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:26:58.964537+00:00",
+     "accepted_at": "2026-12-27T13:30:02.870502+00:00",
+     "sha256": "0ee0a7d5da4a4cc5b51eeb57c2e7bcc0c48cf2f23c6ff1c9c89fffd6a1339f5e"
+    }
+   ],
+   "used_submission": "1f3aaf87-6711-495c-a533-623616945fa3",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244g_asym",
+    "GP2aLowerHalf.p244g_ctrlhyp"
+   ],
+   "lines": 216
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_ctrlhyp",
+   "theorem_id": "e0f613f2-c8fd-59d5-b802-08894c327a02",
+   "role": "helper (child theorem)",
+   "title": "Sufficient conditions for the hypotheses of Proposition 8.1",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c6e0c0ee-11f0-4f17-af43-fccbb3abf9c0",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:17:34.461005+00:00",
+     "accepted_at": "2026-12-27T13:19:14.924235+00:00",
+     "sha256": "3e5e767bdaae94c5640f21289ac059322a59cc83020f25a252f57067c8775960"
+    }
+   ],
+   "used_submission": "c6e0c0ee-11f0-4f17-af43-fccbb3abf9c0",
+   "imports_platform_theorems": [],
+   "lines": 174
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_final",
+   "theorem_id": "12991643-b214-54e5-ab86-ecbf5f9b3b8a",
+   "role": "helper (child theorem)",
+   "title": "The logarithm of the count at two scales",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "48022518-9b6e-4669-8a8c-f72fb7d56fe6",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:27:24.930472+00:00",
+     "accepted_at": "2026-12-27T13:28:50.6927+00:00",
+     "sha256": "a22b157760b460d11a3f0493355e5bb299a34704f10d884e99f37cbeda828558"
+    }
+   ],
+   "used_submission": "48022518-9b6e-4669-8a8c-f72fb7d56fe6",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244g_asym"
+   ],
+   "lines": 114
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_glue_grh",
+   "theorem_id": "9cd2ca45-d841-5f69-8eed-4400f7c0ee2d",
+   "role": "helper (child theorem)",
+   "title": "The count at two scales of Theorem 1.3",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "a9aebf18-41f8-4e06-8698-6cfb2a32be30",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:59:42.955512+00:00",
+     "accepted_at": "2026-12-27T14:09:51.691659+00:00",
+     "sha256": "fa730a1d949ab3d75394de92ef47fb106a43a18ad9a03f7ecea0bac8dbc8295e"
+    }
+   ],
+   "used_submission": "a9aebf18-41f8-4e06-8698-6cfb2a32be30",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244g_asym",
+    "GP2aLowerHalf.p244g_count",
+    "GP2aLowerHalf.p244g_ctrl_power",
+    "GP2aLowerHalf.p244g_lichtman",
+    "GP2aLowerHalf.p244g_grhpass",
+    "GP2aLowerHalf.p244g_final"
+   ],
+   "lines": 460
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_glue_poly",
+   "theorem_id": "21e5217c-9c0d-5731-b40f-d54695f40c6e",
+   "role": "helper (child theorem)",
+   "title": "The count at two scales with log Y2 a power of log x",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "56567eee-9107-4a45-8b98-a05a6a4529f8",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:59:39.832809+00:00",
+     "accepted_at": "2026-12-27T14:05:38.016638+00:00",
+     "sha256": "b5926ddfd319930e2dc736badcba9dca8127e15729295d6659f2a2217d0e9cdd"
+    }
+   ],
+   "used_submission": "56567eee-9107-4a45-8b98-a05a6a4529f8",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244g_asym",
+    "GP2aLowerHalf.p244g_count",
+    "GP2aLowerHalf.p244g_ctrl_polylog",
+    "GP2aLowerHalf.p244g_final"
+   ],
+   "lines": 359
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_grhpass",
+   "theorem_id": "409e59a2-48eb-54de-ada6-570f36c78f24",
+   "role": "helper (child theorem)",
+   "title": "Passengers under GRH with one multiplier",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "a7c6b0a3-6011-4e06-bee0-e01299d6a1de",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:34:17.247863+00:00",
+     "accepted_at": "2026-12-27T13:36:16.140158+00:00",
+     "sha256": "b6e1b9dde9fab3e2368521f856b79a9cf3428b49e127fc49b0e06800e563584e"
+    }
+   ],
+   "used_submission": "a7c6b0a3-6011-4e06-bee0-e01299d6a1de",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.grh_primes_one_mod",
+    "GP2aLowerHalf.one_multiplier",
+    "GP2aLowerHalf.divisors_in_interval",
+    "GP2aLowerHalf.p244g_asym"
+   ],
+   "lines": 143
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_lichtman",
+   "theorem_id": "62080ec7-5e5d-52c9-bfdd-618a2beeab77",
+   "role": "helper (child theorem)",
+   "title": "Controllers from Lichtman's theorem",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "c3514e26-6387-438f-8a77-a3355de3925e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:28:06.776509+00:00",
+     "accepted_at": "2026-12-27T13:31:13.453396+00:00",
+     "sha256": "f7df027c9602bed23184471343b5cd62792a83d0c5f97d5e2553fb5d2fd82afb"
+    }
+   ],
+   "used_submission": "c3514e26-6387-438f-8a77-a3355de3925e",
+   "imports_platform_theorems": [
+    "ABCarmichael.lichtman_theorem_1_1",
+    "GP2aLowerHalf.p244g_asym"
+   ],
+   "lines": 122
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_par_below",
+   "theorem_id": "47422fb5-3565-5b8d-bf8a-c3dbc37e16a1",
+   "role": "helper (child theorem)",
+   "title": "The parameter system (8.3) near a point",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "4808df5a-fa07-44df-b740-457a5cdc0d85",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:17:56.364957+00:00",
+     "accepted_at": "2026-12-27T13:19:43.95109+00:00",
+     "sha256": "2cc386d00846d100c6715b71129a03870d8e723fa000bbb429389e79305c30e5"
+    }
+   ],
+   "used_submission": "4808df5a-fa07-44df-b740-457a5cdc0d85",
+   "imports_platform_theorems": [],
+   "lines": 80
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_par_grh",
+   "theorem_id": "ff540c81-f96b-5ad0-9d06-c26eafcab67d",
+   "role": "helper (child theorem)",
+   "title": "The parameter system (8.1) near a point",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "64d29e90-472a-4c10-af2e-cca1e79ab3e4",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:18:19.41549+00:00",
+     "accepted_at": "2026-12-27T13:20:10.295477+00:00",
+     "sha256": "870af7eb62a200daf0bc26bbc414ca8ec6c328fe3a074d740fdd3fe4af828a7a"
+    }
+   ],
+   "used_submission": "64d29e90-472a-4c10-af2e-cca1e79ab3e4",
+   "imports_platform_theorems": [],
+   "lines": 102
+  },
+  {
+   "name": "GP2aLowerHalf.p244g_par_hier",
+   "theorem_id": "8e1e4d12-cf55-569a-9df3-73591d74b2c6",
+   "role": "helper (child theorem)",
+   "title": "The parameter system (8.2) near a point",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "fd80f0b8-93a2-48c6-abfc-dd7638e552ed",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:19:18.324912+00:00",
+     "accepted_at": "2026-12-27T13:21:45.220803+00:00",
+     "sha256": "70ef9eb4ea276773bca3f2bf56832fa0682e0a5d1d82269a3b87879c55833c93"
+    }
+   ],
+   "used_submission": "fd80f0b8-93a2-48c6-abfc-dd7638e552ed",
+   "imports_platform_theorems": [],
+   "lines": 163
+  },
+  {
+   "name": "GP2aLowerHalf.p244h_core_count_flat",
+   "theorem_id": "18903327-074a-5d8d-ba43-cb98db5e8631",
+   "role": "helper (child theorem)",
+   "title": "Theorem 6.5 with the Carmichael function tracked",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "25850996-a51b-4769-9faf-4b6f55d57fdc",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:19:19.288242+00:00",
+     "accepted_at": "2026-12-27T13:23:29.407533+00:00",
+     "sha256": "92641d9b524c953c5e05d146a7bdd12dd08c283f417232412e266f5f5ef48a10"
+    }
+   ],
+   "used_submission": "25850996-a51b-4769-9faf-4b6f55d57fdc",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.admissible_consequences",
+    "GP2aLowerHalf.p244d_cheb",
+    "GP2aLowerHalf.p244d_engine",
+    "GP2aLowerHalf.p244d_combin",
+    "GP2aLowerHalf.p244d_numk",
+    "GP2aLowerHalf.p244d_numt",
+    "GP2aLowerHalf.p244d_numf",
+    "ABCarmichaelOmega.p212e_count"
+   ],
+   "lines": 357
+  },
+  {
+   "name": "GP2aLowerHalf.p244h_flat_one_scale",
+   "theorem_id": "7cd3fade-1c33-5d23-a4e1-9cbd0ca5748f",
+   "role": "helper (child theorem)",
+   "title": "Theorem 1.5 with the Carmichael function bounded",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "07691140-cd77-47ef-ab54-2e552161ecfa",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:29:11.453274+00:00",
+     "accepted_at": "2026-12-27T13:30:56.228788+00:00",
+     "sha256": "89c42915b673267e6d8ab684e25b5c9e35753a6b1ca0052a3cb9fced17541493"
+    }
+   ],
+   "used_submission": "07691140-cd77-47ef-ab54-2e552161ecfa",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244h_core_count_flat",
+    "GP2aLowerHalf.large_scales_admissible",
+    "GP2aLowerHalf.admissible_consequences",
+    "GP2aLowerHalf.p244d_cheb"
+   ],
+   "lines": 104
+  },
+  {
+   "name": "GP2aLowerHalf.p244h_flat_u_near_point",
+   "theorem_id": "ede8162e-4575-556e-9689-6f1939ba483d",
+   "role": "helper (child theorem)",
+   "title": "The step near a point for the integers with small Carmichael function, under GRH and Hypothesis U",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "f5a2e3bd-b454-478d-bf07-fcd562c4716c",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:34:38.798996+00:00",
+     "accepted_at": "2026-12-27T13:37:00.956128+00:00",
+     "sha256": "69b87b51bb3af8b246ab9d115cee077e76750bbbb78b5ab6865103d35222b9f3"
+    }
+   ],
+   "used_submission": "f5a2e3bd-b454-478d-bf07-fcd562c4716c",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244h_flat_one_scale",
+    "GP2aLowerHalf.hypothesisU_VS"
+   ],
+   "lines": 160
+  },
+  {
+   "name": "GP2aLowerHalf.p244i_divisor_sum",
+   "theorem_id": "8e1a29d1-0378-56a2-97b0-fe00371572c5",
+   "role": "helper (child theorem)",
+   "title": "A Rankin bound for the sum of d^{-sigma} over the divisors of L",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "099b7970-3982-464a-878a-a4dd81badd21",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:20:00.374438+00:00",
+     "accepted_at": "2026-12-27T13:21:46.07916+00:00",
+     "sha256": "34e431215f1a76f83ed5808cc0950dd599108e4c4eef019fdd499fd94cbcba0b"
+    }
+   ],
+   "used_submission": "099b7970-3982-464a-878a-a4dd81badd21",
+   "imports_platform_theorems": [],
+   "lines": 203
+  },
+  {
+   "name": "GP2aLowerHalf.p244i_large_prime",
+   "theorem_id": "bc50bbbb-1792-52ca-911c-da76a5d2157d",
+   "role": "helper (child theorem)",
+   "title": "Carmichael numbers up to x with a prime factor larger than x^s",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "9b589820-a194-4ca8-a82a-61118c98d8df",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:20:24.384515+00:00",
+     "accepted_at": "2026-12-27T13:22:03.356922+00:00",
+     "sha256": "10861dec6c95b980c593595d23aad33633226995a964fa270f5bfd0791b7b72a"
+    }
+   ],
+   "used_submission": "9b589820-a194-4ca8-a82a-61118c98d8df",
+   "imports_platform_theorems": [],
+   "lines": 146
+  },
+  {
+   "name": "GP2aLowerHalf.p244i_mid_range",
+   "theorem_id": "05b197d1-ba78-5c59-a250-28b6da41d114",
+   "role": "helper (child theorem)",
+   "title": "Carmichael numbers up to x with all prime factors at most x^s, counted through a divisor m in [x^t, x^{t+s})",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "3bd2f05e-d6ff-4d85-b940-2dd317e036b9",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:22:02.103963+00:00",
+     "accepted_at": "2026-12-27T13:23:32.330481+00:00",
+     "sha256": "544d38cebf1b53ca9de229379ac14569de641b2fe7053b2034313254a2abf407"
+    }
+   ],
+   "used_submission": "3bd2f05e-d6ff-4d85-b940-2dd317e036b9",
+   "imports_platform_theorems": [],
+   "lines": 221
+  },
+  {
+   "name": "GP2aLowerHalf.p244j_lower_induction",
+   "theorem_id": "9ab0370a-14a5-53d9-84a9-f1d9c0e77169",
+   "role": "helper (child theorem)",
+   "title": "Lower bound $\\Psi^*(t,y)\\ge\\frac{t}{2e^2}\\exp(-(1+\\delta')v\\log v-Bv)$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "2656702d-3dcb-4d32-bd9b-23b0d3c8d36e",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:33:01.503627+00:00",
+     "accepted_at": "2026-12-27T13:36:30.264488+00:00",
+     "sha256": "f193155b224013af4c8eeb3d10ce5263b7dad990f0eae780fa16ca946878f124"
+    }
+   ],
+   "used_submission": "2656702d-3dcb-4d32-bd9b-23b0d3c8d36e",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244j_theta_lower",
+    "GP2aLowerHalf.p244j_powersmooth_recursion"
+   ],
+   "lines": 453
+  },
+  {
+   "name": "GP2aLowerHalf.p244j_powersmooth_recursion",
+   "theorem_id": "230d41fb-935b-526f-8e8e-4bb68c6f5b22",
+   "role": "helper (child theorem)",
+   "title": "The logarithmic recursion for $\\Psi^*(t,y)$ over large primes",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "e9a31664-ecfd-4fd6-8b74-feb9e3068eab",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:31:17.126762+00:00",
+     "accepted_at": "2026-12-27T13:32:48.863732+00:00",
+     "sha256": "2f0edb792eb61841f2ee15e9588e455189d33d93b030c2b686eb4560ef455b6c"
+    }
+   ],
+   "used_submission": "e9a31664-ecfd-4fd6-8b74-feb9e3068eab",
+   "imports_platform_theorems": [],
+   "lines": 298
+  },
+  {
+   "name": "GP2aLowerHalf.p244j_smooth_recursion",
+   "theorem_id": "9de5bca5-8ec5-583a-894f-bd719d2e8152",
+   "role": "helper (child theorem)",
+   "title": "The logarithmic recursion for $\\Psi(t,y)$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "e79ec45b-6618-465a-98bb-12ad596ea427",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:28:52.081758+00:00",
+     "accepted_at": "2026-12-27T13:30:59.564398+00:00",
+     "sha256": "58d9e23d8412d37f4c3c637454267c836e734d98bb036302a49f97f93f2e2242"
+    }
+   ],
+   "used_submission": "e79ec45b-6618-465a-98bb-12ad596ea427",
+   "imports_platform_theorems": [],
+   "lines": 178
+  },
+  {
+   "name": "GP2aLowerHalf.p244j_theta_lower",
+   "theorem_id": "3729a01a-86df-5e88-9dd3-8014ecf29d9c",
+   "role": "helper (child theorem)",
+   "title": "Lower bound $\\sum_{ye^{-w}<p\\le y}\\log p/p\\ge w/20$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "8c2bd82c-08bc-4eaa-8fda-8dbd15d890b0",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:28:53.309021+00:00",
+     "accepted_at": "2026-12-27T13:31:40.171914+00:00",
+     "sha256": "9b386d79e76f8f250fb3d173cd14a570f3ff0a56c1e57e2eb7d90d249b18d900"
+    }
+   ],
+   "used_submission": "8c2bd82c-08bc-4eaa-8fda-8dbd15d890b0",
+   "imports_platform_theorems": [],
+   "lines": 156
+  },
+  {
+   "name": "GP2aLowerHalf.p244j_theta_upper",
+   "theorem_id": "63497858-5d96-5a1e-a9f3-ff8e6d37b57b",
+   "role": "helper (child theorem)",
+   "title": "Weighted prime sum $\\sum_{p\\le y}\\frac{\\log p}{p}\\,e^{\\lambda\\log p/\\log y}\\le 8e^{\\lambda}\\log y/\\lambda$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "92166bc0-34cb-4a94-933c-6652eb338942",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:28:55.07806+00:00",
+     "accepted_at": "2026-12-27T13:31:13.010331+00:00",
+     "sha256": "819c58c9eaede31abc72c7196b4898bad54564f3ce302199ccf59e81e866bd39"
+    }
+   ],
+   "used_submission": "92166bc0-34cb-4a94-933c-6652eb338942",
+   "imports_platform_theorems": [],
+   "lines": 155
+  },
+  {
+   "name": "GP2aLowerHalf.p244j_upper_induction",
+   "theorem_id": "6c6ce99f-281d-50cc-b246-f4df24b5b19d",
+   "role": "helper (child theorem)",
+   "title": "Upper bound $\\Psi(t,y)\\le t\\,e^{u_0\\log u_0}e^{-v\\log v}$ while $v=\\log t/\\log y\\le y^{\\rho}$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "497b0679-7e56-407d-86e0-7c274f1f2d4a",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:33:00.146562+00:00",
+     "accepted_at": "2026-12-27T13:37:25.756115+00:00",
+     "sha256": "a57fc1393fa6165d827651747a815d31112308b598434f365ae8201b1c115d1f"
+    }
+   ],
+   "used_submission": "497b0679-7e56-407d-86e0-7c274f1f2d4a",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.p244j_theta_upper",
+    "GP2aLowerHalf.p244j_smooth_recursion"
+   ],
+   "lines": 355
+  },
+  {
+   "name": "GP2aLowerHalf.upper_bound_three_classes",
+   "theorem_id": "b057769d-8a85-5c18-9bb5-e6fff970cba7",
+   "role": "helper (child theorem)",
+   "title": "Display (9.1) of the proof of Theorem 1.9: $C_k(x)\\le x^{t}+2x^{1-s}+x^{t+s}+(k+1)(1+\\log x)x^{1-t+\\sigma(t+s)}e^{c(\\sigma)k(\\log x)^{1-\\sigma}}$",
+   "milestone_title": null,
+   "status_at_export": "Proved",
+   "visibility_at_export": "private",
+   "statement_imports": [],
+   "accepted_submissions": [
+    {
+     "submission_id": "a5c0c2e0-4beb-4aab-a071-f8b5c478bfa5",
+     "verdict": "ACCEPTED",
+     "username": "vincentmele",
+     "submitted_at": "2026-12-27T13:36:20.06777+00:00",
+     "accepted_at": "2026-12-27T13:42:06.475323+00:00",
+     "sha256": "eb4d2b39b4ac0e57cfc9c4f58d6c0a773ae855a7cee8e877ab25f598d913301c"
+    }
+   ],
+   "used_submission": "a5c0c2e0-4beb-4aab-a071-f8b5c478bfa5",
+   "imports_platform_theorems": [
+    "GP2aLowerHalf.rankin_lambda_sum",
+    "GP2aLowerHalf.p244i_large_prime",
+    "GP2aLowerHalf.p244i_mid_range"
+   ],
+   "lines": 99
+  }
+ ],
+ "references": [
+  {
+   "name": "ABCarmichael.few_exceptional",
+   "theorem_id": "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+   "role": "reference (public platform theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "proved_by": [
+    "vincentmele"
+   ],
+   "imported_by": [
+    "GP2aLowerHalf.p244d_engine",
+    "GP2aLowerHalf.p244f_engine"
+   ]
+  },
+  {
+   "name": "ABCarmichael.grh_prime_sum",
+   "theorem_id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+   "role": "reference (public platform theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "proved_by": [
+    "vincentmele"
+   ],
+   "imported_by": [
+    "GP2aLowerHalf.grh_primes_one_mod"
+   ]
+  },
+  {
+   "name": "ABCarmichael.lichtman_theorem_1_1",
+   "theorem_id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+   "role": "reference (public platform theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "proved_by": [
+    "vincentmele"
+   ],
+   "imported_by": [
+    "GP2aLowerHalf.p244g_lichtman"
+   ]
+  },
+  {
+   "name": "ABCarmichaelOmega.binomial_mode",
+   "theorem_id": "03a1c384-65fc-5b92-9bc5-e564e3cde038",
+   "role": "reference (public platform theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "proved_by": [
+    "vincentmele"
+   ],
+   "imported_by": [
+    "GP2aLowerHalf.exact_size_fourier_cauchy"
+   ]
+  },
+  {
+   "name": "ABCarmichaelOmega.mean_of_product",
+   "theorem_id": "4667e299-d154-5625-82dc-c76a38fd57b6",
+   "role": "reference (public platform theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "proved_by": [
+    "vincentmele"
+   ],
+   "imported_by": []
+  },
+  {
+   "name": "ABCarmichaelOmega.weighted_correction_primes",
+   "theorem_id": "e24f9dfa-2e38-53df-8fc0-5260df1a1c74",
+   "role": "reference (public platform theorem)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "proved_by": [
+    "vincentmele"
+   ],
+   "imported_by": [
+    "GP2aLowerHalf.p244d_engine"
+   ]
+  },
+  {
+   "name": "ABCarmichael.p186cq_Q_lower",
+   "theorem_id": "47b31a6d-2e6d-5766-aaf7-8c1137d62449",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.correction_primes_avoiding"
+   ]
+  },
+  {
+   "name": "ABCarmichael.p186cq_Q_small",
+   "theorem_id": "6b5837ab-7a1f-5c57-9b38-d7b2e5ff1777",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.correction_primes_avoiding"
+   ]
+  },
+  {
+   "name": "ABCarmichael.p186cq_window",
+   "theorem_id": "33884a50-dff5-5f38-96b5-e706bf76a760",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.correction_primes_avoiding"
+   ]
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_class_c",
+   "theorem_id": "736e4cd4-4325-5dc4-ba29-0f81a6bd9545",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.exact_size_fourier_cauchy"
+   ]
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_size_integral",
+   "theorem_id": "9e516cda-fdb1-5c5a-bdc1-b95744fb1377",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.exact_size_fourier_cauchy"
+   ]
+  },
+  {
+   "name": "ABCarmichaelOmega.p212d_size_orthogonality",
+   "theorem_id": "fac7caae-cb48-53e2-a2a6-01336b2d18b1",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.exact_size_fourier_cauchy"
+   ]
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_count",
+   "theorem_id": "d1506d05-1760-55f3-9c85-b9d0380c2a46",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.controllers_prescribed_class",
+    "GP2aLowerHalf.core_count",
+    "GP2aLowerHalf.p244h_core_count_flat"
+   ]
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_pairs",
+   "theorem_id": "c5710baa-7f7f-5ae2-95bd-751ba7821cdb",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.core_count",
+    "GP2aLowerHalf.p244f_scale_count"
+   ]
+  },
+  {
+   "name": "ABCarmichaelOmega.p212e_pool",
+   "theorem_id": "39b5e28c-fd8a-530e-8271-3d612833c0a6",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.p244d_engine",
+    "GP2aLowerHalf.p244d_sums",
+    "GP2aLowerHalf.p244f_engine"
+   ]
+  },
+  {
+   "name": "GRH.dirichlet_zero_free_bound",
+   "theorem_id": "12cefa1f-e95a-4331-ab94-b8cd47b2d55c",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.carmichael_grh_alone_platform_grh",
+    "GP2aLowerHalf.carmichael_lower_half_platform_grh"
+   ]
+  },
+  {
+   "name": "NearCubicPrimality.uniform_character_prime_count",
+   "theorem_id": "3faa251d-94bd-5d76-b22c-6dbba600cdfb",
+   "role": "imported platform theorem (outside the mission)",
+   "status_at_export": "Proved",
+   "visibility_at_export": "public",
+   "imported_by": [
+    "GP2aLowerHalf.correction_primes_avoiding"
+   ]
+  }
+ ]
+}

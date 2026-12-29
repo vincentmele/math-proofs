@@ -1,0 +1,20 @@
+{
+ "theorem_id": "536ac87f-5d97-51b8-9cd2-46921ca22fb9",
+ "theorem_name": "L2MinusVanishing.lemma_4_8_rankin_lower",
+ "theorem_title": "Lemma 4.8 (Rankin's method, lower form): $\\sum_{m\\le y,\\ m\\in\\langle\\mathcal P\\rangle}1/m\\ge\\frac12\\prod_{p\\in\\mathcal P,\\ p\\le y^{1/6}}(1-1/p)^{-1}$ for $y\\ge y_0$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem lemma_4_8_rankin_lower :\n    ∃ y₀ : ℝ, ∀ (P : Set ℕ) (y : ℝ), (∀ p ∈ P, p.Prime) → y₀ ≤ y →\n      (1 / 2 : ℝ) * ∏ p ∈ (Finset.Icc 1 ⌊y ^ (1 / 6 : ℝ)⌋₊).filter (fun p : ℕ => p ∈ P), (1 - 1 / (p : ℝ))⁻¹ ≤\n        ∑ m ∈ (Finset.Icc 1 ⌊y⌋₊).filter (fun m : ℕ => m ∈ genBy P), (1 : ℝ) / m := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For a set $\\mathcal P$ of primes let $\\langle\\mathcal P\\rangle$ be the set of positive integers all of whose prime factors lie in $\\mathcal P$ (`genBy`). There is an absolute $y_0$ such that for every set $\\mathcal P$ of primes and every real $y\\ge y_0$,\n$$\\sum_{\\substack{m\\le y\\\\ m\\in\\langle\\mathcal P\\rangle}}\\frac1m\\ \\ge\\ \\frac12\\prod_{\\substack{p\\in\\mathcal P\\\\ p\\le y^{1/6}}}\\Bigl(1-\\frac1p\\Bigr)^{-1}.$$",
+ "created_at": "2026-12-27T02:46:20.273094+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Lemma 4.8 (the device goes back to R. A. Rankin, *The difference between consecutive prime numbers*, J. London Math. Soc. 13 (1938), 242–247).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

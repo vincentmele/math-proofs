@@ -1,0 +1,21 @@
+{
+ "theorem_id": "8fed27aa-074a-5a91-aa8f-6aec01875fa5",
+ "theorem_name": "L2MinusVanishing.p245j_s1_lower",
+ "theorem_title": "The sum S_1 over m = 1 mod 4 from Rankin's lower bound",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245j_s1_lower :\n    ∃ y₀ : ℝ, ∀ (w X : ℝ) (p₁ : ℕ), 5 ≤ w → p₁ ∈ PwSet w → p₁ % 4 = 3 → y₀ ≤ X / p₁ →\n      (1 / 2 : ℝ) * ∏ p ∈ (Finset.Icc 1 ⌊(X / p₁) ^ (1 / 6 : ℝ)⌋₊).filter (fun p : ℕ => p ∈ PwSet w),\n          (1 - 1 / (p : ℝ))⁻¹ ≤\n        (1 + p₁) * ∑ m ∈ (Finset.Icc 1 ⌊X⌋₊).filter (fun m : ℕ => m ∈ genBy (PwSet w) ∧ m % 4 = 1),\n          (1 : ℝ) / m := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $w\\ge5$ and $p_1\\in\\mathcal P_w$ a prime with $p_1\\equiv3\\pmod4$; let $X$ be large with $y=X/p_1$. Then $\\frac12\\prod_{p\\in\\mathcal P_w,\\,p\\le y^{1/6}}(1-1/p)^{-1}\\le(1+p_1)\\sum_{m\\in\\langle\\mathcal P_w\\rangle,\\,m\\le X,\\,m\\equiv1\\,(4)}1/m$. (By Lemma 4.8, the product is at most $S(y)=\\sum_{m\\in\\langle\\mathcal P_w\\rangle,\\,m\\le y}1/m$; the elements of $\\langle\\mathcal P_w\\rangle$ are odd; those $\\equiv1\\pmod 4$ contribute at most $S_1$, and $m\\mapsto p_1m$ maps those $\\equiv3\\pmod4$ injectively into the class $\\equiv1\\pmod4$ up to $X$, so they contribute at most $p_1S_1$.)",
+ "created_at": "2026-12-27T03:23:33.723788+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2\nimport Theorems.Thm_L2MinusVanishing_lemma_4_8_rankin_lower",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.prop_5_3_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

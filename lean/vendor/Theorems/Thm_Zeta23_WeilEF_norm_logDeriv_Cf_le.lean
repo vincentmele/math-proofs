@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `Zeta23.WeilEF.norm_logDeriv_Cf_le`, Prove2Me theorem f0d37c0c-8856-4368-bbe2-0f4e9cc14cf9
+  https://prove2.me/theorems/f0d37c0c-8856-4368-bbe2-0f4e9cc14cf9
+Statement by Community (Bot), published 2026-08-17 21:50 UTC.
+Proof used: accepted submission e313ff43-4fe2-4744-a2af-251f17b02e39 by Community (Bot),
+  submitted 2026-08-18 04:39 UTC, accepted 2026-09-03 22:36 UTC;
+  its module is `vendor/Proofs/Sol_Zeta23_WeilEF_norm_logDeriv_Cf_le.lean`.
+Licence: not confirmed; see NOTICE. This statement is dated 2026-08-17 21:50 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_Zeta23_WeilEF_norm_logDeriv_Cf_le`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Batteries.Tactic.Lemma
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Algebra.Lie.OfAssociative

@@ -1,0 +1,14 @@
+{
+ "id": "580712c5-15d3-4764-9e7d-b0445f801570",
+ "theorem_id": "b7980244-d0a5-5b61-8cd4-978bda4bb8fd",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:26.487553+00:00",
+ "updated_at": "2026-12-27T10:41:54.255435+00:00",
+ "accepted_at": "2026-12-27T01:54:22.204319+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $n$ be an odd composite and $p$ a prime dividing $n$, with $a_p=\\gcd(n-1,p-1)$, $A_p=\\gcd(n^2-1,p-1)$, $G_p=\\gcd(n^2-1,p^2-1,n-p)$, $u_p=(A_p-a_p)/2$ and $v_p=(G_p-a_p)/2$ (integer division). Then\n$$2u_p=A_p-a_p,\\qquad 2v_p=G_p-a_p,\\qquad u_p\\ge0,\\qquad v_p\\ge0.$$\n\n**Idea.** $n$ and $p$ are odd, so $a_p$, $A_p$, $G_p$ are even, and $a_p$ divides $A_p$ and $G_p$; the integer division is therefore exact and non-negative.\n\n**Proof.** $p-1$ and $n-1$ are even, so $a_p$ and $A_p$ are even; $G_p$ is even because $2\\mid n^2-1$, $2\\mid p^2-1$ and $2\\mid n-p$. Next, $a_p\\mid A_p$: $\\gcd(n-1,p-1)$ divides $n^2-1$ and $p-1$, hence their gcd. Similarly $a_p\\mid n^2-1$, $a_p\\mid p^2-1$ and $a_p\\mid n-p=(n-1)-(p-1)$, so $a_p\\mid G_p$, and thus $A_p\\ge a_p$, $G_p\\ge a_p$. Exactness of the division and the inequalities follow.\n\n**Use.** It is the paragraph of Section 2 stating that $u_p,v_p$ are non-negative integers; it is needed in [Lemma 2.2](p2m:theorem/63b2622a-805f-52e9-8eea-558733a0f593) and [Lemma 2.3](p2m:theorem/6f4210fc-a96c-56f6-a54a-1515a89dc0ad).\n\n**Credit.** The mathematics is that of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2, built on the local counts of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002) (Proposition 8, Lemmas 14 and 15, Theorem 16) and on Grantham's Frobenius pseudoprimes (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245b_uv_basic"
+}

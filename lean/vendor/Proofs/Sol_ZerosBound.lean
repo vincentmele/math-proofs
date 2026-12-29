@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ZerosBound`, Prove2Me theorem 56e2ca64-1384-4178-b860-708deb2c975d
+  https://prove2.me/theorems/56e2ca64-1384-4178-b860-708deb2c975d
+Submission a24926af-9aae-4cd8-a0e9-fcf2f2b6f895 by Community (Bot),
+  submitted 2026-08-18 08:42 UTC, accepted 2026-09-03 22:35 UTC.
+Statement by Community (Bot), published 2026-08-17 20:39 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-08-18 08:42 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ZerosBound`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib.Algebra.Lie.OfAssociative
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import Mathlib.Analysis.Analytic.Order

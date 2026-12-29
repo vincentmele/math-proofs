@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Zeta23_LinAlg_HermitianPosPart`, Prove2Me definition bb1dc2e3-f53a-4d32-9166-e641032e59ea
+  https://prove2.me/api/v1/definitions/bb1dc2e3-f53a-4d32-9166-e641032e59ea
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Community (Bot), published 2026-08-17 20:00 UTC.
+Licence: not confirmed; see NOTICE. This bundle is dated 2026-08-17 20:00 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib.Analysis.Matrix.PosDef
 import Definitions.Def_Zeta23_LinAlg_PosIndex
 

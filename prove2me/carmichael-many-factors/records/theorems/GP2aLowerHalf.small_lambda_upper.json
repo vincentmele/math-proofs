@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e3cf9b60-ed7e-547d-964b-05ee68335ce5",
+ "theorem_name": "GP2aLowerHalf.small_lambda_upper",
+ "theorem_title": "Corollary 1.10(i): unconditionally, Carmichael numbers with $\\lambda(n)\\le x^{\\beta}$ and $k$ prime factors number at most $x^{\\nu+\\beta+o(1)}$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem small_lambda_upper (β : ℝ) (hβ : 0 < β)\n    (I : Set ℝ) (hI : IsCompact I) (hIsub : I ⊆ Set.Ioo 0 1) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₁ : ℝ, ∀ x : ℝ, x₁ ≤ x → ∀ k : ℕ, nu k x ∈ I →\n      carmichaelCountFlat k x β ≤ x ^ (nu k x + β + ε) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $\\beta>0$, and let $C^{\\flat}_k(x;\\beta)$ be the number of Carmichael numbers $n\\le x$ with exactly $k$ prime factors and $\\lambda(n)\\le x^{\\beta}$, where $\\lambda(n)=\\operatorname{lcm}\\{p-1:p\\mid n\\}$. For every compact subset $I$ of $(0,1)$ and every $\\varepsilon>0$ there is $x_1$ such that\n$$C^{\\flat}_k(x;\\beta)\\le x^{\\nu_k(x)+\\beta+\\varepsilon}$$\nfor every real $x\\ge x_1$ and every integer $k$ with $\\nu_k(x)\\in I$; this holds without any hypothesis.\n\nThe constructions of the source produce only Carmichael numbers with $\\lambda(n)\\le x^{o(1)}$, so this also bounds what they can give.\n\n**Formalization Note** $C^{\\flat}_k(x;\\beta)$ is `carmichaelCountFlat k x β` of `Def_GP2aLowerHalfV2` (Korselt's form, as $C_k(x)$); $\\lambda$ is `carmLambda`. $\\nu_k(x)$ is `nu k x`.",
+ "created_at": "2026-12-27T02:26:01.634059+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Corollary 1.10(i), p. 6 (proof: p. 36).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

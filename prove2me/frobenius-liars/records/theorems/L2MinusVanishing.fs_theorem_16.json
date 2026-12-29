@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ab479a83-7cca-5d87-ae4e-3a992e15d718",
+ "theorem_name": "L2MinusVanishing.fs_theorem_16",
+ "theorem_title": "Fiori–Shallue, Theorem 16: the product formula for $L_2^-(n)$ in terms of the local counts",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem fs_theorem_16 (n : ℕ) (hn : IsOddComposite n) :\n    (L2minus n : ℚ) =\n      (1 / 2) * ∏ p ∈ n.primeFactors, ((LmPlus n p : ℚ) + LmMinus n p) -\n        (1 / 2) * (∏ p ∈ Epart n, ((LmPlus n p : ℚ) + LmMinus n p)) *\n          ∏ p ∈ Opart n, ((LmPlus n p : ℚ) - LmMinus n p) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "An **odd composite** (`IsOddComposite n`) is a natural number $n$ that is odd, greater than $1$ and not prime. A **liar of Jacobi symbol $-1$** for a natural number $n$ is an integer pair $(a,b)$ such that the discriminant $\\Delta=a^2-4b$ of $f=x^2+ax+b$ (`Polynomial.discr`) has Jacobi symbol $(\\Delta\\mid n)=-1$ and $n$ is a Frobenius pseudoprime with respect to $f$ in Grantham's sense (`WilliamsClasses.FrobeniusPseudoprime`: $n$ is not prime, $n$ is odd, $n>1$, $\\gcd(n,f(0)\\Delta)=1$, and Grantham's factorization, Frobenius and Jacobi conditions hold over $\\mathbb Z/n\\mathbb Z$). $L_2^-(n)$ (`L2minus n`) is the number of liars $(a,b)$ with $0\\le a,b<n$, that is, of liars $f$ over $\\mathbb Z/n\\mathbb Z$. For every odd composite $n$,\n$$L_2^-(n)=\\frac12\\prod_{p\\mid n}\\bigl(L_2^{-+}(n,p)+L_2^{--}(n,p)\\bigr)-\\frac12\\prod_{p\\in E}\\bigl(L_2^{-+}(n,p)+L_2^{--}(n,p)\\bigr)\\prod_{p\\in O}\\bigl(L_2^{-+}(n,p)-L_2^{--}(n,p)\\bigr),$$\nwhere $L_2^{-+}=$ `LmPlus`, $L_2^{--}=$ `LmMinus`, and $O$, $E$ are the primes of $n$ with odd, respectively even, exponent.\n\n**Formalization Note** Stated in $\\mathbb Q$.",
+ "created_at": "2026-12-26T20:06:27.592497+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493–514, arXiv:1707.05002v2, https://arxiv.org/abs/1707.05002 (page numbers of the arXiv version), Theorem 16 (p. 8).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

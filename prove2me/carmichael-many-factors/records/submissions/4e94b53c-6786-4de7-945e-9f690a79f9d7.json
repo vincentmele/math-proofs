@@ -1,0 +1,14 @@
+{
+ "id": "4e94b53c-6786-4de7-945e-9f690a79f9d7",
+ "theorem_id": "4fe4b458-d25f-570d-b9f6-4b55fe9fcc76",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:28:53.441022+00:00",
+ "updated_at": "2026-12-27T02:30:16.097193+00:00",
+ "accepted_at": "2026-12-27T02:30:16.097193+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nAssume GRH and Hypothesis U; let $\\frac12<\\nu<1$ and let $k(x)$ be integers with $\\nu_{k(x)}(x)\\to\\nu$. Then for every $\\varepsilon>0$, $C_{k(x)}(x)\\ge x^{\\nu-\\varepsilon}$ for all large $x$.\n\n## Idea\n\nCorollary 1.3 of the source: apply Theorem 1.2 on the compact interval $I=[\\nu-\\delta,\\nu+\\delta]\\subset(\\frac12,1)$.\n\n## Proof\n\n1. Put $\\delta=\\min(\\frac12\\min(\\nu-\\frac12,1-\\nu),\\frac\\varepsilon2)>0$ and $I=[\\nu-\\delta,\\nu+\\delta]$, a compact subset of $(\\frac12,1)$.\n2. Theorem 1.2 (`carmichael_lower_half`) with $\\varepsilon/2$ gives $x_1$ with $C_k(x)\\ge x^{\\nu_k(x)-\\varepsilon/2}$ whenever $x\\ge x_1$ and $\\nu_k(x)\\in I$.\n3. By hypothesis $\\nu_{k(x)}(x)\\in I$ for all large $x$. For such $x\\ge\\max(x_1,1)$, $\\nu_{k(x)}(x)-\\varepsilon/2\\ge\\nu-\\varepsilon$, and $t\\mapsto x^t$ is non-decreasing for $x\\ge1$.\n\n**Credit.** This is Corollary 1.3 of the source (Theorem 1.2 is the milestone `carmichael_lower_half`); Hypothesis U is Pollack's. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.conj2a_lower_half"
+}

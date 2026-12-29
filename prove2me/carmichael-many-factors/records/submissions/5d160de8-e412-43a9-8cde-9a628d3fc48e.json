@@ -1,0 +1,14 @@
+{
+ "id": "5d160de8-e412-43a9-8cde-9a628d3fc48e",
+ "theorem_id": "ba6d0bab-087b-52b6-ac8f-6fb847eb7b69",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:48:42.35678+00:00",
+ "updated_at": "2026-12-27T13:55:30.746488+00:00",
+ "accepted_at": "2026-12-27T13:55:30.746488+00:00",
+ "vote_count": 0,
+ "explanation": "**The count at one scale from $\\mathrm{AP}^*(\\theta;B)$.** **Statement.** Assume GRH and $\\mathrm{AP}^*(\\theta;B)$, $\\frac12<\\theta<1$, $B>1$, $\\theta(1-1/B)>\\frac12$, $B-1<a\\le a'$, $\\varepsilon>0$. For large $Y$ and every integer $R$ with $(\\log Y)^a\\le R\\le(\\log Y)^{a'}$, $|\\mathcal N_R(Y)|\\ge Y^{(\\theta(1-1/B)-\\varepsilon)R}$ (the set of squarefree $n$ with $R$ prime factors in $(\\sqrt Y,Y]$ and $p-1\\mid n-1$).\n\n**Proof.** Take $\\mathcal P$ and $M=hL_y$ from `p244f_supply`, $\\gamma=(\\theta(1-1/B)-\\frac12)/4$, $\\eta=Y^{-\\gamma}$; `p244d_cheb` and `lcmUpTo_facts` give $\\log M\\le(1+C_\\pi)(\\log Y)^B$, so `p244f_ctrl_ev` gives the hypotheses of Proposition 8.1 and $\\kappa\\le7\\lambda$, $\\log D\\le(C_m+7)\\lambda^B$. Proposition 8.1 at $g=1$ gives the pairs; their number is at least $(n'/R)^{R-\\kappa}/(10D(\\kappa+1)\\sqrt R)\\ge Y^{(\\theta(1-1/B)-\\varepsilon)R}$ by `p244f_numf2` (the conditions hold because $n'\\ge\\frac34N$ and $R\\le\\lambda^{a'}$, $R\\ge\\lambda^{a}$ with $a+1>B$); and by `p212e_pairs` each pair gives a distinct element of $\\mathcal N_R(Y)$.\n\n**Credit.** The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026); the method is that of A. Granville with Claude (arXiv:2612.25606, Section 2), as in the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), whose lemmas are already on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244f_scale_count"
+}

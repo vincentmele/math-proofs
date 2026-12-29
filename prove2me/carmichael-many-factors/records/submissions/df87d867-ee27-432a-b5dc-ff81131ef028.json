@@ -1,0 +1,14 @@
+{
+ "id": "df87d867-ee27-432a-b5dc-ff81131ef028",
+ "theorem_id": "84f43a06-2356-5c22-8aa0-b04eb3a8c6c8",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:38:09.289237+00:00",
+ "updated_at": "2026-12-27T01:42:16.033486+00:00",
+ "accepted_at": "2026-12-27T01:42:16.033486+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nWith $Y>1$, $B>2$, $0<\\varepsilon<\\frac12$, $\\kappa\\le R$, $1\\le m\\le R$, $0<\\varphi\\le D$, $Y^{1-1/B-\\varepsilon/2}R\\le n'$, $8\\kappa\\le\\varepsilon R$ and $\\log(10D(\\kappa+1)\\sqrt R)\\le\\frac\\varepsilon8R\\log Y$: $Y^{(1-1/B-\\varepsilon)R}\\le\\frac1{10\\varphi(\\kappa+1)\\sqrt m}2^\\kappa(n'/m)^{R-\\kappa}$.\n\n## Proof\n\n$n'/m\\ge n'/R\\ge Y^t$ with $t=1-\\frac1B-\\frac\\varepsilon2\\in(0,1]$; $2^\\kappa\\ge1$; $\\varphi\\le D$, $m\\le R$. With $A=10D(\\kappa+1)\\sqrt R\\le e^{\\varepsilon R\\log Y/8}$ it remains to show $A\\,Y^{(1-1/B-\\varepsilon)R}\\le Y^{t(R-\\kappa)}$, i.e. $(t-\\frac{3\\varepsilon}8)R\\le t(R-\\kappa)$, which follows from $\\kappa\\le\\varepsilon R/8$ and $t\\le1$.\n\n**Credit.** Step 7 of the proof of Theorem 6.5 of the source. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244d_numf"
+}

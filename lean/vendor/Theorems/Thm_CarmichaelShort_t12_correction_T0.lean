@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `CarmichaelShort.t12_correction_T0`, Prove2Me theorem ca6e2b96-8bea-52c7-bd4f-13df46260c7e
+  https://prove2.me/theorems/ca6e2b96-8bea-52c7-bd4f-13df46260c7e
+Statement by vincentmele, published 2026-12-23 04:57 UTC.
+Proof used: accepted submission 4fb42eb1-41e1-4161-a7db-85d98c264e3b by vincentmele,
+  submitted 2026-12-23 05:12 UTC, accepted 2026-12-23 05:13 UTC;
+  its module is `vendor/Proofs/Sol_CarmichaelShort_t12_correction_T0.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-23 04:57 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_CarmichaelShort_t12_correction_T0`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

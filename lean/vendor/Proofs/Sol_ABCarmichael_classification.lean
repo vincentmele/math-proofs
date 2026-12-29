@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.classification`, Prove2Me theorem a874f61f-34a9-57b0-8e07-b555d572779a
+  https://prove2.me/theorems/a874f61f-34a9-57b0-8e07-b555d572779a
+Submission ad1909f9-00f8-4167-84c2-ccabaa105537 by vincentmele,
+  submitted 2026-12-23 06:25 UTC, accepted 2026-12-23 08:05 UTC.
+Statement by vincentmele, published 2026-12-22 20:42 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 08:05 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_classification`;
+  12 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_counting_proposition

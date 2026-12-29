@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.p211r_discard`, Prove2Me theorem 18ffb889-74ad-5c87-b80b-8adcca6ff46f
+  https://prove2.me/theorems/18ffb889-74ad-5c87-b80b-8adcca6ff46f
+Submission 18108326-57a6-4534-9640-590ab30c92bd by vincentmele,
+  submitted 2026-12-24 18:51 UTC, accepted 2026-12-24 18:54 UTC.
+Statement by vincentmele, published 2026-12-24 18:48 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 18:54 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_p211r_discard`;
+  30 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 -- Clean-room: written from the paper's mathematics only; the author's Lean (autoresearch@c4f129171efb) was not read.
 import Mathlib
 import Definitions.Def_ShuniaWilliams

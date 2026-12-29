@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186v_psi_bv`, Prove2Me theorem bfc8720d-6b2d-5cd3-a662-f90d34cd2a9d
+  https://prove2.me/theorems/bfc8720d-6b2d-5cd3-a662-f90d34cd2a9d
+Submission da78ec2f-9ed8-454f-9a07-adc1300c03a5 by vincentmele,
+  submitted 2026-12-23 09:03 UTC, accepted 2026-12-23 09:06 UTC.
+Statement by vincentmele, published 2026-12-23 08:52 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:06 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186v_psi_bv`;
+  32 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ABCarmichael_p186v_large_cond
 import Theorems.Thm_ArtinPrimitiveRoots_psi_small_conductor_bound

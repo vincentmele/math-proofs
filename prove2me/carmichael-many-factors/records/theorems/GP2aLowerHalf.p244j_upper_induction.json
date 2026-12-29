@@ -1,0 +1,20 @@
+{
+ "theorem_id": "6c6ce99f-281d-50cc-b246-f4df24b5b19d",
+ "theorem_name": "GP2aLowerHalf.p244j_upper_induction",
+ "theorem_title": "Upper bound $\\Psi(t,y)\\le t\\,e^{u_0\\log u_0}e^{-v\\log v}$ while $v=\\log t/\\log y\\le y^{\\rho}$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244j_upper_induction (ρ : ℝ) (hρ0 : 0 < ρ) (hρ1 : ρ < 1) :\n    ∃ u₀ y₀ : ℝ, 1 ≤ u₀ ∧ ∀ y t : ℝ, y₀ ≤ y → 1 ≤ t → Real.log t / Real.log y ≤ y ^ ρ →\n      (PsiSmooth t y : ℝ) ≤ t * Real.exp (u₀ * Real.log u₀) *\n        Real.exp (-(Real.log t / Real.log y * Real.log (Real.log t / Real.log y))) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $0<\\rho<1$. There are $u_0\\ge1$ and $y_0$ such that for all real $y\\ge y_0$ and $t\\ge1$ with $v=\\log t/\\log y\\le y^{\\rho}$, $$\\Psi(t,y)\\ \\le\\ t\\,e^{u_0\\log u_0}\\,e^{-v\\log v}.$$ Proof: induction on $\\lfloor t\\rfloor$. For $v\\le u_0$ use $\\Psi\\le t$. Otherwise apply the logarithmic recursion; by induction and the tangent bound $v\\log v-w\\log w\\le(v-w)(1+\\log v)$ each $\\Psi(t/p^k,y)$ is at most $t\\,Ae^{-v\\log v}p^{-k\\sigma}$ with $\\sigma=1-(1+\\log v)/\\log y\\ge(1-\\rho)/2$; the prime-power sum is at most $C_\\sigma\\cdot8e\\,v\\log y/(1+\\log v)\\lev\\log y/4$ and the term $\\Psi(t/y,y)\\log t$ at most $v\\log y/4$ times the bound.",
+ "created_at": "2026-12-27T13:28:23.509977+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.powersmooth_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

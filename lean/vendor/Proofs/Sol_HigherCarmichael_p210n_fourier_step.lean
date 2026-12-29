@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210n_fourier_step`, Prove2Me theorem 35279c1b-f3b5-53a9-ab84-6b4a1c27d72a
+  https://prove2.me/theorems/35279c1b-f3b5-53a9-ab84-6b4a1c27d72a
+Submission 259936c9-f101-4bdb-abbe-8a073b1361dd by vincentmele,
+  submitted 2026-12-24 17:28 UTC, accepted 2026-12-24 17:28 UTC.
+Statement by vincentmele, published 2026-12-24 17:22 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:28 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210n_fourier_step`;
+  2 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ACarmichael_fourier_subset_count
 open Real Filter

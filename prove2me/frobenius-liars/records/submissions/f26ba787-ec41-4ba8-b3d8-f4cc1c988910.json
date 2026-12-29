@@ -1,0 +1,14 @@
+{
+ "id": "f26ba787-ec41-4ba8-b3d8-f4cc1c988910",
+ "theorem_id": "f23a2a7e-6e5b-5965-bb78-24bb817daa21",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:05:00.211734+00:00",
+ "updated_at": "2026-12-27T10:41:37.007828+00:00",
+ "accepted_at": "2026-12-27T02:08:31.528347+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For real $2\\le w\\le z$,\n$$\\sum_{\\substack{w\\le p\\le z\\\\ p\\ \\mathrm{prime}}}\\frac{\\log p}{p}\\ \\le\\ \\log\\frac zw+1 .$$\n\n**Idea.** Split into the range where $b=\\lfloor z\\rfloor\\ge128$ and the finite range, and add the constants $3/5$ and $9/25$.\n\n**Proof.** The integer form is: for integers $2\\le a\\le b$, $\\sum_{a\\le p\\le b}\\log p/p\\le\\log b-\\log a+1$, with $a=\\lceil w\\rceil$ and $b=\\lfloor z\\rfloor$ (the real statement follows because $\\log b\\le\\log z$ and $\\log a\\ge\\log w$). If $b<128$ the finite check [p245d_hr_finite](p2m:theorem/3fa9c2bf-9654-5cd9-84b6-f580df9137c0) gives the bound with constant $3/5$. If $a\\ge128$ the bound of [p245d_hr_asymptotic](p2m:theorem/c9d8a633-38bf-5f7d-a0a0-cda7f38986ef) gives it with constant $9/25$. If $a<128\\le b$ the sum splits into the primes in $[a,127]$ and those in $[128,b]$; the two bounds give $(\\log127-\\log a+\\tfrac35)+(\\log b-\\log128+\\tfrac9{25})\\le\\log b-\\log a+0.96$, since $\\log127<\\log128$.\n\n**Children used.** [p245d_hr_finite](p2m:theorem/3fa9c2bf-9654-5cd9-84b6-f580df9137c0) and [p245d_hr_asymptotic](p2m:theorem/c9d8a633-38bf-5f7d-a0a0-cda7f38986ef).\n\n**Credit.** The inequality is Halberstam and Richert's (3.2) in H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (a form of Mertens' first theorem), as quoted in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4; the proof here uses the explicit Mertens bound of the platform theorem `TaoFivePrimes.mawia_reciprocal_sum_bound`. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.hr_eq_3_2"
+}

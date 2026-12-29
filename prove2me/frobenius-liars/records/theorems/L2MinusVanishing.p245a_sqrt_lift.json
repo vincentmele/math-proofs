@@ -1,0 +1,21 @@
+{
+ "theorem_id": "1973f957-81e5-5cb9-87da-b0fcb106a83d",
+ "theorem_name": "L2MinusVanishing.p245a_sqrt_lift",
+ "theorem_title": "Square roots modulo p^r",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245a_sqrt_lift (p r : ℕ) (hp : p.Prime) (hp2 : p ≠ 2) (hr : r ≠ 0) (y : ZMod (p ^ r)) (hy : IsUnit y)\n    (hsq : IsSquare (ZMod.castHom (dvd_pow_self p hr) (ZMod p) y)) : IsSquare y := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $p$ be an odd prime, $r\\ge1$, and $y$ a unit of $\\mathbb Z/p^r$ whose reduction modulo $p$ is a square. Then $y$ is a square in $\\mathbb Z/p^r$ (Hensel's lemma in $\\mathbb Z_p$, then reduction).",
+ "created_at": "2026-12-27T01:23:11.068129+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nopen Polynomial",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.fs_lemma_14`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

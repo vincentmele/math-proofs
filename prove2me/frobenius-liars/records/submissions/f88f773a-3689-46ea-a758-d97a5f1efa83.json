@@ -1,0 +1,14 @@
+{
+ "id": "f88f773a-3689-46ea-a758-d97a5f1efa83",
+ "theorem_id": "b9985110-3f3d-577e-bf81-a76648c6719f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:12:27.725138+00:00",
+ "updated_at": "2026-12-27T10:42:07.193482+00:00",
+ "accepted_at": "2026-12-27T02:15:09.673483+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $t_2\\ge2$ such that for every $U'\\ge1$ there are $C_0>0$ and $K$ with: for all $t\\ge t_2$ and $X=\\tfrac12\\operatorname{li}(t)$,\n$$\\sum_{\\substack{d<X^{1/2}\\log^{-C_0}X\\\\ \\mu^2(d)=1,\\ \\text{all prime factors}\\ \\ge5}}|R_d|\\ \\le\\ \\frac{KX}{\\log^{2+U'}X}.$$\n\n**Idea.** Split $|R_d|$ by [(3.52)](p2m:theorem/cf027112-cdbd-599c-8661-9582af29d4d5) into $2^{\\nu(d)}E(t,4d)$, controlled by [Lemma 4.3](p2m:theorem/e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0), and a trivial part.\n\n**Proof.** For $t$ large, apply Lemma 4.3 with $U_1=U'+3$ and $C_0=C_1+3$: the sum of $2^{\\nu(d)}E(t,4d)$ over $d<X^{1/2}\\log^{-C_0}X$ (note $4d<t^{1/2}/\\log^{C_1}t$ up to constants, by [li_facts](p2m:theorem/3cf73688-62ff-5290-bb0a-67e0a52d6031)) is $\\ll t/\\log^{U'+3}t\\ll X/\\log^{U'+2}X$. The remaining part $\\sum2^{\\nu(d)}$ is at most $\\sum_{d<X^{1/2}}\\sqrt d\\le X^{3/4}$, because $2^{\\nu(d)}\\le\\sqrt d$ for $d$ with all prime factors $\\ge5$. For $t$ below a threshold depending on $U'$ the sum is bounded using [p245e_shifted_r0](p2m:theorem/fedeedba-431f-5403-b1ad-33090a82f14c), and $X/\\log^sX\\ge s^{-s}$ makes the bound uniform. Hence $K$ and $C_0$ exist for every $U'$, uniformly in $t\\ge t_2$.\n\n**Children used.** The milestones [hr_eq_3_52_instance](p2m:theorem/cf027112-cdbd-599c-8661-9582af29d4d5), [Lemma 4.3](p2m:theorem/e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0) and the children [p245e_li_facts](p2m:theorem/3cf73688-62ff-5290-bb0a-67e0a52d6031), [p245e_shifted_r0](p2m:theorem/fedeedba-431f-5403-b1ad-33090a82f14c).\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_shifted_r1"
+}

@@ -1,0 +1,5 @@
+X=50000000000 done in 1143.9 s; checked 6620927, agree 6620927, oddDiff 0, neg 0; controls: report 11423812669, noParity 11592716
+
+real	19m3.938s
+user	152m12.842s
+sys	0m11.563s

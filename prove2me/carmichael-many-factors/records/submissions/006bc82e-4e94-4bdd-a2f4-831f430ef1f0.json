@@ -1,0 +1,14 @@
+{
+ "id": "006bc82e-4e94-4bdd-a2f4-831f430ef1f0",
+ "theorem_id": "7c112bc5-958a-5a6c-9573-5eb3c6c1c899",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:55:32.854485+00:00",
+ "updated_at": "2026-12-27T13:59:24.483129+00:00",
+ "accepted_at": "2026-12-27T13:59:24.483129+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume GRH. There are constants $C_1\\ge1$ and $X_0$ such that the following holds. Let $Y,\\eta,\\mathcal P,M,R$ satisfy the hypotheses (C1)–(C4) of Proposition 8.1 (`CtrlHyp C₁ X₀ Y η P M R`), let $\\mathcal P_1$ be a set of $n_1$ primes $p>Y$ with $p-1\\mid M$ and $p\\nmid M$, and $1\\le m_1$ with $2m_1\\le n_1$. Let $x,\\beta,Y_1,K,W$ be reals with every $p\\in\\mathcal P_1$ at most $Y_1$, $Y_1^{m_1}Y^R\\le x$, $\\kappa\\le K$, $\\log D\\le W\\le\\beta\\log x$. Then\n$$C^\\flat_{m_1+R}(x;\\beta)\\ \\ge\\ \\exp\\Bigl(m_1\\log\\frac{n_1}{2m_1}-\\Bigl(\\log10+W+\\log(K+1)+\\tfrac12\\log R\\Bigr)\\Bigr).$$\n\n**Idea.** This is Proposition 8.2 (`GP2aLowerHalf.two_scales_count`) written as a lower bound for the count $C^\\flat$ of Carmichael numbers $n\\le x$ with $\\omega(n)=m_1+R$ and $\\lambda(n)\\le x^\\beta$.\n\n**Steps.**\n1. Proposition 8.2 gives a set $S$ of Carmichael numbers (in Korselt's form) with $\\omega(n)=m_1+R$, $n\\le(\\max\\mathcal P_1)^{m_1}Y^R\\le Y_1^{m_1}Y^R\\le x$ and $\\lambda(n)\\mid L'$ for some $1\\le L'\\le D$; so $\\lambda(n)\\le D\\le e^W\\le x^\\beta$, and $S$ is contained in the set counted by $C^\\flat_{m_1+R}(x;\\beta)$.\n2. $|S|\\ge\\binom{n_1}{m_1}(n'/R)^{R-\\kappa}/(10D(\\kappa+1)\\sqrt R)$. From (C3), $R\\ge2\\kappa\\ge2$ and $R\\le\\eta n'\\le n'$, so $(n'/R)^{R-\\kappa}\\ge1$.\n3. $\\binom{n_1}{m_1}\\ge(n_1+1-m_1)^{m_1}/m_1!\\ge(n_1/2)^{m_1}/m_1^{m_1}$ (Mathlib's `Nat.pow_le_choose`, $m_1!\\le m_1^{m_1}$ and $2m_1\\le n_1$).\n4. $10D(\\kappa+1)\\sqrt R\\le10e^W(K+1)e^{\\frac12\\log R}$, which is the exponential of the subtracted term.\n\n**Credit.** Proposition 8.2 of V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound* (preprint, version of 26 December 2026), with the bound $\\lambda(n)\\le D$ of its statement (used for Corollary 1.10); the construction rests on the correction primes of A. Granville with Claude, *The number of Carmichael numbers up to $x$* (arXiv:2612.25606), and on Korselt's criterion. Imported: the mission's `GP2aLowerHalf.two_scales_count`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244g_count"
+}

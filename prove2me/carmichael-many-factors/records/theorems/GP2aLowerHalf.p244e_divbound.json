@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e4cbba3b-dca9-5e58-9c83-044c259ba7e7",
+ "theorem_name": "GP2aLowerHalf.p244e_divbound",
+ "theorem_title": "The divisor bound $\\tau(n)\\le C_\\eta n^{\\eta}$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244e_divbound (η : ℝ) (hη : 0 < η) :\n    ∃ C : ℝ, 1 ≤ C ∧ ∀ n : ℕ, 1 ≤ n → ((n.divisors.card : ℕ) : ℝ) ≤ C * (n : ℝ) ^ η := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "For every $\\eta>0$ there is a constant $C\\ge1$ such that every positive integer $n$ has at most $C\\,n^{\\eta}$ divisors: $$\\tau(n)=\\#\\{d\\ge1: d\\mid n\\}\\le C\\,n^{\\eta}.$$ This is the classical divisor bound (Hardy and Wright, Chapter XVIII), used in the proof that Hypothesis M implies $\\mathrm{AP}^*(\\theta;B)$ to count the moduli $d$ for which a prime power $p^j$ is $\\equiv1\\pmod d$. Proof idea: $\\tau(n)=\\prod_{p^{e}\\Vert n}(e+1)$; for a prime $p$ with $p^{\\eta}\\ge2$ one has $e+1\\le2^{e}\\le p^{\\eta e}$, and for each of the fewer than $2^{1/\\eta}$ primes with $p^\\eta<2$ one has $e+1\\le c\\,p^{\\eta e}$ with $c=\\max(1,1/(\\eta\\log2))$ (from $2^{\\eta e}\\ge1+\\eta e\\log2$); so $C=c^{\\lceil2^{1/\\eta}\\rceil}$ works.",
+ "created_at": "2026-12-27T12:57:53.897484+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.montgomery_APstar`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

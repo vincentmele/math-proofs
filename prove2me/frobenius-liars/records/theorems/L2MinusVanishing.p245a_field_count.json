@@ -1,0 +1,21 @@
+{
+ "theorem_id": "8e8ef222-ecf8-5e5c-be33-073b58788a5b",
+ "theorem_name": "L2MinusVanishing.p245a_field_count",
+ "theorem_title": "Number of solutions of z^d = 1 in a finite field",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245a_field_count {k : Type} [Field k] [Finite k] (d : ℕ) :\n    Nat.card {z : k // z ≠ 0 ∧ z ^ d = 1} = Nat.gcd (Nat.card k - 1) d := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "In a finite field $k$, the number of nonzero $z$ with $z^d=1$ is $\\gcd(|k|-1,d)$ (the unit group is cyclic).",
+ "created_at": "2026-12-27T01:17:30.791619+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nopen Polynomial",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.fs_lemma_14`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

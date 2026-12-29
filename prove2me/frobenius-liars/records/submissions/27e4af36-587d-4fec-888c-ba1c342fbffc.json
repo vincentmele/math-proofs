@@ -1,0 +1,14 @@
+{
+ "id": "27e4af36-587d-4fec-888c-ba1c342fbffc",
+ "theorem_id": "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:05:01.474737+00:00",
+ "updated_at": "2026-12-27T10:41:38.980085+00:00",
+ "accepted_at": "2026-12-27T02:06:16.238234+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $n$ be an odd composite, $s=v_2(n-1)$ and $p\\mid n$ a prime. Then (a) $u_p>0$ if and only if $v_2(p-1)>s$ or some odd prime divides $\\gcd(n+1,p-1)$; (b) $v_p>0$ if and only if $v_2(p-1)=s$ or some odd prime divides $\\gcd(n+1,p+1)$.\n\n**Idea.** $u_p>0\\iff A_p\\nmid a_p$ and $v_p>0\\iff G_p\\nmid a_p$, and divisibility of positive integers can be tested on prime powers.\n\n**Proof.** By [uv_basic](p2m:theorem/b7980244-d0a5-5b61-8cd4-978bda4bb8fd), $u_p>0$ exactly when $A_p>a_p$, that is $A_p\\nmid a_p$ (as $a_p\\mid A_p$), and likewise for $v_p$. Divisibility $A_p\\mid a_p$ is checked one prime power at a time (`Nat.dvd_iff_prime_pow_dvd_dvd`). For an odd prime $\\ell$ the condition reduces to whether $\\ell$ divides $\\gcd(n+1,p-1)$, because $\\gcd(n^2-1,p-1)=\\gcd((n-1)(n+1),p-1)$ and $\\ell\\mid n-1$ and $\\ell\\mid n+1$ cannot both hold; for $\\ell=2$ the comparison of $v_2(p-1)$ with $s=v_2(n-1)$ appears, using the one-sided fact that if $v_2(x)<v_2(y)$ and $2^k\\mid x-y$ then $2^k\\mid x$ and $2^k\\mid y$. For (b) only $G_p\\mid n^2-1$ and $G_p\\mid n-p$ are needed, giving the conditions with $p+1$ and $v_2(p-1)=s$.\n\n**Children used.** [uv_basic](p2m:theorem/b7980244-d0a5-5b61-8cd4-978bda4bb8fd).\n\n**Credit.** The mathematics is that of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2, built on the local counts of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002) (Proposition 8, Lemmas 14 and 15, Theorem 16) and on Grantham's Frobenius pseudoprimes (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.lemma_2_3_local_factors"
+}

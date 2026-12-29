@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `WilliamsVariants.p211m_trace_nec`, Prove2Me theorem da44f844-5652-5d50-b5df-049cec949b87
+  https://prove2.me/theorems/da44f844-5652-5d50-b5df-049cec949b87
+Submission 9f792996-4460-4c1d-86d3-c24dd01d1b9e by vincentmele,
+  submitted 2026-12-24 19:31 UTC, accepted 2026-12-24 19:32 UTC.
+Statement by vincentmele, published 2026-12-24 19:29 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 19:32 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_WilliamsVariants_p211m_trace_nec`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Theorems.Thm_ShuniaWilliams_howe_criterion_order_two

@@ -1,0 +1,23 @@
+ABCarmichael.lichtman_theorem_1_1 grounded: False
+ABCarmichael.lichtman_theorem_1_1 [Proved, 1 accepted]
+  - 4895c011 (vincentmele): 3 imports, ungrounded: HughesCSP.Paper.thm3_cramer
+    HughesCSP.Paper.thm3_cramer [Proved, 1 accepted]
+      - 36dd787f (vincentmele): 3 imports, ungrounded: HughesCSP.HughesFinal.cramer
+        HughesCSP.HughesFinal.cramer [Proved, 1 accepted]
+          - 1c3a9aa5 (vincentmele): 103 imports, ungrounded: HughesCSP.KhaleGRH.khaleZF_body, HughesCSP.swik_body, mathlib_riemannHypothesis
+            HughesCSP.KhaleGRH.khaleZF_body [Proved, 1 accepted]
+              - 5c51da77 (vincentmele): 3 imports, ungrounded: HughesCSP.KhaleGRH.hGRH_zf
+                HughesCSP.KhaleGRH.hGRH_zf [Proved, 1 accepted]
+                  - 6c60671c (vincentmele): 5 imports, ungrounded: F:OAI_NumberTheory_GRH_generalized_riemann_hypothesis
+                    F:OAI_NumberTheory_GRH_generalized_riemann_hypothesis: FORBIDDEN (by slug)
+            HughesCSP.swik_body [Proved, 1 accepted]
+              - b40d033d (vincentmele): 5 imports, ungrounded: HughesCSP.SWIKGRH.mu_chi_power_saving
+                HughesCSP.SWIKGRH.mu_chi_power_saving [Proved, 1 accepted]
+                  - d58cb2bf (vincentmele): 6 imports, ungrounded: HughesCSP.SWIKGRH.inv_LFunction_bound, HughesCSP.SWIKGRH.mu_chi_explicit
+                    HughesCSP.SWIKGRH.inv_LFunction_bound [Proved, 1 accepted]
+                      - 018bfa5f (vincentmele): 6 imports, ungrounded: HughesCSP.KhaleGRH.hGRH_zf
+                        HughesCSP.KhaleGRH.hGRH_zf: (see above)
+                    HughesCSP.SWIKGRH.mu_chi_explicit [Proved, 1 accepted]
+                      - fe1c85e5 (vincentmele): 7 imports, ungrounded: HughesCSP.KhaleGRH.hGRH_zf
+                        HughesCSP.KhaleGRH.hGRH_zf: (see above)
+            mathlib_riemannHypothesis: FORBIDDEN

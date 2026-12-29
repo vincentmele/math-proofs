@@ -1,0 +1,20 @@
+{
+ "theorem_id": "fea372d1-c7c5-5cf2-befb-75ce9b25c737",
+ "theorem_name": "GP2aLowerHalf.p244f_omega",
+ "theorem_title": "The number of prime factors of $M$ above $\\sqrt Y$ is at most $\\omega_0=\\lfloor2\\log M/\\log Y\\rfloor$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244f_omega (Y : ℝ) (hY : 1 < Y) (M : ℕ) (hM : 1 ≤ M) :\n    (M.primeFactors.filter (fun q : ℕ => Real.sqrt Y < q)).card ≤ ctrlOmega0 Y M := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "For real $Y>1$ and an integer $M\\ge1$, the set of primes $q\\mid M$ with $q>\\sqrt Y$ has at most $\\lfloor2\\log M/\\log Y\\rfloor$ elements. Proof: their product divides $M$ and exceeds $(\\sqrt Y)^{c}$ with $c$ their number, so $c\\log Y/2\\le\\log M$.",
+ "created_at": "2026-12-27T13:00:16.033589+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.controllers_prescribed_class`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

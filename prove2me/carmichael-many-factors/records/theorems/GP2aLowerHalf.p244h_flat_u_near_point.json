@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ede8162e-4575-556e-9689-6f1939ba483d",
+ "theorem_name": "GP2aLowerHalf.p244h_flat_u_near_point",
+ "theorem_title": "The step near a point for the integers with small Carmichael function, under GRH and Hypothesis U",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244h_flat_u_near_point (hGRH : ABCarmichael.GRHStatement) (hU : HypothesisU) (β : ℝ) (hβ : 0 < β)\n    (ν₀ : ℝ) (hν₀ : ν₀ ∈ Set.Ioo (1 / 2 : ℝ) 1) (ε : ℝ) (hε : 0 < ε) :\n    ∃ a b : ℝ, a < ν₀ ∧ ν₀ < b ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ k : ℕ, nu k x ∈ Set.Ioo a b →\n      x ^ (nu k x - ε) ≤ carmichaelCountFlat k x β := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Under GRH and Pollack's Hypothesis $U$: for every $\\beta>0$, every $\\nu_0\\in(\\frac12,1)$ and every $\\varepsilon>0$ there are $a<\\nu_0<b$ and $x_0$ such that $C^{\\flat}_k(x;\\beta)\\ge x^{\\nu_k(x)-\\varepsilon}$ for all real $x\\ge x_0$ and all integers $k$ with $\\nu_k(x)\\in(a,b)$. This is the step near a point of Corollary 1.10(ii), after which compactness (Lemma 8.3, in its general form) gives the corollary. Proof: choose $B>2$ with $1-1/B$ just below $\\nu_0$; $\\mathrm{VS}(B)$ holds by Proposition 5.2 (Hypothesis $U$); put $Y=x^{1/k}$ and apply the count at one scale with the Carmichael function bounded (the previous child) at $R=k$, as in the proof of Theorem 1.4 from Theorem 1.5.",
+ "created_at": "2026-12-27T13:04:33.1604+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.small_lambda_lower_U`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

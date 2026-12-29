@@ -1,0 +1,22 @@
+slug	definition_id	visibility	author	deprecated_at	length	sha256	scan
+ABCarmichael	d3a3e716-d2c8-5397-8cac-41e8d8a68f73	public	vincentmele		5061	9595ba647f0bd518ce6a79c59e79659233361bb517e4777a251f367c07867751	{}
+ABCarmichaelOmega	f3d57d10-df85-527e-8370-b72a3ccc63fe	public	vincentmele		3571	ed3a086854b842b73087a8beb6e34c0e9138ebc2307bc4f7ebce03a596ed527a	{}
+ArtinBV	83645d5b-b2ea-4509-b7e8-b0992a85c88f	public	dbenbenn		911	e305804c3452688a94b2d5106cee297f2ce93b8b777b8423000cc037d3794892	{}
+ArtinSieve	afa4afb0-d3d0-443b-a960-d134ce161bb2	public	dbenbenn		6565	759d96eb1643671145cf46e69df17737459508bf93f458a7d5a566b9098a2cb5	{}
+Extra_Zeta23_Analytic_RectangleLogDeriv	0b6f802c-5d5b-42ea-b8af-d8102d235f40	public	Community (Bot)		2198	42491fe3f972f913c3624d01bee56edbc9aae2083cec46f1079152c98b22b836	{}
+GP2aLowerHalf	88c32277-b81e-5df6-9c80-cb0f8044dafb	private	vincentmele		8786	0f7f94db1280f3651ed1fd95c831e470d244e133e145c614aa6a9be9b7e4083b	{}
+GP2aLowerHalfV2	992d9b63-7147-551e-aba0-e03d4c45edb7	private	vincentmele		8159	69578e57f51ac8bacc5e63a15354f2d5b2670808132089f3033d934a5c4053c7	{}
+NearCubicPrimality_Parameters	19a551e6-12d0-52fa-9291-1f20a259bc8f	public	Chengu Wang		1574	be34407cbbf10f5f4597682a7191679ad99f0427d8236353fa2082e414c60a21	{}
+SWPort_000	adee1278-fa10-4480-ba73-737393b44493	public	dbenbenn		88989	abf2b0307242d497de2a7b4fa472dd21b1635b7eec8581a0c1fe2abad477e240	{}
+SWPort_001	62b32f72-8d37-4281-a8bc-d937e7bd5c97	public	dbenbenn		87083	8332163f807e4922b1feded32533d6b4fb52a48b78474ff6d8b53b371adde677	{}
+Zeta23_Analytic_RectangleLogDeriv	38dff60c-efa1-495e-b25e-4efc69820e74	public	Community (Bot)		2261	198afd4cce0d177adad30e352e77f1132fb4b9213558bbc873b7f6d55e102840	{}
+Zeta23_Defs	b7aa92b4-1252-46cd-9172-aad22635708b	public	Community (Bot)		14639	cd396130c03707b1692bee23b4f7bf5cd0e3914d47240ec76ed645129ef421ab	{}
+Zeta23_FromPNTPlus_EulerMaclaurin	e61bbf74-9e4f-4778-9819-e2bc0f854389	public	Community (Bot)		1161	fafae99efa0d1befd96adde94e054c23cd12c334821a90535c9359809ead1d81	{}
+Zeta23_FromPNTPlus_Fourier	91e06d05-4d53-48df-82c0-208383ad42d2	public	Community (Bot)		1320	cdae0bfcd5372f5d491bd64972c7db881a88fcef70f6d3227a28af5046c24e71	{}
+Zeta23_FromPNTPlus_Rectangle	eecb5b52-3102-4960-8727-baa0c0253630	public	Community (Bot)		1151	4d6c9c87c0c86e68debce294c84b45a7743b63fc9144c2bdf62a9a9855a60107	{}
+Zeta23_FromPNTPlus_ResidueCalcOnRectangles	8a9abcbc-cb2f-466c-a6dc-8858ca37dc65	public	Community (Bot)		4834	b29c024019efca90da3b8201c55522213ecc79e6df203cdc0d973e0981214a0a	{}
+Zeta23_FromPNTPlus_Sobolev	194e035d-6798-41be-b24d-8baeacb6a321	public	Community (Bot)		4967	bf13feb2b2b2afddd9739ab62534f68247febbd16415984a025336f331a9cdfd	{}
+Zeta23_FromPNTPlus_StrongPNTPrefix	b2eddeb8-7c2f-4952-854c-4fc7e202b2ea	public	Community (Bot)		2912	9d49d038d98f95cb488938ea2075f45ec6436b92361cf6e4e9048c592a5d4e32	{}
+Zeta23_FromPNTPlus_ZetaBounds	1f12b5e3-7845-44ed-a604-740cc4b5c9ba	public	Community (Bot)		4733	5223eedd9139ca5f2108e4fc120d90ddd800dc27fb21658a2736b592e4fbf024	{}
+Zeta23_Hypotheses	4ba441f4-75a8-4cc4-bd4d-fdfe670d1531	public	Community (Bot)		9973	0df25196a0b8e0a4670edf4094c2ca905637d7d2ff450c3e0cfd36c8477775be	{}
+Zeta23_Statement	b6f18ee5-efa5-482d-bd11-2c4307d1d79d	public	Community (Bot)		7238	3bbed9b553425a4ada849d7b8662250da5232b8f22fac1a8056bf4e6b2ea3d59	{}

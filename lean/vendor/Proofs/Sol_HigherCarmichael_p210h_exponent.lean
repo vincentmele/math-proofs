@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210h_exponent`, Prove2Me theorem 5d49d222-d4d8-546a-a2b3-d67f84b90ae2
+  https://prove2.me/theorems/5d49d222-d4d8-546a-a2b3-d67f84b90ae2
+Submission baefa3be-9cc8-4e98-a887-46486c7cf30a by vincentmele,
+  submitted 2026-12-24 16:57 UTC, accepted 2026-12-24 16:58 UTC.
+Statement by vincentmele, published 2026-12-24 16:57 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 16:58 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210h_exponent`;
+  7 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 namespace P210h

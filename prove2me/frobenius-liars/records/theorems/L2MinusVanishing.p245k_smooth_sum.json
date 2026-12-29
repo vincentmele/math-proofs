@@ -1,0 +1,21 @@
+{
+ "theorem_id": "10000e4b-f180-50e2-9097-bc59e889a79c",
+ "theorem_name": "L2MinusVanishing.p245k_smooth_sum",
+ "theorem_title": "Euler product bound for the reciprocal sum over integers whose prime factors lie in a finite set of primes",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245k_smooth_sum (T : Finset ℕ) (hT : ∀ p ∈ T, p.Prime) (N : ℕ) :\n    ∑ n ∈ (Finset.Icc 1 N).filter (fun n : ℕ => ∀ p ∈ n.primeFactors, p ∈ T), (1 : ℝ) / n ≤\n      ∏ p ∈ T, (1 - 1 / (p : ℝ))⁻¹ := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $T$ be a finite set of primes and $N$ a natural number. Then $\\sum_{n\\le N,\\ P(n)\\subseteq T}1/n\\le\\prod_{p\\in T}(1-1/p)^{-1}$, where $P(n)$ is the set of prime factors of $n$. Proof by induction on $T$: write $n=p^k m$ with $p\\nmid m$; the map $n\\mapsto(k,m)$ is injective, and the geometric sum $\\sum_k p^{-k}$ is at most $(1-1/p)^{-1}$.",
+ "created_at": "2026-12-27T03:07:09.864198+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper_half`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

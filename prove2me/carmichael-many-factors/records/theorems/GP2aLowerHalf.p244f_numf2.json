@@ -1,0 +1,20 @@
+{
+ "theorem_id": "27562e59-4923-5489-93ea-8a0b1d2e4de7",
+ "theorem_name": "GP2aLowerHalf.p244f_numf2",
+ "theorem_title": "The exponent of the count at one scale: $Y^{(w-\\varepsilon)R}\\le(n'/R)^{R-\\kappa}/(10D(\\kappa+1)\\sqrt R)$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244f_numf2 (Y w ε : ℝ) (hY : 1 < Y) (hw : 1 / 2 < w) (hw1 : w < 1) (hε : 0 < ε)\n    (hε2 : ε < 1 / 2) (κ R n' : ℕ) (D : ℝ) (hD : 0 < D) (hκR : κ ≤ R) (hR : 1 ≤ R)\n    (hn : Y ^ (w - ε / 2) * R ≤ n') (h2 : 8 * (κ : ℝ) ≤ ε * R)\n    (h3 : Real.log (10 * D * ((κ : ℝ) + 1) * Real.sqrt R) ≤ ε / 8 * R * Real.log Y) :\n    Y ^ ((w - ε) * (R : ℝ)) ≤ ((n' : ℝ) / R) ^ (R - κ) / (10 * D * ((κ : ℝ) + 1) * Real.sqrt R) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $Y>1$, $\\frac12<w<1$, $0<\\varepsilon<\\frac12$, integers $\\kappa\\le R$, $R\\ge1$, $n'$, and $D>0$. Suppose $Y^{w-\\varepsilon/2}R\\le n'$, $8\\kappa\\le\\varepsilon R$ and $\\log(10D(\\kappa+1)\\sqrt R)\\le\\frac\\varepsilon8R\\log Y$. Then $Y^{(w-\\varepsilon)R}\\le(n'/R)^{R-\\kappa}/(10D(\\kappa+1)\\sqrt R)$. Proof: $n'/R\\ge Y^{t}$ with $t=w-\\varepsilon/2\\in(0,1]$; $(R-\\kappa)t\\ge(t-\\varepsilon/8)R$ since $t\\kappa\\le\\kappa\\le\\varepsilon R/8$; so $(n'/R)^{R-\\kappa}\\ge Y^{(w-\\frac{3\\varepsilon}8)R}\\ge10D(\\kappa+1)\\sqrt R\\,Y^{(w-\\varepsilon)R}$ because $10D(\\kappa+1)\\sqrt R\\le Y^{\\varepsilon R/8}$. (step 7 of the proof of Theorem 6.5 of the source, with $1-1/B$ replaced by $w$.)",
+ "created_at": "2026-12-27T12:59:59.4159+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.one_scale_level`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

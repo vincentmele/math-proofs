@@ -1714,5 +1714,1835 @@
     "title": "The sum of the logarithms of the first R primes is at least R log R + (1 - delta) R log log R"
    }
   ]
+ },
+ {
+  "paper": "frobenius-liars",
+  "mission_id": "7562bf64-bbd4-403d-9c96-ddb5e8cb0536",
+  "proposal_id": "0f415cda-77a5-4958-84c9-95e7fdc38a8b",
+  "namespace": "L2MinusVanishing",
+  "mission_name": "How often $L_2^-(n)$ vanishes: odd composites without quadratic Frobenius liars of Jacobi symbol $-1$",
+  "items": [
+   {
+    "name": "L2MinusVanishing",
+    "id": "3b356d31-0b96-54a5-94a1-0633fd9b9e68",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission"
+   },
+   {
+    "name": "L2MinusVanishingV2",
+    "id": "7810952e-6ed0-535b-9345-902c3d73b306",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission (second version)"
+   },
+   {
+    "name": "L2MinusVanishing.thm_1_2_mod12",
+    "id": "3be1f904-a8a4-5ff4-bb75-a12b4ca8915c",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.2",
+    "title": "Theorem 1.2 (odd composite $n$): $L_2^-(n)\\ge1$ if $n\\equiv3\\ (4)$ or $n\\equiv2\\ (3)$; $L_2^-(n)=0$ if $n\\equiv1\\ (4)$ and $3\\mid n$, if $n$ is a square, or if $n\\equiv1\\ (12)$ and $7\\mid n$"
+   },
+   {
+    "name": "L2MinusVanishing.thm_1_3_ii_asymptotic",
+    "id": "e17b8619-c000-563f-aa6d-9b5e76a4b811",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.3(ii)",
+    "title": "Theorem 1.3(ii): $V_1(x)=x\\exp(-(\\kappa_0/2+o(1))\\log\\log x/(\\log\\log\\log x)^2)$, unconditionally"
+   },
+   {
+    "name": "L2MinusVanishing.fs_prop_8",
+    "id": "6b50a53c-4a54-56a9-9bfb-c0825ca69277",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "",
+    "title": "Fiori–Shallue, Proposition 8: for $(\\Delta\\mid n)=-1$, Grantham's test is equivalent to local conditions at every prime power $p^r\\,\\|\\,n$"
+   },
+   {
+    "name": "L2MinusVanishing.fs_lemma_14",
+    "id": "88558f87-8dc9-5c00-a630-fb59bba43e4e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "",
+    "title": "Fiori–Shallue, Lemma 14: $L_2^{-+}(n,p)=\\frac12\\bigl(\\gcd(n^2-1,p-1)-\\gcd(n-1,p-1)\\bigr)$"
+   },
+   {
+    "name": "L2MinusVanishing.fs_lemma_15",
+    "id": "1f58a4fd-3683-5d2e-8ecd-d793b1c453a8",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "",
+    "title": "Fiori–Shallue, Lemma 15: $L_2^{--}(n,p)=\\frac12\\bigl(\\gcd(p^2-1,n^2-1,n-p)-\\gcd(n-1,p-1)\\bigr)$"
+   },
+   {
+    "name": "L2MinusVanishing.fs_theorem_16",
+    "id": "ab479a83-7cca-5d87-ae4e-3a992e15d718",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "",
+    "title": "Fiori–Shallue, Theorem 16: the product formula for $L_2^-(n)$ in terms of the local counts"
+   },
+   {
+    "name": "L2MinusVanishing.thm_2_1_product_formula",
+    "id": "5805378b-c0f7-55ec-a17c-6fa69db0a052",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 2.1 (Fiori and Shallue, Theorem 16, with Lemmas 14 and 15)",
+    "title": "Theorem 2.1: $L_2^-(n)=\\frac12\\prod_{p\\mid n}(u_p+v_p)-\\frac12\\prod_{p\\in E}(u_p+v_p)\\prod_{p\\in O}(u_p-v_p)$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_2_2_expansion",
+    "id": "63b2622a-805f-52e9-8eea-558733a0f593",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.2",
+    "title": "Lemma 2.2: $L_2^-(n)=\\prod_{p\\in E}(u_p+v_p)\\sum_{S\\subseteq O,\\,|S|\\text{ odd}}\\prod_{p\\in S}v_p\\prod_{p\\in O\\setminus S}u_p$, with $u_p,v_p\\ge0$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_2_3_local_factors",
+    "id": "6f4210fc-a96c-56f6-a54a-1515a89dc0ad",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.3",
+    "title": "Lemma 2.3: $u_p>0$ iff $v_2(p-1)>s$ or an odd prime divides $\\gcd(n+1,p-1)$; $v_p>0$ iff $v_2(p-1)=s$ or an odd prime divides $\\gcd(n+1,p+1)$"
+   },
+   {
+    "name": "L2MinusVanishing.thm_2_4_criterion",
+    "id": "cf8547a5-c561-53c6-ac65-caf857899b8e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 2.4",
+    "title": "Theorem 2.4 (criterion): $L_2^-(n)\\ne0$ iff $u_p+v_p>0$ for all $p\\mid n$, and some $p\\in O$ is free or the number of $p\\in O$ with $v_p>0$ is odd"
+   },
+   {
+    "name": "L2MinusVanishing.cor_2_5",
+    "id": "70fecee6-2b97-58c0-9036-147c76ccab57",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 2.5",
+    "title": "Corollary 2.5: $L_2^-(n)\\ge1$ for $n\\equiv3\\ (4)$ or $n\\equiv2\\ (3)$; vanishing for a prime factor with $v_2(p-1)<s$ and $\\gcd(n+1,p^2-1)$ a power of $2$; squares and odd prime powers"
+   },
+   {
+    "name": "L2MinusVanishing.prop_3_1_density",
+    "id": "effaa358-570e-5bf8-b567-4cbe2a673843",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.3(i)",
+    "title": "Proposition 3.1 (Theorem 1.3(i)): $Z(x)=x/6-\\pi(x;12,1)-V_1(x)+O(1)$ and $V^*(x)=x/3-\\pi(x)+\\pi(x;12,1)+V_1(x)+O(1)$"
+   },
+   {
+    "name": "L2MinusVanishing.cor_1_4_asymptotic",
+    "id": "06895663-f956-5f49-abb4-da23bf5bafe4",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.4",
+    "title": "Corollary 1.4: $Z(x)=x/6+o(x)$, $V^*(x)=x/3+o(x)$, and $x/6-Z(x)=(1+o(1))V_1(x)=x\\exp(-(\\kappa_0/2+o(1))\\log\\log x/(\\log\\log\\log x)^2)$"
+   },
+   {
+    "name": "L2MinusVanishing.hr_eq_3_2",
+    "id": "f23a2a7e-6e5b-5965-bb78-24bb817daa21",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Section 4.1: Halberstam and Richert (3.2)",
+    "title": "Halberstam–Richert (3.2): $\\sum_{w\\le p\\le z}\\log p/p\\le\\log(z/w)+1$ for $2\\le w\\le z$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_1_brun_progression",
+    "id": "fe419c54-a20f-52d9-a7ee-627ce635ccb9",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.1",
+    "title": "Lemma 4.1 (Halberstam–Richert Theorem 2.2), the case used: integers $n\\le Y$ in one class modulo $q$ sifted by primes $p\\nmid q$ below $Y/q$ number at most $B_5(Y/q)\\prod(1-1/p)$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_2_fundamental_lemma",
+    "id": "b930f034-1d60-535b-afeb-69df87048dcd",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.2",
+    "title": "Lemma 4.2 (Halberstam–Richert Theorem 2.5′): the fundamental lemma $S(\\mathcal A;\\mathfrak P,z)=XW(z)\\{1+O(e^{-\\alpha u(\\log u-\\log\\log3u-\\log(\\kappa/\\alpha)-2)})+O_U(L\\log^{-U}X)\\}$, uniformly"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_3_bombieri_instance",
+    "id": "e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.3",
+    "title": "Lemma 4.3 (Halberstam–Richert Lemma 3.5), the case $h=2$, $k=4$: $\\sum_{d<x^{1/2}/(4\\log^{C_1}x)}\\mu^2(d)2^{\\nu(d)}E(x,4d)\\ll_{U_1}x/\\log^{U_1}x$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_4_brun_titchmarsh",
+    "id": "fe24d97a-df52-5459-bad7-64d01a79633d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.4",
+    "title": "Lemma 4.4 (Halberstam–Richert Theorem 3.7): $\\pi(x;k,l)<3x/(\\varphi(k)\\log(x/k))$ for $1\\le k<x$ and $(k,l)=1$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_5_siegel_walfisz_pi",
+    "id": "f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.5",
+    "title": "Lemma 4.5 (Siegel–Walfisz, IK (5.77)): $\\pi(x;q,a)=\\operatorname{Li}(x)/\\varphi(q)+O_A(x(\\log x)^{-A})$, uniformly in $q$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_5_kappa_limit",
+    "id": "f9e4fade-a022-59b0-a6c5-d3291c148639",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.6",
+    "title": "Lemma 4.5: $(\\log z)^2V(z)\\to\\kappa_0$ as $z\\to\\infty$"
+   },
+   {
+    "name": "L2MinusVanishing.kappa0_bounds",
+    "id": "a596f99c-e8e0-5e80-a048-964f35093545",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "",
+    "title": "Lemma 4.5, the numerical value to the precision the proofs use: $1.8<\\kappa_0<1.81$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_6_bt_sum",
+    "id": "b47c383e-2cee-52e9-ab48-62585e3ffa6e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.7",
+    "title": "Lemma 4.6: $\\sum_{p\\le y,\\ p\\equiv\\pm1\\ (\\ell)}1/p\\le12(2+\\log\\ell+\\log\\log y)/(\\ell-1)$ for primes $\\ell\\ge5$ and $y\\ge3$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_8_rankin_lower",
+    "id": "536ac87f-5d97-51b8-9cd2-46921ca22fb9",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.8",
+    "title": "Lemma 4.8 (Rankin's method, lower form): $\\sum_{m\\le y,\\ m\\in\\langle\\mathcal P\\rangle}1/m\\ge\\frac12\\prod_{p\\in\\mathcal P,\\ p\\le y^{1/6}}(1-1/p)^{-1}$ for $y\\ge y_0$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_9_rankin_upper",
+    "id": "3b7798e6-459a-55d8-96e9-fcac38da6d9f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.9",
+    "title": "Lemma 4.9 (Rankin's method, upper form): $\\sum_{d>Y,\\ P^+(d)\\le z}1/d\\le200\\,e^{-u}\\log z$, $u=\\log Y/\\log z$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_10_chernoff",
+    "id": "60aee207-1cca-5a49-a57f-29e2b71b76a1",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.10",
+    "title": "Lemma 4.10 (a large-deviation bound, by Chernoff's method): $\\mathbb P(V_R<(1-\\delta)V_{[5,w]})\\le e^{1-\\delta w}$ for the random set $R$"
+   },
+   {
+    "name": "L2MinusVanishing.hr_eq_3_52_instance",
+    "id": "cf027112-cdbd-599c-8661-9582af29d4d5",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Section 4.3: Halberstam and Richert (3.52)",
+    "title": "Halberstam–Richert (3.52), the case of Lemma 4.7: $|R_d|\\le2^{\\nu(d)}\\{E(t,4d)+1\\}$ for $\\mathcal A_t=(p^2-1)_{p\\le t,\\ p\\equiv3\\ (4)}$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_11_shifted_sieve_subsets",
+    "id": "38482502-d657-53b8-9b63-f9140eb9e447",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.11",
+    "title": "Lemma 4.11: $S_R(t)=\\frac12\\operatorname{li}(t)V_R\\{1+O(e^{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)}+1/\\log t)\\}$ uniformly in $5<z\\le\\frac12\\operatorname{li}t$ and $R\\subseteq[5,z)$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_5_1_family_qmP",
+    "id": "0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.1",
+    "title": "Lemma 5.1: for $m\\in\\langle\\mathcal P_w\\rangle$, $m\\equiv1\\ (4)$, and a prime $P>M$ with $P\\equiv a(qm)^{-1}\\ (M)$, the number $n=qmP$ is composite, $n\\equiv1\\ (12)$ and $L_2^-(n)\\ne0$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_5_2_bad_primes",
+    "id": "b1f35b2b-f985-5b39-a31f-fb5ef66ccaa4",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.2",
+    "title": "Lemma 5.2: $\\sum_{p\\in\\mathfrak B_w,\\ p\\le v}1/p\\le\\frac12V_{Q_w}(1+\\eta_w)\\log\\log v+3\\log\\log w+C'$ for $v\\ge\\exp((\\log w)^3)$"
+   },
+   {
+    "name": "L2MinusVanishing.prop_5_3_lower",
+    "id": "ccbb515a-1781-5bff-8f09-3e09d3bafc86",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.3",
+    "title": "Proposition 5.3: $\\log(x/V_1(x))\\le\\frac12V_{Q_w}(1+\\eta_w)\\,\\mathcal L+\\log P_w+C''\\log w$ for $w_2\\le w\\le\\mathcal L$ with $\\log P_w\\le\\mathcal L/2$"
+   },
+   {
+    "name": "L2MinusVanishing.cor_5_4_lower_half",
+    "id": "271592c8-88f5-5486-8528-1f1f2e8851a6",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 5.4",
+    "title": "Corollary 5.4 (lower half of Theorem 1.3(ii)): $\\log(x/V_1(x))\\le(\\kappa_0/2+o(1))\\log\\log x/(\\log\\log\\log x)^2$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_6_1_key_step",
+    "id": "9713b39a-30ff-525f-bd8c-66db8691a954",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 6.1",
+    "title": "Lemma 6.1 (key step): if $n\\equiv1\\ (12)$ is composite with $L_2^-(n)\\ne0$ and $p\\in\\mathcal S'(R_0(n))$ divides $n$, some prime $\\ell>y_1$ divides $n+1$ and $p^2-1$"
+   },
+   {
+    "name": "L2MinusVanishing.sec6_step1_exceptional",
+    "id": "56916d5f-3141-5459-9cc4-0840935bbfc5",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Section 6, Step 1",
+    "title": "Theorem 1.3(ii), upper half, Step 1 (Section 6): at most $x e^{-\\mathcal L^3/5}$ integers $n\\le x$ have a divisor of $n$ or $n+1$ above $x^{1/4}$ with all prime factors at most $T_1$"
+   },
+   {
+    "name": "L2MinusVanishing.sec6_step4_sifting_density",
+    "id": "889b005d-78d1-570c-b2e0-744aad1a10ac",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Section 6, Step 4",
+    "title": "Theorem 1.3(ii), upper half, Step 4 (Section 6): $\\sum_{p\\in\\mathcal S'(R)}1/p\\ge-1+\\frac12V_R(1-\\eta)\\mathcal L''$ uniformly in $R\\subseteq[5,y_1]$"
+   },
+   {
+    "name": "L2MinusVanishing.thm_1_3_ii_upper_half",
+    "id": "c7c69140-2802-56b0-9814-452f961c0dc5",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Section 6, end of Step 5 (the upper half of Theorem 1.3(ii))",
+    "title": "Theorem 1.3(ii), upper half (Section 6): $V_1(x)\\le x\\exp(-(1-2\\delta)\\frac{\\kappa_0}2\\log\\log x/(\\log\\log\\log x)^2)$ for every $\\delta>0$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_1_brun_instance",
+    "id": "4d94dbd4-3381-5e51-b934-f453494f03b1",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Lemma 4.1 of version 1",
+    "title": "Lemma 4.1 (Halberstam–Richert Thm 2.2, the case used): $\\#\\{n\\le x:\\ p\\nmid n\\ \\forall p\\in\\mathcal Q\\}\\le B_5\\,x\\prod_{p\\in\\mathcal Q}(1-1/p)$ for every finite set $\\mathcal Q$ of primes below $x$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_7_shifted_sieve",
+    "id": "598acf19-d003-5539-ab37-226fbac97ca9",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Lemma 4.7 of version 1",
+    "title": "Lemma 4.7: $S(t,z)=\\frac12\\operatorname{li}(t)V(z)\\{1+O(e^{-\\frac u2(\\log u-\\log\\log3u-\\log4-2)}+1/\\log t)\\}$ uniformly for $5<z\\le\\frac12\\operatorname{li}t$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_4_8_key_step",
+    "id": "de1a978f-0031-5130-9d11-3441f50c4ae8",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Lemma 4.8 of version 1",
+    "title": "Lemma 4.8 (key step): if $n\\equiv1\\ (12)$ is composite with $L_2^-(n)\\ne0$ and $p\\in\\mathcal Q$ divides $n$, some prime $\\ell\\ge B$ divides $n+1$ and $p^2-1$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_5_1_siegel_walfisz",
+    "id": "8c28f1ed-797c-5a62-964c-d991996bbb38",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Lemma 5.1 of version 1",
+    "title": "Lemma 5.1 (Siegel–Walfisz), for a fixed modulus: $\\psi(x;q,a)=x/\\varphi(q)+O(x(\\log x)^{-A})$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_5_2_gk_instance",
+    "id": "e7a6e36c-a2a8-53e8-b850-d7e69e1e51fc",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Lemma 5.2 of version 1",
+    "title": "Lemma 5.2 (Granville–Koukoulopoulos Theorem 1), the case $K=1$, $A=5/2$: $\\sum_{n\\le x}f(n)=x\\sum_{j\\le2}\\tilde c_j(\\log x)^{\\alpha-j-1}/\\Gamma(\\alpha-j)+O(x(\\log x)^{-5/2})$"
+   },
+   {
+    "name": "L2MinusVanishing.lemma_5_3_family",
+    "id": "395de0d3-2670-5011-80dd-58ab5f7e22af",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Lemma 5.3 of version 1",
+    "title": "Lemma 5.3: for $m\\in\\mathcal N_k$, $m>1$, $61m\\equiv a_k\\ (M_k)$, the number $n=61m$ is composite, $n\\equiv1\\ (12)$ and $L_2^-(n)\\ne0$"
+   },
+   {
+    "name": "L2MinusVanishing.prop_5_4_count",
+    "id": "5cbd707a-7792-574e-b4ed-edf53392d7b8",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Proposition 5.4 of version 1",
+    "title": "Proposition 5.4: $\\#\\{m\\le y:m\\in\\mathcal N_k,\\ m\\equiv b\\ (M_k)\\}=(g_k+o(1))\\,y(\\log y)^{-\\theta_k}$ for every reduced class $b$"
+   },
+   {
+    "name": "L2MinusVanishing.cor_1_4",
+    "id": "9b8ee9f0-165d-540f-a62e-1420547f5f39",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Corollary 1.4 of version 1",
+    "title": "Corollary 1.4: $Z(x)=x/6+o(x)$, $V^*(x)=x/3+o(x)$, $x/6-Z(x)=(1+o(1))V_1(x)\\gg_\\varepsilon x(\\log x)^{-\\varepsilon}$"
+   },
+   {
+    "name": "L2MinusVanishing.thm_1_3_ii_upper",
+    "id": "88d3e365-da12-5a86-a353-03e5295a2b39",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Theorem 1.3(ii) of version 1",
+    "title": "Theorem 1.3(ii): $V_1(x)\\ll_cx\\exp(-c(\\log\\log x)^{1/3})$ for every fixed $c<\\kappa_0/2$, in particular for $c=0.9$"
+   },
+   {
+    "name": "L2MinusVanishing.thm_1_3_iii_lower",
+    "id": "432f7e29-022c-56c8-a5d3-fc6edf549e82",
+    "kind": "theorem",
+    "role": "milestone of the first version",
+    "paper_label": "Theorem 1.3(iii) of version 1",
+    "title": "Theorem 1.3(iii): $V_1(x)\\gg_\\varepsilon x(\\log x)^{-\\varepsilon}$ for every $\\varepsilon>0$"
+   }
+  ],
+  "slug": "frobenius-liars",
+  "dir": "2026-frobenius-liars",
+  "layout": "lean-only",
+  "references": [
+   {
+    "name": "ArtinPrimitiveRoots.mertens_product",
+    "id": "fe3358fb-cb55-41dd-b18d-946e48527d97",
+    "role": "reference",
+    "note": "a public platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "TaoFivePrimes.mawia_reciprocal_sum_bound",
+    "id": "a182289a-f875-49fa-b946-9402fe0a3503",
+    "role": "reference",
+    "note": "a public platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichael.bombieri_vinogradov",
+    "id": "32c69cbe-d8b2-53e2-a695-00a1308241f7",
+    "role": "reference",
+    "note": "a public platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichael.brun_titchmarsh_mv",
+    "id": "8197add1-dd59-520d-8bc6-47720bf69a35",
+    "role": "reference",
+    "note": "a public platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ArtinPrimitiveRoots.psi_prime_number_theorem",
+    "id": "602312bc-4b5d-419c-bc5f-dcb64e83f854",
+    "role": "reference",
+    "note": "a public platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ArtinPrimitiveRoots.psi_small_conductor_bound",
+    "id": "f3731b95-55e2-4baa-bcb1-af3bf06be634",
+    "role": "reference",
+    "note": "a public platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ArtinPrimitiveRoots.siegel_walfisz",
+    "id": "821f2b17-0a65-4c7b-a7da-9a5ebf37c3fb",
+    "role": "reference",
+    "note": "a public platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "SelbergSieve.selberg_bound_simple",
+    "id": "0aac556e-9974-4dd0-9f4a-6711cc469190",
+    "role": "reference",
+    "note": "a public platform theorem outside the mission, imported by accepted proofs of the mission"
+   }
+  ],
+  "helpers": [
+   {
+    "name": "L2MinusVanishing.p245a_crt_sum",
+    "id": "08b6cf22-e010-5632-a394-330a3acfdaa1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Chinese remainder re-indexing of a sum over residue pairs"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_field_count",
+    "id": "8e8ef222-ecf8-5e5c-be33-073b58788a5b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Number of solutions of z^d = 1 in a finite field"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_inert_count",
+    "id": "44c0210d-4958-564c-a40a-f379e496f50b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Count of inert quadratics passing the local test"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_inert_omega",
+    "id": "76ff3141-2119-5447-a136-e9951f92c782",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Count of the inert Teichmüller solutions"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_jacobi_factor",
+    "id": "bc7f4566-63dd-5ad0-b508-36762239eb98",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Jacobi symbol over the prime factorisation"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_local_iff",
+    "id": "e2d2fae9-99eb-5b80-a417-3255c9591f6b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Local test equals divisibility of x^n+x+a"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_range_card",
+    "id": "b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Counting residues by representatives"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_split_count",
+    "id": "98e5d729-53e0-55d3-9bd5-b2c43caf4274",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Count of split quadratics passing the local test"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_sqrt_lift",
+    "id": "1973f957-81e5-5cb9-87da-b0fcb106a83d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Square roots modulo p^r"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_torsion_bij",
+    "id": "1739220e-dc5c-5766-9737-09e8597a1b58",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Torsion lifting along a reduction modulo p"
+   },
+   {
+    "name": "L2MinusVanishing.p245a_unit_iff",
+    "id": "3499c62d-2574-5619-9acb-07d4b534f292",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Units of Z/p^r by reduction mod p"
+   },
+   {
+    "name": "L2MinusVanishing.p245b_uv_basic",
+    "id": "b7980244-d0a5-5b61-8cd4-978bda4bb8fd",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The half-differences u_p and v_p are non-negative integers"
+   },
+   {
+    "name": "L2MinusVanishing.p245d_euler_gamma",
+    "id": "23712509-b23d-54d9-9d1a-0e26436b5e02",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Euler's constant lies between 0.57703 and 0.57735"
+   },
+   {
+    "name": "L2MinusVanishing.p245d_hr_asymptotic",
+    "id": "c9d8a633-38bf-5f7d-a0a0-cda7f38986ef",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "HR (3.2), range above 128 from the explicit Mertens bound"
+   },
+   {
+    "name": "L2MinusVanishing.p245d_hr_finite",
+    "id": "3fa9c2bf-9654-5cd9-84b6-f580df9137c0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "HR (3.2), finite range below 128"
+   },
+   {
+    "name": "L2MinusVanishing.p245d_kappa_multipliable",
+    "id": "c582f877-436b-5940-8293-9ba58f281163",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The product defining kappa_0 is multipliable"
+   },
+   {
+    "name": "L2MinusVanishing.p245d_kappa_prod_hi",
+    "id": "83570922-b335-5f49-94ff-d91dcabc0521",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The product defining kappa_0 over primes below 1024 is below 0.636"
+   },
+   {
+    "name": "L2MinusVanishing.p245d_kappa_prod_lo",
+    "id": "3bb77d2c-6779-531d-a154-fa63a32d41b6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The product defining kappa_0 over primes below 8192 exceeds 0.6351"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_blocks",
+    "id": "efe6035b-f37a-5612-9133-6a350a53a878",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Dyadic blocks of sifting primes"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_bonf",
+    "id": "06606e80-7782-5704-a5dd-d59d107e05da",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Bonferroni's inequalities with the first omitted term"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_comb",
+    "id": "91df7f57-0308-5663-9786-8a2a556ef862",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The block-product Brun sieve inequalities"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_core",
+    "id": "691cccfb-e2a7-52b3-b813-d88c7fd5e2c3",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The fundamental lemma for large u (Halberstam-Richert Theorem 2.5', the core)"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_main",
+    "id": "1918fba7-a150-50f7-987a-090fce3aa619",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The main terms of the block-product Brun sieve"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_param",
+    "id": "0b8a03c5-4d71-5315-98e9-572e31cbef23",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The choice of the block parameters"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_polylog",
+    "id": "3faa7dea-1e34-58ac-bf21-55ce67f1de7d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A polylogarithmic bound for sums of m^nu(d)/d over squarefree d"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_rankin",
+    "id": "708462d5-deab-5bae-8ec5-9ce3e35b8804",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Rankin's trick for the Selberg sum of a general sieve function"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_rem",
+    "id": "1da9425f-4517-5a99-a91a-7219635eac32",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The remainder sum of Selberg's sieve under (R_0) and (R_1)"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_sift",
+    "id": "48a9433c-c2df-5a0a-a798-fe6636faef35",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Selberg's sieve bound for a general sifting problem"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_upper",
+    "id": "452beff1-7e5f-51d5-92eb-bc5ad5b535e7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The upper-bound sieve under the hypotheses of the fundamental lemma (Halberstam-Richert Theorem 2.2, general form)"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_w",
+    "id": "247c7867-7d33-59be-955c-cd574b75e91f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Consequences of (Omega_1) and (Omega_2(kappa)) for W(z) (Halberstam-Richert (3.5), weak form)"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_li_facts",
+    "id": "3cf73688-62ff-5290-bb0a-67e0a52d6031",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Size of the shifted-prime sieve parameter X = li(t)/2"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_rankin",
+    "id": "6a3ed390-2d7f-5d88-8d8c-4bda2c0c0cad",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Rankin's trick: the truncated Selberg sum is at least half of the full product"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_shifted_omega2",
+    "id": "96c34314-8be4-50fc-8752-881b6f6cd250",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Condition (Omega_2(2)) for the shifted-prime sieve function"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_shifted_r0",
+    "id": "fedeedba-431f-5403-b1ad-33090a82f14c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Condition (R_0) for the shifted-prime sieve"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_shifted_r1",
+    "id": "b9985110-3f3d-577e-bf81-a76648c6719f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Condition (R_1(2,1/2)) for the shifted-prime sieve, uniformly in t"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_shifted_setup",
+    "id": "add2a4c1-8870-5483-8ff9-b08e1036f24d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Basic properties of the shifted-prime sieve problem"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_sift_bound",
+    "id": "2fe1d241-3f9e-5a2c-875a-41422089d028",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Selberg's sieve bound for integers free of a finite set of primes"
+   },
+   {
+    "name": "L2MinusVanishing.p245f_abel",
+    "id": "4c07ff4c-1549-5082-ae5e-f0ea06447e36",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Abel summation for a sum of reciprocals over a set with a counting-function lower bound"
+   },
+   {
+    "name": "L2MinusVanishing.p245f_n2_cover",
+    "id": "4f061b92-fa92-51bf-9fea-d7ec60b870f2",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Covering bound for the count N_2 of the upper-bound proof"
+   },
+   {
+    "name": "L2MinusVanishing.p245f_n2_sums",
+    "id": "14790109-903b-5ad5-8612-9664a3f0bc0e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The sums in the covering bound for N_2 are at most x exp(-c lambda)"
+   },
+   {
+    "name": "L2MinusVanishing.p245f_s_lower",
+    "id": "d05a10b2-1d9d-56a1-96c0-170f7ec77917",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A uniform lower bound for the sifted prime count at z = e^w"
+   },
+   {
+    "name": "L2MinusVanishing.p245f_sum_lower",
+    "id": "36f8e853-05a2-5b1f-bd4a-131ab3607593",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The reciprocal sum over Q is at least (kappa_0/2 - o(1)) lambda"
+   },
+   {
+    "name": "L2MinusVanishing.p245h_chernoff_markov",
+    "id": "0a7e7149-27a1-596c-9cc4-6689fc25d5a1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Markov's inequality for the random set of primes"
+   },
+   {
+    "name": "L2MinusVanishing.p245h_chernoff_prod",
+    "id": "42034ab8-42c9-5ae6-b27c-f98fa73cb722",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The Chernoff product over primes is at most e V^{-w}"
+   },
+   {
+    "name": "L2MinusVanishing.p245h_prime_sq_tail",
+    "id": "e7d96da6-c738-59dc-9fb4-50a9360097ea",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Tail of the sum of reciprocal prime squares"
+   },
+   {
+    "name": "L2MinusVanishing.p245h_rankin_ratio",
+    "id": "8fe83b05-b005-5481-8d22-540fc5f3c1ce",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Ratio of two Euler products at the Rankin exponent"
+   },
+   {
+    "name": "L2MinusVanishing.p245h_rankin_split",
+    "id": "cc7e0a00-7998-57b1-bc02-b76f4124bc12",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Rankin's trick over the smooth numbers of a finite set of primes"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_abel_upper",
+    "id": "b7c50742-a7bd-591d-bbac-a6e9784d6a4f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Partial summation with weight 1/k"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_ap_window",
+    "id": "f3279ec0-80bc-523d-8b11-970cfdef0554",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A prime in an arithmetic progression in the window (w, 2w]"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_bracket",
+    "id": "18f33366-6564-5a61-9e5c-8cf3530a7753",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The bracket of the sieve estimate is at least 1 for large u"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_crt_class",
+    "id": "1cb0cddd-5806-5eb0-9cd1-7d232dbe6d73",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The class of P modulo M with nP in the class a"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_li_bounds",
+    "id": "98c472fc-fb58-5aa6-861d-ddb3c155cd78",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Bounds for the logarithmic integral"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_mertens_p",
+    "id": "26890679-8188-5e23-b68d-98d26a3cd468",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Reciprocal sum over the good primes"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_pcount",
+    "id": "5c48379d-8142-538b-a2f7-c1a9dbd7a206",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Primes in a class modulo M above the square root"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_qw_bounds",
+    "id": "5a312c71-cdbe-572c-ab7b-21eedd06b907",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The prime q lies in (w, 2w]"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_s1_lower",
+    "id": "8fed27aa-074a-5a91-aa8f-6aec01875fa5",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The sum S_1 over m = 1 mod 4 from Rankin's lower bound"
+   },
+   {
+    "name": "L2MinusVanishing.p245j_v1_lower",
+    "id": "6f731b2f-2a47-5c46-8217-da82327951a6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The count of V_1 from the family"
+   },
+   {
+    "name": "L2MinusVanishing.p245k_crt",
+    "id": "3223a617-4eb4-523b-9560-03c4a5082ca4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Counting residues with prescribed residues modulo pairwise coprime moduli"
+   },
+   {
+    "name": "L2MinusVanishing.p245k_decomp",
+    "id": "6d621da9-0474-5825-82f9-5577bc99eb50",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The upper bound before the sifting density: V_1(x) is at most the exceptional count plus a sum over R"
+   },
+   {
+    "name": "L2MinusVanishing.p245k_rsum",
+    "id": "66762bc6-74b3-5a59-89bc-4bc2314cd69f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The sum over R of the probabilities times exp(-V_R c / 2): splitting by V_R and the Chernoff bound"
+   },
+   {
+    "name": "L2MinusVanishing.p245k_smooth_sum",
+    "id": "10000e4b-f180-50e2-9097-bc59e889a79c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Euler product bound for the reciprocal sum over integers whose prime factors lie in a finite set of primes"
+   },
+   {
+    "name": "L2MinusVanishing.p245k_sum_types",
+    "id": "321049bb-22c8-5b18-852c-ef82be678e43",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The sum over the types in the upper bound: the rescuer sum"
+   },
+   {
+    "name": "L2MinusVanishing.p245k_type_bound",
+    "id": "e69a62ac-3d16-540c-a4b5-8bd0eee18b0e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The number of integers of a given type: the sieve bound of Step 2"
+   },
+   {
+    "name": "L2MinusVanishing.p245k_type_exists",
+    "id": "0339f8d7-dadc-5aed-b579-fcb6ae6a5b6b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The type of a counted integer: the decomposition n = n1 n2 and the rescuing primes"
+   },
+   {
+    "name": "L2MinusVanishing.p245m_prog_sift",
+    "id": "d8116c2e-3b7e-549c-9a32-5ecd8b4cb3aa",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Selberg's sieve bound for an arithmetic progression free of a finite set of primes"
+   }
+  ]
+ },
+ {
+  "paper": "carmichael-many-factors",
+  "mission_id": "2ab9b785-f68c-4693-8ebb-33a16141967d",
+  "proposal_id": null,
+  "namespace": "GP2aLowerHalf",
+  "mission_name": "Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound",
+  "items": [
+   {
+    "name": "GP2aLowerHalf",
+    "id": "88c32277-b81e-5df6-9c80-cb0f8044dafb",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission"
+   },
+   {
+    "name": "GP2aLowerHalfV2",
+    "id": "992d9b63-7147-551e-aba0-e03d4c45edb7",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission (second version)"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_below_half",
+    "id": "fa574581-3ae1-512e-b3c4-e62681fcb456",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.8",
+    "title": "Theorem 1.8: $C_k(x)\\ge x^{(3\\nu-1)/(2\\nu)-o(1)}$ for $\\frac13<\\nu\\le\\frac12$, under GRH and Hypothesis U"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_grh_alone",
+    "id": "a4a68acb-b4c7-5bf7-82c5-2f95b1c9b72b",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.3",
+    "title": "Theorem 1.3: $C_k(x)\\ge x^{1-1/(2\\nu)-o(1)}$ for $\\frac12<\\nu<1$, under GRH alone"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_hierarchy",
+    "id": "4bdef3b5-19be-5daa-8468-0afcd9173a48",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.6",
+    "title": "Theorem 1.6: a hierarchy of hypotheses, $C_k(x)\\ge x^{c_\\theta(\\nu)-o(1)}$ under GRH and $\\mathrm{AP}^{*}(\\theta)$"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_lower_half",
+    "id": "180bc7fc-0804-54ba-bc74-1169de3b73ce",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.4",
+    "title": "Theorem 1.2: the lower half of Granville–Pomerance Conjecture 2a for $\\frac12<\\nu<1$, under GRH and Hypothesis U"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_upper_bound",
+    "id": "3cf7118f-53e0-5c51-87a1-34bb5b20cd75",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.9",
+    "title": "Theorem 1.9: unconditionally $C_k(x)\\le x^{2/(3-\\nu)+o(1)}$ for $0<\\nu<1$, and $C_k(x)\\le x^{2/3+o(1)}$ for $3\\le k\\le(\\log x)^{o(1)}$"
+   },
+   {
+    "name": "GP2aLowerHalf.central_binomial_lower",
+    "id": "afde1476-ed80-5a41-a45a-4fbf786c5eff",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.3",
+    "title": "Lemma 2.3(ii): $\\binom{k}{\\lfloor k/2\\rfloor}\\ge2^{k}/(k+1)$"
+   },
+   {
+    "name": "GP2aLowerHalf.correction_primes_avoiding",
+    "id": "4d276033-4290-5074-b2f8-2b5fb10a8e08",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.7",
+    "title": "Lemma 2.7: correction primes with weights that avoid a given finite set of primes, under GRH"
+   },
+   {
+    "name": "GP2aLowerHalf.powersmooth_count",
+    "id": "fda95fc2-f6ca-5035-8896-7da031a2b020",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 2.9",
+    "title": "Lemma 2.9: counts of powersmooth and smooth integers, $\\Psi^{*}(x,y)$ and $\\Psi(x,y)$, for $y\\ge(\\log x)^{1+\\varepsilon}$"
+   },
+   {
+    "name": "GP2aLowerHalf.cauchy_bound_size",
+    "id": "0d7db20c-ad6f-5ca8-b817-91a04b1a3e51",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 3.1",
+    "title": "Lemma 3.1: a Cauchy bound for the coefficient of $w^{R}$ in the size variable"
+   },
+   {
+    "name": "GP2aLowerHalf.exact_size_fourier_cauchy",
+    "id": "ad9c5a3d-8ab1-5785-a170-bbf7c9b3a08a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 4.1",
+    "title": "Proposition 4.1: subset products with a prescribed number of factors, with the Cauchy bound for class (b)"
+   },
+   {
+    "name": "GP2aLowerHalf.lcmUpTo_facts",
+    "id": "534ee954-8313-5a6e-8415-cc4cae398ced",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.1",
+    "title": "Lemma 5.1: $n\\mid L_y$ if and only if $P^{*}(n)\\le y$; $\\log L_y\\le\\pi(y)\\log y\\le C_\\pi y$"
+   },
+   {
+    "name": "GP2aLowerHalf.hypothesisU_VS",
+    "id": "d5bc783e-96bf-5592-a22e-15ef50d5498b",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.2",
+    "title": "Proposition 5.2: Hypothesis U implies $\\mathrm{VS}(B)$ for every $B>2$"
+   },
+   {
+    "name": "GP2aLowerHalf.hypothesisU_VS_all",
+    "id": "96b0d3d1-b736-5094-bc8f-9710f30bf35d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.3",
+    "title": "Proposition 5.3: Hypothesis U implies $\\mathrm{VS}(B)$ for every $B>1$"
+   },
+   {
+    "name": "GP2aLowerHalf.divisors_in_interval",
+    "id": "13ff3f83-2ad4-5eae-b6c2-db7d0cb80142",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.4",
+    "title": "Lemma 5.4: divisors of $L_y$ in $(T^{1-\\varepsilon},T]$ number at least $T^{1-1/b-o(1)}$, $b=\\log y/\\log\\log T$"
+   },
+   {
+    "name": "GP2aLowerHalf.grh_primes_one_mod",
+    "id": "0743545c-1f3d-5905-a828-cfe987a80c61",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.5",
+    "title": "Lemma 5.5: under GRH, primes $p\\equiv1\\pmod d$ in $(0.55Y,0.95Y)$ for every $d\\le Y^{\\theta}$, $\\theta<\\frac12$"
+   },
+   {
+    "name": "GP2aLowerHalf.montgomery_APstar",
+    "id": "f291e720-83e0-5974-b22b-63f4cac50a0d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.6",
+    "title": "Lemma 5.6: Hypothesis M implies $\\mathrm{AP}^{*}(\\theta;B)$ for $0<\\theta<1$ and $B>\\max(1,2\\theta)$"
+   },
+   {
+    "name": "GP2aLowerHalf.one_multiplier",
+    "id": "0b99cb2e-0d5a-5987-bc2c-8ec47d3e8e25",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.7",
+    "title": "Lemma 5.7: one multiplier $h$ serves a fraction $T_0/Y$ of the pairs $(d,p)$ with $p\\equiv1\\pmod d$"
+   },
+   {
+    "name": "GP2aLowerHalf.large_scales_admissible",
+    "id": "4a926558-9af0-5a05-8f62-0966ee70a916",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 6.3",
+    "title": "Lemma 6.3: under $\\mathrm{VS}(B)$ every large scale is admissible"
+   },
+   {
+    "name": "GP2aLowerHalf.admissible_consequences",
+    "id": "b859d8a8-34ca-5c65-8530-ceb43d8b3e96",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 6.4",
+    "title": "Lemma 6.4: consequences of admissibility"
+   },
+   {
+    "name": "GP2aLowerHalf.core_count",
+    "id": "b86ab881-570d-52b1-95ea-3bcefa17f892",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 6.5",
+    "title": "Theorem 6.5: the count $|\\mathcal N_R(Y)|\\ge Y^{(1-1/B-\\varepsilon)R}$ at an admissible scale, under GRH"
+   },
+   {
+    "name": "GP2aLowerHalf.count_at_one_scale",
+    "id": "4ec79cee-89f6-5a08-b390-be76e4acef25",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.12",
+    "title": "Theorem 1.5: the count at one scale, under GRH and $\\mathrm{VS}(B)$"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_one_supply",
+    "id": "d0f03a36-50c0-527c-b81a-192c23bf66e7",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.11",
+    "title": "Theorem 1.4: $C_k(x)\\ge x^{1-1/B-o(1)}$ for $\\nu_k(x)$ in a compact subset of $(1-1/B,1)$, under GRH and $\\mathrm{VS}(B)$"
+   },
+   {
+    "name": "GP2aLowerHalf.conj2a_lower_half",
+    "id": "4fe4b458-d25f-570d-b9f6-4b55fe9fcc76",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.5",
+    "title": "Corollary 1.3: at least $x^{\\nu-o(1)}$ Carmichael numbers with $k=(\\log x)^{\\nu+o(1)}$ prime factors"
+   },
+   {
+    "name": "GP2aLowerHalf.controllers_prescribed_class",
+    "id": "7c5b6eed-f86d-5589-9dda-53aa1b57dc6b",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 8.1",
+    "title": "Proposition 8.1: controllers whose $p-1$ divide a modulus $M$ give every class modulo $L'$, with $R$ factors, under GRH"
+   },
+   {
+    "name": "GP2aLowerHalf.two_scales_count",
+    "id": "4d935b73-827b-56d4-a84c-bc484b7de45d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 8.2",
+    "title": "Proposition 8.2: the count at two scales, controllers below $Y$ and passengers above $Y$, under GRH"
+   },
+   {
+    "name": "GP2aLowerHalf.compactness_uniform",
+    "id": "640e7d54-46cf-586a-ab89-7f82b8c3ed4f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 8.3",
+    "title": "Lemma 8.3 (compactness): lower bounds near every point of a compact set give a uniform lower bound"
+   },
+   {
+    "name": "GP2aLowerHalf.one_scale_level",
+    "id": "19c94f41-dfef-549a-bec1-c2ddb503c490",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 8.4",
+    "title": "Lemma 8.4: one scale with a supply at level $\\theta$ gives $C_k(x)\\ge x^{\\theta(1-1/B)-o(1)}$, under GRH and $\\mathrm{AP}^{*}(\\theta;B)$"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_montgomery",
+    "id": "6d88daea-6484-596e-9507-e7fb99993f8e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.7",
+    "title": "Corollary 1.7: $C_k(x)\\ge x^{\\nu-o(1)}$ for $\\frac12<\\nu<1$, under GRH and Montgomery's conjecture (Hypothesis M)"
+   },
+   {
+    "name": "GP2aLowerHalf.rankin_lambda_sum",
+    "id": "55ad6f16-8f64-559e-a6b3-85253730eba7",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.1",
+    "title": "Lemma 9.1: a Rankin bound for $\\sum1/\\lambda(m)$ over squarefree $m\\le X'$ with at most $k$ prime factors"
+   },
+   {
+    "name": "GP2aLowerHalf.small_lambda_upper",
+    "id": "e3cf9b60-ed7e-547d-964b-05ee68335ce5",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.10",
+    "title": "Corollary 1.10(i): unconditionally, Carmichael numbers with $\\lambda(n)\\le x^{\\beta}$ and $k$ prime factors number at most $x^{\\nu+\\beta+o(1)}$"
+   },
+   {
+    "name": "GP2aLowerHalf.small_lambda_lower_U",
+    "id": "ad9a6ce7-e916-5709-b4b7-ba6443b44d23",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.10",
+    "title": "Corollary 1.10(ii): under GRH and Hypothesis U, $C^{\\flat}_k(x;\\beta)\\ge x^{\\nu-o(1)}$ for $\\frac12<\\nu<1$"
+   },
+   {
+    "name": "GP2aLowerHalf.small_lambda_lower_grh",
+    "id": "88fabf25-1db0-527e-9149-5821fe8ab6ce",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.10",
+    "title": "Corollary 1.10(iii): under GRH alone, $C^{\\flat}_k(x;\\beta)\\ge x^{1-1/(2\\nu)-o(1)}$ for $\\frac12<\\nu<1$"
+   },
+   {
+    "name": "GP2aLowerHalf.divisors_of_modulus",
+    "id": "e9392eba-5986-5b3e-a41f-9cef87a31301",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 10.1",
+    "title": "Proposition 8.1: a modulus $L$ with $\\log L\\le C(\\log Y)^{A}$ has at most $Y^{1-1/A+\\varepsilon}$ divisors up to $Y$"
+   },
+   {
+    "name": "GP2aLowerHalf.supply_korselt_modulus",
+    "id": "385130a7-4aa2-54b4-8ca2-b3c279b9f72a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 10.2",
+    "title": "Proposition 8.2: a supply and its Korselt modulus"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_lower_half_platform_grh",
+    "id": "e6d92436-8fae-5f2b-b171-285ec37c562e",
+    "kind": "theorem",
+    "role": "milestone not in the paper",
+    "paper_label": "Theorem 1.4 with GRH from the platform",
+    "title": "Theorem 1.2 with GRH taken from the platform theorem `GRH.dirichlet_zero_free_bound` (not in the paper)"
+   },
+   {
+    "name": "GP2aLowerHalf.carmichael_grh_alone_platform_grh",
+    "id": "1e2e5902-4663-53ff-90a7-13fb7142b260",
+    "kind": "theorem",
+    "role": "milestone not in the paper",
+    "paper_label": "Theorem 1.3 with GRH from the platform",
+    "title": "Theorem 1.3 with GRH taken from the platform theorem `GRH.dirichlet_zero_free_bound` (not in the paper)"
+   }
+  ],
+  "slug": "carmichael-many-factors",
+  "dir": "2026-carmichael-many-factors",
+  "layout": "lean-only",
+  "references": [
+   {
+    "name": "ABCarmichael.few_exceptional",
+    "id": "c1dc6cd0-f78e-5cc0-8d56-1b276f89708f",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichael.grh_prime_sum",
+    "id": "1a54d1ee-c1f9-53ea-9031-a65697c5626f",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichael.lichtman_theorem_1_1",
+    "id": "714ace9c-92c3-5bba-b4ad-d7f7695629d7",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.binomial_mode",
+    "id": "03a1c384-65fc-5b92-9bc5-e564e3cde038",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.mean_of_product",
+    "id": "4667e299-d154-5625-82dc-c76a38fd57b6",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.weighted_correction_primes",
+    "id": "e24f9dfa-2e38-53df-8fc0-5260df1a1c74",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichael.p186cq_Q_lower",
+    "id": "47b31a6d-2e6d-5766-aaf7-8c1137d62449",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichael.p186cq_Q_small",
+    "id": "6b5837ab-7a1f-5c57-9b38-d7b2e5ff1777",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichael.p186cq_window",
+    "id": "33884a50-dff5-5f38-96b5-e706bf76a760",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212d_class_c",
+    "id": "736e4cd4-4325-5dc4-ba29-0f81a6bd9545",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212d_size_integral",
+    "id": "9e516cda-fdb1-5c5a-bdc1-b95744fb1377",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212d_size_orthogonality",
+    "id": "fac7caae-cb48-53e2-a2a6-01336b2d18b1",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_count",
+    "id": "d1506d05-1760-55f3-9c85-b9d0380c2a46",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_pairs",
+    "id": "c5710baa-7f7f-5ae2-95bd-751ba7821cdb",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "ABCarmichaelOmega.p212e_pool",
+    "id": "39b5e28c-fd8a-530e-8271-3d612833c0a6",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "GRH.dirichlet_zero_free_bound",
+    "id": "12cefa1f-e95a-4331-ab94-b8cd47b2d55c",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   },
+   {
+    "name": "NearCubicPrimality.uniform_character_prime_count",
+    "id": "3faa251d-94bd-5d76-b22c-6dbba600cdfb",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission"
+   }
+  ],
+  "helpers": [
+   {
+    "name": "GP2aLowerHalf.below_half_near_point",
+    "id": "5c8e6b08-a72b-5274-8baa-2dc08e656389",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "step near a point of Thm 1.8",
+    "title": "Proof of Theorem 1.8, near a point: $C_k(x)\\ge x^{(3\\nu-1)/(2\\nu)-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac13,\\frac12]$, under GRH and U"
+   },
+   {
+    "name": "GP2aLowerHalf.compactness_uniform_general",
+    "id": "948db423-41c0-5c4e-8a4c-016a6aaabfd9",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "general Lemma 8.3",
+    "title": "General form of Lemma 8.3 (compactness) for any counting function: lower bounds near every point of a compact set give a uniform lower bound"
+   },
+   {
+    "name": "GP2aLowerHalf.grh_alone_near_point",
+    "id": "a0faa802-2102-5eee-a7f7-39bfe606af73",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "step near a point of Thm 1.3",
+    "title": "Proof of Theorem 1.3, near a point: GRH alone gives $C^{\\flat}_k(x;\\beta)\\ge x^{1-1/(2\\nu)-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac12,1)$"
+   },
+   {
+    "name": "GP2aLowerHalf.hierarchy_one_scale_near_point",
+    "id": "bdf5a6e1-4721-502c-8195-6a868acfbce5",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "one-scale step of Thm 1.6",
+    "title": "Proof of Theorem 1.6, first case, near a point: $C_k(x)\\ge x^{\\theta\\nu-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac1{2\\theta},1)$"
+   },
+   {
+    "name": "GP2aLowerHalf.hierarchy_two_scales_near_point",
+    "id": "56799af9-f559-59c5-9b30-76ad811458cc",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "two-scale step of Thm 1.6",
+    "title": "Proof of Theorem 1.6, two scales, near a point: $C_k(x)\\ge x^{c_\\theta(\\nu)-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac1{1+2\\theta},\\frac1{2\\theta}]$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244a_coeff_integral",
+    "id": "661f685a-045b-5a28-a879-28b908f149b1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The coefficient of a complex polynomial as a Fourier integral on the unit circle"
+   },
+   {
+    "name": "GP2aLowerHalf.p244d_cheb",
+    "id": "babf4935-1e96-5884-9090-f9a0f33c2c25",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Chebyshev's upper bound for the prime counting function"
+   },
+   {
+    "name": "GP2aLowerHalf.p244d_combin",
+    "id": "1f822485-0551-5021-b9b0-518b992f5664",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The correction primes, the trimmed supply and the Korselt modulus"
+   },
+   {
+    "name": "GP2aLowerHalf.p244d_engine",
+    "id": "865d06b9-6a7d-5e6e-b2b2-d127f5de0a37",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The correction primes and the probability bound at one scale"
+   },
+   {
+    "name": "GP2aLowerHalf.p244d_numf",
+    "id": "84f43a06-2356-5c22-8aa0-b04eb3a8c6c8",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Arithmetic of the final count at one scale"
+   },
+   {
+    "name": "GP2aLowerHalf.p244d_numk",
+    "id": "adfa61e2-625e-534f-8ce7-1028fd87dfb1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Arithmetic of the bound for the first error term"
+   },
+   {
+    "name": "GP2aLowerHalf.p244d_numt",
+    "id": "3ad99f2c-6483-5713-b02d-e47300bda06f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Arithmetic of the bound for the second error term"
+   },
+   {
+    "name": "GP2aLowerHalf.p244d_sums",
+    "id": "c0c02283-7471-51b5-8d56-ed74cad8be9b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Sums over the exceptional characters, for a general threshold"
+   },
+   {
+    "name": "GP2aLowerHalf.p244e_divbound",
+    "id": "e4cbba3b-dca9-5e58-9c83-044c259ba7e7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The divisor bound $\\tau(n)\\le C_\\eta n^{\\eta}$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244e_psi_lower",
+    "id": "82964e10-673d-591d-bd32-fce0295176ab",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Hypothesis M gives $\\psi(Y;d,1)\\ge Y/(2d)$ for $d\\le Y^{\\theta}$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244e_psmooth_lower",
+    "id": "d56a4248-98fb-5562-b49f-4a875da786ac",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lower bound for the number of integers with $P^*(n)\\le y$, $y$ between $(\\log x)^{b_1}$ and $(\\log x)^{b_2}$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244e_psmooth_upper",
+    "id": "26a56f4b-204e-51f0-8605-18a351a3ab11",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Upper bound for the number of smooth integers, $y$ between $(\\log x)^{b_1}$ and $(\\log x)^{b_2}$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_c4",
+    "id": "120dfc86-32b2-5e6d-8fda-76a62bf34664",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "From the logarithmic form (C4) to the bound $40e^2(\\kappa+1)\\sqrt m\\,D\\,(3\\eta)^{m-\\lceil\\kappa/2\\rceil}\\le1$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_comb",
+    "id": "f012d4c9-34ee-50a2-aa5f-d9ca2f1a336f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The primes, the squarefreeness and the recovery of the parts of a product of passengers, controllers and correction primes"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_combin",
+    "id": "58a0d2a5-b8f3-582e-b8d9-e63805cbacfe",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Trimming the controllers and the modulus $L'=\\operatorname{lcm}(M,q_1-1,\\dots,q_\\kappa-1)$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_ctrl_ev",
+    "id": "a13c7b4f-5f9a-5a64-b275-666aefdb4d2e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Hypotheses (C1)-(C4) of Proposition 8.1 hold for large $Y$ in the one-scale setting"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_engine",
+    "id": "5a53b3d8-d80a-56e5-a68e-60364d8e367d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The engine of Proposition 8.1: correction primes that avoid a given finite set, and the probability bound for a subset product of prescribed size"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_kappa",
+    "id": "dc8240fa-ba2e-50cb-b830-63d1c41f4050",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The number of correction primes is at least 35 and $(\\kappa+1)K(0.71)^\\kappa\\le1/100$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_numf2",
+    "id": "27562e59-4923-5489-93ea-8a0b1d2e4de7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The exponent of the count at one scale: $Y^{(w-\\varepsilon)R}\\le(n'/R)^{R-\\kappa}/(10D(\\kappa+1)\\sqrt R)$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_numk",
+    "id": "4af7963f-55c1-5508-bafe-3ae6a3510dc4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Arithmetic of the bound for the first error term, with $s$ removed controllers"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_omega",
+    "id": "fea372d1-c7c5-5cf2-befb-75ce9b25c737",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The number of prime factors of $M$ above $\\sqrt Y$ is at most $\\omega_0=\\lfloor2\\log M/\\log Y\\rfloor$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_scale_count",
+    "id": "ba6d0bab-087b-52b6-ac8f-6fb847eb7b69",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The count at one scale from a supply at level $\\theta$: $|\\mathcal N_R(Y)|\\ge Y^{(\\theta(1-1/B)-\\varepsilon)R}$ for $(\\log Y)^{a}\\le R\\le(\\log Y)^{a'}$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_select_avoid",
+    "id": "04184818-8653-5f86-bfb3-35acdb24d9bc",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Weighted selection of k distinct, pairwise unrelated elements avoiding a given finite set"
+   },
+   {
+    "name": "GP2aLowerHalf.p244f_supply",
+    "id": "dc1be83d-c1ee-5ff6-9e0b-e8b25f0de176",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The supply at level $\\theta$ from $\\mathrm{AP}^{*}(\\theta;B)$: a multiplier $h$ and a set of primes $dh+1$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_agp",
+    "id": "db168f2e-aaab-529a-92a8-b41f22177a07",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The supply of Alford, Granville and Pomerance at level theta"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_asym",
+    "id": "84343cb7-38bc-5ddf-a168-9de906ecf2c1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Three comparisons for large t: powers, logarithms and exponentials"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_count",
+    "id": "7c112bc5-958a-5a6c-9573-5eb3c6c1c899",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Proposition 8.2 as a lower bound for the count with small lambda"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_ctrl_polylog",
+    "id": "2c5c9f6c-f57f-59be-ae35-f54d8876f2e7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The hypotheses of Proposition 8.1 at a polylogarithmic modulus"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_ctrl_power",
+    "id": "8c8a3909-0908-5c46-a4f6-ef57a68b59f0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The hypotheses of Proposition 8.1 when the modulus and R are powers of Y"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_ctrlhyp",
+    "id": "e0f613f2-c8fd-59d5-b802-08894c327a02",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Sufficient conditions for the hypotheses of Proposition 8.1"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_final",
+    "id": "12991643-b214-54e5-ab86-ecbf5f9b3b8a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The logarithm of the count at two scales"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_glue_grh",
+    "id": "9cd2ca45-d841-5f69-8eed-4400f7c0ee2d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The count at two scales of Theorem 1.3"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_glue_poly",
+    "id": "21e5217c-9c0d-5731-b40f-d54695f40c6e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The count at two scales with log Y2 a power of log x"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_grhpass",
+    "id": "409e59a2-48eb-54de-ada6-570f36c78f24",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Passengers under GRH with one multiplier"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_lichtman",
+    "id": "62080ec7-5e5d-52c9-bfdd-618a2beeab77",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Controllers from Lichtman's theorem"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_par_below",
+    "id": "47422fb5-3565-5b8d-bf8a-c3dbc37e16a1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The parameter system (8.3) near a point"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_par_grh",
+    "id": "ff540c81-f96b-5ad0-9d06-c26eafcab67d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The parameter system (8.1) near a point"
+   },
+   {
+    "name": "GP2aLowerHalf.p244g_par_hier",
+    "id": "8e1e4d12-cf55-569a-9df3-73591d74b2c6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The parameter system (8.2) near a point"
+   },
+   {
+    "name": "GP2aLowerHalf.p244h_core_count_flat",
+    "id": "18903327-074a-5d8d-ba43-cb98db5e8631",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Theorem 6.5 with the Carmichael function tracked"
+   },
+   {
+    "name": "GP2aLowerHalf.p244h_flat_one_scale",
+    "id": "7cd3fade-1c33-5d23-a4e1-9cbd0ca5748f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Theorem 1.5 with the Carmichael function bounded"
+   },
+   {
+    "name": "GP2aLowerHalf.p244h_flat_u_near_point",
+    "id": "ede8162e-4575-556e-9689-6f1939ba483d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The step near a point for the integers with small Carmichael function, under GRH and Hypothesis U"
+   },
+   {
+    "name": "GP2aLowerHalf.p244i_divisor_sum",
+    "id": "8e1a29d1-0378-56a2-97b0-fe00371572c5",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A Rankin bound for the sum of d^{-sigma} over the divisors of L"
+   },
+   {
+    "name": "GP2aLowerHalf.p244i_large_prime",
+    "id": "bc50bbbb-1792-52ca-911c-da76a5d2157d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Carmichael numbers up to x with a prime factor larger than x^s"
+   },
+   {
+    "name": "GP2aLowerHalf.p244i_mid_range",
+    "id": "05b197d1-ba78-5c59-a250-28b6da41d114",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Carmichael numbers up to x with all prime factors at most x^s, counted through a divisor m in [x^t, x^{t+s})"
+   },
+   {
+    "name": "GP2aLowerHalf.p244j_lower_induction",
+    "id": "9ab0370a-14a5-53d9-84a9-f1d9c0e77169",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lower bound $\\Psi^*(t,y)\\ge\\frac{t}{2e^2}\\exp(-(1+\\delta')v\\log v-Bv)$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244j_powersmooth_recursion",
+    "id": "230d41fb-935b-526f-8e8e-4bb68c6f5b22",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The logarithmic recursion for $\\Psi^*(t,y)$ over large primes"
+   },
+   {
+    "name": "GP2aLowerHalf.p244j_smooth_recursion",
+    "id": "9de5bca5-8ec5-583a-894f-bd719d2e8152",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The logarithmic recursion for $\\Psi(t,y)$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244j_theta_lower",
+    "id": "3729a01a-86df-5e88-9dd3-8014ecf29d9c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lower bound $\\sum_{ye^{-w}<p\\le y}\\log p/p\\ge w/20$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244j_theta_upper",
+    "id": "63497858-5d96-5a1e-a9f3-ff8e6d37b57b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Weighted prime sum $\\sum_{p\\le y}\\frac{\\log p}{p}\\,e^{\\lambda\\log p/\\log y}\\le 8e^{\\lambda}\\log y/\\lambda$"
+   },
+   {
+    "name": "GP2aLowerHalf.p244j_upper_induction",
+    "id": "6c6ce99f-281d-50cc-b246-f4df24b5b19d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Upper bound $\\Psi(t,y)\\le t\\,e^{u_0\\log u_0}e^{-v\\log v}$ while $v=\\log t/\\log y\\le y^{\\rho}$"
+   },
+   {
+    "name": "GP2aLowerHalf.upper_bound_three_classes",
+    "id": "b057769d-8a85-5c18-9bb5-e6fff970cba7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "display",
+    "title": "Display (9.1) of the proof of Theorem 1.9: $C_k(x)\\le x^{t}+2x^{1-s}+x^{t+s}+(k+1)(1+\\log x)x^{1-t+\\sigma(t+s)}e^{c(\\sigma)k(\\log x)^{1-\\sigma}}$"
+   }
+  ]
  }
 ]

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "3223a617-4eb4-523b-9560-03c4a5082ca4",
+ "theorem_name": "L2MinusVanishing.p245k_crt",
+ "theorem_title": "Counting residues with prescribed residues modulo pairwise coprime moduli",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245k_crt (I : Finset ℕ) (hI : ∀ i ∈ I, 0 < i) (hcop : ∀ i ∈ I, ∀ j ∈ I, i ≠ j → Nat.Coprime i j)\n    (A : ℕ → ℕ → Prop) :\n    ((Finset.range (∏ i ∈ I, i)).filter (fun c : ℕ => ∀ i ∈ I, A i (c % i))).card =\n      ∏ i ∈ I, ((Finset.range i).filter (A i)).card := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $I$ be a finite set of positive integers that are pairwise coprime, and for each $i\\in I$ let $A_i$ be a property of residues. Then the number of $c$ with $0\\le c<\\prod_{i\\in I}i$ such that $A_i(c \\bmod i)$ holds for every $i\\in I$ equals $\\prod_{i\\in I}\\#\\{0\\le r<i: A_i(r)\\}$. This is the Chinese remainder theorem, proved by induction on $I$ using the bijection $c\\mapsto(c\\bmod m,\\,c\\bmod M)$ for coprime $m$, $M$.",
+ "created_at": "2026-12-27T03:07:05.426982+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.thm_1_3_ii_upper_half`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

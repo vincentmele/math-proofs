@@ -12,6 +12,15 @@
 #   --licence-cut ISO        prefer proofs accepted at or after this time: a proof accepted earlier is used only for
 #                            a theorem that has no grounded later proof (two-pass derivation, see derive_licence)
 #   --derivation-name FILE   name of the output file in OUTDIR (default derivation.json)
+# Options added on 2026-12-27:
+#   --pin FILE               a TSV with columns theorem_id and submission_id (a header line names them; other columns
+#                            are ignored): for each listed theorem the derivation may use that accepted submission
+#                            only. Used to vendor a tree of accepted proofs found and checked elsewhere (the GRH-closure
+#                            check of mission 240, "tree B", which avoids the platform's proofs of GRH, ERH and RH).
+#                            A pinned submission's text is fetched when neither it nor a decomposition is known, and a
+#                            theorem whose cached accepted list lacks its pinned submission is read again.
+#   --forbid-regex RE        also forbid every theorem whose name matches RE (Python re.search)
+# Accepted lists are read with limit=200 (2026-12-27): the endpoint returns 50 entries by default.
 #
 # What it does (all requests are GET; 4 workers; every response is checkpointed to OUTDIR/*.jsonl, so a rerun resumes):
 # 1. Walk. From the roots, follow every theorem a node may depend on: the theorem children of each ACCEPTED,
@@ -31,6 +40,14 @@
 #    theorem whose statement or chosen proof imports the bundle; these constraints accumulate over the iterations
 #    (2026-12-24; before, each iteration replaced them, and the Williams-variants export alternated between two
 #    closures without reaching a fixpoint).
+#    A theorem reached only through a definition bundle, or only through a parsed solution text, is walked even when
+#    its record is already cached (2026-12-27). Before, only a theorem with no cached record was walked, so a run that
+#    was stopped between fetching such records and walking them, then resumed, never walked their dependencies, and
+#    those theorems stayed ungrounded (the mission 240 export: the `TaoFivePrimes.rosser_schoenfeld_theta_lower_mid_*`
+#    theorems imported by a definition bundle). Records already cached are not fetched again.
+# 4. Rows. A theorem record read by id (GET /theorems/<id>) has no `created_by_username`; for every theorem of the
+#    final closure whose record lacks it, the record is read again by exact name and the fuller row is appended
+#    (2026-12-27; the generated files name each statement's author).
 import sys, json, os, re, time, threading
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -46,6 +63,12 @@ DROP_UNGROUNDED = "--drop-ungrounded-roots" in sys.argv
 AVOID_SUBS = set(json.load(open(opt("--avoid-subs")))) if opt("--avoid-subs") else set()
 LIC_CUT = opt("--licence-cut")
 DERIV_NAME = opt("--derivation-name", "derivation.json")
+FORBID_RE = opt("--forbid-regex")
+PIN = {}
+if opt("--pin"):
+    _rows = [l.rstrip("\n").split("\t") for l in open(opt("--pin")) if l.strip()]
+    _h = _rows[0]; _ti, _si = _h.index("theorem_id"), _h.index("submission_id")
+    PIN = {r[_ti]: r[_si] for r in _rows[1:]}
 os.makedirs(OUT + "/solutions", exist_ok=True)
 roots = json.load(open(ROOTS))
 LOCK = threading.Lock()
@@ -116,7 +139,7 @@ def fetch_theorem(tid, name_hint=None):
         except Exception: row = None
     if row is None:
         row = get(f"/theorems/{tid}")
-    subs = get(f"/theorems/{tid}/submissions?status=ACCEPTED"); subs = subs.get("submissions", subs)
+    subs = get(f"/theorems/{tid}/submissions?status=ACCEPTED&limit=200"); subs = subs.get("submissions", subs)
     acc = [{k: s.get(k) for k in ("id", "username", "user_id", "status", "created_at", "accepted_at", "deprecated_at")}
            for s in subs if s.get("status") == "ACCEPTED" and not s.get("deprecated_at")]
     if tid in OLDDEC and OLD and not row["theorem_name"].startswith("ABCarmichael."):
@@ -221,10 +244,11 @@ def pool_map(f, xs):
     with ThreadPoolExecutor(4) as ex: return list(ex.map(f, xs))
 
 # ---------- 1. walk ----------
+WALKED = set()   # theorems whose dependencies have been walked in this run (2026-12-27)
 def walk():
     for nm, tid in roots: note_name(tid, nm)
-    frontier = [tid for _, tid in roots]
-    seen = set()
+    frontier = [tid for _, tid in roots if tid not in WALKED]
+    seen = set(WALKED)
     while frontier:
         need = [t for t in frontier if t not in THM and not t.startswith("?")]
         hint = {t: SLUG.get(s, {}).get("name") for s in SLUG for t in [SLUG[s]["tid"]]}
@@ -235,7 +259,7 @@ def walk():
         nxt = []
         for t in frontier:
             if t in seen or t not in THM: continue
-            seen.add(t)
+            seen.add(t); WALKED.add(t)
             for _, deps, _ in proof_options(t): nxt += deps
             nxt += stmt_deps(t)
         frontier = [t for t in set(nxt) if t not in seen and not t.startswith("?")]
@@ -243,7 +267,8 @@ def walk():
 
 # ---------- 2. derivation ----------
 def forbidden_tids():
-    return {t for t, n in THM.items() if n["row"]["theorem_name"] in FORBID_NAMES}
+    return {t for t, n in THM.items() if n["row"]["theorem_name"] in FORBID_NAMES
+            or (FORBID_RE and re.search(FORBID_RE, n["row"]["theorem_name"]))}
 
 def early(sid, t):
     acc = next(s for s in THM[t]["accepted"] if s["id"] == sid)
@@ -262,6 +287,7 @@ def derive_once(extra_stmt_deps, allow_early):
             best = None
             for sid, deps, src in proof_options(t):
                 if sid in AVOID_SUBS: continue
+                if t in PIN and sid != PIN[t]: continue
                 if not allow_early(t) and early(sid, t): continue
                 if all(d in rank for d in deps):
                     acc = next(s for s in THM[t]["accepted"] if s["id"] == sid)
@@ -295,8 +321,43 @@ def closure(choice, extra_stmt_deps):
         st += [d for d in deps if d not in seen and not d.startswith("?")]
     return seen
 
+def fill_rows(C):
+    """Step 4: re-read by exact name the records of closure theorems that have no `created_by_username`."""
+    def one(t):
+        r = THM[t]; nm = r["row"]["theorem_name"]
+        try:
+            q = get("/theorems?theorem_name=" + urllib.parse.quote(nm))
+            row = next((x for x in q.get("theorems", []) if x["theorem_id"] == t), None)
+        except Exception: row = None
+        if row and row.get("created_by_username"):
+            # only the author fields are taken from the search row; the statement texts stay as read by id
+            same = all((row.get(k) or "") == (r["row"].get(k) or "") for k in ("preamble", "formal_statement"))
+            if not same: print("rows: statement texts differ between the two reads of", nm, flush=True)
+            r2 = dict(r, row=dict(r["row"], created_by_username=row["created_by_username"],
+                                  created_by=row.get("created_by")))
+            jl_append(F_THM, r2); THM[t] = r2
+    todo = [t for t in C if t in THM and not THM[t]["row"].get("created_by_username")]
+    pool_map(one, todo)
+    print(f"rows: {len(todo)} records re-read by name, {sum(1 for t in todo if THM[t]['row'].get('created_by_username'))} "
+          f"now name their author", flush=True)
+
+def prepare_pins():
+    """Make every pinned submission an option: re-read accepted lists that lack it, fetch texts that are unknown."""
+    if not PIN: return
+    miss = [t for t in PIN if t not in THM]
+    pool_map(lambda t: fetch_theorem(t), miss)
+    relist = [t for t, sid in PIN.items() if t in THM and sid not in {a["id"] for a in THM[t]["accepted"]}]
+    pool_map(lambda t: fetch_theorem(t, THM[t]["row"]["theorem_name"]), relist)
+    bad = [t for t, sid in PIN.items() if sid not in {a["id"] for a in THM.get(t, {}).get("accepted", [])}]
+    texts = [sid for t, sid in PIN.items() if t not in bad and sid not in SOL]
+    pool_map(fetch_solution, texts)
+    print(f"pins: {len(PIN)}; theorems fetched {len(miss)}, accepted lists re-read {len(relist)}, texts fetched "
+          f"{len(texts)}; pinned submission not accepted: {len(bad)}", flush=True)
+    for t in bad[:10]: print("  pin not accepted:", t, PIN[t], flush=True)
+
 def main():
     walk()
+    prepare_pins()
     extra = {}   # theorem -> theorems imported (transitively) by the definitions its statement or proof uses
     for it in range(10):
         rank, choice = derive(extra)
@@ -310,7 +371,7 @@ def main():
             if t in choice:
                 for sl in thm_imp(SOL[choice[t]["sid"]]["imports"]):
                     tt, _ = resolve_slug(sl)
-                    if tt and tt not in THM: newt.add(tt)
+                    if tt and tt not in WALKED: newt.add(tt)
         # 3b. definitions, recursively
         dq = set()
         for t in C:
@@ -332,7 +393,7 @@ def main():
                 mods = imports(r["definition"])
                 for sl in thm_imp(mods):
                     tt, _ = resolve_slug(sl); out.add(tt or "?" + sl)
-                    if tt and tt not in THM: newt.add(tt)
+                    if tt and tt not in WALKED: newt.add(tt)
                 for dd in def_imp(mods):
                     if dd not in stack: out |= dthm(dd, stack + (d,))
             def_thm[d] = out; return out
@@ -347,7 +408,7 @@ def main():
               f"{len(changed)} parsed texts, new theorems {len(newt)}, defs {len(done)}, def->thm {len(extra2)}",
               flush=True)
         if newt:
-            pool_map(lambda t: fetch_theorem(t), list(newt)); walk_more = list(newt)
+            pool_map(lambda t: fetch_theorem(t), [t for t in newt if t not in THM]); walk_more = list(newt)
             # walk the new ones fully
             global roots
             saved = roots; roots = [[None, t] for t in walk_more]; walk(); roots = saved
@@ -360,10 +421,13 @@ def main():
     else:
         print("WARNING: no fixpoint after 10 iterations; the definitions list may not match the derivation", flush=True)
     rank, choice = derive(extra); C = closure(choice, extra)
+    fill_rows(C)
     missing = sorted(t for t in C if t not in choice)
     dropped = [[nm, t] for nm, t in roots if t not in choice]
     json.dump({"roots": [[nm, t] for nm, t in roots if not (DROP_UNGROUNDED and t not in choice)],
-               "dropped_roots": dropped, "forbid": sorted(FORBID_NAMES), "avoid_subs": sorted(AVOID_SUBS),
+               "dropped_roots": dropped, "forbid": sorted(FORBID_NAMES), "forbid_regex": FORBID_RE,
+               "pins": len(PIN), "pin_file": os.path.basename(opt("--pin")) if opt("--pin") else None,
+               "avoid_subs": sorted(AVOID_SUBS),
                "licence_cut": LIC_CUT, "rank": {t: rank.get(t) for t in C}, "choice": {t: choice.get(t) for t in C},
                "def_theorem_deps": extra, "definitions": sorted(done), "ungrounded": missing,
                "unresolved_slugs": sorted(s for s, r in SLUG.items() if not r["tid"]), "calls": NCALLS[0]},

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "63b2622a-805f-52e9-8eea-558733a0f593",
+ "theorem_name": "L2MinusVanishing.lemma_2_2_expansion",
+ "theorem_title": "Lemma 2.2: $L_2^-(n)=\\prod_{p\\in E}(u_p+v_p)\\sum_{S\\subseteq O,\\,|S|\\text{ odd}}\\prod_{p\\in S}v_p\\prod_{p\\in O\\setminus S}u_p$, with $u_p,v_p\\ge0$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_2_2_expansion (n : ℕ) (hn : IsOddComposite n) :\n    (L2minus n : ℤ) =\n        (∏ p ∈ Epart n, (uP n p + vP n p)) *\n          ∑ S ∈ (Opart n).powerset.filter (fun S => Odd S.card),\n            (∏ p ∈ S, vP n p) * ∏ p ∈ Opart n \\ S, uP n p ∧\n      ∀ p ∈ n.primeFactors,\n        2 * uP n p = (AP n p : ℤ) - aP n p ∧ 2 * vP n p = (GP n p : ℤ) - aP n p ∧\n          0 ≤ uP n p ∧ 0 ≤ vP n p := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "An **odd composite** (`IsOddComposite n`) is a natural number $n$ that is odd, greater than $1$ and not prime. For a prime $p\\mid n$ write $a_p=\\gcd(n-1,p-1)$, $A_p=\\gcd(n^2-1,p-1)$, $G_p=\\gcd(n^2-1,p^2-1,n-p)$ (a gcd of integers), $u_p=(A_p-a_p)/2$ and $v_p=(G_p-a_p)/2$ (`aP`, `AP`, `GP`, `uP`, `vP`; $u_p,v_p$ are integers, the division being integer division), $s=v_2(n-1)$ (`sval`), $O$ the set of primes $p\\mid n$ whose exponent in $n$ is odd and $E$ the set of those whose exponent is even (`Opart`, `Epart`). For every odd composite $n$,\n$$L_2^-(n)=\\prod_{p\\in E}(u_p+v_p)\\sum_{\\substack{S\\subseteq O\\\\|S|\\text{ odd}}}\\prod_{p\\in S}v_p\\prod_{p\\in O\\setminus S}u_p,$$\nand for every prime $p\\mid n$: $2u_p=A_p-a_p$, $2v_p=G_p-a_p$, $u_p\\ge0$ and $v_p\\ge0$.\n\n**Formalization Note** The second part is the paragraph before Theorem 2.1 (\"$u_p$ and $v_p$ are non-negative integers\") with the \"in particular\" of Lemma 2.2: $L_2^-(n)$ is a sum of non-negative integers.",
+ "created_at": "2026-12-26T20:09:46.074879+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026, Section 2 (the definitions of $a_p,A_p,G_p,u_p,v_p$) and Lemma 2.2.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

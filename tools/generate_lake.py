@@ -10,7 +10,7 @@
 #   lean-toolchain, lakefile.lean, lake-manifest.json  (Lean v4.33.1, Mathlib 0df444a, autoImplicit false)
 #   P2MRelease/Close.lean        the tactic `p2m_close e`: revert every hypothesis, then `exact e` (meta code only)
 #   Definitions/Def_<name>.lean  each platform definition bundle, verbatim, except the documented renames (RENAMES
-#                                below; owner's decision of 2026-12-23) that remove two duplicate-name pairs
+#                                below; author's decision of 2026-12-23) that remove two duplicate-name pairs
 #   CHANGES-FROM-PROVE2ME.md     every such rename: module, original and new name, reason, Prove2Me id, edited lines
 #   Proofs/Sol_<slug>.lean       the chosen ACCEPTED solution of theorem <name>, with three mechanical edits:
 #                                  (1) `theorem solution` is renamed `_root_.P2MRelease.sol_<slug>` (when a text
@@ -34,6 +34,12 @@
 #   provenance.json              per theorem: id, name, author, dates, visibility, chosen submission and its author.
 # Why two modules per theorem and not one: the published statement is kept verbatim (it is the platform's stub with
 # the proof filled in), and a solution's private copy of a preamble definition cannot clash with the preamble's own.
+# Attribution headers (2026-12-27, the author's word: "with proper attribution in the files themselves"): every file
+# under Definitions/, Proofs/ and Theorems/ begins with a block comment (HEADER_START ... "-/" on a line of its own),
+# placed before the file's first line, that names the Prove2Me item (name, id, link), the statement's or bundle's
+# author and date, the accepted submission used (id, author, dates), the licence that Prove2Me's terms give it, and
+# the mechanical edits of that file. Nothing else in a file changes because of it; check_structure.py removes it
+# before comparing a statement with the published one. Rename line numbers in CHANGES-FROM-PROVE2ME.md count it.
 import sys, json, os, re, hashlib, shutil
 
 EXP, PRJ = sys.argv[1], sys.argv[2]
@@ -136,6 +142,23 @@ def transform_solution(text, s):
         if ma and re.search(r"(?<![\w\-])(?<!local )(?<!scoped )simp\b", ma.group(2)): nsimp += 1
         if SYN.match(line): nsyn += 1
         out.append(line)
+    # Recursive references (2026-12-27, three solutions of the mission-240 closure prove `theorem solution` by
+    # structural recursion and call `solution` in its own body): inside the renamed declaration, up to the next
+    # top-level command, a bare `solution` is the declaration itself and becomes `P2MRelease.sol_<slug>`.
+    nrec, inc2 = 0, strip_comments_mask(out)
+    TOPCMD = re.compile(r"^(?:theorem|lemma|def|abbrev|instance|example|structure|class|inductive|opaque|alias|end|"
+                        r"namespace|section|open|set_option|variable|universe|attribute|noncomputable|private|"
+                        r"protected|@\[|#|/--|/-!|macro|syntax|notation|elab|mutual)\b")
+    for k0, line in enumerate(out):
+        if inc2[k0] or "_root_.P2MRelease.sol_" + s not in line or not re.match(r"^\s*(?:@\[[^\]]*\]\s*)*(?:theorem|lemma)\s", line):
+            continue
+        for k in range(k0 + 1, len(out)):
+            if not inc2[k] and TOPCMD.match(out[k]): break
+            if inc2[k]: continue
+            code, sep, cmt = out[k].partition("--")
+            new_code, c = re.subn(r"(?<![\w'.])solution(?![\w'!?])", "P2MRelease.sol_" + s, code)
+            if c: out[k] = new_code + sep + cmt; nrec += c
+        break
     # References to the renamed `solution` after its declaration (found in 6 accepted solutions, 2026-12-23):
     # `#print axioms solution` names the new constant; `export <ns> (solution)`, which put a namespaced `solution` at
     # the root for the platform, is turned into a comment (the theorem is already `_root_.P2MRelease.sol_<slug>`).
@@ -150,11 +173,15 @@ def transform_solution(text, s):
             out[k] = f"-- generate_lake.py: export removed, the solution is P2MRelease.sol_{s}: " + line.strip(); nref += 1
             continue
         refs = re.findall(r"(?<![\w'])((?:[\w.]*\.)?)solution(?![\w'!?])", line.split("--")[0])
-        refs = [r for r in refs if r[:-1] not in keep]   # `<Ns>.solution`, an ordinary declaration (see above)
+        # `<Ns>.solution`, an ordinary declaration (see above); also `<Ns>.solution` written relative to an open
+        # enclosing namespace (`TaoFivePrimes.solution` for `Prove2MeGammaLower.TaoFivePrimes.solution`, 2026-12-27)
+        refs = [r for r in refs if not any(q == r[:-1] or q.endswith("." + r[:-1]) for q in keep if r[:-1])]
         if refs and not SOLN.match(line) and "P2MRelease.sol_" not in line and k not in kept_lines:
             nref += 1000                                   # an unhandled reference: reported as a problem
-    return "\n".join(head + out), dict(solution_renamed=nsol, privatized=npriv, global_simp_attrs=nsimp,
-                                        global_syntax_cmds=nsyn, solution_refs_rewritten=nref)
+    info = dict(solution_renamed=nsol, privatized=npriv, global_simp_attrs=nsimp, global_syntax_cmds=nsyn,
+                solution_refs_rewritten=nref)
+    if nrec: info["recursive_refs_rewritten"] = nrec
+    return "\n".join(head + out), info
 
 SORRY = re.compile(r"\bsorry\b")
 def theorem_module(row, s):
@@ -175,6 +202,104 @@ def theorem_module(row, s):
 def write(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     open(path, "w").write(text)
+
+# ---------------------------------------------------------------------------------------------------------------
+# Attribution headers (2026-12-27). Prove2Me's terms put public contributions under Apache-2.0 from LICENCE_CUT; an
+# item dated earlier (a statement or bundle created, or a proof submitted or accepted, before then) is marked
+# "licence not confirmed; see NOTICE", as NOTICE marks it [pre-2026-09-24] (the author's word of 2026-12-25: "Publish
+# with NOTICE"). The header of a file judges the dates of that file's own content: a statement module the statement's
+# date, a solution module the dates of its submission, a bundle its creation date.
+HEADER_START = "/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs."
+LICENCE_CUT = "2026-09-24T15:55:00"
+LINK_T = "https://prove2.me/theorems/{}"
+def _when(d): return (d[:10] + " " + d[11:16] + " UTC") if d else "date not recorded"
+def _early(*ds): return [d for d in ds if d and d[:19] < LICENCE_CUT]
+def _clean(x): return (str(x) if x else "not recorded").replace("/-", "/ -").replace("-/", "- /")
+def _licence(what, *ds):
+    e = _early(*ds)
+    if e:
+        return [f"Licence: not confirmed; see NOTICE. This {what} is dated {_when(min(e))}, before 2026-09-24 15:55 UTC,",
+                "  from when Prove2Me's terms put public contributions under the Apache License 2.0."]
+    return [f"Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.",
+            f"  (This {what} is dated {_when(max(d for d in ds if d) if any(ds) else None)}.)"]
+def header_block(lines):
+    return "\n".join([HEADER_START] + lines + ["-/"]) + "\n"
+def strip_header(text):
+    """The file without its attribution header (inverse of add_headers; used by check_structure.py)."""
+    if not text.startswith(HEADER_START): return text
+    end = text.find("\n-/\n")
+    return text[end + 4:] if end >= 0 else text
+
+def theorem_header(pr):
+    return header_block([
+        f"Theorem `{pr['name']}`, Prove2Me theorem {pr['theorem_id']}",
+        f"  {LINK_T.format(pr['theorem_id'])}",
+        f"Statement by {_clean(pr['created_by'])}, published {_when(pr['created_at'])}.",
+        f"Proof used: accepted submission {pr['submission_id']} by {_clean(pr['submission_author'])},",
+        f"  submitted {_when(pr['submitted_at'])}, accepted {_when(pr['accepted_at'])};",
+        f"  its module is `vendor/Proofs/Sol_{slug(pr['name'])}.lean`.",
+        *_licence("statement", pr["created_at"]),
+        "Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the",
+        f"  single `sorry` replaced by `p2m_close @P2MRelease.sol_{slug(pr['name'])}`. Otherwise the published",
+        "  preamble and formal statement, byte for byte."])
+
+def solution_header(pr):
+    e = pr["edits"]; n = e.get("privatized", 0); r = e.get("solution_refs_rewritten", 0)
+    edits = ["Mechanical edits: this comment; `theorem solution` renamed",
+             f"  `_root_.P2MRelease.sol_{slug(pr['name'])}`;",
+             f"  {n} other top-level named declaration{'' if n == 1 else 's'} made `private`"
+             + (f"; {r} later reference{'' if r == 1 else 's'} to `solution` rewritten" if r else "")
+             + (f"; {e['recursive_refs_rewritten']} recursive call{'' if e['recursive_refs_rewritten'] == 1 else 's'}"
+                f" to `solution` in its own proof renamed with it" if e.get("recursive_refs_rewritten") else "")
+             + (";" if e.get("line_ends_normalized") else ". Otherwise the accepted text, byte for byte.")]
+    if e.get("line_ends_normalized"):
+        edits += ["  its CR LF line ends written as LF. Otherwise the accepted text, byte for byte."]
+    return header_block([
+        f"Accepted proof of theorem `{pr['name']}`, Prove2Me theorem {pr['theorem_id']}",
+        f"  {LINK_T.format(pr['theorem_id'])}",
+        f"Submission {pr['submission_id']} by {_clean(pr['submission_author'])},",
+        f"  submitted {_when(pr['submitted_at'])}, accepted {_when(pr['accepted_at'])}.",
+        f"Statement by {_clean(pr['created_by'])}, published {_when(pr['created_at'])}.",
+        *_licence("proof", pr["submitted_at"], pr["accepted_at"]),
+        *edits])
+
+def definition_header(row, renamed):
+    did = row["definition_id"]
+    lines = [f"Definition bundle `{row['definition_name']}`, Prove2Me definition {did}",
+             f"  https://prove2.me/api/v1/definitions/{did}",
+             "  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)",
+             f"By {_clean(row.get('created_by_username'))}, published {_when(row.get('created_at'))}.",
+             *_licence("bundle", row.get("created_at"))]
+    if renamed:
+        lines += ["Mechanical edits: this comment, and the renames of " + ", ".join(f"`{x}`" for x in renamed)
+                  + " listed in", "  `lean/vendor/CHANGES-FROM-PROVE2ME.md`. Otherwise the bundle, byte for byte."]
+    else:
+        lines += ["Mechanical edits: this comment only. Otherwise the bundle, byte for byte."]
+    return header_block(lines)
+
+def add_headers(prov, renames):
+    """Prepend the attribution header to every vendored file; shift the rename line numbers by its length."""
+    renamed = {}
+    for d in renames:
+        for e in d["edited"]:
+            if e["occurrences"]: renamed.setdefault(e["module"], []).append(d["original"].split(".")[-1])
+    shift = {}
+    def put(path, mod, hdr):
+        t = open(path).read()
+        if t.startswith(HEADER_START): raise SystemExit(f"{path} already has a header")
+        open(path, "w").write(hdr + t); shift[mod] = hdr.count("\n")
+    for pr in prov:
+        s_ = slug(pr["name"])
+        put(f"{PRJ}/Theorems/Thm_{s_}.lean", f"Theorems.Thm_{s_}", theorem_header(pr))
+        put(f"{PRJ}/Proofs/Sol_{s_}.lean", f"Proofs.Sol_{s_}", solution_header(pr))
+    for d, r in sorted(DEF.items()):
+        if d not in USED_DEFS or not r["row"]: continue
+        m = f"Definitions.Def_{d}"
+        put(f"{PRJ}/Definitions/Def_{d}.lean", m, definition_header(r["row"], renamed.get(m, [])))
+    for d in renames:
+        for e in d["edited"]:
+            e["lines"] = [k + shift.get(e["module"], 0) for k in e["lines"]]
+    return len(shift)
 
 CLOSE = r'''import Lean
 /-!
@@ -210,6 +335,8 @@ def main():
         else: problems.append(("definition", d, r["error"]))
     generate_closure(prov, problems)
     renames = apply_renames(problems)
+    nhdr = add_headers(prov, renames)
+    write_changes(renames, nhdr, len(prov), sum(1 for p in prov if p["edits"].get("line_ends_normalized")))
     if not VENDOR_ONLY: write_check_and_statements()
     json.dump(prov, open(PRJ + "/provenance.json", "w"), indent=1)
     json.dump({"problems": problems, "renames": renames}, open(PRJ + "/generate_report.json", "w"), indent=1)
@@ -218,7 +345,7 @@ def main():
     for p in problems[:30]: print(" ", p)
 
 # ---------------------------------------------------------------------------------------------------------------
-# Documented renames (owner's decision of 2026-12-23). Two pairs of vendored modules declare the same public
+# Documented renames (author's decision of 2026-12-23). Two pairs of vendored modules declare the same public
 # constant, and Lean refuses to import two modules that do. In each pair the two declarations have the same
 # statement, so either copy serves; the copy inside a definition bundle is renamed by a `_vendored_<module>`
 # suffix, and every reference to it in a module that sees that bundle (on the platform: through its Definitions
@@ -328,14 +455,35 @@ def apply_renames(problems):
                          author=DEF[rn["bundle"]]["row"].get("created_by_username"),
                          original=rn["full"], new=rn["full"][:-len(rn["old"])] + new, other=B,
                          other_desc=rn["other_desc"].format(tid=tid), reason=rn["reason"], edited=refs))
-    if done: write_changes(done)
     return done
 
-def write_changes(done):
+def write_changes(done, nhdr=0, nthm=0, ncrlf=0):
     L = ["# Changes from Prove2Me in the vendored closure", "",
-         "Generated by `tools/generate_lake.py` (the `RENAMES` table there). The owner decided on 2026-12-23 that the",
-         "two duplicate-name pairs of the vendored closure may be fixed by a documented rename in these vendored copies",
-         "only. Nothing on Prove2Me is changed.", "",
+         "Generated by `tools/generate_lake.py`. Nothing on Prove2Me is changed. Apart from the mechanical edits of the",
+         "solutions and statement modules that the repository README describes (renaming `theorem solution`, making",
+         "the other declarations of a solution `private`, the `sorry` of a statement module replaced by its proof),",
+         "the vendored files differ from the platform's texts in two ways, both listed here: an attribution header in",
+         "every file, and the renames of two duplicate-name pairs.", "",
+         "## Attribution headers", "",
+         f"Every vendored file ({nhdr} files: {nthm} statement modules `Theorems/Thm_*.lean`, {nthm} solution modules",
+         f"`Proofs/Sol_*.lean` and {nhdr - 2 * nthm} definition bundles `Definitions/Def_*.lean`) begins with a block comment, added",
+         "on 2026-12-27 at the author's word (\"with proper attribution in the files themselves\"). It starts with the line",
+         "", "    " + HEADER_START, "",
+         "and ends with a line `-/`, and it comes before the file's first line. It names the Prove2Me item (name, id and",
+         "link), the author and date of the statement or bundle, the accepted submission used (id, author, submission and",
+         "acceptance dates), the licence, and that file's mechanical edits. The licence line reads \"Apache License 2.0,",
+         "under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC\" when the file's own content (the",
+         "statement, the proof or the bundle) is dated at or after that time, and \"not confirmed; see NOTICE\" when it is",
+         "dated before, as `NOTICE` marks those items `[pre-2026-09-24]` (for a theorem, if either its statement or its",
+         "proof is). The comment changes no declaration: published statements stay byte for byte as published after it,",
+         "which `tools/check_structure.py` checks (it removes the comment first), and the accepted proofs and bundles",
+         "stay byte for byte as accepted apart from the edits named in their header.", "",
+         f"Line ends: {ncrlf} accepted solution text{' of the closure uses' if ncrlf == 1 else 's of the closure use'} CR LF line ends on the platform; the",
+         "generator has always read solutions as text, so their vendored copies end lines with LF. Their headers say so.",
+         "Statements and bundles are written as the platform returns them.", "",
+         "## Renames", "",
+         "The author decided on 2026-12-23 that the two duplicate-name pairs of the vendored closure may be fixed by a",
+         "documented rename in these vendored copies only.", "",
          "Lean refuses to import two modules that declare the same constant. In each pair below the two declarations",
          "have the same statement, so either copy serves. The copy inside a definition bundle is renamed with a",
          "`_vendored_<module>` suffix, and so is every reference to it in a module that sees that bundle. Comments and",
@@ -344,15 +492,15 @@ def write_changes(done):
          + ("all are definition bundles; no accepted solution (`Proofs/Sol_*.lean`) is edited."
             if all(e["module"].startswith("Definitions.") for d in done for e in d["edited"])
             else "they include accepted solutions (`Proofs/Sol_*.lean`)."),
-         "", "## Renames", "",
-         "| Module | Original name | New name | Prove2Me id (bundle, author) | Clashes with | Reason |",
+         "", "| Module | Original name | New name | Prove2Me id (bundle, author) | Clashes with | Reason |",
          "|---|---|---|---|---|---|"]
     for d in done:
         L.append(f"| `{d['module']}` | `{d['original']}` | `{d['new']}` | definition `{d['definition_id']}` "
                  f"(`{d['bundle']}`, by {d['author']}) | `{d['other']}`: {d['other_desc']} | {d['reason']} |")
     L += ["", "## Files edited", "",
-          "Each edit replaces the original name by the new one on the lines listed (line numbers of the vendored file);",
-          "nothing else in the file changes.", "", "| File | Name | Occurrences | Lines |", "|---|---|---|---|"]
+          "Each edit replaces the original name by the new one on the lines listed (line numbers of the vendored file,",
+          "its attribution header included); nothing else in the file changes.", "",
+          "| File | Name | Occurrences | Lines |", "|---|---|---|---|"]
     for d in done:
         for e in d["edited"]:
             f = "lean/vendor/" + e["module"].replace(".", "/") + ".lean"
@@ -394,8 +542,9 @@ def generate_closure(prov, problems):
         if t not in THM or t not in choice:
             problems.append(("theorem", t, "not exported or ungrounded")); continue
         row = THM[t]["row"]; nm = row["theorem_name"]; s = slug(nm); sid = choice[t]["sid"]
-        sol = open(f"{EXP}/solutions/{sid}.lean").read()
+        sol = open(f"{EXP}/solutions/{sid}.lean").read()   # text mode: CR LF and CR line ends become LF
         st, info = transform_solution(sol, s)
+        info["line_ends_normalized"] = b"\r" in open(f"{EXP}/solutions/{sid}.lean", "rb").read()
         if info["solution_renamed"] != 1: problems.append(("solution", nm, f"{info['solution_renamed']} `theorem solution` lines"))
         if info["solution_refs_rewritten"] >= 1000: problems.append(("solution", nm, "unhandled reference to `solution`"))
         write(f"{PRJ}/Proofs/Sol_{s}.lean", st.rstrip("\n") + "\n")

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.l22_logDeriv_zeta1_bound`, Prove2Me theorem d40eedac-f610-50f5-a5bc-abbe1be9af46
+  https://prove2.me/theorems/d40eedac-f610-50f5-a5bc-abbe1be9af46
+Submission 0653f843-4e4d-4f84-afbf-046addf1398f by vincentmele,
+  submitted 2026-12-23 06:21 UTC, accepted 2026-12-23 06:22 UTC.
+Statement by vincentmele, published 2026-12-23 05:19 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 06:22 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_l22_logDeriv_zeta1_bound`;
+  5 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

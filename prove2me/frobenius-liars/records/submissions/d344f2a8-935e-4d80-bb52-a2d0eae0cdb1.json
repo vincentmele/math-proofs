@@ -1,0 +1,14 @@
+{
+ "id": "d344f2a8-935e-4d80-bb52-a2d0eae0cdb1",
+ "theorem_id": "06606e80-7782-5704-a5dd-d59d107e05da",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:32.797504+00:00",
+ "updated_at": "2026-12-27T10:41:58.806489+00:00",
+ "accepted_at": "2026-12-27T01:55:15.674732+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For a finite set $T$ of natural numbers and weights $0\\le y_p\\le1$ ($p\\in T$), let $G_m=\\sum_{S\\subseteq T,\\ |S|\\le m}(-1)^{|S|}\\prod_{p\\in S}y_p$. Then\n$$0\\le(-1)^m\\Bigl(G_m-\\prod_{p\\in T}(1-y_p)\\Bigr)\\le\\frac{\\bigl(\\sum_{p\\in T}y_p\\bigr)^{m+1}}{(m+1)!}.$$\n\n**Idea.** Bonferroni's inequalities, with the first omitted term bounded by an elementary symmetric sum.\n\n**Proof.** Write $D_m(T)=(-1)^m\\bigl(G_m(T)-\\prod_{p\\in T}(1-y_p)\\bigr)$. Adding one weight $q$ to $T$ gives $G_m(T\\cup\\{q\\})=G_m(T)-y_qG_{m-1}(T)$, hence $D_m(T\\cup\\{q\\})=D_m(T)+y_qD_{m-1}(T)$. Induction on $|T|$ gives $D_m(T)\\ge0$ for all $m\\ge0$ (both terms on the right are non-negative), and $D_m(T\\cup\\{q\\})\\le s^{m+1}/(m+1)!+y_qs^m/m!\\le(s+y_q)^{m+1}/(m+1)!$ with $s=\\sum_Ty_p$, which is the upper bound. With $y_p\\in\\{0,1\\}$ this is the sign property of Brun's pure sieve; with $y_p=\\omega(p)/p$ it bounds the truncation error of the main term by the first omitted elementary symmetric sum.\n\n**Use.** Block-wise truncation in [p245e_fl_comb](p2m:theorem/91df7f57-0308-5663-9786-8a2a556ef862) and [p245e_fl_main](p2m:theorem/1918fba7-a150-50f7-987a-090fce3aa619).\n\n**Credit.** The sieve results are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Brun's sieve and the fundamental lemma, Theorems 2.1' and 2.5'), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Lemma 4.2. The sieve used here is a block-product form of Brun's sieve (see Halberstam and Richert, *Sieve Methods*, Chapter 2, Brun's sieve, Theorem 2.1'); the Bonferroni inequalities are classical. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_fl_bonf"
+}

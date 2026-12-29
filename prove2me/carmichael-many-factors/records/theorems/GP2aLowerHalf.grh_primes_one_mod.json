@@ -1,0 +1,21 @@
+{
+ "theorem_id": "0743545c-1f3d-5905-a828-cfe987a80c61",
+ "theorem_name": "GP2aLowerHalf.grh_primes_one_mod",
+ "theorem_title": "Lemma 5.5: under GRH, primes $p\\equiv1\\pmod d$ in $(0.55Y,0.95Y)$ for every $d\\le Y^{\\theta}$, $\\theta<\\frac12$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem grh_primes_one_mod (hGRH : ABCarmichael.GRHStatement) (θ : ℝ) (hθ₀ : 0 < θ) (hθ₁ : θ < 1 / 2) :\n    ∃ Yθ : ℝ, ∀ Y : ℝ, Yθ ≤ Y → ∀ d : ℕ, 1 ≤ d → (d : ℝ) ≤ Y ^ θ →\n      0.29 * Y / ((d : ℝ) * Real.log Y) ≤\n        ({p : ℕ | p.Prime ∧ 0.55 * Y < p ∧ (p : ℝ) < 0.95 * Y ∧ p ≡ 1 [MOD d]}.ncard : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume GRH, and let $0<\\theta<\\frac12$. There is $Y_\\theta$ such that for every real $Y\\ge Y_\\theta$ and every integer $d$ with $1\\le d\\le Y^{\\theta}$,\n$$\\#\\{p\\text{ prime}:\\ 0.55Y<p<0.95Y,\\ p\\equiv1\\pmod d\\}\\ \\ge\\ \\frac{0.29\\,Y}{d\\log Y}.$$\n\nIt gives $\\mathrm{AP}^{*}(\\theta)$ for every $\\theta<\\frac12$, and the passengers of Theorem 1.3.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. The count is the `ncard` of a set of primes; the congruence is `Nat.ModEq`.",
+ "created_at": "2026-12-27T02:18:55.042603+00:00",
+ "vote_count": 0,
+ "tags": [
+  "grh",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 5.5, p. 20.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

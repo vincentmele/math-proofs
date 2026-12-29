@@ -1,0 +1,14 @@
+{
+ "id": "4e238132-c5c6-4106-aab4-247f73d56ce7",
+ "theorem_id": "e69a62ac-3d16-540c-a4b5-8bd0eee18b0e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:26:18.503684+00:00",
+ "updated_at": "2026-12-27T10:42:21.44075+00:00",
+ "accepted_at": "2026-12-27T03:28:08.691563+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Fix $R\\subseteq[5,y_1]$, a finite set $\\Lambda$ of primes $>y_1$ and an integer $n_1\\ge1$ with $n_1\\le x^{1/4}$, $\\prod_{\\ell\\in\\Lambda}\\ell\\le x^{1/4}$, all of whose prime factors $p$ satisfy $t_0<p\\le T_1$ and $p\\notin\\Lambda$. Then for $x$ large, the number of $n\\le x$ with $n\\equiv1\\pmod{12}$, with $\\ell\\mid n+1$ exactly for $\\ell\\in R$ among the primes $\\ell\\in[5,y_1]$, $\\ell\\mid n+1$ for all $\\ell\\in\\Lambda$, $n_1\\mid n$, and $n/n_1$ without a prime factor in $\\mathcal S'(R)\\setminus\\Lambda$, is at most $B\\,x\\,\\varrho(R)\\,2^{|\\Lambda|}\\,\\Pi(R)/(n_1\\prod_{\\ell\\in\\Lambda}\\ell)$, with $\\Pi(R)=\\prod_{p\\in\\mathcal S'(R)}(1-1/p)$.\n\n**Idea.** Brun's sieve in an arithmetic progression ([lemma_4_1_brun_progression](p2m:theorem/fe419c54-a20f-52d9-a7ee-627ce635ccb9)) for $n/n_1$, summed over the admissible classes modulo $q'=12P_{y_1}\\prod_\\Lambda\\ell$.\n\n**Proof.** By the Chinese remainder theorem ([p245k_crt](p2m:theorem/3223a617-4eb4-523b-9560-03c4a5082ca4)) the admissible classes of $n$ modulo $q'$ number $\\varrho(R)P_{y_1}$. In each, $n/n_1$ lies in one class modulo $q'$ (as $n_1$ is prime to $q'$), and Lemma 4.1 applies with the sifting set $\\mathcal S'(R)\\setminus\\Lambda$ (primes below $x/(n_1q')$, using $P_{y_1}\\le4^{y_1}$). Removing $\\Lambda$ from the Euler product costs a factor $2$ per prime of $\\Lambda$ (each removed factor $(1-1/\\ell)^{-1}\\le2$).\n\n**Credit.** Step 2 of the proof of the upper half of Theorem 1.3(ii) in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version); the sieve is Brun's, in the form of Halberstam and Richert, *Sieve Methods*, Theorem 2.2, as [lemma_4_1_brun_progression](p2m:theorem/fe419c54-a20f-52d9-a7ee-627ce635ccb9). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245k_type_bound"
+}

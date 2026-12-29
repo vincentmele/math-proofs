@@ -1,0 +1,21 @@
+{
+ "theorem_id": "26890679-8188-5e23-b68d-98d26a3cd468",
+ "theorem_name": "L2MinusVanishing.p245j_mertens_p",
+ "theorem_title": "Reciprocal sum over the good primes",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem p245j_mertens_p (η : ℝ → ℝ) (C' w₀' : ℝ)\n    (h52 : ∀ w v : ℝ, w₀' ≤ w → Real.exp (Real.log w ^ 3) ≤ v →\n      ∑ p ∈ (Finset.Icc 1 ⌊v⌋₊).filter (fun p : ℕ => p ∈ Bw w), (1 : ℝ) / p ≤\n        (1 / 2) * VR (Qw w) * (1 + η w) * Real.log (Real.log v) + 3 * Real.log (Real.log w) + C') :\n    ∃ C₁ w₁ : ℝ, ∀ w v : ℝ, w₁ ≤ w → Real.exp (Real.log w ^ 3) ≤ v →\n      (1 - (1 / 2) * VR (Qw w) * (1 + η w)) * Real.log (Real.log v) - 4 * Real.log (Real.log w) - C₁ ≤\n        ∑ p ∈ (Finset.Icc 1 ⌊v⌋₊).filter (fun p : ℕ => p ∈ PwSet w), (1 : ℝ) / p := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Suppose the bound of Lemma 5.2 holds with the function $\\eta$ and constants $C'$, $w_0'$. Then there are $C_1$, $w_1$ such that for $w\\ge w_1$ and $v\\ge\\exp((\\log w)^3)$: $\\sum_{p\\in\\mathcal P_w,\\,p\\le v}1/p\\ge(1-\\frac12V_{Q_w}(1+\\eta_w))\\log\\log v-4\\log\\log w-C_1$. (Every prime $p\\le v$ lies in $\\mathcal P_w$ or in $\\mathfrak B_w$, divides $M$ (so $p\\le w$) or equals $q$; Mertens' formula $\\sum_{p\\le x}1/p=\\log\\log x+O(1)$ for the full sum and the sum up to $w$, Lemma 5.2 for $\\mathfrak B_w$, and $1/q\\le1$.)",
+ "created_at": "2026-12-27T03:07:45.08876+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.prop_5_3_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

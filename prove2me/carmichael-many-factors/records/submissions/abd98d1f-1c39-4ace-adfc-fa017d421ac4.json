@@ -1,0 +1,14 @@
+{
+ "id": "abd98d1f-1c39-4ace-adfc-fa017d421ac4",
+ "theorem_id": "e4cbba3b-dca9-5e58-9c83-044c259ba7e7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T13:07:13.776663+00:00",
+ "updated_at": "2026-12-27T13:09:46.827486+00:00",
+ "accepted_at": "2026-12-27T13:09:46.827486+00:00",
+ "vote_count": 0,
+ "explanation": "# The divisor bound $\\tau(n)\\le C_\\eta\\,n^{\\eta}$\n\n**Statement.** For every real $\\eta>0$ there is a constant $C\\ge1$ such that for every integer $n\\ge1$ the number of divisors of $n$ satisfies\n$$\\tau(n)\\ \\le\\ C\\,n^{\\eta}.$$\n\n**Idea.** The divisor function is multiplicative, $\\tau(n)=\\prod_{p\\mid n}(e_p+1)$ with $e_p$ the exponent of $p$ in $n$, and $n^{\\eta}=\\prod_{p\\mid n}p^{\\eta e_p}$. Compare the two products prime by prime; only the finitely many primes with $p^{\\eta}<2$ cost a constant.\n\n**Steps.**\n1. *Large primes* ($p^{\\eta}\\ge2$). Then $e+1\\le2^{e}\\le(p^{\\eta})^{e}=p^{\\eta e}$.\n2. *Small primes* ($p^{\\eta}<2$, i.e. $p<2^{1/\\eta}$). Put $c=\\max(1,1/(\\eta\\log2))$. Since $p^{\\eta e}\\ge2^{\\eta e}=e^{\\eta e\\log2}\\ge1+\\eta e\\log2$ and $c\\ge1$, $c\\,\\eta\\log2\\ge1$, one gets $e+1\\le c\\bigl(1+\\eta e\\log2\\bigr)\\le c\\,p^{\\eta e}$.\n3. *The product.* Multiplying, $\\tau(n)\\le c^{\\,s}\\,n^{\\eta}$ where $s$ is the number of primes $p\\mid n$ with $p^\\eta<2$; these are among the integers below $\\lceil2^{1/\\eta}\\rceil$, so $C=c^{\\lceil2^{1/\\eta}\\rceil}$ works. (In Lean: `Nat.card_divisors`, the factorisation of $n$ as the product of $p^{e_p}$, and `Real.finsetProd_rpow`.)\n\n**Credit.** The divisor bound $\\tau(n)=n^{o(1)}$ is classical (Hardy and Wright, *An Introduction to the Theory of Numbers*, Chapter XVIII, as the manuscript cites it); the proof above is the standard one. It is the input that the manuscript on Carmichael numbers with $(\\log x)^{\\nu}$ prime factors (version 2, 26 December 2026) cites, in the proof of its Lemma 5.6, for the number of moduli $d$ with $p^j\\equiv1\\pmod d$. The product formula for $\\tau$ and the real powers are Mathlib's. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244e_divbound"
+}

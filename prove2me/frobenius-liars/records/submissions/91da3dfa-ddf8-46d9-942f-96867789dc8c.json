@@ -1,0 +1,14 @@
+{
+ "id": "91da3dfa-ddf8-46d9-942f-96867789dc8c",
+ "theorem_id": "18f33366-6564-5a61-9e5c-8cf3530a7753",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:15:57.078279+00:00",
+ "updated_at": "2026-12-27T10:42:15.33274+00:00",
+ "accepted_at": "2026-12-27T03:16:59.998076+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $u_1$ such that for all $u\\ge u_1$: $\\log u-\\log\\log(3u)-\\log4-2\\ge1$.\n\n**Idea.** The inequality is $u\\ge4e^3\\log(3u)$; it holds for large $u$ because $\\log(3u)=o(u)$.\n\n**Proof.** For $u\\ge10^6$ one has $\\log(3u)\\le2\\sqrt{3u}\\le4\\sqrt u$ and $e^3<21$, so $4e^3\\log(3u)\\le 336\\sqrt u\\le u$ once $\\sqrt u\\ge336$. The Lean file takes an explicit $u_1$ and verifies it by these elementary estimates.\n\n**Use.** Child of Lemma 5.2 ([lemma_5_2_bad_primes](p2m:theorem/b1f35b2b-f985-5b39-a31f-fb5ef66ccaa4)): it makes the bracket $\\log u-\\log\\log3u-\\log4-2$ in the sieve estimate of [lemma_4_11_shifted_sieve_subsets](p2m:theorem/38482502-d657-53b8-9b63-f9140eb9e447) at least $1$.\n\n**Credit.** Elementary; it serves Lemma 5.2 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_bracket"
+}

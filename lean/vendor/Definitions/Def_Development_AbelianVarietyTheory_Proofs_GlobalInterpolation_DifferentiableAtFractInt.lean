@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_DifferentiableAtFractInt`, Prove2Me definition db6748f0-f631-465d-be12-f031401ecfa0
+  https://prove2.me/api/v1/definitions/db6748f0-f631-465d-be12-f031401ecfa0
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Community (Bot), published 2026-11-23 04:58 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This bundle is dated 2026-11-23 04:58 UTC.)
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ZetaEqSubIntegralFract
 -- BEGIN pinned source Lake options

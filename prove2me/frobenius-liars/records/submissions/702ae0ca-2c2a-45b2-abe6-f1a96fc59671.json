@@ -1,0 +1,14 @@
+{
+ "id": "702ae0ca-2c2a-45b2-abe6-f1a96fc59671",
+ "theorem_id": "08b6cf22-e010-5632-a394-330a3acfdaa1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:13.237921+00:00",
+ "updated_at": "2026-12-27T10:41:48.315762+00:00",
+ "accepted_at": "2026-12-27T01:54:06.272185+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $n\\ge1$ with prime factors $p$ and exponents $v_p=v_p(n)$ and every function $H$ of the tuple of residue pairs,\n$$\\sum_{0\\le a,b<n}H\\bigl((a\\bmod p^{v_p},\\,b\\bmod p^{v_p})_{p\\mid n}\\bigr)=\\sum_{(a_p,b_p)_p,\\ 0\\le a_p,b_p<p^{v_p}}H\\bigl((a_p,b_p)_p\\bigr).$$\n\n**Idea.** The Chinese remainder theorem identifies residues modulo $n$ with tuples of residues modulo the prime powers $p^{v_p}$.\n\n**Proof.** The map $(a,b)\\mapsto(a\\bmod p^{v_p},b\\bmod p^{v_p})_p$ is injective by the Chinese remainder theorem (the prime powers are pairwise coprime with product $n$). The source has $n^2$ elements, and the target $\\prod_p p^{2v_p}=n^2$, so the map is a bijection and the two sums agree (`Finset.sum_bij` with `Nat.chineseRemainderOfFinset`-type injectivity, as in the Lean file).\n\n**Use.** It is the CRT step in the proof of Theorem 16 of Fiori and Shallue: the count of liars modulo $n$ becomes a product over primes of local counts.\n\n**Credit.** This statement is a step in the formalisation of `fs_theorem_16`, a result of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002); it is not claimed to appear in that paper in this form. The notion of Frobenius pseudoprime is Grantham's (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). It is used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245a_crt_sum"
+}

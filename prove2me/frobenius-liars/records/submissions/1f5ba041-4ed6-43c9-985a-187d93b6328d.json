@@ -1,0 +1,14 @@
+{
+ "id": "1f5ba041-4ed6-43c9-985a-187d93b6328d",
+ "theorem_id": "88558f87-8dc9-5c00-a630-fb59bba43e4e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:12:21.306328+00:00",
+ "updated_at": "2026-12-27T10:41:35.237081+00:00",
+ "accepted_at": "2026-12-27T02:14:43.894609+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For an odd composite $n$ and a prime $p\\mid n$ with exponent $r$ in $n$, the number of quadratics $x^2+ax+b$ over $\\mathbb Z/p^r\\mathbb Z$ ($0\\le a,b<p^r$) with $(\\Delta\\mid p)=+1$ satisfying the local test of Proposition 8 equals\n$$L_2^{-+}(n,p)=\\tfrac12\\bigl(\\gcd(n^2-1,p-1)-\\gcd(n-1,p-1)\\bigr).$$\n\n**Idea.** Reduce to the count of split quadratics modulo $p^r$, which is the child [split_count](p2m:theorem/98e5d729-53e0-55d3-9bd5-b2c43caf4274).\n\n**Proof.** The count is over residue pairs, read through [range_card](p2m:theorem/b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57). Membership in the local test is, by [local_iff](p2m:theorem/e2d2fae9-99eb-5b80-a417-3255c9591f6b), the unit conditions together with $f\\mid x^n+x+a$. Units are identified with nonzero residues by [unit_iff](p2m:theorem/3499c62d-2574-5619-9acb-07d4b534f292), and $(\\Delta\\mid p)=+1$ is the condition that the discriminant be a nonzero square modulo $p$. The identity $2N+\\gcd(n-1,p-1)=\\gcd(n^2-1,p-1)$ of [split_count](p2m:theorem/98e5d729-53e0-55d3-9bd5-b2c43caf4274) is then rearranged to the stated formula in $\\mathbb Q$.\n\n**Children used.** [local_iff](p2m:theorem/e2d2fae9-99eb-5b80-a417-3255c9591f6b), [range_card](p2m:theorem/b0c84210-d2fc-53b9-89f7-ad5d4e6f7e57), [split_count](p2m:theorem/98e5d729-53e0-55d3-9bd5-b2c43caf4274), [unit_iff](p2m:theorem/3499c62d-2574-5619-9acb-07d4b534f292).\n\n**Credit.** The mathematics of this statement is that of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002), where it is proved over $\\mathbb Z/p^r\\mathbb Z$, and the notion of Frobenius pseudoprime is Grantham's (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). It is used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.fs_lemma_14"
+}

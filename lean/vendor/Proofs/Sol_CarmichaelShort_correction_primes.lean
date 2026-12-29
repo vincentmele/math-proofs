@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `CarmichaelShort.correction_primes`, Prove2Me theorem 7039e4f0-59e5-5a88-bfaf-31381db9dcee
+  https://prove2.me/theorems/7039e4f0-59e5-5a88-bfaf-31381db9dcee
+Submission c6f37dd6-b006-488a-9b60-af28d0924eec by vincentmele,
+  submitted 2026-12-23 07:02 UTC, accepted 2026-12-23 07:13 UTC.
+Statement by vincentmele, published 2026-12-22 21:24 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 07:13 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_CarmichaelShort_correction_primes`;
+  85 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_FCG_NumberTheory_Carmichael

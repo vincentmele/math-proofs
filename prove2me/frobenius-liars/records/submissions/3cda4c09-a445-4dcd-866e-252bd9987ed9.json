@@ -1,0 +1,14 @@
+{
+ "id": "3cda4c09-a445-4dcd-866e-252bd9987ed9",
+ "theorem_id": "d8116c2e-3b7e-549c-9a32-5ecd8b4cb3aa",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:19:31.383484+00:00",
+ "updated_at": "2026-12-27T10:42:22.57051+00:00",
+ "accepted_at": "2026-12-27T03:20:16.544483+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $Y\\ge0$, $q\\ge1$, $b\\in\\mathbb N$, $y\\ge1$ and $Q$ a finite set of primes not dividing $q$, $P=\\prod_{p\\in Q}p$. The number of $1\\le n\\le Y$ with $n\\equiv b\\pmod q$ divisible by no prime of $Q$ is at most $(Y/q)/S+2\\sum_{d\\mid P,\\ d\\le y}3^{\\nu(d)}$, where $S=\\sum_{l\\mid P,\\ l^2\\le y}\\prod_{p\\mid l}1/(p-1)$.\n\n**Idea.** This is the platform theorem `SelbergSieve.selberg_bound_simple` (Selberg's $\\Lambda^2$ sieve) applied to the integers of the progression.\n\n**Proof.** Take the sieve support to be the integers $n\\le Y$ in the class $b$ modulo $q$, total mass $Y/q$ and density $\\nu(p)=1/p$. For $d\\mid P$ the integers of the progression divisible by $d$ form one class modulo $qd$ (Chinese remainder theorem, $\\gcd(d,q)=1$), so the remainder term $|R_d|$ is at most $2$; the sieve theorem then gives the stated bound. The Lean file verifies the hypotheses of `selberg_bound_simple` and rewrites its conclusion in the stated form.\n\n**Use.** Child of Lemma 4.1 ([lemma_4_1_brun_progression](p2m:theorem/fe419c54-a20f-52d9-a7ee-627ce635ccb9)).\n\n**Credit.** The sieve is A. Selberg's ($\\Lambda^2$ sieve); the theorem used is the platform's `SelbergSieve.selberg_bound_simple`. The lemma it serves is Lemma 4.1 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), which quotes Halberstam and Richert, *Sieve Methods*, Theorem 2.2. The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245m_prog_sift"
+}

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "60aee207-1cca-5a49-a57f-29e2b71b76a1",
+ "theorem_name": "L2MinusVanishing.lemma_4_10_chernoff",
+ "theorem_title": "Lemma 4.10 (a large-deviation bound, by Chernoff's method): $\\mathbb P(V_R<(1-\\delta)V_{[5,w]})\\le e^{1-\\delta w}$ for the random set $R$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Classical in\ntheorem lemma_4_10_chernoff :\n    ∃ w₁ : ℝ, ∀ (Y w δ : ℝ), 5 ≤ Y → w₁ ≤ w → w ≤ Y → 0 < δ → δ < 1 →\n      ∑ R ∈ (primesIcc5 Y).powerset, (if VR R < (1 - δ) * VR (primesIcc5 w) then rhoR Y R else 0) ≤\n        Real.exp (1 - δ * w) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For a finite set $R$ of primes $\\ell\\ge5$ let $V_R=\\prod_{\\ell\\in R}(1-2/(\\ell-1))$ (`VR`). For real $Y\\ge5$ let $R$ be the random subset of the primes in $[5,Y]$ that contains each $\\ell$ independently with probability $1/\\ell$, so that $R$ has probability $\\varrho(R)=\\prod_{\\ell\\in R}\\frac1\\ell\\prod_{\\ell\\in[5,Y]\\setminus R}(1-\\frac1\\ell)$ (`rhoR`). There is an absolute $w_1$ such that for all reals $Y\\ge5$, $w_1\\le w\\le Y$ and $0<\\delta<1$,\n$$\\mathbb P\\bigl(V_R<(1-\\delta)V_{[5,w]}\\bigr)=\\sum_{R\\subseteq[5,Y],\\ V_R<(1-\\delta)V_{[5,w]}}\\varrho(R)\\le e^{1-\\delta w}.$$\n\n**Formalization Note** The probability is written as the finite sum of $\\varrho(R)$ over the subsets $R$ of the primes in $[5,Y]$ with $V_R<(1-\\delta)V_{[5,w]}$; $[5,y]$ is the set of primes $\\ell$ with $5\\le\\ell\\le y$ (`primesIcc5`).",
+ "created_at": "2026-12-27T02:48:20.325785+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory",
+  "probability"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Lemma 4.10.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "bafd0d5b-a7d9-4b24-819b-a9b3c2995edd",
+ "theorem_id": "76ff3141-2119-5447-a136-e9951f92c782",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:05:02.743812+00:00",
+ "updated_at": "2026-12-27T10:41:49.50649+00:00",
+ "accepted_at": "2026-12-27T02:08:45.755745+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $p$ be an odd prime, $r\\ge1$, $n\\ge1$ with $p\\mid n$, $d_0$ a non-square modulo $p$ and $D$ a lift of $d_0$ to $\\mathbb Z/p^r$. In $S=(\\mathbb Z/p^r)[\\sqrt D]$ with conjugation $\\bar\\alpha$, the number $N$ of $\\alpha\\in S$ with $\\alpha^{n^2-1}=1$, $\\alpha^n=\\bar\\alpha$ and $\\sqrt D$-coordinate a unit satisfies\n$$N+\\gcd(n-1,p-1)=\\gcd(p^2-1,\\,n-p).$$\n\n**Idea.** Reduction modulo $p$ identifies the relevant torsion of $S$ with that of $\\mathbb F_p[\\sqrt{d_0}]=\\mathbb F_{p^2}$, where conjugation is the Frobenius map $y\\mapsto y^p$.\n\n**Proof.** The residue ring $S/pS=\\mathbb F_p[\\sqrt{d_0}]$ is the field $\\mathbb F_{p^2}$ (Mathlib's field instance for a non-square), and conjugation reduces to $y\\mapsto y^p$ by Euler's criterion and `add_pow_char`. The torsion lemma gives a bijection between $\\{\\alpha:\\alpha^{n^2-1}=1\\}$ and $\\{y\\in\\mathbb F_{p^2}^\\times:y^{n^2-1}=1\\}$, and the condition $\\alpha^n=\\bar\\alpha$ becomes $y^{n-p}=1$. In the cyclic group $\\mathbb F_{p^2}^\\times$ of order $p^2-1$ the solutions of $y^{n^2-1}=1=y^{n-p}$ number $\\gcd(p^2-1,n^2-1,n-p)=\\gcd(p^2-1,n-p)$ (the last equality is proved in the file). Those with $\\sqrt D$-coordinate zero are the elements of $\\mathbb F_p$ with $y^{n-1}=1$, namely $\\gcd(n-1,p-1)$ of them; subtracting gives the identity.\n\n**Use.** Input to the count of inert quadratics, [inert_count](p2m:theorem/44c0210d-4958-564c-a40a-f379e496f50b).\n\n**Children used.** [unit_iff](p2m:theorem/3499c62d-2574-5619-9acb-07d4b534f292), [torsion_bij](p2m:theorem/1739220e-dc5c-5766-9737-09e8597a1b58), [field_count](p2m:theorem/8e8ef222-ecf8-5e5c-be33-073b58788a5b), [sqrt_lift](p2m:theorem/1973f957-81e5-5cb9-87da-b0fcb106a83d).\n\n**Credit.** This statement is a step in the formalisation of `fs_lemma_15`, a result of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002); it is not claimed to appear in that paper in this form. The notion of Frobenius pseudoprime is Grantham's (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). It is used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245a_inert_omega"
+}

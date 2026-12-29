@@ -1,0 +1,14 @@
+{
+ "id": "68843831-dd9c-4da9-8fc7-c5ff99aa7948",
+ "theorem_id": "bc7f4566-63dd-5ad0-b508-36762239eb98",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:06.51184+00:00",
+ "updated_at": "2026-12-27T10:41:50.063577+00:00",
+ "accepted_at": "2026-12-27T01:54:26.404958+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For an integer $a$ and $n\\neq0$ the Jacobi symbol factors over the prime factorisation of $n$:\n$$\\Bigl(\\frac an\\Bigr)=\\prod_{p\\mid n}\\Bigl(\\frac ap\\Bigr)^{v_p(n)} .$$\n\n**Idea.** The Jacobi symbol is by definition the product of Legendre symbols over the prime factors of the lower argument, counted with multiplicity.\n\n**Proof.** Mathlib defines `jacobiSym a n` as the product of `legendreSym p a` over `n.primeFactorsList`. Grouping equal primes turns the product over the list into the product over `n.primeFactors` with exponents $v_p(n)$ (`Nat.prod_primeFactorsList`-type regrouping via `Nat.primeFactorsList` and `Finset.prod_multiset_count`).\n\n**Use.** In the product formula for $L_2^-(n)$ the condition $(\\Delta\\mid n)=-1$ must be read prime by prime, as $\\prod_{p\\mid n}(\\Delta\\mid p)^{v_p(n)}$.\n\n**Credit.** This statement is a step in the formalisation of `fs_theorem_16`, a result of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002); it is not claimed to appear in that paper in this form. The notion of Frobenius pseudoprime is Grantham's (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). It is used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245a_jacobi_factor"
+}

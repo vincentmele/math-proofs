@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Erdos5.SieveAux.prod_factors_sum_pow_compMult`, Prove2Me theorem e099db06-ba9a-51d1-9aac-68e5eae96d3b
+  https://prove2.me/theorems/e099db06-ba9a-51d1-9aac-68e5eae96d3b
+Submission 21df2c0b-a6bc-45a7-878e-a1437df0279d by Rasmus Østergaard,
+  submitted 2026-12-21 12:43 UTC, accepted 2026-12-21 12:43 UTC.
+Statement by Rasmus Østergaard, published 2026-12-21 12:38 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-21 12:43 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Erdos5_SieveAux_prod_factors_sum_pow_compMult`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Definitions.Def_Sieve_SelbergBounds_defs
 import Definitions.Def_E5_SieveAux
 

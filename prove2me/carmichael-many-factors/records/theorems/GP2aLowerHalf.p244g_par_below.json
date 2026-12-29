@@ -1,0 +1,20 @@
+{
+ "theorem_id": "47422fb5-3565-5b8d-bf8a-c3dbc37e16a1",
+ "theorem_name": "GP2aLowerHalf.p244g_par_below",
+ "theorem_title": "The parameter system (8.3) near a point",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_par_below (ν₀ : ℝ) (hν₀ : ν₀ ∈ Set.Ioc (1 / 3) (1 / 2)) (ε : ℝ) (hε : 0 < ε) :\n    ∃ a b μ ν' B₁ B₂ : ℝ, 0 < a ∧ a < ν₀ ∧ ν₀ < b ∧ b < 1 ∧ 2 < B₂ ∧ 0 < μ ∧ μ < 1 ∧ 1 - a < μ ∧\n      μ * (1 - 1 / B₂) < ν' ∧ ν' < a ∧ ν' + μ / B₂ < 1 ∧ μ / B₂ < 1 - b ∧ 1 < B₁ ∧\n      B₁ * (1 - a) < μ ∧ (3 * b - 1) / (2 * b) - ε / 2 < 1 - 1 / B₁ := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "The parameters (8.3) of Theorem 1.8. For $\\nu_0\\in(\\frac13,\\frac12]$ and $\\varepsilon>0$ there are $a,b,\\mu,\\nu',B_1,B_2$ with $0<a<\\nu_0<b<1$, $B_2>2$, $0<\\mu<1$, $1-a<\\mu$, $\\mu(1-1/B_2)<\\nu'<a$, $\\nu'+\\mu/B_2<1$, $\\mu/B_2<1-b$, $B_1>1$, $B_1(1-a)<\\mu$ and $(3b-1)/(2b)-\\varepsilon/2<1-1/B_1$. Proof idea: $t$ small, $a,b=\\nu_0\\mp t$, $\\mu=2\\nu_0-3t$, $B_2=2+t$, $1/B_1=(1-a)/\\mu+t$; each condition clears to a polynomial inequality in $t$.",
+ "created_at": "2026-12-27T13:03:20.794807+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.below_half_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

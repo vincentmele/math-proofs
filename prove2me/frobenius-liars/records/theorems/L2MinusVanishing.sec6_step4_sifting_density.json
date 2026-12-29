@@ -1,0 +1,21 @@
+{
+ "theorem_id": "889b005d-78d1-570c-b2e0-744aad1a10ac",
+ "theorem_name": "L2MinusVanishing.sec6_step4_sifting_density",
+ "theorem_title": "Theorem 1.3(ii), upper half, Step 4 (Section 6): $\\sum_{p\\in\\mathcal S'(R)}1/p\\ge-1+\\frac12V_R(1-\\eta)\\mathcal L''$ uniformly in $R\\subseteq[5,y_1]$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Filter Topology\n\nopen Classical in\ntheorem sec6_step4_sifting_density :\n    ∃ η : ℝ → ℝ, Tendsto η atTop (𝓝 0) ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ R : Finset ℕ, R ⊆ primesIcc5 (y1 x) →\n      -1 + (1 / 2) * VR R * (1 - η x) * (Lx x - 3 * Real.log (Lx x) - 3 * Real.log (Real.log (Lx x))) ≤\n        ∑ p ∈ (Finset.Icc 1 ⌊T1 x⌋₊).filter (fun p : ℕ => p ∈ Sprime x R), (1 : ℝ) / p := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For real $x$ let $\\mathcal L=\\log\\log x$ (`Lx`), $y_1=\\mathcal L^2$ (`y1`), $t_0=\\exp((\\log\\mathcal L)^3)$ (`t0`) and $T_1=x^{1/\\mathcal L^3}$ (`T1`); for $n$ let $R_0(n)$ be the set of primes $\\ell\\in[5,y_1]$ dividing $n+1$ (`R0`); for a set $R$ of primes let $\\mathcal S'(R)$ be the set of primes $p$ with $t_0<p\\le T_1$, $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every $\\ell\\in R$ (`Sprime`), and $V_R=\\prod_{\\ell\\in R}(1-2/(\\ell-1))$ (`VR`); $P^+(d)$ is the largest prime factor of $d$, $P^+(1)=1$ (`Pplus`). There are a function $\\eta$ with $\\eta(x)\\to0$ as $x\\to\\infty$ and $x_0$ such that for every real $x\\ge x_0$ and every set $R$ of primes in $[5,y_1]$,\n$$\\sum_{p\\in\\mathcal S'(R)}\\frac1p\\ge-1+\\tfrac12V_R\\,(1-\\eta(x))\\,\\mathcal L'',\\qquad\\mathcal L''=\\mathcal L-3\\log\\mathcal L-3\\log\\log\\mathcal L .$$\n\n**Formalization Note** The manuscript's $\\eta=C(e^{-(\\log\\mathcal L)^2/10}+(\\log\\mathcal L)^{-3})$ is written as an existential function of $x$ tending to $0$, chosen before $R$ (uniformity in $R$). The consequence $\\Pi(R)\\le e\\cdot\\exp(-\\frac12V_R(1-\\eta)\\mathcal L'')$ drawn in the same step is not stated separately.",
+ "created_at": "2026-12-27T02:51:47.136985+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Section 6, Step 4.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

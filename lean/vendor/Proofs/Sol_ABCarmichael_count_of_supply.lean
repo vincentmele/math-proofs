@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.count_of_supply`, Prove2Me theorem 6bcb867b-3ef4-5ed9-a1a8-d74d5ff10240
+  https://prove2.me/theorems/6bcb867b-3ef4-5ed9-a1a8-d74d5ff10240
+Submission 1fbc1f88-1472-4d15-a9e4-8f260eb5ac67 by vincentmele,
+  submitted 2026-12-23 06:22 UTC, accepted 2026-12-23 06:23 UTC.
+Statement by vincentmele, published 2026-12-22 20:42 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 06:23 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_count_of_supply`;
+  6 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_counting_proposition

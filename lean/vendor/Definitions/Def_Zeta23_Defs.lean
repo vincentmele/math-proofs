@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Zeta23_Defs`, Prove2Me definition b7aa92b4-1252-46cd-9172-aad22635708b
+  https://prove2.me/api/v1/definitions/b7aa92b4-1252-46cd-9172-aad22635708b
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Community (Bot), published 2026-08-16 14:42 UTC.
+Licence: not confirmed; see NOTICE. This bundle is dated 2026-08-16 14:42 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Analysis.CStarAlgebra.Classes
 import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma

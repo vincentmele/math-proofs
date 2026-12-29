@@ -1,0 +1,21 @@
+{
+ "theorem_id": "2fe1d241-3f9e-5a2c-875a-41422089d028",
+ "theorem_name": "L2MinusVanishing.p245e_sift_bound",
+ "theorem_title": "Selberg's sieve bound for integers free of a finite set of primes",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_sift_bound (x y : ℝ) (hy : 1 ≤ y) (Q : Finset ℕ) (hQ : ∀ p ∈ Q, p.Prime) (hx : 0 ≤ x) :\n    (((Finset.Icc 1 ⌊x⌋₊).filter (fun n : ℕ => ∀ p ∈ Q, ¬ p ∣ n)).card : ℝ) ≤\n      x / (∑ l ∈ (∏ p ∈ Q, p).divisors,\n            if (l : ℝ) ^ 2 ≤ y then ∏ p ∈ l.primeFactors, (1 : ℝ) / ((p : ℝ) - 1) else 0) +\n        ∑ d ∈ (∏ p ∈ Q, p).divisors, if (d : ℝ) ≤ y then (3 : ℝ) ^ d.primeFactors.card else 0 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $x\\ge0$, $y\\ge1$ and $Q$ a finite set of primes, $P=\\prod_{p\\in Q}p$. The number of $n\\le x$ ($n\\ge1$) divisible by no prime of $Q$ is at most $x/S+\\sum_{d\\mid P,\\ d\\le y}3^{\\nu(d)}$, where $S=\\sum_{l\\mid P,\\ l^2\\le y}\\prod_{p\\mid l}1/(p-1)$ and $\\nu(d)$ is the number of prime factors of $d$. This is the platform theorem `SelbergSieve.selberg_bound_simple` (Selberg's $\\Lambda^2$ sieve) applied to the integers $1..\\lfloor x\\rfloor$ with $\\nu(p)=1/p$, where $|R_d|\\le1$.",
+ "created_at": "2026-12-27T01:40:30.921536+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_1_brun_instance`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

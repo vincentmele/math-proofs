@@ -1,0 +1,21 @@
+{
+ "theorem_id": "5a312c71-cdbe-572c-ab7b-21eedd06b907",
+ "theorem_name": "L2MinusVanishing.p245j_qw_bounds",
+ "theorem_title": "The prime q lies in (w, 2w]",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245j_qw_bounds :\n    ∃ w₀ : ℝ, ∀ w : ℝ, w₀ ≤ w →\n      (qw w).Prime ∧ qw w % 40 = 21 ∧ w < (qw w : ℝ) ∧ (qw w : ℝ) ≤ 2 * w := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For $w$ large, the least prime $q\\equiv21\\pmod{40}$ with $q>w$ exists and satisfies $w<q\\le2w$ (from the child p245j_ap_window with modulus $40$ and class $21$).",
+ "created_at": "2026-12-27T03:23:44.251607+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2\nimport Theorems.Thm_L2MinusVanishing_p245j_ap_window",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.prop_5_3_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

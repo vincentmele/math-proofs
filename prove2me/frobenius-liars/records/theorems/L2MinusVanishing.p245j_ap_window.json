@@ -1,0 +1,21 @@
+{
+ "theorem_id": "f3279ec0-80bc-523d-8b11-970cfdef0554",
+ "theorem_name": "L2MinusVanishing.p245j_ap_window",
+ "theorem_title": "A prime in an arithmetic progression in the window (w, 2w]",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245j_ap_window (q : ℕ) (a : ℤ) (hq : 1 ≤ q) (ha : IsCoprime a (q : ℤ)) :\n    ∃ w₀ : ℝ, ∀ w : ℝ, w₀ ≤ w →\n      ∃ p : ℕ, p.Prime ∧ (p : ℤ) ≡ a [ZMOD q] ∧ w < (p : ℝ) ∧ (p : ℝ) ≤ 2 * w := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $q\\ge1$ and $a$ an integer prime to $q$. Then there is $w_0$ such that for every real $w\\ge w_0$ there is a prime $p\\equiv a\\pmod q$ with $w<p\\le2w$. (A consequence of the Siegel--Walfisz theorem, Lemma 4.5, with $A=2$: $\\pi(2w;q,a)-\\pi(w;q,a)\\ge(\\mathrm{li}(2w)-\\mathrm{li}(w))/\\varphi(q)-O(w/\\log^2w)>0$ since $\\mathrm{li}(2w)-\\mathrm{li}(w)\\ge w/\\log(2w)$.)",
+ "created_at": "2026-12-27T03:19:57.658717+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Theorems.Thm_L2MinusVanishing_lemma_4_5_siegel_walfisz_pi",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_5_1_family_qmP`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

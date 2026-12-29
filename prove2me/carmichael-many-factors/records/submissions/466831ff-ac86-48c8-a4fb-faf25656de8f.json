@@ -1,0 +1,14 @@
+{
+ "id": "466831ff-ac86-48c8-a4fb-faf25656de8f",
+ "theorem_id": "babf4935-1e96-5884-9090-f9a0f33c2c25",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:11:51.172757+00:00",
+ "updated_at": "2026-12-27T01:14:21.626482+00:00",
+ "accepted_at": "2026-12-27T01:14:21.626482+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nThere is $C_\\pi\\ge1$ with $\\pi(\\lfloor t\\rfloor)\\le C_\\pi t/\\log t$ for all real $t\\ge2$.\n\n## Proof\n\nMathlib's Chebyshev bound `Chebyshev.eventually_primeCounting_le` (with error term $1$) gives $\\pi(\\lfloor t\\rfloor)\\le(\\log4+1)t/\\log t$ for $t\\ge T$. For $2\\le t<T$ one has $\\pi(\\lfloor t\\rfloor)\\le\\lfloor t\\rfloor+1\\le2t\\le2\\log T\\cdot t/\\log t$. Take $C_\\pi=\\max(\\log4+1,2\\log T,1)$.\n\n**Credit.** Chebyshev's upper bound for the prime counting function, as in Mathlib. The source is V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes* (preprint, version of 26 December 2026); the method of the count at one scale is due to Granville with Claude, and the quoted lemmas are from the author's two earlier papers (*On a question of Alford, Granville and Pomerance* and *$(a,b)$-Carmichael numbers with a prescribed number of prime factors, under GRH*), which are already proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "GP2aLowerHalf.p244d_cheb"
+}

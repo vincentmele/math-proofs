@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `HigherCarmichael.agrawal_count_every_r`, Prove2Me theorem 4ef4f6ef-46f6-5e58-9286-2e741f29a89b
+  https://prove2.me/theorems/4ef4f6ef-46f6-5e58-9286-2e741f29a89b
+Statement by vincentmele, published 2026-12-24 16:25 UTC.
+Proof used: accepted submission e778d638-7f4c-43fa-9f90-1699cf3eed39 by vincentmele,
+  submitted 2026-12-24 17:35 UTC, accepted 2026-12-24 17:36 UTC;
+  its module is `vendor/Proofs/Sol_HigherCarmichael_agrawal_count_every_r.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-24 16:25 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_HigherCarmichael_agrawal_count_every_r`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

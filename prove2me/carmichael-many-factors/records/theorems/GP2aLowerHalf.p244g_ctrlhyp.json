@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e0f613f2-c8fd-59d5-b802-08894c327a02",
+ "theorem_name": "GP2aLowerHalf.p244g_ctrlhyp",
+ "theorem_title": "Sufficient conditions for the hypotheses of Proposition 8.1",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244g_ctrlhyp (C₁ X₀ γ Y W : ℝ) (P : Finset ℕ) (M R : ℕ)\n    (hC₁ : 1 ≤ C₁) (hγ : 0 < γ) (hY : max X₀ 16 ≤ Y) (hL40 : 40 ≤ Real.log Y) (hη : Y ^ (-γ) ≤ 1 / 4)\n    (hgl : Real.log 3 ≤ γ * Real.log Y)\n    (hP : ∀ p ∈ P, p.Prime ∧ Real.sqrt Y < p ∧ (p : ℝ) ≤ Y) (hM : 1 ≤ M) (hPM : ∀ p ∈ P, (p - 1) ∣ M)\n    (hW : Real.log M ≤ W)\n    (c1 : 21 * Real.log Y + 2 * W / Real.log Y ≤ Y ^ (-γ) * P.card)\n    (c2a : 10 ^ 4 * C₁ * Real.sqrt Y * Real.log Y ^ 2 * (Real.log 3 + W + 7 * Real.log Y ^ 2) ≤\n      (Y ^ (-γ)) ^ 2 * P.card)\n    (c2b : 882 * Real.log Y ^ 3 ≤ Y) (c2c : 854 * Real.log Y * W ≤ Y)\n    (c3a : 14 * Real.log Y ≤ R)\n    (c3b : (R : ℝ) ≤ Y ^ (-γ) * (P.card - 21 * Real.log Y - 2 * W / Real.log Y))\n    (c3c : 4 * (21 * Real.log Y + 2 * W / Real.log Y) * R ≤\n      0.18 * (P.card - 21 * Real.log Y - 2 * W / Real.log Y))\n    (c3d : (R : ℝ) ^ 2 ≤ 5 * (Y ^ (-γ)) ^ 2 * (P.card - 21 * Real.log Y - 2 * W / Real.log Y))\n    (c4 : Real.log (40 * Real.exp 2 * (7 * Real.log Y + 1)) + (W + 7 * Real.log Y ^ 2) +\n        1 / 2 * Real.log R ≤\n      (3 / 4 * R - 7 * Real.log Y / 2 - 1) * (γ * Real.log Y - Real.log 3)) :\n    CtrlHyp C₁ X₀ Y (Y ^ (-γ)) P M R ∧ (ctrlKappa Y (Y ^ (-γ)) P.card : ℝ) ≤ 7 * Real.log Y ∧\n      Real.log (ctrlD Y (Y ^ (-γ)) P.card M) ≤ W + 7 * Real.log Y ^ 2 := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Sufficient conditions for the hypotheses (C1)–(C4) of Proposition 8.1 at the threshold $\\eta=Y^{-\\gamma}$. Let $C_1\\ge1$, $\\gamma>0$, $Y\\ge\\max(X_0,16)$ with $\\lambda=\\log Y\\ge40$, $Y^{-\\gamma}\\le\\frac14$, $\\log3\\le\\gamma\\lambda$; let $\\mathcal P$ be a set of primes in $(\\sqrt Y,Y]$ with $N=|\\mathcal P|$, $M\\ge1$ with $p-1\\mid M$ for all $p\\in\\mathcal P$, $\\log M\\le W$, and $R\\in\\mathbb N$. If (with $\\bar n=N-21\\lambda-2W/\\lambda$) $21\\lambda+2W/\\lambda\\le\\eta N$, $10^4C_1\\sqrt Y\\lambda^2(\\log3+W+7\\lambda^2)\\le\\eta^2N$, $882\\lambda^3\\le Y$, $854\\lambda W\\le Y$, $14\\lambda\\le R\\le\\eta\\bar n$, $4(21\\lambda+2W/\\lambda)R\\le0.18\\bar n$, $R^2\\le5\\eta^2\\bar n$ and $\\log(40e^2(7\\lambda+1))+W+7\\lambda^2+\\frac12\\log R\\le(\\frac34R-\\frac72\\lambda-1)(\\gamma\\lambda-\\log3)$, then `CtrlHyp C₁ X₀ Y η P M R` holds, $\\kappa\\le7\\lambda$ and $\\log D\\le W+7\\lambda^2$. Proof idea: $K\\le Y$ gives $\\kappa\\le7\\lambda$; $\\omega_0\\le2W/\\lambda$; $\\log D=\\log M+\\kappa\\lambda$; each of (C1)–(C4) is monotone in $\\kappa,\\omega_0,\\log D$.",
+ "created_at": "2026-12-27T13:02:19.801487+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.grh_alone_near_point`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

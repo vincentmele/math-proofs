@@ -1,0 +1,21 @@
+{
+ "theorem_id": "c9d8a633-38bf-5f7d-a0a0-cda7f38986ef",
+ "theorem_name": "L2MinusVanishing.p245d_hr_asymptotic",
+ "theorem_title": "HR (3.2), range above 128 from the explicit Mertens bound",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245d_hr_asymptotic (a b : ℕ) (ha : 128 ≤ a) (hab : a ≤ b) :\n    ∑ p ∈ (Finset.Icc 1 b).filter (fun p : ℕ => p.Prime ∧ a ≤ p), Real.log p / p ≤\n      Real.log b - Real.log a + 9 / 25 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For integers $128\\le a\\le b$: $\\sum_{a\\le p\\le b}\\log p/p\\le\\log b-\\log a+9/25$. By Abel summation from the explicit Mertens bound $|\\sum_{p\\le x}1/p-\\log\\log x-B|\\le4/\\log^3x$ ($x\\ge2$): the error is $2/\\log^2b+6/\\log^2(a-1)$.",
+ "created_at": "2026-12-27T01:28:53.640491+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.hr_eq_3_2`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `SWPort.Davenport.neg_logDeriv_trivChar_le_pole`, Prove2Me theorem 5000d393-e33a-4df9-b805-5ca91fa3ad14
+  https://prove2.me/theorems/5000d393-e33a-4df9-b805-5ca91fa3ad14
+Submission e043bc62-29c4-4721-88f2-1c8ceb770b88 by dbenbenn,
+  submitted 2026-10-08 19:24 UTC, accepted 2026-10-08 19:28 UTC.
+Statement by dbenbenn, published 2026-10-08 19:21 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 19:28 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_SWPort_Davenport_neg_logDeriv_trivChar_le_pole`;
+  18 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Batteries.Tactic.Lemma
 import Definitions.Def_SWPort_001

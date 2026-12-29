@@ -1,0 +1,14 @@
+{
+ "id": "44c636fe-78e4-499a-b1a4-fea1b48bdd15",
+ "theorem_id": "c9d8a633-38bf-5f7d-a0a0-cda7f38986ef",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:28.600482+00:00",
+ "updated_at": "2026-12-27T10:41:55.926597+00:00",
+ "accepted_at": "2026-12-27T01:56:35.895011+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For integers $128\\le a\\le b$,\n$$\\sum_{a\\le p\\le b}\\frac{\\log p}{p}\\ \\le\\ \\log b-\\log a+\\frac9{25}.$$\n\n**Idea.** Abel summation from an explicit Mertens estimate, with every error term quantified.\n\n**Proof.** The input is the platform theorem [TaoFivePrimes.mawia_reciprocal_sum_bound](p2m:theorem/a182289a-f875-49fa-b946-9402fe0a3503): $\\bigl|\\sum_{p\\le x}1/p-\\log\\log x-B\\bigr|\\le4/\\log^3x$ for $x\\ge2$. Abel summation (`sum_mul_eq_sub_sub_integral_mul'` with $n=a-1$) applies it to the integrand and at both endpoints. The main terms integrate exactly: with $H(t)=\\log t\\log\\log t-\\log t+B\\log t+2/\\log^2t$ one has $H'$ equal to the main integrand, verified by `HasDerivAt` and `integral_eq_sub_of_hasDerivAt`. The total error is $2/\\log^2b+6/\\log^2(a-1)$, which is at most $0.3415$ for $a\\ge128$ using $\\log127\\ge4.84$ (from $\\log128=7\\log2$ and $1-1/y\\le\\log y$); and $\\log a-\\log(a-1)\\le1/127$. The total is at most $0.3494\\le9/25$. The threshold $128$ is forced by the constant $4$ of the Mertens bound.\n\n**Use.** It is the large range of [Halberstam-Richert (3.2)](p2m:theorem/f23a2a7e-6e5b-5965-bb78-24bb817daa21); the range $b<128$ is [p245d_hr_finite](p2m:theorem/3fa9c2bf-9654-5cd9-84b6-f580df9137c0).\n\n**Credit.** The inequality is Halberstam and Richert's (3.2) in H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974, used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The explicit Mertens bound is the platform theorem `TaoFivePrimes.mawia_reciprocal_sum_bound` (a form of Mertens' theorem, cf. Iwaniec-Kowalski (2.15) in H. Iwaniec and E. Kowalski, *Analytic Number Theory*, AMS Colloquium Publications 53, 2004). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245d_hr_asymptotic"
+}

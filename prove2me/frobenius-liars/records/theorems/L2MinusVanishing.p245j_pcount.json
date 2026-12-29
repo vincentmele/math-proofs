@@ -1,0 +1,21 @@
+{
+ "theorem_id": "5c48379d-8142-538b-a2f7-c1a9dbd7a206",
+ "theorem_name": "L2MinusVanishing.p245j_pcount",
+ "theorem_title": "Primes in a class modulo M above the square root",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245j_pcount :\n    ∃ x₁ : ℝ, ∀ (x Y : ℝ) (M c : ℕ), x₁ ≤ x → 1 ≤ M → (M : ℝ) ≤ Real.log x → Nat.Coprime c M →\n      x ^ (3 / 5 : ℝ) ≤ Y → Y ≤ x →\n        Y / (4 * (Nat.totient M : ℝ) * Real.log x) ≤\n          (((Finset.Icc 1 ⌊Y⌋₊).filter\n            (fun P : ℕ => P.Prime ∧ Real.sqrt x < P ∧ P ≡ c [MOD M])).card : ℝ) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "There is $x_1$ such that for $x\\ge x_1$, every modulus $1\\le M\\le\\log x$, every class $c$ prime to $M$ and every $Y$ with $x^{3/5}\\le Y\\le x$, the number of primes $P\\equiv c\\pmod M$ with $\\sqrt x<P\\le Y$ is at least $Y/(4\\varphi(M)\\log x)$. (Lemma 4.5 with $A=3$: $\\pi(Y;M,c)-\\pi(\\sqrt x;M,c)\\ge(\\mathrm{li}\\,Y-\\mathrm{li}\\sqrt x)/\\varphi(M)-O(Y/\\log^3x)$, $\\mathrm{li}\\,Y-\\mathrm{li}\\sqrt x\\ge(Y-\\sqrt x)/\\log Y\\ge Y/(2\\log x)$, and $\\varphi(M)\\le M\\le\\log x$ makes the error negligible.)",
+ "created_at": "2026-12-27T03:20:00.594872+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Theorems.Thm_L2MinusVanishing_lemma_4_5_siegel_walfisz_pi",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.prop_5_3_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

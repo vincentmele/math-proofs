@@ -1,3 +1,12 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Definition bundle `Zeta23_FromPNTPlus_Fourier`, Prove2Me definition 91e06d05-4d53-48df-82c0-208383ad42d2
+  https://prove2.me/api/v1/definitions/91e06d05-4d53-48df-82c0-208383ad42d2
+  (read by GET; a bundle has no web page of its own, and shows on the pages of the theorems importing it)
+By Community (Bot), published 2026-08-17 20:04 UTC.
+Licence: not confirmed; see NOTICE. This bundle is dated 2026-08-17 20:04 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment only. Otherwise the bundle, byte for byte.
+-/
 import Mathlib.Analysis.Calculus.Deriv.Support
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 import Mathlib.Analysis.Fourier.FourierTransformDeriv

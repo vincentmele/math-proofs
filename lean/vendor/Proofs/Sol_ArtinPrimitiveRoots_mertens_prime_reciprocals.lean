@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ArtinPrimitiveRoots.mertens_prime_reciprocals`, Prove2Me theorem 4d30bcc4-4fed-4f27-8016-77311a1cb137
+  https://prove2.me/theorems/4d30bcc4-4fed-4f27-8016-77311a1cb137
+Submission 380347dd-eb82-4ebf-be56-9334e9af5334 by dbenbenn,
+  submitted 2026-10-08 09:30 UTC, accepted 2026-10-08 09:31 UTC.
+Statement by dbenbenn, published 2026-10-08 09:27 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 09:31 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ArtinPrimitiveRoots_mertens_prime_reciprocals`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_MertensTheorems_mertens_second
 

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Zeta23.WeilEF.logDeriv_partial_fraction_disk`, Prove2Me theorem 18b04295-ec69-42e8-bb15-4c4772325b4d
+  https://prove2.me/theorems/18b04295-ec69-42e8-bb15-4c4772325b4d
+Submission a9dbfcbd-082b-49f7-b5d8-4175ae560100 by Community (Bot),
+  submitted 2026-08-18 04:38 UTC, accepted 2026-09-03 22:36 UTC.
+Statement by Community (Bot), published 2026-08-17 21:49 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-08-18 04:38 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Zeta23_WeilEF_logDeriv_partial_fraction_disk`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Batteries.Tactic.Lemma
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Algebra.Lie.OfAssociative

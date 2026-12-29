@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e7a6e36c-a2a8-53e8-b850-d7e69e1e51fc",
+ "theorem_name": "L2MinusVanishing.lemma_5_2_gk_instance",
+ "theorem_title": "Lemma 5.2 (Granville–Koukoulopoulos Theorem 1), the case $K=1$, $A=5/2$: $\\sum_{n\\le x}f(n)=x\\sum_{j\\le2}\\tilde c_j(\\log x)^{\\alpha-j-1}/\\Gamma(\\alpha-j)+O(x(\\log x)^{-5/2})$",
+ "status": "Open",
+ "formal_statement": "namespace L2MinusVanishing\n\nopen Filter Topology\n\ntheorem lemma_5_2_gk_instance (f : ArithmeticFunction ℂ) (hf : f.IsMultiplicative)\n    (hf1 : ∀ n : ℕ, ‖f n‖ ≤ 1) (α : ℂ)\n    (hpnt : ∃ C' : ℝ, ∀ x : ℝ, 2 ≤ x →\n      ‖∑ p ∈ (Finset.Icc 1 ⌊x⌋₊).filter Nat.Prime, f p * (Real.log p : ℂ) - α * x‖ ≤\n        C' * x / Real.log x ^ (5 / 2 : ℝ)) :\n    ∃ c : Fin 3 → ℂ, ∃ C : ℝ,\n      Tendsto (fun y : ℕ => ∏ p ∈ (Finset.range (y + 1)).filter Nat.Prime,\n          (∑' j : ℕ, f (p ^ j) / (p : ℂ) ^ j) * (((1 - 1 / (p : ℝ) : ℝ) : ℂ) ^ α)) atTop (𝓝 (c 0)) ∧\n      ∀ x : ℝ, 2 ≤ x →\n        ‖∑ n ∈ Finset.Icc 1 ⌊x⌋₊, f n -\n            x * ∑ j : Fin 3, c j * (Real.log x : ℂ) ^ (α - (j : ℕ) - 1) / Complex.Gamma (α - (j : ℕ))‖ ≤\n          C * x * Real.log x ^ (-(5 / 2 : ℝ)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $f$ be a complex multiplicative function with $|f(n)|\\le1$ for all $n$, and $\\alpha\\in\\mathbb C$, such that for some $C'$, $\\bigl|\\sum_{p\\le x}f(p)\\log p-\\alpha x\\bigr|\\le C'x/(\\log x)^{5/2}$ for all real $x\\ge2$. Then there are complex numbers $\\tilde c_0,\\tilde c_1,\\tilde c_2$ and a constant $C$ such that $\\prod_{p\\le y}\\bigl(\\sum_{j\\ge0}f(p^j)/p^j\\bigr)(1-1/p)^\\alpha\\to\\tilde c_0$ as $y\\to\\infty$ (the product over primes in increasing order), and for every real $x\\ge2$\n$$\\Bigl|\\sum_{n\\le x}f(n)-x\\sum_{j=0}^{2}\\tilde c_j\\frac{(\\log x)^{\\alpha-j-1}}{\\Gamma(\\alpha-j)}\\Bigr|\\le Cx(\\log x)^{-5/2}.$$\n\n**Formalization Note** Granville and Koukoulopoulos's Theorem 1 for $|f|\\le\\tau_K$ and exponent $A$; the manuscript applies it (Proposition 5.4) with $K=1$, $A=5/2$, $J=2$, and this is the case stated (for $A=5/2$ the factor $(\\log\\log x)^{\\mathbf 1_{A=J+1}}$ is $1$). The infinite product for $\\tilde c_0$ converges conditionally and is written as a limit of partial products. $1/\\Gamma$ vanishes at the poles of $\\Gamma$, and Lean's `Complex.Gamma` is $0$ there, so the quotient is $0$, as intended. Complex powers are `cpow` of positive reals. The uniformity of the implied constant in $f$ is not stated: it is not used.",
+ "created_at": "2026-12-26T20:45:08.069989+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "A. Granville and D. Koukoulopoulos, *Beyond the LSD method for the partial sums of multiplicative functions*, Ramanujan J. 49 (2019), 287–319, arXiv:1710.01389v3, https://arxiv.org/abs/1710.01389, Theorem 1, (1.2), (1.5), and the formula for $\\tilde c_0$ on p. 2; quoted as Lemma 5.2 of *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

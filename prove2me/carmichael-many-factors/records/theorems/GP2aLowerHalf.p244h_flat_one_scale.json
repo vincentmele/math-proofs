@@ -1,0 +1,20 @@
+{
+ "theorem_id": "7cd3fade-1c33-5d23-a4e1-9cbd0ca5748f",
+ "theorem_name": "GP2aLowerHalf.p244h_flat_one_scale",
+ "theorem_title": "Theorem 1.5 with the Carmichael function bounded",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244h_flat_one_scale (hGRH : ABCarmichael.GRHStatement) (B : ℝ) (hB : 2 < B) (hVS : VS B)\n    (τ : ℝ) (hτ : 0 < τ) (β : ℝ) (hβ : 0 < β) (ε : ℝ) (hε : 0 < ε) :\n    ∃ Ystar : ℝ, ∀ Y : ℝ, Ystar ≤ Y → ∀ R : ℕ,\n      Real.log Y ^ (B - 1 + τ) ≤ (R : ℝ) → (R : ℝ) ≤ Real.log Y ^ (1 / τ) →\n        Y ^ ((1 - 1 / B - ε) * R) ≤\n          ({n : ℕ | ABCarmichael.IsABCarmichael 1 1 n ∧ n.primeFactors.card = R ∧ (n : ℝ) ≤ Y ^ R ∧\n            (carmLambda n : ℝ) ≤ (Y ^ R) ^ β}.ncard : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Theorem 1.5 (the count at one scale) for the integers with small Carmichael function. Assume GRH, $B>2$ and $\\mathrm{VS}(B)$. For $\\tau>0$, $\\beta>0$ and $\\varepsilon>0$ there is $Y^*$ such that for every real $Y\\ge Y^*$ and every integer $R$ with $(\\log Y)^{B-1+\\tau}\\le R\\le(\\log Y)^{1/\\tau}$, the number of Carmichael numbers $n\\le Y^R$ with exactly $R$ prime factors and $\\lambda(n)\\le (Y^R)^{\\beta}$ is at least $Y^{(1-1/B-\\varepsilon)R}$. Proof: Theorem 6.5 with $\\lambda(n)\\le D$ (the previous child) at $\\varepsilon'=\\min(\\varepsilon,\\beta,\\frac14)$ at admissible scales (Lemma 6.3); and $D\\le Y^{\\beta R}$ for large $Y$ since $\\log D\\le C_\\pi\\lambda^{B}+\\kappa\\lambda$ (Lemma 6.4(d)), $8\\kappa\\le\\varepsilon' R\\,$ (U6) and $R\\lambda\\ge\\lambda^{B+\\tau}$.",
+ "created_at": "2026-12-27T13:04:28.571396+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.small_lambda_lower_U`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

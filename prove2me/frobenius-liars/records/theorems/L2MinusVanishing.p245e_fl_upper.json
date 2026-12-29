@@ -1,0 +1,21 @@
+{
+ "theorem_id": "452beff1-7e5f-51d5-92eb-bc5ad5b535e7",
+ "theorem_name": "L2MinusVanishing.p245e_fl_upper",
+ "theorem_title": "The upper-bound sieve under the hypotheses of the fundamental lemma (Halberstam-Richert Theorem 2.2, general form)",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_fl_upper (κ α A₁ A₂ A₀' U : ℝ) (C₀ K : ℝ → ℝ)\n    (hκ : 0 < κ) (hα : 0 < α) (hα1 : α ≤ 1) (hA₁ : 1 ≤ A₁) (hA₂ : 1 ≤ A₂) (hA₀' : 1 ≤ A₀')\n    (hU : 1 ≤ U) :\n    ∃ B : ℝ, ∀ (A : Multiset ℤ) (P : Set ℕ) (ω : ℕ → ℝ) (X L : ℝ),\n      1 < X → 1 ≤ L → VanishesOff P ω → Omega1 ω A₁ → Omega2 ω κ A₂ → CondR0 A P ω X L A₀' →\n      (∀ U' : ℝ, 1 ≤ U' → 0 < C₀ U' ∧ CondR1 A P ω X κ α U' (C₀ U') (K U')) →\n      ∀ z : ℝ, 2 ≤ z → z ≤ X →\n        (siftedCount A P z : ℝ) ≤ B * (X * sieveW ω z) * (1 + L * Real.log X ^ (-U)) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Under the hypotheses of Lemma 4.2 ($(\\Omega_1)$, $(\\Omega_2(\\kappa))$, $(R_0)$ with constants $L,A_0'$, and $(R_1(\\kappa,\\alpha))$ at every $U'\\ge1$ with constants $C_0(U'),K(U')$): there is $B$, depending only on $\\kappa,\\alpha,A_1,A_2,A_0',U,C_0,K$, such that $S(\\mathcal A;\\mathfrak P,z)\\le BXW(z)(1+L\\log^{-U}X)$ for $2\\le z\\le X$. Proof: Selberg's sieve with level $y\\approx X^{\\alpha/2}$ (the platform theorem `SelbergSieve.selberg_bound_simple`), Rankin's trick for the main term, Cauchy's inequality with $(R_0)$ and $(R_1)$ at a suitable $U'$ for the remainder, and the comparison of $W(z)$ with $W(z')$ for $z'\\ge X^{\\alpha/(2Y)}$; the range $X<X_0$ by $(R_0)$ at $d=1$.",
+ "created_at": "2026-12-27T01:35:05.864009+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.lemma_4_2_fundamental_lemma`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

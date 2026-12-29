@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.p212d_main_term`, Prove2Me theorem a85086ab-5c96-58bc-b71b-f33ae7134998
+  https://prove2.me/theorems/a85086ab-5c96-58bc-b71b-f33ae7134998
+Submission c5a0ca88-0777-4b91-9c31-18d187016e1d by vincentmele,
+  submitted 2026-12-25 00:46 UTC, accepted 2026-12-25 00:47 UTC.
+Statement by vincentmele, published 2026-12-25 00:34 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 00:47 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_p212d_main_term`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "afde1476-ed80-5a41-a45a-4fbf786c5eff",
+ "theorem_name": "GP2aLowerHalf.central_binomial_lower",
+ "theorem_title": "Lemma 2.3(ii): $\\binom{k}{\\lfloor k/2\\rfloor}\\ge2^{k}/(k+1)$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem central_binomial_lower (k : ℕ) :\n    (2 : ℝ) ^ k / ((k : ℝ) + 1) ≤ (k.choose (k / 2) : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "For every integer $k\\ge0$,\n$$\\binom{k}{\\lfloor k/2\\rfloor}\\ \\ge\\ \\frac{2^{k}}{k+1}.$$\n\nThe central binomial coefficient is the largest of the $k+1$ coefficients in row $k$ of Pascal's triangle. In the source it bounds below the probability that a random subset of $\\kappa$ correction primes, each taken with probability $\\frac12$, has exactly $\\lfloor\\kappa/2\\rfloor$ elements.\n\n**Formalization Note** $\\lfloor k/2\\rfloor$ is the natural-number division `k / 2`; both sides are real numbers.",
+ "created_at": "2026-12-26T21:04:05.265483+00:00",
+ "vote_count": 0,
+ "tags": [
+  "binomial-coefficients",
+  "combinatorics"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Lemma 2.3(ii), p. 9 (quoted there from Lemma 3.1 of the author's Conjecture 2b paper).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.p186cu_Hbad`, Prove2Me theorem 45207e58-84b7-5430-8da2-7617cfbff61f
+  https://prove2.me/theorems/45207e58-84b7-5430-8da2-7617cfbff61f
+Statement by vincentmele, published 2026-12-23 07:12 UTC.
+Proof used: accepted submission b1257e1c-cfdd-4403-a6b3-fe3570fc2f63 by vincentmele,
+  submitted 2026-12-23 07:14 UTC, accepted 2026-12-23 07:16 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_p186cu_Hbad.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-23 07:12 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_p186cu_Hbad`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

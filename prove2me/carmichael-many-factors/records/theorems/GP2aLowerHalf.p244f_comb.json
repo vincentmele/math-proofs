@@ -1,0 +1,20 @@
+{
+ "theorem_id": "f012d4c9-34ee-50a2-aa5f-d9ca2f1a336f",
+ "theorem_name": "GP2aLowerHalf.p244f_comb",
+ "theorem_title": "The primes, the squarefreeness and the recovery of the parts of a product of passengers, controllers and correction primes",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244f_comb (Y : ℝ) {κ : ℕ} (qs : Fin κ → ℕ) (hqs : Function.Injective qs)\n    (hqp : ∀ j, (qs j).Prime) (hqY : ∀ j, (qs j : ℝ) ≤ Y) (P' P₁ : Finset ℕ)\n    (hP' : ∀ p ∈ P', p.Prime ∧ (p : ℝ) ≤ Y) (hP₁ : ∀ p ∈ P₁, p.Prime ∧ Y < (p : ℝ))\n    (hdisj : ∀ j, qs j ∉ P') (B₁ B : Finset ℕ) (I : Finset (Fin κ)) (hB₁ : B₁ ⊆ P₁) (hB : B ⊆ P') :\n    ((∏ p ∈ B₁, p) * ((∏ p ∈ B, p) * ∏ j ∈ I, qs j)).primeFactors = B₁ ∪ B ∪ I.image qs ∧\n    Squarefree ((∏ p ∈ B₁, p) * ((∏ p ∈ B, p) * ∏ j ∈ I, qs j)) ∧\n    ((∏ p ∈ B₁, p) * ((∏ p ∈ B, p) * ∏ j ∈ I, qs j)).primeFactors.card = B₁.card + B.card + I.card ∧\n    ((∏ p ∈ B₁, p) * ((∏ p ∈ B, p) * ∏ j ∈ I, qs j)).primeFactors ∩ P₁ = B₁ ∧\n    ((∏ p ∈ B₁, p) * ((∏ p ∈ B, p) * ∏ j ∈ I, qs j)).primeFactors ∩ P' = B ∧\n    ((∏ p ∈ B₁, p) * ((∏ p ∈ B, p) * ∏ j ∈ I, qs j)).primeFactors.filter (fun p => p ∉ P₁ ∧ p ∉ P') =\n      I.image qs ∧\n    ∀ p ∈ ((∏ p ∈ B₁, p) * ((∏ p ∈ B, p) * ∏ j ∈ I, qs j)).primeFactors, p ∉ P₁ → (p : ℝ) ≤ Y := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $Y$ be real, $q_1,\\dots,q_\\kappa$ distinct primes at most $Y$, $P'$ a set of primes at most $Y$ not containing any $q_j$, and $P_1$ a set of primes larger than $Y$. For $B_1\\subseteq P_1$, $B\\subseteq P'$ and $I\\subseteq\\{1,\\dots,\\kappa\\}$ let $n=\\prod_{p\\in B_1}p\\cdot\\prod_{p\\in B}p\\cdot\\prod_{j\\in I}q_j$. Then the set of prime factors of $n$ is the disjoint union $B_1\\cup B\\cup\\{q_j:j\\in I\\}$, $n$ is squarefree with exactly $|B_1|+|B|+|I|$ prime factors, its prime factors in $P_1$ are exactly $B_1$, those in $P'$ are exactly $B$, those in neither are exactly the $q_j$ with $j\\in I$, and every prime factor of $n$ outside $P_1$ is at most $Y$. In particular $n$ determines $(B_1,B,I)$. (This is the injectivity of step 4 of the proof of Proposition 8.1 and of the proof of Proposition 8.2.)",
+ "created_at": "2026-12-27T12:58:38.011674+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.two_scales_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

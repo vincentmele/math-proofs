@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.p210c_few`, Prove2Me theorem cf464f8b-4b6d-52cb-8f40-0eb0a7d04ea2
+  https://prove2.me/theorems/cf464f8b-4b6d-52cb-8f40-0eb0a7d04ea2
+Submission 54020203-feef-4d9a-9586-e7b1406acae3 by vincentmele,
+  submitted 2026-12-24 17:07 UTC, accepted 2026-12-24 17:08 UTC.
+Statement by vincentmele, published 2026-12-24 17:03 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:08 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_p210c_few`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ACarmichael_card_large_prime_divisors
 open Real Filter

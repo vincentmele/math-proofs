@@ -1,0 +1,20 @@
+{
+ "theorem_id": "0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7",
+ "theorem_name": "L2MinusVanishing.lemma_5_1_family_qmP",
+ "theorem_title": "Lemma 5.1: for $m\\in\\langle\\mathcal P_w\\rangle$, $m\\equiv1\\ (4)$, and a prime $P>M$ with $P\\equiv a(qm)^{-1}\\ (M)$, the number $n=qmP$ is composite, $n\\equiv1\\ (12)$ and $L_2^-(n)\\ne0$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_5_1_family_qmP :\n    ∃ w₀ : ℝ, ∀ w : ℝ, w₀ ≤ w → 5 ≤ w → ∀ m P : ℕ, m ∈ genBy (PwSet w) → m % 4 = 1 → P.Prime →\n      Mw w < P → InAw w (qw w * m * P) →\n        (1 < qw w * m * P ∧ ¬ (qw w * m * P).Prime) ∧ (qw w * m * P) % 12 = 1 ∧\n          L2minus (qw w * m * P) ≠ 0 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "A **liar of Jacobi symbol $-1$** for a natural number $n$ is an integer pair $(a,b)$ such that the discriminant $\\Delta=a^2-4b$ of $f=x^2+ax+b$ (`Polynomial.discr`) has Jacobi symbol $(\\Delta\\mid n)=-1$ and $n$ is a Frobenius pseudoprime with respect to $f$ in Grantham's sense (`WilliamsClasses.FrobeniusPseudoprime`: $n$ is not prime, $n$ is odd, $n>1$, $\\gcd(n,f(0)\\Delta)=1$, and Grantham's factorization, Frobenius and Jacobi conditions hold over $\\mathbb Z/n\\mathbb Z$). $L_2^-(n)$ (`L2minus n`) is the number of liars $(a,b)$ with $0\\le a,b<n$, that is, of liars $f$ over $\\mathbb Z/n\\mathbb Z$. For real $w\\ge5$ let $Q_w=[5,w]$ be the set of primes $\\ell$ with $5\\le\\ell\\le w$ (`Qw`), $P_w=\\prod_{\\ell\\in Q_w}\\ell$ (`Pw`), $M=24P_w$ (`Mw`), $q$ the least prime with $q\\equiv21\\pmod{40}$ and $q>w$ (`qw`), $\\mathcal P_w$ the set of primes $p\\nmid M$, $p\\ne q$, with $p\\equiv1\\pmod4$ or $p\\equiv\\pm1\\pmod\\ell$ for some $\\ell\\in Q_w$ (`PwSet`), $\\mathfrak B_w$ the set of primes $p\\nmid M$ with $p\\equiv3\\pmod4$ and $\\ell\\nmid p^2-1$ for every $\\ell\\in Q_w$ (`Bw`), $\\langle\\mathcal P_w\\rangle$ the positive integers all of whose prime factors lie in $\\mathcal P_w$ (`genBy`), $a$ the class modulo $M$ with $a\\equiv13\\pmod{24}$ and $a\\equiv-1\\pmod\\ell$ for every $\\ell\\in Q_w$ (`InAw`), and $V_{Q_w}=\\prod_{\\ell\\in Q_w}(1-2/(\\ell-1))$ (`VR`). There is an absolute $w_0$ such that for every real $w\\ge w_0$ (and $w\\ge5$): if $m\\in\\langle\\mathcal P_w\\rangle$ with $m\\equiv1\\pmod4$, and $P$ is a prime with $P>M$ and $qmP\\equiv a\\pmod M$, then $n=qmP$ is composite, $n\\equiv1\\pmod{12}$ and $L_2^-(n)\\ne0$.\n\n**Formalization Note** \"$P\\equiv a(qm)^{-1}\\pmod M$\" is written $qmP\\equiv a\\pmod M$ (equivalent, $qm$ being prime to $M$), and \"$\\equiv a\\pmod M$\" through the residues modulo $24$ and modulo each $\\ell\\in Q_w$ (`InAw`). The standing assumption \"$w\\ge w_0$, an absolute constant\" of Section 5.1 (which places $q$ in $(w,2w]$) is the threshold $w_0$.",
+ "created_at": "2026-12-27T02:49:18.025586+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Section 5.1, Lemma 5.1.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

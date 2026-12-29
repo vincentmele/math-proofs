@@ -1,0 +1,20 @@
+{
+ "theorem_id": "d5bc783e-96bf-5592-a22e-15ef50d5498b",
+ "theorem_name": "GP2aLowerHalf.hypothesisU_VS",
+ "theorem_title": "Proposition 5.2: Hypothesis U implies $\\mathrm{VS}(B)$ for every $B>2$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem hypothesisU_VS (hU : HypothesisU) (B : ℝ) (hB : 2 < B) : VS B := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume Pollack's Hypothesis U. Then for every real $B>2$ the hypothesis $\\mathrm{VS}(B)$ holds: for every $c>0$ there is $Y(c)$ such that\n$$|\\mathcal S(Y,(\\log Y)^{B})|\\ge Y^{1-1/B-c}\\qquad\\text{for every real }Y\\ge Y(c).$$\n\nThis is how Hypothesis U enters the mission: only its lower bound is used, with $x=Y$ (the size of the prime factors) and $y=(\\log Y)^{B}$.\n\n**Formalization Note** `HypothesisU` and `VS` are the bundle's definitions (Hypothesis U in its two-sided form).",
+ "created_at": "2026-12-26T21:08:39.9092+00:00",
+ "vote_count": 0,
+ "tags": [
+  "number-theory",
+  "smooth-numbers"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Proposition 5.2, p. 13. Hypothesis U: P. Pollack, *Small values of Carmichael's $\\lambda$-function*, preprint, arXiv:2606.19132v1 (17 June 2026), p. 3, https://arxiv.org/abs/2606.19132.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

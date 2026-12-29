@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.counterexample_of_cubic_class`, Prove2Me theorem a2142835-0c67-5f1c-bfa5-228c182ec228
+  https://prove2.me/theorems/a2142835-0c67-5f1c-bfa5-228c182ec228
+Submission 87199528-bad1-47ab-914d-0b425a16843a by vincentmele,
+  submitted 2026-12-24 16:46 UTC, accepted 2026-12-24 16:47 UTC.
+Statement by vincentmele, published 2026-12-24 16:24 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 16:47 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_counterexample_of_cubic_class`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

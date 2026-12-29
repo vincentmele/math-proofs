@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.frobenius_type_properties`, Prove2Me theorem be77a6ae-7609-53a9-9aae-11c1aaf50b23
+  https://prove2.me/theorems/be77a6ae-7609-53a9-9aae-11c1aaf50b23
+Submission 036e71bb-973f-412a-a93b-a26baf8b3d83 by vincentmele,
+  submitted 2026-12-24 16:47 UTC, accepted 2026-12-24 17:00 UTC.
+Statement by vincentmele, published 2026-12-24 16:23 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:00 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_frobenius_type_properties`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

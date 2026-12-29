@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `HigherCarmichael.p210e_select`, Prove2Me theorem a4a2a08c-6464-579c-a95c-fd77aef0183c
+  https://prove2.me/theorems/a4a2a08c-6464-579c-a95c-fd77aef0183c
+Statement by vincentmele, published 2026-12-24 17:08 UTC.
+Proof used: accepted submission ec6fb2bd-0951-46fa-8a36-3e79a326605e by vincentmele,
+  submitted 2026-12-24 17:08 UTC, accepted 2026-12-24 17:09 UTC;
+  its module is `vendor/Proofs/Sol_HigherCarmichael_p210e_select.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-24 17:08 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_HigherCarmichael_p210e_select`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import P2MRelease.Close
 import Proofs.Sol_HigherCarmichael_p210e_select

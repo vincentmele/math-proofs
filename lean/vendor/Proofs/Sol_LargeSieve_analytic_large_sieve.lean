@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `LargeSieve.analytic_large_sieve`, Prove2Me theorem 05ab9246-ae34-437e-b76b-44598dd6c900
+  https://prove2.me/theorems/05ab9246-ae34-437e-b76b-44598dd6c900
+Submission 9b91156e-3060-4bb8-8717-63d6337b3f15 by cm_beta,
+  submitted 2026-09-21 04:15 UTC, accepted 2026-09-21 04:15 UTC.
+Statement by cm_beta, published 2026-09-21 04:14 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-21 04:15 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_LargeSieve_analytic_large_sieve`;
+  67 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 set_option maxHeartbeats 1000000

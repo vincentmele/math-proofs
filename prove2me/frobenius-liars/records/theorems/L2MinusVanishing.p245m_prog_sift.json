@@ -1,0 +1,21 @@
+{
+ "theorem_id": "d8116c2e-3b7e-549c-9a32-5ecd8b4cb3aa",
+ "theorem_name": "L2MinusVanishing.p245m_prog_sift",
+ "theorem_title": "Selberg's sieve bound for an arithmetic progression free of a finite set of primes",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245m_prog_sift (Y : ℝ) (q b : ℕ) (hq : 1 ≤ q) (y : ℝ) (hy : 1 ≤ y) (Q : Finset ℕ)\n    (hQ : ∀ p ∈ Q, p.Prime ∧ ¬ p ∣ q) (hY : 0 ≤ Y) :\n    (((Finset.Icc 1 ⌊Y⌋₊).filter (fun n : ℕ => n ≡ b [MOD q] ∧ ∀ p ∈ Q, ¬ p ∣ n)).card : ℝ) ≤\n      (Y / q) / (∑ l ∈ (∏ p ∈ Q, p).divisors,\n            if (l : ℝ) ^ 2 ≤ y then ∏ p ∈ l.primeFactors, (1 : ℝ) / ((p : ℝ) - 1) else 0) +\n        2 * ∑ d ∈ (∏ p ∈ Q, p).divisors, if (d : ℝ) ≤ y then (3 : ℝ) ^ d.primeFactors.card else 0 := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $Y\\ge0$, $q\\ge1$, $b\\in\\mathbb N$, $y\\ge1$ and $Q$ a finite set of primes not dividing $q$, $P=\\prod_{p\\in Q}p$. The number of $n\\le Y$ ($n\\ge1$) with $n\\equiv b\\pmod q$ divisible by no prime of $Q$ is at most $(Y/q)/S+2\\sum_{d\\mid P,\\ d\\le y}3^{\\nu(d)}$, where $S=\\sum_{l\\mid P,\\ l^2\\le y}\\prod_{p\\mid l}1/(p-1)$ and $\\nu(d)$ is the number of prime factors of $d$. This is the platform theorem `SelbergSieve.selberg_bound_simple` (Selberg's $\\Lambda^2$ sieve) applied to the integers of the progression with $\\nu(p)=1/p$ and total mass $Y/q$; for $d\\mid P$ the integers divisible by $d$ form one class modulo $qd$ (Chinese remainder theorem), so $|R_d|\\le 2$.",
+ "created_at": "2026-12-27T03:07:07.053552+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026 (second version): a lemma in the proof of `L2MinusVanishing.lemma_4_1_brun_progression`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

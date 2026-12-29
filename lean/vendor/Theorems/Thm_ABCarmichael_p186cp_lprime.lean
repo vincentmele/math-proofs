@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ABCarmichael.p186cp_lprime`, Prove2Me theorem f20b228e-4097-51ba-b159-930f84624ef8
+  https://prove2.me/theorems/f20b228e-4097-51ba-b159-930f84624ef8
+Statement by vincentmele, published 2026-12-23 04:46 UTC.
+Proof used: accepted submission 08165465-fdff-4529-b051-24b72c150c84 by vincentmele,
+  submitted 2026-12-23 04:54 UTC, accepted 2026-12-23 04:55 UTC;
+  its module is `vendor/Proofs/Sol_ABCarmichael_p186cp_lprime.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-12-23 04:46 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ABCarmichael_p186cp_lprime`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import P2MRelease.Close

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4ec79cee-89f6-5a08-b390-be76e4acef25",
+ "theorem_name": "GP2aLowerHalf.count_at_one_scale",
+ "theorem_title": "Theorem 1.5: the count at one scale, under GRH and $\\mathrm{VS}(B)$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem count_at_one_scale (hGRH : ABCarmichael.GRHStatement) (B : ℝ) (hB : 2 < B) (hVS : VS B)\n    (τ : ℝ) (hτ : 0 < τ) (ε : ℝ) (hε : 0 < ε) :\n    ∃ Ystar : ℝ, ∀ Y : ℝ, Ystar ≤ Y → ∀ R : ℕ,\n      Real.log Y ^ (B - 1 + τ) ≤ (R : ℝ) → (R : ℝ) ≤ Real.log Y ^ (1 / τ) →\n        Y ^ ((1 - 1 / B - ε) * R) ≤ ((ABCarmichaelOmega.exactOmegaSet 1 1 1 1 1 Y R).ncard : ℝ) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume GRH. Let $B>2$, and suppose that $\\mathrm{VS}(B)$ holds. Let $\\tau>0$ and $\\varepsilon>0$. There is $Y_{*}$ such that for every real $Y\\ge Y_{*}$ and every integer $R$ with\n$$(\\log Y)^{B-1+\\tau}\\le R\\le(\\log Y)^{1/\\tau}$$\nwe have $|\\mathcal N_R(Y)|\\ge Y^{(1-1/B-\\varepsilon)R}$, where $\\mathcal N_R(Y)$ is the set of squarefree integers $n$ with exactly $R$ prime factors such that $\\sqrt Y<p\\le Y$ and $p-1\\mid n-1$ for every prime $p\\mid n$.\n\nFor $R\\ge2$ every element of $\\mathcal N_R(Y)$ is a Carmichael number with exactly $R$ prime factors, at most $Y^{R}$; both goals come from this count with $Y=x^{1/k}$.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. $\\mathcal N_R(Y)$ is `ABCarmichaelOmega.exactOmegaSet 1 1 1 1 1 Y R`; $\\mathrm{VS}(B)$ is the bundle's `VS B`. As in the source, the range of $R$ is empty for large $Y$ when $\\tau(B-1+\\tau)>1$; the proof of Theorem 1.4 uses a $\\tau$ for which it is not.",
+ "created_at": "2026-12-26T21:15:48.09116+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Theorem 1.5, p. 4.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

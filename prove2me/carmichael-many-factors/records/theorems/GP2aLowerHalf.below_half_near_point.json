@@ -1,0 +1,21 @@
+{
+ "theorem_id": "5c8e6b08-a72b-5274-8baa-2dc08e656389",
+ "theorem_name": "GP2aLowerHalf.below_half_near_point",
+ "theorem_title": "Proof of Theorem 1.8, near a point: $C_k(x)\\ge x^{(3\\nu-1)/(2\\nu)-\\varepsilon}$ for $\\nu_k(x)$ near $\\nu_0\\in(\\frac13,\\frac12]$, under GRH and U",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem below_half_near_point (hGRH : ABCarmichael.GRHStatement) (hU : HypothesisU)\n    (ν₀ : ℝ) (hν₀ : ν₀ ∈ Set.Ioc (1 / 3) (1 / 2)) (ε : ℝ) (hε : 0 < ε) :\n    ∃ a b : ℝ, a < ν₀ ∧ ν₀ < b ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ k : ℕ, nu k x ∈ Set.Ioo a b →\n      x ^ ((3 * nu k x - 1) / (2 * nu k x) - ε) ≤ carmichaelCount k x := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Assume GRH and Pollack's Hypothesis U. Let $\\frac13<\\nu_0\\le\\frac12$ and $\\varepsilon>0$. Then there are $a<\\nu_0<b$ and $x_0$ such that\n$$C_k(x)\\ge x^{(3\\nu_k(x)-1)/(2\\nu_k(x))-\\varepsilon}$$\nfor every real $x\\ge x_0$ and every integer $k$ with $a<\\nu_k(x)<b$.\n\nThe construction at two scales of Section 8.5 of the source, with supplies $\\mathcal S(Y_2,y)$ of controllers ($\\mathrm{VS}(B_2)$, $B_2$ close to $2$, by Proposition 5.2) and $\\mathcal S(Y_1,y_1)$ of passengers ($\\mathrm{VS}(B_1)$ with $1<B_1<2$, by Proposition 5.3). This is the step \"it suffices to treat a neighbourhood of a point $\\nu_0$\" of the source's proof: with Lemma 8.3 (the milestone `compactness_uniform`) it gives the theorem on every compact set; the interval $(a,b)$ and the threshold $x_0$ are the prover's to choose.\n\n**Formalization Note** GRH is the statement `ABCarmichael.GRHStatement` of the platform bundle `ABCarmichael`: $L(s,\\chi)\\ne0$ for every Dirichlet character $\\chi$ (the trivial character modulo $1$ included) and every $s$ with $\\operatorname{Re}s>\\frac12$, except at the pole $\\chi=1$, $s=1$. It is a hypothesis of this statement, as in the source. Hypothesis U is `HypothesisU` of `Def_GP2aLowerHalf`. $C_k(x)$ is `carmichaelCount k x`: the number of $n\\le x$ with `ABCarmichael.IsABCarmichael 1 1 n` (squarefree, not prime, $n>1$, and $p-1\\mid n-1$ for every prime $p\\mid n$; by Korselt's criterion, exactly the Carmichael numbers) and exactly $k$ distinct prime factors. $\\nu_k(x)$ is `nu k x` $=\\log k/\\log\\log x$; real powers are `Real.rpow`.",
+ "created_at": "2026-12-27T02:21:22.273345+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "grh",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf",
+ "source": "V. Mele, *Carmichael numbers with $(\\log x)^{\\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an unconditional upper bound*, preprint, version of 26 December 2026 (not refereed; no DOI yet), Section 8.5 (proof of Theorem 1.8), pp. 34–35.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

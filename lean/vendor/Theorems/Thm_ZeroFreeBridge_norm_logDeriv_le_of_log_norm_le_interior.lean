@@ -1,3 +1,16 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Theorem `ZeroFreeBridge.norm_logDeriv_le_of_log_norm_le_interior`, Prove2Me theorem e46b601f-53e0-4046-97cf-3a2754f81257
+  https://prove2.me/theorems/e46b601f-53e0-4046-97cf-3a2754f81257
+Statement by Johan Mercedes, published 2026-10-28 07:59 UTC.
+Proof used: accepted submission 978f2304-75bf-4911-95dc-519e94a5be91 by Johan Mercedes,
+  submitted 2026-10-28 07:59 UTC, accepted 2026-10-28 08:02 UTC;
+  its module is `vendor/Proofs/Sol_ZeroFreeBridge_norm_logDeriv_le_of_log_norm_le_interior.lean`.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This statement is dated 2026-10-28 07:59 UTC.)
+Mechanical edits: this comment; two import lines added (`P2MRelease.Close` and the proof module); the
+  single `sorry` replaced by `p2m_close @P2MRelease.sol_ZeroFreeBridge_norm_logDeriv_le_of_log_norm_le_interior`. Otherwise the published
+  preamble and formal statement, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_ZeroFreeBridge_log_branch_of_analytic_nonvanishing
 import P2MRelease.Close

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `DirichletLFunctions.LFunction_center_lower`, Prove2Me theorem 84dc59b8-34b5-47d7-b5ba-c9ec4a9999a4
+  https://prove2.me/theorems/84dc59b8-34b5-47d7-b5ba-c9ec4a9999a4
+Submission a8b83ca4-67d0-4868-bce7-1cece0694259 by cm_beta,
+  submitted 2026-09-21 17:58 UTC, accepted 2026-09-21 17:58 UTC.
+Statement by cm_beta, published 2026-09-21 17:57 UTC.
+Licence: not confirmed; see NOTICE. This proof is dated 2026-09-21 17:58 UTC, before 2026-09-24 15:55 UTC,
+  from when Prove2Me's terms put public contributions under the Apache License 2.0.
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_DirichletLFunctions_LFunction_center_lower`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 
 set_option maxHeartbeats 2000000

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "88d3e365-da12-5a86-a353-03e5295a2b39",
+ "theorem_name": "L2MinusVanishing.thm_1_3_ii_upper",
+ "theorem_title": "Theorem 1.3(ii): $V_1(x)\\ll_cx\\exp(-c(\\log\\log x)^{1/3})$ for every fixed $c<\\kappa_0/2$, in particular for $c=0.9$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem thm_1_3_ii_upper :\n    (∀ c : ℝ, c < kappa0 / 2 → ∃ C x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      (V1count x : ℝ) ≤ C * x * Real.exp (-c * Real.log (Real.log x) ^ (1 / 3 : ℝ))) ∧\n    (∃ C x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      (V1count x : ℝ) ≤ C * x * Real.exp (-(9 / 10) * Real.log (Real.log x) ^ (1 / 3 : ℝ))) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "$Z(x)$ (`Zcount x`) is the number of odd composite $n\\le x$ with $L_2^-(n)=0$; $V_1(x)$ (`V1count x`) is the number of composite $n\\le x$ with $n\\equiv1\\pmod{12}$ and $L_2^-(n)\\ne0$; $V^*(x)$ (`Vstar x`) is the number of odd composite $n\\le x$ with $L_2^-(n)\\ne0$; $\\pi(x;q,a)$ (`piAP x q a`) is the number of primes $p\\le x$ with $p\\equiv a\\pmod q$. Here $x$ is real and $n\\le x$ means $n\\le\\lfloor x\\rfloor$. With $\\kappa_0=9e^{-2\\gamma}\\prod_{\\ell\\ge5}\\ell^2(\\ell-3)/(\\ell-1)^3$ (`kappa0`), the product over primes $\\ell\\ge5$ (an infinite product `tprod`, absolutely convergent), $\\gamma$ being Euler's constant (`Real.eulerMascheroniConstant`): (1) for every real $c<\\kappa_0/2$ there are $C$ and $x_0$ such that $V_1(x)\\le C\\,x\\exp\\bigl(-c(\\log\\log x)^{1/3}\\bigr)$ for all $x\\ge x_0$; (2) there are $C$ and $x_0$ such that $V_1(x)\\le C\\,x\\exp\\bigl(-0.9(\\log\\log x)^{1/3}\\bigr)$ for all $x\\ge x_0$.\n\n**Formalization Note** Part (2) is \"in particular for $c=0.9$\"; it follows from (1) and the milestone $1.8<\\kappa_0<1.81$ (`kappa0_bounds`), whose lower bound is $\\kappa_0/2>0.9$ and whose upper bound gives $c<\\kappa_0/2<1$, which the proof of (1) uses. $(\\log\\log x)^{1/3}$ is a real power, used only for $x\\ge x_0$.",
+ "created_at": "2026-12-26T20:43:48.491053+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "frobenius-pseudoprimes",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026, Theorem 1.3(ii).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "cf29aa34-8807-4737-b5cb-38433ef6bc2c",
+ "theorem_id": "a596f99c-e8e0-5e80-a048-964f35093545",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:04:58.814026+00:00",
+ "updated_at": "2026-12-27T10:41:38.105484+00:00",
+ "accepted_at": "2026-12-27T02:09:03.829879+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** With $\\kappa_0=9e^{-2\\gamma}\\prod_{\\ell\\ge5}\\ell^2(\\ell-3)/(\\ell-1)^3$,\n$$1.8<\\kappa_0<1.81 .$$\n\n**Idea.** Combine rational bounds for $\\gamma$, a finite exact product and a tail estimate; the margins are about $4\\cdot10^{-4}$ relative.\n\n**Proof.** Let $F(\\ell)=\\ell^2(\\ell-3)/(\\ell-1)^3$. By [p245d_euler_gamma](p2m:theorem/23712509-b23d-54d9-9d1a-0e26436b5e02), $0.57703<\\gamma<0.57735$. Lower bound: the product over $\\ell\\ge8192$ is at least $1-3/8190$ (Weierstrass's inequality and the telescoping bound $(3\\ell-1)/(\\ell-1)^3\\le3/(\\ell-2)-3/(\\ell-1)$), the finite product over $\\ell<8192$ exceeds $0.6351$ ([p245d_kappa_prod_lo](p2m:theorem/3bb77d2c-6779-531d-a154-fa63a32d41b6)), and $e^{-2\\gamma}\\ge1/\\exp(0.57735)^2$ with $\\exp(0.57735)\\le1.78132$ (`Real.exp_bound`, $n=10$); the result is about $1.8007>1.8$. Upper bound: the infinite product is at most the product over $\\ell<1024$, which is below $0.636$ ([p245d_kappa_prod_hi](p2m:theorem/83570922-b335-5f49-94ff-d91dcabc0521)), since every omitted factor is below $1$; and $\\exp(1.154)\\ge3.1708$ (`sum_le_exp_of_nonneg`) with $2\\gamma>1.154$; the result is about $1.8053<1.81$. The convergence of the product is [p245d_kappa_multipliable](p2m:theorem/c582f877-436b-5940-8293-9ba58f281163). No `native_decide` is used.\n\n**Children used.** [p245d_euler_gamma](p2m:theorem/23712509-b23d-54d9-9d1a-0e26436b5e02), [p245d_kappa_multipliable](p2m:theorem/c582f877-436b-5940-8293-9ba58f281163), [p245d_kappa_prod_hi](p2m:theorem/83570922-b335-5f49-94ff-d91dcabc0521), [p245d_kappa_prod_lo](p2m:theorem/3bb77d2c-6779-531d-a154-fa63a32d41b6).\n\n**Credit.** The constant $\\kappa_0$ and its role (the admissible exponents $c<\\kappa_0/2$, with $c=0.9$) are from V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Lemma 4.5 and Theorem 1.3(ii). The printed value $1.8020\\ldots$ of the manuscript is not used here; the bounds proved are weaker. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.kappa0_bounds"
+}

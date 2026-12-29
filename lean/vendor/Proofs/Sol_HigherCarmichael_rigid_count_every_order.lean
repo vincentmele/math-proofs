@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.rigid_count_every_order`, Prove2Me theorem 78579370-2fc9-5bb0-ac32-9c183d05c44d
+  https://prove2.me/theorems/78579370-2fc9-5bb0-ac32-9c183d05c44d
+Submission fe8db3a5-5ae0-4751-a92d-b53d06a1bd26 by vincentmele,
+  submitted 2026-12-24 17:35 UTC, accepted 2026-12-24 17:36 UTC.
+Statement by vincentmele, published 2026-12-24 16:25 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 17:36 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_rigid_count_every_order`;
+  0 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

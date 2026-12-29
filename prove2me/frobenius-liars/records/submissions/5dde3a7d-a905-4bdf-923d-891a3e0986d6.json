@@ -1,0 +1,14 @@
+{
+ "id": "5dde3a7d-a905-4bdf-923d-891a3e0986d6",
+ "theorem_id": "56916d5f-3141-5459-9cc4-0840935bbfc5",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:23:13.092342+00:00",
+ "updated_at": "2026-12-27T10:42:24.004552+00:00",
+ "accepted_at": "2026-12-27T03:24:55.30164+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $x_0$ such that for every real $x\\ge x_0$, the number of integers $1\\le n\\le x$ for which $n$ or $n+1$ has a divisor $d>x^{1/4}$ with $P^+(d)\\le T_1=x^{1/\\mathcal L^3}$ is at most $x\\,e^{-\\mathcal L^3/5}$, with $\\mathcal L=\\log\\log x$.\n\n**Idea.** Count the multiples of such $d$ and bound the sum $\\sum1/d$ over the $T_1$-smooth $d>x^{1/4}$ by Rankin's upper form ([lemma_4_9_rankin_upper](p2m:theorem/3b7798e6-459a-55d8-96e9-fcac38da6d9f)).\n\n**Proof.** The exceptional set is covered by the multiples of $d$ (and of $d-1$ shifted, i.e. $n+1\\equiv0$) over the set $D$ of $d\\le\\lfloor x\\rfloor+1$ with $d>x^{1/4}$ and $P^+(d)\\le T_1$; for each $d$ the number of $n\\le x$ with $d\\mid n$ or $d\\mid n+1$ is at most $2(x+1)/d$ (`card_dvd_le`, `card_dvd_succ_le`). With $Y=x^{1/4}$, $z=T_1$ one has $\\log T_1=e^{\\mathcal L}/\\mathcal L^3$, $\\log Y=e^{\\mathcal L}/4$, so $u=\\mathcal L^3/4$, and $z\\le Y$ for $\\mathcal L\\ge30$. [lemma_4_9_rankin_upper](p2m:theorem/3b7798e6-459a-55d8-96e9-fcac38da6d9f) (for $x$ large enough that $T_1\\ge z_0$) gives $\\sum_{d\\in D}1/d\\le200\\,e^{-\\mathcal L^3/4}\\log T_1\\le200\\,e^{-\\mathcal L^3/4}e^{\\mathcal L}$. Finally $800\\,e^{\\mathcal L}\\le e^{\\mathcal L^3/20}$ for $\\mathcal L\\ge30$, so $2(x+1)\\cdot200\\,e^{-\\mathcal L^3/4}e^{\\mathcal L}\\le x\\,e^{-\\mathcal L^3/5}$.\n\n**Credit.** The step is Step 1 of Section 6 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version); the tool is Rankin's method (R. A. Rankin, J. London Math. Soc. 13 (1938)) in the form [lemma_4_9_rankin_upper](p2m:theorem/3b7798e6-459a-55d8-96e9-fcac38da6d9f). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.sec6_step1_exceptional"
+}

@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `SWPort.ZetaSum_aux2`, Prove2Me theorem f1d12545-799c-4f8c-a3ab-936ca4d055f2
+  https://prove2.me/theorems/f1d12545-799c-4f8c-a3ab-936ca4d055f2
+Submission 60171846-35b4-4259-abf1-5800f8366482 by dbenbenn,
+  submitted 2026-10-08 19:24 UTC, accepted 2026-10-08 19:28 UTC.
+Statement by dbenbenn, published 2026-10-08 19:21 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-10-08 19:28 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_SWPort_ZetaSum_aux2`;
+  24 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Batteries.Tactic.Lemma
 import Definitions.Def_SWPort_001

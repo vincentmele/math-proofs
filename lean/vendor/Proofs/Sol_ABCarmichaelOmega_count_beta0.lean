@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichaelOmega.count_beta0`, Prove2Me theorem 857e512f-4186-5672-b985-435c9bdbf451
+  https://prove2.me/theorems/857e512f-4186-5672-b985-435c9bdbf451
+Submission 8d972ae7-9abe-4f26-9372-0a279748339d by vincentmele,
+  submitted 2026-12-25 01:12 UTC, accepted 2026-12-25 01:13 UTC.
+Statement by vincentmele, published 2026-12-25 00:28 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-25 01:13 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichaelOmega_count_beta0`;
+  3 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Definitions.Def_ABCarmichaelOmega

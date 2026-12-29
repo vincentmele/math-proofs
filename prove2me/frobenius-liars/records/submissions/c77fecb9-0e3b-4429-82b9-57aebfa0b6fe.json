@@ -1,0 +1,14 @@
+{
+ "id": "c77fecb9-0e3b-4429-82b9-57aebfa0b6fe",
+ "theorem_id": "48a9433c-c2df-5a0a-a798-fe6636faef35",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:37.664491+00:00",
+ "updated_at": "2026-12-27T10:42:03.666724+00:00",
+ "accepted_at": "2026-12-27T01:54:31.490613+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\mathcal A$ be a finite sequence of integers, $\\omega$ with $0<\\omega(p)<p$ for the primes $p$ of a finite set $Q$, $X$ real and $y\\ge1$. The number of $a\\in\\mathcal A$ divisible by no prime of $Q$ is at most\n$$\\frac XS+\\sum_{d\\mid\\prod Q,\\,d\\le y}3^{\\nu(d)}|R_d|,\\qquad R_d=|\\mathcal A_d|-\\frac{\\omega(d)X}d,\\quad S=\\sum_{\\substack{l\\mid\\prod Q\\\\ l^2\\le y}}\\prod_{p\\mid l}\\frac{\\omega(p)}{p-\\omega(p)}.$$\n\n**Idea.** This is the platform theorem [SelbergSieve.selberg_bound_simple](p2m:theorem/0aac556e-9974-4dd0-9f4a-6711cc469190) for the weights given by the multiplicities of $|a|$, $a\\in\\mathcal A$.\n\n**Proof.** Instantiate Mathlib's `SelbergSieve` structure with the weight function $n\\mapsto\\#\\{a\\in\\mathcal A:|a|=n\\}$, total mass $X$ and multiplicative density $\\omega(p)/p$ on $Q$. The remainder in the structure is $R_d$, and the platform theorem gives the stated bound; the hypotheses of the structure are checked in the Lean file.\n\n**Credit.** The sieve estimates are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Chapter 2: Brun's sieve, Theorems 2.1', 2.2 and 2.5'; Chapter 3: Selberg's upper bound method), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 4. The sieve is Selberg's; the platform theorem is a Lean port of it. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_fl_sift"
+}

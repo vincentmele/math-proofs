@@ -1,0 +1,14 @@
+{
+ "id": "7f68c463-2f13-4ecb-b570-7b29759e2ec2",
+ "theorem_id": "26890679-8188-5e23-b68d-98d26a3cd468",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:15:56.047847+00:00",
+ "updated_at": "2026-12-27T10:42:16.749473+00:00",
+ "accepted_at": "2026-12-27T03:18:11.56046+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Suppose the bound of Lemma 5.2 holds with a function $\\eta$ and constants $C'$, $w_0'$. Then there are $C_1$, $w_1$ such that for $w\\ge w_1$ and $v\\ge\\exp((\\log w)^3)$: $\\sum_{p\\in\\mathcal P_w,\\,p\\le v}1/p\\ge(1-\\frac12V_{Q_w}(1+\\eta_w))\\log\\log v-4\\log\\log w-C_1$.\n\n**Idea.** Every prime $p\\le v$ is in $\\mathcal P_w$, in $\\mathfrak B_w$, divides $M$ (so $p\\le w$) or equals $q$. Mertens' formula $\\sum_{p\\le x}1/p=\\log\\log x+O(1)$ gives the full sum; subtract the sum over $\\mathfrak B_w$ (Lemma 5.2), over the primes dividing $M$ (at most $\\log\\log w+O(1)$) and $1/q\\le1$.\n\n**Proof.** The Lean file takes Lemma 5.2's bound as a hypothesis, uses the Mertens-type bound $\\sum_{p\\le x}1/p\\ge\\log\\log x-O(1)$ and $\\sum_{p\\le w}1/p\\le\\log\\log w+O(1)$ from the platform theorem `TaoFivePrimes.mawia_reciprocal_sum_bound`, and the partition of the primes $p\\le v$ into the four classes; $3\\log\\log w$ (from Lemma 5.2) plus $\\log\\log w$ (primes dividing $M$) gives the $4\\log\\log w$.\n\n**Use.** Child of Proposition 5.3 ([prop_5_3_lower](p2m:theorem/ccbb515a-1781-5bff-8f09-3e09d3bafc86)).\n\n**Credit.** Mertens' theorem is F. Mertens'; the platform theorem used is `TaoFivePrimes.mawia_reciprocal_sum_bound`. The statement serves Proposition 5.3 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_mertens_p"
+}

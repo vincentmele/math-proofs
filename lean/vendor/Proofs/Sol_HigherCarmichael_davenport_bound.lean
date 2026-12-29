@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `HigherCarmichael.davenport_bound`, Prove2Me theorem 614ac437-6d53-57e7-8f34-e0651771fa57
+  https://prove2.me/theorems/614ac437-6d53-57e7-8f34-e0651771fa57
+Submission c30aa5d8-8801-4654-a7d3-589a45c12dbb by vincentmele,
+  submitted 2026-12-24 16:48 UTC, accepted 2026-12-24 16:48 UTC.
+Statement by vincentmele, published 2026-12-24 16:26 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-24 16:48 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_HigherCarmichael_davenport_bound`;
+  4 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ShuniaWilliams
 import Definitions.Def_ABCarmichael

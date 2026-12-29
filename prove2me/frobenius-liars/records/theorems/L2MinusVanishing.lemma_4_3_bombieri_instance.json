@@ -1,0 +1,21 @@
+{
+ "theorem_id": "e6a868cd-9bd6-5d92-9df9-15b1ac0c56d0",
+ "theorem_name": "L2MinusVanishing.lemma_4_3_bombieri_instance",
+ "theorem_title": "Lemma 4.3 (Halberstam–Richert Lemma 3.5), the case $h=2$, $k=4$: $\\sum_{d<x^{1/2}/(4\\log^{C_1}x)}\\mu^2(d)2^{\\nu(d)}E(x,4d)\\ll_{U_1}x/\\log^{U_1}x$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_4_3_bombieri_instance (U₁ : ℝ) (hU₁ : 0 < U₁) :\n    ∃ C₁ : ℝ, 0 < C₁ ∧ ∃ K : ℝ, ∀ x : ℝ, 2 ≤ x → (4 : ℝ) ≤ Real.log x ^ 2 →\n      ∑ d ∈ (Finset.range ⌈x ^ (1 / 2 : ℝ) / (4 * Real.log x ^ C₁)⌉₊).filter\n          (fun d : ℕ => (d : ℝ) < x ^ (1 / 2 : ℝ) / (4 * Real.log x ^ C₁) ∧ Squarefree d),\n          (2 : ℝ) ^ d.primeFactors.card * Ebv x (d * 4) ≤\n        K * x / ((Nat.totient 4 : ℝ) * Real.log x ^ U₁) := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "For every $U_1>0$ there are $C_1>0$ and $K$ such that for every real $x\\ge2$ with $4\\le\\log^2x$,\n$$\\sum_{\\substack{d<x^{1/2}/(4\\log^{C_1}x)\\\\ d\\text{ squarefree}}}2^{\\nu(d)}E(x,4d)\\le\\frac{Kx}{\\varphi(4)\\log^{U_1}x},$$\nwhere $\\nu(d)$ is the number of prime factors of $d$ and $E(x,q)=\\sup_{2\\le y\\le x}\\max_{(l,q)=1}|\\pi(y;q,l)-\\operatorname{li}y/\\varphi(q)|$ (`Ebv`).\n\n**Formalization Note** Halberstam and Richert's Lemma 3.5 for general positive integers $h$, $k\\le\\log^Ax$; the manuscript applies it (Lemma 4.7) with $h=2$, $k=4$, $A=2$, and this is the case stated. $E(x,q)$ is a supremum over real $y$.",
+ "created_at": "2026-12-26T20:34:46.616285+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing",
+ "source": "H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, London, 1974, Lemma 3.5, (6.9), pp. 115–116, with (3.41), (6.8); quoted as Lemma 4.3 of *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

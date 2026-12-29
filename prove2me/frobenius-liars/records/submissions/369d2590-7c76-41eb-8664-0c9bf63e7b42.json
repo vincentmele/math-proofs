@@ -1,0 +1,14 @@
+{
+ "id": "369d2590-7c76-41eb-8664-0c9bf63e7b42",
+ "theorem_id": "0b8a03c5-4d71-5315-98e9-572e31cbef23",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T01:52:24.199931+00:00",
+ "updated_at": "2026-12-27T10:42:01.368489+00:00",
+ "accepted_at": "2026-12-27T02:00:38.351503+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\kappa,\\alpha>0$, $\\alpha\\le1$, $A_1,c_1\\ge1$. There is $u_0\\ge3$ such that for every $u\\ge u_0$ there are integers $k\\ge2$ and $m>0$, $m$ even, with: the sieve level $m(1+4/2^k)\\le\\alpha u-\\alpha u/(2\\log u)$; $r=e\\,kc_1/m\\le\\frac12$; $e\\cdot4e^{A_1kc_1}r^m\\le\\exp\\{-\\alpha u(\\log u-\\log\\log3u-\\log(\\kappa/\\alpha)-2)\\}$; and the right-hand side is at most $1$.\n\n**Idea.** Take $k=\\lceil\\log_2\\log u\\rceil+2$ and $m=2\\lceil\\alpha u(1-2/\\log u)/2\\rceil$. The term $\\alpha u\\log\\log3u$ of the target absorbs $m\\log(ekc_1)=O(u\\log\\log\\log u)$.\n\n**Proof.** This is pure real analysis: a verification, for $u\\ge u_0$, of the four asymptotic inequalities for the stated choices of $k$ and $m$. The point is that $m\\log(ekc_1)=O(u\\log\\log\\log u)$, because $k=O(\\log\\log u)$, whereas the target's exponent contains the additional term $\\alpha u\\log\\log3u$; so the error cost of the block structure is absorbed, and $u_0$ is large (existential) in terms of $\\kappa,\\alpha,A_1,c_1$.\n\n**Use.** Parameter choice in [p245e_fl_core](p2m:theorem/691cccfb-e2a7-52b3-b813-d88c7fd5e2c3).\n\n**Credit.** The sieve results are those of H. Halberstam and H.-E. Richert, *Sieve Methods*, Academic Press, 1974 (Brun's sieve and the fundamental lemma, Theorems 2.1' and 2.5'), as used in V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Lemma 4.2. The sieve used here is a block-product form of Brun's sieve (see Halberstam and Richert, *Sieve Methods*, Chapter 2, Brun's sieve, Theorem 2.1'); the Bonferroni inequalities are classical. The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245e_fl_param"
+}

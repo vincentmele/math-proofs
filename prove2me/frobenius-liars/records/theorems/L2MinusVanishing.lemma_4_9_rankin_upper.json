@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3b7798e6-459a-55d8-96e9-fcac38da6d9f",
+ "theorem_name": "L2MinusVanishing.lemma_4_9_rankin_upper",
+ "theorem_title": "Lemma 4.9 (Rankin's method, upper form): $\\sum_{d>Y,\\ P^+(d)\\le z}1/d\\le200\\,e^{-u}\\log z$, $u=\\log Y/\\log z$",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem lemma_4_9_rankin_upper :\n    ∃ z₀ : ℝ, ∀ (z Y : ℝ) (N : ℕ), z₀ ≤ z → z ≤ Y →\n      ∑ d ∈ (Finset.Icc 1 N).filter (fun d : ℕ => Y < d ∧ (Pplus d : ℝ) ≤ z), (1 : ℝ) / d ≤\n        200 * Real.exp (-(Real.log Y / Real.log z)) * Real.log z := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "Let $P^+(d)$ be the largest prime factor of $d$ ($P^+(1)=1$; `Pplus`). There is an absolute $z_0$ such that for real $z\\ge z_0$ and $Y\\ge z$, with $u=\\log Y/\\log z$, every finite partial sum of $\\sum_{d>Y,\\ P^+(d)\\le z}1/d$ is at most $200\\,e^{-u}\\log z$; that is, for every natural number $N$, $\\sum_{Y<d\\le N,\\ P^+(d)\\le z}1/d\\le200\\,e^{-u}\\log z$.\n\n**Formalization Note** The infinite series of non-negative terms is bounded through all its partial sums (equivalent, and it avoids Lean's convention that a non-summable `tsum` is $0$).",
+ "created_at": "2026-12-27T02:47:03.002002+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Definitions.Def_L2MinusVanishingV2",
+ "source": "*Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version), Lemma 4.9 (the device goes back to R. A. Rankin, *The difference between consecutive prime numbers*, J. London Math. Soc. 13 (1938), 242–247).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

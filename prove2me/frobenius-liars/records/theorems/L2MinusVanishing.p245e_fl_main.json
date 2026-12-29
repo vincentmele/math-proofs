@@ -1,0 +1,21 @@
+{
+ "theorem_id": "1918fba7-a150-50f7-987a-090fce3aa619",
+ "theorem_name": "L2MinusVanishing.p245e_fl_main",
+ "theorem_title": "The main terms of the block-product Brun sieve",
+ "status": "Proved",
+ "formal_statement": "namespace L2MinusVanishing\n\ntheorem p245e_fl_main (T : Finset ℕ) (blk : ℕ → ℕ) (J : ℕ) (x : ℕ → ℝ) (A₁ G : ℝ) (m : ℕ)\n    (hA₁ : 1 ≤ A₁) (hx : ∀ p ∈ T, 0 ≤ x p ∧ x p ≤ 1 - 1 / A₁) (hJ : ∀ p ∈ T, blk p < J)\n    (hg : ∀ j, ∑ p ∈ T.filter (fun p => blk p = j), x p ≤ G)\n    (hm : Even m ∧ 0 < m) (hG : 0 ≤ G) (hr : Real.exp 1 * G / m ≤ 1 / 2)\n    (hE : 4 * Real.exp (A₁ * G) * (Real.exp 1 * G / m) ^ m ≤ 1) :\n    let B : ℕ → ℝ := fun j => ∑ S ∈ (T.filter (fun p => blk p = j)).powerset with S.card ≤ m * 2 ^ j,\n      (-1 : ℝ) ^ S.card * ∏ p ∈ S, x p\n    let B' : ℕ → ℝ := fun j =>\n      ∑ S ∈ (T.filter (fun p => blk p = j)).powerset with S.card ≤ m * 2 ^ j - 1,\n        (-1 : ℝ) ^ S.card * ∏ p ∈ S, x p\n    let W : ℝ := ∏ p ∈ T, (1 - x p)\n    let Er : ℝ := 4 * Real.exp (A₁ * G) * (Real.exp 1 * G / m) ^ m\n    |∏ j ∈ Finset.range J, B j - W| ≤ Real.exp 1 * Er * W ∧\n      |∏ j ∈ Finset.range J, B j -\n          ∑ j ∈ Finset.range J, (B j - B' j) * ∏ i ∈ (Finset.range J).erase j, B i - W| ≤\n        Real.exp 1 * Er * W := by\n  sorry\n\nend L2MinusVanishing",
+ "natural_language_statement": "The main terms of the block-product Brun sieve. Let $T$ be a finite set split into blocks $T_j=\\{p\\in T:\\mathrm{blk}(p)=j\\}$, $j<J$, with weights $0\\le x_p\\le1-1/A_1$ and block sums $\\sum_{p\\in T_j}x_p\\le G$; let $m$ be even and positive, $m_j=m2^j$, $r=eG/m\\le\\frac12$ and $E_r=4e^{A_1G}r^m\\le1$. With $\\mathcal B_j=\\sum_{S\\subseteq T_j,|S|\\le m_j}(-1)^{|S|}\\prod_{p\\in S}x_p$, $\\mathcal B'_j$ the same with $|S|\\le m_j-1$, and $W=\\prod_{p\\in T}(1-x_p)$: $\\bigl|\\prod_j\\mathcal B_j-W\\bigr|\\le eE_rW$ and $\\bigl|\\prod_j\\mathcal B_j-\\sum_j(\\mathcal B_j-\\mathcal B'_j)\\prod_{i\\ne j}\\mathcal B_i-W\\bigr|\\le eE_rW$. Proof: Bonferroni on each block, $g^{n}/n!\\le(eg/n)^n$, $1-x\\ge e^{-A_1x}$ for $0\\le x\\le1-1/A_1$, and a geometric sum over $j$.",
+ "created_at": "2026-12-27T02:00:09.044255+00:00",
+ "vote_count": 0,
+ "tags": [
+  "frobenius-pseudoprimes",
+  "number-theory",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_L2MinusVanishing\nimport Theorems.Thm_L2MinusVanishing_p245e_fl_bonf",
+ "source": "Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$, preprint, version of 26 December 2026: a lemma in the proof of `L2MinusVanishing.p245e_fl_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

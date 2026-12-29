@@ -1,0 +1,14 @@
+{
+ "id": "a3facea3-fee8-4175-8c64-d195311b2079",
+ "theorem_id": "f3279ec0-80bc-523d-8b11-970cfdef0554",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T03:21:18.877983+00:00",
+ "updated_at": "2026-12-27T10:42:14.883124+00:00",
+ "accepted_at": "2026-12-27T03:22:28.124568+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $q\\ge1$ and $a$ an integer prime to $q$. Then there is $w_0$ such that for every real $w\\ge w_0$ there is a prime $p\\equiv a\\pmod q$ with $w<p\\le2w$.\n\n**Idea.** A consequence of the Siegel-Walfisz theorem ([lemma_4_5_siegel_walfisz_pi](p2m:theorem/f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c)) with $A=2$.\n\n**Proof.** $\\pi(2w;q,a)-\\pi(w;q,a)\\ge(\\operatorname{li}(2w)-\\operatorname{li}(w))/\\varphi(q)-O(w/\\log^2w)$, and $\\operatorname{li}(2w)-\\operatorname{li}(w)\\ge w/\\log(2w)$, so the right side is positive for $w$ large, since $w/\\log(2w)$ dominates $w/\\log^2w$. The Lean file takes the constant $C$ of Lemma 4.5 for $A=2$ and chooses $w_0$ accordingly.\n\n**Use.** Child of Lemma 5.1 ([lemma_5_1_family_qmP](p2m:theorem/0bdd5080-f0e1-542b-86bb-0fdc7ae90bc7)) and of `p245j_qw_bounds` (the prime $q\\equiv21\\pmod{40}$ in $(w,2w]$).\n\n**Credit.** The input is the Siegel-Walfisz theorem (Siegel, Walfisz), here [lemma_4_5_siegel_walfisz_pi](p2m:theorem/f2cb597b-8fe4-5030-9b2c-cbbb6b9c678c); the statement serves Section 5 of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (second version). The Lean proof is a formalisation of this argument, written with Claude; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.p245j_ap_window"
+}

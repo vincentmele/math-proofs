@@ -1,0 +1,2110 @@
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\emergencystretch=2em
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Ex}{\mathbb{E}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\ph}{\mathbf{e}}
+\newcommand{\bB}{\mathbf{B}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\Ps}{P^{*}}
+\newcommand{\VS}{\mathrm{VS}}
+\newcommand{\Rm}{R_{-}}
+\newcommand{\Rp}{R_{+}}
+
+\begin{document}
+
+\title[Carmichael numbers with $(\log x)^{\nu}$ prime factors]{Carmichael numbers with
+$(\log x)^{\nu}$ prime factors: lower bounds under the generalised Riemann hypothesis, and an
+unconditional upper bound}
+
+\author{Vincent Mele}
+\email{math@mele.law}
+\thanks{E-mail: \href{mailto:math@mele.law}{math@mele.law}. ORCID: \url{https://orcid.org/0009-0003-1099-9225}.}
+\date{Preprint, version of 26 December 2026; not peer reviewed. DOI: \href{https://doi.org/10.5281/zenodo.25695778}{10.5281/zenodo.25695778}}
+
+\subjclass[2020]{Primary 11N25; Secondary 11A51, 11N13}
+\keywords{Carmichael numbers, Korselt's criterion, number of prime factors, powersmooth shifted
+primes, generalised Riemann hypothesis}
+
+\begin{abstract}
+Let $C_k(x)$ be the number of Carmichael numbers up to $x$ with exactly $k$ prime factors, and write
+$k=(\log x)^{\nu}$. Granville and Pomerance conjectured that $C_k(x)=x^{\nu+o(1)}$ for every fixed
+$0<\nu<1$ (their Conjecture~2a). We prove the following, each uniformly on compact subsets of the
+stated range of $\nu$. Under the generalised Riemann hypothesis (GRH) alone,
+$C_k(x)\ge x^{1-1/(2\nu)-o(1)}$ for $\frac12<\nu<1$. Under GRH and Pollack's Hypothesis~U on powersmooth
+shifted primes, $C_k(x)\ge x^{\nu-o(1)}$ for $\frac12<\nu<1$, which is the lower half of Conjecture~2a in
+that range, and $C_k(x)\ge x^{(3\nu-1)/(2\nu)-o(1)}$ for $\frac13<\nu\le\frac12$; Hypothesis~U is used only
+through its lower bound, at the size of the prime factors and not at the height $x$. Under GRH and a
+one-sided hypothesis of level $\theta$ on primes $p\equiv1\pmod d$, for moduli $d$ dividing the least
+common multiple of the integers up to a power of $\log x$, we obtain exponents between these; in
+particular, GRH and a conjecture of Montgomery give the exponent $\nu$ on $(\frac12,1)$ without
+Hypothesis~U. Unconditionally, by the proof of an upper bound of Granville and Pomerance with a Rankin
+bound in place of theirs for a sum over Carmichael's function $\lambda$, $C_k(x)\le x^{2/(3-\nu)+o(1)}$ for
+$0<\nu<1$ and $C_k(x)\le x^{2/3+o(1)}$ uniformly for $3\le k\le(\log x)^{o(1)}$, which extends the range in
+which their bound gives $x^{2/3+o(1)}$; and the Carmichael numbers up to $x$ with $k$ prime factors and
+$\lambda(n)\le x^{\beta}$ number at most $x^{\nu+\beta+o(1)}$. The lower bounds follow the argument of
+Granville with Claude, with the number of prime factors prescribed as in earlier work of the author and
+a Cauchy bound in the variable that counts the prime factors; the result under GRH alone, the result
+below $\frac12$ and part of the hierarchy use a construction at two scales, in which a set of primes at a
+smaller scale (a polylogarithmic one under GRH alone) controls the characters and a set of larger
+primes, never tested against a character, carries the count.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{Carmichael numbers with \texorpdfstring{$(\log x)^{\nu}$}{(log x)\^{}nu} prime factors}
+
+By Korselt's criterion \cite{Kor}, a squarefree composite integer $n$ is a Carmichael number if
+and only if $p-1$ divides $n-1$ for every prime $p$ dividing $n$. Alford, Granville and Pomerance
+\cite{AGP} proved that there are infinitely many. Granville and Pomerance \cite{GP} write $C_k(x)$
+for the number of Carmichael numbers up to $x$ with exactly $k$ prime factors, and conjecture
+\cite[p.~886]{GP}:
+\begin{quote}
+Conjecture 2a. For any fixed $0<\nu<1$, we have, for all integers $k$ with $k=\log^{\nu+o(1)}x$,
+that there are $x^{\nu+o(1)}$ Carmichael numbers up to $x$ with exactly $k$ prime factors, once
+$x$ is sufficiently large.
+\end{quote}
+On the same page they state Conjecture~2b, $C_k(x)=x^{1-\delta+o(1)}$ for
+$k=\delta\log x/\log\log x$ with $0<\delta\le1$, and Conjecture~2c, $C_k(x)=x^{o(1)}$ when
+$k\to\infty$ with $k=\log^{o(1)}x$.
+
+They derive Conjecture~2a from a heuristic of Erd\H{o}s. In their account \cite[p.~892]{GP}, $L$ is
+the least common multiple of the integers up to $\log x/\log\log x$, and: ``We choose $k=\log^{\nu}x$
+and let $S$ be the set of primes $q\le x^{1/k}$ with $q-1\mid L$, $q\nmid L$. Now the conjecture is
+that the number of members of $S$ is $\gg N/\log(x^{1/k})$, where $N$ is the number of integers $\le
+x^{1/k}$ which divide $L$. Thus, we conjecture that $\#S\ge x^{1/k}/u^{(1+o(1))u}$, where
+$u=\log(x^{1/k})/\log(\log x/\log\log x)$, see [5]. A calculation like the one above gives
+Conjecture~2a.'' The calculation above it assumes that about one in $\varphi(L)$ of the products of
+members of $S$ is congruent to $1$ modulo $L$; every composite such product is a Carmichael number.
+To see the exponent, put $Y:=x^{1/k}$, so that $\log Y=(\log x)^{1-\nu}$. Then
+$u\log u=(1-\nu+o(1))\log Y$, so $\#S\ge Y^{\nu-o(1)}$; the products of $k$ members of $S$ number
+at least $(\#S/k)^{k}=x^{\nu-o(1)}$, since $Y^{k}=x$ and $k\log k=o(\log x)$; and
+$\varphi(L)\le L=x^{o(1)}$. So the heuristic predicts at least $x^{\nu-o(1)}$ Carmichael numbers up to
+$x$ with $k$ prime factors. It makes two assumptions: that the primes are not depleted among the
+numbers $d+1$ with $d\mid L$ and $d\le Y$ (an assumption on a supply of primes), and that the
+products of $k$ members of $S$ are equidistributed modulo $L$. Theorem~\ref{thm:main} below removes
+the second assumption, under the generalised Riemann hypothesis, and keeps the first, in the form of
+a hypothesis of Pollack \cite{Pol}, for $\frac12<\nu<1$; Theorem~\ref{thm:grh} removes both, under the
+generalised Riemann hypothesis alone, at the cost of the exponent.
+
+On lower bounds: Larsen and Wright proved \cite[Theorem~1]{LW}, unconditionally, that ``For all
+sufficiently large $R$, there exist Carmichael numbers with precisely $R$ prime factors''; their
+theorem gives no count and no bound for the size of these numbers. Granville with Claude \cite{GC}
+gave a proof, after a formal proof cited there, that the number of Carmichael numbers up to $x$ is
+$x^{1-o(1)}$, taking GRH as known and a supply of smooth shifted primes from an unrefereed preprint
+cited there; their construction keeps the number of prime factors in a window and does not
+prescribe it (see \cite[Section~1.5]{Pres}). Under the generalised
+Riemann hypothesis, the author \cite[Corollary~1.9]{Pres} proved the lower half of Conjecture~2b on
+every compact subset of $0.2843\ldots<\delta<1$, by the method of \cite{GC} with the number of prime
+factors prescribed. In the range $k=(\log x)^{\nu}$ with $0<\nu<1$ of Conjecture~2a we knew of no
+lower bound of the form $C_k(x)\ge x^{c}$ with $c>0$ that is unconditional or rests on a standard hypothesis
+such as GRH or the Elliott--Halberstam conjecture, and of no such upper bound of the form
+$C_k(x)\le x^{1-c}$ (Section~\ref{ss:credit}); Granville and Pomerance derive Conjecture~2a from their Conjecture~4, a
+conjectured estimate for $C_k(x)$ itself \cite[p.~901 and Corollary~5, p.~904]{GP}.
+
+\subsection{The hypotheses}\label{ss:hyp}
+
+Throughout, \textbf{GRH} denotes the statement: for every Dirichlet character $\chi$ (the trivial
+character modulo $1$ included), $L(s,\chi)\ne0$ for $\re s>\frac12$. It is the hypothesis of
+\cite{Mel} and \cite{Pres}. Proofs of GRH formalised in Lean have been announced (see
+\cite[Section~1.6]{Pres}); this paper does not use them in its proofs (see the AI assistance disclosure at the end for the formal proofs on Prove2Me).
+
+For an integer $n\ge1$ let $\Ps(n)$ be the largest prime power dividing $n$, with $\Ps(1)=1$, as
+in \cite[p.~3]{Pol}. Pollack \cite[p.~3]{Pol} writes
+$\Pi^{*}(x,y):=\#\{p\le x:\Ps(p-1)\le y\}$, the number of primes $p\le x$ for which $p-1$ is
+$y$-powersmooth, and states:
+\begin{quote}
+Hypothesis U. Fix $\eps>0$. Whenever $x$, $y$, and $u:=\log x/\log y$ tend to infinity with
+$y\ge(\log x)^{1+\eps}$, we have
+\[
+\Pi^{*}(x,y)=\pi(x)\exp(-(1+o(1))u\log u).
+\]
+\end{quote}
+He adds \cite[p.~3]{Pol}: ``Conjectures of a similar sort were introduced by Pomerance (e.g.,
+[21--24]) to study pseudoprimes and the value-distribution of Euler's totient function'', and ``The
+upper bound implicit in Hypothesis U is known [\ldots]. Unfortunately, our applications require
+lower bounds on $\Pi^{*}(x,y)$.'' So do ours, and we use them only with $x$ in Hypothesis~U equal to the size
+$Y$ of the prime factors (not to the height of the Carmichael numbers) and with $y$ a power of $\log Y$. For a
+real $y\ge1$ put
+\[
+L_y:=\lcm\{1,2,\dots,\lfloor y\rfloor\}.
+\]
+A positive integer $n$ divides $L_y$ if and only if $\Ps(n)\le y$ (Lemma~\ref{lem:Ly}).
+
+\begin{definition}[The supply]\label{def:supply}
+For real numbers $Y>1$ and $y\ge1$ let
+\[
+\cS(Y,y):=\{p\ \text{prime}:\ \sqrt Y<p\le Y,\ p-1\mid L_y\}.
+\]
+For a real $B>1$ we say that $\VS(B)$ holds if for every $c>0$ there is $Y(c)$ such that
+\[
+|\cS(Y,(\log Y)^{B})|\ \ge\ Y^{1-1/B-c}\qquad\text{for every real }Y\ge Y(c).
+\]
+\end{definition}
+
+By Lemma~\ref{lem:Ly}, $|\cS(Y,y)|=\Pi^{*}(Y,y)-\Pi^{*}(\sqrt Y,y)$, and Hypothesis~U implies
+$\VS(B)$ for every $B>2$ (Proposition~\ref{prop:UVS}). The number of divisors $d\le Y$ of
+$L_{(\log Y)^{B}}$ is at most $Y^{1-1/B+o(1)}$ (Proposition~\ref{prop:rankin}), so $\VS(B)$ asks
+that among the numbers $d+1$, with $d$ such a divisor, the primes are not depleted by more than a
+factor $Y^{o(1)}$; this is the first assumption of the heuristic above, at the smoothness
+$(\log Y)^{B}$. We know of no proof of $\VS(B)$ for any $B$, under GRH, the Elliott--Halberstam
+conjecture or any other standard hypothesis. Unconditionally, much less is known. Lichtman wrote in 2022
+\cite[p.~1]{Lic}: ``Following an old conjecture of Erd\H{o}s [11, 12], we expect there are
+infinitely many primes $p$ with $P^{+}(p-a)\leqslant p^{\eps}$, for any $\eps>0$. We prove the
+infinitude of primes $p$ with $P^{+}(p-a)\leqslant p^{0.2844}$'', where $P^{+}$ is the largest prime
+factor. The asymptotic $\#\{p\le x:P^{+}(p-1)\le x^{1/u}\}\sim\rho(u)\pi(x)$ for every fixed $u$, with $\rho$ the
+Dickman--de Bruijn function, which gives the first of these statements for $a=1$, is reported in
+\cite[p.~1]{GC} as proved in an unrefereed preprint. None of these results reaches a smoothness bound that is
+a power of $\log x$.
+
+For the hierarchy of Theorem~\ref{thm:hier} we use the following one-sided hypothesis on primes in
+arithmetic progressions to moduli that divide $L_y$.
+
+\begin{definition}[The hypothesis $\mathrm{AP}^{*}(\theta)$]\label{def:APstar}
+Let $0<\theta<1$ and $B>1$. We say that $\mathrm{AP}^{*}(\theta;B)$ holds if for every $\eps>0$ there is
+$Y_{\theta,B}(\eps)$ such that for every real $Y\ge Y_{\theta,B}(\eps)$, with $T:=Y^{\theta}$ and
+$\mathcal D:=\{d\mid L_{(\log Y)^{B}}:\ T^{1-\eps}<d\le T\}$,
+\[
+\sum_{d\in\mathcal D}\bigl(\pi(Y;d,1)-\pi(\sqrt Y;d,1)\bigr)\ \ge\ Y^{-\eps}\sum_{d\in\mathcal D}\frac Yd ,
+\]
+where $\pi(t;d,1)$ is the number of primes $p\le t$ with $p\equiv1\pmod d$. We say that
+$\mathrm{AP}^{*}(\theta)$ holds if $\mathrm{AP}^{*}(\theta;B)$ holds for every $B>1$.
+\end{definition}
+
+Under GRH, $\mathrm{AP}^{*}(\theta)$ holds for every $\theta<\frac12$ (Lemma~\ref{lem:grhap} gives more). It
+asks, on average over a sparse set of moduli and with a loss $Y^{-\eps}$, that $p-1$ often has a divisor
+$d\mid L_y$ of size $Y^{\theta}$; this is much weaker in form than $p-1\mid L_y$, which is what $\VS(B)$
+asks. We know of no proof of $\mathrm{AP}^{*}(\theta)$ for any $\theta\ge\frac12$: the known results on primes
+in progressions beyond level $\frac12$ concern averages of the error terms over all the moduli of a range,
+with well-factorable weights or over smooth squarefree moduli, and do not give a lower bound with a
+power-size main term on the sparse set $\mathcal D$. Finally we use a
+conjecture of Montgomery, in the corrected form that Friedlander and Granville formulated
+\cite[p.~366]{FG}, as Kandhil, Languasco and Moree state it \cite[Conjecture~3, p.~9]{KLM}: with
+$\psi(x;q,a):=\sum_{n\le x,\ n\equiv a\ (q)}\Lambda(n)$, $\Lambda$ the von Mangoldt function,
+\begin{quote}
+Hypothesis M. ``For any $\eps>0$, $(a,q)=1$, uniformly for $1\le q<x$ we have
+\[
+\psi(x;q,a)-\frac{x}{\varphi(q)}\ll\sqrt{\frac xq}\,x^{\eps}."
+\]
+\end{quote}
+We use it only for $a=1$ and $q\le x^{\theta'}$ with a fixed $\theta'<1$ (Lemma~\ref{lem:mont}). Friedlander
+and Granville showed that the asymptotic $\psi(x;q,a)\sim x/\varphi(q)$ cannot hold uniformly for
+$1\le q<x/(\log x)^{B}$, for any fixed $B>0$ \cite[Corollary~2]{FG}, as quoted in \cite[p.~9]{KLM}; the moduli
+used here are much smaller.
+
+\subsection{Results}
+
+For an integer $k\ge1$ and a real $x>\ee$ put
+\[
+\nu_k(x):=\frac{\log k}{\log\log x},\qquad\text{so that }k=(\log x)^{\nu_k(x)}.
+\]
+Every result below is uniform for the integers $k$ with $\nu_k(x)$ in a compact subset of the stated
+range. The lower bounds come first, ordered by their hypotheses; the upper bound comes last.
+
+\begin{theorem}[Under GRH alone]\label{thm:grh}
+Assume GRH. Let $I$ be a compact subset of the open interval $(\frac12,1)$. Then
+\[
+\frac{\log C_k(x)}{\log x}\ \ge\ 1-\frac{1}{2\nu_k(x)}-o(1)\qquad(x\to\infty),
+\]
+uniformly for the integers $k$ with $\nu_k(x)\in I$.
+\end{theorem}
+
+The exponent $1-1/(2\nu)$ increases from $0$ at $\nu=\frac12$ to $\frac12$ as $\nu\to1$; it is $0.286$ at
+$\nu=0.7$ and $0.444$ at $\nu=0.9$. With Pollack's Hypothesis~U it becomes the exponent of
+Conjecture~2a.
+
+\begin{theorem}[The lower half of Conjecture 2a for $\frac12<\nu<1$]\label{thm:main}
+Assume GRH and Hypothesis~U of \cite{Pol}. Let $I$ be a compact subset of the open interval
+$(\frac12,1)$. Then
+\[
+\frac{\log C_k(x)}{\log x}\ \ge\ \nu_k(x)-o(1)\qquad(x\to\infty),
+\]
+uniformly for the integers $k$ with $\nu_k(x)\in I$. That is, for every $\eps>0$ there is $x_1$ such
+that $C_k(x)\ge x^{\nu_k(x)-\eps}$ for every real $x\ge x_1$ and every integer $k$ with $\nu_k(x)\in I$.
+\end{theorem}
+
+\begin{corollary}\label{cor:2a}
+Assume GRH and Hypothesis~U of \cite{Pol}, and let $\frac12<\nu<1$. If $k=k(x)$ is an integer with
+$k=(\log x)^{\nu+o(1)}$ as $x\to\infty$, then there are at least $x^{\nu-o(1)}$ Carmichael numbers
+up to $x$ with exactly $k$ prime factors.
+\end{corollary}
+
+Between these two results there is a hierarchy, indexed by the level $\theta$ of
+Definition~\ref{def:APstar}; at $\theta=\frac12$ the formula for its exponent gives that of
+Theorem~\ref{thm:grh}, and as $\theta\to1$ it tends to that of Theorem~\ref{thm:main} on $(\frac12,1)$ and to
+that of Theorem~\ref{thm:below} below $\frac12$.
+
+\begin{theorem}[A hierarchy of hypotheses]\label{thm:hier}
+Assume GRH, and let $\frac12<\theta<1$. Put
+\[
+c_\theta(\nu):=\begin{cases}\theta\nu,& \frac1{2\theta}\le\nu<1,\\[2pt]
+\theta-\dfrac{1-\nu}{2\nu},& \frac1{1+2\theta}<\nu<\frac1{2\theta}.\end{cases}
+\]
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item If $\mathrm{AP}^{*}(\theta)$ holds, then for every compact subset $I$ of $(\frac1{1+2\theta},1)$,
+$\log C_k(x)/\log x\ge c_\theta(\nu_k(x))-o(1)$ uniformly for the integers $k$ with $\nu_k(x)\in I$.
+\item On compact subsets of $(\frac1{2\theta},1)$ the conclusion of \textup{(i)} holds as soon as
+$\mathrm{AP}^{*}(\theta;B)$ holds for every $B$ with $2\theta<B<\infty$.
+\end{enumerate}
+\end{theorem}
+
+The function $c_\theta$ is continuous, with $c_\theta(\frac1{2\theta})=\frac12$ and
+$c_\theta(\frac1{1+2\theta})=0$.
+
+\begin{corollary}[Montgomery's conjecture in place of Hypothesis U]\label{cor:mont}
+Assume GRH and Hypothesis~M. Then the conclusion of Theorem~\ref{thm:main} holds: for every compact subset
+$I$ of $(\frac12,1)$, $\log C_k(x)/\log x\ge\nu_k(x)-o(1)$ uniformly for the integers $k$ with
+$\nu_k(x)\in I$.
+\end{corollary}
+
+Below $\frac12$ the one-scale argument of Section~\ref{sec:scale} gives nothing (Remark~\ref{rem:half}),
+but the construction at two scales does.
+
+\begin{theorem}[Below $\frac12$]\label{thm:below}
+Assume GRH and Hypothesis~U of \cite{Pol}. Let $I$ be a compact subset of the interval $(\frac13,\frac12]$.
+Then
+\[
+\frac{\log C_k(x)}{\log x}\ \ge\ \frac{3\nu_k(x)-1}{2\nu_k(x)}-o(1)\qquad(x\to\infty),
+\]
+uniformly for the integers $k$ with $\nu_k(x)\in I$.
+\end{theorem}
+
+The exponent is $0$ at $\nu=\frac13$ and $\frac12$ at $\nu=\frac12$, where it meets Theorem~\ref{thm:main}.
+For the arguments of this paper it is the best possible: they give at most
+$x^{(3\nu-1)/(2\nu)+o(1)}$ integers for $\nu\le\frac12$, and nothing of positive exponent for $\nu\le\frac13$
+(Remark~\ref{rem:sharp}).
+
+For the upper half of Conjecture~2a we have only a power saving. Granville and Pomerance prove
+$C_k(x)\ll x^{2/3}(\log x)^{(2^{k-2}-1)/3}$ uniformly for $k\ge3$ \cite[Theorem~7, p.~906]{GP}; this is
+$x^{2/3+o(1)}$ only when $k\le\log_2(\log x/\log\log x)-\omega(1)$.
+
+\begin{theorem}[An upper bound]\label{thm:upper}
+Let $I$ be a compact subset of the open interval $(0,1)$. Then
+\[
+\frac{\log C_k(x)}{\log x}\ \le\ \frac{2}{3-\nu_k(x)}+o(1)\qquad(x\to\infty),
+\]
+uniformly for the integers $k$ with $\nu_k(x)\in I$. Moreover, for every $\eps>0$ there are $c>0$ and
+$x_0$ such that $C_k(x)\le x^{2/3+\eps}$ for every real $x\ge x_0$ and every integer $k$ with
+$3\le k\le(\log x)^{c}$.
+\end{theorem}
+
+At $\nu=\frac12$ the exponent is $0.8$, against $0.5$ in Conjecture~2a. The proof is that of
+\cite[Theorem~7]{GP}, with their bound for $\sum1/\lambda(m)$ replaced by a Rankin bound
+(Lemma~\ref{lem:rlam}). For a squarefree integer $n$ let $\lambda(n):=\lcm\{p-1:p\mid n\}$, which is
+Carmichael's function of $n$, and for $\beta>0$ let $C_k^{\flat}(x;\beta)$ be the number of Carmichael
+numbers $n\le x$ with exactly $k$ prime factors and $\lambda(n)\le x^{\beta}$.
+
+\begin{corollary}[Carmichael numbers with a small $\lambda(n)$]\label{cor:lambda}
+Let $\beta>0$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For every compact subset $I$ of $(0,1)$, $\log C_k^{\flat}(x;\beta)/\log x\le\nu_k(x)+\beta+o(1)$ uniformly
+for the integers $k$ with $\nu_k(x)\in I$; this holds without any hypothesis.
+\item Assume GRH and Hypothesis~U. For every compact subset $I$ of $(\frac12,1)$, uniformly for the integers
+$k$ with $\nu_k(x)\in I$, we have $\log C_k^{\flat}(x;\beta)/\log x\ge\nu_k(x)-o(1)$.
+\item Assume GRH. For every compact subset $I$ of $(\frac12,1)$, uniformly for the integers $k$ with
+$\nu_k(x)\in I$, we have $\log C_k^{\flat}(x;\beta)/\log x\ge1-1/(2\nu_k(x))-o(1)$.
+\end{enumerate}
+\end{corollary}
+
+So, under GRH and Hypothesis~U, for every fixed $\beta>0$ the Carmichael numbers with $k$ prime factors and
+$\lambda(n)\le x^{\beta}$ number between $x^{\nu-o(1)}$ and $x^{\nu+\beta+o(1)}$, for $\frac12<\nu<1$. The
+constructions of this paper produce only Carmichael numbers with $\lambda(n)\le x^{o(1)}$, so part (i) also
+bounds what they can give.
+
+Hypothesis~U enters the proof of Theorem~\ref{thm:main} only through $\VS(B)$ for finitely many
+$B>2$, chosen according to $I$ and $\eps$. For a single $B$ the argument gives the following.
+
+\begin{theorem}[One supply]\label{thm:oneB}
+Assume GRH. Let $B>2$, and suppose that $\VS(B)$ holds. Let $I$ be a compact subset of the open
+interval $(1-1/B,1)$. Then
+\[
+\frac{\log C_k(x)}{\log x}\ \ge\ 1-\frac1B-o(1)\qquad(x\to\infty),
+\]
+uniformly for the integers $k$ with $\nu_k(x)\in I$.
+\end{theorem}
+
+The exponent $1-1/B$ is less than $\nu_k(x)$ on $I$; it is the exponent of the heuristic at the
+smoothness $(\log Y)^{B}$ in place of $(\log Y)^{A}$, where $A:=1/(1-\nu)$ (so $1-1/A=\nu$). Both
+theorems come from a count at one scale. For a real $Y>1$ and an integer $R\ge1$ let $\cN_R(Y)$ be the
+set of squarefree integers $n$ with $\omega(n)=R$ such that
+\begin{equation}\label{eq:NR}
+\sqrt Y<p\le Y\quad\text{and}\quad p-1\mid n-1\qquad\text{for every prime }p\mid n,
+\end{equation}
+where $\omega(n)$ is the number of prime factors of $n$. For $R\ge2$ every element of $\cN_R(Y)$ is a
+Carmichael number with exactly $R$ prime factors, by Korselt's criterion, and it is at most $Y^{R}$.
+(This is the set $\cN_R(Y;1,1,1,1,1)$ of \cite[Definition~1.3]{Pres}.)
+
+\begin{theorem}[The count at one scale]\label{thm:scale}
+Assume GRH. Let $B>2$, and suppose that $\VS(B)$ holds. Let $\tau>0$ and $\eps>0$. There is $Y_{*}$ such
+that for every real $Y\ge Y_{*}$ and every integer $R$ with
+\[
+(\log Y)^{B-1+\tau}\ \le\ R\ \le\ (\log Y)^{1/\tau}
+\]
+we have $|\cN_R(Y)|\ge Y^{(1-1/B-\eps)R}$.
+\end{theorem}
+
+The threshold $Y_{*}$ depends on $B$, $\tau$, $\eps$ and on the function $c\mapsto Y(c)$ of
+$\VS(B)$; it is not computed. To pass to $C_k(x)$ one takes $Y:=x^{1/k}$: if $k=(\log x)^{\nu}$, then
+$\log Y=(\log x)^{1-\nu}$ and $k=(\log Y)^{A-1}$ with $A=1/(1-\nu)$, so $k$ lies in the range of
+Theorem~\ref{thm:scale} when $B+\tau\le A\le1+1/\tau$, and the count is $Y^{(1-1/B-\eps)k}=x^{1-1/B-\eps}$.
+The lower end $(\log Y)^{B-1+\tau}$ of the range is where $B<A$ is needed.
+
+\subsection{What is proved, and what is not}\label{ss:notproved}
+
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Hypotheses.} Theorem~\ref{thm:grh} and Corollary~\ref{cor:lambda}(iii) assume GRH and nothing
+else; besides GRH they use only unconditional results, the theorem of Lichtman on shifted primes
+\cite[Theorem~1.1]{Lic} and the count of powersmooth integers quoted by Pollack \cite[p.~3]{Pol}.
+Theorems~\ref{thm:main} and~\ref{thm:below} and Corollaries~\ref{cor:2a} and~\ref{cor:lambda}(ii) assume GRH and
+Hypothesis~U; of Hypothesis~U only the lower bound for $\Pi^{*}(Y,(\log Y)^{B})$ is used, for $B$ in a compact
+subset of $(1,\infty)$, at the size $Y$ of the prime factors (and, in Theorem~\ref{thm:below}, at a second,
+smaller scale). Theorem~\ref{thm:hier} assumes GRH and $\mathrm{AP}^{*}(\theta)$, and Corollary~\ref{cor:mont}
+GRH and Hypothesis~M, used only for moduli $q\le x^{\theta'}$ with $\theta'<1$.
+Theorems~\ref{thm:oneB} and~\ref{thm:scale} assume GRH and $\VS(B)$ for one $B>2$. Theorem~\ref{thm:upper} and
+Corollary~\ref{cor:lambda}(i) are unconditional. The upper bound in Hypothesis~U is known \cite[p.~3]{Pol};
+its lower bound, $\VS(B)$ for every $B$, and $\mathrm{AP}^{*}(\theta)$ for every $\theta\ge\frac12$ are open, and
+we know of no proof of any of them under GRH or any other standard hypothesis (Section~\ref{ss:hyp}).
+Lemma~\ref{lem:mont} derives $\mathrm{AP}^{*}(\theta;B)$ from Hypothesis~M for $B>2\theta$, which is what
+Corollary~\ref{cor:mont} needs; the range $\frac13<\nu\le\frac12$ under Hypothesis~M is not treated here.
+\item \emph{The range of $\nu$.} Nothing is claimed for $\nu\le\frac13$, and under GRH alone nothing for
+$\nu\le\frac12$. The one-scale argument of Section~\ref{sec:scale} does not reach $\nu\le\frac12$
+(Remark~\ref{rem:half}): the bound for the number of exceptional characters, Lemma~\ref{lem:few}, needs more
+than $\sqrt Y$ primes in the supply, while no supply that this argument can use has more than $Y^{\nu+o(1)}$
+elements (at $\nu=\frac12$ itself it is the number of correction primes that fails,
+Remark~\ref{rem:half}(b)). The construction at two scales of Section~\ref{sec:two} reaches $\frac13<\nu\le\frac12$ under
+GRH and Hypothesis~U, and its output is at most $x^{(3\nu-1)/(2\nu)+o(1)}$ for $\nu\le\frac12$
+(Remark~\ref{rem:sharp}), so Theorem~\ref{thm:below} is sharp for it. Whether another argument reaches
+$\nu\le\frac13$ we do not know.
+\item \emph{The upper half.} Theorem~\ref{thm:upper} is far from the upper half of Conjecture~2a,
+$C_k(x)\le x^{\nu+o(1)}$. The bound $C_k(x)\le x\ee^{O(\log x/\log\log x)}/k!$ of
+\cite[Theorem~6, p.~904]{GP} (for $3\le k\le\log x/\log\log x$; attributed there to Pinch) is $x^{1+o(1)}$
+for $k=(\log x)^{\nu}$. We know of no upper bound of the form $x^{\nu+o(1)}$, except as a consequence of
+\cite[Conjecture~4]{GP} (their Corollary~5), and none of the form $x^{1-c}$ that is unconditional or rests on
+a standard hypothesis before Theorem~\ref{thm:upper}.
+Conjectures~2b and~2c are not addressed here.
+\item \emph{Thresholds.} The thresholds $x_0$, $x_1$ and $Y_{*}$ are not computed, and they are not uniform
+as $\nu$ approaches the ends of the ranges: the theorems are stated for compact subsets only. They are
+asymptotic, and the scales at which their proofs start to work are very large, those of
+Section~\ref{sec:two} much larger than those of Section~\ref{sec:scale}.
+\item \emph{Computations.} The computations of Section~\ref{sec:census} concern $Y\le2^{36}$. They show that, at
+these sizes, the primes among the shifted divisors of $L_y$ follow a model with the local factors of
+Hardy and Littlewood closely; they prove nothing about $\VS(B)$, which concerns $u=\log Y/\log y\to\infty$,
+while $u\le5.2$ in every computed row.
+\item No Carmichael number is exhibited, and nothing is said about any particular $k$ or $x$.
+\end{enumerate}
+
+\subsection{What is due to whom}\label{ss:credit}
+
+Conjecture~2a and the heuristic behind it are due to Granville and Pomerance \cite[pp.~886,
+892]{GP}, who build on a heuristic of Erd\H{o}s. Hypothesis~U is Pollack's \cite[p.~3]{Pol}, who
+attributes conjectures of a similar sort to Pomerance. Hypothesis~M is a conjecture of Montgomery in the
+corrected form of Friedlander and Granville \cite{FG}, as stated in \cite{KLM}. The method is that of
+Granville with Claude \cite[Section~2]{GC}, who rework the formal proof of Kohlmeyer, Kruer, Howe and
+Huffman \cite{KKHH} and use ideas of Larsen \cite{Lar23}: count products of random subsets of a large set of
+primes that lie in the class $1$ modulo a common modulus, bound the number of characters that are biased on
+the set by the generalised Riemann hypothesis, and remove these characters by a short list of auxiliary
+primes (correction primes) chosen among all primes of a given size. The paper \cite{Mel} gives the form of
+the bound for character sums over primes and of the two lemmas on exceptional characters and
+correction primes that we use (Lemmas~\ref{lem:grh}, \ref{lem:few} and, through \cite{Pres},
+\ref{lem:corr} and~\ref{lem:Qmean}). The paper \cite{Pres} prescribes the number of prime factors, by
+making the size of the random subset a second Fourier variable; its Proposition~5.1, Lemmas~3.1, 3.2, 4.1
+and~4.2, and the structure of its Section~6 are used here (Lemmas~\ref{lem:binom}, \ref{lem:mean},
+\ref{lem:Qmean}, \ref{lem:corr}, Proposition~\ref{prop:fourier} and Section~\ref{sec:scale}). What is new
+here is Lemma~\ref{lem:cauchy}, a bound for the coefficient of the size variable by Cauchy's estimate on a
+circle of radius larger than $1$, its use in Proposition~\ref{prop:fourier} with an exceptional
+threshold that is a negative power of the scale, the choice of the parameters at a smoothness that is a
+power of $\log Y$ (Section~\ref{sec:scale}), and the construction at two scales (Section~\ref{sec:two}).
+The latter has two inputs from the literature: Lichtman's theorem \cite[Theorem~1.1]{Lic} on primes $p$
+with $P^{+}(p-1)\le p^{0.2844}$, used at a polylogarithmic scale, and the construction of Alford, Granville
+and Pomerance \cite{AGP} of primes $dh+1$ with $d$ dividing a common modulus and one multiplier $h$, used
+under GRH. The lower bound for the number of powersmooth divisors (Lemma~\ref{lem:divint}) rests on results
+of de Bruijn, Canfield, Erd\H{o}s and Pomerance, and Naimi, as Pollack quotes them \cite[p.~3]{Pol}.
+Theorem~\ref{thm:upper} is the proof of \cite[Theorem~7]{GP} with their bound for $\sum1/\lambda(m)$
+replaced by the Rankin bound of Lemma~\ref{lem:rlam}; it is a short modification of their argument and may
+be known to experts, although we have not found it stated. Larsen and Wright \cite{LW} reach every large
+number of prime factors by a different, unconditional, route, without a count. The bound for the number of
+divisors of a modulus in Proposition~\ref{prop:rankin} is Rankin's method \cite{Ran}.
+
+We have not found in the literature a lower bound of the form $C_k(x)\ge x^{c}$, with $c>0$, for
+$k=(\log x)^{\nu}$ with $0<\nu<1$, unconditional or under a standard hypothesis, nor an upper bound of the
+form $C_k(x)\le x^{1-c}$ for such $k$ under the same conditions; the estimates of \cite[Corollary~5]{GP}, which give Conjecture~2a in
+full, are conditional on \cite[Conjecture~4]{GP}, an ``educated guess'' \cite[p.~901]{GP} for $C_k(x)$
+itself. Apart from these, the nearest results that we know are the existence theorem of Larsen and Wright
+\cite[Theorem~1]{LW}, which gives $C_R(x)\ge1$ for every large $R$ and some $x$ not specified in their
+statement, the count of \cite{GC}, whose integers have a number of prime factors that is not prescribed,
+\cite[Corollary~1.9]{Pres}, in the range of Conjecture~2b, and \cite[Theorem~7]{GP}, for bounded $k$. We have
+not found a construction of Carmichael numbers that separates the control of the characters from the count
+in the way of Section~\ref{sec:two}; its idea, to fix most of the integer and to correct its residue class
+with a small controlled set of primes, is close in spirit to the correction primes of \cite{GC} themselves.
+The search behind this paragraph was limited: generic searches of arXiv and of the Hexagon preprint server
+(titles and abstracts, including every Hexagon record from 1 November to 26 December 2026, after
+24 December by keyword, and the hundred newest arXiv abstracts that contain the words ``Carmichael
+numbers'', to 23 December 2026), the fifty works listed as citing \cite{GP} by the citation indexes that we
+consulted, the works citing \cite{LW}, and generic web searches on lower and upper bounds for $C_k(x)$ with
+$k$ growing and on constructions at two scales. A result stated only inside a proof would not have been
+found; it is not a systematic review of the literature.
+
+\subsection{The method}\label{ss:method}
+
+\emph{One scale.} Fix $\frac12<\nu<1$, put $A:=1/(1-\nu)>2$, let $Y$ be large and $R=(\log Y)^{A-1}$, so
+that $Y^{R}$ is the height $x$ with $\log x=(\log Y)^{A}$. Take $2<B<A$ and the supply $\cP:=\cS(Y,y)$ with
+$y=(\log Y)^{B}$; it has $N\ge Y^{1-1/B-o(1)}$ elements by $\VS(B)$, and its Korselt modulus
+$L:=\lcm\{p-1:p\in\cP\}$ divides $L_y$, so $\log L=O((\log Y)^{B})$. As in \cite{GC,Pres}, a random
+subset of $\cP$ together with a random subset of $\kappa$ correction primes $q_j$ gives a product
+whose class modulo $L':=\lcm(L,q_1-1,\dots,q_\kappa-1)$ and whose number of factors are analysed by
+Fourier analysis: the characters $\vartheta$ of $(\Z/L'\Z)^{\times}$ in the class, and a phase
+$\ph(\theta)$ in the size. The trivial character gives the main term. The characters whose sum over
+$\cP$ is at least $\eta N$ in absolute value (exceptional characters) are few under GRH, at most
+$K=15Y/(\eta^{2}N\log Y)$ by \cite[Lemma~4.1]{Mel}, provided $\eta^{2}N$ exceeds $\sqrt Y$ by a
+power of $\log Y$ and a factor $\log D$, where $D$ bounds the conductors of the characters considered;
+they are removed by the correction primes. The remaining
+characters number up to $\varphi(L')$. In \cite[Proposition~5.1]{Pres} each of them is bounded on the
+unit circle of the size variable, by $\ee^{-\Lambda}$ with $\Lambda\le m$, where $m\approx R$ is the
+expected number of primes taken from $\cP$; this needs $m$ larger than $\log\varphi(L')$, which is at
+least $(\log Y)^{B-o(1)}$, and so $B\le A-1$, which gives only the exponent $2-1/\nu$, and only for $\nu>2/3$
+(Remark~\ref{rem:oldb}). The new observation is that, the number of factors being prescribed, the
+integral over the phase is the coefficient of $w^{R}$ in a polynomial $G_\vartheta(w)$, and by
+Cauchy's estimate on the circle $|w|=1/(3\eta)$ a character with a small sum over the supply
+contributes at most about $(3\eta)^{m}$ (Lemma~\ref{lem:cauchy}). We take the exceptional threshold
+$\eta=Y^{-\gamma}$ with a small fixed $\gamma>0$, in place of the fixed threshold $\frac13$ of
+\cite{Pres}. Then $(3\eta)^{m}=Y^{-(\gamma+o(1))m}$, and this beats $\varphi(L')=\exp(O((\log
+Y)^{B}+\kappa\log Y))$ as soon as $B<A$ and $A>2$. The price is a larger exceptional set,
+$K=Y^{1/B+2\gamma+o(1)}$, which needs $1-1/B-2\gamma>\frac12$ in \cite[Lemma~4.1]{Mel}, that is $B>2$
+for small $\gamma$, and $\kappa=O(\log Y)$ correction primes, which must be fewer than $R/2$, that
+is $A>2$. The resulting count is $Y^{(1-1/B-o(1))R}=x^{1-1/B-o(1)}$, and $B\uparrow A$ gives the
+exponent $\nu$.
+
+\emph{Two scales.} In this argument one supply does three jobs: it must have more than $\sqrt Y$
+elements, for Lemma~\ref{lem:few}; it carries the Cauchy saving $(3\eta)^{m}$ that beats $\varphi(L')$;
+and it carries the count. For $\nu\le\frac12$ no supply at the scale $Y=x^{1/k}$ can do the first job
+(Remark~\ref{rem:half}), and under GRH alone no supply of the kind needed is known at that scale at all.
+The jobs can be separated (Section~\ref{sec:two}). A set of \emph{controllers}, primes at a much smaller
+scale $Y_2$, carries the exceptional characters, the correction primes and the Cauchy bound, exactly as
+above. A set of \emph{passengers}, primes $p$ of size about $x^{1/k}$ with $p-1$ dividing a modulus $M$
+that $L'$ contains, carries the count. For each set $B_1$ of passengers, Proposition~\ref{prop:fourier}
+with the target class $g:=(\prod_{p\in B_1}p)^{-1}\bmod L'$ provides sets of controllers and correction
+primes that complete it to an integer $n\equiv1\pmod{L'}$; the passengers are never tested against a
+character, and they need no condition of size $\sqrt{Y}$. Under GRH alone the controllers are Lichtman's
+primes $p\le Y_2=(\log x)^{c}$ with $P^{+}(p-1)\le p^{0.2844}$, whose values $p-1$ have a small least common
+multiple because $Y_2$ is polylogarithmic, and the passengers are primes $dh+1$, with $d\mid L_y$ and one
+multiplier $h$, as in the construction of Alford, Granville and Pomerance, which GRH supplies for
+$d\le Y_1^{\theta}$ with $\theta<\frac12$; the level $\frac12$ halves the exponent, and gives
+$1-1/(2\nu)$ (Theorem~\ref{thm:grh}). A level $\theta>\frac12$ gives Theorem~\ref{thm:hier}. Under
+Hypothesis~U both sets can be sets of powersmooth shifted primes, and the two scales reach
+$\frac13<\nu\le\frac12$ (Theorem~\ref{thm:below}).
+
+\emph{The upper bound.} Granville and Pomerance count Carmichael numbers $n=mr$, where $m$ is a product of
+the smallest prime factors of $n$ and $r$ lies in one residue class modulo $\lambda(m)$, and they bound
+$\sum1/\lambda(m)$ over the $m$ with a given number of prime factors \cite[pp.~906--907]{GP}. For
+$\omega(m)\le k=(\log x)^{\nu}$ Rankin's method gives $\sum_{m\le X}1/\lambda(m)\le X^{\nu+o(1)}$
+(Lemma~\ref{lem:rlam}), and the balance of their three cases gives the exponent $2/(3-\nu)$.
+
+\subsection{Plan of the paper}
+Section~\ref{sec:quoted} states what we use from \cite{Mel}, \cite{Pres}, \cite{Lic} and \cite{Pol}, and proves
+a variant of the lemma on correction primes. Section~\ref{sec:cauchy} proves the Cauchy bound, and
+Section~\ref{sec:fourier} the Fourier step with it. Section~\ref{sec:supply} treats the supplies.
+Section~\ref{sec:scale} proves Theorem~\ref{thm:scale}, and Section~\ref{sec:proofs}
+Theorems~\ref{thm:oneB}, \ref{thm:main} and Corollary~\ref{cor:2a}. Section~\ref{sec:two} gives the
+construction at two scales and proves Theorems~\ref{thm:grh}, \ref{thm:hier}, \ref{thm:below} and
+Corollary~\ref{cor:mont}. Section~\ref{sec:upper} proves Theorem~\ref{thm:upper} and
+Corollary~\ref{cor:lambda}. Section~\ref{sec:half} explains where the arguments stop, and
+Section~\ref{sec:census} gives numerical data on the supply.
+
+\subsection*{Notation}
+The letters $p$, $q$, $r$, $\ell$ denote primes. For a real $t$, $\ph(t):=\exp(2\pi it)$. We write
+$\varphi$ for Euler's function, $\pi(t)$ for the number of primes up to $t$, and $\log$ for the natural
+logarithm. For a polynomial $G$ we write $[w^{R}]G$ for its coefficient of $w^{R}$. A Dirichlet
+character $\chi$ modulo $q$ is extended by $0$ to the integers not prime to $q$; the trivial
+character is the primitive character of conductor $1$. Every character $\vartheta$ of
+$(\Z/L\Z)^{\times}$ is induced by exactly one primitive character $\chi_\vartheta$, whose conductor
+divides $L$; the map $\vartheta\mapsto\chi_\vartheta$ is injective, and $\vartheta(r)=\chi_\vartheta(r)$
+for every integer $r$ prime to $L$. Probabilities and expectations are over finite sets: they are finite
+weighted sums. In \cite{Pres} the number of correction primes is written $k$; here it is $\kappa$, since
+$k$ is the number of prime factors in Conjecture~2a. The letter $\eta$ always denotes the threshold of the
+exceptional set (in \cite[Section~6]{Pres} that threshold is $\frac13$, and $\eta$ has another meaning).
+Inside quotations, numbered references in square brackets are those of the work quoted. In
+Sections~\ref{sec:quoted}--\ref{sec:scale} the letter $\theta$ is a real variable of integration (the phase);
+in Definition~\ref{def:APstar}, Theorem~\ref{thm:hier} and Section~\ref{sec:two} it is the level of
+$\mathrm{AP}^{*}(\theta)$.
+
+%===========================================================================================
+\section{Results used from other papers, and a variant}\label{sec:quoted}
+
+We quote Lemmas~\ref{lem:grh}--\ref{lem:Qmean} as they are stated in \cite{Pres} (with $k$ written $\kappa$);
+the first two and the setting are results of \cite{Mel}. Their proofs are not repeated, except where a
+variant is proved (Lemma~\ref{lem:corrF}).
+
+\begin{lemma}[{\cite[Lemma~3.1, in the form (3.5), (3.6)]{Mel}; \cite[Lemma~2.1]{Pres}}]\label{lem:grh}
+There are two fixed smooth functions $u_0,u_1:(0,\infty)\to[0,1]$ with
+\begin{align*}
+u_0&=1 \text{ on } [\tfrac13,1], & \operatorname{supp}u_0&\subset[\tfrac14,2];\\
+u_1&=1 \text{ on } [0.6,0.9], & \operatorname{supp}u_1&\subset[0.55,0.95],
+\end{align*}
+an absolute constant $C_1\ge1$ and an absolute $Y_0\ge\ee^{4}$ such that, under GRH, for all
+$Y\ge Y_0$, all integers $q\ge1$, every non-principal Dirichlet character $\xi$ modulo $q$ and
+$i\in\{0,1\}$,
+\begin{equation}\label{eq:G1}
+\Bigl|\sum_p u_i(p/Y)(\log p)\,\xi(p)\Bigr|\le C_1\sqrt Y(\log Y)^{2}\log(3q),
+\end{equation}
+\begin{equation}\label{eq:G2}
+\sum_p u_1(p/Y)\log p\ \ge\ 0.3\,Y-C_1\sqrt Y(\log Y)^{2},\qquad
+\sum_p u_0(p/Y)\log p\ \le\ 2Y.
+\end{equation}
+\end{lemma}
+
+\subsection{The setting}\label{ss:setting}
+This is \cite[Section~4.1]{Mel} and \cite[Section~2.1]{Pres}. Let $X\ge X_0$ be a real number, where
+$X_0$ is a sufficiently large absolute constant; we take $X_0$ at least the $Y_0$ of
+Lemma~\ref{lem:grh} and at least the constant for which Lemma~\ref{lem:few} below holds. Let
+$k_0\ge1$ be an integer and $\cA$ a non-empty subset of $(\Z/k_0\Z)^{\times}$. A prime $p$ is
+\emph{admissible} if $p\nmid k_0$ and $p\bmod k_0\in\cA$. Let $\cP$ be a set of $N$ admissible primes
+in $(\sqrt X,X]$, and let $\cQ$ be the set of \emph{all} admissible primes in $(0.55X,0.95X)$. Let
+$D\ge X$ and $0<\eta\le\frac13$ be real numbers, and put
+\[
+E=\sqrt X(\log X)^{2}\log(3Dk_0),\qquad K=\frac{15X}{\eta^{2}N\log X}.
+\]
+We assume
+\begin{equation}\label{eq:hyp}
+10^{4}\,C_1\,\varphi(k_0)\,E\ \le\ \eta^{2}N .
+\end{equation}
+Let $\cX$ be the set of primitive Dirichlet characters $\chi$ of conductor at most $D$ such that
+$|\sum_{p\in\cP}\chi(p)|\ge\eta N$. It depends on $\cP$, $D$ and $\eta$ only, and it contains the trivial
+character.
+
+\begin{lemma}[Few exceptional characters; {\cite[Lemma~4.1]{Mel}}]\label{lem:few}
+Assume GRH and \eqref{eq:hyp}. Then $|\cX|\le K$.
+\end{lemma}
+
+It is also \cite[Lemma~2.2]{Pres}, and it is \cite[(2.2)]{GC} in the form needed here. We use it with $k_0=1$ and $\cA=(\Z/1\Z)^{\times}$,
+the group with one element; then every prime is admissible, $\varphi(k_0)=1$ and $\cQ$ is the set of all
+primes in $(0.55X,0.95X)$. We use it with a threshold $\eta$ that tends to $0$ with $X$; the lemma is
+stated for every $0<\eta\le\frac13$, and its proof in \cite{Mel} uses $\eta$ only through \eqref{eq:hyp}
+and the definition of $K$.
+
+\begin{lemma}[The mode of a binomial law; {\cite[Lemma~3.1]{Pres}}]\label{lem:binom}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For all integers $m,n$ with $1\le m<n$, with $\rho:=m/n$,
+\[
+\binom nm\rho^{m}(1-\rho)^{n-m}\ \ge\ \frac{3}{20\sqrt m}.
+\]
+\item For every integer $k\ge0$, $\binom{k}{\lfloor k/2\rfloor}\ge 2^{k}/(k+1)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{lemma}[The mean of a product; {\cite[Lemma~3.2]{Pres}}]\label{lem:mean}
+Let $N\ge1$ be an integer, $0<\rho\le\frac12$ a real number and $z_1,\dots,z_N$ complex numbers with
+$|z_i|\le1$. Then
+\[
+\int_0^1\prod_{i=1}^{N}\bigl|1-\rho+\rho z_i\,\ph(\theta)\bigr|\,d\theta\ \le\
+\int_0^1\bigl|1-\rho+\rho\,\ph(\theta)\bigr|^{N}d\theta\ \le\ \Bigl(\frac{\pi}{8\rho(1-\rho)N}\Bigr)^{1/2}.
+\]
+\end{lemma}
+
+\begin{lemma}[Correction primes with weights; {\cite[Lemma~4.2]{Pres}}]\label{lem:corr}
+In the setting of Section~\ref{ss:setting}, assume GRH and \eqref{eq:hyp}. Let $\kappa\ge1$ be an
+integer with $18\kappa^{2}\varphi(k_0)\log X\le X$, and let $\sim$ be a symmetric relation on $\cQ$ such
+that every element of $\cQ$ is related to at most two others. Let $\cX'$ be the set of $\chi\in\cX$ whose
+conductor does not divide $k_0$, and for every $\chi\in\cX'$ let $w_\chi:[0,1]\to[0,\infty)$ be a
+continuous function. Then there are distinct primes $q_1,\dots,q_\kappa\in\cQ$, no two of them related,
+such that
+\begin{equation}\label{eq:corr}
+\sum_{\chi\in\cX'}\int_0^1w_\chi(\theta)\prod_{j=1}^{\kappa}\Bigl|\frac{1+\chi(q_j)\ph(\theta)}{2}\Bigr|\,d\theta
+\ \le\ \frac32\,(0.71)^{\kappa}\sum_{\chi\in\cX'}\int_0^1w_\chi(\theta)\,d\theta .
+\end{equation}
+\end{lemma}
+
+The set $\cX'$ is finite by Lemma~\ref{lem:few}. The lemma allows every threshold $0<\eta\le\frac13$,
+as the setting does; its proof (through \cite[Lemma~4.1]{Pres}) uses $\eta$ only through \eqref{eq:hyp} and
+$\eta\le\frac13$. We use it with the empty relation.
+
+For the construction at two scales we need the correction primes to avoid a given finite set of primes.
+This needs the first half of the proof of Lemma~\ref{lem:corr}, which \cite{Pres} states on its own. For a
+prime $q$ put $w_1(q):=u_1(q/X)\log q$ and $W:=\sum_{q\in\cQ}w_1(q)$.
+
+\begin{lemma}[The mean of a character over $\cQ$; {\cite[Lemma~4.1]{Pres}}]\label{lem:Qmean}
+Assume GRH and \eqref{eq:hyp}.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $\varphi(k_0)C_1E\le X/(9\cdot10^{4})$, and every prime dividing $k_0$ is less than $0.55X$.
+\item $W\ge0.2999\,(|\cA|/\varphi(k_0))\,X>0$.
+\item $0\le w_1(q)\le\log X$ for every $q\in\cQ$, and $w_1(q)=0$ for every admissible prime $q\notin\cQ$.
+\item For every primitive Dirichlet character $\chi$ of conductor $f\le D$ with $f\nmid k_0$,
+$\bigl|\sum_{q\in\cQ}w_1(q)\chi(q)\bigr|\le W/2999$.
+\end{enumerate}
+\end{lemma}
+
+\begin{lemma}[Correction primes that avoid a given set]\label{lem:corrF}
+In the setting of Section~\ref{ss:setting}, assume GRH and \eqref{eq:hyp}. Let $\kappa\ge1$ be an integer and
+$F$ a finite set of primes with
+\[
+18\kappa^{2}\varphi(k_0)\log X\le X\qquad\text{and}\qquad 61\,\kappa\,|F|\,\varphi(k_0)\log X\le X .
+\]
+Let $\sim$, $\cX'$ and the functions $w_\chi$ be as in Lemma~\ref{lem:corr}. Then there are distinct primes
+$q_1,\dots,q_\kappa\in\cQ\setminus F$, no two of them related, such that \eqref{eq:corr} holds.
+\end{lemma}
+
+\begin{proof}
+This is the proof of \cite[Lemma~4.2]{Pres}, with one more event to avoid. By Lemma~\ref{lem:Qmean}(ii),
+$W>0$. Choose $q_1,\dots,q_\kappa$ independently at random in $\cQ$, each with the law $\Prob[q]:=w_1(q)/W$.
+
+\emph{One factor.} For a complex number $z$ with $|z|\le1$, $|\frac{1+z}2|^{2}=\frac14(1+2\re z+|z|^{2})\le
+\frac12(1+\re z)$. Let $\chi\in\cX'$ and $\theta$ real, and put $M_\chi:=W^{-1}\sum_{q\in\cQ}w_1(q)\chi(q)$;
+by Lemma~\ref{lem:Qmean}(iv), $|M_\chi|\le1/2999$. Then
+$\Ex|\frac{1+\chi(q_j)\ph(\theta)}{2}|^{2}\le\frac12+\frac12\re(\ph(\theta)M_\chi)\le0.5002$ for every $\theta$.
+
+\emph{The product and the mean.} By independence and the Cauchy--Schwarz inequality,
+$\Ex\prod_j|\frac{1+\chi(q_j)\ph(\theta)}2|\le(0.5002)^{\kappa/2}\le(0.71)^{\kappa}$. Let $Z\ge0$ be the left-hand
+side of \eqref{eq:corr}, a function of $(q_1,\dots,q_\kappa)$, and $S:=\sum_{\chi\in\cX'}\int_0^1w_\chi$. The
+expectation is a finite sum, so it commutes with the sum over $\chi$ and the integral, and
+$\Ex Z\le(0.71)^{\kappa}S$.
+
+\emph{Bad tuples.} By Lemma~\ref{lem:Qmean}(ii), (iii),
+\[
+\max_q\Prob[q]\ \le\ \frac{\log X}{W}\ \le\ \frac{\varphi(k_0)\log X}{0.2999X}.
+\]
+The probability that two entries of the tuple are equal or related is at most
+\[
+\binom\kappa2\cdot3\max_q\Prob[q]\ \le\ \frac32\kappa^{2}\,\frac{\varphi(k_0)\log X}{0.2999X}\ \le\
+\frac{3/2}{18\cdot0.2999}=0.2778\ldots,
+\]
+as in \cite{Pres}. The probability that some entry lies in $F$ is at most
+$\kappa\sum_{q\in F}\Prob[q]\le\kappa|F|\varphi(k_0)\log X/(0.2999X)\le1/(61\cdot0.2999)=0.0546\ldots$. The sum
+of the two is $0.3325\ldots<\frac13$.
+
+\emph{Conclusion.} With probability at least $\frac23$ the tuple has distinct entries, no two related, none in
+$F$; and $\Ex[Z\cdot\mathbf 1_{\text{good}}]\le\Ex Z\le(0.71)^{\kappa}S$. So some good tuple has
+$Z\le\frac32(0.71)^{\kappa}S$.
+\end{proof}
+
+With $F=\emptyset$ this is Lemma~\ref{lem:corr}, and the constant $61$ is the least integer for which the two
+probabilities above add up to less than $\frac13$. The other inputs from the literature are the following
+two statements; both are unconditional.
+
+\begin{lemma}[Lichtman {\cite[Theorem~1.1]{Lic}}]\label{lem:lich}
+``For fixed nonzero $a\in\Z$ and $\beta>15/32\sqrt{\ee}=0.2843\cdots$, there exists $C\geqslant1$ such that
+\[
+\sum_{\substack{x<p\leqslant2x\\ P^{+}(p-a)\leqslant x^{\beta}}}1\ \gg\ \frac{x}{(\log x)^{C}}."
+\]
+\end{lemma}
+
+Here $15/32\sqrt{\ee}$ means $15/(32\sqrt{\ee})$, and the implied constant depends on $a$ and $\beta$. Let
+$\Psi^{*}(x,y)$ be the number of positive integers $n\le x$ with $\Ps(n)\le y$; by Lemma~\ref{lem:Ly}(a)
+below, it is the number of divisors of $L_y$ up to $x$.
+
+\begin{lemma}[Powersmooth integers; quoted by Pollack {\cite[p.~3]{Pol}}]\label{lem:psistar}
+``Fix $\eps>0$. It is known that whenever $x$, $y$, and $u:=\frac{\log x}{\log y}$ tend to infinity, with
+$y\ge(\log x)^{1+\eps}$,
+\[
+x\exp(-(1+o(1))u\log u)\le\Psi^{*}(x,y)\le\Psi(x,y)\le x\exp(-(1+o(1))u\log u)."
+\]
+\end{lemma}
+
+Pollack attributes the estimate for $\Psi(x,y)$, the number of $n\le x$ with $P^{+}(n)\le y$, to de Bruijn and
+to Canfield, Erd\H{o}s and Pomerance, and the passage to $\Psi^{*}$ to Naimi \cite[p.~3]{Pol}; we did not read
+these sources.
+
+%===========================================================================================
+\section{A Cauchy bound in the size variable}\label{sec:cauchy}
+
+\begin{lemma}\label{lem:cauchy}
+Let $0<\eta\le\frac13$, let $n'\ge1$ and $\kappa\ge0$ be integers, and let $z_1,\dots,z_{n'}$ and
+$\zeta_1,\dots,\zeta_\kappa$ be complex numbers with
+\[
+|z_i|\le1,\qquad |\zeta_j|\le1,\qquad \Bigl|\sum_{i=1}^{n'}z_i\Bigr|\le3\eta n'.
+\]
+Let $0<\rho\le\min(\eta,\frac14)$ be such that $m:=\rho n'$ is an integer, put $R:=m+\lfloor\kappa/2\rfloor$
+and
+\[
+G(w):=\prod_{i=1}^{n'}\bigl(1-\rho+\rho z_iw\bigr)\prod_{j=1}^{\kappa}\frac{1+\zeta_jw}{2}.
+\]
+Then
+\[
+\bigl|[w^{R}]G\bigr|\ \le\ (3\eta)^{m-\lceil\kappa/2\rceil}\exp\Bigl(\frac43\rho m+\frac{m^{2}}{5\eta^{2}n'}\Bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+Put $r:=1/(3\eta)\ge1$. By Cauchy's estimate for the coefficients of a polynomial on the circle
+$|w|=r$,
+\[
+\bigl|[w^{R}]G\bigr|\ \le\ r^{-R}\max_{|w|=r}|G(w)| .
+\]
+Fix $w$ with $|w|=r$. Put $s:=\rho/(1-\rho)$ and $v_i:=sz_iw$, so that $1-\rho+\rho z_iw=(1-\rho)(1+v_i)$.
+Since $\rho\le\frac14$ we have $s\le\frac43\rho$, and since $\rho\le\eta$,
+\[
+|v_i|\ \le\ sr\ \le\ \frac43\cdot\frac{\rho}{3\eta}\ \le\ \frac49 .
+\]
+For a complex $v$ with $|v|\le\frac49$, $\log|1+v|=\re\log(1+v)$ and
+$|\log(1+v)-v|\le\sum_{j\ge2}|v|^{j}/j\le|v|^{2}/(2(1-|v|))\le\frac{9}{10}|v|^{2}$, so
+$\log|1+v|\le\re v+|v|^{2}$. Summing over $i$,
+\begin{align*}
+\log\prod_{i=1}^{n'}\bigl|1-\rho+\rho z_iw\bigr|&\ \le\ n'\log(1-\rho)+\re\Bigl(sw\sum_iz_i\Bigr)+\sum_i|v_i|^{2}\\
+&\ \le\ -\rho n'+sr\cdot3\eta n'+n's^{2}r^{2},
+\end{align*}
+using $\log(1-\rho)\le-\rho$. Here $\rho n'=m$, $sr\cdot3\eta n'=sn'=m/(1-\rho)$, and
+$n's^{2}r^{2}=m^{2}/(9\eta^{2}n'(1-\rho)^{2})$. Now $-m+m/(1-\rho)=\rho m/(1-\rho)\le\frac43\rho m$, and
+$1/(9(1-\rho)^{2})\le\frac{16}{81}<\frac15$. So the product over $i$ is at most
+$\exp(\frac43\rho m+m^{2}/(5\eta^{2}n'))$. Each factor $|(1+\zeta_jw)/2|$ is at most $(1+r)/2\le r$. Hence
+\[
+\bigl|[w^{R}]G\bigr|\ \le\ r^{\kappa-R}\exp\Bigl(\frac43\rho m+\frac{m^{2}}{5\eta^{2}n'}\Bigr),
+\]
+and $r^{\kappa-R}=(3\eta)^{R-\kappa}$ with $R-\kappa=m+\lfloor\kappa/2\rfloor-\kappa=m-\lceil\kappa/2\rceil$.
+\end{proof}
+
+\begin{remark}\label{rem:cauchy}
+The proof uses of the $z_i$ only $|z_i|\le1$ and the bound for their sum; zeros are allowed. On the unit
+circle the same product is bounded in \cite[Proposition~5.1]{Pres} by $\ee^{-\Lambda}$ with
+$\Lambda\le m$, so at best by $\ee^{-m}$; moving to the circle of radius $1/(3\eta)$ gives $(3\eta)^{m}$ in its
+place, at the cost of the factor $r^{\kappa}$ from the correction primes. This uses that the number of factors
+is prescribed: without the condition on the size, the coefficient is replaced by the value at $w=1$.
+
+The inequality was also tested numerically with PARI/GP, the coefficients being computed in exact rational
+arithmetic or to $60$ significant digits, on nine choices of $(n',m,\kappa,\eta)$ with $400\le n'\le50\,000$,
+$6\le m\le100$, $0\le\kappa\le12$ and $0.03\le\eta\le\frac13$, and nine families of $z_i$ (among them blocks of
+$1$'s carrying from $0.89$ to $0.99$ of the allowed sum $3\eta n'$, the other $z_i$ being $\pm1$, and random
+phases), each with $\zeta_j$ all $1$, all $-1$ or random. All $243$ instances lie below the bound, the largest
+at $0.146$ of it (with $\eta=\frac13$). The choice $z_i=1$ for every $i$, which violates the hypothesis on the
+sum, exceeds the bound in $16$ of the $18$ instances with $\eta<\frac13$ and $m^{2}/(5\eta^{2}n')\le2$ (the other two
+have $\zeta_j=-1$ for every $j$); where $m^{2}/(5\eta^{2}n')$ is larger, the factor $\exp(m^{2}/(5\eta^{2}n'))$ makes
+the bound too weak for this control. The script that makes these tests, \texttt{checks.gp}, its output
+\texttt{checks.log}, and the two counting programs of Section~\ref{sec:census} accompany this paper in the folder
+\texttt{papers/2026-carmichael-many-factors/ancillary/} of \url{https://github.com/vincentmele/math-proofs}.
+\end{remark}
+
+%===========================================================================================
+\section{Subset products with a prescribed number of factors}\label{sec:fourier}
+
+The following proposition is \cite[Proposition~5.1]{Pres} with the bound for its class~(b) replaced
+by one from Lemma~\ref{lem:cauchy}; the hypotheses are those of \cite[Proposition~5.1]{Pres} (whose
+condition $\rho<\frac12$ follows from $\rho\le\frac14$), together with the three conditions of the last item.
+
+\begin{proposition}\label{prop:fourier}
+Let
+\begin{itemize}
+\item $\cP$ be a finite non-empty set of primes, $N:=|\cP|$, and $\cP'\subseteq\cP$, $n':=|\cP'|$;
+\item $\kappa\ge0$ an integer and $q_1,\dots,q_\kappa$ distinct primes, none of them in $\cP'$;
+\item $L'\ge1$ an integer such that every prime in $\cP'\cup\{q_1,\dots,q_\kappa\}$ is prime to $L'$,
+and $D\ge L'$ a real number;
+\item $\eta>0$ a real number, and $\cX$ the set of primitive Dirichlet characters $\chi$ of conductor at
+most $D$ with $|\sum_{p\in\cP}\chi(p)|\ge\eta N$;
+\item $m$ an integer with $1\le m<n'$, $\rho:=m/n'$, and $R:=m+\lfloor\kappa/2\rfloor$;
+\item moreover $\eta\le\frac13$, $\rho\le\min(\eta,\frac14)$, and $\eta N+|\cP\setminus\cP'|\le3\eta n'$.
+\end{itemize}
+Let $\bB$ be a random subset of $\cP'$ containing each element independently with probability $\rho$,
+and $\bI$ a random subset of $\{1,\dots,\kappa\}$ containing each index independently with probability
+$\frac12$, independent of $\bB$; put $n_{\bB,\bI}:=\prod_{p\in\bB}p\prod_{j\in\bI}q_j$. Put
+$\Phi_\chi(\theta):=\prod_{p\in\cP}|1-\rho+\rho\chi(p)\ph(\theta)|$, let $\cX^{*}$ be the set of the
+non-trivial $\chi\in\cX$ whose conductor divides $L'$, and
+\[
+\tau_1:=\sum_{\chi\in\cX^{*}}\int_0^1\Phi_\chi(\theta)\prod_{j=1}^{\kappa}\Bigl|\frac{1+\chi(q_j)\ph(\theta)}2\Bigr|\,d\theta,
+\]
+\[
+\tau_2:=(3\eta)^{m-\lceil\kappa/2\rceil}\exp\Bigl(\frac43\rho m+\frac{m^{2}}{5\eta^{2}n'}\Bigr).
+\]
+Then for every integer $g$ prime to $L'$,
+\begin{multline*}
+\Prob\bigl[n_{\bB,\bI}\equiv g\!\!\!\pmod{L'}\ \text{and}\ |\bB|+|\bI|=R\bigr]\\
+\ge\ \frac{1}{\varphi(L')}\Bigl(\frac{3}{20(\kappa+1)\sqrt m}-(1-2\rho)^{-|\cP\setminus\cP'|}\,\tau_1
+-\varphi(L')\,\tau_2\Bigr).
+\end{multline*}
+\end{proposition}
+
+The probability is the finite sum of $\rho^{|B|}(1-\rho)^{n'-|B|}2^{-\kappa}$ over the pairs $(B,I)$ with
+$B\subseteq\cP'$, $I\subseteq\{1,\dots,\kappa\}$, $n_{B,I}\equiv g\pmod{L'}$ and $|B|+|I|=R$.
+
+\begin{proof}
+We follow the proof of \cite[Proposition~5.1]{Pres}; only class~(b) below is new. Let
+$H:=(\Z/L'\Z)^{\times}$. Put $n:=n_{\bB,\bI}$, an element of $H$ since the primes used are prime to
+$L'$, and $S:=|\bB|+|\bI|$. For integers $s$ we have $\mathbf 1[s=R]=\int_0^1\ph((s-R)\theta)\,d\theta$.
+With the orthogonality of the characters $\vartheta$ of $H$ and independence,
+\begin{equation}\label{eq:fourier}
+\begin{aligned}
+\Prob[n\equiv g\text{ and }S=R]&=\frac1{|H|}\sum_{\vartheta}\overline\vartheta(g)\int_0^1\ph(-R\theta)\,F(\vartheta,\theta)\,d\theta,\\
+F(\vartheta,\theta)&:=\Ex\bigl[\vartheta(n)\ph(S\theta)\bigr]=G_\vartheta(\ph(\theta)),
+\end{aligned}
+\end{equation}
+where $G_\vartheta$ is the polynomial
+\[
+G_\vartheta(w):=\prod_{p\in\cP'}\bigl(1-\rho+\rho\,\vartheta(p)w\bigr)\prod_{j=1}^{\kappa}\frac{1+\vartheta(q_j)w}{2};
+\]
+for the second line note that $\vartheta(n)\ph(S\theta)=\prod_{p\in\bB}\vartheta(p)\ph(\theta)\prod_{j\in\bI}
+\vartheta(q_j)\ph(\theta)$. Since $G_\vartheta$ is a polynomial,
+\begin{equation}\label{eq:coef}
+\int_0^1\ph(-R\theta)\,F(\vartheta,\theta)\,d\theta\ =\ [w^{R}]G_\vartheta .
+\end{equation}
+Write $\chi_\vartheta$ for the primitive character inducing $\vartheta$; its conductor divides $L'$, so it
+is at most $D$, and $\vartheta(r)=\chi_\vartheta(r)$ for $r\in\cP'\cup\{q_j\}$. We split the characters
+into three classes.
+
+\emph{(a) $\vartheta$ trivial.} Then $F(1,\theta)=\Ex\ph(S\theta)$, and the term of \eqref{eq:fourier} is
+$\Prob[S=R]$. Since $R=m+\lfloor\kappa/2\rfloor$ and $\bB$, $\bI$ are independent,
+$\Prob[S=R]\ge\Prob[|\bB|=m]\,\Prob[|\bI|=\lfloor\kappa/2\rfloor]$. By Lemma~\ref{lem:binom}(i) with $n=n'$
+(here $\rho=m/n'$ exactly and $1\le m<n'$) and Lemma~\ref{lem:binom}(ii),
+$\Prob[S=R]\ge\frac{3}{20\sqrt m}\cdot\frac1{\kappa+1}$.
+
+\emph{(b) $\vartheta$ non-trivial and $\chi_\vartheta\notin\cX$.} Then $|\sum_{p\in\cP}\chi_\vartheta(p)|<\eta N$,
+and, as $|\chi_\vartheta(p)|\le1$,
+\[
+\Bigl|\sum_{p\in\cP'}\vartheta(p)\Bigr|=\Bigl|\sum_{p\in\cP'}\chi_\vartheta(p)\Bigr|
+\le\Bigl|\sum_{p\in\cP}\chi_\vartheta(p)\Bigr|+|\cP\setminus\cP'|<\eta N+|\cP\setminus\cP'|\le3\eta n'.
+\]
+Lemma~\ref{lem:cauchy} applies to $G_\vartheta$, with the $n'$ numbers $z_p=\vartheta(p)$, $p\in\cP'$, the
+$\kappa$ numbers $\zeta_j=\vartheta(q_j)$, and the given $\eta$, $\rho$ and $m$: so
+$|[w^{R}]G_\vartheta|\le\tau_2$ by \eqref{eq:coef}. There are at most $|H|=\varphi(L')$ such $\vartheta$, and
+their total contribution to the sum in \eqref{eq:fourier} is at most $\varphi(L')\tau_2$ in absolute value.
+
+\emph{(c) $\vartheta$ non-trivial and $\chi_\vartheta\in\cX$.} Then $\chi_\vartheta\in\cX^{*}$. Since
+$|\chi_\vartheta(p)|\le1$, each factor $|1-\rho+\rho\chi_\vartheta(p)\ph(\theta)|$ with $p\in\cP\setminus\cP'$ is at
+least $1-2\rho>0$, whence
+\[
+|F(\vartheta,\theta)|\ \le\ (1-2\rho)^{-|\cP\setminus\cP'|}\,\Phi_{\chi_\vartheta}(\theta)\prod_{j=1}^{\kappa}
+\Bigl|\frac{1+\chi_\vartheta(q_j)\ph(\theta)}{2}\Bigr| .
+\]
+As $\vartheta\mapsto\chi_\vartheta$ is injective and the terms of $\tau_1$ are non-negative, the total
+contribution of these $\vartheta$ is at most $(1-2\rho)^{-|\cP\setminus\cP'|}\tau_1$ in absolute value.
+
+Since $|\overline\vartheta(g)|=1$ and the term of class (a) is real and non-negative, \eqref{eq:fourier} gives
+the inequality stated.
+\end{proof}
+
+%===========================================================================================
+\section{The supplies}\label{sec:supply}
+
+Let $C_\pi\ge1$ be an absolute constant with $\pi(t)\le C_\pi t/\log t$ for every real $t\ge2$
+(Chebyshev's bound; see \cite[Chapter~XXII]{HW}).
+
+\begin{lemma}\label{lem:Ly}
+Let $y\ge1$ be real.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item A positive integer $n$ divides $L_y$ if and only if $\Ps(n)\le y$. Hence
+$|\cS(Y,y)|=\Pi^{*}(Y,y)-\Pi^{*}(\sqrt Y,y)$ for every real $Y>1$.
+\item If $y\ge2$, then $\log L_y\le\pi(y)\log y\le C_\pi y$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) For a prime $\ell\le y$ the exact power of $\ell$ dividing $L_y$ is the largest power $\ell^{f}$ with
+$\ell^{f}\le\lfloor y\rfloor$, that is, with $\ell^{f}\le y$; no prime above $y$ divides $L_y$. So $n\mid L_y$ if
+and only if every prime power $\ell^{e}$ exactly dividing $n$ is at most $y$, that is, $\Ps(n)\le y$ (for
+$n=1$ both hold). The second statement follows, since $\Pi^{*}(Y,y)-\Pi^{*}(\sqrt Y,y)$ counts the primes $p$
+with $\sqrt Y<p\le Y$ and $\Ps(p-1)\le y$.
+
+(b) $L_y=\prod_{\ell\le y}\ell^{f_\ell}$ with $\ell^{f_\ell}\le y$, so $\log L_y\le\pi(y)\log y$, and
+$\pi(y)\log y\le C_\pi y$.
+\end{proof}
+
+\begin{proposition}\label{prop:UVS}
+Hypothesis~U implies $\VS(B)$ for every $B>2$.
+\end{proposition}
+
+\begin{proof}
+Let $B>2$ and apply Hypothesis~U with $\eps:=B-1$ to $x:=Y$ and $y:=(\log Y)^{B}$, as $Y\to\infty$. Then
+$y\ge(\log x)^{1+\eps}$, and $y$ and
+\[
+u:=\frac{\log Y}{\log y}=\frac{\log Y}{B\log\log Y}
+\]
+tend to infinity. Moreover $\log u=\log\log Y-\log B-\log\log\log Y$, so
+$u\log u=(\frac1B+o(1))\log Y$, and $\pi(Y)=Y^{1+o(1)}$. Hypothesis~U gives
+$\Pi^{*}(Y,(\log Y)^{B})=Y^{1-1/B+o(1)}$. By Lemma~\ref{lem:Ly}(a) and $\Pi^{*}(\sqrt Y,y)\le\sqrt Y$,
+\[
+|\cS(Y,(\log Y)^{B})|\ \ge\ Y^{1-1/B+o(1)}-\sqrt Y .
+\]
+Let $c>0$ and put $c':=\min(c,\frac12(\frac12-\frac1B))>0$. For large $Y$ the right-hand side is at least
+$Y^{1-1/B-c'/2}-\sqrt Y$, and since $1-1/B-c'/2-\frac12\ge2c'-c'/2>0$, this is at least $Y^{1-1/B-c'}\ge
+Y^{1-1/B-c}$ for large $Y$.
+\end{proof}
+
+\begin{proposition}\label{prop:UVS1}
+Hypothesis~U implies $\VS(B)$ for every $B>1$.
+\end{proposition}
+
+\begin{proof}
+For $B>2$ this is Proposition~\ref{prop:UVS}; the following argument works for every $B>1$. Put
+$y:=(\log Y)^{B}$ and apply Hypothesis~U with $\eps:=B-1$ at $x:=Y$: as in the proof of
+Proposition~\ref{prop:UVS}, $\Pi^{*}(Y,y)=Y^{1-1/B+o(1)}$. At $x:=\sqrt Y$ only an upper bound is needed, and it holds
+unconditionally: $\Pi^{*}(\sqrt Y,y)\le\Psi^{*}(\sqrt Y,y)$, and Lemma~\ref{lem:psistar}, with
+$y=2^{B}(\log\sqrt Y)^{B}\ge(\log x)^{1+\eps}$ and $u=\log Y/(2B\log\log Y)\to\infty$, so that
+$u\log u=(\frac1{2B}+o(1))\log Y$, gives $\Psi^{*}(\sqrt Y,y)\le Y^{(1-1/B)/2+o(1)}$. Since $(1-1/B)/2<1-1/B$,
+Lemma~\ref{lem:Ly}(a) gives $|\cS(Y,y)|=\Pi^{*}(Y,y)-\Pi^{*}(\sqrt Y,y)\ge Y^{1-1/B-o(1)}$, and this is
+$\VS(B)$.
+\end{proof}
+
+It is used for $1<B<2$ only in Theorem~\ref{thm:below}, for the passengers; every set that has to satisfy
+condition \eqref{eq:hyp} needs $B>2$ (Section~\ref{sec:half}).
+
+The supply of the construction of Alford, Granville and Pomerance consists of primes $dh+1$, where $d$
+divides a fixed modulus and $h$ is one multiplier. We need four lemmas for it.
+
+\begin{lemma}[Divisors of $L_y$ in an interval]\label{lem:divint}
+Let $1<b_-\le b_+$ and $0<\eps<1$. For $T\ge3$ and $y\ge1$ put $b:=\log y/\log\log T$. Then
+\[
+\#\{d\mid L_y:\ T^{1-\eps}<d\le T\}\ \ge\ T^{1-1/b-o(1)}\qquad(T\to\infty),
+\]
+uniformly for $b\in[b_-,b_+]$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:Ly}(a), $\#\{d\mid L_y: d\le t\}=\Psi^{*}(t,y)$. Apply Lemma~\ref{lem:psistar} with $x:=T$,
+and its $\eps$ equal to $b_--1$: then $y=(\log T)^{b}\ge(\log T)^{b_-}$, and $u=\log T/(b\log\log T)\to\infty$,
+with $\log u=\log\log T-\log b-\log\log\log T$, so $u\log u=(1/b+o(1))\log T$ uniformly for
+$b\in[b_-,b_+]$. (Uniformity: if it failed, a sequence of pairs $(T,y)$ with $b\in[b_-,b_+]$ along which
+$x$, $y$ and $u$ tend to infinity would contradict Lemma~\ref{lem:psistar}.) So
+$\Psi^{*}(T,y)=T^{1-1/b+o(1)}$. With $x:=T^{1-\eps}$ in place of $T$, $b':=\log y/\log\log T^{1-\eps}=b+o(1)$,
+and the upper bound of Lemma~\ref{lem:psistar} gives $\Psi^{*}(T^{1-\eps},y)\le T^{(1-\eps)(1-1/b)+o(1)}$. Since
+$(1-\eps)(1-1/b)\le1-1/b-\eps(1-1/b_-)$, the difference of the two counts is at least $T^{1-1/b-o(1)}$.
+\end{proof}
+
+\begin{lemma}[Primes $\equiv1\pmod d$ under GRH]\label{lem:grhap}
+Assume GRH, and let $0<\theta<\frac12$. There is $Y_\theta$ such that for every real $Y\ge Y_\theta$ and every
+integer $d$ with $1\le d\le Y^{\theta}$,
+\[
+\#\{p\ \text{prime}:\ 0.55Y<p<0.95Y,\ p\equiv1\!\!\!\pmod d\}\ \ge\ \frac{0.29\,Y}{d\log Y}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $Y\ge Y_0$, the constant of Lemma~\ref{lem:grh}. By the orthogonality of the characters $\chi$ modulo
+$d$,
+\[
+\sum_{p\equiv1\ (d)}u_1(p/Y)\log p=\frac1{\varphi(d)}\sum_{\chi\bmod d}\ \sum_pu_1(p/Y)(\log p)\chi(p).
+\]
+For the principal character, a prime dividing $d$ is at most $d\le Y^{\theta}<0.55Y$, where $u_1$ vanishes, so
+its sum is $\sum_pu_1(p/Y)\log p\ge0.3Y-C_1\sqrt Y(\log Y)^{2}$ by \eqref{eq:G2}. Each of the other
+$\varphi(d)-1$ characters contributes at most $C_1\sqrt Y(\log Y)^{2}\log(3d)$ in absolute value, by
+\eqref{eq:G1}. As $\varphi(d)\le d$ and $\log(3d)\le\log Y$,
+\[
+\sum_{p\equiv1\ (d)}u_1(p/Y)\log p\ \ge\ \frac{0.3\,Y}{d}-2C_1\sqrt Y(\log Y)^{3}\ \ge\ \frac{0.29\,Y}{d}
+\]
+once $0.01Y^{1-\theta}\ge2C_1\sqrt Y(\log Y)^{3}$, which holds for large $Y$ since $\theta<\frac12$. Since
+$0\le u_1\le1$, $u_1$ vanishes outside $(0.55,0.95)$ and $\log p\le\log Y$, the lemma follows.
+\end{proof}
+
+\begin{lemma}[Hypothesis M gives $\mathrm{AP}^{*}$]\label{lem:mont}
+Assume Hypothesis~M. Let $0<\theta<1$ and $B>\max(1,2\theta)$. Then $\mathrm{AP}^{*}(\theta;B)$ holds.
+\end{lemma}
+
+\begin{proof}
+Let $\eps>0$, $Y$ large, $T:=Y^{\theta}$, $y:=(\log Y)^{B}$ and $\mathcal D$ as in Definition~\ref{def:APstar}.
+For $d\in\mathcal D$ we have $d\le Y^{\theta}<Y$, and Hypothesis~M with $x:=Y$, $q:=d$, $a:=1$ and its $\eps$
+equal to $\eps_1:=(1-\theta)/4$ gives
+\[
+\psi(Y;d,1)\ \ge\ \frac{Y}{\varphi(d)}-O\Bigl(\frac{Y^{1/2+\eps_1}}{d^{1/2}}\Bigr)
+\ \ge\ \frac Yd\bigl(1-O(Y^{\eps_1-(1-\theta)/2})\bigr)\ \ge\ \frac{Y}{2d},
+\]
+since $Y^{1/2+\eps_1}d^{-1/2}=(Y/d)Y^{\eps_1-1/2}d^{1/2}\le(Y/d)Y^{\eps_1-(1-\theta)/2}$. Trivially
+$\psi(\sqrt Y;d,1)\le(\sqrt Y/d+1)\log Y\le Y/(8d)$ for large $Y$. The prime powers $p^{j}$, $j\ge2$, that are
+at most $Y$ number at most $\sum_{2\le j\le\log_2Y}Y^{1/j}\le2\sqrt Y$, and each $p^{j}$ is $\equiv1\pmod d$
+for at most $\tau(p^{j}-1)=Y^{o(1)}$ moduli $d$, where $\tau$ is the number of divisors \cite[Chapter~XVIII]{HW}.
+So
+\[
+\sum_{d\in\mathcal D}\ \sum_{\substack{\sqrt Y<p\le Y\\ p\equiv1\ (d)}}\log p\ \ge\
+\sum_{d\in\mathcal D}\frac{3Y}{8d}-Y^{1/2+o(1)}.
+\]
+By Lemma~\ref{lem:divint} (with $b=\log y/\log\log T=B+o(1)$), $\sum_{d\in\mathcal D}Y/d\ge Y|\mathcal D|/T\ge
+Y^{1-\theta/B-o(1)}$, and $1-\theta/B>\frac12$; so the term $Y^{1/2+o(1)}$ is at most a sixth of the sum for
+large $Y$. Dividing by $\log Y$ gives $\sum_{d\in\mathcal D}(\pi(Y;d,1)-\pi(\sqrt Y;d,1))\ge
+\sum_{d\in\mathcal D}Y/(5d\log Y)\ge Y^{-\eps}\sum_{d\in\mathcal D}Y/d$ for large $Y$.
+\end{proof}
+
+For $B\le2\theta$ the bound for the prime powers used in this proof is not small enough; such $B$ are not
+treated here.
+
+\begin{lemma}[One multiplier]\label{lem:pigeon}
+Let $Y\ge2$ and $1\le T_0<Y$ be real, let $\mathcal D$ be a finite set of integers $d\ge T_0$, and for every
+$d\in\mathcal D$ let $\mathcal R_d$ be a set of primes $p\le Y$ with $p\equiv1\pmod d$. Then there is an integer
+$1\le h\le Y/T_0$ such that
+\[
+\#\{d\in\mathcal D:\ dh+1\in\mathcal R_d\}\ \ge\ \frac{T_0}{Y}\sum_{d\in\mathcal D}|\mathcal R_d| .
+\]
+\end{lemma}
+
+\begin{proof}
+Each pair $(d,p)$ with $d\in\mathcal D$ and $p\in\mathcal R_d$ gives the integer $h=(p-1)/d$, with
+$1\le h\le Y/T_0$; some value of $h$ is taken by at least a fraction $T_0/Y$ of the pairs, and for a fixed $h$
+the pair is determined by $d$.
+\end{proof}
+
+%===========================================================================================
+\section{The count at one scale}\label{sec:scale}
+
+Throughout this section the data are real numbers $B>2$, $\tau>0$ and $0<\eps<\frac12$, and we put
+\[
+\gamma:=\frac14\Bigl(\frac12-\frac1B\Bigr),\qquad\text{so that }0<\gamma<\frac18\ \text{and}\ 1-\frac1B=\frac12+4\gamma .
+\]
+The constants $C_1$, $X_0$ are those of Section~\ref{sec:quoted}, and $C_\pi$ that of
+Section~\ref{sec:supply}.
+
+\begin{definition}[The parameters at scale $Y$]\label{def:param}
+For a real $Y>1$ put
+\begin{itemize}
+\item $\lambda:=\log Y$, $y:=\lambda^{B}$, $\eta:=Y^{-\gamma}$, $\Rm:=\lambda^{B-1+\tau}$ and $\Rp:=\lambda^{1/\tau}$;
+\item $\cP:=\cS(Y,y)$ and $N:=|\cP|$;
+\item $L:=\lcm\{p-1:p\in\cP\}$ ($L:=1$ if $\cP$ is empty);
+\item $K:=15Y/(\eta^{2}N\lambda)$ (here and below $N\ge1$; a scale with $N=0$ is not admissible),
+$K^{+}:=\max(K,1)$, and $\kappa:=\lceil6\log(300K^{+})\rceil$;
+\item $D:=L\,Y^{\kappa}$ and $n':=N-3\kappa$.
+\end{itemize}
+\end{definition}
+
+Here $K$ is the $K$ of Section~\ref{ss:setting} with $X=Y$ and the threshold $\eta=Y^{-\gamma}$, and
+$\kappa$ is the number of correction primes of \cite[Definition~6.1]{Pres}. In \cite{Pres} the threshold
+is $\frac13$; the threshold $Y^{-\gamma}$ makes $K$, and so $\kappa$ and $\log D$, larger, and it is what
+Proposition~\ref{prop:fourier} needs.
+
+\begin{definition}[Admissible scales]\label{def:adm}
+A real $Y>1$ is \emph{admissible} (for $B$, $\tau$, $\eps$) if the following hold.
+\begin{enumerate}[label=\textup{(U\arabic*)}]
+\item $Y\ge\max(X_0,16)$; $\gamma\lambda\ge3$; and $2\le y<\sqrt Y$.
+\item $N\ge1$ and $3\kappa\le\eta N$.
+\item $10^{4}C_1\sqrt Y\lambda^{2}\log(3D)\le\eta^{2}N$; and $18\kappa^{2}\lambda\le Y$.
+\item $\Rm\ge2\kappa$; $\Rp\le\eta n'$; $12\kappa\Rp\le0.18\,n'$; and $\Rp^{2}\le5\eta^{2}n'$.
+\item $\log(40\ee^{2}(\kappa+1))+\log D+\frac12\log\Rp\le\bigl(\frac34\Rm-\frac\kappa2-1\bigr)(\gamma\lambda-\log3)$.
+\item $n'\ge\Rp\,Y^{1-1/B-\eps/2}$; $8\kappa\le\eps\Rm$; and
+$\log(10D(\kappa+1)\sqrt{\Rp})\le\frac\eps8\Rm\lambda$.
+\end{enumerate}
+\end{definition}
+
+None of these conditions involves the number $R$ of prime factors; they involve the ends $\Rm$, $\Rp$ of
+its range. Condition (U5) is the new one: it is what class~(b) of Proposition~\ref{prop:fourier} needs.
+The clause $k\le\lambda$ of condition (T3) of \cite[Definition~6.2]{Pres} has no analogue here, and is
+false at this scale: since $N\le Y^{1-1/B+o(1)}$ (Lemma~\ref{lem:Ly}(b) and Proposition~\ref{prop:rankin}),
+$\kappa\ge6\log K\ge6(1/B+2\gamma-o(1))\lambda$, and $6(1/B+2\gamma)=\frac32+3/B>1$. Its
+r\^ole in \cite{Pres} (the inequality $R-k\ge R(1-1/y)$ of Step~7 there, with the $y$ of \cite{Pres}) is taken by the clause
+$8\kappa\le\eps\Rm$ of (U6); in the proof of \cite[Lemma~6.3]{Pres} it also gave the clause $y\lambda\ge2k$ of (T4),
+whose analogue here, $\Rm\ge2\kappa$, is a clause of (U4).
+
+\begin{lemma}[Large scales are admissible]\label{lem:eventually}
+Suppose that $\VS(B)$ holds. Then there is $Y_{*}$ such that every real $Y\ge Y_{*}$ is admissible for $B$,
+$\tau$, $\eps$.
+\end{lemma}
+
+\begin{proof}
+Put $c:=\min(\gamma,\eps/4)$. By $\VS(B)$ there is $Y(c)$ with $N\ge Y^{1-1/B-c}$ for $Y\ge Y(c)$; then
+$N\ge Y^{1/2+4\gamma-c}\ge Y^{1/2+3\gamma}$. Also $N\le Y$, as $\cP\subset(\sqrt Y,Y]$. Hence
+$K=15Y^{1+2\gamma}/(N\lambda)\le15Y^{1/2-\gamma}\le15Y$, so $K^{+}\le15Y$ and
+\begin{equation}\label{eq:kbound}
+\kappa\ \le\ 6\log(4500Y)+1\ \le\ 6\lambda+52\ \le\ 7\lambda\qquad(\lambda\ge52).
+\end{equation}
+By Lemma~\ref{lem:Ly}(b), as every $p-1$ with $p\in\cP$ divides $L_y$, $L$ divides $L_y$ and
+\begin{equation}\label{eq:Dbound}
+\log D\ =\ \log L+\kappa\lambda\ \le\ C_\pi\lambda^{B}+7\lambda^{2}\qquad(y\ge2,\ \lambda\ge52).
+\end{equation}
+We check (U1)--(U6) for all large $Y$; in each item the right-hand side is a power of $Y$, or a larger
+power of $\lambda$, than the left-hand side.
+
+(U1) is clear, since $y=\lambda^{B}$ and $\sqrt Y=\ee^{\lambda/2}$. (U2): $3\kappa\le21\lambda$, while
+$\eta N\ge Y^{1/2+2\gamma}$. (U3): by \eqref{eq:Dbound} the first left-hand side is
+$O(\sqrt Y\lambda^{B+2})$, while $\eta^{2}N\ge Y^{1/2+\gamma}$; the second left-hand side is at most
+$882\lambda^{3}$.
+
+(U4): (U2) gives $3\kappa\le\eta N\le N/4$ (as $\eta\le\frac14$ once $\gamma\lambda\ge\log4$), so $n'\ge\frac34N$. Since $B-1+\tau>1$, $\Rm=\lambda^{B-1+\tau}\ge14\lambda\ge2\kappa$
+for large $\lambda$. The other three clauses have left-hand sides $\lambda^{1/\tau}$, $O(\lambda^{1+1/\tau})$ and
+$\lambda^{2/\tau}$, while $\eta n'\ge\frac34Y^{1/2+2\gamma}$, $n'\ge\frac34Y^{1/2+3\gamma}$ and
+$5\eta^{2}n'\ge Y^{1/2+\gamma}$.
+
+(U5): by \eqref{eq:kbound} and \eqref{eq:Dbound} the left-hand side is at most
+$\log(40\ee^{2}(7\lambda+1))+C_\pi\lambda^{B}+7\lambda^{2}+\frac1{2\tau}\log\lambda$, which is at most
+$(C_\pi+1)\lambda^{B}$ for large $\lambda$, because $B>2$. On the right, $\gamma\lambda-\log3\ge\gamma\lambda/2$ once
+$\gamma\lambda\ge2\log3$, and $\frac34\Rm-\frac\kappa2-1\ge\frac12\Rm$ once $\frac14\lambda^{B-1+\tau}\ge\frac72\lambda+1$; so the
+right-hand side is at least $\frac\gamma4\lambda^{B+\tau}$, which exceeds $(C_\pi+1)\lambda^{B}$ for large $\lambda$.
+
+(U6): $n'\ge\frac34N\ge\frac34Y^{1-1/B-\eps/4}$, as $c\le\eps/4$, and this is at least
+$\Rp Y^{1-1/B-\eps/2}$ once $\frac34Y^{\eps/4}\ge\lambda^{1/\tau}$. Next $8\kappa\le56\lambda\le\eps\lambda^{B-1+\tau}$ for
+large $\lambda$. Finally, by \eqref{eq:kbound} and \eqref{eq:Dbound},
+$\log(10D(\kappa+1)\sqrt{\Rp})\le\log10+C_\pi\lambda^{B}+7\lambda^{2}+\log(7\lambda+1)+\frac1{2\tau}\log\lambda\le(C_\pi+1)\lambda^{B}$,
+which is at most $\frac\eps8\lambda^{B+\tau}=\frac\eps8\Rm\lambda$ for large $\lambda$.
+\end{proof}
+
+The threshold $Y_{*}$ depends on $B$, $\tau$, $\eps$, on $X_0$, $C_1$, $C_\pi$ and on the function $c\mapsto Y(c)$
+of $\VS(B)$; we do not compute it.
+
+\begin{lemma}[Consequences of admissibility]\label{lem:conseq}
+Let $Y$ be admissible for $B$, $\tau$, $\eps$. Then:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item every prime $r>\sqrt Y$ satisfies $r>y$, and every prime factor of $L$ is at most $y$;
+\item $\kappa\ge35$, $\eta\le\frac14$, $D\ge Y$, $\log D\le C_\pi y+\kappa\lambda$, and $n'\ge\frac34N\ge9\kappa$;
+\item hypothesis \eqref{eq:hyp} of Section~\ref{ss:setting} holds with $X=Y$, $k_0=1$,
+$\cA=(\Z/1\Z)^{\times}$, the $\cP$ and $D$ of Definition~\ref{def:param} and the threshold
+$\eta=Y^{-\gamma}$;
+\item $(\kappa+1)\,K\,(0.71)^{\kappa}\le1/100$;
+\item for every integer $m$ with $\frac34\Rm\le m\le\Rp$ we have
+\[
+40\ee^{2}(\kappa+1)\sqrt m\,D\,(3\eta)^{m-\lceil\kappa/2\rceil}\le1.
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $r>\sqrt Y>y$ by (U1); every $p-1$ with $p\in\cP$ divides $L_y$, so $L$ divides $L_y$, whose prime factors
+are at most $y$.
+
+(b) $\kappa\ge\lceil6\log300\rceil=35$. By (U1), $\log(1/\eta)=\gamma\lambda\ge3>\log4$. By (U2), $\cP$ is not empty,
+so $L$ is a positive integer, and $D\ge Y^{\kappa}\ge Y$. By Lemma~\ref{lem:Ly}(b) (as $y\ge2$),
+$\log D=\log L+\kappa\lambda\le C_\pi y+\kappa\lambda$. By (U2), $3\kappa\le\eta N\le N/4$, so $n'=N-3\kappa\ge\frac34N\ge9\kappa$.
+
+(c) With $k_0=1$ every prime is admissible and $\varphi(k_0)=1$; $\cP$ is a set of $N$ primes in
+$(\sqrt Y,Y]$; $Y\ge X_0$ by (U1); $D\ge Y$ and $0<\eta\le\frac13$ by (b). With
+$E=\sqrt Y\lambda^{2}\log(3D)$, condition \eqref{eq:hyp} is the first clause of (U3).
+
+(d) This is \cite[Lemma~6.4(d)]{Pres}, whose proof uses only $\kappa\ge6\log(300K^{+})$: the function
+$\kappa\mapsto(\kappa+1)(0.71)^{\kappa/2}$ on the integers $\kappa\ge0$ has its maximum $2.548\ldots$ at $\kappa=5$, so
+it is at most $3$; and $(0.71)^{1/2}=0.8426\ldots\le\ee^{-1/6}=0.8464\ldots$. Hence
+$(\kappa+1)(0.71)^{\kappa}\le3\ee^{-\kappa/6}\le3/(300K^{+})\le1/(100K)$.
+
+(e) By (U1) and (b), $\log(1/(3\eta))=\gamma\lambda-\log3>0$, and
+$m-\lceil\kappa/2\rceil\ge\frac34\Rm-\frac\kappa2-\frac12$, which is positive by (U4) and $\kappa\ge35$. So the logarithm of
+the left-hand side is at most
+\[
+\log(40\ee^{2}(\kappa+1))+\tfrac12\log\Rp+\log D-\bigl(\tfrac34\Rm-\tfrac\kappa2-1\bigr)(\gamma\lambda-\log3)\ \le\ 0,
+\]
+by (U5).
+\end{proof}
+
+\begin{theorem}[The core of Theorem~\ref{thm:scale}]\label{thm:core}
+Assume GRH. Let $Y$ be admissible for $B$, $\tau$, $\eps$, and let $R$ be an integer with $\Rm\le R\le\Rp$.
+Then $|\cN_R(Y)|\ge Y^{(1-1/B-\eps)R}$.
+\end{theorem}
+
+\begin{proof}
+Let the parameters be those of Definition~\ref{def:param}.
+
+\emph{Step 1: the supply.} $\cP$ is a set of $N\ge1$ primes in $(\sqrt Y,Y]$ (by (U2)), every $p\in\cP$
+has $p-1\mid L$, and every prime factor of $L$ is at most $y$ (Lemma~\ref{lem:conseq}(a)).
+
+\emph{Step 2: the setting.} We apply Section~\ref{ss:setting} with $X=Y$, $k_0=1$, $\cA=(\Z/1\Z)^{\times}$,
+the threshold $\eta=Y^{-\gamma}$, and the $\cP$, $D$ of Definition~\ref{def:param}; then $K$ is the $K$ of
+the setting, and \eqref{eq:hyp} holds by Lemma~\ref{lem:conseq}(c). Here $\cQ$ is the set of all primes in
+$(0.55Y,0.95Y)$, and $\cX$ is the exceptional set. By Lemma~\ref{lem:few}, $|\cX|\le K$, and by (U3),
+$18\kappa^{2}\log Y\le Y$. We take for $\sim$ the empty relation on $\cQ$.
+
+\emph{Step 3: the number of factors, and the weights.} Put
+\[
+m:=R-\lfloor\kappa/2\rfloor,\qquad \rho:=m/n' .
+\]
+By (U4), $R\ge\Rm\ge2\kappa$, so $m\ge\frac34R\ge\frac34\Rm\ge2$; and $m\le R\le\Rp\le\eta n'$. Hence $1\le m<n'$ and
+$0<\rho\le\eta\le\frac14$ (Lemma~\ref{lem:conseq}(b)); moreover $12\kappa\rho\le12\kappa\Rp/n'\le0.18$ and
+$m^{2}\le\Rp^{2}\le5\eta^{2}n'$, by (U4). For $\chi\in\cX$ put
+\[
+\Phi_\chi(\theta):=\prod_{p\in\cP}\bigl|1-\rho+\rho\chi(p)\ph(\theta)\bigr| ,
+\]
+a continuous function with values in $[0,1]$; it depends on $\cP$, $\rho$ and $\chi$ only, and it is defined
+before the correction primes are chosen. By Lemma~\ref{lem:mean} with the $N$ numbers $z_p=\chi(p)$ (some of
+which may vanish) and $\rho(1-\rho)N\ge\rho\cdot\frac34\cdot n'=\frac34m$,
+\begin{equation}\label{eq:phibound}
+\int_0^1\Phi_\chi(\theta)\,d\theta\ \le\ \Bigl(\frac{\pi}{8\rho(1-\rho)N}\Bigr)^{1/2}\ \le\ \Bigl(\frac{\pi}{6m}\Bigr)^{1/2}.
+\end{equation}
+
+\emph{Step 4: the correction primes, chosen for this $R$.} Let $\cX'$ be the set of $\chi\in\cX$ whose conductor
+does not divide $k_0=1$, that is, the non-trivial elements of $\cX$. Lemma~\ref{lem:corr} with the weights
+$w_\chi:=\Phi_\chi$, together with \eqref{eq:phibound} and $|\cX'|\le|\cX|\le K$, gives distinct primes
+$q_1,\dots,q_\kappa\in\cQ$ with
+\begin{equation}\label{eq:corrR}
+\sum_{\chi\in\cX'}\int_0^1\Phi_\chi(\theta)\prod_{j=1}^{\kappa}\Bigl|\frac{1+\chi(q_j)\ph(\theta)}{2}\Bigr|\,d\theta
+\ \le\ \frac32\,(0.71)^{\kappa}K\Bigl(\frac{\pi}{6m}\Bigr)^{1/2}.
+\end{equation}
+They depend on $R$, through $\rho$. Put
+\begin{gather*}
+L':=\lcm\bigl(L,\,q_1-1,\dots,q_\kappa-1\bigr),\\
+\cP'':=\{p\in\cP:\ p\notin\{q_1,\dots,q_\kappa\},\ p\nmid q_j-1\text{ for all }j\}.
+\end{gather*}
+Then $1\le L'\le L\prod_j(q_j-1)\le LY^{\kappa}=D$. For each $j$, at most two primes of $\cP$ are equal to $q_j$ or
+divide $q_j-1$, because $0<q_j-1<Y$ has at most one prime factor above $\sqrt Y$. So $|\cP''|\ge N-2\kappa\ge n'$.
+Let $\cP'$ be a subset of $\cP''$ with exactly $n'$ elements; then $|\cP\setminus\cP'|=3\kappa$. (As in
+\cite{Pres}, the trimming makes $\rho=m/|\cP'|$ independent of the correction primes, which were chosen after
+$\rho$.)
+
+\emph{Step 5: arithmetic.} (a) Every $r\in\cP'\cup\{q_1,\dots,q_\kappa\}$ is prime to $L'$. Indeed $r>\sqrt Y$, so
+$r\nmid L$ by Lemma~\ref{lem:conseq}(a). For $r\in\cP'$, $r\nmid q_j-1$ by the definition of $\cP''$. For $r=q_i$
+and $j\ne i$: if $q_i\mid q_j-1$, then, as $0<q_j-1<0.95Y<2q_i$, we would have $q_j-1=q_i$, which is impossible
+because $q_j-1$ is even and $q_i>0.55Y\ge8.8$ is odd. And $q_j\nmid q_j-1$.
+
+(b) For $B\subseteq\cP'$ and $I\subseteq\{1,\dots,\kappa\}$ put $n_{B,I}:=\prod_{p\in B}p\prod_{j\in I}q_j$. Since
+$\cP'\cap\{q_1,\dots,q_\kappa\}=\emptyset$ and the $q_j$ are distinct, $n_{B,I}$ is squarefree with
+$\omega(n_{B,I})=|B|+|I|$, and $(B,I)\mapsto n_{B,I}$ is injective. Every prime factor $r$ of $n_{B,I}$ lies in
+$(\sqrt Y,Y]$ (note $0.55Y>\sqrt Y$ as $Y\ge16$), and $r-1$ divides $L'$: for $r\in\cP'$ because $r-1\mid L$, and for
+$r=q_j$ by the definition of $L'$. So
+\begin{equation}\label{eq:inN}
+|B|+|I|=R\ \text{ and }\ n_{B,I}\equiv1\!\!\!\pmod{L'}\quad\Longrightarrow\quad n_{B,I}\in\cN_R(Y).
+\end{equation}
+
+\emph{Step 6: Fourier analysis.} Apply Proposition~\ref{prop:fourier} to $\cP$, $\cP'$, $q_1,\dots,q_\kappa$, $L'$,
+$D$, the threshold $\eta=Y^{-\gamma}$, $m$ and $g=1$. Its hypotheses hold by Steps~3--5: in particular
+$\eta\le\frac13$, $\rho\le\eta=\min(\eta,\frac14)$ (Lemma~\ref{lem:conseq}(b)), and, by (U2) and $\eta\le\frac13$,
+$\eta N+3\kappa\le3\eta N-9\eta\kappa=3\eta n'$, since $3\kappa+9\eta\kappa\le6\kappa\le2\eta N$. Its $\cX$ is the exceptional set of
+Step~2. In its notation:
+\begin{itemize}
+\item Every element of $\cX^{*}$ is a non-trivial element of $\cX$, so $\cX^{*}\subseteq\cX'$, and since the terms of \eqref{eq:corrR} are non-negative, $\tau_1$ is at most the left-hand side of \eqref{eq:corrR}.
+By \eqref{eq:corrR} and Lemma~\ref{lem:conseq}(d),
+\[
+\tau_1\ \le\ \frac32(0.71)^{\kappa}K\Bigl(\frac{\pi}{6m}\Bigr)^{1/2}\ \le\ \frac{\frac32(\pi/6)^{1/2}}{100(\kappa+1)\sqrt m}.
+\]
+\item $|\cP\setminus\cP'|=3\kappa$, and $-\log(1-t)\le2t$ for $0\le t\le\frac12$, so
+$(1-2\rho)^{-3\kappa}\le\exp(12\kappa\rho)\le\exp(0.18)\le1.2$ by Step~3. Hence, as
+$1.2\cdot1.5\cdot(\pi/6)^{1/2}/100=0.0130\ldots\le\frac1{40}$,
+\[
+(1-2\rho)^{-|\cP\setminus\cP'|}\,\tau_1\ \le\ \frac{1}{40(\kappa+1)\sqrt m}.
+\]
+\item By Step~3, $\frac43\rho m\le\frac43\cdot\frac{m^{2}}{n'}\le\frac43\cdot5\eta^{2}\le1$ and
+$m^{2}/(5\eta^{2}n')\le1$, so $\tau_2\le\ee^{2}(3\eta)^{m-\lceil\kappa/2\rceil}$. As $\varphi(L')\le L'\le D$ and
+$\frac34\Rm\le m\le\Rp$, Lemma~\ref{lem:conseq}(e) gives $\varphi(L')\tau_2\le1/(40(\kappa+1)\sqrt m)$.
+\end{itemize}
+Therefore, with $H:=(\Z/L'\Z)^{\times}$,
+\begin{multline}\label{eq:prob}
+\Prob\bigl[n_{\bB,\bI}\equiv1\!\!\!\pmod{L'}\ \text{and}\ |\bB|+|\bI|=R\bigr]\\
+\ge\ \frac{1}{|H|}\cdot\frac{\frac3{20}-\frac1{40}-\frac1{40}}{(\kappa+1)\sqrt m}=\frac{1}{10\,|H|\,(\kappa+1)\sqrt m}.
+\end{multline}
+
+\emph{Step 7: the count.} A pair $(B,I)$ with $|B|+|I|=R$ has $|B|\ge R-\kappa\ge0$, and its probability is
+$\rho^{|B|}(1-\rho)^{n'-|B|}2^{-\kappa}\le\rho^{R-\kappa}2^{-\kappa}$. So by \eqref{eq:prob} the number of pairs $(B,I)$ with
+$|B|+|I|=R$ and $n_{B,I}\equiv1\pmod{L'}$ is at least
+\[
+\frac{2^{\kappa}\rho^{-(R-\kappa)}}{10\,|H|\,(\kappa+1)\sqrt m}\ \ge\ \frac{(n'/R)^{R-\kappa}}{10D(\kappa+1)\sqrt R},
+\]
+using $\rho^{-1}=n'/m\ge n'/R\ge1$, $2^{\kappa}\ge1$, $|H|\le D$ and $m\le R$. By \eqref{eq:inN} and the injectivity
+of Step~5(b), $|\cN_R(Y)|$ is at least this number, whose logarithm is
+$(R-\kappa)\log(n'/R)-\log(10D(\kappa+1)\sqrt R)$. Now:
+\begin{itemize}
+\item $\log(n'/R)\ge\log(n'/\Rp)\ge(1-\frac1B-\frac\eps2)\lambda$, by the first clause of (U6), and the right-hand
+side is positive, as $B>2$ and $\eps<\frac12$;
+\item $R-\kappa\ge(1-\frac\eps8)R$, by the second clause of (U6) and $R\ge\Rm$;
+\item $\log(10D(\kappa+1)\sqrt R)\le\log(10D(\kappa+1)\sqrt{\Rp})\le\frac\eps8\Rm\lambda\le\frac\eps8R\lambda$, by the third
+clause of (U6).
+\end{itemize}
+Hence
+\begin{align*}
+\log|\cN_R(Y)|&\ \ge\ R\lambda\Bigl[\Bigl(1-\frac\eps8\Bigr)\Bigl(1-\frac1B-\frac\eps2\Bigr)-\frac\eps8\Bigr]\\
+&\ \ge\ R\lambda\Bigl(1-\frac1B-\frac{3\eps}4\Bigr)\ \ge\ \Bigl(1-\frac1B-\eps\Bigr)R\log Y,
+\end{align*}
+using $(1-s)t\ge t-s$ for $0\le t\le1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:scale}]
+If $\eps\ge\frac12$, the bound with $\eps$ replaced by $\frac14$ is stronger, since $Y>1$; so we may assume
+$0<\eps<\frac12$. By Lemma~\ref{lem:eventually} there is $Y_{*}$ such that every $Y\ge Y_{*}$ is admissible for $B$,
+$\tau$, $\eps$, and Theorem~\ref{thm:core} applies; its range $\Rm\le R\le\Rp$ is the range of
+Theorem~\ref{thm:scale}.
+\end{proof}
+
+\begin{remark}[Where the threshold enters]\label{rem:order}
+The scale $Y$ determines $\cP$, $L$, $\eta$, $K$, $\kappa$, $D$ and the exceptional set $\cX$; then $R$ determines $m$
+and $\rho$, hence the weights $\Phi_\chi$; the weights determine the correction primes; and these determine $L'$ and
+$\cP'$, as in \cite[Remark~6.6]{Pres}. The threshold $\eta=Y^{-\gamma}$ enters through $K$, hence $\kappa$ (which is of
+order $\log Y$, not $o(\log Y)$ as in \cite{Pres}); through $\log D$, which contains $\kappa\log Y$; through $E$ in
+\eqref{eq:hyp}, which contains $\log D$, and the factor $\eta^{2}$ on the right of \eqref{eq:hyp}; through the conditions
+$\rho\le\eta$ and $\eta N+3\kappa\le3\eta n'$ of Proposition~\ref{prop:fourier}, which (U4) and (U2) secure, and the factor
+$\exp(m^{2}/(5\eta^{2}n'))$ of $\tau_2$, which the clause $\Rp^{2}\le5\eta^{2}n'$ of (U4) bounds; and through (U5). None of
+these moves the range of $\nu$: the terms of size $(\log Y)^{2}$ that they contribute are $o((\log Y)^{B})$ because $B>2$,
+and the factor $\eta^{2}$ in \eqref{eq:hyp} costs $Y^{2\gamma}$, which leaves $\eta^{2}N\ge Y^{1/2+\gamma}$ in the proof of
+Lemma~\ref{lem:eventually}.
+\end{remark}
+
+\begin{remark}[The size of $\lambda(n)$]\label{rem:lamD}
+Every integer $n$ counted in Step~7 of the proof of Theorem~\ref{thm:core} has $\lambda(n)=\lcm\{p-1:p\mid n\}$
+dividing $L'$, and $L'\le D$; so $\lambda(n)\le D$, with $\log D\le C_\pi(\log Y)^{B}+\kappa\log Y$ by
+Lemma~\ref{lem:conseq}(b).
+\end{remark}
+
+%===========================================================================================
+\section{Proofs of Theorems~\ref{thm:oneB}, \ref{thm:main} and Corollary~\ref{cor:2a}}\label{sec:proofs}
+
+\begin{proof}[Proof of Theorem~\ref{thm:oneB}]
+Let $\nu_-:=\min I$ and $\nu_+:=\max I$, so $1-1/B<\nu_-\le\nu_+<1$, and put $A_\pm:=1/(1-\nu_\pm)$. Then
+$B<A_-\le A_+<\infty$, since $\nu_->1-1/B$ means $1-\nu_-<1/B$. Put $\tau:=\min(A_--B,\,1/A_+)>0$. Let $\eps>0$, and let
+$Y_{*}$ be the threshold of Theorem~\ref{thm:scale} for $B$, $\tau$ and $\eps$. Choose $x_1>\ee$ such that
+$(\log x)^{1-\nu_+}\ge\max(\log Y_{*},1)$ and $(\log x)^{\nu_-}\ge2$ for $x\ge x_1$.
+
+Let $x\ge x_1$ and let $k$ be an integer with $\nu:=\nu_k(x)\in I$. Then $k=(\log x)^{\nu}\ge2$. Put $Y:=x^{1/k}$ and
+$A:=1/(1-\nu)\in[A_-,A_+]$. Then $\lambda:=\log Y=(\log x)^{1-\nu}\ge\max(\log Y_{*},1)$, and
+$\lambda^{A-1}=(\log x)^{(1-\nu)(A-1)}=(\log x)^{\nu}=k$. Since $\lambda\ge1$ and $B-1+\tau\le A-1\le A_+\le1/\tau$,
+\[
+\lambda^{B-1+\tau}\ \le\ k\ \le\ \lambda^{1/\tau},
+\]
+and Theorem~\ref{thm:scale} gives $|\cN_k(Y)|\ge Y^{(1-1/B-\eps)k}=x^{1-1/B-\eps}$. Every $n\in\cN_k(Y)$ is squarefree
+with exactly $k\ge2$ prime factors, so it is composite; $n\le Y^{k}=x$; and $p-1\mid n-1$ for every prime $p\mid n$. By
+Korselt's criterion $n$ is a Carmichael number up to $x$ with exactly $k$ prime factors. Hence
+$C_k(x)\ge x^{1-1/B-\eps}$ for all $x\ge x_1$ and all integers $k$ with $\nu_k(x)\in I$, and $\eps$ is arbitrary.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Let $\nu_-:=\min I>\frac12$ and $\nu_+:=\max I<1$. Let $\eps>0$; we may assume $\eps<\nu_--\frac12$. Put $h:=\eps/2$ and,
+for the integers $i\ge0$ with $\nu_-+ih\le\nu_+$,
+\[
+J_i:=I\cap[\nu_-+ih,\ \nu_-+(i+1)h],\qquad b_i:=\nu_-+ih-\frac h2,\qquad B_i:=\frac1{1-b_i}.
+\]
+There are finitely many $i$, the sets $J_i$ cover $I$, and each $J_i$ is compact. We have
+$\frac12<\nu_--\frac h2\le b_i\le\nu_+-\frac h2<1$, so $B_i>2$, $1-1/B_i=b_i$, and $J_i$ is a compact subset of
+$(b_i,1)$. By Proposition~\ref{prop:UVS}, Hypothesis~U implies $\VS(B_i)$. Theorem~\ref{thm:oneB}, with $B_i$, the
+compact set $J_i$ (if it is not empty) and $\eps/4$, gives $x_{(i)}$ such that $C_k(x)\ge x^{b_i-\eps/4}$ for $x\ge x_{(i)}$
+and every integer $k$ with $\nu_k(x)\in J_i$. For such $k$, $\nu_k(x)\le\nu_-+(i+1)h=b_i+\frac32h$, so
+$b_i-\frac\eps4\ge\nu_k(x)-\frac34\eps-\frac14\eps=\nu_k(x)-\eps$. With $x_1:=\max_ix_{(i)}$ we get $C_k(x)\ge x^{\nu_k(x)-\eps}$
+for every $x\ge x_1$ and every integer $k$ with $\nu_k(x)\in I$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:2a}]
+Choose $\delta>0$ with $I:=[\nu-\delta,\nu+\delta]\subset(\frac12,1)$. Since $\nu_{k(x)}(x)=\log k(x)/\log\log x\to\nu$, we have
+$\nu_{k(x)}(x)\in I$ for large $x$, and Theorem~\ref{thm:main} gives
+$C_{k(x)}(x)\ge x^{\nu_{k(x)}(x)-o(1)}=x^{\nu-o(1)}$.
+\end{proof}
+
+%===========================================================================================
+\section{Two scales}\label{sec:two}
+
+\subsection{Controllers with a prescribed class}
+
+The following proposition is the core of Theorem~\ref{thm:core}, Steps~2--7, for a set $\cP$ of controllers
+whose values $p-1$ divide a given modulus $M$, a single number $R$ of prime factors, and an arbitrary
+target class $g$. The integer $M$ may have prime factors larger than $\sqrt Y$; the controllers that divide
+$M$ are removed, and the correction primes avoid them.
+
+\begin{proposition}[A prescribed class from a set of controllers]\label{prop:ctrl}
+Assume GRH. Let $Y\ge\max(X_0,16)$ be real, $\lambda:=\log Y$ and $0<\eta\le\frac14$. Let $\cP$ be a set of
+$N\ge1$ primes in $(\sqrt Y,Y]$, and $M\ge1$ an integer such that $p-1\mid M$ for every $p\in\cP$. Put
+\begin{gather*}
+K:=\frac{15Y}{\eta^{2}N\lambda},\qquad K^{+}:=\max(K,1),\qquad \kappa:=\lceil6\log(300K^{+})\rceil,\\
+D:=MY^{\kappa},\qquad \omega_0:=\Bigl\lfloor\frac{2\log M}{\lambda}\Bigr\rfloor,\qquad n':=N-3\kappa-\omega_0,
+\end{gather*}
+and let $R$ be an integer. Assume:
+\begin{enumerate}[label=\textup{(C\arabic*)}]
+\item $3\kappa+\omega_0\le\eta N$;
+\item $10^{4}C_1\sqrt Y\lambda^{2}\log(3D)\le\eta^{2}N$, $18\kappa^{2}\lambda\le Y$ and $61\kappa\omega_0\lambda\le Y$;
+\item $2\kappa\le R\le\eta n'$, $4(3\kappa+\omega_0)R\le0.18\,n'$ and $R^{2}\le5\eta^{2}n'$;
+\item $\log(40\ee^{2}(\kappa+1))+\log D+\frac12\log R\le\bigl(\frac34R-\frac\kappa2-1\bigr)(\log(1/\eta)-\log3)$.
+\end{enumerate}
+Then there are distinct primes $q_1,\dots,q_\kappa$ in $(0.55Y,0.95Y)$, none of which divides $M$, and a set
+$\cP'\subseteq\cP\setminus\{q_1,\dots,q_\kappa\}$ with exactly $n'$ elements, such that, with
+$L':=\lcm(M,q_1-1,\dots,q_\kappa-1)$:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $L'\le D$, and every $r\in\cP'\cup\{q_1,\dots,q_\kappa\}$ is prime to $L'$ and satisfies $r-1\mid L'$;
+\item for every integer $g$ prime to $L'$, the number of pairs $(B,I)$ with $B\subseteq\cP'$,
+$I\subseteq\{1,\dots,\kappa\}$, $|B|+|I|=R$ and $\prod_{p\in B}p\prod_{j\in I}q_j\equiv g\pmod{L'}$ is at least
+\[
+\frac{(n'/R)^{R-\kappa}}{10D(\kappa+1)\sqrt R}.
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+We follow Steps~2--7 of the proof of Theorem~\ref{thm:core} and write out what changes. The prime factors of
+$M$ that exceed $\sqrt Y$ number at most $\omega_0$, since their product is at most $M$.
+
+\emph{Step 1: the setting.} We apply Section~\ref{ss:setting} with $X=Y$, $k_0=1$, $\cA=(\Z/1\Z)^{\times}$, the
+threshold $\eta$ and the $\cP$, $D$ above; $\cQ$ is the set of all primes in $(0.55Y,0.95Y)$. Here
+$\kappa\ge\lceil6\log300\rceil=35$, so $D\ge Y$, and \eqref{eq:hyp} is the first clause of (C2). By
+Lemma~\ref{lem:few}, $|\cX|\le K$, and $(\kappa+1)K(0.71)^{\kappa}\le1/100$ by the computation in the proof of
+Lemma~\ref{lem:conseq}(d), which uses only $\kappa\ge6\log(300K^{+})$.
+
+\emph{Step 2: the number of factors.} Put $m:=R-\lfloor\kappa/2\rfloor$ and $\rho:=m/n'$. By (C1) and
+$\eta\le\frac14$, $n'\ge N-\eta N\ge\frac34N$. By (C3), $m\ge\frac34R\ge\frac32\kappa\ge2$ and $m\le R\le\eta n'<n'$,
+so $1\le m<n'$ and $0<\rho\le\eta\le\frac14$; moreover $4(3\kappa+\omega_0)\rho\le0.18$ and $m^{2}\le5\eta^{2}n'$. With
+$\Phi_\chi$ defined as in Step~3 of the proof of Theorem~\ref{thm:core}, \eqref{eq:phibound} holds, since
+$\rho(1-\rho)N\ge\frac34\rho n'=\frac34m$.
+
+\emph{Step 3: the correction primes.} Let $F$ be the set of the prime factors of $M$ in $\cQ$; as the primes of
+$\cQ$ exceed $0.55Y>\sqrt Y$, $|F|\le\omega_0$. Lemma~\ref{lem:corrF} with this $F$, the empty relation and the
+weights $\Phi_\chi$ (its hypotheses hold by (C2)) gives distinct primes $q_1,\dots,q_\kappa\in\cQ\setminus F$ that
+satisfy \eqref{eq:corrR}. None of them divides $M$. Then $L'\le M\prod_j(q_j-1)\le MY^{\kappa}=D$. Let
+$\cP''$ be the set of $p\in\cP$ with $p\notin\{q_1,\dots,q_\kappa\}$, $p\nmid M$ and $p\nmid q_j-1$ for every $j$. As
+in Step~4 of the proof of Theorem~\ref{thm:core}, each $j$ removes at most two primes, and $p\mid M$ removes at most
+$\omega_0$ primes, as the primes of $\cP$ exceed $\sqrt Y$; so $|\cP''|\ge N-2\kappa-\omega_0\ge n'$. Let $\cP'$ be a subset
+of $\cP''$ with exactly $n'$ elements; then $|\cP\setminus\cP'|=3\kappa+\omega_0$.
+
+\emph{Step 4: arithmetic.} Let $r\in\cP'$: then $r\nmid M$ and $r\nmid q_j-1$ for every $j$, so $r$ is prime to
+$L'$; and $r-1\mid M\mid L'$. Let $r=q_i$: then $q_i\nmid M$, $q_i\nmid q_j-1$ for $j\ne i$ by the argument of
+Step~5(a) of the proof of Theorem~\ref{thm:core}, and $q_i\nmid q_i-1$; and $q_i-1\mid L'$. This proves (a). The
+products $n_{B,I}:=\prod_{p\in B}p\prod_{j\in I}q_j$ are squarefree with $\omega(n_{B,I})=|B|+|I|$, and
+$(B,I)\mapsto n_{B,I}$ is injective, as in Step~5(b) there.
+
+\emph{Step 5: Fourier analysis.} Let $g$ be prime to $L'$. Apply Proposition~\ref{prop:fourier} to $\cP$, $\cP'$,
+$q_1,\dots,q_\kappa$, $L'$, $D$, the threshold $\eta$, $m$ and $g$. Its last three hypotheses hold: $\eta\le\frac13$,
+$\rho\le\eta=\min(\eta,\frac14)$, and $\eta N+|\cP\setminus\cP'|\le3\eta n'$, which reads
+$(3\kappa+\omega_0)(1+3\eta)\le2\eta N$ and follows from (C1), since $1+3\eta\le2$. The three bullets of Step~6 of the
+proof of Theorem~\ref{thm:core} hold with $3\kappa$ replaced by $3\kappa+\omega_0$: the bound for $\tau_1$ is the same;
+$(1-2\rho)^{-(3\kappa+\omega_0)}\le\exp(4(3\kappa+\omega_0)\rho)\le\ee^{0.18}\le1.2$; $\tau_2\le\ee^{2}(3\eta)^{m-\lceil\kappa/2\rceil}$
+as there; and $\varphi(L')\tau_2\le1/(40(\kappa+1)\sqrt m)$, because the logarithm of
+$40\ee^{2}(\kappa+1)\sqrt m\,D\,(3\eta)^{m-\lceil\kappa/2\rceil}$ is at most the left side of (C4) minus
+$(\frac34R-\frac\kappa2-1)(\log(1/\eta)-\log3)$: indeed $m\le R$, $\log(1/(3\eta))>0$, and
+$m-\lceil\kappa/2\rceil\ge\frac34R-\frac\kappa2-1\ge0$. So the probability in \eqref{eq:prob}, with $1$ replaced by $g$,
+is at least $1/(10\varphi(L')(\kappa+1)\sqrt m)$.
+
+\emph{Step 6: the count.} As in Step~7 of the proof of Theorem~\ref{thm:core}, the number of pairs $(B,I)$
+with $|B|+|I|=R$ and $n_{B,I}\equiv g\pmod{L'}$ is at least
+$2^{\kappa}\rho^{-(R-\kappa)}/(10\varphi(L')(\kappa+1)\sqrt m)\ge(n'/R)^{R-\kappa}/(10D(\kappa+1)\sqrt R)$.
+\end{proof}
+
+\subsection{The count at two scales}
+
+\begin{proposition}[Two scales]\label{prop:two}
+Assume GRH. Let $Y$, $\eta$, $\cP$, $M$ and $R$ satisfy the hypotheses of Proposition~\ref{prop:ctrl}, and let
+$\kappa$, $D$, $n'$ and $L'$ be as there. Let $\cP_1$ be a set of $n_1$ primes, all larger than $Y$, such that
+$p-1\mid M$ and $p\nmid M$ for every $p\in\cP_1$, and let $m_1$ be an integer with $1\le m_1\le n_1$. Then there
+are at least
+\[
+\binom{n_1}{m_1}\cdot\frac{(n'/R)^{R-\kappa}}{10D(\kappa+1)\sqrt R}
+\]
+Carmichael numbers $n$ with exactly $m_1+R$ prime factors, of which exactly $m_1$ lie in $\cP_1$ and the others are
+at most $Y$. Each of them satisfies $n\le(\max\cP_1)^{m_1}Y^{R}$ and $\lambda(n)\mid L'$, so $\lambda(n)\le D$.
+\end{proposition}
+
+\begin{proof}
+Let $q_1,\dots,q_\kappa$, $\cP'$ and $L'$ be given by Proposition~\ref{prop:ctrl}. A prime $p\in\cP_1$ exceeds $Y$,
+hence every prime of $\cP'\cup\{q_1,\dots,q_\kappa\}$ and every $q_j-1$; so $p\notin\cP'\cup\{q_j\}$, $p\nmid q_j-1$,
+and, as $p\nmid M$, $p$ is prime to $L'$; and $p-1\mid M\mid L'$. For a set $B_1\subseteq\cP_1$ with $m_1$
+elements, $n_{B_1}:=\prod_{p\in B_1}p$ is prime to $L'$; let $g$ be an integer with $gn_{B_1}\equiv1\pmod{L'}$.
+Proposition~\ref{prop:ctrl}(b) gives at least $(n'/R)^{R-\kappa}/(10D(\kappa+1)\sqrt R)$ pairs $(B,I)$ with
+$|B|+|I|=R$ and $n_{B,I}\equiv g\pmod{L'}$. For each of them $n:=n_{B_1}n_{B,I}\equiv1\pmod{L'}$; $n$ is squarefree,
+as the three sets of primes involved are disjoint, with $\omega(n)=m_1+R\ge2$, so $n$ is composite; and every
+prime $p\mid n$ satisfies $p-1\mid L'\mid n-1$. By Korselt's criterion $n$ is a Carmichael number, and
+$\lambda(n)=\lcm\{p-1:p\mid n\}$ divides $L'$. Its prime factors larger than $Y$ are exactly those of $B_1$, so
+$n$ determines $B_1$, and then $n_{B,I}=n/n_{B_1}$ determines $(B,I)$ (Step~4 of the proof of
+Proposition~\ref{prop:ctrl}). The bound for $n$ is clear, since the primes of $\cP'\cup\{q_j\}$ are at most $Y$.
+\end{proof}
+
+This is Proposition~\ref{prop:fourier} applied, for each set of passengers $B_1$, with the target class
+$n_{B_1}^{-1}$; the passengers enter only through their product, and no property of their distribution among
+the classes modulo $L'$ is used. The following lemma turns a family of local statements into a uniform one.
+
+\begin{lemma}[Compactness]\label{lem:compact}
+Let $I$ be a compact set of real numbers and $f$ a real function on $I$. Suppose that for every $\nu_0\in I$ and
+every $\eps>0$ there are an open interval $J\ni\nu_0$ and a real $x_0$ such that $C_k(x)\ge x^{f(\nu_k(x))-\eps}$ for
+every real $x\ge x_0$ and every integer $k$ with $\nu_k(x)\in J\cap I$. Then $\log C_k(x)/\log x\ge
+f(\nu_k(x))-o(1)$, uniformly for the integers $k$ with $\nu_k(x)\in I$.
+\end{lemma}
+
+\begin{proof}
+For $\eps>0$, finitely many of the intervals $J$ cover $I$; take the largest of the corresponding $x_0$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:grh}: GRH alone}
+
+Let $I\subset(\frac12,1)$ be compact. By Lemma~\ref{lem:compact} it suffices to treat a neighbourhood of a point
+$\nu_0\in I$, for a given $\eps>0$ which we may take small. Fix
+\[
+\delta:=0.2844,\qquad\gamma:=\frac1{100},
+\]
+so that $\delta>15/(32\sqrt\ee)=0.28431\ldots$ and $\delta<\frac12-2\gamma$, and choose real numbers
+$\mu,\nu',c_2,\theta$ and an open interval $J\ni\nu_0$ such that, for every $\nu$ in the closure $\bar J$ of $J$,
+\begin{equation}\label{eq:par1}
+\begin{gathered}
+1-\nu<\mu<\nu,\qquad \max(\mu,1-\nu)<\nu'<\nu,\\
+\frac{2\nu'}{1-4\gamma}<c_2<\frac{\nu'}{\delta},\qquad \tfrac12-\eps<\theta<\tfrac12 .
+\end{gathered}
+\end{equation}
+This is possible: take $\mu$ and $\nu'$ with $1-\nu_0<\mu<\nu'<\nu_0$, which exist as $\nu_0>\frac12$; the interval
+for $c_2$ is not empty because $2/(1-4\gamma)=2.083\ldots<1/\delta=3.516\ldots$; and the strict inequalities persist
+near $\nu_0$. We choose $\mu$, $\nu'$, $c_2$ and $J$ first; then, decreasing $\eps$ if necessary (which only
+strengthens the conclusion), we assume $4\eps<1-\sup_{\nu\in\bar J}(1-\nu)/\mu$; and then we choose $\theta$. Then
+$c_2\delta<\nu'$, $c_2>2\nu'>2\mu$, and $\nu'<c_2(\frac12-2\gamma)$. Choose also $s$ with
+$\max(\mu,c_2\delta,\sup_{\bar J}(1-\nu))<s<\nu'$, shrinking $J$ if necessary.
+
+Let $x$ be large, let $k$ be an integer with $\nu:=\nu_k(x)\in J$, and put $\Lambda:=\log x$, so that $k=\Lambda^{\nu}$.
+All bounds below hold for $x$ larger than a threshold that depends only on the parameters and on $J$.
+
+\emph{Scales and sizes.} Put
+\begin{gather*}
+y:=\Lambda^{\mu},\qquad Y_2:=\Lambda^{c_2},\qquad \lambda_2:=\log Y_2=c_2\log\Lambda,\\
+\eta:=Y_2^{-\gamma},\qquad R:=\lceil\Lambda^{\nu'}\rceil,
+\end{gather*}
+$m_1:=k-R$ and $\log Y_1:=(\Lambda-R\lambda_2)/m_1$. As $\nu'<\nu$, $R=o(k)$ and $R\lambda_2=o(\Lambda)$; so
+$m_1\ge k/2$ and $\log Y_1=\Lambda^{1-\nu}(1+o(1))$. Put $T:=Y_1^{\theta}$.
+
+\emph{Controllers.} Let $\cP:=\{p\ \text{prime}:\ Y_2/2<p\le Y_2,\ P^{+}(p-1)\le(Y_2/2)^{\delta}\}$ and $N:=|\cP|$. By
+Lemma~\ref{lem:lich} with $a=1$, $\beta=\delta$ and its $x$ equal to $Y_2/2$, which tends to infinity with our $x$,
+$N\gg(Y_2/2)/(\log Y_2)^{C}$ for some constant $C$, so $N\ge Y_2^{1-o(1)}$; and $N\le Y_2$. Every $p\in\cP$ has $p-1\le Y_2$ and
+$P^{+}(p-1)\le Y_2^{\delta}$, so $p-1$ divides
+\[
+L^{(\delta)}:=\prod_{\ell\le Y_2^{\delta}}\ell^{\lfloor\log Y_2/\log\ell\rfloor},\qquad
+\log L^{(\delta)}\le\pi(Y_2^{\delta})\log Y_2\le\frac{C_\pi}{\delta}\,Y_2^{\delta}=\frac{C_\pi}\delta\Lambda^{c_2\delta}.
+\]
+
+\emph{Passengers.} Let $\mathcal D:=\{d\mid L_y:\ T^{1-\eps}<d\le T\}$. For $d\in\mathcal D$, Lemma~\ref{lem:grhap} gives at
+least $0.29Y_1/(d\log Y_1)$ primes $p\in(0.55Y_1,0.95Y_1)$ with $p\equiv1\pmod d$. By Lemma~\ref{lem:pigeon} with
+$T_0:=T^{1-\eps}$ there is an integer $1\le h\le Y_1/T^{1-\eps}$ such that the set
+$\cP_1:=\{dh+1:\ d\in\mathcal D,\ dh+1\ \text{prime},\ 0.55Y_1<dh+1<0.95Y_1\}$ has
+\[
+n_1:=|\cP_1|\ \ge\ \frac{T^{1-\eps}}{Y_1}\cdot\frac{0.29\,Y_1}{\log Y_1}\cdot\frac{|\mathcal D|}{T}
+\ \ge\ T^{-2\eps}|\mathcal D|\ \ge\ T^{1-(1-\nu)/\mu-3\eps},
+\]
+by Lemma~\ref{lem:divint}: here $b=\log y/\log\log T=\mu\log\Lambda/((1-\nu)\log\Lambda+O(1))=\mu/(1-\nu)+o(1)$, which
+lies in a fixed compact subset of $(1,\infty)$ for $\nu\in J$.
+
+\emph{The modulus.} Put $M:=h\,L_y\,L^{(\delta)}$. Every controller has $p-1\mid L^{(\delta)}\mid M$, and every passenger
+$p=dh+1$ has $p-1=dh\mid hL_y\mid M$. A passenger exceeds $0.55Y_1>Y_2$, and it does not divide $M$: it exceeds
+$h$, $y$ and $Y_2^{\delta}$. By Lemma~\ref{lem:Ly}(b),
+\[
+\log M\le\log Y_1+C_\pi\Lambda^{\mu}+\frac{C_\pi}\delta\Lambda^{c_2\delta}\le\Lambda^{s},
+\]
+as $\log Y_1\le2\Lambda^{1-\nu}$ and $1-\nu$, $\mu$ and $c_2\delta$ are less than $s$.
+
+\emph{The hypotheses of Proposition~\ref{prop:ctrl}} at the scale $Y_2$, with $\eta$, $\cP$, $M$ and $R$. We have
+$N\ge Y_2^{1-o(1)}=\Lambda^{c_2-o(1)}$, $K\le15Y_2^{1+2\gamma}/N\le\Lambda^{3c_2\gamma}$, so
+$\kappa=O(\log\Lambda)$; $\omega_0\le2\log M/\lambda_2\le\Lambda^{s}$; and $\log D=\log M+\kappa\lambda_2\le2\Lambda^{s}$. Hence:
+\begin{itemize}
+\item (C1): $3\kappa+\omega_0\le2\Lambda^{s}$, while $\eta N\ge\Lambda^{c_2(1-\gamma)-o(1)}$ and $s<\nu'<c_2(1-\gamma)$.
+\item (C2): the left side of the first clause is $\Lambda^{c_2/2+s+o(1)}$ and its right side $\eta^{2}N$ is
+$\Lambda^{c_2(1-2\gamma)-o(1)}$, and $s<\nu'<c_2(\frac12-2\gamma)$; the other two left sides are
+$O((\log\Lambda)^{3})$ and $\Lambda^{s+o(1)}$, against $Y_2=\Lambda^{c_2}$ with $c_2>s$.
+\item (C3): $R\ge\Lambda^{\nu'}\ge2\kappa$; $n'\ge\frac34N$, so $\eta n'\ge\Lambda^{c_2(1-\gamma)-o(1)}\ge R$ as
+$\nu'<c_2/2$; $4(3\kappa+\omega_0)R\le\Lambda^{s+\nu'+o(1)}\le0.18n'$ as $s+\nu'<2\nu'<c_2$; and
+$R^{2}=\Lambda^{2\nu'+o(1)}\le5\eta^{2}n'$ as $2\nu'<c_2(1-4\gamma)$.
+\item (C4): the left side is at most $3\Lambda^{s}$, and the right side is at least
+$\frac R2\cdot\frac{\gamma\lambda_2}2\ge\frac{\gamma c_2}4\Lambda^{\nu'}\log\Lambda$, and $s<\nu'$.
+\end{itemize}
+
+\emph{The count.} Proposition~\ref{prop:two} applies with these data, $\cP_1$ and $m_1$ (note $m_1\le k\le n_1$, as
+$n_1\ge T^{1-(1-\nu)/\mu-3\eps}$ and $1-(1-\nu)/\mu-3\eps>\eps>0$). Its
+Carmichael numbers have exactly $m_1+R=k$ prime factors and are at most $Y_1^{m_1}Y_2^{R}=x$. As
+$\binom{n_1}{m_1}\ge(n_1/m_1)^{m_1}$ and $(n'/R)^{R-\kappa}\ge1$, the logarithm of their number is at least
+\begin{multline*}
+m_1\log n_1-m_1\log k-\log(10D(\kappa+1)\sqrt R)\\
+\ge\ \theta\Bigl(1-\frac{1-\nu}\mu-3\eps\Bigr)m_1\log Y_1-k\log k-3\Lambda^{s},
+\end{multline*}
+and $m_1\log Y_1=\Lambda-R\lambda_2=\Lambda(1-o(1))$, $k\log k=o(\Lambda)$, $\Lambda^{s}=o(\Lambda)$. So
+$C_k(x)\ge x^{\theta(1-(1-\nu)/\mu)-4\eps}$ for $\nu=\nu_k(x)\in J$ and large $x$.
+
+\emph{The exponent.} As $\mu\uparrow\nu_0$, $\theta\uparrow\frac12$ and $J$ shrinks to $\nu_0$, the exponent
+$\theta(1-(1-\nu)/\mu)$ tends to $\frac12(1-(1-\nu_0)/\nu_0)=1-1/(2\nu_0)$, uniformly for $\nu\in J$. So for every
+$\eps'>0$ we can choose the parameters and $J$ with $C_k(x)\ge x^{1-1/(2\nu_k(x))-\eps'}$ for $\nu_k(x)\in J$ and large
+$x$, and Lemma~\ref{lem:compact} gives Theorem~\ref{thm:grh}.
+
+\subsection{Proof of Theorem~\ref{thm:hier} and Corollary~\ref{cor:mont}}
+
+We first treat one scale, where the supply of Alford, Granville and Pomerance replaces $\cS(Y,y)$.
+
+\begin{lemma}[One scale with a supply at level $\theta$]\label{lem:onelevel}
+Assume GRH. Let $\frac12<\theta<1$ and $B>1$ with $\theta(1-1/B)>\frac12$, and suppose that
+$\mathrm{AP}^{*}(\theta;B)$ holds. Let $I$ be a compact subset of $(1-1/B,1)$. Then
+$\log C_k(x)/\log x\ge\theta(1-1/B)-o(1)$, uniformly for the integers $k$ with $\nu_k(x)\in I$.
+\end{lemma}
+
+\begin{proof}
+Let $\nu_-:=\min I$, $\nu_+:=\max I$ and $A_\pm:=1/(1-\nu_\pm)$, so that $B<A_-\le A_+$, and note that $B>2$
+since $1-1/B>1/(2\theta)>\frac12$. Put $\gamma:=(\theta(1-1/B)-\frac12)/4>0$ and let $0<\eps\le\gamma/3$. Let $x$ be
+large and $k$ an integer with $\nu:=\nu_k(x)\in I$; put $Y:=x^{1/k}$, $\lambda:=\log Y=(\log x)^{1-\nu}$, so that
+$k=\lambda^{A-1}$ with $A:=1/(1-\nu)\in[A_-,A_+]$, and $y:=\lambda^{B}$, $T:=Y^{\theta}$, and $\mathcal D$ as in
+Definition~\ref{def:APstar}. By $\mathrm{AP}^{*}(\theta;B)$, $\sum_{d\in\mathcal D}(\pi(Y;d,1)-\pi(\sqrt Y;d,1))\ge
+Y^{1-\eps}|\mathcal D|/T$, and Lemma~\ref{lem:pigeon} with $T_0:=T^{1-\eps}$ gives $1\le h\le Y/T^{1-\eps}$ such that
+$\cP:=\{dh+1:\ d\in\mathcal D,\ dh+1\ \text{prime},\ \sqrt Y<dh+1\le Y\}$ has $N:=|\cP|\ge|\mathcal D|T^{-\eps}Y^{-\eps}\ge
+Y^{\theta(1-1/B)-3\eps}\ge Y^{1/2+3\gamma}$, by Lemma~\ref{lem:divint} (with $b=B+o(1)$). Put $M:=hL_y$ and
+$\eta:=Y^{-\gamma}$, and take $R:=k$.
+
+Every $p\in\cP$ has $p-1=dh\mid M$. As $\theta(1-\eps)>\frac12$, $h\le Y^{1-\theta(1-\eps)}<\sqrt Y$, so the prime
+factors of $M$ are less than $\sqrt Y$. We have $N\le Y$, $K\le15Y^{1/2-\gamma}$, $\kappa\le6\lambda+52\le7\lambda$ as in
+\eqref{eq:kbound}, $\log M\le\lambda+C_\pi\lambda^{B}$, $\omega_0\le2+2C_\pi\lambda^{B-1}$ and
+$\log D\le(C_\pi+2)\lambda^{B}$. The hypotheses (C1)--(C3) of Proposition~\ref{prop:ctrl} compare powers of $\lambda$
+(here $R=\lambda^{A-1}\le\lambda^{A_+}$) with powers of $Y$, and hold for large $Y$; $R\ge2\kappa$ holds as $A-1>1$. In
+(C4) the left side is at most $(C_\pi+3)\lambda^{B}$ and the right side at least
+$\frac R2\cdot\frac{\gamma\lambda}2=\frac\gamma4\lambda^{A}$, and $A\ge A_->B$. Proposition~\ref{prop:ctrl}(b) with $g=1$
+gives at least $(n'/R)^{R-\kappa}/(10D(\kappa+1)\sqrt R)$ integers $n_{B',I}\equiv1\pmod{L'}$ with exactly $k$
+prime factors, all at most $Y$; by (a) and Korselt's criterion they are Carmichael numbers up to $Y^{k}=x$. As
+$n'\ge\frac34N$, $\kappa=o(R)$ and $\log D=O(\lambda^{B})=o(\lambda^{A})$, the logarithm of their number is at least
+$(\theta(1-1/B)-4\eps)k\lambda=(\theta(1-1/B)-4\eps)\log x$ for large $x$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:hier}]
+By Lemma~\ref{lem:compact} it suffices to treat a neighbourhood of each $\nu_0\in I$.
+
+\emph{Case $\nu_0>\frac1{2\theta}$.} Then $A_0:=1/(1-\nu_0)>2\theta/(2\theta-1)$, and for every $\eps>0$ there is $B$ with
+$2\theta/(2\theta-1)<B<A_0$ and $\theta(1-1/B)\ge\theta\nu_0-\eps$; then $B>2\theta$ and $\theta(1-1/B)>\frac12$. Lemma~\ref{lem:onelevel},
+applied to a compact neighbourhood of $\nu_0$ in $(1-1/B,1)$ on which $\theta\nu\le\theta\nu_0+\eps$, gives
+$C_k(x)\ge x^{\theta\nu_k(x)-3\eps}$ there for large $x$. It uses $\mathrm{AP}^{*}(\theta;B)$ for this one $B>2\theta$;
+this proves (ii), and (i) on $(\frac1{2\theta},1)$.
+
+\emph{Case $\frac1{1+2\theta}<\nu_0\le\frac1{2\theta}$: two scales.} Choose $B_2>2\theta/(2\theta-1)$, then $\mu$, $\nu'$
+and $B_1$, and an open interval $J\ni\nu_0$, such that for every $\nu$ in the closure $\bar J$ of $J$
+\begin{equation}\label{eq:par2}
+\begin{gathered}
+1-\nu<\mu<\min(1,2\theta\nu),\qquad \mu\Bigl(1-\frac1{B_2}\Bigr)<\nu'<\nu,\\
+\nu'+\frac\mu{B_2}<1,\qquad \frac\mu{B_2}<1-\nu,\qquad 1<B_1<\frac\mu{1-\nu}.
+\end{gathered}
+\end{equation}
+This is possible with $B_2$ close to $2\theta/(2\theta-1)$ and $\mu$ close to $\min(1,2\theta\nu_0)$: as
+$B_2\downarrow2\theta/(2\theta-1)$ the conditions on $\mu$ become $1-\nu_0<\mu<\min(1,2\theta\nu_0)$ and
+$\mu<2\theta(1-\nu_0)/(2\theta-1)$, the latter implied by $\mu<2\theta\nu_0$ because $\nu_0\le\frac1{2\theta}$; the
+interval for $\mu$ is not empty because $\nu_0>\frac1{1+2\theta}$; and $\nu'$ exists because $\mu<1$ and
+$\mu(1-1/B_2)<\nu_0$. Note $B_2>2$. Put $\gamma:=(\theta(1-1/B_2)-\frac12)/4>0$ and let $0<\eps\le\gamma/3$ with
+$4\eps<\theta(1-1/B_1)$, so that $n_1\ge m_1$ below.
+
+Let $x$ be large, $k$ an integer with $\nu:=\nu_k(x)\in J$, $\Lambda:=\log x$, and put $y:=\Lambda^{\mu}$,
+$\lambda_2:=\log Y_2:=y^{1/B_2}=\Lambda^{\mu/B_2}$ (so that $y=\lambda_2^{B_2}$), $\eta:=Y_2^{-\gamma}$,
+$R:=\lceil\Lambda^{\nu'}\rceil$, $m_1:=k-R$ and $\log Y_1:=(\Lambda-R\lambda_2)/m_1$. As $\nu'<\nu$ and
+$\nu'+\mu/B_2<1$, $R=o(k)$ and $R\lambda_2=o(\Lambda)$, so $\log Y_1=\Lambda^{1-\nu}(1+o(1))$; and $\sqrt{Y_1}>Y_2$, as
+$\mu/B_2<1-\nu$.
+
+\emph{Controllers.} With $T_2:=Y_2^{\theta}$ and $\mathcal D_2:=\{d\mid L_y:\ T_2^{1-\eps}<d\le T_2\}$,
+$\mathrm{AP}^{*}(\theta;B_2)$ and Lemma~\ref{lem:pigeon} give $1\le h_2\le Y_2/T_2^{1-\eps}<\sqrt{Y_2}$ such that
+$\cP:=\{dh_2+1:\ d\in\mathcal D_2,\ dh_2+1\ \text{prime},\ \sqrt{Y_2}<dh_2+1\le Y_2\}$ has
+$N:=|\cP|\ge Y_2^{\theta(1-1/B_2)-3\eps}\ge Y_2^{1/2+3\gamma}$, as in the proof of Lemma~\ref{lem:onelevel}.
+
+\emph{Passengers.} Let $y_1:=(\log Y_1)^{B_1}$; as $(1-\nu)B_1<\mu$, $y_1\le y$, so $L_{y_1}\mid L_y$. With
+$T_1:=Y_1^{\theta}$ and $\mathcal D_1:=\{d\mid L_{y_1}:\ T_1^{1-\eps}<d\le T_1\}$, $\mathrm{AP}^{*}(\theta;B_1)$ and
+Lemma~\ref{lem:pigeon} give $1\le h_1\le Y_1/T_1^{1-\eps}$ such that
+$\cP_1:=\{dh_1+1:\ d\in\mathcal D_1,\ dh_1+1\ \text{prime},\ \sqrt{Y_1}<dh_1+1\le Y_1\}$ has
+$n_1\ge Y_1^{\theta(1-1/B_1)-3\eps}$ elements, by Lemma~\ref{lem:divint} (with $b=B_1$).
+
+\emph{The modulus.} Put $M:=h_1h_2L_y$. Controllers have $p-1=dh_2\mid M$, passengers $p-1=dh_1\mid M$. A passenger
+exceeds $\sqrt{Y_1}>Y_2$, and does not divide $M$: it exceeds $h_1$, $h_2<Y_2$ and $y$. We have
+$\log M\le\log Y_1+\lambda_2+C_\pi y\le(C_\pi+2)\Lambda^{\mu}=(C_\pi+2)\lambda_2^{B_2}$, because $1-\nu<\mu$.
+
+\emph{The hypotheses of Proposition~\ref{prop:ctrl}} at the scale $Y_2$. As in the proof of Lemma~\ref{lem:onelevel},
+$\kappa\le7\lambda_2$, $\omega_0\le2(C_\pi+2)\lambda_2^{B_2-1}$ and $\log D\le(C_\pi+3)\lambda_2^{B_2}$; and
+$R=\Lambda^{\nu'}(1+o(1))=\lambda_2^{B_2\nu'/\mu}(1+o(1))$ is a power of $\lambda_2$. So (C1)--(C3) compare powers of
+$\lambda_2$ with powers of $Y_2$ and hold for large $x$; $R\ge2\kappa$ holds because $\nu'>\mu(1-1/B_2)\ge\mu/B_2$
+($B_2>2$). In (C4) the left side is at most $(C_\pi+4)\Lambda^{\mu}$ and the right side at least
+$\frac\gamma4\Lambda^{\nu'+\mu/B_2}$, and $\nu'+\mu/B_2>\mu$.
+
+\emph{The count.} Proposition~\ref{prop:two} gives Carmichael numbers with exactly $k$ prime factors, at most
+$Y_1^{m_1}Y_2^{R}=x$, in number at least $(n_1/m_1)^{m_1}/(10D(\kappa+1)\sqrt R)$, whose logarithm is at least
+$(\theta(1-1/B_1)-3\eps)(\Lambda-R\lambda_2)-k\log k-O(\Lambda^{\mu})\ge(\theta(1-1/B_1)-4\eps)\Lambda$ for large $x$, as
+$\mu<1$.
+
+\emph{The exponent.} As $B_1\uparrow\mu/(1-\nu_0)$, $\mu\uparrow\min(1,2\theta\nu_0)$ and $J$ shrinks, $\theta(1-1/B_1)$ tends
+to $\theta(1-(1-\nu_0)/\min(1,2\theta\nu_0))$, which is $\theta-(1-\nu_0)/(2\nu_0)=c_\theta(\nu_0)$ if $\nu_0<\frac1{2\theta}$
+and $\theta\nu_0=\frac12=c_\theta(\nu_0)$ if $\nu_0=\frac1{2\theta}$. As $c_\theta$ is continuous, Lemma~\ref{lem:compact}
+gives (i) on $(\frac1{1+2\theta},\frac1{2\theta}]$, and with the first case on all of $I$.
+\end{proof}
+
+The proof of the two-scale case uses $\mathrm{AP}^{*}(\theta;B_1)$ for $B_1<\mu/(1-\nu)$, which is smaller than $2\theta$
+when $\nu\le\frac12$; Lemma~\ref{lem:mont} is stated for $B>2\theta$, so Corollary~\ref{cor:mont} is stated on
+$(\frac12,1)$, and the range $\frac13<\nu\le\frac12$ under Hypothesis~M is not treated here. The
+multiplier $h_1$ is arbitrary: the controllers that divide it are removed, and the correction primes avoid its
+prime factors, inside Proposition~\ref{prop:ctrl}.
+
+\begin{proof}[Proof of Corollary~\ref{cor:mont}]
+Let $I\subset(\frac12,1)$ be compact and $\eps>0$. Choose $\theta<1$ with $\theta\ge1-\eps$ and $\frac1{2\theta}<\min I$. By
+Lemma~\ref{lem:mont}, Hypothesis~M gives $\mathrm{AP}^{*}(\theta;B)$ for every $B>\max(1,2\theta)$, and
+Theorem~\ref{thm:hier}(ii) gives $\log C_k(x)/\log x\ge\theta\nu_k(x)-o(1)\ge\nu_k(x)-\eps-o(1)$ uniformly for
+$\nu_k(x)\in I$. As $\eps$ is arbitrary, the corollary follows.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:below}: below $\frac12$}
+
+Let $I\subset(\frac13,\frac12]$ be compact and $\nu_0\in I$. By Lemma~\ref{lem:compact} it suffices to treat a
+neighbourhood of $\nu_0$. Choose $B_2>2$, $\mu$, $\nu'$, $B_1$ and an open interval $J\ni\nu_0$ such that for every
+$\nu$ in the closure $\bar J$ of $J$
+\begin{equation}\label{eq:par3}
+\begin{gathered}
+1-\nu<\mu<2\nu,\qquad \mu\Bigl(1-\frac1{B_2}\Bigr)<\nu'<\nu,\\
+\nu'+\frac\mu{B_2}<1,\qquad \frac\mu{B_2}<1-\nu,\qquad 1<B_1<\frac\mu{1-\nu}.
+\end{gathered}
+\end{equation}
+This is possible with $B_2$ close to $2$ and $\mu$ close to $2\nu_0$: as $B_2\downarrow2$ the conditions on $\mu$ become
+$1-\nu_0<\mu<2\nu_0$ and $\mu<2(1-\nu_0)$, the latter implied by the former as $\nu_0\le\frac12$; the interval is not
+empty as $\nu_0>\frac13$; and $\nu'$ exists as $\mu<2\nu_0\le1$. Put $\gamma:=(\frac12-\frac1{B_2})/4$ and let
+$0<\eps\le\gamma$ with $2\eps<1-1/B_1$, so that $n_1\ge m_1$ below.
+
+Let $x$ be large and $k$ an integer with $\nu:=\nu_k(x)\in J$; define $\Lambda$, $y$, $\lambda_2$, $Y_2$, $\eta$, $R$, $m_1$,
+$Y_1$ and $y_1:=(\log Y_1)^{B_1}\le y$ as in the two-scale case of the proof of Theorem~\ref{thm:hier}. Take as
+controllers $\cP:=\cS(Y_2,y)$, with $y=(\log Y_2)^{B_2}$: by Hypothesis~U and Proposition~\ref{prop:UVS}, $\VS(B_2)$
+gives $N:=|\cP|\ge Y_2^{1-1/B_2-\gamma}=Y_2^{1/2+3\gamma}$. Take as passengers $\cP_1:=\cS(Y_1,y_1)\subseteq\cS(Y_1,y)$: by
+Proposition~\ref{prop:UVS1}, $\VS(B_1)$ gives $n_1:=|\cP_1|\ge Y_1^{1-1/B_1-\eps}$. Put $M:=L_y$. Controllers and
+passengers have $p-1\mid L_y$; a passenger exceeds $\sqrt{Y_1}>Y_2$ and $y$, so it does not divide $M$; and
+$\log M\le C_\pi y=C_\pi\lambda_2^{B_2}$ by Lemma~\ref{lem:Ly}(b). The hypotheses of Proposition~\ref{prop:ctrl} hold for
+large $x$ exactly as in the two-scale case of the proof of Theorem~\ref{thm:hier} (with $C_\pi$ in place of $C_\pi+2$),
+and Proposition~\ref{prop:two} gives Carmichael numbers with exactly $k$ prime factors, at most $x$, in number at
+least $x^{1-1/B_1-2\eps}$ for large $x$. As $B_1\uparrow\mu/(1-\nu_0)$, $\mu\uparrow2\nu_0$, $B_2\downarrow2$ and $J$ shrinks,
+$1-1/B_1$ tends to $1-(1-\nu_0)/(2\nu_0)=(3\nu_0-1)/(2\nu_0)$, and Lemma~\ref{lem:compact} gives the theorem.
+
+%===========================================================================================
+\section{An upper bound}\label{sec:upper}
+
+For a squarefree integer $m\ge1$ recall $\lambda(m)=\lcm\{p-1:p\mid m\}$, with $\lambda(1)=1$; then
+$\lambda(m)<m$ for $m>1$. Let $c_0>0$ be an absolute constant with $\theta(t):=\sum_{p\le t}\log p\ge c_0t$ for
+$t\ge2$ (Chebyshev's bound, \cite[Chapter~XXII]{HW}); this $\theta$ is used only in this section and in
+Proposition~\ref{prop:rankin}.
+
+\begin{lemma}[A Rankin bound for $\sum1/\lambda(m)$]\label{lem:rlam}
+For every $0<\sigma<1$ there is $c(\sigma)>0$, bounded on compact subsets of $(0,1)$, such that for all real
+$x\ge3$ and $1\le X'\le x$ and every integer $k\ge1$
+\[
+\sum_{\substack{m\le X'\ \text{squarefree}\\ \omega(m)\le k}}\frac1{\lambda(m)}\ \le\ (k+1)(1+\log X')\,X'^{\sigma}
+\exp\bigl(c(\sigma)\,k\,(\log x)^{1-\sigma}\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+For $m\le X'$ we have $1\le(X'/m)^{\sigma}$, so the sum is at most
+$X'^{\sigma}\sum_{L\le X'}L^{-1}\Sigma_L$, where $\Sigma_L$ is the sum of $m^{-\sigma}$ over the squarefree $m\le X'$ with $\omega(m)\le k$ and $\lambda(m)=L$; here $L\le X'$ because
+$\lambda(m)\le m$. Fix $L$. Every prime $p\mid m$ has $p-1\mid L$, so $m$ is a product of $j\le k$ distinct primes $p$
+with $p-1\mid L$, and
+\[
+\Sigma_L\ \le\ \sum_{j=0}^{k}\Bigl(\sum_{p-1\mid L}p^{-\sigma}\Bigr)^{j}\ \le\ (k+1)\,S_L^{k},\qquad
+S_L:=\sum_{d\mid L}d^{-\sigma}\ge1,
+\]
+since $p^{-\sigma}\le(p-1)^{-\sigma}$ and $p\mapsto p-1$ is injective into the divisors of $L$. As in the proof of
+Proposition~\ref{prop:rankin}, $S_L\le\prod_{\ell\mid L}(1-\ell^{-\sigma})^{-1}\le\exp(c_\sigma\sum_{\ell\mid L}\ell^{-\sigma})$ with
+$c_\sigma:=(1-2^{-\sigma})^{-1}$, and, if $\ell_1<\dots<\ell_s$ are the prime factors of $L$ and $p_i$ is the $i$th
+prime, $\sum_{\ell\mid L}\ell^{-\sigma}\le\sum_{i\le s}p_i^{-\sigma}\le p_s^{1-\sigma}/(1-\sigma)$ with $c_0p_s\le\theta(p_s)\le\log L\le\log x$.
+So $S_L\le\exp(c(\sigma)(\log x)^{1-\sigma})$ with $c(\sigma):=c_\sigma c_0^{\sigma-1}/(1-\sigma)$ (and $S_1=1$). Finally
+$\sum_{L\le X'}1/L\le1+\log X'$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:upper}]
+We follow the proof of \cite[Theorem~7]{GP}, with two parameters $0<s,t<1$ in place of theirs. Let $n\le x$ be a
+Carmichael number with exactly $k$ prime factors $p_1<\dots<p_k$. Every Carmichael number $n$ and every prime
+$p\mid n$ satisfy $n\equiv0\pmod p$ and $n\equiv1\equiv p\pmod{p-1}$, so $n\equiv p\pmod{p(p-1)}$, and $n>p$, so
+$n\ge p^{2}$. We split the $n$ into three classes.
+
+\emph{(E0)} $n<x^{t}$: at most $x^{t}$ integers.
+
+\emph{(E1)} $p_k>x^{s}$: for a given $p_k$ there are at most $x/(p_k(p_k-1))$ such $n\le x$, and
+$\sum_{p>x^{s}}x/(p(p-1))\le x/(x^{s}-1)\le2x^{1-s}$.
+
+\emph{(E2)} $n\ge x^{t}$ and $p_k\le x^{s}$: let $j$ be least with $m:=p_1\cdots p_j\ge x^{t}$; then
+$m<x^{t}p_j\le x^{t+s}$. Write $n=mr$. For every prime $p\mid m$, $p-1\mid n-1=mr-1$, so $mr\equiv1\pmod{\lambda(m)}$.
+Moreover $\gcd(m,\lambda(m))=1$: if a prime $p\mid m$ divided $q-1$ for a prime $q\mid m$, then $p\mid n-1$ and $p\mid n$.
+So $r$ lies in one residue class modulo $\lambda(m)$, and $r\le x/m$; there are at most $x/(m\lambda(m))+1$ values of
+$r$. As $n$ is determined by $(m,r)$, and $m$ is squarefree with $\omega(m)\le k$ and $x^{t}\le m<x^{t+s}$, the
+number of $n$ in (E2) is at most
+\[
+x^{1-t}\sum_{\substack{m<x^{t+s}\ \text{squarefree}\\ \omega(m)\le k}}\frac1{\lambda(m)}\ +\ x^{t+s}.
+\]
+By Lemma~\ref{lem:rlam} with $X'=x^{t+s}$,
+\begin{equation}\label{eq:upper}
+C_k(x)\ \le\ x^{t}+2x^{1-s}+x^{t+s}+(k+1)(1+\log x)\,x^{1-t+\sigma(t+s)}\exp\bigl(c(\sigma)k(\log x)^{1-\sigma}\bigr)
+\end{equation}
+for every $0<\sigma<1$.
+
+Let $I\subset(0,1)$ be compact, $\nu_+:=\max I$, and $0<\eps<1-\nu_+$. For $\nu:=\nu_k(x)\in I$ take
+\[
+s:=\frac{1-\nu}{3-\nu},\qquad t:=\frac{1+\nu}{3-\nu},\qquad \sigma:=\nu+\eps .
+\]
+Then $1-s=t+s=1-t+\nu(t+s)=2/(3-\nu)$ and $t<2/(3-\nu)$; $k(\log x)^{1-\sigma}=(\log x)^{1-\eps}$; and $c(\sigma)$ is bounded,
+as $\sigma$ lies in a compact subset of $(0,1)$. So \eqref{eq:upper} gives $C_k(x)\le x^{2/(3-\nu)+\eps(t+s)+o(1)}\le
+x^{2/(3-\nu)+\eps+o(1)}$, uniformly for $\nu_k(x)\in I$; as $\eps$ is arbitrary, the first statement follows.
+
+For the second, let $\eps>0$, take $\sigma:=\eps$, $c:=\eps/2$ and $s=t=\frac13$. For $k\le(\log x)^{c}$ we have
+$k(\log x)^{1-\sigma}\le(\log x)^{1-\eps/2}$, and \eqref{eq:upper} gives $C_k(x)\le x^{1/3}+3x^{2/3}+x^{2/3+2\eps/3+o(1)}
+\le x^{2/3+\eps}$ for large $x$.
+\end{proof}
+
+The factor $(\log x)^{(2^{k-2}-1)/3}$ of \cite[Theorem~7]{GP} comes from their bound for
+$\sum_{\omega(m)=l}1/\lambda(m)$, which is a power of $\log x$ depending on $l$; Lemma~\ref{lem:rlam} replaces it.
+The loss against the conjectured exponent $\nu$ is in (E1) and (E2): the large prime factors, and the
+residue classes modulo $\lambda(m)$ that contain at most one admissible $r$.
+
+\begin{proof}[Proof of Corollary~\ref{cor:lambda}]
+(i) Let $I\subset(0,1)$ be compact and $\eps>0$ with $\max I+\eps<1$. Every Carmichael number $n\le x$ with $k$ prime
+factors and $\lambda(n)\le x^{\beta}$ is squarefree and satisfies $1\le x^{\beta}/\lambda(n)$, so their number is at most
+$x^{\beta}\sum1/\lambda(n)$ over the squarefree $n\le x$ with $\omega(n)\le k$. By Lemma~\ref{lem:rlam} with $X'=x$ and
+$\sigma=\nu_k(x)+\eps$, this is at most $x^{\beta+\nu_k(x)+\eps+o(1)}$, uniformly for $\nu_k(x)\in I$.
+
+(ii) Let $I\subset(\frac12,1)$ be compact and $\eps>0$. The proof of Theorem~\ref{thm:main} (through
+Theorems~\ref{thm:oneB} and~\ref{thm:scale}, at the scale $Y=x^{1/k}$ and with finitely many values of $B$) gives at
+least $x^{\nu_k(x)-\eps}$ Carmichael numbers up to $x$ with $k$ prime factors, each counted in Step~7 of the proof of
+Theorem~\ref{thm:core}; by Remark~\ref{rem:lamD} each of them has $\lambda(n)\le D$ with
+$\log D\le C_\pi(\log Y)^{B}+\kappa\log Y=O((\log Y)^{B})$. As $\log x=(\log Y)^{A}$ with $A\ge A_->B$, $\log D=o(\log x)$
+uniformly, so $\lambda(n)\le x^{\beta}$ for large $x$.
+
+(iii) In the proof of Theorem~\ref{thm:grh}, Proposition~\ref{prop:two} gives Carmichael numbers with
+$\lambda(n)\le D$ and $\log D\le2(\log x)^{s}$ with $s<1$; so $\lambda(n)\le x^{\beta}$ for large $x$, and the count of
+that proof gives (iii).
+\end{proof}
+
+%===========================================================================================
+\section{Where the arguments stop}\label{sec:half}
+
+The statements of this section are not used in the proofs above.
+
+\begin{proposition}[Divisors of a modulus]\label{prop:rankin}
+Let $A>1$, $C\ge1$ and $\eps>0$. There is $Y_1$ such that for every real $Y\ge Y_1$ and every integer $L\ge1$ with
+$\log L\le C(\log Y)^{A}$,
+\[
+\#\{d\mid L:\ d\le Y\}\ \le\ Y^{1-1/A+\eps}.
+\]
+\end{proposition}
+
+\begin{proof}
+We may assume $\eps<1/A$. Put $\sigma:=1-1/A+\eps/2\in(0,1)$. For $d\le Y$ we have $(Y/d)^{\sigma}\ge1$, so
+\begin{align*}
+\#\{d\mid L:\ d\le Y\}&\ \le\ Y^{\sigma}\sum_{d\mid L}d^{-\sigma}\ \le\ Y^{\sigma}\prod_{\ell\mid L}\bigl(1-\ell^{-\sigma}\bigr)^{-1}\\
+&\ \le\ Y^{\sigma}\exp\Bigl(c_\sigma\sum_{\ell\mid L}\ell^{-\sigma}\Bigr),
+\end{align*}
+with $c_\sigma:=(1-2^{-\sigma})^{-1}$, since $-\log(1-t)\le t/(1-t)\le c_\sigma t$ for $0\le t\le2^{-\sigma}$. Let
+$\ell_1<\dots<\ell_s$ be the prime factors of $L$ and $p_i$ the $i$th prime. Then $\ell_i\ge p_i$, so
+$\sum_{\ell\mid L}\ell^{-\sigma}\le\sum_{i\le s}p_i^{-\sigma}\le\int_1^{p_s}t^{-\sigma}dt\le p_s^{1-\sigma}/(1-\sigma)$ (if $s\ge1$). Since
+$p_1\cdots p_s\le\ell_1\cdots\ell_s\le L$, we have $\theta(p_s)\le\log L$, where $\theta(t)=\sum_{p\le t}\log p$, and
+Chebyshev's bound $\theta(t)\ge c_0t$ for $t\ge2$, with an absolute $c_0>0$ \cite[Chapter~XXII]{HW}, gives
+$p_s\le c_0^{-1}C(\log Y)^{A}$. Hence
+\[
+\sum_{\ell\mid L}\ell^{-\sigma}\ \le\ \frac{(c_0^{-1}C)^{1-\sigma}}{1-\sigma}(\log Y)^{A(1-\sigma)}
+=\frac{(c_0^{-1}C)^{1-\sigma}}{1-\sigma}(\log Y)^{1-A\eps/2},
+\]
+which is at most $\frac\eps{2c_\sigma}\log Y$ for large $Y$. So the count is at most $Y^{\sigma+\eps/2}=Y^{1-1/A+\eps}$.
+\end{proof}
+
+\begin{proposition}[A supply and its Korselt modulus]\label{prop:supplysize}
+Let $Y>1$ and $T>1$ be real, let $\cP$ be a set of primes in $(\sqrt Y,Y]$, and let $L'\ge1$ be an integer divisible by
+$p-1$ for every $p\in\cP$. If some integer $n$ with $1<n\le T$ satisfies $n\equiv1\pmod{L'}$, then $L'<T$ and
+$|\cP|\le\#\{d\mid L':\ d\le Y\}$. Consequently, for $A>1$ and $\eps>0$ there is $Y_1$ such that, if $Y\ge Y_1$,
+$\log T\le(\log Y)^{A}$ and such an $n$ exists, then $|\cP|\le Y^{1-1/A+\eps}$.
+\end{proposition}
+
+\begin{proof}
+$L'$ divides $n-1$, and $0<n-1<T$, so $L'<T$. The map $p\mapsto p-1$ is injective from $\cP$ to the divisors of $L'$
+that are at most $Y$. The last statement follows from Proposition~\ref{prop:rankin} with $C=1$.
+\end{proof}
+
+\begin{remark}[The one-scale argument does not reach $\nu\le\frac12$]\label{rem:half}
+Let $0<\nu\le\frac12$, $A:=1/(1-\nu)\le2$, and consider the argument of Section~\ref{sec:scale} at a scale $Y$, with
+an integer number $R\le(\log Y)^{A-1}$ of prime factors (so that the height $T=Y^{R}$ has $\log T\le(\log Y)^{A}$),
+with any finite set $\cP$
+of primes in $(\sqrt Y,Y]$ as supply, any threshold $0<\eta\le\frac13$ and any number $\kappa$ of correction primes. Two of
+its requirements fail.
+\begin{enumerate}[label=(\alph*)]
+\item Condition \eqref{eq:hyp} of Lemma~\ref{lem:few} implies $N=|\cP|>\sqrt Y$, since $\eta\le\frac13$, $C_1\ge1$ and
+$E\ge\sqrt Y$. If $\nu<\frac12$, then $A<2$, and for $0<\eps<\frac12-\nu$ and large $Y$ Proposition~\ref{prop:supplysize}
+shows that a supply with $N>\sqrt Y\ge Y^{1-1/A+\eps}$ admits no $n\equiv1\pmod{L'}$ with $1<n\le T$ for any multiple $L'$ of
+$\lcm\{p-1:p\in\cP\}$; but every integer that the argument produces is such an $n$, with $L'$ its Korselt modulus. So for
+$\nu<\frac12$ and large $Y$, condition \eqref{eq:hyp} and the conclusion of the argument are incompatible, whatever the
+supply.
+\item The number of correction primes fails at the same threshold. If the argument produces an integer, then
+$N\le Y^{\nu+\eps}$ by Proposition~\ref{prop:supplysize}, so $K=15Y/(\eta^{2}N\log Y)\ge135Y^{1-\nu-\eps}/\log Y$; and the
+bound $(\kappa+1)K(0.71)^{\kappa}\le1/100$, which the treatment of the exceptional characters needs
+(Lemma~\ref{lem:conseq}(d) and Step~6; the constant $1/100$ is the choice made in this paper), forces $\kappa\ge\log(100K)/\log(1/0.71)\ge2.9(1-\nu-2\eps)\log Y$ for large
+$Y$. For $\nu\le\frac12$ and small $\eps$ this exceeds $\log Y\ge R$. But the argument needs $R>\kappa$: the bound
+$\tau_2$ of Proposition~\ref{prop:fourier} contains the factor $(3\eta)^{m-\lceil\kappa/2\rceil}=(3\eta)^{R-\kappa}$, which is
+at least $1$ when $R\le\kappa$, and the count of Step~7 has the exponent $R-\kappa$ (Section~\ref{sec:scale} asks for
+$R\ge2\kappa$).
+\end{enumerate}
+The more basic failure is (a): without \eqref{eq:hyp} the exceptional characters are not controlled at all. This is a
+statement about the argument of Section~\ref{sec:scale}, with the exceptional characters counted by
+Lemma~\ref{lem:few}; it is proved by (a) and (b). It is not a statement about $C_k(x)$, and the argument at two
+scales of Section~\ref{sec:two} does reach $\frac13<\nu\le\frac12$ (Theorem~\ref{thm:below}).
+\end{remark}
+
+\begin{remark}[Two remarks on Remark~\ref{rem:half}]\label{rem:heur}
+(1) Mixing prime factors of two sizes does help: the small ones can carry the control of the characters while the
+large ones carry the count (Section~\ref{sec:two}), and this reaches $\frac13<\nu\le\frac12$
+(Theorem~\ref{thm:below}). (2) A supply of the shape of Alford, Granville and Pomerance \cite{AGP}, primes
+$p=dh+1$ with $d\mid L_y$, $d\le Y^{\theta}$, and one multiplier $h$, has for a fixed $h$ at most $Y^{\theta}$ elements,
+fewer than $\sqrt Y$ unless $\theta>\frac12$, so under GRH alone it cannot satisfy \eqref{eq:hyp}. As a set of passengers
+it needs no such condition, and with $\theta<\frac12$ it gives Theorem~\ref{thm:grh}.
+\end{remark}
+
+\begin{remark}[The bound of {\cite[Proposition~5.1]{Pres}} for class~(b)]\label{rem:oldb}
+Suppose class~(b) is treated as in \cite[Proposition~5.1]{Pres}, where each non-exceptional character contributes at most
+$\ee^{-\Lambda}$ with $\Lambda=\rho(1-\rho)(n'-\eta N-|\cP\setminus\cP'|)\le\rho n'=m$. Then the argument needs
+$\varphi(L')\ee^{-\Lambda}<1$, hence $m>\log\varphi(L')\ge\frac12\log L-1$, since $\varphi(n)\ge\sqrt{n/2}$ for every $n\ge1$. For the
+supply $\cS(Y,(\log Y)^{B})$ with $N\ge Y^{1-1/B-o(1)}$ elements, Proposition~\ref{prop:rankin} gives $\log L\ge(\log
+Y)^{B-o(1)}$; and $m\le R=(\log Y)^{A-1}$. So that estimate restricts the argument to $B\le A-1$, which gives at most the
+exponent $1-1/(A-1)=2-1/\nu$, below $\nu$ by $(1-\nu)^{2}/\nu$; and $B>2$, needed for \eqref{eq:hyp}, then needs $A>3$, that
+is $\nu>\frac23$. This describes a limit of that estimate, not an upper bound for $C_k(x)$. Lemma~\ref{lem:cauchy} removes
+the restriction.
+\end{remark}
+
+\begin{remark}[The arguments of this paper and the exponent $(3\nu-1)/(2\nu)$]\label{rem:sharp}
+Consider any argument that produces squarefree integers $n\le x$ with $\omega(n)\le k=(\log x)^{\nu}$, all of whose
+prime factors $p$ satisfy $p-1\mid L'$, where $L'$ is the modulus of Proposition~\ref{prop:ctrl} for a set of
+controllers at some scale $Y_2$ that satisfies the first clause of (C2) and (C4) with some $R\le k$; the arguments of
+Section~\ref{sec:two} are of this kind, and so is that of Section~\ref{sec:scale}, with the first clause of (U3) and
+(U5) in place of (C2) and (C4), and $\Rm\le k$ in place of $R$ (the argument below is the same). Then the first clause of (C2) gives $N>\sqrt{Y_2}$ and
+$\eta^{2}\ge Y_2^{-1/2}$ (as $N\le Y_2$); since $p-1\mid L'$ for the $N$ controllers $p$, Proposition~\ref{prop:rankin}
+gives $\log L'\ge(\log Y_2)^{2-o(1)}$; and (C4) gives $\log L'\le\log D\le\frac34R\log(1/\eta)\le\frac{3}{16}k\log Y_2$. So
+$\log Y_2\le k^{1+o(1)}$ and $\log L'\le k^{2+o(1)}=(\log x)^{2\nu+o(1)}$. For $0<\sigma<1$, the squarefree $n\le x$ with
+$\omega(n)\le k$ whose prime factors $p$ all have $p-1\mid L'$ number at most
+$x^{\sigma}\sum_{j\le k}(\sum_{p-1\mid L'}p^{-\sigma})^{j}\le(k+1)x^{\sigma}\exp(c(\sigma)k(\log L')^{1-\sigma})$, as in the proof of
+Lemma~\ref{lem:rlam}, and $k(\log L')^{1-\sigma}\le(\log x)^{\nu+2\nu(1-\sigma)+o(1)}=o(\log x)$ when
+$\sigma>(3\nu-1)/(2\nu)$. So such an argument produces at most $x^{\max(0,(3\nu-1)/(2\nu))+o(1)}$ integers: for
+$\nu\le\frac12$ Theorem~\ref{thm:below} is the best that it can give, and for $\nu\le\frac13$ it gives at most
+$x^{o(1)}$. This is a statement about these arguments, proved here; it is not a statement about $C_k(x)$.
+\end{remark}
+
+\begin{remark}[A heuristic remark on GRH]\label{rem:zd}
+The following is heuristic, and we do not prove it. Zero-density estimates do not seem to be able to replace GRH in
+Lemma~\ref{lem:few} at the scales used here. The characters to be counted have conductors up to $D$, with
+$\log D$ a power of $\log Y$ (Section~\ref{sec:scale}) or of $Y_2$ (Section~\ref{sec:two}); an estimate for the zeros
+of all $L$-functions of conductor at most $D$ allows zeros with $1-\re\rho$ of order $1/\log D$, and such a zero
+would make $\sum_{p\le Y}\chi(p)$ comparable with $\pi(Y)$.
+\end{remark}
+
+%===========================================================================================
+\section{Numerical data on the supply}\label{sec:census}
+
+The hypothesis $\VS(B)$ concerns the primes among the numbers $d+1$ with $d\mid L_y$, $y=(\log Y)^{B}$. We counted them for
+$Y=2^{b}$ with $b\in\{12,16,20,22,24,28,32,36\}$ and $B\in\{1.5,2,2.5,3\}$ ($B=3$ only up to $2^{28}$), with $y$ replaced by $\lfloor(\log Y)^{B}\rfloor$. Let $D_{\rm even}$ be
+the number of even divisors $d$ of $L_y$ with $\sqrt Y<d+1\le Y$, and $N=|\cS(Y,y)|$ the number of primes among the
+corresponding $d+1$. We compare $N$ with the model
+\[
+M:=\sum_{d}\frac{\mathfrak S(d)}{\log(d+1)},\qquad \mathfrak S(d):=2C_2\prod_{\ell\mid d,\ \ell>2}\frac{\ell-1}{\ell-2},
+\]
+where $C_2:=\prod_{\ell>2}(1-1/(\ell-1)^{2})=0.6601\ldots$ and the sum runs over the same $d$. The factor $\mathfrak S(d)$ is the local factor of the conjectures of Hardy and Littlewood \cite{HL}
+for the probability that $d+1$ is prime, given the prime factors of $d$: a factor $\ell/(\ell-1)$ for each prime $\ell\mid d$,
+because $\ell\nmid d+1$, and a factor $1-1/(\ell-1)^{2}$ for each odd prime $\ell\nmid d$. We compare $N$ also with the model
+$M_0:=\sum_d2/\log(d+1)$, without local factors at odd primes, a model that should be off.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+$Y$ & $B$ & $\lfloor y\rfloor$ & $D_{\rm even}$ & $N$ & $N/M$ & $N/M_0$ & $\log N/\log Y$ & $1-1/B$\\
+\midrule
+$2^{20}$ & 1.5 & 51 & 10\,985 & 2\,654 & 0.9794 & 1.4023 & 0.5687 & 0.3333\\
+$2^{20}$ & 2 & 192 & 73\,505 & 14\,630 & 0.9977 & 1.2214 & 0.6918 & 0.5000\\
+$2^{20}$ & 2.5 & 715 & 173\,472 & 31\,414 & 0.9990 & 1.1314 & 0.7470 & 0.6000\\
+$2^{20}$ & 3 & 2\,664 & 271\,454 & 46\,736 & 0.9993 & 1.0845 & 0.7756 & 0.6667\\
+$2^{28}$ & 1.5 & 85 & 362\,359 & 63\,634 & 0.9976 & 1.4880 & 0.5699 & 0.3333\\
+$2^{28}$ & 2 & 376 & 5\,227\,751 & 743\,093 & 0.9995 & 1.2619 & 0.6965 & 0.5000\\
+$2^{28}$ & 2.5 & 1\,659 & 18\,547\,552 & 2\,385\,087 & 0.9997 & 1.1577 & 0.7566 & 0.6000\\
+$2^{28}$ & 3 & 7\,310 & 37\,709\,951 & 4\,607\,126 & 0.9997 & 1.1069 & 0.7906 & 0.6667\\
+$2^{32}$ & 1.5 & 104 & 1\,820\,297 & 279\,609 & 0.9987 & 1.5086 & 0.5654 & 0.3333\\
+$2^{32}$ & 2 & 491 & 42\,341\,461 & 5\,242\,618 & 0.9995 & 1.2703 & 0.6976 & 0.5000\\
+$2^{32}$ & 2.5 & 2\,317 & 185\,698\,027 & 20\,847\,442 & 0.9998 & 1.1661 & 0.7598 & 0.6000\\
+$2^{36}$ & 1.5 & 124 & 8\,687\,661 & 1\,196\,573 & 0.9992 & 1.5389 & 0.5608 & 0.3333\\
+$2^{36}$ & 2 & 622 & 334\,285\,753 & 36\,749\,661 & 0.9999 & 1.2799 & 0.6981 & 0.5000\\
+$2^{36}$ & 2.5 & 3\,110 & 1\,809\,543\,520 & 180\,621\,691 & 1.0000 & 1.1749 & 0.7619 & 0.6000\\
+\bottomrule
+\end{tabular}
+\caption{Primes $p$ with $\sqrt Y<p\le Y$ and $p-1\mid L_y$, $y=(\log Y)^{B}$, against the model $M$ with the local factors of
+Hardy and Littlewood and the model $M_0$ without them. Ratios to four decimals.}\label{tab:census}
+\end{table}
+
+Table~\ref{tab:census} gives a selection. The counts were made by two programs written independently of each other
+(both are in the folder named at the end of Remark~\ref{rem:cauchy}): one
+enumerates the divisors of $L_y$ up to $Y$ and tests $d+1$ by a deterministic Miller--Rabin test for integers below $2^{64}$
+(with a sample of the results checked again by a probable-prime test in multiple-precision arithmetic), the other runs a
+segmented sieve over all integers up to $Y$ and uses neither divisor enumeration nor Miller--Rabin. They agree in every count
+that both made, which covers every row with $Y\le2^{32}$ except $Y=2^{28}$, $B=3$, made by the second program only (and, for
+$Y=2^{20}$, $B=3$, the number $N$ alone, from the first). The rows with $Y=2^{36}$ were made by the first program only. All
+counts for $Y\in\{2^{16},2^{20},2^{24}\}$ and $B\in\{1.5,2,2.5,3\}$ (twelve rows, among them the rows of the table with
+$Y=2^{20}$) were computed a third time, with PARI/GP, and agree with every logged count of the other two programs. A
+control that must fail was run with each program: with the prime $3$ removed from $L_y$ in the enumeration, or with
+$y$-smooth numbers counted in place of divisors of $L_y$, the counts change in every row tried.
+
+In these rows $N/M$ lies within $0.25$ per cent of $1$ from $Y=2^{28}$ on, and within $0.1$ per cent for $B\ge2$ (for $B=1.5$,
+$N/M=0.9976$ at $2^{28}$, $0.9987$ at $2^{32}$ and $0.9992$ at $2^{36}$), while the model $M_0$ is off by $8$ to $54$ per
+cent. This is a statement about $Y\le2^{36}$ only. It says nothing about $\VS(B)$, which concerns $u=\log Y/\log y\to\infty$:
+here $u\le5.2$ in every row, and $\log N/\log Y$ is far above $1-1/B$, which is its limit if $\VS(B)$ holds (the upper
+bound $N\le Y^{1-1/B+o(1)}$ holds unconditionally, by Lemma~\ref{lem:Ly}(b) and Proposition~\ref{prop:rankin}). That $\VS(B)$ is plausible is a
+heuristic, which these data are consistent with and do not prove.
+
+\clearpage
+\section*{AI assistance disclosure}
+
+This work was carried out with Anthropic's Claude models, working as research agents under the author's direction. The
+models proposed the arguments, wrote the proofs and the text, checked the numerical constants of the proofs with PARI/GP,
+made the computations of Section~\ref{sec:census} with programs in Go and PARI/GP, and reviewed one another's work in
+separate sessions. The author set the questions, directed the work and is responsible for the content. For the results of the
+first version of this paper (Theorems~\ref{thm:main}, \ref{thm:oneB} and~\ref{thm:scale} and
+Corollary~\ref{cor:2a}), a sketch of the argument was first reviewed by an independent model session, which found
+no failing step and listed the steps that a written proof had to supply; on 26 December 2026 the first version as
+written was reviewed by two further fresh model sessions, of the same model family as the writer: a check of
+every statement and proof, which found no error in a statement or a proof, and a check of the framing, credit,
+quotations and bibliography, whose repairs were made. The results added in this version
+(Theorems~\ref{thm:grh}, \ref{thm:hier}, \ref{thm:below} and~\ref{thm:upper}, Corollaries~\ref{cor:mont}
+and~\ref{cor:lambda}, Sections~\ref{sec:two} and~\ref{sec:upper}, and the new lemmas of Sections~\ref{sec:quoted}
+and~\ref{sec:supply}) came from a further exploration made at the author's request; on 26 December 2026 one
+independent model session, of the same family, examined the derivations of these theorems in the form in which that
+exploration wrote them, and found them correct, one of them after a repair of its proof that this version makes. On 26 December 2026 two further fresh model sessions, of the same family, examined this version as
+written: a check of every new or changed statement and of its proof, which found each correct as stated, and a
+check of the framing, credit, quotations and bibliography, whose repairs were made; on 27 December 2026 a further
+session confirmed the repairs of both.
+
+The models also wrote Lean formalisations of the statements of this paper and of their proofs, which were
+submitted to the Prove2Me platform at the author's direction, in the mission
+\url{https://prove2.me/missions/2ab9b785-f68c-4693-8ebb-33a16141967d}. Every theorem, proposition, corollary
+and lemma of this paper except Lemma~\ref{lem:Qmean}, which is used only in the proof of
+Lemma~\ref{lem:corrF}, has a formal statement there whose proof the platform's verifier has accepted.
+Lemmas~\ref{lem:grh}, \ref{lem:few}, \ref{lem:binom}(i), \ref{lem:mean}, \ref{lem:corr} and~\ref{lem:lich},
+quoted from earlier papers, are linked to theorems already proved on the platform for the author's earlier papers,
+Lemma~\ref{lem:grh}
+in a more general form and Lemma~\ref{lem:lich} for $a>0$, which covers the case $a=1$ used here; the asymptotic
+statements are formalised in equivalent forms with an explicit $\eps$, and some steps of the proofs in
+Sections~\ref{sec:two} and~\ref{sec:upper} as theorems of their own. The formal statements of the results that
+assume the generalised Riemann hypothesis take it as a hypothesis (the platform's statement
+\nolinkurl{ABCarmichael.GRHStatement}); two further formal statements, which are not results of this paper,
+discharge that hypothesis in Theorems~\ref{thm:grh} and~\ref{thm:main} with the platform's formal proof of GRH,
+which has not been refereed. For the statements of this paper other than Lemma~\ref{lem:lich}, Theorem~\ref{thm:grh} and Corollary~\ref{cor:lambda}(iii), the accepted proofs can be chosen so that none uses the platform's formal proofs of the Riemann hypothesis or of its generalised or extended forms. In every choice, the platform's formal proof of Lemma~\ref{lem:lich}, and through it the formal proofs of Theorem~\ref{thm:grh} and Corollary~\ref{cor:lambda}(iii), rest on the platform's formal proofs of the Riemann hypothesis and of the generalised Riemann hypothesis, by other contributors, which have not been refereed (this describes the platform as it stood on 27 December 2026); the proofs in this paper of Theorem~\ref{thm:grh} and Corollary~\ref{cor:lambda}(iii) use, besides GRH as the stated hypothesis, only unconditional results, Lichtman's theorem \cite[Theorem~1.1]{Lic} among them (Section~\ref{ss:notproved}(i)). The formal statements, the accepted proofs and a table that matches them to the
+statements of this paper are in the folders \nolinkurl{papers/2026-carmichael-many-factors/} and
+\nolinkurl{prove2me/carmichael-many-factors/} of \url{https://github.com/vincentmele/math-proofs}. The paper has
+not been refereed.
+
+\begin{thebibliography}{99}
+
+\bibitem{AGP} W.~R. Alford, A.~Granville and C.~Pomerance, \emph{There are infinitely many
+Carmichael numbers}, Ann. of Math. (2) \textbf{139} (1994), 703--722.
+
+\bibitem{FG} J.~B. Friedlander and A.~Granville, \emph{Limitations to the equi-distribution of primes I},
+Ann. of Math. (2) \textbf{129} (1989), 363--382.
+
+\bibitem{GC} A.~Granville with Claude, \emph{The number of Carmichael numbers up to $x$}, preprint,
+arXiv:2612.25606v2, 18 December 2026.
+
+\bibitem{GP} A.~Granville and C.~Pomerance, \emph{Two contradictory conjectures concerning Carmichael
+numbers}, Math. Comp. \textbf{71} (2002), 883--908.
+
+\bibitem{HL} G.~H. Hardy and J.~E. Littlewood, \emph{Some problems of `Partitio numerorum'; III: On the
+expression of a number as a sum of primes}, Acta Math. \textbf{44} (1923), 1--70.
+
+\bibitem{HW} G.~H. Hardy and E.~M. Wright, \emph{An Introduction to the Theory of Numbers}, 6th
+ed., Oxford University Press, 2008.
+
+\bibitem{KKHH} J.~Kohlmeyer, L.~Kruer, W.~Howe and G.~Huffman, \emph{erdos1057-lean}, Lean~4
+formalisation, GitHub repository \texttt{JENW1N/erdos1057-lean}, commit \texttt{fd7bc2c}, with the
+account \emph{Erd\H{o}s 1057 / JSP-000877: mathematical account of the submitted proof}, Hexagon
+2611.00755v1, 2026.
+
+\bibitem{KLM} N.~Kandhil, A.~Languasco and P.~Moree, \emph{Pair correlation of zeros of Dirichlet
+$L$-functions: a possible path towards the conjectures of Chowla, Elliott--Halberstam and Montgomery}, Math. Ann.
+\textbf{394} (2026), no.~2, Paper No.~43; arXiv:2411.19762v2, 8 November 2025 (the numbers cited here are those
+of this version).
+
+\bibitem{Kor} A.~Korselt, \emph{Probl\`eme chinois}, L'Interm\'ediaire des Math\'ematiciens
+\textbf{6} (1899), 142--143.
+
+\bibitem{Lar23} D.~Larsen, \emph{Bertrand's postulate for Carmichael numbers}, Int. Math. Res. Not.
+IMRN 2023, no.~15, 13072--13098.
+
+\bibitem{LW} D.~Larsen and T.~Wright, \emph{Carmichael numbers with a specified number of prime
+factors}, Integers \textbf{26A} (2026), \#A15 (Proceedings of the Integers Conference 2025);
+arXiv:2510.16632v1.
+
+\bibitem{Lic} J.~D. Lichtman, \emph{Primes in arithmetic progressions to large moduli and shifted
+primes without large prime factors}, preprint, arXiv:2211.09641v1, 14 November 2022.
+
+\bibitem{Mel} V.~Mele, \emph{On a question of Alford, Granville and Pomerance}, preprint, version of
+25 December 2026, \href{https://doi.org/10.5281/zenodo.25622085}{doi:10.5281/zenodo.25622085}.
+
+\bibitem{Pres} V.~Mele, \emph{$(a,b)$-Carmichael numbers with a prescribed number of prime factors,
+under the generalised Riemann hypothesis}, preprint, version of 26 December 2026,
+\href{https://doi.org/10.5281/zenodo.25664660}{doi:10.5281/zenodo.25664660}.
+
+\bibitem{Pol} P.~Pollack, \emph{Small values of Carmichael's $\lambda$-function}, preprint,
+arXiv:2606.19132v1, 17 June 2026.
+
+\bibitem{Ran} R.~A. Rankin, \emph{The difference between consecutive prime numbers}, J. London Math.
+Soc. \textbf{13} (1938), 242--247.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "26a56f4b-204e-51f0-8605-18a351a3ab11",
+ "theorem_name": "GP2aLowerHalf.p244e_psmooth_upper",
+ "theorem_title": "Upper bound for the number of smooth integers, $y$ between $(\\log x)^{b_1}$ and $(\\log x)^{b_2}$",
+ "status": "Proved",
+ "formal_statement": "namespace GP2aLowerHalf\n\ntheorem p244e_psmooth_upper (b₁ b₂ δ : ℝ) (hb₁ : 1 < b₁) (hb₂ : b₁ ≤ b₂) (hδ : 0 < δ) :\n    ∃ M : ℝ, ∀ x y : ℝ, M ≤ x → Real.log x ^ b₁ ≤ y → y ≤ Real.log x ^ b₂ →\n      (PsiSmooth x y : ℝ) ≤ x * Real.exp (-((1 - δ) * (Real.log x / Real.log y) *\n        Real.log (Real.log x / Real.log y))) := by\n  sorry\n\nend GP2aLowerHalf",
+ "natural_language_statement": "Let $1<b_1\\le b_2$ and $\\delta>0$. There is $M$ such that for all real $x\\ge M$ and $y$ with $(\\log x)^{b_1}\\le y\\le(\\log x)^{b_2}$, writing $u=\\log x/\\log y$, $$\\Psi(x,y)\\ \\le\\ x\\,e^{-(1-\\delta)\\,u\\log u},$$ where $\\Psi(x,y)$ is the number of integers $1\\le n\\le x$ all of whose prime factors are at most $y$. This is the upper bound of Lemma 2.9 (Canfield, Erd\\H{o}s and Pomerance, as quoted by Pollack) in the range in which the manuscript uses it. Proof: Rankin's method. For $0<\\sigma<1$, $\\Psi(x,y)\\le x^{\\sigma}\\prod_{p\\le y}(1-p^{-\\sigma})^{-1}\\le x^\\sigma\\exp\\bigl(c\\sum_{p\\le y}p^{-\\sigma}\\bigr)$; with $\\sigma=1-\\log u/\\log y$ (so $x^\\sigma=x\\,e^{-u\\log u}$ and $y^{1-\\sigma}=u$) the prime sum is at most $C\\,u\\log\\log y$ by splitting the primes into dyadic blocks and Chebyshev's bound, and $\\log\\log y=o(\\log u)$ in this range.",
+ "created_at": "2026-12-27T12:58:17.394677+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_ABCarmichaelOmega\nimport Definitions.Def_GP2aLowerHalf\nimport Definitions.Def_GP2aLowerHalfV2",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `GP2aLowerHalf.powersmooth_count`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

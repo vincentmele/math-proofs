@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.p186v_large_cond`, Prove2Me theorem 5a49e46d-6ed1-5d8e-a867-e6629fa92c41
+  https://prove2.me/theorems/5a49e46d-6ed1-5d8e-a867-e6629fa92c41
+Submission 4466b76b-d801-4ca6-adda-37fb9fdd2cef by vincentmele,
+  submitted 2026-12-23 09:03 UTC, accepted 2026-12-23 09:06 UTC.
+Statement by vincentmele, published 2026-12-23 08:52 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 09:06 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_p186v_large_cond`;
+  60 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 /-
 Adapted from the accepted platform proof (submission 3c1df7ca) of
 `ArtinPrimitiveRoots.psi_large_conductor_bound`.  Everything up to `large_cond_explicit`,

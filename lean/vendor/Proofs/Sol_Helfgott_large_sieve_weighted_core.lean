@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `Helfgott.large_sieve_weighted_core`, Prove2Me theorem fd72052e-45df-5b2f-bb1f-ada4e614e20b
+  https://prove2.me/theorems/fd72052e-45df-5b2f-bb1f-ada4e614e20b
+Submission 8252d240-66b8-4c9a-86f8-ffff678797e3 by Barry_Wu,
+  submitted 2026-12-14 01:34 UTC, accepted 2026-12-14 01:35 UTC.
+Statement by Barry_Wu, published 2026-12-14 01:32 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-14 01:35 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_Helfgott_large_sieve_weighted_core`;
+  1 other top-level named declaration made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Theorems.Thm_Helfgott_large_sieve_weighted_book
 open Real Finset

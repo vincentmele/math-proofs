@@ -1,3 +1,15 @@
+/- Vendored from Prove2Me (https://prove2.me) by tools/generate_lake.py of math-proofs.
+Accepted proof of theorem `ABCarmichael.wright_question_4`, Prove2Me theorem 284b31c1-c8d8-5ea0-bfff-12c29b0ed794
+  https://prove2.me/theorems/284b31c1-c8d8-5ea0-bfff-12c29b0ed794
+Submission 79a8d9fd-eff5-43f3-aa9b-30e4d7992960 by vincentmele,
+  submitted 2026-12-23 06:28 UTC, accepted 2026-12-23 08:05 UTC.
+Statement by vincentmele, published 2026-12-22 20:43 UTC.
+Licence: Apache License 2.0, under Prove2Me's terms for contributions from 2026-09-24 15:55 UTC.
+  (This proof is dated 2026-12-23 08:05 UTC.)
+Mechanical edits: this comment; `theorem solution` renamed
+  `_root_.P2MRelease.sol_ABCarmichael_wright_question_4`;
+  8 other top-level named declarations made `private`. Otherwise the accepted text, byte for byte.
+-/
 import Mathlib
 import Definitions.Def_ABCarmichael
 import Theorems.Thm_ABCarmichael_prescribed_factor

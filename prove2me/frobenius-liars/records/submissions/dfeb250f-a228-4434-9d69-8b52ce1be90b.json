@@ -1,0 +1,14 @@
+{
+ "id": "dfeb250f-a228-4434-9d69-8b52ce1be90b",
+ "theorem_id": "3be1f904-a8a4-5ff4-bb75-a12b4ca8915c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-27T02:31:06.055271+00:00",
+ "updated_at": "2026-12-27T10:42:24.948008+00:00",
+ "accepted_at": "2026-12-27T02:32:24.106637+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $n$ be an odd composite. (i) If $n\\equiv3\\pmod4$ then $x^2+1$ is a liar of Jacobi symbol $-1$ for $n$; if $n\\equiv2\\pmod3$ then $x^2+x+1$ is one; in either case $L_2^-(n)\\ge1$. (ii) If $n\\equiv1\\pmod4$ and $3\\mid n$ then $L_2^-(n)=0$; in particular for every $n\\equiv9\\pmod{12}$. (iii) If $n$ is a square, or $n\\equiv1\\pmod{12}$ and $7\\mid n$, then $L_2^-(n)=0$.\n\n**Idea.** The vanishing clauses are [Corollary 2.5](p2m:theorem/70fecee6-2b97-58c0-9036-147c76ccab57); the two explicit liars are checked directly against Grantham's definition.\n\n**Proof.** For $x^2+1$ with $n\\equiv3\\pmod4$ (discriminant $-4$, $(-4\\mid n)=-1$) and for $x^2+x+1$ with $n\\equiv2\\pmod3$ (discriminant $-3$, $(-3\\mid n)=-1$), the Jacobi symbols are evaluated by quadratic reciprocity. A generic lemma `liar_of_data` builds Grantham's witnesses ($F_1=1$, $g_1=\\bar f$, $F_2=\\bar f$, $g_2=1$) from three facts in $(\\mathbb Z/n)[X]/(\\bar f)$: the ideal $(X^n-X,\\bar f)$ is the unit ideal, $\\bar f\\mid X^{n^2}-X$, and $\\bar f\\mid\\bar f(X^n)$. Those facts are verified for the two quadratics. The lower bound $L_2^-(n)\\ge1$ follows because the liar is counted. Clauses (ii) and (iii) are those of Corollary 2.5, with $n\\equiv9\\pmod{12}$ following from $n\\equiv1\\pmod4$ and $3\\mid n$.\n\n**Children used.** The milestone [Corollary 2.5](p2m:theorem/70fecee6-2b97-58c0-9036-147c76ccab57).\n\n**Credit.** The mathematics is that of V. Mele, *Odd composites without quadratic Frobenius liars of Jacobi symbol $-1$*, preprint, version of 26 December 2026 (first version), Section 2, built on the local counts of A. Fiori and A. Shallue, *Average liar count for degree-2 Frobenius pseudoprimes*, Math. Comp. 89 (2020), 493-514 (arXiv:1707.05002) (Proposition 8, Lemmas 14 and 15, Theorem 16) and on Grantham's Frobenius pseudoprimes (J. Grantham, *Frobenius pseudoprimes*, Math. Comp. 70 (2001), 873-891). The Lean proof is a formalisation of this argument; nothing beyond what the manuscript claims is asserted here.\n",
+ "deprecated_at": null,
+ "theorem_name": "L2MinusVanishing.thm_1_2_mod12"
+}
