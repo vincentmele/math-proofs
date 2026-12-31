@@ -1,0 +1,8 @@
+source commit:  b4f2ae1527040c1842b6cb5236ef21b56f24e790
+package commit: 99c9412e0f3f1f576ffb9b47d356285e14a374cb
+copied by tools/copy_paper.sh; files unedited
+
+paper.pdf and tex/manuscript.tex match the SHA-256 recorded in the package's BUILD-RECORD.txt
+dd548da5f066e52542d9fda031c769cf753575f113ca0f75a93252a714b44f40  paper.pdf
+0ce525db073087d299cb7d0383625a6e706e22f64da53e2cae027216078fdb74  tex/manuscript.tex
+a76315cf60a396c28edf530810fb9b93c9da616b49c3219212817e000e4594c1  AI-DISCLOSURE.md

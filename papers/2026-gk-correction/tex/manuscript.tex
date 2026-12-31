@@ -1,0 +1,738 @@
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\emergencystretch=2em
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\dd}{\mathrm{d}}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\FP}{\operatorname{FP}}
+\newcommand{\GK}{\cite{GK}}
+
+\begin{document}
+
+\title[The error term of Granville and Koukoulopoulos: a correction]{On the sharpness of the error term in
+Granville and Koukoulopoulos's extension of the LSD method: a correction}
+
+\author{Vincent Mele}
+\email{math@mele.law}
+\thanks{E-mail: \href{mailto:math@mele.law}{math@mele.law}. ORCID: \url{https://orcid.org/0009-0003-1099-9225}.}
+\date{Preprint, version of 31 December 2026; not peer reviewed. DOI: \href{https://doi.org/10.5281/zenodo.25820032}{10.5281/zenodo.25820032}}
+
+\subjclass[2020]{Primary 11N37}
+\keywords{Mean values of multiplicative functions, Landau--Selberg--Delange method, error terms,
+Mellin transforms}
+
+\begin{abstract}
+Granville and Koukoulopoulos proved that if a multiplicative function $f$ with $|f|\le\tau_k$ satisfies
+$\sum_{p\le x}f(p)\log p=\alpha x+O(x/(\log x)^A)$, then its partial sums have an asymptotic expansion in
+powers of $\log x$ with error $O(x(\log x)^{k-1-A})$ when $A\notin\Z$. To show that this error term cannot be
+improved, they stated (their Theorem~9 and Corollary~8) that for every non-integral $A$ there is such an $f$
+whose partial sums equal the main terms plus $(\gamma+o(1))\,x(\log x)^{\alpha-1-A}$ with $\gamma\neq0$. We
+show that no such $f$ exists when $\alpha-A$ is a non-positive integer, for example when $\alpha=A=1/2$: at
+these points, if the ratio of the remainder to $x(\log x)^{\alpha-1-A}$ is bounded, its integral with
+respect to $\dd\log\log x$ is bounded. Away from these points their
+construction gives the stated form, with $\gamma=\lambda_0\Gamma(-A)/\Gamma(\alpha-A)$, and we give a
+corrected proof. At the exceptional points the error term is still best possible in the sense of an
+$\Omega$-result: a variant of their construction with oscillating prime values gives a remainder
+$(2\Re(\gamma_1(\log x)^{i\tau})+o(1))\,x(\log x)^{\alpha-1-A}$ with $\gamma_1\ne0$. Their main theorem is
+not affected.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The statements as printed}
+
+Let $f$ be a multiplicative function with Dirichlet series $F(s)=\sum_{n\ge1}f(n)n^{-s}$ and partial sums
+$S_f(x)=\sum_{n\le x}f(n)$. For $z\in\C$ let $\tau_z$ be the multiplicative function with Dirichlet series
+$\zeta(s)^z$, and let $\Lambda_f$ be defined by $f\log=f*\Lambda_f$. We quote from the published version of
+Granville and Koukoulopoulos \cite{GK} (the page numbers are those of the journal; the arXiv version
+\cite{GKarx} has the same statements and proof). Their hypothesis is \cite[(1.2), p.~288]{GK}
+\begin{equation}\label{eq:H}
+\sum_{p\le x}f(p)\log p=\alpha x+O\Bigl(\frac{x}{(\log x)^A}\Bigr)\qquad(x\ge2)\tag{H}
+\end{equation}
+``for some $\alpha\in\C$ and some $A>0$'' (the summation variable is printed as $n\le x$; it is $p\le x$). We
+write \eqref{eq:H} with its parameters as $(\mathrm H_{\alpha,A})$. Throughout, $J$ is the largest integer
+$<A$, and $c_j,\tilde c_j$ ($j\le J$) are the Taylor coefficients at $s=1$ of $(s-1)^\alpha F(s)$ and
+$(s-1)^\alpha F(s)/s$, which exist because these functions have a $C^J$-continuation to $\Re s\ge1$
+\cite[(1.3) and Sect.~2]{GK}. Their main theorem is the following.
+
+\begin{quote}
+\textbf{Theorem 1} \cite[p.~289]{GK}. \emph{Let $f$ be a multiplicative function satisfying \textup{(1.2)}
+and such that $|f|\le\tau_k$ for some positive real number $k$. If $J$ is the largest integer $<A$, and the
+coefficients $c_j$ and $\tilde c_j$ are defined by \textup{(1.3)}, then} [\dots]
+\[
+\sum_{n\le x}f(n)=x\sum_{j=0}^J\tilde c_j\frac{(\log x)^{\alpha-j-1}}{\Gamma(\alpha-j)}
++O\bigl(x(\log x)^{k-1-A}(\log\log x)^{\mathbf 1_{A=J+1}}\bigr).\qquad\text{(1.5)}
+\]
+\end{quote}
+
+Section~6 of \GK, ``The error term in Theorem~1 is necessary'', states ``We will show that the error term
+in Theorem 1.2 is optimal, when $\alpha$ is a non-negative real number and $A$ is not an integer'' (p.~311),
+and continues (p.~312):
+
+\begin{quote}
+\textbf{Corollary 8.} \emph{Let $\alpha=k$ and $A$ be given real numbers with $\alpha\ge1$, where $A>0$ is
+not an integer and let $J$ be the largest integer $<A$. There exists a multiplicative function $f$
+satisfying \textup{(1.2)} and the inequality $|f|\le\tau_k$, and coefficients $\tilde c_j$ defined by
+\textup{(1.3)}, as well as $\gamma\neq0$, such that}
+\[
+\sum_{n\le x}f(n)=x\sum_{j=0}^J\tilde c_j\frac{(\log x)^{\alpha-j-1}}{\Gamma(\alpha-j)}
++(\gamma+o_{x\to\infty}(1))\,x(\log x)^{k-1-A}.
+\]
+This follows easily from the following theorem:
+
+\textbf{Theorem 9.} \emph{Let $\alpha\in\C$ and $A>|\alpha|-\Re(\alpha)$. There exists a multiplicative
+function $f$ satisfying \textup{(1.2)} and the inequality $|\Lambda_f|\le\max\{|\alpha|,1\}\Lambda$, and for
+which there exist coefficients $\beta_j$, $j<A$, and $\gamma\neq0$ such that}
+\[
+\sum_{n\le x}f(n)=x\sum_{0\le j<A}\beta_j\frac{(\log x)^{\alpha-j-1}}{\Gamma(\alpha-j)}
++(\gamma+o_{x\to\infty}(1))\,x(\log x)^{\alpha-1-A}.
+\]
+\end{quote}
+The introduction states the same range (p.~289): ``there are examples of such $f$ with a term of size $\gg
+x(\log x)^{\Re(\alpha)-1-A}$ in their asymptotic expansion, for arbitrary $\alpha\in\C\setminus\Z_{\le0}$ and
+arbitrary positive non-integer $A>|\alpha|-\Re(\alpha)$. We deduce in Corollary~8 that the error term in
+(1.5) is therefore best possible when $\alpha=k$ is a positive real number, and $A$ is not an integer.'' De
+la Bret\`eche and Tenenbaum recall the result in the same range \cite[Sect.~2, p.~4]{BT}.
+
+We read ``$f$ satisfying (1.2)'' as $(\mathrm H_{\alpha,A})$ with the $\alpha$ and $A$ of the statement. This
+is the reading the paper needs: Corollary~8 is meant to show that the error term of (1.5) is optimal for the
+same $A$, and the construction of \cite[p.~312]{GK} is built for exactly this $A$.
+
+\subsection{Results}
+
+Call $(\alpha,A)$ an \emph{exceptional point} if $A>0$, $A\notin\Z$ and $\alpha-A\in\Z_{\le0}$, that is,
+$\alpha=A-n$ with $n\in\Z_{\ge0}$. Such an $\alpha$ is real and not an integer, and $A>|\alpha|-\Re\alpha$
+holds exactly when $n<3A/2$. Examples are $(\tfrac12,\tfrac12)$, $(\tfrac32,\tfrac32)$, $(\tfrac12,\tfrac32)$
+and $(-\tfrac12,\tfrac32)$.
+
+\begin{theorem}\label{thm:obstruction}
+Let $(\alpha,A)$ be an exceptional point, $\alpha=A-n$. Let $f$ be multiplicative with $|f|\le\tau_k$ for
+some $k>0$, satisfying $(\mathrm H_{\alpha,A})$. Let $b_0,\dots,b_J\in\C$, and define $h$ on $[1,\infty)$ by
+\begin{equation}\label{eq:hdef}
+S_f(x)=x\sum_{j=0}^Jb_j(\log x)^{\alpha-1-j}+x(\log x)^{\alpha-1-A}\,h(\log x)\qquad(x\ge\ee).\tag{R}
+\end{equation}
+\begin{enumerate}[label=(\alph*)]
+\item If $h$ is bounded, then $\int_1^Uh(u)\,\dd u/u=O(1)$ as $U\to\infty$.
+\item If $h(u)\to\gamma$ as $u\to\infty$, then $\gamma=0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}\label{cor:false}
+Theorem~9 of \GK\ is false at every exceptional point $(\alpha,A)$ with $A>|\alpha|-\Re\alpha$, for example
+at $\alpha=A=1/2$. Corollary~8 of \GK\ is false whenever $k-A\in\Z_{\le0}$, for example at $(k,A)=(3/2,3/2)$
+and $(3/2,5/2)$.
+\end{corollary}
+
+Away from the exceptional points, the construction of \GK\ does what it is meant to do. Let $\theta=\arg\alpha$
+($\theta=0$ if $\alpha=0$), $\eps\in[0,1]$, and let $f$ be the multiplicative function with Dirichlet series
+$\prod_p(1-p^{-s})^{-\alpha_p}$, where
+\begin{equation}\label{eq:GKf}
+\alpha_p=\alpha-\ee^{i\theta}\Bigl(\frac{\log2}{\log p}\Bigr)^A\ (p>2),\qquad \alpha_2=\alpha-\ee^{i\theta}(1-\eps)\tag{C}
+\end{equation}
+\cite[p.~312]{GK}. Write $f=\tau_\alpha*g$, $G(s)=\sum_mg(m)m^{-s}$ and $\lambda_0=-\ee^{i\theta}(\log2)^AG(1)$.
+
+\begin{theorem}[corrected form of Theorem~9]\label{thm:corrected}
+Let $\alpha\in\C$, let $A>0$ with $A\notin\Z$ and $A>|\alpha|-\Re\alpha$, and let $\eps\in[0,1]$. The
+function \eqref{eq:GKf} satisfies $(\mathrm H_{\alpha,A})$ and $|\Lambda_f|\le\max\{|\alpha|,1\}\Lambda$,
+$G(1)\ne0$, and
+\[
+S_f(x)=x\sum_{j=0}^J\tilde c_j\frac{(\log x)^{\alpha-j-1}}{\Gamma(\alpha-j)}+(\gamma+o(1))\,x(\log x)^{\alpha-1-A},
+\qquad \gamma=\lambda_0\,\frac{\Gamma(-A)}{\Gamma(\alpha-A)} .
+\]
+So $\gamma\ne0$ exactly when $(\alpha,A)$ is not exceptional, and Theorem~9 and Corollary~8 hold as printed for
+non-integral $A$ at every point that is not exceptional.
+\end{theorem}
+
+Here and below $1/\Gamma$ is the entire function; terms with $1/\Gamma(\alpha-j)=0$ vanish. At the exceptional
+points the error term of \cite[(1.5)]{GK} is still best possible, but only in the sense of an $\Omega$-result. Let
+$\tau\in\R\setminus\{0\}$ and replace \eqref{eq:GKf}, for $p>2$, by
+\begin{equation}\label{eq:oscf}
+\alpha_p=\alpha-\ee^{i\theta}\Bigl(\frac{\log2}{\log p}\Bigr)^A\,\frac{1+\cos(\tau\log\log p)}{2}\qquad(p>2),\tag{C$_\tau$}
+\end{equation}
+keeping $\alpha_2$.
+
+\begin{theorem}[the exceptional points]\label{thm:exceptional}
+Let $\alpha\in\R$, let $A>0$ with $A\notin\Z$ and $A>|\alpha|-\alpha$, let $\eps\in[0,1]$ and $\tau\ne0$. The
+function defined by \eqref{eq:oscf} satisfies $(\mathrm H_{\alpha,A})$ and $|\Lambda_f|\le\max\{|\alpha|,1\}
+\Lambda$, its constant $\lambda=-\ee^{i\theta}(\log2)^AG(1)$ is real and nonzero, and
+\[
+S_f(x)=x\sum_{j=0}^J\tilde c_j\frac{(\log x)^{\alpha-j-1}}{\Gamma(\alpha-j)}
++\Bigl(\gamma_0+2\Re\bigl(\gamma_1(\log x)^{i\tau}\bigr)+o(1)\Bigr)\,x(\log x)^{\alpha-1-A},
+\]
+with $\gamma_0=\tfrac12\lambda\Gamma(-A)/\Gamma(\alpha-A)$ and
+$\gamma_1=\tfrac14\lambda\Gamma(-A+i\tau)/\Gamma(\alpha-A+i\tau)\neq0$.
+\end{theorem}
+
+At an exceptional point $\gamma_0=0$, so the remainder is $\Omega(x(\log x)^{\alpha-1-A})$, with
+$\limsup$ of its ratio to $x(\log x)^{\alpha-1-A}$ equal to $2|\gamma_1|$, while the integral of that ratio
+with respect to $\dd\log\log x$ is bounded, as Theorem~\ref{thm:obstruction}(a) requires. For $\alpha=k\ge1$ we have $|\Lambda_f|\le k\Lambda$, hence
+$|f|\le\tau_k$ (Lemma~\ref{lem:dom}). So Theorems~\ref{thm:corrected} and~\ref{thm:exceptional} give:
+
+\begin{corollary}[corrected form of Corollary~8]\label{cor:cor8}
+Let $k\ge1$ and $A>0$ with $A\notin\Z$. There is a multiplicative $f$ with $|f|\le\tau_k$ satisfying
+$(\mathrm H_{k,A})$ such that $S_f(x)-x\sum_{j\le J}\tilde c_j(\log x)^{k-j-1}/\Gamma(k-j)$ is not
+$o(x(\log x)^{k-1-A})$. If $k-A\notin\Z_{\le0}$, $f$ can be chosen so that this difference is
+$(\gamma+o(1))x(\log x)^{k-1-A}$ with $\gamma\ne0$; if $k-A\in\Z_{\le0}$, no such $f$ exists, and $f$ can be
+chosen so that the difference is $(2\Re(\gamma_1(\log x)^{i\tau})+o(1))x(\log x)^{k-1-A}$ with $\gamma_1\ne0$.
+\end{corollary}
+
+So the conclusion that \GK\ draw from Corollary~8, that the error term in \cite[(1.5)]{GK} is best possible for $\alpha=k$
+and $A\notin\Z$, stands; what fails at the exceptional points is the form $(\gamma+o(1))$ with $\gamma\neq0$.
+Section~\ref{sec:integral} records what we know for integral $A$, which Theorem~9 also covers.
+
+\subsection{Where the printed proof goes wrong}
+
+The defect is in the computation of $\gamma$ \cite[pp.~315--317]{GK}. The proof splits $S_f$ by the hyperbola
+method, with cut-off $x^\vartheta$, expands $(\log(x/n))^{\alpha-j-1}$ binomially and keeps the terms $i\le J$; but for $i>A$ the sums
+$\sum_{n\le x^\vartheta}g(n)(\log n)^i/n$ grow like $(\log x)^{i-A}$, and every such $i$ contributes at the order of
+$\gamma$. With these terms kept, the coefficient of $x(\log x)^{\alpha-1-A}$ is $\lambda_0\Gamma(-A)/\Gamma(\alpha-A)$,
+independent of the hyperbola parameter, and the closing argument (``$\gamma$ is a linear function in $G(1)$
+\dots\ Choosing an appropriate value of $\eps$, we may ensure that $\gamma\ne0$'', p.~317) cannot create a
+nonzero value where $1/\Gamma(\alpha-A)=0$. Remark~\ref{rem:changes} lists the changes in detail.
+
+\subsection*{Credit} The method, the construction \eqref{eq:GKf} and the lemmas we use are those of Granville
+and Koukoulopoulos \GK. This note corrects the range of their Theorem~9 and Corollary~8 and the computation of
+$\gamma$; it does not touch their method or their Theorem~1. The variant \eqref{eq:oscf} is a small
+modification of their construction.
+
+\section{The obstruction at the exceptional points}\label{sec:obstruction}
+
+Throughout this section $\sigma>1$ is real, $w=\sigma-1\to0^+$, and $(\alpha,A)$ is an exceptional point,
+$\alpha=A-n$, so that $J<A<J+1$ and $\alpha-1-A=-n-1$.
+
+\begin{lemma}\label{lem:dom}
+If $|\Lambda_f|\le K\Lambda$ for a real $K>0$, then $|f|\le\tau_K$.
+\end{lemma}
+
+\begin{proof}
+For $\sigma>1$, $F(s)=\exp(\sum_{m\ge2}\Lambda_f(m)m^{-s}/\log m)$, since both sides are Dirichlet series with
+constant term $1$ and the same logarithmic derivative. The coefficients of the exponential of a Dirichlet
+series $D$ with $D$'s constant term $0$ are bounded in modulus by those of $\exp(|D|)$, where $|D|$ has the
+moduli of the coefficients of $D$; and $\exp(K\sum_m\Lambda(m)m^{-s}/\log m)=\zeta(s)^K$.
+\end{proof}
+
+\begin{lemma}[the hypothesis, transformed]\label{lem:step1}
+Let $A>0$, $A\notin\Z$, $\alpha\in\C$, and let $f$ be multiplicative with $|f|\le\tau_k$ satisfying
+$(\mathrm H_{\alpha,A})$. There is a polynomial $P$ of degree at most $J$ with
+$F(1+w)=w^{-\alpha}\bigl(P(w)+O(w^A)\bigr)$ as $w\to0^+$.
+\end{lemma}
+
+\begin{proof}
+As in \cite[Sect.~2]{GK}, write $f=\tau_f*R_f$, where $\tau_f$ has Dirichlet series
+$F_1(s)=\prod_p(1-p^{-s})^{-f(p)}$. Then $R_f(p)=0$, $|R_f|\le\tau_{2k}$ (because $|\tau_{-f}(p^\nu)|\le
+\tau_k(p^\nu)$), so $R_f$ is supported on square-full integers and its Dirichlet series $F_2$ is analytic for
+$\Re s>1/2$; in particular $F_2(1+w)=T(w)+O(w^{J+1})$ with $T$ a polynomial of degree at most $J$ (it may
+vanish at $0$). Since $J+1>A$, it suffices to prove the claim for $F_1$.
+
+We have $\log F_1(s)=\sum_pf(p)p^{-s}+\sum_p\sum_{\nu\ge2}f(p)p^{-\nu s}/\nu$, and the double sum is analytic for
+$\Re s>1/2$ since $|f(p)|\le k$. Next, $\sum_pp^{-s}=\log((s-1)\zeta(s))-\log(s-1)+(\text{analytic for }\Re
+s>1/2)$, and $(s-1)\zeta(s)$ is analytic and nonzero near $1$. So
+$\log F_1(1+w)=-\alpha\log w+\sum_p(f(p)-\alpha)p^{-1-w}+E_1(w)$ with $E_1$ analytic at $0$.
+
+Let $R(t)=\sum_{p\le t}(f(p)-\alpha)$. By $(\mathrm H_{\alpha,A})$ and the prime number theorem,
+$\sum_{p\le t}(f(p)-\alpha)\log p\ll t(\log t)^{-A}$, and partial summation gives $R(t)\ll t(\log t)^{-A-1}$.
+Hence, with $r(u)=R(\ee^u)\ee^{-u}\ll(1+u)^{-A-1}$,
+\[
+\sum_p\frac{f(p)-\alpha}{p^{\sigma}}=\sigma\int_2^\infty\frac{R(t)}{t^{\sigma+1}}\,\dd t
+=\sigma\int_0^\infty r(u)\ee^{-wu}\,\dd u .
+\]
+Write $\ee^{-t}=\sum_{j\le J}(-t)^j/j!+\rho(t)$, where $|\rho(t)|\le t^{J+1}/(J+1)!$ for $t\ge0$ and
+$|\rho(t)|\ll t^J$ for $t\ge1$. The moments $\int_0^\infty r(u)u^j\,\dd u$, $j\le J$, converge absolutely
+because $J<A$, and
+\[
+\int_0^\infty|r(u)\rho(wu)|\,\dd u\ll w^{J+1}\int_0^{1/w}(1+u)^{J-A}\,\dd u+w^J\int_{1/w}^\infty u^{J-A-1}\,\dd u\ll w^A,
+\]
+because $J-A\in(-1,0)$. So $\log F_1(1+w)=-\alpha\log w+D(w)+O(w^A)$ with $D$ a polynomial of degree at most $J$
+(the analytic parts are expanded to order $J$, with remainder $O(w^{J+1})=O(w^A)$). Exponentiating,
+$F_1(1+w)=w^{-\alpha}\ee^{D(w)}(1+O(w^A))=w^{-\alpha}(P_1(w)+O(w^A))$, $P_1$ the Taylor polynomial of
+$\ee^{D}$ of degree $J$.
+\end{proof}
+
+For $n\in\Z_{\ge0}$ let
+\[
+\varphi_n(t)=n!\,(-t)^{-n}\Bigl(\ee^{-t}-\sum_{k<n}\frac{(-t)^k}{k!}\Bigr)=\sum_{m\ge0}\frac{n!\,(-t)^m}{(m+n)!}
+\qquad(t>0),
+\]
+so that $\ee^{-t}=\sum_{k<n}(-t)^k/k!+(-t)^n\varphi_n(t)/n!$. Since $n!/(m+n)!\le1/m!$, we have
+$|\varphi_n(t)-1|\le(\ee-1)t$ for $0<t\le1$; for $t\ge1$, $|\varphi_n(t)|\le n!\,t^{-n}(1+\sum_{k<n}t^k/k!)\le(n+1)!/t$
+(and $\varphi_0(t)=\ee^{-t}\le1/t$).
+
+\begin{lemma}\label{lem:laplace}
+For $\beta\in\C\setminus\Z_{\le0}$ and $w>0$, $\int_1^\infty u^{\beta-1}\ee^{-wu}\,\dd u=\Gamma(\beta)w^{-\beta}
+-\sum_{m\ge0}(-w)^m/(m!(\beta+m))$; the series is an entire function of $w$.
+\end{lemma}
+
+\begin{proof}
+For $\Re\beta>0$ this is $\Gamma(\beta)w^{-\beta}-\int_0^1u^{\beta-1}\ee^{-wu}\,\dd u$ with the integral expanded.
+For fixed $w>0$ both sides are analytic in $\beta\in\C\setminus\Z_{\le0}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:obstruction}]
+(a) Since $|S_f(x)|\le\sum_{n\le x}\tau_k(n)\ll x(\log x)^{k-1}$, we have $F(\sigma)=\sigma\int_1^\infty
+S_f(x)x^{-\sigma-1}\,\dd x$ for $\sigma>1$. The integral over $[1,\ee]$ is entire in $\sigma$. On $x\ge\ee$ put
+$x=\ee^u$ and insert \eqref{eq:hdef}:
+\[
+\int_\ee^\infty\frac{S_f(x)}{x^{\sigma+1}}\,\dd x=\sum_{j=0}^Jb_j\int_1^\infty u^{\alpha-1-j}\ee^{-wu}\,\dd u
++\int_1^\infty h(u)u^{-n-1}\ee^{-wu}\,\dd u .
+\]
+The numbers $\alpha-j$ are not integers, so by Lemma~\ref{lem:laplace} the first sum is
+$\sum_jb_j\Gamma(\alpha-j)w^{j-\alpha}$ plus an entire function. In the second integral insert the expansion of
+$\ee^{-wu}$ above:
+\[
+\int_1^\infty h(u)u^{-n-1}\ee^{-wu}\,\dd u=\sum_{k<n}\frac{(-w)^k}{k!}\mu_k+\frac{(-w)^n}{n!}H(w),
+\]
+with $\mu_k=\int_1^\infty h(u)u^{k-n-1}\,\dd u$ and $H(w)=\int_1^\infty h(u)\varphi_n(wu)\,\dd u/u$,
+where $\mu_k$ converges absolutely since $n+1-k\ge2$. By the bounds for $\varphi_n$, for $0<w<1$,
+\begin{equation}\label{eq:Hw}
+\Bigl|H(w)-\int_1^{1/w}h(u)\frac{\dd u}u\Bigr|\le\|h\|_\infty\Bigl(\int_1^{1/w}(\ee-1)w\,\dd u
++\int_{1/w}^\infty\frac{(n+1)!}{wu^2}\,\dd u\Bigr)\le\bigl(2+(n+1)!\bigr)\|h\|_\infty ,
+\end{equation}
+so in particular $H(w)=O(\log(1/w))$. Multiplying by $\sigma=1+w$ and expanding the analytic parts to order
+$n-1$,
+\[
+F(1+w)=\sum_{j=0}^Jb_j\Gamma(\alpha-j)\bigl(w^{j-\alpha}+w^{j+1-\alpha}\bigr)+Q(w)+\frac{(-w)^n}{n!}H(w)+O(w^n),
+\]
+with $Q$ a polynomial of degree less than $n$ (for $n=0$, $Q=0$); here $w\cdot w^nH(w)=O(w^n)$. On the other hand
+Lemma~\ref{lem:step1} gives $F(1+w)=\sum_{i\le J}p_iw^{i-\alpha}+O(w^{A-\alpha})$, and $A-\alpha=n$.
+Subtracting, and moving $b_J\Gamma(\alpha-J)w^{J+1-\alpha}=o(w^n)$ (note $J+1-\alpha=J+1-A+n>n$) to the right,
+\[
+\sum_{e\in E}d_ew^e+\frac{(-1)^n}{n!}w^nH(w)=O(w^n),\qquad E=\{i-\alpha:0\le i\le J\}\cup\{0,1,\dots,n-1\},
+\]
+for some $d_e\in\C$. The elements of $E$ are distinct (the first kind are not integers) and all are $<n$
+(since $J-\alpha=J-A+n<n$). If some $d_e\ne0$, let $e_*$ be the least such $e$; dividing by $w^{e_*}$ and letting
+$w\to0^+$ gives $d_{e_*}=0$, because $w^{n-e_*}H(w)=O(w^{n-e_*}\log(1/w))\to0$. So every $d_e=0$, and then
+$H(w)=O(1)$. By \eqref{eq:Hw}, $\int_1^{1/w}h(u)\,\dd u/u=O(1)$ as $w\to0^+$, which is (a).
+
+(b) $h$ is locally bounded on $[1,\infty)$ (because $S_f$ is bounded on bounded sets) and has a limit, so it is
+bounded, and $\int_1^Uh(u)\,\dd u/u=\gamma\log U+o(\log U)$. By (a) this is bounded, so $\gamma=0$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:false}]
+In Theorem~9 the function $f$ satisfies $|\Lambda_f|\le K\Lambda$ with $K=\max\{|\alpha|,1\}$, hence $|f|\le\tau_K$
+(Lemma~\ref{lem:dom}), and $(\mathrm H_{\alpha,A})$. Its conclusion is \eqref{eq:hdef} with
+$b_j=\beta_j/\Gamma(\alpha-j)$ and $h(u)\to\gamma$ (the sum over $0\le j<A$ is the sum over $j\le J$). By
+Theorem~\ref{thm:obstruction}(b), $\gamma=0$, contrary to $\gamma\ne0$. Corollary~8 is the case $|f|\le\tau_k$,
+$\alpha=k$; its exceptional points are those with $A-k\in\Z_{\ge0}$, which forces $k\notin\Z$.
+\end{proof}
+
+\begin{remark}
+The hypothesis $A\notin\Z$ enters through the error $O(w^A)$ in Lemma~\ref{lem:step1} and, since
+$\alpha=A-n$, through $\alpha\notin\Z$ (Lemma~\ref{lem:laplace} and the distinctness of the exponents in $E$); for integral $A$ the
+same computation gives $O(w^A\log(1/w))$, as in \cite[(2.5)]{GK}, which absorbs the term $w^nH(w)$. The
+hypothesis $\alpha-A\in\Z_{\le0}$ is what makes the remainder term's transform, $w^nH(w)$, collide with the
+integral powers of $w$; when $\alpha-A\notin\Z$, the transform of $\gamma x(\log x)^{\alpha-1-A}$ is
+$\gamma\Gamma(\alpha-A)w^{A-\alpha}$, a pure power of the size of the error in Lemma~\ref{lem:step1}, and there is
+no contradiction.
+\end{remark}
+
+\section{The construction and the asymptotic formula}\label{sec:construction}
+
+We treat \eqref{eq:GKf} and \eqref{eq:oscf} together. Let $\alpha\in\C$, $A>0$ with $A\notin\Z$ and
+$A>|\alpha|-\Re\alpha$, $\eps\in[0,1]$, and $\theta=\arg\alpha$ ($\theta=0$ if $\alpha=0$). Let
+$\mathcal K$ be a finite index set with weights $w_k\ge0$ and exponents $A_k\in\C$ with $\Re A_k=A$, such that
+$\sum_kw_k=1$ and $\omega(p):=\sum_kw_k(\log p)^{A-A_k}\in[0,1]$ for every $p>2$. The two cases we need are
+$\mathcal K=\{0\}$, $w_0=1$, $A_0=A$ (that is, $\omega=1$, the function \eqref{eq:GKf}), and $\mathcal K=\{0,\pm1\}$,
+$w_0=\tfrac12$, $w_{\pm1}=\tfrac14$, $A_{\pm1}=A\mp i\tau$ (then $\omega(p)=\frac12(1+\cos(\tau\log\log p))$, the
+function \eqref{eq:oscf}). Define $f$ by $\prod_p(1-p^{-s})^{-\alpha_p}$ with
+\[
+\alpha_p=\alpha-\ee^{i\theta}\Bigl(\frac{\log2}{\log p}\Bigr)^A\omega(p)\quad(p>2),\qquad
+\alpha_2=\alpha-\ee^{i\theta}(1-\eps),
+\]
+and write $f=\tau_\alpha*g$, $M(x)=\sum_{n\le x}g(n)$, $T(x)=\sum_{n\le x}\tau_\alpha(n)$, $G(s)=\sum_mg(m)m^{-s}$.
+
+\begin{theorem}\label{thm:main}
+With this notation, $f$ satisfies $(\mathrm H_{\alpha,A})$ and $|\Lambda_f|\le\max\{|\alpha|,1\}\Lambda$,
+$G(1)\ne0$, and, with $\lambda=-\ee^{i\theta}(\log2)^AG(1)$ and $\lambda_k=w_k\lambda$,
+\[
+S_f(x)=x\sum_{j=0}^J\tilde c_j\frac{(\log x)^{\alpha-j-1}}{\Gamma(\alpha-j)}
++x\sum_{k\in\mathcal K}\lambda_k\frac{\Gamma(-A_k)}{\Gamma(\alpha-A_k)}(\log x)^{\alpha-1-A_k}
++o\bigl(x(\log x)^{\Re\alpha-1-A}\bigr).
+\]
+\end{theorem}
+
+\begin{proof}[Proof of Theorems~\ref{thm:corrected} and~\ref{thm:exceptional} from Theorem~\ref{thm:main}]
+Theorem~\ref{thm:corrected} is the case $\mathcal K=\{0\}$, where $\lambda_0=\lambda$ is the $\lambda_0$ of
+Section~\ref{sec:intro}. For Theorem~\ref{thm:exceptional}, $\alpha$ is real, so $\ee^{i\theta}=\pm1$, every
+$\alpha-\alpha_p$ is real and $G(1)=\prod_p(1-1/p)^{\alpha-\alpha_p}>0$ (Lemma~\ref{lem:g}), so $\lambda$ is real and
+nonzero. The coefficients for $k=0,+1,-1$ are $\frac12\lambda\Gamma(-A)/\Gamma(\alpha-A)=\gamma_0$, $\gamma_1$ and
+$\bar\gamma_1$, because $\overline{\Gamma(z)}=\Gamma(\bar z)$, and $(\log x)^{A-A_{\pm1}}=(\log x)^{\pm i\tau}$.
+Finally $\gamma_1\ne0$: $\Gamma(-A+i\tau)$ is finite and nonzero, and $1/\Gamma(\alpha-A+i\tau)\ne0$ because
+$\alpha-A+i\tau\notin\R$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:cor8}]
+For $\alpha=k\ge1$ we have $\theta=0$, and $\alpha_p\in[k-1,k]$ for every $p$, so
+$|\Lambda_f|\le k\Lambda$ and $|f|\le\tau_k$ by Lemma~\ref{lem:dom}. If $k-A\notin\Z_{\le0}$ use
+Theorem~\ref{thm:corrected}. If $k-A\in\Z_{\le0}$, Theorem~\ref{thm:obstruction}(b) excludes the form
+$(\gamma+o(1))$ with $\gamma\ne0$, and Theorem~\ref{thm:exceptional} gives the oscillating form, whose ratio to
+$x(\log x)^{k-1-A}$ has $\limsup$ equal to $2|\gamma_1|>0$.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+We use three results of \GK\ and one of the classical LSD method.
+
+\begin{lemma}[{\cite[Lemma~10 and (6.1), (6.3)]{GK}, with $\omega$}]\label{lem:g}
+\begin{enumerate}[label=(\roman*)]
+\item The function $f$ satisfies $(\mathrm H_{\alpha,A})$, and $|\alpha_p|\le\max\{|\alpha|,1\}$ for every
+prime $p$, so that $|\Lambda_f|\le\max\{|\alpha|,1\}\Lambda$; $|g|\le1$, $|g(p)|\le(\log2/\log p)^A$ and $\sum_m|g(m)|/m<\infty$;
+and $G(1)=\prod_p(1-1/p)^{\alpha-\alpha_p}\ne0$.
+\item $\sum_{n\le x}|g(n)|\ll x(\log x)^{-A-1}$ for $x\ge2$.
+\item There are constants $\lambda_{k,j}$, with $\lambda_{k,0}=\lambda_k=w_k\lambda$, such that for $x\ge3$
+\[
+M(x)=\sum_{k\in\mathcal K}\sum_{j=0}^J\lambda_{k,j}\frac{x}{(\log x)^{A_k+1+j}}
++O\Bigl(\frac{x(\log\log x)^{2A+1}}{(\log x)^{2A+1}}\Bigr).
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $\sum_{p\le x}(\alpha_p-\alpha)\log p\ll\sum_{p\le x}(\log p)^{1-A}\ll x(\log x)^{-A}$, which with the prime
+number theorem gives $(\mathrm H_{\alpha,A})$. We have $\alpha_p=\alpha-\ee^{i\theta}t_p$ with $t_p\in[0,1]$,
+so $|\alpha_p|=\bigl||\alpha|-t_p\bigr|\le\max\{|\alpha|,1\}$; and $\Lambda_f(p^\nu)=\alpha_p\log p$. The bounds on
+$g$, which has $g(p^\nu)=\binom{\alpha_p-\alpha+\nu-1}{\nu}$ with $|\alpha_p-\alpha|\le1$, and
+$\sum|g(m)|/m<\infty$ are those of \cite[p.~313, (6.1)]{GK}. Then $G(1)$ is the absolutely convergent Euler
+product of the nonzero factors $(1-1/p)^{\alpha-\alpha_p}$, and $\sum_p|\alpha-\alpha_p||\log(1-1/p)|\ll
+\sum_p(\log p)^{-A}/p<\infty$, so $G(1)\ne0$.
+
+(ii) and (iii) are \cite[(6.3) and Lemma~10]{GK}. Their proof uses only $|g|\le1$, $|g(p)|\le(\log2/\log p)^A$
+and, for the main term, the sum $\sum_{y<p\le X}g(p)$. With
+$g(p)=-\ee^{i\theta}(\log2)^A\sum_kw_k(\log p)^{-A_k}$, each term is treated as in \cite[p.~314]{GK}. By the prime
+number theorem,
+\[
+\sum_{y<p\le X}(\log p)^{-A_k}=\int_y^X\frac{\dd t}{(\log t)^{A_k+1}}+O\bigl(X\ee^{-c\sqrt{\log X}}\bigr),
+\]
+and integration by parts expands the integral as $\sum_{j\le J}d_j(A_k)X(\log X)^{-A_k-1-j}+O(X(\log X)^{-2A-1})$
+with $d_0=1$; this holds for complex exponents with $\Re A_k=A$. The rest of the proof is unchanged and gives
+$\lambda_{k,0}=-\ee^{i\theta}(\log2)^Aw_kG(1)=w_k\lambda$.
+\end{proof}
+
+We also use: \emph{the expansion of $T$} \cite[(6.6)]{GK}, \cite[Theorem~II.5.2]{Ten}: for every fixed $L\ge1$,
+\begin{equation}\label{eq:T}
+T(x)=x\sum_{j<L}\kappa_j(\log x)^{\alpha-1-j}+O\bigl(x(\log x)^{\Re\alpha-1-L}\bigr)\qquad(x\ge2),
+\end{equation}
+where $\kappa_j=\tilde c_j(\tau_\alpha)/\Gamma(\alpha-j)$, with $\tilde c_j(\tau_\alpha)$ the Taylor coefficients of
+$((s-1)\zeta(s))^\alpha/s$ at $s=1$; in particular $\kappa_0=1/\Gamma(\alpha)$, and $T(x)\ll x(\log x)^{\Re\alpha-1}$.
+And \emph{Lemma~11 of \GK} (p.~314): for fixed $\ell\in\Z_{\ge0}$ and $z\ge2$,
+\begin{equation}\label{eq:L11}
+\sum_{m\le z}\frac{\tau_\alpha(m)(\log m)^\ell}{m}=\frac{(\log z)^{\alpha+\ell}}{(\alpha+\ell)\Gamma(\alpha)}+R_\ell(z),
+\quad R_\ell(z)\ll\begin{cases}1,&-\Re\alpha<\ell<1-\Re\alpha,\\(\log z)^{\Re\alpha+\ell-1},&\text{otherwise},\end{cases}
+\end{equation}
+where $(\alpha+\ell)\Gamma(\alpha)$ is read as $(-1)^\ell/\ell!$ when $\alpha=-\ell$. Finally,
+$\sum_{m\le z}|\tau_\alpha(m)|/m\le\prod_{p\le z}(1-1/p)^{-|\alpha|}\ll(\log z)^{|\alpha|}$.
+
+\subsection{Finite parts}
+Let $k(u)=\sum_{\ell\ge0}k_\ell u^\ell$ be analytic on $|u|<1$ and $c\in\C\setminus\Z_{\le0}$. For any integer
+$L>-\Re c$ put
+\[
+\FP\!\int_0^{1/2}u^{c-1}k(u)\,\dd u=\int_0^{1/2}u^{c-1}\Bigl(k(u)-\sum_{\ell<L}k_\ell u^\ell\Bigr)\dd u
++\sum_{\ell<L}k_\ell\frac{(1/2)^{c+\ell}}{c+\ell}.
+\]
+This does not depend on $L$, equals the ordinary integral when $\Re c>0$, and is analytic in $c$ and in any
+parameter on which $k$ depends analytically.
+
+\begin{lemma}\label{lem:beta}
+For $a\in\C\setminus\Z$ and $\alpha\in\C$,
+\[
+\frac1{\Gamma(\alpha)}\Bigl[\FP\!\int_0^{1/2}u^{a-1}(1-u)^{\alpha-1}\dd u+\FP\!\int_0^{1/2}u^{\alpha-1}(1-u)^{a-1}\dd u\Bigr]
+=\frac{\Gamma(a)}{\Gamma(\alpha+a)},
+\]
+where at $\alpha\in\Z_{\le0}$ the left side is read as its limit, which exists.
+\end{lemma}
+
+\begin{proof}
+For $\Re a,\Re\alpha>0$ the bracket is $\int_0^1u^{a-1}(1-u)^{\alpha-1}\dd u=\Gamma(a)\Gamma(\alpha)/\Gamma(a+\alpha)$.
+Both sides of the identity ``bracket $=\Gamma(a)\Gamma(\alpha)/\Gamma(a+\alpha)$'' are analytic in each of $a$ and
+$\alpha$ on $\C\setminus\Z_{\le0}$, so it holds there. The first finite part is entire in $\alpha$; the second
+has at most simple poles at $\alpha\in\Z_{\le0}$, which the zeros of $1/\Gamma(\alpha)$ cancel. So the left side
+extends to an entire function of $\alpha$, as does $\Gamma(a)/\Gamma(\alpha+a)$.
+\end{proof}
+
+\subsection{The first hyperbola sum}
+Let $M_0(t)=\sum_k\lambda_k\int_2^t(\log v)^{-A_k-1}\dd v$ for $t\ge2$, $M_0(t)=0$ for $t<2$, and
+$E(t)=M(t)-M_0(t)$. Since $\int_2^t(\log v)^{-B-1}\dd v=t(\log t)^{-B-1}+O(t(\log t)^{-\Re B-2})$, Lemma~\ref{lem:g}(iii)
+gives $E(t)\ll t(\log t)^{-A-1-\delta}$ for $t\ge2$, with $\delta=\frac12\min\{1,A,J+1-A\}$; and $E(t)=1$ for
+$1\le t<2$.
+
+\begin{lemma}\label{lem:U}
+For fixed $\beta\in\C$ let $U(\beta)=\sum_{n\le\sqrt x}\frac{g(n)}n\bigl(\log\frac xn\bigr)^\beta$. Then
+\[
+U(\beta)=\sum_{i\le J}\binom\beta iG^{(i)}(1)(\log x)^{\beta-i}+\sum_k\lambda_kK_k(\beta)(\log x)^{\beta-A_k}
++O\bigl((\log x)^{\Re\beta-A-\delta}\bigr),
+\]
+with $K_k(\beta)=\FP\!\int_0^{1/2}u^{-A_k-1}(1-u)^\beta\,\dd u$ and $G^{(i)}(1)=\sum_mg(m)(-\log m)^i/m$.
+\end{lemma}
+
+\begin{proof}
+Write $(\log x-v)^\beta=\sum_{i\le J}\binom\beta i(-v)^i(\log x)^{\beta-i}+\rho(v)$ for $0\le v\le\frac12\log x$,
+where $\rho(v)=(\log x)^\beta r(v/\log x)$ and $r(u)=(1-u)^\beta-\sum_{i\le J}\binom\beta i(-u)^i$ satisfies
+$|r(u)|\ll u^{J+1}$, $|r'(u)|\ll u^J$ on $[0,\frac12]$. Then
+\[
+U(\beta)=\sum_{i\le J}\binom\beta i(-1)^i(\log x)^{\beta-i}\sum_{n\le\sqrt x}\frac{g(n)(\log n)^i}n
++\int_{1^-}^{\sqrt x}\frac{\rho(\log t)}t\,\dd M(t).
+\]
+\emph{The terms $i\le J$.} The series $\sum_ng(n)(\log n)^i/n$ converges absolutely for $i<A$ (by
+Lemma~\ref{lem:g}(ii) and partial summation) to $(-1)^iG^{(i)}(1)$. Its tail is
+\begin{align*}
+\sum_{n>z}\frac{g(n)(\log n)^i}n&=\sum_k\lambda_k\int_z^\infty\frac{(\log t)^{i-A_k-1}}t\dd t+\int_z^\infty\frac{(\log t)^i}t\,\dd E(t)\\
+&=\sum_k\lambda_k\frac{(\log z)^{i-A_k}}{A_k-i}+O\bigl((\log z)^{i-A-\delta}\bigr),
+\end{align*}
+the last integral by parts, with $|\frac{\dd}{\dd t}((\log t)^i/t)|\ll(\log t)^i/t^2$. At $z=\sqrt x$ these terms
+give the first sum of the lemma, the polynomial part $\sum_{i\le J}\binom\beta i(-1)^i(1/2)^{i-A_k}/(i-A_k)$ of
+$K_k(\beta)$ times $\lambda_k(\log x)^{\beta-A_k}$, and an error $O((\log x)^{\Re\beta-A-\delta})$.
+
+\emph{The remainder.} The part with $\dd M_0$ is
+\[
+\sum_k\lambda_k\int_{\log2}^{\frac12\log x}\rho(v)v^{-A_k-1}\dd v=\sum_k\lambda_k(\log x)^{\beta-A_k}
+\int_{\log2/\log x}^{1/2}r(u)u^{-A_k-1}\dd u,
+\]
+and $\int_0^{\log2/\log x}|r(u)|u^{-A-1}\dd u\ll(\log x)^{A-J-1}$; the integral over $[0,\frac12]$ is the rest of
+$K_k(\beta)$. The part with $\dd E$: since $\rho(0)=0$, integration by parts gives
+$\rho(\frac12\log x)E(\sqrt x)/\sqrt x-\int_1^{\sqrt x}E(t)\,\dd(\rho(\log t)/t)$. The first term is
+$\ll(\log x)^{\Re\beta-A-1-\delta}$. Since $|\frac{\dd}{\dd t}(\rho(\log t)/t)|\le(|\rho'(\log t)|+|\rho(\log t)|)/t^2
+\ll(\log x)^{\Re\beta-J-1}(\log t)^{J}(1+\log t)/t^2$, the integral over $[2,\sqrt x]$ is
+\[
+\ll(\log x)^{\Re\beta-J-1}\int_2^{\sqrt x}(\log t)^{J-A-\delta}\frac{\dd t}t\ll(\log x)^{\Re\beta-A-\delta},
+\]
+because $J+1-A-\delta>0$; the integral over $[1,2]$ is $\ll(\log x)^{\Re\beta-J-1}$.
+\end{proof}
+
+\subsection{The second hyperbola sum}
+
+\begin{lemma}\label{lem:V}
+For fixed $B,\alpha\in\C$ let $V_B=\sum_{m\le\sqrt x}\frac{\tau_\alpha(m)}m\bigl(1-\frac{\log m}{\log x}\bigr)^{-B}$.
+There is $\eta=\eta(\alpha)>0$ with
+\[
+V_B=(\log x)^\alpha\mathcal J_B(\alpha)+O\bigl((\log x)^{\Re\alpha-\eta}\bigr),\qquad
+\mathcal J_B(\alpha)=\frac1{\Gamma(\alpha)}\FP\!\int_0^{1/2}u^{\alpha-1}(1-u)^{-B}\dd u .
+\]
+\end{lemma}
+
+\begin{proof}
+Write $(1-u)^{-B}=\sum_{\ell<L}h_\ell u^\ell+r_L(u)$, with $h_\ell=\binom{B+\ell-1}\ell$ and an integer
+$L\ge2-\Re\alpha$, $L\ge1$; then $|r_L(u)|\ll u^L$ and $|r_L'(u)|\ll u^{L-1}$ on $[0,\frac12]$.
+
+\emph{The polynomial part.} By \eqref{eq:L11} at $z=\sqrt x$,
+$\sum_{\ell<L}h_\ell(\log x)^{-\ell}\sum_{m\le\sqrt x}\tau_\alpha(m)(\log m)^\ell/m$ equals
+$(\log x)^\alpha\Gamma(\alpha)^{-1}\sum_{\ell<L}h_\ell(1/2)^{\alpha+\ell}/(\alpha+\ell)$ plus
+$O(\sum_{\ell<L}(\log x)^{-\ell}|R_\ell(\sqrt x)|)$. If $-\Re\alpha<\ell<1-\Re\alpha$, then
+$(\log x)^{-\ell}=(\log x)^{\Re\alpha-(\Re\alpha+\ell)}$ with $\Re\alpha+\ell>0$; otherwise
+$(\log x)^{-\ell}(\log x)^{\Re\alpha+\ell-1}=(\log x)^{\Re\alpha-1}$.
+
+\emph{The remainder.} Let $\phi(t)=r_L(\log t/\log x)/t$, so $\phi(1)=0$, and write $T=T_0+E_T$ with
+$T_0(t)=\kappa_0t(\log t)^{\alpha-1}$ for $t\ge2$, $T_0=0$ on $[1,2)$. By \eqref{eq:T} with $L=2$,
+$E_T(t)\ll t(\log t)^{\Re\alpha-2}$ for $t\ge2$, and $E_T$ is bounded on $[1,2)$. Then
+$\sum_{m\le\sqrt x}\tau_\alpha(m)\phi(m)=\int_{1^-}^{\sqrt x}\phi\,\dd T_0+\int_{1^-}^{\sqrt x}\phi\,\dd E_T$. The
+second integral is $\phi(\sqrt x)E_T(\sqrt x)-\int_1^{\sqrt x}E_T\phi'\,\dd t$, and
+$|\phi'(t)|\ll t^{-2}(\log x)^{-L}(\log t)^{L-1}(1+\log t)$, so it is
+\[
+\ll(\log x)^{\Re\alpha-2}+(\log x)^{-L}\int_2^{\sqrt x}(\log t)^{\Re\alpha-2+L}\frac{\dd t}t+(\log x)^{-L}
+\ll(\log x)^{\Re\alpha-1},
+\]
+since $\Re\alpha-2+L>-1$. The first integral is $\phi(2)T_0(2)+\int_2^{\sqrt x}\phi(t)T_0'(t)\,\dd t$, where
+$\phi(2)\ll(\log x)^{-L}$ and $T_0'(t)=\kappa_0((\log t)^{\alpha-1}+(\alpha-1)(\log t)^{\alpha-2})$. With $t=\ee^v$,
+$v=u\log x$,
+\[
+\kappa_0\int_{\log2}^{\frac12\log x}r_L\Bigl(\frac v{\log x}\Bigr)v^{\alpha-1}\dd v
+=\frac{(\log x)^\alpha}{\Gamma(\alpha)}\int_0^{1/2}r_L(u)u^{\alpha-1}\dd u+O\bigl((\log x)^{-L}\bigr),
+\]
+because $L+\Re\alpha>0$, and the term with $(\log t)^{\alpha-2}$ is $\ll(\log x)^{-L}\int_{\log2}^{\frac12\log x}
+v^{L+\Re\alpha-2}\dd v\ll(\log x)^{\Re\alpha-1}$. Adding the two parts gives
+$(\log x)^\alpha\mathcal J_B(\alpha)$, by the definition of the finite part (for $\alpha\in\Z_{\le0}$ both sides
+vanish termwise except where \eqref{eq:L11} gives $(-1)^\ell\ell!$, which is the limit defining $\mathcal J_B$).
+\end{proof}
+
+\begin{lemma}\label{lem:coeff}
+Let $b_v=\sum_{i+j=v}\kappa_j\binom{\alpha-1-j}iG^{(i)}(1)$ for $0\le v\le J$. Then
+$b_v=\tilde c_v/\Gamma(\alpha-v)$, where $\tilde c_v$ are the coefficients \textup{(1.3)} of $f$.
+\end{lemma}
+
+\begin{proof}
+For real $s>1$, $(s-1)^\alpha F(s)/s=\bigl(((s-1)\zeta(s))^\alpha/s\bigr)G(s)$; the first factor is analytic at
+$s=1$ and $G$ has $J$ one-sided derivatives at $1$, so by Leibniz's rule
+$\tilde c_v=\sum_{i+j=v}\tilde c_j(\tau_\alpha)G^{(i)}(1)/i!$. And
+$\kappa_j\binom{\alpha-1-j}i=\tilde c_j(\tau_\alpha)/(i!\,\Gamma(\alpha-j-i))$: this is
+$\binom{\alpha-1-j}i=\Gamma(\alpha-j)/(i!\,\Gamma(\alpha-j-i))$ when $\alpha-j\notin\Z_{\le0}$, and both sides
+vanish otherwise.
+\end{proof}
+
+\subsection{Assembly}
+By the hyperbola method with both parameters $\sqrt x$,
+\[
+S_f(x)=\Sigma_1+\Sigma_2-\Sigma_3,\quad\Sigma_1=\sum_{n\le\sqrt x}g(n)T\Bigl(\frac xn\Bigr),\quad
+\Sigma_2=\sum_{m\le\sqrt x}\tau_\alpha(m)M\Bigl(\frac xm\Bigr),\quad\Sigma_3=T(\sqrt x)M(\sqrt x).
+\]
+Write $\mathcal E=x(\log x)^{\Re\alpha-1-A}$. First, $\Sigma_3\ll x(\log x)^{\Re\alpha-1}(\log x)^{-A-1}=o(\mathcal E)$.
+
+\emph{$\Sigma_1$.} By \eqref{eq:T} with $L=J+2$ (note $x/n\ge\sqrt x$) and $\sum|g(n)|/n<\infty$,
+$\Sigma_1=x\sum_{j\le J+1}\kappa_jU(\alpha-1-j)+O(x(\log x)^{\Re\alpha-J-3})$. By Lemma~\ref{lem:U}, the terms
+$\binom{\alpha-1-j}iG^{(i)}(1)(\log x)^{\alpha-1-i-j}$ with $v=i+j\le J$ give $x\sum_{v\le J}b_v(\log x)^{\alpha-1-v}$,
+those with $v\ge J+1$ are $O(x(\log x)^{\Re\alpha-2-J})=o(\mathcal E)$, the terms $K_k(\alpha-1-j)$ with $j\ge1$ are
+$O(x(\log x)^{\Re\alpha-2-A})$, and the errors are $O(x(\log x)^{\Re\alpha-1-A-\delta})$. So
+\[
+\Sigma_1=x\sum_{v\le J}b_v(\log x)^{\alpha-1-v}+\frac x{\Gamma(\alpha)}\sum_k\lambda_kK_k(\alpha-1)(\log x)^{\alpha-1-A_k}+o(\mathcal E).
+\]
+
+\emph{$\Sigma_2$.} For $m\le\sqrt x$, $\log(x/m)\ge\frac12\log x$. By Lemma~\ref{lem:g}(iii),
+\[
+\Sigma_2=x\sum_k\sum_{v\le J}\lambda_{k,v}(\log x)^{-A_k-1-v}V_{A_k+1+v}
++O\Bigl(\frac{x(\log\log x)^{2A+1}}{(\log x)^{2A+1}}\sum_{m\le\sqrt x}\frac{|\tau_\alpha(m)|}m\Bigr).
+\]
+The error is $\ll x(\log x)^{|\alpha|-2A-1}(\log\log x)^{2A+1}=o(\mathcal E)$, \emph{because $A>|\alpha|-\Re\alpha$}:
+this is where the hypothesis of Theorem~9 is used, as in \cite[p.~316]{GK}. By Lemma~\ref{lem:V} the terms
+$v\ge1$ are $O(x(\log x)^{\Re\alpha-A-2})$, and the terms $v=0$ give
+$x\sum_k\lambda_k\mathcal J_{A_k+1}(\alpha)(\log x)^{\alpha-A_k-1}+o(\mathcal E)$.
+
+\emph{Total.} By Lemma~\ref{lem:coeff} the main terms are $x\sum_{v\le J}\tilde c_v(\log x)^{\alpha-1-v}/\Gamma(\alpha-v)$.
+The coefficient of $x(\log x)^{\alpha-1-A_k}$ is
+\[
+\frac{\lambda_k}{\Gamma(\alpha)}\Bigl[\FP\!\int_0^{1/2}u^{-A_k-1}(1-u)^{\alpha-1}\dd u
++\FP\!\int_0^{1/2}u^{\alpha-1}(1-u)^{-A_k-1}\dd u\Bigr]=\lambda_k\frac{\Gamma(-A_k)}{\Gamma(\alpha-A_k)}
+\]
+by Lemma~\ref{lem:beta} with $a=-A_k$ (not an integer, since $\Re A_k=A\notin\Z$). This proves
+Theorem~\ref{thm:main}; the error is in fact $O(x(\log x)^{\Re\alpha-1-A-\eta'})$ for some $\eta'>0$.\qed
+
+\begin{remark}[the changes to the printed proof]\label{rem:changes}
+The proof above is that of \cite[pp.~315--317]{GK} with the following changes.
+\begin{enumerate}[label=(\arabic*)]
+\item The second sum of \cite[(6.7)]{GK} runs over $m\le x^{\vartheta}$; it should run over $m\le x^{1-\vartheta}$.
+For $\vartheta<1/2$ the printed identity misses pairs; for $\vartheta>1/2$ it is true, because the inner sum is
+empty when $m>x^{1-\vartheta}$, but the next step replaces the inner sum by the expansion of Lemma~10 for these
+$m$ too. We take $\vartheta=1/2$, where the two agree.
+(We write $\vartheta$ for the parameter that \GK\ call $\theta$, which also denotes $\arg\alpha$.)
+\item The binomial expansion of $(\log(x/n))^{\alpha-j-1}$ is truncated at $i+j\le J$ with the error
+$O(x(\log x)^{\Re\alpha-J-2})$ (p.~315). This is not correct: for $i>A$,
+$\sum_{n\le x^\vartheta}g(n)(\log n)^i/n\sim\lambda_0(\vartheta\log x)^{i-A}/(i-A)$, so every $i>A$ contributes,
+with $j=0$, at the order $x(\log x)^{\alpha-1-A}$. Lemma~\ref{lem:U} keeps the Taylor remainder and evaluates it
+through Lemma~10.
+\item In the display ``$\sum_{n\le x^\theta}\frac{g(n)}n(\log n)^i=(-1)^iG^{(i)}(1)-\frac{\theta^{i-A}/(A-i)}{(\log x)^{A-i}}+\dots$''
+(p.~316) the second term lacks the factor $\lambda_0$.
+\item In the second sum, the infinite series over $\ell$ obtained from Lemma~11 is summed without uniformity in
+$\ell$; Lemma~\ref{lem:V} uses Lemma~11 only for finitely many $\ell$ and partial summation for the rest. The
+series (with its factor $1/\Gamma(\alpha)$) is the finite part $\mathcal J_{A+1}(\alpha)$ at $\vartheta=1/2$.
+\item With these changes the coefficient is $\lambda_0\Gamma(-A)/\Gamma(\alpha-A)$, which does not depend on the
+hyperbola parameter, and $G(1)\ne0$ for every $\eps$. The closing argument (``$\gamma$ is a linear function in
+$G(1)$, which in turn is a continuous function in the parameter $\eps$'', p.~317) is replaced by: $\gamma\ne0$ if
+and only if $1/\Gamma(\alpha-A)\ne0$.
+\item A notational point: the $\beta_v$ defined on p.~316 multiply $(\log x)^{\alpha-v-1}$ without the factor
+$1/\Gamma(\alpha-v)$, so they equal $\tilde c_v/\Gamma(\alpha-v)$ (Lemma~\ref{lem:coeff}); the identification
+$\beta_v=\tilde c_v$ refers to the normalisation of Theorem~9.
+\end{enumerate}
+\end{remark}
+
+\section{Integral $A$, and what is left open}\label{sec:integral}
+
+Theorem~9 is stated for every $A>|\alpha|-\Re\alpha$, including integral $A$, where Remark~1 of \GK\ notes that
+the term $x(\log x)^{\alpha-1-A}$ is part of the series of main terms. Theorem~\ref{thm:obstruction} says nothing
+there (see the remark at the end of Section~\ref{sec:obstruction}).
+
+\begin{proposition}\label{prop:integral}
+Let $A\in\Z_{\ge1}$, $\alpha\in\C$ and $A>|\alpha|-\Re\alpha$. Theorem~9 holds at $(\alpha,A)$ if
+$\alpha-A\notin\Z_{\le0}$, and if $\alpha=0$.
+\end{proposition}
+
+\begin{proof}
+Let $\alpha-A\notin\Z_{\le0}$, and let $f$ have Dirichlet series $\zeta(s)^\alpha(1-2^{-s})^u$ with $|\alpha-u|\le
+K:=\max\{|\alpha|,1\}$. Then $\Lambda_f(p^\nu)=\alpha\log p$ for $p>2$ and $(\alpha-u)\log2$ for $p=2$, so
+$|\Lambda_f|\le K\Lambda$ and $|f|\le\tau_K$; and $f$ satisfies $(\mathrm H_{\alpha,A'})$ for every $A'>0$. By
+Theorem~1 of \GK\ with a non-integral $A'>A+K-\Re\alpha$,
+$S_f(x)=x\sum_{j\le\lfloor A'\rfloor}\tilde c_j(\log x)^{\alpha-1-j}/\Gamma(\alpha-j)+o(x(\log x)^{\Re\alpha-1-A})$. The
+terms $j<A$ are the main terms of Theorem~9 with $\beta_j=\tilde c_j$; the terms $j>A$ are
+$O(x(\log x)^{\Re\alpha-2-A})$; the term $j=A$ is $\gamma x(\log x)^{\alpha-1-A}$ with
+$\gamma=\tilde c_A/\Gamma(\alpha-A)$. Now $(s-1)^\alpha F(s)/s=Z(s)\exp(u\ell(s))$ with $Z(s)=((s-1)\zeta(s))^\alpha/s$,
+$Z(1)=1$, $\ell(s)=\log(1-2^{-s})$ and $\ell'(1)=\log 2$; so $\tilde c_A=2^{-u}P(u)$ with $P$ a polynomial of degree
+$A$ in $u$ with leading coefficient $(\log2)^A/A!$. Choose $u$ in the disc $|\alpha-u|\le K$ with $P(u)\ne0$; then
+$\gamma\ne0$ since $1/\Gamma(\alpha-A)\ne0$.
+
+For $\alpha=0$ take \eqref{eq:GKf} with $\theta=0$: then $f=g$, $|\Lambda_f|\le\Lambda$, and Lemma~10 of \GK\ (whose
+proof does not need $A\notin\Z$) gives $S_f(x)=(\lambda_0+o(1))x(\log x)^{-1-A}$, with $\lambda_0\ne0$
+(the proof that $G(1)\ne0$ in Lemma~\ref{lem:g}(i) does not use $A\notin\Z$); the main terms vanish because $1/\Gamma(-j)=0$.
+\end{proof}
+
+What remains open is the case $A\in\Z_{\ge1}$, $\alpha\in\Z\setminus\{0\}$, $\alpha\le A$ (and $A>|\alpha|-\alpha$):
+there we know neither a proof nor a counterexample of Theorem~9 as printed. A formal Mellin computation suggests
+that the construction \eqref{eq:GKf} then gives the printed form with $\gamma=(-1)^\alpha\lambda_0(A-\alpha)!/A!$,
+the limit of $\lambda_0\Gamma(-A')/\Gamma(\alpha-A')$ as $A'\to A$; the same computation suggests that for integral $A$
+and $\alpha-A\notin\Z_{\le0}$ that construction has a remainder of order $x(\log x)^{\Re\alpha-1-A}\log\log x$,
+which is why Proposition~\ref{prop:integral} uses a different function. We have not proved either statement. We
+also have not determined the true order of the remainder for the function \eqref{eq:GKf} at an exceptional point:
+Theorem~\ref{thm:main} shows that it is $O(x(\log x)^{\alpha-1-A-\eta'})$ for some $\eta'>0$, and the same formal
+computation suggests the order $x(\log x)^{\alpha-1-2A}$.
+
+\section{Numerical checks}\label{sec:numerics}
+
+The identities behind the constants were checked with PARI/GP 2.19.1 (the script \texttt{checks.gp} and its log
+\texttt{checks.log} are in the folder \nolinkurl{papers/2026-gk-correction/ancillary/} of
+\url{https://github.com/vincentmele/math-proofs}):
+\begin{itemize}[leftmargin=*]
+\item Lemma~\ref{lem:beta}, in the split form used in Section~\ref{sec:proof}, at $16$ pairs $(\alpha,A_k)$
+(the lemma with $a=-A_k$), among them
+the exceptional points $(\frac12,\frac12)$, $(\frac32,\frac32)$, $(\frac12,\frac32)$, $(-\frac12,\frac32)$,
+$(\frac32,\frac52)$, $(\frac52,\frac52)$, non-real $\alpha$, and complex $A_k$; by quadrature (agreement to
+$2\cdot10^{-28}$) and by termwise integration of the binomial series (agreement to $10^{-74}$).
+\item The printed bracket of \cite[p.~317]{GK}, with $\lambda_0$ factored out, at $\vartheta=1/2$ and
+$\vartheta=2/5$ (a control that must fail): it differs from $\Gamma(-A)/\Gamma(\alpha-A)$ at all nine real test
+pairs with $\alpha\ne1$, and is nonzero at the six exceptional ones; for example at $(\frac12,\frac12)$ it is
+$-0.4674$ at $\vartheta=1/2$ and $-0.6745$ at $\vartheta=2/5$, while the true value is $0$.
+\item $|\Gamma(-A+i)/\Gamma(-n+i)|$, the factor of $|\gamma_1|$ in Theorem~\ref{thm:exceptional} with $\tau=1$, at
+$18$ exceptional points ($A\le9/2$, $n\le4$): it lies between $0.0109$ and $2.084$; and $\Gamma(-A)/\Gamma(\alpha-A)$
+vanishes there to working precision.
+\end{itemize}
+No computation of $S_f(x)$ itself is reported: at any accessible $x$ the terms $x(\log x)^{\alpha-1-A}$ and
+$x(\log x)^{\alpha-1-A-\eta'}$ cannot be told apart.
+
+\section*{AI assistance disclosure}
+
+This note was written with Anthropic's Claude models, working as research agents under the author's direction.
+A model session found the defect while reviewing formal statements of \cite[Sect.~6]{GK}, and a second, independent
+session checked that session's proof of the statement of Theorem~\ref{thm:obstruction}(b), which takes a different
+route from the one in Section~\ref{sec:obstruction}, and found it correct; it obtained the same value of $\gamma$ by a
+Mellin-transform heuristic.
+A third session wrote this note: the proofs (including part (a) of Theorem~\ref{thm:obstruction},
+Theorems~\ref{thm:main} and~\ref{thm:exceptional} and Proposition~\ref{prop:integral}), the text and the numerical
+checks. A fourth, independent session then checked every proof against the published paper, recomputed the
+constants by different methods, and repaired the wording. The author chose the question, directed the work and
+is responsible for the content. The authors of \GK\ have not been contacted. The note has not been refereed.
+
+\begin{thebibliography}{9}
+
+\bibitem{BT} R.~de la Bret\`eche and G.~Tenenbaum, \emph{Remarks on the Selberg--Delange method}, Acta Arith.
+\textbf{200} (2021), no.~4, 349--369; arXiv:2010.12929 (the page cited is that of this version).
+
+\bibitem{GK} A.~Granville and D.~Koukoulopoulos, \emph{Beyond the LSD method for the partial sums of
+multiplicative functions}, Ramanujan J. \textbf{49} (2019), no.~2, 287--319,
+\href{https://doi.org/10.1007/s11139-018-0119-3}{doi:10.1007/s11139-018-0119-3}.
+
+\bibitem{GKarx} A.~Granville and D.~Koukoulopoulos, \emph{Beyond the LSD method for the partial sums of
+multiplicative functions}, arXiv:1710.01389v3 (19 February 2018).
+
+\bibitem{Ten} G.~Tenenbaum, \emph{Introduction to Analytic and Probabilistic Number Theory}, 3rd ed., Graduate
+Studies in Mathematics \textbf{163}, American Mathematical Society, Providence, RI, 2015.
+
+\end{thebibliography}
+
+\end{document}

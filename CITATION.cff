@@ -74,3 +74,11 @@ references:
         orcid: "https://orcid.org/0009-0003-1099-9225"
     year: 2026
     notes: "Manuscript, papers/2026-carmichael-many-factors/. The text is licensed CC BY 4.0. Prove2Me mission 2ab9b785-f68c-4693-8ebb-33a16141967d."
+  - type: unpublished
+    title: "On the sharpness of the error term in Granville and Koukoulopoulos's extension of the LSD method: a correction"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-gk-correction/. The text is licensed CC BY 4.0. DOI 10.5281/zenodo.25820032. No Prove2Me mission."
