@@ -1,0 +1,15 @@
+{
+ "id": "eb69a218-5bf0-4776-8284-37b5841fb04c",
+ "theorem_id": "cb903757-fd5c-509e-bf40-967ee3e7bde9",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T19:02:50.53261+00:00",
+ "updated_at": "2026-12-31T13:19:58.021465+00:00",
+ "accepted_at": "2026-12-29T19:03:43.884797+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $P$ be squarefree and let $D$ be a natural number larger than every prime factor of $P$. For $d\\mid P$ write $d=p_1\\cdots p_m$ with $p_1>p_2>\\dots>p_m$, and call $d$ *admissible* if $p_1\\cdots p_{2l}\\cdot p_{2l}<D$ for every even position $2l\\le m$ (Rosser's lower condition with $\\beta=1$). Put $\\lambda_d=(-1)^{m}$ if $d\\mid P$, $d<D$ and $d$ is admissible, and $\\lambda_d=0$ otherwise. Then for every divisor $n$ of $P$\n$$\\sum_{d\\mid n}\\lambda_d\\ \\le\\ [n=1].$$\n\n**Idea.** Rosser's combinatorial argument: pair each set of primes of $n$ with the set obtained by toggling the smallest prime $q$ of $n$.\n\n**Steps.**\n1. As $n$ is squarefree, its divisors are the products of the subsets $s$ of its prime factors, and $\\lambda_{\\prod s}$ depends only on $s$: it is $(-1)^{|s|}$ if $\\prod s<D$ and $s$ is admissible, and $0$ otherwise.\n2. For $n=1$ the sum is $\\lambda_1\\le 1$.\n3. For $n>1$ let $q$ be the smallest prime of $n$; then $q<D$. The subsets split into pairs $\\{s,\\ s\\cup\\{q\\}\\}$ with $q\\notin s$. Removing the smallest element keeps a set admissible (the positions of the other primes do not change) and lowers the product. If $s$ is admissible of even size, then $s\\cup\\{q\\}$ is admissible (the new prime is in an odd position, where there is no condition) and $q\\prod s<D$: for $s=\\emptyset$ because $q<D$, and otherwise because $q$ is smaller than the last prime $p_{2l}$ of $s$ and $p_{2l}\\prod s<D$. Hence in every pair the two weights sum to at most $0$.\n4. Summing over the pairs gives $\\sum_{d\\mid n}\\lambda_d\\le 0$.\n\n**Credit.** The weights are those of the lower half-dimensional sieve of H. Iwaniec, *The half dimensional sieve*, Acta Arith. 29 (1976), 69–95 (the set $\\mathcal D^-_y$ of his Section 3, Rosser's sieve with $\\beta=1$), and the combinatorial argument is Rosser's, as in H. Iwaniec, *Rosser's sieve*, Acta Arith. 36 (1980), 171–202. The proof adapts that of the mission's lemma `LarsenShiftedCarmichael.p246g_l2_rosser_cert` (the case $\\beta=2$). The statement is used in the proof of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246h_rosser_cert_half",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "17ca91ed-cc78-5587-850c-fa9bccc61dfd",
+ "theorem_name": "LarsenShiftedCarmichael.p246m_goodp",
+ "theorem_title": "Most primes p near y^(1/6) satisfy the Bombieri-Vinogradov hypothesis for 2p",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246m_goodp (β : ℝ) (hβ : 0 < β) (hβ' : β < 3 / 5) :\n    ∃ c₀ y₀ : ℝ, 0 < c₀ ∧ ∀ y : ℝ, y₀ ≤ y → ∃ G : Finset ℕ,\n      c₀ * y ^ ((1 : ℝ) / 6) / Real.log y ≤ (G.card : ℝ) ∧\n        ∀ p ∈ G, p.Prime ∧ y ^ ((1 : ℝ) / 6) / 2 ≤ (p : ℝ) ∧ (p : ℝ) ≤ y ^ ((1 : ℝ) / 6) ∧\n          ∑ q ∈ (Finset.Icc 1 ⌊((y - 1) / (2 * (p : ℝ))) ^ β⌋₊).filter (fun q => 2 * p ∣ q),\n              apError (((2 * p : ℕ) : ℝ) * ((y - 1) / (2 * (p : ℝ)))) q ≤\n            ((y - 1) / (2 * (p : ℝ))) / Real.log ((y - 1) / (2 * (p : ℝ))) ^ 5 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Most primes $p\\sim y^{1/6}$ satisfy the level-of-distribution hypothesis of Larsen's Lemma 2.** Let $0<\\beta<3/5$. There are $c_0>0$ and $y_0$ such that for all $y\\ge y_0$, writing $z=y^{1/6}$, there is a set of at least $c_0\\,z/\\log y$ primes $p$ with $z/2\\le p\\le z$, each of which has the following property. Put $x_p=(y-1)/(2p)$. Then\n$$\\sum_{\\substack{q\\le x_p^{\\beta}\\\\ 2p\\mid q}}\\ \\max_{(c,q)=1}\\Bigl|\\pi(2p\\,x_p;q,c)-\\frac{\\pi(2p\\,x_p)}{\\varphi(q)}\\Bigr|\\ \\le\\ \\frac{x_p}{(\\log x_p)^5}$$\n(in Lean the maximum is `apError`, and $2p\\,x_p=y-1$).\n\n*Idea.* Each $q\\le x_p^{\\beta}\\le y^{5\\beta/6}$ is divisible by at most three primes $p\\ge z/2$ (here $y^{5\\beta/6}<y^{1/2}<(z/2)^4$), so summing over $p$ the left-hand sides is at most three times $\\sum_{q\\le y^{5\\beta/6}}\\max_c|\\pi(y-1;q,c)-\\pi(y-1)/\\varphi(q)|$, which is $\\ll y/\\log^7y$ by Bombieri--Vinogradov (the level $y^{5\\beta/6}$ is below $y^{1/2-\\kappa}$). A prime $p$ for which the inequality fails contributes more than $x_p/\\log^5x_p\\gg y^{5/6}/\\log^5y$, so there are $\\ll y^{1/6}/\\log^2y$ such $p$; this is small against the number $\\gg z/\\log z$ of primes in $[z/2,z]$.",
+ "created_at": "2026-12-29T17:46:05.025955+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_3_2_moduli`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

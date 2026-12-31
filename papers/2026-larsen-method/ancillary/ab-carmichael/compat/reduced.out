@@ -1,0 +1,61 @@
+a=1 b=1 b mod 12=1: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=-1 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=3 b mod 12=3: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=-3 b mod 12=9: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=5 b mod 12=5: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=-5 b mod 12=7: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=7 b mod 12=7: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=-7 b mod 12=5: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=9 b mod 12=9: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=-9 b mod 12=3: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=11 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=-11 b mod 12=1: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=13 b mod 12=1: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=-13 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=15 b mod 12=3: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=-15 b mod 12=9: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=17 b mod 12=5: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=-17 b mod 12=7: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=19 b mod 12=7: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=-19 b mod 12=5: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=21 b mod 12=9: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=-21 b mod 12=3: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=25 b mod 12=1: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=-25 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=27 b mod 12=3: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=1 b=-27 b mod 12=9: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=35 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=-35 b mod 12=1: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=1 b=45 b mod 12=9: incompatible reduced classes (m<=144) 73, first 7 mod 12; predicted none: 0
+a=1 b=-45 b mod 12=3: incompatible reduced classes (m<=144) 73, first 5 mod 12; predicted none: 0
+a=-1 b=1 b mod 12=1: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=-1 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=-1 b=3 b mod 12=3: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=-3 b mod 12=9: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=5 b mod 12=5: incompatible reduced classes (m<=144) 535, first 3 mod 4; predicted none: 0
+a=-1 b=-5 b mod 12=7: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=7 b mod 12=7: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=-7 b mod 12=5: incompatible reduced classes (m<=144) 535, first 3 mod 4; predicted none: 0
+a=-1 b=9 b mod 12=9: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=-9 b mod 12=3: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=11 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=-1 b=-11 b mod 12=1: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=13 b mod 12=1: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=-13 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=-1 b=15 b mod 12=3: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=-15 b mod 12=9: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=17 b mod 12=5: incompatible reduced classes (m<=144) 535, first 3 mod 4; predicted none: 0
+a=-1 b=-17 b mod 12=7: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=19 b mod 12=7: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=-19 b mod 12=5: incompatible reduced classes (m<=144) 535, first 3 mod 4; predicted none: 0
+a=-1 b=21 b mod 12=9: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=-21 b mod 12=3: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=25 b mod 12=1: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=-25 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=-1 b=27 b mod 12=3: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+a=-1 b=-27 b mod 12=9: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=35 b mod 12=11: incompatible reduced classes (m<=144) 0; predicted none: 1
+a=-1 b=-35 b mod 12=1: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=45 b mod 12=9: incompatible reduced classes (m<=144) 1265, first 2 mod 3; predicted none: 0
+a=-1 b=-45 b mod 12=3: incompatible reduced classes (m<=144) 803, first 2 mod 3; predicted none: 0
+disagreements with the prediction: 0

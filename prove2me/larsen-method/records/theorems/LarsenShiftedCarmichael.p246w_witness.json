@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3b540119-b210-5dea-b4be-55aaca7965fd",
+ "theorem_name": "LarsenShiftedCarmichael.p246w_witness",
+ "theorem_title": "A square witness $gP$ from a multiplier $P$ with $P\\equiv a \\pmod q$ and $gP$ a square modulo $\\lambda(P)/2$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246w_witness (m : ℕ) (hm : 0 < m) (r : ℤ) (hr : IsCompatible r m) (q : ℕ) (a : ℤ) (hq : 0 < q)\n    (hAq : m / Int.gcd r m ∣ q) (hBq : carLam (Int.gcd r m) ∣ q) (hcop : Int.gcd a q = 1)\n    (ha1 : a ≡ r / (Int.gcd r m : ℤ) [ZMOD ((m / Int.gcd r m : ℕ) : ℤ)])\n    (ha2 : a * (Int.gcd r m : ℤ) ≡ 1 [ZMOD (carLam (Int.gcd r m) : ℕ)])\n    (P : ℕ) (hPsq : Squarefree P) (hPodd : Odd P) (hP2 : 2 ≤ P.primeFactors.card)\n    (hPp : ∀ p ∈ P.primeFactors, p % 4 = 3 ∧ ¬ p ∣ Int.gcd r m)\n    (hlam : Odd (carLam P / 2)) (hlq : Nat.Coprime (carLam P / 2) q)\n    (hlg : Nat.Coprime (carLam P / 2) (Int.gcd r m * P))\n    (hinv : (a : ZMod q)⁻¹ * (P : ZMod q) = 1)\n    (hsq : IsSquare (((Int.gcd r m * P : ℕ)) : ZMod (carLam P / 2))) :\n    SquareWitness r m (Int.gcd r m * P) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $r\\bmod m$ be a Carmichael compatible progression with $g=(r,m)$, let $q$ be divisible by $m/g$ and by $\\lambda(g)$, and let $a$ be an integer prime to $q$ with $a\\equiv r/g\\pmod{m/g}$ and $a\\,g\\equiv1\\pmod{\\lambda(g)}$. Let $P$ be a squarefree odd integer with at least two prime factors, all $\\equiv3\\pmod4$ and none dividing $g$, such that $\\lambda(P)/2$ is odd and prime to $q$ and to $gP$, $a^{-1}P\\equiv1\\pmod q$ and $gP$ is a square modulo $\\lambda(P)/2$. Then $M=gP$ is a square witness for $r\\bmod m$ (Definition 9.8): $M$ is odd and squarefree with $(M,\\varphi(M))=1$, $(M,m)=g$, and the system $t\\equiv M^{-1}\\pmod{\\lambda(M)}$, $t\\equiv\\frac rg(\\frac Mg)^{-1}\\pmod{m/g}$ has a solution that is a square modulo $\\operatorname{lcm}(\\lambda(M),m/g)$.",
+ "created_at": "2026-12-29T20:40:01.641635+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.thm_1_8_from_route`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

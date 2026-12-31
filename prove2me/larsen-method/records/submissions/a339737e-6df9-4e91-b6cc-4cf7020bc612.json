@@ -1,0 +1,15 @@
+{
+ "id": "a339737e-6df9-4e91-b6cc-4cf7020bc612",
+ "theorem_id": "41b730dd-c1e0-50cc-a87b-32e036529402",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T00:38:36.445388+00:00",
+ "updated_at": "2026-12-31T13:16:08.374833+00:00",
+ "accepted_at": "2026-12-30T00:40:45.887273+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $z>1$, let $K$, $B$, $B_b$ be as in Larsen's Lemma 14 (`p246x_lemma14`), let $x\\ge0$ with $k\\le x$ for all $k\\in K$, and let $R,\\eta>0$. Call $k\\in K$ badly covered if some set $S$ of residues modulo $k$ with $R|S|\\le k$ contains the residues of at least $\\eta|B|$ elements of $B$. Then\n$$\\#\\{k\\in K\\ \\text{badly covered}\\}\\cdot\\eta^2|B|^2R\\le x\\bigl(|K||B|+B_b^{\\log2/\\log z}|B|^2\\bigr).$$\n\n**Idea.** This is the covering property of Larsen's Section 7 in quantitative form: a set $B$ of products of pool primes with $|B|\\ge|K|$ is badly covered by only $O(x/(\\eta^2R))$ moduli, which is $o(x/\\log x)$ for $R=\\log x\\log\\log x$ and $\\eta\\to0$ slowly.\n\n**Steps.** (1) For a badly covered $k$ with its set $S$, write $N_a=\\#\\{b\\in B: b\\equiv a\\ (k)\\}$; then $\\#\\{b: b\\bmod k\\in S\\}=\\sum_{a\\in S}N_a$ (fibres of $b\\mapsto b\\bmod k$). (2) By the Cauchy–Schwarz inequality, $(\\eta|B|)^2\\le(\\sum_{a\\in S}N_a)^2\\le|S|\\sum_{a\\in S}N_a^2\\le|S|\\sum_{a<k}N_a^2$, and $R|S|\\le k\\le x$ gives $\\eta^2|B|^2R\\le x\\sum_{a<k}N_a^2$. (3) Summing over the badly covered $k$, then over all of $K$ (the terms are non-negative and $x\\ge0$), and applying `p246x_lemma14` gives the bound.\n\n**Credit.** The covering argument of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, Section 7, pp. 42–43 (the definition of \"covers $(\\mathbb Z/k_2\\mathbb Z)^\\times$ sufficiently\" and its proof from Lemma 14), used as Fact F11(b) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189; the larger sieve is due to P. X. Gallagher. Imported: `LarsenShiftedCarmichael.p246x_lemma14`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246x_cover",
+ "has_solution": true
+}

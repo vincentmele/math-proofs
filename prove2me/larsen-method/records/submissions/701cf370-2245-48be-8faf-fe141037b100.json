@@ -1,0 +1,15 @@
+{
+ "id": "701cf370-2245-48be-8faf-fe141037b100",
+ "theorem_id": "b8edbaa6-b1dd-52e8-bb09-858e28b33b87",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:13:32.635714+00:00",
+ "updated_at": "2026-12-31T13:02:25.762841+00:00",
+ "accepted_at": "2026-12-28T01:14:22.965419+00:00",
+ "vote_count": 0,
+ "explanation": "## Elementary properties of $(p-a)/2$\n\n**Statement.** Let $a=\\pm1$, $n>2^{100}$, $p$ prime with $n\\le p<2n$, $q=(p-a)/2$ positive with $\\mathrm{minFac}(q)\\ge n^{1/100}$. Then $p=2q+a$, $p$ and $q$ are odd, $q\\le n$, every prime factor of $q$ is at least $n^{1/100}$, and $\\omega(q)\\le100$.\n\n**Steps.** $p$ is an odd prime; $2q=p-a$ in $\\mathbb Z$; $q\\le n$ from $p<2n$; $n^{1/100}>2$ so $2\\nmid q$; if $\\omega(q)\\ge101$ then $q\\ge\\prod\\ell\\ge(n^{1/100})^{101}>n$, contradicting $q\\le n$.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Appendix B (the sets $P_2$, $P_3$ and the bound of at most $100$ prime factors), which adapts the proof of Lemma 18 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, to the shift $p\\mapsto(p-a)/2$. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246c_shift_data",
+ "has_solution": true
+}

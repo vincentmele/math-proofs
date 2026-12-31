@@ -1,0 +1,15 @@
+{
+ "id": "3a735a5c-b523-4401-bbfe-645b224fce7b",
+ "theorem_id": "da468cc0-94f4-59bd-a13f-8f559ec849b9",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T18:58:48.597732+00:00",
+ "updated_at": "2026-12-31T13:13:17.41148+00:00",
+ "accepted_at": "2026-12-29T19:00:17.907471+00:00",
+ "vote_count": 0,
+ "explanation": "## Lemma 4.8: zero-sum subsets from a bound on the exponent and the order of the group\n\n**Statement.** Let $A$ be a finite commutative group of exponent $\\lambda(A)$ and let $\\lambda\\ge 2$ be an integer with\n$\\lambda(A)\\,(2+\\log|A|)\\le\\lambda^2$. Then\n(i) every sequence $s_1,\\dots,s_n$ in $A$ with $n\\ge\\lambda^2$ has a non-empty subset $I$ with $\\prod_{i\\in I}s_i=1$;\n(ii) for $n\\ge 2\\lambda^2$ and every sequence $s_1,\\dots,s_n$ in $A$, the number of subsets $I\\subseteq\\{1,\\dots,n\\}$ with\n$\\prod_{i\\in I}s_i=1$ (the empty set included) is at least $2^n/n^{\\lambda^2+1}$.\n\n**Idea.** Part (i) is the bound for the Davenport constant of Alford, Granville and Pomerance in the weaker form of Banks and\nPomerance: a sequence of length $k\\ge\\lambda(A)(1+\\log|A|)$ has a non-empty zero-sum subsequence. Since\n$\\lambda(A)(1+\\log|A|)\\le\\lambda(A)(2+\\log|A|)\\le\\lambda^2\\le n$, it applies. Part (ii) is the counting step of Alford, Granville\nand Pomerance. Take $D=\\lambda^2$: by (i) every sequence of length at least $D$ has a non-empty zero-sum subset. A greedy\nextraction (remove a zero-sum subset from a set of $\\lfloor n/2\\rfloor$ indices, repeat while at least $D$ indices remain) shows that\neach such set contains a zero-sum subset leaving fewer than $D$ indices over, and a double count of these sets gives at least\n$\\binom n{\\lfloor n/2\\rfloor}/n^{D-1}\\ge 2^n/\\bigl((n+1)n^{D-1}\\bigr)\\ge 2^n/n^{D+1}$ zero-sum subsets.\n\n**Steps in Lean.**\n1. `part_one`: the inequality $\\lambda(A)(1+\\log|A|)\\le\\lambda^2\\le n$ and the theorem `HigherCarmichael.davenport_bound`\n   (Banks--Pomerance, Lemma 3).\n2. Part (ii) is the theorem `LarsenShiftedCarmichael.p246e_agp_count`, a private child proved first, applied with\n   $D=\\lambda^2$ and the hypothesis supplied by part (i).\n\n**Credit.** The lemma is Lemma 4.8 of V. Mele, \"Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every\ncompatible progression, and the exponent $1/108$\", preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. It follows D. Larsen, \"Carmichael\nnumbers in all possible arithmetic progressions\", arXiv:2504.09056v2, who uses the Davenport-constant argument of W. R. Alford,\nA. Granville and C. Pomerance, \"There are infinitely many Carmichael numbers\", Ann. of Math. 139 (1994), Theorem 1.1 and\nProposition 1.2; the form of the bound used here is that of W. D. Banks and C. Pomerance, J. Aust. Math. Soc. 88 (2010),\nLemma 3. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_4_8_davenport",
+ "has_solution": true
+}

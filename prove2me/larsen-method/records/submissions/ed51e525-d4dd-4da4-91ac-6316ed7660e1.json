@@ -1,0 +1,15 @@
+{
+ "id": "ed51e525-d4dd-4da4-91ac-6316ed7660e1",
+ "theorem_id": "3377e8b2-394d-53c2-8439-5eabb62dcd06",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:28:06.159917+00:00",
+ "updated_at": "2026-12-31T13:02:38.87737+00:00",
+ "accepted_at": "2026-12-28T01:31:31.335237+00:00",
+ "vote_count": 0,
+ "explanation": "## Elementary facts about a pair $p_2\\in P_2(n_2)$, $p_3\\in P_3(n_3)$\n\n**Statement.** See the formal statement: primes with $3\\le p_2<p_3$ and $|b|<p_2$; $p_i=2q_i+a$; $q_i$ odd; $q_2<p_3$; prime factors of $q_2$ exceed $|b|$, those of $q_3$ exceed $p_2$; $\\gcd(q_i,p_i)=1$.\n\n**Steps.** Unfold membership of $P_2$, $P_3$; apply `p246c_shift_data` to $p_2$ (with $n_2$) and $p_3$ (with $n_3>2^{100}$, from $2n_2<n_3^{1/100}$); compare $n^{1/100}$ with $n$; $\\gcd(q,p)=1$ because $-2a\\,q+a\\,p=a^2=1$.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), the proof of Proposition 5.5 (conditions on $p_2$ and $p_3$), which adapts the proof of Lemma 18 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, to the shift $p\\mapsto(p-a)/2$. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246c_pair_data",
+ "has_solution": true
+}

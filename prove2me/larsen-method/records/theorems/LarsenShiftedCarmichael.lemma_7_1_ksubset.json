@@ -1,0 +1,21 @@
+{
+ "theorem_id": "0f988f63-d17b-5e29-9bc2-44ff90b4935f",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_7_1_ksubset",
+ "theorem_title": "Lemma 7.1: the phase of a sum over a uniformly random $k$-subset",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_7_1_ksubset (n : ℕ) (u : Fin n → ℝ) (k : ℕ) (hk : 1 ≤ k) (hkn : k ≤ n) (μ V : ℝ)\n    (hμ : μ = (∑ i, u i) / n) (hV : V = (∑ i, (u i - μ) ^ 2) / n) :\n    1 - 2 * Real.pi ^ 2 * k * V ≤\n      ‖(∑ S ∈ (Finset.univ : Finset (Fin n)).powersetCard k, ephase (∑ i ∈ S, u i)) /\n        (((Finset.univ : Finset (Fin n)).powersetCard k).card : ℂ)‖ := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $u_1,\\dots,u_n$ be real, $1\\le k\\le n$, $\\mu=\\frac1n\\sum_iu_i$ and $V=\\frac1n\\sum_i(u_i-\\mu)^2$. If $S$ is a uniformly random $k$-element subset of $\\{1,\\dots,n\\}$, then\n$$\\Bigl|\\mathbb E\\,\\mathbf e\\Bigl(\\sum_{i\\in S}u_i\\Bigr)\\Bigr|\\ge1-2\\pi^2kV,\\qquad \\mathbf e(u)=e^{2\\pi iu}.$$\n\n**Formalization Note** The indices are `Fin n`; the expectation is the average over `Finset.powersetCard k Finset.univ`; $\\mu$ and $V$ are given by defining equations; $\\mathbf e$ is the bundle's `ephase`.",
+ "created_at": "2026-12-27T18:46:47.400276+00:00",
+ "vote_count": 0,
+ "tags": [
+  "combinatorics",
+  "inequalities",
+  "probability"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 7.1.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

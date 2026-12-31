@@ -1,0 +1,20 @@
+{
+ "theorem_id": "9f48f606-69bd-5068-b5cb-8c66ae6bfedd",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_sizes_j",
+ "theorem_title": "The choice of j in Lemma 4.6, for large y",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246f_sizes_j (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 1000) :\n    ∃ y₀ : ℝ, ∀ y : ℝ, y₀ ≤ y → ∀ (w : ℕ) (t x : ℝ),\n      w = ⌊y ^ (1 / 6 - 2 * ι + ι * (1 / 18 - 3 * ι))⌋₊ → t = y ^ w → x = t ^ (1 / (1 / 5 - 5 * ι)) →\n      ∀ (lam Cc : ℕ), y ^ (1 / 6 - 2 * ι) / (7 * Real.log y ^ 20) ≤ Real.log lam →\n        Real.log lam ≤ Real.log 2 + 30 * y ^ (1 / 6 - 2 * ι) * Real.log y →\n        x ^ ((1 : ℝ) / 200) ≤ (Cc : ℝ) →\n        ∃ j : ℕ, 1 ≤ j ∧ 4 * j ≤ (lam ^ 10) ^ 2 ∧ (((⌊y⌋₊ ^ w * ⌊x⌋₊ + 1) ^ (⌈((lam ^ 10 : ℕ) : ℝ) / 2⌉₊ + lam ^ 2) : ℕ) : ℝ) ^ 4 ≤ (x ^ ι / 2) ^ j ∧\n          32 * ((j : ℝ) * Real.log x ^ 3 * ((j * ⌊1 / ι⌋₊ + 1 : ℕ) : ℝ) ^ ⌊1 / ι⌋₊) ^ j < (((⌊y⌋₊ ^ w * ⌊x⌋₊ + 1) ^ (⌈((lam ^ 10 : ℕ) : ℝ) / 2⌉₊ + lam ^ 2) : ℕ) : ℝ) ^ 2 ∧\n          16 * (2 * (j : ℝ) * Real.log x ^ 3 * ((j * ⌊1 / ι⌋₊ + 1 : ℕ) : ℝ) ^ ⌊1 / ι⌋₊) ^ j <\n            ((Cc : ℝ) / (lam ^ 10 : ℕ)) ^ ⌈((lam ^ 10 : ℕ) : ℝ) / 2⌉₊ := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The choice of $j$ in Lemma 4.6.** Fix $0<\\iota\\le\\frac1{1000}$. For every large $y$ (with $w,t,x$ as in the source) and all naturals $\\lambda$, $C$ with $y^{\\theta}/(7\\log^{20}y)\\le\\log\\lambda\\le\\log2+30y^{\\theta}\\log y$ and $x^{1/200}\\le C$, there is $j\\ge1$ with $4j\\le\\lambda^{20}$, $M^4\\le(x^{\\iota}/2)^j$, $32(j\\log^3x\\,(jt+1)^t)^j<M^2$ and $16(2j\\log^3x\\,(jt+1)^t)^j<(C/\\lambda^{10})^{\\lceil\\lambda^{10}/2\\rceil}$, where $t=\\lfloor1/\\iota\\rfloor$ and $M=(\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1)^{\\lceil\\lambda^{10}/2\\rceil+\\lambda^2}$.",
+ "created_at": "2026-12-30T05:03:31.599398+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_sizes_cfg`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5c67a300-958c-4d6d-91ba-41d121dc16b5",
+ "theorem_id": "625b98f4-a06e-579d-9982-107d2185baa4",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T08:16:23.749218+00:00",
+ "updated_at": "2026-12-31T13:14:12.646322+00:00",
+ "accepted_at": "2026-12-30T08:28:17.253712+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ have degree $n\\ge2$ and discriminant $\\Delta$, let $\\mu=-\\frac12-\\frac1{2n}$ and $G(s)=\\gamma(1-s)/(\\gamma(s)s(s+1)\\cdots(s+n))$, and let $K(w)=\\frac1{2\\pi}\\int w^{s+n}|\\Delta|^{1/2-s}G(s)\\,dt$ on $s=-\\frac14+it$. Suppose $|\\int_{-T}^{T}e^{i\\lambda t}G(\\mu+it)\\,dt|\\le A$ for all real $\\lambda$ and $T$. Then\n$$|K(w)|\\le\\frac A{2\\pi}|\\Delta|^{1+\\frac1{2n}}w^{n-\\frac12-\\frac1{2n}}\\qquad(w>0).$$\n\n**Idea.** Move the line of integration from $\\mathrm{Re}\\,s=-\\frac14$ to $\\mathrm{Re}\\,s=\\mu$. On the new line the factor $w^{s+n}|\\Delta|^{1/2-s}$ is a constant times $e^{it\\log(w/|\\Delta|)}$, so the hypothesis bounds every truncated integral.\n\n**Steps.**\n1. *Holomorphy.* $F(s)=w^{s+n}|\\Delta|^{1/2-s}G(s)$ is holomorphic on $-1<\\mathrm{Re}\\,s<0$, because there:\n   - $s/2$ and $s$ are not poles of $\\Gamma$;\n   - the real parts of $(1-s)/2$ and $1-s$ are positive;\n   - no factor $s+j$ vanishes;\n   - $1/\\Gamma_{\\mathbb R}$ and $1/\\Gamma_{\\mathbb C}$ are entire.\n2. *Rectangle.* Cauchy's theorem on $[\\mu,-\\frac14]\\times[-T,T]$ shows that $\\int_{-T}^{T}F(-\\frac14+it)\\,dt-\\int_{-T}^{T}F(\\mu+it)\\,dt$ is $i$ times the difference of the two horizontal integrals.\n3. *Horizontal sides.* `p246i_gdecay` gives $|G(\\sigma\\pm iT)|\\le C\\,T^{-1/2}$ uniformly for $\\sigma\\in[\\mu,-\\frac14]$. The other factors are bounded there, so the horizontal integrals tend to $0$.\n4. *Limit.* $F(-\\frac14+it)$ is integrable, by `p246i_gint`. Hence $\\int_{-T}^{T}F(\\mu+it)\\,dt\\to\\int F(-\\frac14+it)\\,dt=2\\pi K(w)$.\n5. *Bound.* $F(\\mu+it)=w^{\\mu+n}|\\Delta|^{1/2-\\mu}\\,e^{it\\log(w/|\\Delta|)}\\,G(\\mu+it)$. So every truncation, and therefore the limit, has modulus at most $w^{\\mu+n}|\\Delta|^{1/2-\\mu}A$. Finally, $\\mu+n=n-\\frac12-\\frac1{2n}$ and $\\frac12-\\mu=1+\\frac1{2n}$.\n\n**Credit.** This is the contour shift in Landau's kernel estimate (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale; Sunley; E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2, proof of Theorem 3.2). It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_kbound`, toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_kmu",
+ "has_solution": true
+}

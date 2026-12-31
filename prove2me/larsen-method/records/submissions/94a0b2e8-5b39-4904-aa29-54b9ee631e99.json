@@ -1,0 +1,15 @@
+{
+ "id": "94a0b2e8-5b39-4904-aa29-54b9ee631e99",
+ "theorem_id": "30eecfad-f491-5501-9759-eedba0f5059e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:30:30.554248+00:00",
+ "updated_at": "2026-12-31T13:15:44.774107+00:00",
+ "accepted_at": "2026-12-29T21:34:34.20748+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $A\\ge1$, $\\gamma\\ge1$, $0<\\delta\\le1/3$, $c>0$ and $s$ satisfying the conclusion of Lemma 6, there are $K\\ge0$ and $x_1$ such that under the hypotheses on $N,w,T,D_0$ (primes of $N$ in $[3,(\\log x)^\\gamma]$, $2w<\\omega(N)$, $D_0\\le d\\le T\\le\\sqrt x$, $d\\le2\\varphi(d)$, $x^{6\\delta}\\le D_0x$, $(s(\\lfloor Tx\\rfloor),N)<s(\\lfloor Tx\\rfloor)/\\log^{2A}x$),\n$$\\sum_{d\\in\\mathcal D}\\sum_{\\substack{q\\le x^\\delta\\2d\\mid q}}E(dx,q)\\le K|\\mathcal D|x\\,\\Phi(x),$$\nwith $\\Phi(x)$ the explicit sum of five terms in the statement.\n\n**Steps.** (1) The constants come from Larsen's Lemma 4 (`LarsenShiftedCarmichael.larsen_lemma_4`), Lemma 5 at exponent $2A$ (`LarsenShiftedCarmichael.larsen_lemma_5`) and `LarsenShiftedCarmichael.p246v_dyadic`. (2) The gcd hypothesis forces $s(\\lfloor Tx\\rfloor)\\ge1$ and, for a multiple $q_1=s m$, $(q_1,d)\\le m(s,N)<q_1/\\log^{2A}x$; so no multiple of $s$ is bad, for every $d$. (3) Each $d$ is bounded by `LarsenShiftedCarmichael.p246v_perd`. (4) The fourth bucket is summed over $d$ first: for a modulus $q_1>E$, at most $L|\\mathcal D|2^{-g}$ divisors are bad (`LarsenShiftedCarmichael.p246v_badcount` with $P=(\\log x)^\\gamma$, $g=(c\\sqrt{\\log x-1}-2A\\log\\log x)/(\\gamma\\log\\log x)$), and the remaining sum over $q_1$ is `p246v_dyadic` on $[D_0x,Tx]$, at most $16C(1+\\log x)^5$.\n\n**Credit.** This is the double-sum estimate $\\sum_d\\sum_q\\ll x|\\mathcal D|\\log^{6-2A}x$ of the proof of Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, pp. 14–16, in the form of the proof of Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (moduli $d\\in[D_0,T]$, bucket 4 over $[xt^{1-\\eta},tx]$). Inputs: Larsen's Lemma 4 (from Vaughan's inequality, the Bombieri–Vinogradov machinery) and Lemma 5 (Siegel–Walfisz), imported as `LarsenShiftedCarmichael.larsen_lemma_4` and `LarsenShiftedCarmichael.larsen_lemma_5`; Lemma 6 as the hypothesis; and `LarsenShiftedCarmichael.p246v_perd`, `LarsenShiftedCarmichael.p246v_badcount`, `LarsenShiftedCarmichael.p246v_dyadic`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_sumbound",
+ "has_solution": true
+}

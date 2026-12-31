@@ -1,0 +1,21 @@
+{
+ "theorem_id": "be4f5b08-e222-5404-8911-0a5ee327f0b5",
+ "theorem_name": "LarsenShiftedCarmichael.larsen_lemma_6",
+ "theorem_title": "Fact F3 (Larsen's Lemma 6): the bound for moduli up to $e^{c\\sqrt{\\log x}}$ outside one exceptional modulus $s(x)$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem larsen_lemma_6 :\n    ∃ c : ℝ, 0 < c ∧ ∃ s : ℕ → ℕ,\n      (∀ A : ℝ, ∀ᶠ x : ℕ in Filter.atTop, Real.log x ^ A < (s x : ℝ)) ∧\n      ∀ x : ℕ, vaughanSum (Real.exp (c * Real.sqrt (Real.log x))) (Real.sqrt x) x (s x)\n          (fun X' => 1 / X') ≤ 1 / Real.exp (c * Real.sqrt (Real.log x)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There are an absolute $c>0$ and integers $s(x)$, one for each natural number $x$, with $s(x)>\\log^Ax$ for every $A$ and all $x$ large in terms of $A$, such that for every $x$\n$$\\sum_{\\substack{q\\le e^{c\\sqrt{\\log x}}\\\\ s(x)\\nmid q}}\\frac{q}{\\varphi(q)}\\ \\sideset{}{^\\star}\\sum_{\\chi\\bmod q}\\ \\max_{\\sqrt x\\le x'\\le x}\\frac{|\\psi'(x',\\chi)|}{x'}\\le\\frac1{e^{c\\sqrt{\\log x}}}.$$\n\n$s(x)$ is the modulus of the possible exceptional character (Landau–Page); its size comes from Siegel's theorem, so it is ineffective.\n\n**Formalization Note** The left side is `vaughanSum (Real.exp (c * √(log x))) (√x) x (s x) (fun X' => 1 / X')`; $s(x)\\nmid q$ is `¬ s x ∣ q` (for $s(x)=0$ no modulus $q\\ge1$ is excluded).",
+ "created_at": "2026-12-26T21:56:59.338571+00:00",
+ "vote_count": 0,
+ "tags": [
+  "analytic-number-theory",
+  "dirichlet-characters",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Fact F3 (taken from Larsen; used in Proposition 6.1); D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, preprint, arXiv:2504.09056v2 (15 October 2025), https://arxiv.org/abs/2504.09056, Lemma 6, pp. 12–13.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d6d29164-ebfb-4efa-a7a8-75ccf2ed7e8e",
+ "theorem_id": "087c3079-9e09-5236-b353-14ec94c18c8c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T18:45:20.262017+00:00",
+ "updated_at": "2026-12-31T13:18:41.417617+00:00",
+ "accepted_at": "2026-12-29T18:46:11.698239+00:00",
+ "vote_count": 0,
+ "explanation": "## Lemma 9.1: a character with a non-real value at the 2-part never takes the value 1 on the pool\n\n**Statement.** Let $L_1,L_2$ be squarefree with every prime factor $\\equiv 3 \\pmod 4$, let $\\ell_0\\ge1$, let $2^v\\,\\|\\,\\ell_0$,\nand let $\\chi$ be a character of $G=(\\mathbb Z/L_1)^\\times\\times(\\mathbb Z/L_2)^\\times\\times\\mathbb Z/\\ell_0$. Let $c\\equiv1 \\pmod{2^v}$ with\n$\\ell_0/2^v\\mid c$ (so $c$ is the element of $\\mathbb Z/\\ell_0$ that generates its 2-Sylow subgroup, and $0$ on the odd part), and put\n$\\zeta=\\chi(1,1,c)$. If $\\zeta^2\\ne1$, then\n$$\\chi(u_1,u_2,1)\\ne1\\qquad\\text{for all units }u_1\\bmod L_1,\\ u_2\\bmod L_2 .$$\n\n**Idea.** Suppose $\\chi(u_1,u_2,1)=1$. Raise $(u_1,u_2,1)$ to the power $2Kc$, where $K=\\prod_{q\\mid L_1L_2}\\frac{q-1}{2}$ is odd.\nFor a prime $q\\equiv3\\pmod4$ we have $q-1\\mid 2K$, so every unit modulo $L_1$ or $L_2$ is killed by $2K$ (Fermat's little theorem\nmodulo each prime, and squarefreeness to pass to $L_i$). Hence $(u_1,u_2,1)^{2Kc}=(1,1,2Kc)=(1,1,c)^{2K}$, and so $\\zeta^{2K}=1$.\nOn the other hand $\\ell_0\\mid 2^{v+1}c$, so $(1,1,c)^{2^{v+1}}=1$ and $\\zeta^{2^{v+1}}=1$. Since $K$ is odd,\n$\\gcd(2K,2^{v+1})=2$, and therefore $\\zeta^2=1$, a contradiction.\n\n**Steps in Lean.**\n1. `units_pow_eq_one_of_primes`: for squarefree $L$ and $N$ divisible by $q-1$ for every prime $q\\mid L$, every unit modulo $L$ has $u^N=1$\n   (integer representative, Fermat modulo each prime via `ZMod.pow_card_sub_one_eq_one`, then `Finset.prod_dvd_of_coprime`).\n2. `odd_prod_half`: $K=\\prod\\frac{q-1}2$ is odd because each factor is odd.\n3. The two power computations in the product group, and `pow_gcd_eq_one` to combine $\\zeta^{2K}=1$ and $\\zeta^{2^{v+1}}=1$.\n\nThe proof does not use the hypothesis $c\\equiv1\\pmod{2^v}$ or $\\ell_0>0$; they are part of the statement because they describe the element $c$.\n\n**Credit.** The statement is Lemma 9.1 of V. Mele, \"Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every\ncompatible progression, and the exponent $1/108$\", preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. The observation that a character whose\n2-part has order greater than $2$ cannot be trivial on the pool is that of Larsen and Wright, used by D. Larsen,\n\"Carmichael numbers in all possible arithmetic progressions\", arXiv:2504.09056v2, in his setting with two moduli. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_1_square_char",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ab1b029f-00ef-5b8b-b8cf-d880c8c0b2da",
+ "theorem_name": "LarsenShiftedCarmichael.p246d_pieces",
+ "theorem_title": "Pieces with at least (1/2 - gamma) J prime factors in a prescribed class",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246d_pieces (ℓ₀ : ℕ) (hℓ₀ : 0 < ℓ₀) (w : ℕ) (hw : ∃ u : ℕ, w ≡ 2 * u [MOD ℓ₀])\n    (γ : ℝ) (hγ : 0 < γ) :\n    ∃ l₀ : ℕ, ∀ (Q₁ Q₂ P : Finset ℕ),\n      (∀ q ∈ Q₁ ∪ Q₂, q.Prime ∧ Odd ((q - 1) / 2) ∧ Nat.Coprime ((q - 1) / 2) ℓ₀) →\n      Disjoint Q₁ Q₂ → (∀ q₁ ∈ Q₁, ∀ q₂ ∈ Q₂, Nat.Coprime ((q₁ - 1) / 2) ((q₂ - 1) / 2)) →\n      l₀ ≤ carLam (∏ q ∈ Q₁ ∪ Q₂, q) →\n      Real.log ((∏ q ∈ Q₁ ∪ Q₂, q : ℕ) : ℝ) ≤ (carLam (∏ q ∈ Q₁ ∪ Q₂, q) : ℝ) / (4 * ℓ₀) →\n      P.card = carLam (∏ q ∈ Q₁ ∪ Q₂, q) ^ 10 → (∀ p ∈ P, p.Prime ∧ Nat.Coprime p (∏ q ∈ Q₁ ∪ Q₂, q)) →\n      (∀ χ : DirichletCharacter ℂ (∏ q ∈ Q₂, q), χ ≠ 1 → Odd (orderOf χ) →\n          (((P.filter fun p : ℕ => χ (p : ZMod (∏ q ∈ Q₂, q)) = 1).card : ℕ) : ℝ) ≤ (P.card : ℝ) / 2) →\n      ∀ sq : ℕ, IsSquare (sq : ZMod (∏ q ∈ Q₂, q)) → Nat.Coprime sq (∏ q ∈ Q₂, q) →\n        ∃ A ∈ P.powerset, (1 / 2 - γ) * (P.card : ℝ) ≤ (A.card : ℝ) ∧ A.card ≡ w [MOD ℓ₀] ∧\n          (∏ p ∈ A, p) ≡ 1 [MOD ∏ q ∈ Q₁, q] ∧ (∏ p ∈ A, p) ≡ sq [MOD ∏ q ∈ Q₂, q] := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "In the setting and under the hypotheses of the counting statement for products of pool primes in a prescribed class (Larsen's Proposition 4: $\\ell_0\\ge1$, $w\\equiv2u\\pmod{\\ell_0}$, moduli $Q_1,Q_2$, $\\lambda=\\lambda(L)$, $|P|=\\lambda^{10}$, and at most half of $P$ in the kernel of any non-trivial odd-order character mod $L_2$), let $\\gamma>0$. Then there is $l_0$ such that, if $\\lambda\\ge l_0$ and the other hypotheses hold, for every square $\\mathrm{sq}$ modulo $L_2$ prime to $L_2$ there is a subset $A\\subseteq P$ with at least $(\\frac12-\\gamma)|P|$ elements and\n$$|A|\\equiv w\\ (\\ell_0),\\qquad\\prod_{p\\in A}p\\equiv1\\ (L_1),\\qquad\\prod_{p\\in A}p\\equiv\\mathrm{sq}\\ (L_2).$$\n(The product of the primes of $A$ is the divisor $\\Pi$ of $\\prod_{p\\in P}p$ chosen in the remark after Fact P4 of the manuscript: there are so many divisors with the prescribed residues that one has $(\\frac12-o(1))J$ prime factors.)",
+ "created_at": "2026-12-30T01:43:51.765194+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246d_pool`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

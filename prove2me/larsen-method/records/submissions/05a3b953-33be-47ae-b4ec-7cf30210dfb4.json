@@ -1,0 +1,15 @@
+{
+ "id": "05a3b953-33be-47ae-b4ec-7cf30210dfb4",
+ "theorem_id": "48cf4693-fe0a-5bed-a6c4-884252d5b91b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T10:51:38.25164+00:00",
+ "updated_at": "2026-12-31T13:12:02.889696+00:00",
+ "accepted_at": "2026-12-30T10:58:02.413625+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ be a number field of degree $n\\ge2$, $\\gamma=\\Gamma_{\\mathbb R}^{r_1}\\Gamma_{\\mathbb C}^{r_2}$, $\\mu=-\\frac12-\\frac1{2n}$ and $G(s)=\\gamma(1-s)/(\\gamma(s)\\prod_{j=0}^n(s+j))$. Then $|G(\\mu+it)|\\le(n+1)^{6(n+1)}$ for $|t|\\le4(n+1)^2$.\n\n**Idea.** The reflected form of the gamma quotient has $\\Gamma(s+2)$ with real part in $[\\frac54,\\frac32)$, where explicit lower bounds for $|\\Gamma|$ hold both away from and near the real axis.\n\n**Steps.**\n1. By `p246t_refl` ($m=2$), $|G|^2|P|^2D=|e^{nLs}|^2|s(s+1)|^{2n}$, with $D$ as in `p246t_kmod`, $|e^{nLs}|\\le1$, $P=\\prod_{j\\le n}(s+j)$.\n2. *$|t|\\ge\\frac12$.* As in `p246i_stirmu`: `p246t_kmod` (a) gives $|G|^2|t|\\le3\\cdot18^ne^{3/t^2}$, so $|G|^2\\le6\\cdot18^ne^{12}$.\n3. *$|t|\\le\\frac12$.* `p246t_kmod` (b) gives $1\\le400^n4^{r_1}D$; also $|s(s+1)|^2\\le1$ and $\\prod_{2\\le j\\le n}|s+j|^2\\ge1$. So $|G|^2\\le400^n4^{r_1}\\le1600^n$.\n4. Both bounds are at most $3^{12(n+1)}\\le\\bigl((n+1)^{6(n+1)}\\bigr)^2$ (using $e^{12}\\le3^{12}$).\n\n**Credit.** Stirling's formula for the gamma function in explicit form (through `p246t_kmod`, `p246t_gamlow` and the platform theorem `Zeta23.StirlingVert.digamma_stirling` of the Zeta23 Lean project, zeta-23-lean) and Euler's reflection formula (`p246t_refl`), as used in Landau's method for the ideal count (Landau; Sunley; E. S. Lee, arXiv:2203.00389v2). It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_koscmu`, toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_gsmallmu",
+ "has_solution": true
+}

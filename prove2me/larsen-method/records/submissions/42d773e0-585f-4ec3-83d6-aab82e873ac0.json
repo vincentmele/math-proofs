@@ -1,0 +1,15 @@
+{
+ "id": "42d773e0-585f-4ec3-83d6-aab82e873ac0",
+ "theorem_id": "a19f8c73-7e9c-5583-b51a-c7305671bc91",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T03:03:13.930386+00:00",
+ "updated_at": "2026-12-31T13:13:28.529271+00:00",
+ "accepted_at": "2026-12-31T03:07:22.223993+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** The reduction at $3$ and $4$ for $a=1$ needs at most one prime: if the class of $r\\bmod m$ is fixed modulo $3$ and $4$ with opposite signs, add $p\\equiv5\\pmod{24}$ when the progression does not force $n\\not\\equiv b\\pmod4$, and $p\\equiv7\\pmod{36}$ otherwise; in the remaining case compatibility itself gives (★).\n\n**Steps.** (1) The local facts (child `p246b_ab1_resid`); write $A_3(x)$, $A_4(y)$ for \"the class is $\\equiv x\\pmod3$, $\\equiv y\\pmod4$ wherever it is fixed\". Values $x\\in\\{1,2\\}$, $y\\in\\{1,3\\}$ with $A_3(x)$, $A_4(y)$ always exist. (2) If $A_3(1)\\wedge A_4(1)$ or $A_3(2)\\wedge A_4(3)$: no prime, $e=1$ or $11$. (3) Otherwise, if $4\\nmid m$ or $r\\equiv b\\pmod4$: the class modulo $4$ is $y\\equiv bg$, and $A_3$ holds for the value with the other sign; $p\\equiv5\\pmod{24}$, $\\equiv2$ modulo the primes $\\ge5$ of $mb$, flips the class modulo $3$ ($p\\equiv2$) and fixes it modulo $4$ ($4\\,\\|\\,p-1$, $p\\equiv1\\pmod4$). (4) If $4\\mid m$, $r\\not\\equiv b\\pmod4$, and $3\\nmid b$ with $r\\equiv b\\pmod3$ when $3\\mid m$: the class modulo $3$ is $x\\equiv bg$ and $p\\equiv7\\pmod{36}$ flips it modulo $4$ ($p\\equiv3\\pmod 4$, $\\gcd(\\cdot,p-1)\\mid6$). (5) If both $n\\not\\equiv b\\pmod4$ and $n\\not\\equiv b\\pmod3$ are forced, $\\lambda_1(g)$ is prime to $12$ and (C3) gives $\\rho\\equiv\\pm1\\pmod{12}$, so (★) holds already. The final step (child `p246b_ab1_final`) gives compatibility and the class.\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_red_plus",
+ "has_solution": true
+}

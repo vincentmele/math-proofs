@@ -1,0 +1,20 @@
+{
+ "theorem_id": "f523b9f6-e84f-50fd-9df2-d1b472a24584",
+ "theorem_name": "LarsenShiftedCarmichael.p246x_tail",
+ "theorem_title": "Few random J-subsets meet a dense set in fewer than m points",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246x_tail {ι : Type} (P S : Finset ι) (J m : ℕ) (hmJ : m ≤ J) :\n    (((P.powersetCard J).filter fun P₀ => (P₀ ∩ S).card < m).card : ℝ) ≤\n      (J.choose m : ℝ) * (((P \\ S).card : ℝ) / P.card) ^ (J - m) * ((P.powersetCard J).card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $P$ and $S$ be finite sets and let $m\\le J$. Then the number of $J$-element subsets $P_0\\subseteq P$ with $|P_0\\cap S|<m$ is at most\n$$\\binom{J}{m}\\Bigl(\\frac{|P\\setminus S|}{|P|}\\Bigr)^{J-m}\\binom{|P|}{J}.$$\n(Each such $P_0$ contains a $(J-m)$-element subset of $P\\setminus S$; count the pairs and use $\\binom{n}{J}\\binom{J}{k}=\\binom nk\\binom{n-k}{J-k}$ and $\\binom fk\\le (f/n)^k\\binom nk$ for $f\\le n$.)",
+ "created_at": "2026-12-30T00:31:48.495893+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246x_f12a`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

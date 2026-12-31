@@ -1,0 +1,21 @@
+{
+ "theorem_id": "d9621c19-2251-5251-ae61-0fc154899a46",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_4_9_count",
+ "theorem_title": "Lemma 4.9 (Lemma 15 as a count), abstract form: almost all $J'$-subsets of the pool have many subproducts equal to $g$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem lemma_4_9_count {G₁ G₂ G₃ H : Type} [CommGroup G₁] [CommGroup G₂] [CommGroup G₃] [CommGroup H]\n    [Fintype G₁] [Fintype G₂] [Fintype G₃] [Fintype H] {ι : Type} (P : Finset ι)\n    (a : ι → G₁ × G₂ × G₃ × H) (lam : ℝ) (hlam : 2 ≤ lam) (J J' : ℕ) (hJ : (J : ℝ) = lam ^ 10)\n    (hJJ' : J ≤ J') (hJ'P : J' ≤ P.card) (g : G₁ × G₂ × G₃ × H) (hg : g.1 = 1 ∧ g.2.2.2 = 1)\n    (𝔊 : Finset (Finset ι)) (hsub : ∀ P₀ ∈ 𝔊, P₀ ⊆ P ∧ P₀.card = J) (δ : ℝ)\n    (hcard : (1 - δ) * ((P.powersetCard J).card : ℝ) ≤ (𝔊.card : ℝ))\n    (hL15 : ∀ P₀ ∈ 𝔊, ∀ χ : (G₁ × G₂ × G₃ × H) →* ℂ, (∃ x : G₂, χ (1, x, 1, 1) ≠ 1) →\n      ∏ p ∈ P₀, ‖1 + χ (a p)‖ / 2 ≤ Real.exp (-lam ^ 5))\n    (hF : ∀ χ : (G₁ × G₂ × G₃ × H) →* ℂ, (∀ x : G₂, χ (1, x, 1, 1) = 1) → (∃ x : G₃, χ (1, 1, x, 1) ≠ 1) →\n      ∀ p ∈ P, ‖1 + χ (a p)‖ / 2 ≤ Real.cos (1 / (2 * lam ^ 2)))\n    (hM2 : ∀ (m : ℕ) (b : Fin m → G₁ × H), 2 * lam ^ 2 ≤ (m : ℝ) →\n      (2 : ℝ) ^ m / (m : ℝ) ^ (lam ^ 2 + 1) ≤\n        (((Finset.univ : Finset (Fin m)).powerset.filter fun T => ∏ i ∈ T, b i = 1).card : ℝ)) :\n    (((P.powersetCard J').filter fun Ps =>\n        (Finset.card (Finset.univ : Finset G₂) * Finset.card (Finset.univ : Finset G₃) : ℝ)⁻¹ *\n            ((2 : ℝ) ^ J' / (J' : ℝ) ^ (lam ^ 2 + 1)) -\n          (2 : ℝ) ^ J' * (Real.exp (-lam ^ 5) + Real.cos (1 / (2 * lam ^ 2)) ^ J') >\n        (((Ps.powerset.filter fun T => ∏ p ∈ T, a p = g).card : ℕ) : ℝ)).card : ℝ) ≤\n      δ * ((P.powersetCard J').card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $G=G_1\\times G_2\\times G_3\\times H$ be finite abelian, $a$ a map from a finite pool $P$ to $G$, $\\lambda\\ge2$, $J=\\lambda^{10}\\le J'\\le|P|$, and $g\\in G$ with trivial $G_1$- and $H$-components. Suppose (L15) a family $\\mathfrak G$ of $J$-subsets of $P$, of proportion at least $1-\\delta$, has $\\prod_{p\\in P_0}|1+\\chi(a(p))|/2\\le e^{-\\lambda^5}$ for every $P_0\\in\\mathfrak G$ and every character $\\chi$ non-trivial on $G_2$; (F) $|1+\\chi(a(p))|/2\\le\\cos(1/(2\\lambda^2))$ for every $p\\in P$ and every $\\chi$ trivial on $G_2$ and not on $G_3$; (M2) every sequence of $m\\ge2\\lambda^2$ elements of $G_1\\times H$ has at least $2^mm^{-\\lambda^2-1}$ subsequences with product $1$. Then at most $\\delta\\binom{|P|}{J'}$ of the $J'$-subsets $P^*\\subseteq P$ have $$N_g(P^*)<\\frac{2^{J'}J'^{-\\lambda^2-1}}{|G_2||G_3|}-2^{J'}\\bigl(e^{-\\lambda^5}+\\cos(\\tfrac1{2\\lambda^2})^{J'}\\bigr),$$ where $N_g(P^*)$ counts the $T\\subseteq P^*$ with $\\prod_{p\\in T}a(p)=g$.\n\n**Formalization Note** The three inputs of the source's proof are hypotheses: (L15) is Fact F12(a), (F) is derived in the source from the $G_3$-component of the pool primes, (M2) is Lemma 4.8. \"All but $o(\\binom{n'}{J'})$\" is the case $\\delta=o(1)$.",
+ "created_at": "2026-12-29T18:20:50.615638+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 4.9 (proof in Section 4.6).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "63151bae-0b6d-4231-a230-fb8e50160fd9",
+ "theorem_id": "c7369ab0-756e-51ad-8e3a-990c4d7067a0",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:26:43.128746+00:00",
+ "updated_at": "2026-12-31T13:14:22.181685+00:00",
+ "accepted_at": "2026-12-29T23:27:24.925781+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $v\\ne1$ be squarefree and $8v\\mid W$. There is $E$ such that for every integer $T\\ge3$,\n$$\\sum_{\\ell\\le T,\\ \\ell\\nmid W,\\ (v/\\ell)=1}\\frac1\\ell\\le\\frac12\\log\\log T+E .$$\n\n**Idea and steps.** The indicator of $(v/\\ell)=1$ for $\\ell\\nmid W$ is $\\frac12(1+(v/\\ell))$, and it is at most $\\frac12(1+c_\\ell)$ for every prime $\\ell$ ($c_\\ell=0$ for $\\ell\\mid W$). So the sum is at most $\\frac12\\sum_{\\ell\\le T}1/\\ell+\\frac12\\sum_{2<k\\le T}c_k/k$. Mertens' second theorem bounds the first sum by $\\log\\log T+M+C/\\log2$; partial summation (`p246s_abel` with `p246s_chi_count`) bounds the second by $K_A/\\log2$ ($c_0=c_1=c_2=0$ as $2\\mid W$).\n\n**Imported.** `MertensTheorems.mertens_second` (public, Proved), the children `p246s_chi_count`, `p246s_abel`.\n\n**Credit.** This is part of the proof of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). That lemma replaces the large-sieve step of Larsen's Lemma 18 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 50) by H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1), at the level of distribution given by the Bombieri--Vinogradov theorem, and removes the survivors with two large prime factors by the upper bound for prime pairs of H. Halberstam and H.-E. Richert (*Sieve Methods*, Theorem 3.12). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246s_split_recip",
+ "has_solution": true
+}

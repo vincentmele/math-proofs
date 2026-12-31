@@ -1,0 +1,20 @@
+{
+ "theorem_id": "c02efbe7-0968-573c-a439-60af8a80fe4b",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_numscale",
+ "theorem_title": "The size bounds of the scales, for large y",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246f_numscale (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 1000) (H : ℕ) :\n    ∃ y₀ : ℝ, ∀ y : ℝ, y₀ ≤ y → ∀ (w : ℕ) (t x : ℝ), w = ⌊y ^ (1 / 6 - 2 * ι + ι * (1 / 18 - 3 * ι))⌋₊ → t = y ^ w → x = t ^ (1 / (1 / 5 - 5 * ι)) →\n      ∀ (lam L k₁ k₂ C₁ C₂ A₁ A₂ : ℕ), y ^ (1 / 6 - 2 * ι) / (7 * Real.log y ^ 20) ≤ Real.log lam →\n      Real.log lam ≤ Real.log 2 + 30 * y ^ (1 / 6 - 2 * ι) * Real.log y →\n      (Real.log ((L : ℕ) : ℝ) ≤ y ^ (1 / 6 - 2 * ι + (1 / 18 - 3 * ι))) → 1 ≤ L → 0 < k₁ → (k₁ : ℝ) ≤ x →\n      ((y ^ (1 / 6 - 2 * ι + (1 / 18 - 3 * ι)) / Real.log y ^ 21) / w) ^ w ≤ (C₁ : ℝ) * (Real.log x * Real.log (Real.log x)) →\n      Real.log (C₁ : ℝ) ≤ y → A₁ ≤ H * lam ^ 10 → A₁ ≤ C₁ →\n      (Real.log ((L : ℕ) : ℝ) ≤ y ^ (1 / 6 - 2 * ι + (1 / 18 - 3 * ι))) → 1 ≤ L → 0 < k₂ → (k₂ : ℝ) ≤ x →\n      ((y ^ (1 / 6 - 2 * ι + (1 / 18 - 3 * ι)) / Real.log y ^ 21) / w) ^ w ≤ (C₂ : ℝ) * (Real.log x * Real.log (Real.log x)) →\n      Real.log (C₂ : ℝ) ≤ y → A₂ ≤ H * lam ^ 10 → A₂ ≤ C₂ →\n      y ≤ ((lam ^ 10 : ℕ) : ℝ) ∧ 2 ≤ ⌊y⌋₊ ^ w * ⌊x⌋₊ + 1 ∧\n      Real.log ((⌊y⌋₊ ^ w * ⌊x⌋₊ + 1 : ℕ) : ℝ) ≤ 7 * y ^ (1 / 6 - 2 * ι + ι * (1 / 18 - 3 * ι)) * Real.log y ∧\n      Real.log ((lam ^ 10 : ℕ) : ℝ) ≤ 400 * y ^ (1 / 6 - 2 * ι) * Real.log y ∧\n      y ^ (1 / 6 - 2 * ι + ι * (1 / 18 - 3 * ι)) * Real.log y / 100 ≤ Real.log ((min (C₁ - A₁) (C₂ - A₂) : ℕ) : ℝ) ∧\n      Real.log ((min (C₁ - A₁) (C₂ - A₂) : ℕ) : ℝ) ≤ y := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The scales of the construction.** Fix $0<\\iota\\le\\frac1{1000}$ and $H$. For every large $y$ and all naturals with the bounds of the configuration for both pools: $y\\le\\lambda^{10}$, $P=\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1\\ge2$, $\\log P\\le7y^{\\theta'}\\log y$, $\\log\\lambda^{10}\\le400y^{\\theta}\\log y$, and $N=\\min(C_1-A_1,C_2-A_2)$ satisfies $y^{\\theta'}\\log y/100\\le\\log N\\le y$.",
+ "created_at": "2026-12-30T04:50:50.341504+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_at_scale`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

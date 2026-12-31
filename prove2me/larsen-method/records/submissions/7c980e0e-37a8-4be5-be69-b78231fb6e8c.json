@@ -1,0 +1,15 @@
+{
+ "id": "7c980e0e-37a8-4be5-be69-b78231fb6e8c",
+ "theorem_id": "c1603faf-b73f-5ad5-9c39-c78587f20699",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:23:06.410605+00:00",
+ "updated_at": "2026-12-31T13:15:05.749491+00:00",
+ "accepted_at": "2026-12-29T23:24:03.200624+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $W$ be even, $c$ prime to $W$, and $x,z$ real. There are a sieve problem $S$ (Mathlib's `BoundingSieve`) and classes $j_q$ prime to $q$ such that: the sifting primes of $S$ are primes $\\ell<z$ with $\\ell\\nmid W$ and $(v/\\ell)=-1$, with density $\\nu(\\ell)=1/(\\ell-1)$; the total mass is $\\mathrm{Li}(x)/\\varphi(W)$; for $d\\mid P$ the remainder is $|R_d|=|\\pi(x;dW,j_{dW})-\\mathrm{Li}(x)/\\varphi(dW)|$; and the sifted sum is the number of primes $p\\le x$, $p\\equiv c\\pmod W$, such that every prime $\\ell\\mid(p-1)/2$ with $\\ell\\nmid W$ and $(v/\\ell)=-1$ is at least $z$.\n\n**Construction.** This is the sieve set-up of the manuscript's proof: support $\\{(p-1)/2:\\ p\\le x,\\ p\\equiv c\\ (W)\\}$, weights $1$, $P$ the product of the primes $\\ell<z$ with $\\ell\\nmid W$, $(v/\\ell)=-1$, and $\\nu$ the multiplicative function with $\\nu(\\ell)=1/(\\ell-1)$, so $\\nu(d)=1/\\varphi(d)$ for $d\\mid P$ (the mission's `p246g_l2_phi_facts`).\n\n**Steps.**\n1. $p\\mapsto(p-1)/2$ is injective on the primes $p\\equiv c$ ($p$ is odd as $c$ is odd and $W$ even).\n2. For $d\\mid P$ ($d$ odd, prime to $W$): $d\\mid(p-1)/2\\iff p\\equiv1\\pmod d$, and with $j_{dW}$ the class $\\equiv c\\ (W)$, $\\equiv1\\ (d)$ given by the Chinese remainder theorem, $p\\equiv c\\ (W)\\wedge p\\equiv1\\ (d)\\iff p\\equiv j_{dW}\\pmod{dW}$. So $|\\mathcal A_d|=\\pi(x;dW,j_{dW})$ and $R_d=\\pi(x;dW,j_{dW})-\\mathrm{Li}(x)/(\\varphi(d)\\varphi(W))$, with $\\varphi(d)\\varphi(W)=\\varphi(dW)$.\n3. $(P,n)=1$ exactly when no sifting prime divides $n$; a prime $\\ell<z$ with $\\ell\\nmid W$, $(v/\\ell)=-1$ is a sifting prime.\n\n**Imported.** The mission's Proved child `p246g_l2_phi_facts` (Mathlib only).\n\n**Credit.** This is part of the proof of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). That lemma replaces the large-sieve step of Larsen's Lemma 18 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 50) by H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1), at the level of distribution given by the Bombieri--Vinogradov theorem, and removes the survivors with two large prime factors by the upper bound for prime pairs of H. Halberstam and H.-E. Richert (*Sieve Methods*, Theorem 3.12). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246s_sieve",
+ "has_solution": true
+}

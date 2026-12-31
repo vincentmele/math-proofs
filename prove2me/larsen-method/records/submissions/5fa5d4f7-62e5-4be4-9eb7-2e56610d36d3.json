@@ -1,0 +1,15 @@
+{
+ "id": "5fa5d4f7-62e5-4be4-9eb7-2e56610d36d3",
+ "theorem_id": "a68af6b3-15d8-542a-8cc0-86f7e1df83e0",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:28:19.470487+00:00",
+ "updated_at": "2026-12-31T13:14:15.931532+00:00",
+ "accepted_at": "2026-12-29T21:29:56.565805+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** One modulus $d$ (odd, $D_0\\le d\\le T\\le\\sqrt x$, $d\\le2\\varphi(d)$, $x^{6\\delta}\\le D_0x$, $x\\ge16$), given Lemma 4 with constant $C_4$, Lemma 5 with exponent $2A$ and constant $C_5$, the conclusion `hs` of Lemma 6, and the condition that no multiple of $s(\\lfloor Tx\\rfloor)$ has $(q_1,2d)>2q_1/\\log^{2A}x$: the sum $\\sum_{q\\le x^\\delta,2d\\mid q}E(dx,q)$ is at most $x\\,\\Psi(x)$ (an explicit function of $x$, $c$, $C_4$, $C_5$, $\\delta$) plus $24(1+\\log x)^2x$ times the part of the fourth bucket that belongs to $d$, written with the weight $1/\\max(X',D_0x)$.\n\n**Steps.** (1) `LarsenShiftedCarmichael.p246v_reduction` at $Q=x^\\delta$, $X=dx$; then `LarsenShiftedCarmichael.p246v_split` with $L=\\log^{2A}x$, $E=e^{c\\sqrt{\\log\\lfloor Tx\\rfloor}}$. (2) Bucket 1 ($q_1\\le L\\le\\log^{2A}(dx)$): Lemma 5 at the scale $dx$ gives $C_5dx/L$. (3) Bucket 2: for a non-principal primitive $\\chi$, $\\psi'(X',\\chi)$ depends on $\\lfloor X'\\rfloor\\le\\lfloor Tx\\rfloor$; above $\\sqrt{\\lfloor Tx\\rfloor}$ we use $|\\psi'(k)|\\le k\\cdot\\sup|\\psi'|/X'$ and the hypothesis `hs` (Lemma 6), below it the bound $|\\psi(k,\\chi)|\\le\\psi(k)\\le6k$; this gives $dx/E+6\\sqrt{\\lfloor Tx\\rfloor}E^2$. (4) Bucket 3: the moduli $q_1\\le x^\\delta\\le(dx)^{1/6}$ (since $x^{6\\delta}\\le D_0x\\le dx$), so Lemma 4 at $dx$ gives $C_4dx\\log^4(dx)$, divided by $L$. (5) Bucket 4: $\\sup_{X'\\le dx}|\\psi'|\\le dx\\sup_{X'\\le Tx}|\\psi'(X')|/\\max(X',D_0x)$. (6) Size bounds: $\\log(dx)\\le2\\log x$, $\\lfloor Tx\\rfloor\\ge x-1$, $\\sqrt{\\lfloor Tx\\rfloor}\\le x^{3/4}$.\n\n**Credit.** This is the proof of Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, pp. 14–16, for one $d$, with the lower bound $d\\ge D_0$ and the scale $dx$ as in the proof of Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (buckets 1–3). Inputs: Larsen's Lemmas 4 and 5 (Vaughan's inequality; Siegel–Walfisz) as hypotheses, Lemma 6 as the hypothesis `hs`, and the imported `LarsenShiftedCarmichael.p246v_reduction`, `LarsenShiftedCarmichael.p246v_split`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_perd",
+ "has_solution": true
+}

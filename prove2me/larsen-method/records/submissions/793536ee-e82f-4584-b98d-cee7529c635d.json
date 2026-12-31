@@ -1,0 +1,15 @@
+{
+ "id": "793536ee-e82f-4584-b98d-cee7529c635d",
+ "theorem_id": "86fb8a9e-74c0-599c-ac9d-7fe5f63b742d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:47:31.453097+00:00",
+ "updated_at": "2026-12-31T13:14:52.486548+00:00",
+ "accepted_at": "2026-12-31T02:50:14.746799+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** A square witness (or an odd-order witness) $M$ gives more than $x^{1/108-\\varepsilon}$ $(a,b)$-Carmichael numbers $n\\le x$, prime to $2b$, with $n\\equiv r\\pmod m$ and $M\\mid n$.\n\n**Steps.** (1) Let $t$ solve the system, $Q=\\operatorname{lcm}(\\lambda_a(M),m/g)$, and $s^2\\equiv t\\pmod Q$ (for an odd-order $t$ take $s=t^{(o+1)/2}$). By the Chinese remainder theorem choose a root $a_0\\equiv a+2\\pmod 4$ that is $\\not\\equiv a$ modulo every odd prime of $q_0=\\operatorname{lcm}(4,Q)$, so $\\gcd(a_0-a,q_0)=2$; put $\\ell_0=\\operatorname{lcm}(2,\\operatorname{ord}_{q_0}a_0)$. (2) Apply the seed count (Proposition 4.1 with these $a,b,M,q_0,a_0,\\ell_0$); the hypotheses follow from the witness conditions ($\\gcd(b,M)=1$, $bM\\notin E$, $q_0$ even). It gives more than $(x/M)^{1/108-\\varepsilon}$ seeds $\\Pi\\le x/M$. (3) For $\\omega(\\Pi)\\equiv2\\pmod{\\ell_0}$, $\\Pi\\equiv a_0^2\\equiv t\\pmod Q$. Discarding $\\Pi=1$, $n=M\\Pi$ is squarefree, composite, prime to $2b$, $n\\equiv b\\pmod{\\lambda_a(M)}$ and $n\\equiv r\\pmod m$, and $p-a\\mid n-b$ for $p\\mid\\Pi$ by the seed property; $n\\ne b$ since $\\Pi$ is prime to $b$ and $\\Pi>1$. The map $\\Pi\\mapsto M\\Pi$ is injective.\n\n**Credit.** The notion of compatibility, the witness idea and the necessity argument are those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (compatibility on p. 5, necessity on p. 48), here for $(a,b)$-Carmichael numbers with $a=\\pm1$ and $b$ odd, where $p-a\\mid n-b$ for every prime $p\\mid n$. For $a=-1$ these are the numbers that go back to É. Lucas (Lucas–Carmichael numbers); for $a=1$, Carmichael's numbers. Dirichlet's theorem on primes in arithmetic progressions and the Chinese remainder theorem are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.ab_witness",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "939ea51e-76cf-5a17-aaaf-6b3936d2b4c9",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_sizes_lam",
+ "theorem_title": "Numerical conditions on lambda(L), L and the pool size, for large y",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246f_sizes_lam (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 1000) (ℓ₀ n Hmax l₀ : ℕ)\n    (hℓ₀ : 0 < ℓ₀) (hn : 200 ≤ n) :\n    ∃ y₀ : ℝ, ∀ y : ℝ, y₀ ≤ y → ∀ (w : ℕ) (t x : ℝ),\n      w = ⌊y ^ (1 / 6 - 2 * ι + ι * (1 / 18 - 3 * ι))⌋₊ → t = y ^ w → x = t ^ (1 / (1 / 5 - 5 * ι)) →\n      ∀ (lam L Cc : ℕ), y ^ (1 / 6 - 2 * ι) / (7 * Real.log y ^ 20) ≤ Real.log lam →\n        Real.log lam ≤ Real.log 2 + 30 * y ^ (1 / 6 - 2 * ι) * Real.log y →\n        Real.log (L : ℝ) ≤ y ^ (1 / 6 - 2 * ι + (1 / 18 - 3 * ι)) → 1 ≤ L →\n        ((y ^ (1 / 6 - 2 * ι + (1 / 18 - 3 * ι)) / Real.log y ^ 21) / w) ^ w ≤ (Cc : ℝ) * (Real.log x * Real.log (Real.log x)) →\n        2 ≤ lam ∧ ((lam * ℓ₀ : ℕ) : ℝ) * (2 + Real.log ((L * ℓ₀ : ℕ) : ℝ)) ≤ (lam : ℝ) ^ 2 ∧\n        ⌈((lam ^ 10 : ℕ) : ℝ) / 2⌉₊ + lam ^ 2 ≤ lam ^ 10 ∧ l₀ ≤ lam ∧\n        Real.log (L : ℝ) ≤ (lam : ℝ) / (4 * ℓ₀) ∧ lam ^ 10 ≤ Cc ∧ x ^ ((1 : ℝ) / 200) ≤ (Cc : ℝ) ∧\n        Hmax ^ 2 * (lam ^ 10) ^ 4 < Cc ∧ n ≤ Cc ∧ x ≤ (Cc.choose n : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Numerical conditions on $\\lambda(L)$, $L$ and the pool size.** Fix $0<\\iota\\le\\frac1{1000}$, $\\ell_0\\ge1$, $n\\ge200$, $H$, $l_0$. For every large $y$ (with $w,t,x$ as in the source) and all naturals $\\lambda$, $L\\ge1$, $C$ with $y^{\\theta}/(7\\log^{20}y)\\le\\log\\lambda\\le\\log2+30y^{\\theta}\\log y$, $\\log L\\le y^{\\theta+\\rho}$ and $((y^{\\theta+\\rho}/\\log^{21}y)/w)^w\\le C\\log x\\log\\log x$: $\\lambda\\ge2$, $\\lambda\\ell_0(2+\\log(L\\ell_0))\\le\\lambda^2$, $\\lceil\\lambda^{10}/2\\rceil+\\lambda^2\\le\\lambda^{10}$, $l_0\\le\\lambda$, $\\log L\\le\\lambda/(4\\ell_0)$, $\\lambda^{10}\\le C$, $x^{1/200}\\le C$, $H^2\\lambda^{40}<C$, $n\\le C$ and $x\\le\\binom Cn$.",
+ "created_at": "2026-12-30T05:03:09.908326+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_sizes_cfg`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

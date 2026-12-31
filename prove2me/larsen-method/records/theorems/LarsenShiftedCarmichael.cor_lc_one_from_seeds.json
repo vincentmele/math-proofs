@@ -1,0 +1,21 @@
+{
+ "theorem_id": "adb99a18-473f-5dfb-8d41-45fd2313fa52",
+ "theorem_name": "LarsenShiftedCarmichael.cor_lc_one_from_seeds",
+ "theorem_title": "One Lucas–Carmichael number in a progression gives many, from Proposition 4.1",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem cor_lc_one_from_seeds (hS : SeedProperty (1 / 108)) :\n    (∀ (m : ℕ), 0 < m → ∀ (r : ℤ),\n      (∃ n₁ : ℕ, ABCarmichael.IsABCarmichael (-1) (-1) n₁ ∧ (n₁ : ℤ) ≡ r [ZMOD m]) →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) < (lcCountAP r m x : ℝ)) ∧\n    (∀ (d n₁ : ℕ), 0 < d → ABCarmichael.IsABCarmichael (-1) (-1) n₁ → d ∣ n₁ →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) < (lcCountAP 0 d x : ℝ)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Assume Proposition 4.1 with the exponent $1/108$. Then (a) for every progression $r\\bmod m$ ($m\\ge1$) that contains a Lucas–Carmichael number and every $\\varepsilon>0$, $$\\#\\{n\\le x:\\ n\\text{ a Lucas–Carmichael number},\\ n\\equiv r\\ (\\mathrm{mod}\\ m)\\}>x^{1/108-\\varepsilon}$$ for every large $x$; (b) every positive divisor $d$ of a Lucas–Carmichael number divides more than $x^{1/108-\\varepsilon}$ Lucas–Carmichael numbers $n\\le x$, for every large $x$.\n\n**Formalization Note** The hypothesis is the mission's `SeedProperty (1 / 108)`. Counts are `lcCountAP r m x` and `lcCountAP 0 d x` of the bundle `Def_LarsenShiftedCarmichaelLC` (Lucas–Carmichael numbers $n\\le x$ with $n\\equiv r\\pmod m$).",
+ "created_at": "2026-12-30T18:58:51.210053+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelLC",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the corollary on one Lucas–Carmichael number in a progression, part of the extension of Theorem 1.6 (b) to every progression that the local conditions allow.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

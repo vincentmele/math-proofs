@@ -1,0 +1,15 @@
+{
+ "id": "ae76bd85-66c1-417d-8288-9681b38d1d38",
+ "theorem_id": "b77a2762-90b7-55b4-b4e7-dd2177712028",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T03:12:19.894933+00:00",
+ "updated_at": "2026-12-31T13:16:28.994936+00:00",
+ "accepted_at": "2026-12-30T03:16:10.489494+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $x\\ge8$, $z\\ge1$, $t,j,J\\in\\mathbb N$, $j\\ge1$, $4j\\le J^2$. Let $\\mathfrak B$ be a finite set of odd squarefree integers at most $M$ with weights $w_B\\ge0$ of total $W>0$ and effective size $R$ ($R\\sum w_B^2\\le W^2$). Let $\\mathcal Q$ be a set of odd $q$ with $z<q\\le x$, $\\Omega(q)\\le t$, such that for each $q$ the $B$ with $(B/q)\\ne1$ carry weight at most $W/J^2$. Assume $M^4\\le(z/2)^j$, $32\\bigl(j\\log^3x\\,(jt+1)^t\\bigr)^j<M^2$ and $16\\bigl(2j\\log^3x\\,(jt+1)^t\\bigr)^j<R$. Then at most $x/\\log^2x$ integers $k\\le x$ with $k\\equiv2\\pmod 4$ are divisible by an element of $\\mathcal Q$.\n\n**Idea.** If many $k$ had such a divisor, many $q$ would lie in one dyadic range, and the amplification bound for $j$-fold products of such $q$ would be violated.\n\n**Steps.** (1) An odd $q$ has at most $x/(2q)$ multiples $k\\le x$ with $k\\equiv2\\pmod4$ (they are $2qm$). So more than $x/\\log^2x$ such $k$ forces $\\sum_{q\\in\\mathcal Q}1/q>2/\\log^2x$. (2) $\\mathcal Q\\subseteq(z,x]$ meets at most $\\lfloor\\log_2x\\rfloor+1\\le2\\log x$ ranges $[2^i,2^{i+1})$; so some range contains at least $2^i/\\log^3x$ elements of $\\mathcal Q$, and $2^i>z/2$. (3) `p246z_quad_amplify` with $Y_0=2^{i+1}$, $\\varepsilon_0=J^{-2}$ gives $\\binom nj\\le(jt+1)^{tj}\\bigl(4(Y_0^j+1)/R+16M^2\\bigr)$, $n$ the number of such $q$; and $\\binom nj\\ge(n/j)^j$ for $n\\ge j$ (shown to hold from the hypotheses). (4) Multiplying by $(\\log^3x)^j$ and writing $X=2^i$, $X^j\\le\\Lambda(8(2X)^j/R+16M^2)$ with $\\Lambda=(j\\log^3x\\,(jt+1)^t)^j$; the third hypothesis makes the first term less than $X^j/2$, and $X^j\\ge M^4$ with the second hypothesis makes the second less than $X^j/2$, a contradiction. Imported: `LarsenShiftedCarmichael.p246z_quad_amplify`.\n\n**Credit.** The argument is a step in the proof of Lemma 4.6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7, pp. 42–44: choosing pieces of a product of pool primes so that a character sum over moduli is controlled). The amplification over products of moduli is Larsen's device (pp. 42–44); here it is carried out with Jacobi symbols and quadratic reciprocity only. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246z_sieve",
+ "has_solution": true
+}

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "61440cb6-606c-57c3-a108-d6f74749563c",
+ "theorem_name": "LarsenShiftedCarmichael.lc_witness_odd_from_seeds",
+ "theorem_title": "The witness lemma for Lucas–Carmichael numbers, odd-order case, from Proposition 4.1",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lc_witness_odd_from_seeds (hS : SeedProperty (1 / 108)) (m : ℕ) (hm : 0 < m) (r : ℤ) (M : ℕ)\n    (hW : LCOddOrderWitness r m M) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      x ^ ((1 : ℝ) / 108 - ε) <\n        ({n : ℕ | ABCarmichael.IsABCarmichael (-1) (-1) n ∧ (n : ℤ) ≡ r [ZMOD m] ∧ M ∣ n ∧\n          (n : ℝ) ≤ x}.ncard : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Assume Proposition 4.1 with the exponent $1/108$. A positive integer $M$ is a witness for $r\\bmod m$ ($g=(r,m)$) if $M$ is squarefree, $M\\notin\\{1,3\\}$, $(M,2\\lambda_+(M))=1$ and $(M,m)=g$, and some $t$ solves $tM\\equiv-1\\pmod{\\lambda_+(M)}$, $t\\,(M/g)\\equiv r/g\\pmod{m/g}$; it is an odd-order witness if some such $t$ has odd order, and a square witness if some such $t$ is a square, modulo $Q=\\operatorname{lcm}(\\lambda_+(M),m/g)$. If $r\\bmod m$ ($m\\ge1$) has an odd-order witness $M$, then for every $\\varepsilon>0$ and every large $x$ $$\\#\\{n\\le x:\\ n\\text{ a Lucas–Carmichael number},\\ n\\equiv r\\ (\\mathrm{mod}\\ m),\\ M\\mid n\\}>x^{1/108-\\varepsilon}$$.\n\n**Formalization Note** The hypothesis is the mission's `SeedProperty (1 / 108)` (the statement of `prop_4_1_seeds`). The witnesses are `LCOddOrderWitness` and `LCSquareWitness` (with `LCWitnessBase`, `LCWitnessSystem`) of the bundle `Def_LarsenShiftedCarmichaelLC`; the count is an `ncard`.",
+ "created_at": "2026-12-30T18:58:24.441632+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelLC",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the witness lemma for Lucas–Carmichael numbers, odd-order case, part of the extension of Theorem 1.6 (b) to every progression that the local conditions allow.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

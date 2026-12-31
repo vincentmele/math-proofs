@@ -1,0 +1,15 @@
+{
+ "id": "612758a0-6c6a-4531-b292-a86eb73b7a3b",
+ "theorem_id": "cceada12-b5f4-5947-9582-8defce9a4da2",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:33:46.231396+00:00",
+ "updated_at": "2026-12-31T13:14:19.123108+00:00",
+ "accepted_at": "2026-12-30T02:35:19.319919+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $q_0\\ge1$ and $y$ large, $1\\le w\\le y^{1/4}$ and a set $Q$ of more than $2w$ primes in $[\\sqrt y,y]$: $\\mathcal D=\\{d\\mid\\prod_Qq:\\ \\omega(d)=w\\}$ has $|\\mathcal D|\\ge2^w$, and each $d\\in\\mathcal D$ is odd, $d\\le y^w$, $d\\le2\\varphi(d)$, $(d,q_0)=1$, its primes lie in $Q$, and $\\prod_{p\\mid dd'}(1+6/p)\\le3$ for $d'\\in\\mathcal D$.\n\n**Idea.** $d$ is the product of $w$ distinct primes of $Q$, each at least $\\sqrt y$.\n\n**Steps.** (1) $d$ is squarefree and $d=\\prod_{p\\mid d}p\\le y^w$. (2) $\\varphi(d)/d=\\prod(1-1/p)\\ge(1-1/\\sqrt y)^w\\ge1-w/\\sqrt y\\ge\\frac12$. (3) $\\prod_{p\\mid dd'}(1+6/p)\\le(1+6/\\sqrt y)^{2w}\\le e^{12w/\\sqrt y}\\le e$. (4) $S\\mapsto\\prod_Sq$ injects the $w$-subsets of $Q$ into $\\mathcal D$, and $\\binom{|Q|}w\\ge\\binom{2w}w\\ge2^w$.\n\n**Credit.** The elementary properties of Larsen's sets $\\mathcal D_i$ (Section 4 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2) used in the proofs of Proposition 6.1 and Lemma 6.2 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_divisors",
+ "has_solution": true
+}

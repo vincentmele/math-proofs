@@ -1,0 +1,15 @@
+{
+ "id": "5d4fae39-6d02-4e84-8773-ad86eb9bba18",
+ "theorem_id": "b86a988c-b6b2-506f-a493-cc49f8b4249d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:26:55.975613+00:00",
+ "updated_at": "2026-12-31T13:02:21.335511+00:00",
+ "accepted_at": "2026-12-28T01:27:47.42148+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume `SeedProperty (1/108)`. Let $m_0$ be positive, odd, squarefree, $\\ell_0>0$ with $4\\nmid\\ell_0$, $q_0>0$, and $a_0$ with\n$\\gcd(a_0,q_0)=1$ and $\\gcd(a_0-1,q_0)=2$. Then for every $\\varepsilon>0$ and large $x$ there are more than $x^{1/108-\\varepsilon}$ squarefree $N\\le x$, prime to $2m_0$,\nwith $\\omega(N)\\equiv2\\pmod{\\ell_0}$, such that every prime $p\\mid N$ has $p\\equiv a_0\\pmod{q_0}$ and $p-1\\mid m_0N-1$.\n\n**Idea.** This is Proposition 4.1 at $a=b=1$, $m=m_0$, with a weaker coprimality condition ($N$ need only be prime to $2m_0$).\n\n**Steps.** (1) $q_0$ is even because $\\gcd(a_0-1,q_0)=2$ divides $q_0$. (2) $1\\cdot m_0\\notin E$: elements of $E$ are negative, $m_0>0$.\n(3) Apply `SeedProperty` with $(a,b,m,q_0,a_0,\\ell_0)=(1,1,m_0,q_0,a_0,\\ell_0)$; the clause \"$a=-1\\Rightarrow\\ell_0\\equiv2\\pmod4$\" is vacuous.\n(4) The set counted by `seedCount` (which asks $N$ prime to $2m_0q_0$) is contained in the set of the statement (prime to $2m_0$), a subset of $\\{N\\le x\\}$, hence finite; compare cardinalities.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), the proof of Theorem 1.5 (Section 8, Theorem 1.5 from Proposition 4.1). The method, and every result of Larsen that the manuscript's Proposition 4.1 builds on, is D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; this step uses none of his results directly. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_5_from_prop_4_1",
+ "has_solution": true
+}

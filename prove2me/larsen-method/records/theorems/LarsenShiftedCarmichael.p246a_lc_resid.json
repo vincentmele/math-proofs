@@ -1,0 +1,20 @@
+{
+ "theorem_id": "f7388733-82d2-50a2-a898-a28e5151f91c",
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_resid",
+ "theorem_title": "Residues modulo $3$ and $4$ attached to a Lucas–Carmichael compatible progression",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246a_lc_resid (m : ℕ) (hm : 0 < m) (r : ℤ) (hr : IsLCCompatible r m) :\n    ∃ (ρ : ℤ) (μ : ℕ), 0 < μ ∧ r = (Int.gcd r m : ℤ) * ρ ∧ m = Int.gcd r m * μ ∧\n      Int.gcd ρ μ = 1 ∧ Odd (Int.gcd r m) ∧\n      (3 ∣ lambdaA (-1) (Int.gcd r m) → ¬ 3 ∣ Int.gcd r m) ∧\n      (¬ 3 ∣ lambdaA (-1) (Int.gcd r m) → ¬ 3 ∣ Int.gcd r m → Int.gcd r m % 3 = 1) ∧\n      (¬ 4 ∣ lambdaA (-1) (Int.gcd r m) → Int.gcd r m % 4 = 1) ∧\n      (3 ∣ lambdaA (-1) (Int.gcd r m) → 3 ∣ m → r % 3 = 2) ∧\n      (4 ∣ lambdaA (-1) (Int.gcd r m) → 4 ∣ m → r % 4 = 3) ∧\n      (3 ∣ Int.gcd r m → 3 ∣ μ → ρ % 3 = 1) ∧\n      (3 ∣ μ → ρ % 3 ≠ 0) ∧ (2 ∣ μ → ρ % 2 = 1) ∧ (4 ∣ m → 4 ∣ μ) ∧\n      (3 ∣ m → 3 ∣ Int.gcd r m ∨ 3 ∣ μ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Throughout, for an odd integer $g\\ge1$ write $\\lambda_+(g)=\\operatorname{lcm}\\{p+1:\\ p\\mid g\\text{ prime}\\}$, with $\\lambda_+(1)=2$ (in Lean, `lambdaA (-1) g`). For a progression $r \\bmod m$ put $g=\\gcd(r,m)$. It is *Lucas–Carmichael compatible* (`IsLCCompatible r m`) if (C1) $g$ is squarefree and $\\gcd(g,2\\lambda_+(g))=1$, (C2) $\\gcd(\\lambda_+(g),m)\\mid r+1$, and (C3) if $3\\mid g$ and $9\\mid m$ then $r\\equiv3\\pmod 9$. `LCClass r m t` says $t\\equiv r/g\\pmod{m/g}$ and $tg\\equiv-1\\pmod{\\lambda_+(g)}$. **Statement.** Let $r\\bmod m$ be Lucas–Carmichael compatible with $g=\\gcd(r,m)$. Then $r=g\\rho$, $m=g\\mu$ with $\\gcd(\\rho,\\mu)=1$, $g$ odd, and: if $3\\mid\\lambda_+(g)$ then $3\\nmid g$; if $3\\nmid\\lambda_+(g)$ and $3\\nmid g$ then $g\\equiv1\\pmod3$; if $4\\nmid\\lambda_+(g)$ then $g\\equiv1\\pmod4$; if $3\\mid\\lambda_+(g)$ and $3\\mid m$ then $r\\equiv2\\pmod3$; if $4\\mid\\lambda_+(g)$ and $4\\mid m$ then $r\\equiv3\\pmod4$; if $3\\mid g$ and $3\\mid\\mu$ then $\\rho\\equiv1\\pmod 3$; if $3\\mid\\mu$ then $3\\nmid\\rho$; if $2\\mid\\mu$ then $\\rho$ is odd; if $4\\mid m$ then $4\\mid\\mu$; if $3\\mid m$ then $3\\mid g$ or $3\\mid\\mu$.",
+ "created_at": "2026-12-30T19:09:31.858702+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelLC",
+ "source": "V. Mele, Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lc_reduction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

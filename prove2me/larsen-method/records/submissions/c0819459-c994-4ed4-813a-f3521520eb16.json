@@ -1,0 +1,15 @@
+{
+ "id": "c0819459-c994-4ed4-813a-f3521520eb16",
+ "theorem_id": "95104d51-8541-5930-b54e-6e530b6c6cec",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:22:14.085979+00:00",
+ "updated_at": "2026-12-31T13:17:29.55856+00:00",
+ "accepted_at": "2026-12-29T21:23:57.79395+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $C\\ge0$ such that for $2\\le X_0\\le X_1$ and $Q^6\\le X_0$,\n$$\\sum_{q\\le Q}\\frac q{\\varphi(q)}\\sideset{}{^\\ast}\\sum_{\\chi\\bmod q}\\sup_{0\\le X'\\le X_1}\\frac{|\\psi'(X',\\chi)|}{\\max(X',X_0)}\\le C\\Bigl(1+\\log\\frac{X_1}{X_0}\\Bigr)\\log^4X_1 .$$\n\n**Idea.** Larsen's Lemma 4 (the maximal mean value from Vaughan's inequality) at the scales $X_i=2^iX_0$, $0\\le i\\le m=\\lceil\\log_2(X_1/X_0)\\rceil$.\n\n**Steps.** (1) For $X'\\le X_0$ the weight is $1/X_0$; for $X_{i-1}<X'\\le X_i$ it is less than $2/X_i$. Hence the inner supremum is at most $\\sum_i (2/X_i)\\sup_{X'\\le X_i}|\\psi'(X',\\chi)|$ (taking the least $i$ with $X'\\le X_i$). (2) Summing over $q$ and $\\chi$ and exchanging sums gives $\\sum_i(2/X_i)\\,V(Q,X_i)$, where $V$ is the sum of Lemma 4. (3) The sum grows with $Q$ and $Q\\le X_0^{1/6}\\le X_i^{1/6}$, so Lemma 4 (`LarsenShiftedCarmichael.larsen_lemma_4`) bounds each term by $2C_4\\log^4X_i\\le32C_4\\log^4X_1$ (as $X_i\\le 2X_1$). (4) There are $m+1\\le2(1+\\log(X_1/X_0))$ terms.\n\n**Credit.** The dyadic decomposition is the one in the proof of Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 16, here over $[X_0,X_1]$ as in the proof of Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (bucket 4). The input is Larsen's Lemma 4, a consequence of Vaughan's inequality (Vaughan's identity and the large sieve, as in the Bombieri–Vinogradov theorem), imported as `LarsenShiftedCarmichael.larsen_lemma_4`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_dyadic",
+ "has_solution": true
+}

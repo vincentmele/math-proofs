@@ -1,0 +1,20 @@
+{
+ "theorem_id": "30eecfad-f491-5501-9759-eedba0f5059e",
+ "theorem_name": "LarsenShiftedCarmichael.p246v_sumbound",
+ "theorem_title": "The double sum over d and q bounded by explicit functions of x",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246v_sumbound (A : ℕ) (hA : 1 ≤ A) (γ : ℝ) (hγ : 1 ≤ γ) (δ : ℝ) (hδ : 0 < δ) (hδ' : δ ≤ 1 / 3)\n    (c : ℝ) (hc : 0 < c) (s : ℕ → ℕ)\n    (hs : ∀ X : ℕ, vaughanSum (Real.exp (c * Real.sqrt (Real.log X))) (Real.sqrt X) X (s X)\n        (fun X' => 1 / X') ≤ 1 / Real.exp (c * Real.sqrt (Real.log X))) :\n    ∃ K x₁ : ℝ, 0 ≤ K ∧ ∀ x : ℝ, x₁ ≤ x → ∀ (T D₀ : ℝ) (N w : ℕ), Squarefree N →\n      (∀ p ∈ N.primeFactors, 3 ≤ p ∧ (p : ℝ) ≤ Real.log x ^ γ) → 2 * w < N.primeFactors.card →\n      1 ≤ D₀ → T ≤ Real.sqrt x → x ^ (6 * δ) ≤ D₀ * x →\n      (∀ d ∈ (Nat.divisors N).filter (fun d => d.primeFactors.card = w),\n          D₀ ≤ (d : ℝ) ∧ (d : ℝ) ≤ T ∧ (d : ℝ) ≤ 2 * (Nat.totient d : ℝ)) →\n      (Nat.gcd (s ⌊T * x⌋₊) N : ℝ) < (s ⌊T * x⌋₊ : ℝ) / Real.log x ^ (2 * A) →\n      ∑ d ∈ (Nat.divisors N).filter (fun d => d.primeFactors.card = w),\n          ∑ q ∈ (Finset.Icc 1 ⌊x ^ δ⌋₊).filter (fun q => 2 * d ∣ q), apError ((d : ℝ) * x) q ≤\n        K * (((Nat.divisors N).filter fun d => d.primeFactors.card = w).card : ℝ) * x *\n          ((1 + Real.log x) ^ 6 / Real.log x ^ (2 * A) +\n            (1 + Real.log x) ^ 2 * Real.exp (-(c * Real.sqrt (Real.log x - 1))) +\n            (1 + Real.log x) ^ 2 * Real.exp (2 * c * Real.sqrt (2 * Real.log x)) / x ^ ((1 : ℝ) / 4) +\n            (1 + Real.log x) ^ 7 * Real.log x ^ (2 * A) *\n              (1 / 2 : ℝ) ^ ((c * Real.sqrt (Real.log x - 1) - 2 * A * Real.log (Real.log x)) /\n                (γ * Real.log (Real.log x))) +\n            Real.log x * x ^ δ / Real.sqrt x) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $A\\ge1$ be an integer, $\\gamma\\ge1$, $0<\\delta\\le\\frac13$, $c>0$, and let $s:\\mathbb N\\to\\mathbb N$ satisfy, for every integer $X\\ge0$,\n$$\\sum_{\\substack{q\\le e^{c\\sqrt{\\log X}}\\\\ s(X)\\nmid q}}\\frac q{\\varphi(q)}\\sideset{}{^\\ast}\\sum_{\\chi\\bmod q}\\ \\sup_{\\sqrt X\\le X'\\le X}\\frac{|\\psi'(X',\\chi)|}{X'}\\le e^{-c\\sqrt{\\log X}}.$$\nThen there are $K\\ge0$ and $x_1$ such that for all real $x\\ge x_1$, all reals $T$, $D_0$ and all $N,w\\in\\mathbb N$ with: $N$ squarefree, every prime factor $p$ of $N$ satisfying $3\\le p\\le(\\log x)^\\gamma$; $2w<\\omega(N)$; $D_0\\ge1$, $T\\le\\sqrt x$, $x^{6\\delta}\\le D_0x$; every $d\\in\\mathcal D=\\{d\\mid N:\\omega(d)=w\\}$ satisfying $D_0\\le d\\le T$ and $d\\le2\\varphi(d)$; and $(s(\\lfloor Tx\\rfloor),N)<s(\\lfloor Tx\\rfloor)/\\log^{2A}x$, one has, with $u=\\log x$ and $\\pi$-errors $E(X,q)=\\max_{(c,q)=1}|\\pi(X;q,c)-\\pi(X)/\\varphi(q)|$,\n$$\\sum_{d\\in\\mathcal D}\\ \\sum_{\\substack{q\\le x^\\delta\\\\2d\\mid q}}E(dx,q)\\ \\le\\ K\\,|\\mathcal D|\\,x\\Bigl(\\frac{(1+u)^6}{u^{2A}}+(1+u)^2e^{-c\\sqrt{u-1}}+\\frac{(1+u)^2e^{2c\\sqrt{2u}}}{x^{1/4}}+(1+u)^7u^{2A}\\Bigl(\\frac12\\Bigr)^{\\frac{c\\sqrt{u-1}-2A\\log u}{\\gamma\\log u}}+\\frac{u\\,x^\\delta}{\\sqrt x}\\Bigr).$$",
+ "created_at": "2026-12-29T21:30:11.119829+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246v_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

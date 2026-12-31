@@ -1,0 +1,20 @@
+{
+ "theorem_id": "2c0235df-cf74-5b4a-83f6-dfce256bda04",
+ "theorem_name": "LarsenShiftedCarmichael.p246l_l6unique",
+ "theorem_title": "Landau-Page: real zeros near 1 of primitive characters have the same modulus (Larsen's Lemma 6)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246l_l6unique :\n    ∃ c₅ K : ℝ, 0 < c₅ ∧ 0 ≤ K ∧\n      ∀ (q q' : ℕ) [NeZero q] [NeZero q'] (χ : DirichletCharacter ℂ q)\n        (χ' : DirichletCharacter ℂ q'), χ.IsPrimitive → χ'.IsPrimitive → χ ≠ 1 → χ' ≠ 1 →\n        ∀ β β' : ℝ, DirichletCharacter.LFunction χ (β : ℂ) = 0 →\n          DirichletCharacter.LFunction χ' (β' : ℂ) = 0 →\n          1 - c₅ / (Real.log ((q : ℝ) * q') + K) ≤ β →\n          1 - c₅ / (Real.log ((q : ℝ) * q') + K) ≤ β' → q = q' := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Landau--Page uniqueness across moduli.** There are constants $c_5>0$ and $K\\ge0$ such that the following holds. Let $q,q'\\ge1$, let $\\chi$ be a primitive non-principal character modulo $q$ and $\\chi'$ a primitive non-principal character modulo $q'$, and suppose that there are real numbers $\\beta,\\beta'$ with $L(\\beta,\\chi)=0=L(\\beta',\\chi')$ and\n$$\\beta,\\ \\beta'\\ \\ge\\ 1-\\frac{c_5}{\\log(qq')+K}.$$\nThen $q=q'$. (Two real zeros very close to $1$ of primitive characters can only belong to the same modulus: pass to the modulus $qq'$, where there is at most one such character.)",
+ "created_at": "2026-12-29T16:48:21.039958+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.larsen_lemma_6`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

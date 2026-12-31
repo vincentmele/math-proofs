@@ -1,0 +1,20 @@
+{
+ "theorem_id": "57887930-0c18-5587-9127-560b8a646918",
+ "theorem_name": "LarsenShiftedCarmichael.p246q_plus_survivors",
+ "theorem_title": "A positive proportion of the primes $p\\in(Z,2Z]$ have $p+1$ free of a given sparse set of odd primes",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246q_plus_survivors (M : ℝ) (hM : 0 < M) : ∃ c : ℝ, 0 < c ∧ ∀ S : Finset ℕ, (∀ q ∈ S, q.Prime ∧ 3 ≤ q) →\n    ∑ q ∈ S, 1 / ((q : ℝ) - 1) ≤ M → ∃ Z₀ : ℕ, ∀ Z : ℕ, Z₀ ≤ Z →\n      c * Z / Real.log Z ≤ ((((Finset.Ioc Z (2 * Z)).filter\n        (fun p : ℕ => p.Prime ∧ ∀ q ∈ S, ¬ q ∣ p + 1)).card : ℕ) : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For every $M>0$ there is $c>0$ such that for every finite set $S$ of primes $\\ge3$ with $\\sum_{q\\in S}1/(q-1)\\le M$ there is $Z_0$ with the following property: for all $Z\\ge Z_0$, the number of primes $p\\in(Z,2Z]$ such that no $q\\in S$ divides $p+1$ is at least $cZ/\\log Z$. The constant $c$ depends only on $M$, not on $S$ or $Z_0$. Proof: the lower Rosser sieve of dimension $1$ (platform theorem `exists_actual_lowerRosser_jr_powerBudget`, via the mission's children `p246g_l2_*`) on the sieve problem of `p246q_plus_sieve`, and the Bombieri--Vinogradov theorem of the platform, for the class $-1$ modulo each $e$, for the remainders.",
+ "created_at": "2026-12-30T22:25:11.163911+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.erdos_coprime_products_plus`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

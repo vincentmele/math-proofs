@@ -1,0 +1,17 @@
+# construct.gp runs (written 2026-12-30T16:46:51Z); PARI/GP 2.19.1, run as: { printf 'MMAX=..;\n[NOR=1;|BADPAR=1; JMAX=3000;]\nOUTF="..";\n'; cat construct.gp; } > runX.gp; gp -q runX.gp < /dev/null
+# (parisizemax lowered to 2*10^9 by sed in the driver; the m<=200 run with a memory limit of 3 GB)
+# checks: { echo 'INF="wX.gp";'; cat check_constr.gp; } | gp -q
+
+MMAX=12 : compatible classes 53, constructed 53, failed 0; check: valid 53, square 53, odd order 18
+MMAX=60 : compatible classes 1298, constructed 1298, failed 0 (0.4 s); check: valid 1298, square 1298, odd order 503
+MMAX=200: compatible classes 14295, constructed 14295, failed 0 (20 s); check (7 min): valid 14295, square 14295, odd order 5336
+          w200.gp sha256 57329564601d08667af9f62974030609096f059ae4af78358d59aeeb8ba54e99 (gzipped copy w200.gp.gz)
+          last prime p2: 4 to 56 digits, median 11; |P| = 2 in 11750 classes, 3 in 2419 (one reduction prime), 4 in 126 (both)
+
+Control NOR=1 (Lemma 9.23 skipped), MMAX=60: classes with an obstruction at 3 or 4 (a = 2 mod 3 with 3 | q, or a = 3 mod 4
+  with 4 | q): 236 (147 at 3, 103 at 4, 14 both); classes where the class c then violates the hypotheses of Lemma 9.5
+  (c = 1 mod 4, c != -1 mod the odd primes of W) or does not exist: 236; the two sets are equal. (57 of them have no
+  class c at all; for the other 179 a search still finds a witness, because the last prime then lies in a class
+  = 3 mod 4 or = 2 mod 3 and does the work of p4 or p3, outside the hypotheses of Lemma 9.5.)
+Control BADPAR=1 (c1 chosen with chi_F((c+1)/2) = -1), MMAX=60, JMAX=3000: constructed 0 of 1298 (must fail: by the
+  parity congruence every p = c (mod W) has an inert prime factor in (p+1)/2), 16 s.

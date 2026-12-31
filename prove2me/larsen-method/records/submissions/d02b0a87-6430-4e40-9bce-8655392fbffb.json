@@ -1,0 +1,15 @@
+{
+ "id": "d02b0a87-6430-4e40-9bce-8655392fbffb",
+ "theorem_id": "2c0235df-cf74-5b4a-83f6-dfce256bda04",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T16:50:13.400709+00:00",
+ "updated_at": "2026-12-31T13:18:18.843246+00:00",
+ "accepted_at": "2026-12-29T16:51:13.12807+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There are $c_5>0$ and $K\\ge0$ such that: if $\\chi$ is a primitive non-principal character modulo $q$, $\\chi'$ one modulo $q'$, and $L(\\beta,\\chi)=L(\\beta',\\chi')=0$ for real $\\beta,\\beta'\\ge1-\\dfrac{c_5}{\\log(qq')+K}$, then $q=q'$.\n\n**Idea.** This is the Landau--Page theorem across different moduli: lift both characters to the common modulus $qq'$, where at most one non-principal character can have a zero so close to $1$, and read off the conductor.\n\n**Steps.**\n1. Let $c_5$ come from `HughesCSP.LeanLabBV.PNTPort.DirichletZF.one_exceptional`, and let $Z=\\sum_{n\\ge1}n^{-3/2}\\ge1$ be the constant in its $B(t)=2N(|t|+3)Z$; put $K=\\log(6Z)\\ge0$, so that $\\log B(0)=\\log(qq')+K$ for the modulus $N=qq'$.\n2. Let $M,M'$ be $\\chi,\\chi'$ regarded as characters modulo $N=qq'$. They are non-principal, since lifting is injective, and $L(\\beta,M)=L(\\beta,\\chi)\\prod_{p\\mid N}(1-\\chi(p)p^{-\\beta})=0$ (Mathlib, `LFunction_changeLevel`), likewise for $M'$.\n3. The hypothesis on $\\beta,\\beta'$ is exactly the hypothesis of the imported theorem with $\\rho=\\beta$, $\\rho'=\\beta'$ real (imaginary parts $0$, and $c_5/\\log B(0)\\ge0$ because $\\log B(0)\\ge0$). So $M=M'$.\n4. The conductor is unchanged by lifting, and equals the modulus for a primitive character. So $q=\\operatorname{cond}M=\\operatorname{cond}M'=q'$.\n\n**What the imported theorem says.** `HughesCSP.LeanLabBV.PNTPort.DirichletZF.one_exceptional`: there is $c_5>0$ such that for each modulus $N$, any two non-principal characters modulo $N$ that each have a zero $\\rho$ with $\\operatorname{Re}\\rho\\ge1-c_5/\\log B_N(0)$ and $|\\operatorname{Im}\\rho|\\le c_5/\\log B_N(0)$ are equal.\n\n**Credit.** This is a step in the proof of Lemma 6 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as stated in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Fact on Lemmas 4--6: that the exceptional character is unique across moduli up to the lcm. The theorem of Landau and Page is as formalised on the platform in `HughesCSP.LeanLabBV.PNTPort.DirichletZF.one_exceptional`; the passage to a common modulus uses Mathlib's `DirichletCharacter.changeLevel` and `conductor_changeLevel`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246l_l6unique",
+ "has_solution": true
+}

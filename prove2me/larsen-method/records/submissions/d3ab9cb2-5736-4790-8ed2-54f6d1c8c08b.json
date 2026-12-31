@@ -1,0 +1,15 @@
+{
+ "id": "d3ab9cb2-5736-4790-8ed2-54f6d1c8c08b",
+ "theorem_id": "453d71ac-1ec3-547c-a1db-08a0ae6d2a0d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T03:09:44.634797+00:00",
+ "updated_at": "2026-12-31T13:18:33.842771+00:00",
+ "accepted_at": "2026-12-30T03:11:45.426374+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $C$ be a finite set of naturals, $J\\le|C|=N$, $f$ a class function on $J$-subsets, $\\theta\\in\\mathbb R$, $l=(h_1,\\dots,h_s)$ a list of classes and $A$ a finite set, such that each $h_i$ is the class of at least $\\theta$ of the $J$-subsets and $(|A|+sJ)\\,J\\binom NJ<\\theta N$. Then there are pairwise disjoint $J$-subsets $T_1,\\dots,T_s$ of $C$, each disjoint from $A$, with $f(T_i)=h_i$.\n\n**Idea.** Choose the sets one at a time; the sets chosen so far, together with $A$, forbid few $J$-subsets.\n\n**Steps.** (1) A $J$-subset meeting a set $U$ contains a point of $U\\cap C$; the number of $J$-subsets containing a given point is $\\binom{N-1}{J-1}$ (the map $T\\mapsto T\\setminus\\{p\\}$ is injective into the $(J-1)$-subsets), and $N\\binom{N-1}{J-1}=J\\binom NJ$. So at most $|U|J\\binom NJ/N$ $J$-subsets meet $U$. (2) For $U=A$ this is below $\\theta$, so some $J$-subset of class $h_1$ avoids $A$. (3) Replace $A$ by $A\\cup T_1$ (at most $|A|+J$ elements) and the list by its tail, and repeat; the hypothesis is preserved because $|A\\cup T_1|+(s-1)J\\le|A|+sJ$.\n\n**Credit.** The argument is a step in the proof of Lemma 4.6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7, pp. 42–44: choosing pieces of a product of pool primes so that a character sum over moduli is controlled). The counting of $J$-subsets through a point is elementary; the use of popular classes to build a product with a prescribed class follows the pigeonhole step of Larsen's Section 7 as modified in the repair of Lemma 4.6. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246z_greedy",
+ "has_solution": true
+}

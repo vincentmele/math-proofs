@@ -1,0 +1,20 @@
+{
+ "theorem_id": "5072452a-0e8d-56e0-b80e-d6f9e04e28d2",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_asymp",
+ "theorem_title": "The numerical conditions of the construction hold for every large y",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246r_asymp (ι ρ C : ℝ) (κ : ℕ) (hι : 0 < ι) (hι' : ι ≤ 1 / 100) (hρ : 0 < ρ)\n    (hρ' : ρ ≤ 1 / 18 - 3 * ι) (hC : 0 < C) (hκ : 20 ≤ κ) :\n    ∀ᶠ y : ℝ in Filter.atTop, 1 ≤ y ∧ 2 ≤ Real.log y ∧ 5120 ≤ Real.log y ∧\n      y ^ (ρ - (1 / 6 - 2 * ι)) * Real.log y ^ 3 ≤ 40 * C * Real.log y ^ κ ∧\n      64 * (1 + Real.log y) * Real.log y ^ 3 ≤ 40 * C * Real.log y ^ κ ∧\n      7 * (⌈2 * Real.log y⌉₊ : ℝ) + (7 * (⌈2 * Real.log y⌉₊ : ℝ)) ^ 6 * (1 + Real.log y) * y ^ ρ *\n        Real.log y ^ 3 / (40 * C * Real.log y ^ κ) ≤ Real.exp (-1) * y ^ ρ ∧\n      (y + 1) * Real.exp (-(⌈2 * Real.log y⌉₊ : ℝ)) ≤ 1 / 6 ∧\n      16 * (y ^ ρ) ^ 2 * Real.log y ^ 6 *\n        (y ^ (ρ - (1 / 6 - 2 * ι)) * Real.log y ^ 3 / (40 * C * Real.log y ^ κ)) ≤ C ^ 2 / 2880 ∧\n      16 * (y ^ ρ) ^ 2 ≤ C * y / Real.log y ^ 3 ∧\n      (y + 1) ^ ⌊y ^ ρ⌋₊ * y ^ ⌊y ^ ρ⌋₊ * (y + 1) *\n        Real.exp (-(y ^ (1 / 6 - 2 * ι) / (16 * y ^ ρ * Real.log y ^ (κ + 7)))) ≤ 1 / 6 ∧\n      7680 * Real.pi ^ 2 * (Real.logb 4 (16 * Real.pi ^ 2 * y ^ ρ) + 1) ^ 2 ≤ Real.log y ^ 3 ∧\n      Real.log y ^ 7 * y ^ ρ ≤ 5 * y ^ 2 ∧\n      ∑ p ∈ (Finset.range (⌊y⌋₊ + 1)).filter (fun p : ℕ => p.Prime ∧ y ^ ((1 : ℝ) / 7) < (p : ℝ)),\n        (1 : ℝ) / p ≤ 5 / 2 ∧\n      1 + y ^ ((1 : ℝ) / 2) ≤ C * y / Real.log y ^ 3 ∧\n      2 * ((y + 1) ^ ⌊y ^ ρ⌋₊ * y ^ ⌊y ^ ρ⌋₊ * (y + 1) + 1) *\n        Real.exp (-(y ^ (1 / 6 - 2 * ι) / (3072 * y ^ ρ * Real.log y ^ (κ + 8)))) < 1 ∧\n      512 * Real.log y ^ (κ + 8) ≤ y ^ (2 * ι) ∧\n      2 * Real.log y ^ κ ≤ y ^ (1 / 6 - 2 * ι + ρ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The numerical conditions hold for all large $y$.** Let $0<\\iota\\le1/100$, $0<\\rho\\le1/18-3\\iota$, $\\theta=1/6-2\\iota$, $C>0$ and $\\kappa\\ge20$. Then for all sufficiently large $y$ the following hold (with $L=\\log y$, $k=\\lceil2L\\rceil$, $m=\\lfloor y^\\rho\\rfloor$): $L\\ge5120$; $y^{\\rho-\\theta}L^3\\le40CL^\\kappa$; $64(1+L)L^3\\le40CL^\\kappa$; $7k+(7k)^6(1+L)y^\\rho L^3/(40CL^\\kappa)\\le e^{-1}y^\\rho$; $(y+1)e^{-k}\\le1/6$; $16y^{2\\rho}L^6\\cdot y^{\\rho-\\theta}L^3/(40CL^\\kappa)\\le C^2/2880$; $16y^{2\\rho}\\le Cy/L^3$; $(y+1)^my^m(y+1)\\exp(-y^\\theta/(16y^\\rho L^{\\kappa+7}))\\le1/6$; $7680\\pi^2(\\log_4(16\\pi^2y^\\rho)+1)^2\\le L^3$; $L^7y^\\rho\\le5y^2$; $\\sum_{y^{1/7}<p\\le y}1/p\\le5/2$; $1+y^{1/2}\\le Cy/L^3$; $2((y+1)^my^m(y+1)+1)\\exp(-y^\\theta/(3072y^\\rho L^{\\kappa+8}))<1$; $512L^{\\kappa+8}\\le y^{2\\iota}$; $2L^\\kappa\\le y^{\\theta+\\rho}$.",
+ "created_at": "2026-12-30T00:56:35.836208+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_prop_7_6`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

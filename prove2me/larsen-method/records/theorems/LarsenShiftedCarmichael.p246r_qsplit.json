@@ -1,0 +1,20 @@
+{
+ "theorem_id": "a152de43-3d48-5578-92e5-d920012b0061",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_qsplit",
+ "theorem_title": "Steps 3-4 of Proposition 7.6: the split and the variance form of Property 7",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246r_qsplit (y R X₁ : ℝ) (hy : 1 ≤ y) (Q : Finset ℕ) (hQ : ∀ q ∈ Q, q.Prime ∧ (q : ℝ) ≤ y)\n    (ℓ m Nn : ℕ) (hℓ : 1 ≤ ℓ) (hA : ∀ q ∈ Q, ((q - 1) / 2).primeFactors.card = ℓ)\n    (hm : ∀ g, (Q.filter fun q => g ∈ ((q - 1) / 2).primeFactors).card ≤ m) (hNn : 1 ≤ Nn)\n    (Hfar : ∀ T ⊆ Q, T.Nonempty → (T.card : ℝ) ≤ R →\n      ∀ χ₁ : DirichletCharacter ℂ (∏ q ∈ T, q), χ₁.IsPrimitive → ∀ j : ℕ, j < Nn →\n        ∃ (η : ℝ) (F : Finset ℕ), 2 / (Nn : ℝ) ≤ η ∧ F ⊆ Q ∧\n          (∀ q ∈ F, η ≤ distNearestInt (Complex.arg (χ₁ (q : ZMod (∏ q ∈ T, q))) / (2 * Real.pi) -\n            j / (Nn : ℝ))) ∧\n          X₁ ≤ (F.card : ℝ) ∧ X₁ ≤ η ^ 2 * (F.card : ℝ))\n    (hQX : X₁ ≤ (Q.card : ℝ))\n    (hsum : 2 * (((Q.card : ℝ) + 1) ^ ⌊R⌋₊ * y ^ ⌊R⌋₊ * Nn + 1) *\n      Real.exp (-(X₁ / 2 ^ ℓ) / (8 * ℓ * m)) < 1) :\n    ∃ Q₁ Q₂ : Finset ℕ, Q₁ ⊆ Q ∧ Q₂ ⊆ Q ∧ Disjoint Q₁ Q₂ ∧\n      (∀ q₁ ∈ Q₁, ∀ q₂ ∈ Q₂, Disjoint ((q₁ - 1) / 2).primeFactors ((q₂ - 1) / 2).primeFactors) ∧\n      (Q.card : ℝ) / 2 ^ ℓ / 2 < Q₁.card ∧ (Q.card : ℝ) / 2 ^ ℓ / 2 < Q₂.card ∧\n      (∀ S ⊆ Q₁, (S.card : ℝ) ≤ R → ∀ χ : DirichletCharacter ℂ (∏ q ∈ S, q), χ ≠ 1 → ∀ β : ℝ,\n        X₁ / 2 ^ (ℓ + 3) ≤ ∑ q ∈ Q₂, distNearestInt (Complex.arg (χ (q : ZMod (∏ q ∈ S, q))) /\n          (2 * Real.pi) - β) ^ 2) ∧\n      (∀ S ⊆ Q₂, (S.card : ℝ) ≤ R → ∀ χ : DirichletCharacter ℂ (∏ q ∈ S, q), χ ≠ 1 → ∀ β : ℝ,\n        X₁ / 2 ^ (ℓ + 3) ≤ ∑ q ∈ Q₁, distNearestInt (Complex.arg (χ (q : ZMod (∏ q ∈ S, q))) /\n          (2 * Real.pi) - β) ^ 2) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Steps 3–4 of Proposition 7.6.** Let $y\\ge1$, $R,X_1$ real, $\\mathcal Q$ a finite set of primes $\\le y$ with $\\omega((q-1)/2)=\\ell\\ge1$ for all $q$, every $g$ in at most $m$ of the sets of prime factors of $(q-1)/2$, $N\\ge1$, and suppose: for every nonempty $T\\subseteq\\mathcal Q$ with $|T|\\le R$, every primitive $\\chi_1$ modulo $\\prod_Tq$ and every $j<N$ there are $\\eta\\ge2/N$ and $F\\subseteq\\mathcal Q$ with $\\|\\arg\\chi_1(q)/(2\\pi)-j/N\\|\\ge\\eta$ on $F$, $|F|\\ge X_1$ and $\\eta^2|F|\\ge X_1$; $X_1\\le|\\mathcal Q|$; and $2((|\\mathcal Q|+1)^{\\lfloor R\\rfloor}y^{\\lfloor R\\rfloor}N+1)\\exp(-X_1/(2^\\ell\\cdot8\\ell m))<1$. Then there are disjoint $\\mathcal Q_1,\\mathcal Q_2\\subseteq\\mathcal Q$, with no prime dividing both $(q_1-1)/2$ and $(q_2-1)/2$ for $q_j\\in\\mathcal Q_j$, $|\\mathcal Q_j|>|\\mathcal Q|/2^{\\ell+1}$, and for $\\{i,j\\}=\\{1,2\\}$: for every $S\\subseteq\\mathcal Q_i$ with $|S|\\le R$, every non-principal $\\chi$ modulo $\\prod_Sq$ and every real $\\beta$, $\\sum_{q\\in\\mathcal Q_j}\\|\\arg\\chi(q)/(2\\pi)-\\beta\\|^2\\ge X_1/2^{\\ell+3}$.",
+ "created_at": "2026-12-30T00:56:04.202802+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_prop_7_6`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "42b0f8b4-1181-55f0-9c3e-d2fd13eff6ef",
+ "theorem_name": "LarsenShiftedCarmichael.ab_count_specialise",
+ "theorem_title": "The $(a,b)$ count in a progression specialises to the counts of Theorems 1.3 and 1.8 and of the Lucas–Carmichael count",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem ab_count_specialise (a b : ℤ) (hb : Odd b) (m : ℕ) (r : ℤ) (x : ℝ) :\n    (abCountAP a b 0 1 x : ℝ) = ABCarmichael.countPrimeTo a b (2 * b) x ∧\n    abCountAP 1 1 r m x = carmichaelCountAP r m x ∧ abCountAP (-1) (-1) r m x = lcCountAP r m x := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a,b$ be integers with $b$ odd. The number of $(a,b)$-Carmichael numbers $n\\le x$ prime to $2b$ in the progression $0\\bmod1$ is the count of Theorem 1.3; for $(a,b)=(1,1)$ the count in $r\\bmod m$ is the number of Carmichael numbers $n\\le x$ with $n\\equiv r\\pmod m$, and for $(-1,-1)$ that of Lucas–Carmichael numbers. $$\\#\\{n\\le x:\\ n\\ (a,b)\\text{-Carmichael},\\ \\gcd(n,2b)=1\\}=\\texttt{countPrimeTo}\\ a\\ b\\ (2b)\\ x$$\n\n**Formalization Note** `abCountAP a b 0 1 x = ABCarmichael.countPrimeTo a b (2 * b) x` (in ℝ), `abCountAP 1 1 r m x = carmichaelCountAP r m x` and `abCountAP (-1) (-1) r m x = lcCountAP r m x`.",
+ "created_at": "2026-12-31T02:26:58.717986+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3\nimport Definitions.Def_LarsenShiftedCarmichaelLC\nimport Definitions.Def_LarsenShiftedCarmichaelAB",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the specialisations of the $(a,b)$ count, part of the extension of Theorems 1.3, 1.6 and 1.8 to every progression that the local conditions allow, for $a=\\pm1$ and every odd $b$.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

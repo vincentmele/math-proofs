@@ -1,0 +1,15 @@
+{
+ "id": "4932ba75-0ff6-4425-86ad-f1670d5c3fa6",
+ "theorem_id": "e6ef4c1f-f98c-5bf2-8cc7-b514f187752b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:10:01.30967+00:00",
+ "updated_at": "2026-12-31T13:02:19.377528+00:00",
+ "accepted_at": "2026-12-28T01:11:21.552377+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $P\\ge1$, and let $S(y)$, $T(x)$ be sets of natural numbers bounded by $y$ and $x$ respectively. Suppose that\nfor every $\\varepsilon>0$ one has $|S(y)|>y^{1/108-\\varepsilon}$ for all large $y$ (with the convention $|\\cdot|=0$ for an infinite\nset), and $N\\in S(y)$, $N\\ne1$ implies $PN\\in T(Py)$. Then for every $\\varepsilon>0$, $|T(x)|>x^{1/108-\\varepsilon}$ for all large $x$.\n\n**Idea.** $N\\mapsto PN$ is injective and maps $S(x/P)\\setminus\\{1\\}$ into $T(x)$, so $|T(x)|\\ge|S(x/P)|-1$, and\n$(x/P)^{s}-1\\ge x^{t}$ for large $x$ when $s>t$ and $t>0$.\n\n**Steps.**\n1. Replace $\\varepsilon$ by $\\varepsilon'=\\min(\\varepsilon,1/216)$: since $x\\ge1$, $x^{1/108-\\varepsilon}\\le x^{1/108-\\varepsilon'}$. Put $s=1/108-\\varepsilon'/2$ and $t=1/108-\\varepsilon'$,\nso $0<t<s\\le1$ and $s-t=\\varepsilon'/2$.\n2. Choose $x_1$ from the hypothesis for $\\varepsilon'/2$ and take $x\\ge\\max(Px_1,(2P)^{2/\\varepsilon'},1)$; put $y=x/P\\ge x_1$.\n3. The sets $S(y)$ and $T(x)$ are finite, being subsets of initial segments of $\\mathbb N$. The image of $S(y)\\setminus\\{1\\}$ under\nthe injective map $N\\mapsto PN$ lies in $T(x)$ (as $Py=x$), and $S(y)\\subseteq\\{1\\}\\cup(S(y)\\setminus\\{1\\})$, so $|S(y)|\\le|T(x)|+1$.\n4. $y^s=x^s/P^s\\ge x^t\\,x^{\\varepsilon'/2}/P\\ge 2x^t\\ge x^t+1$, using $P^s\\le P$ and $x^{\\varepsilon'/2}\\ge2P$ and $x^t\\ge1$. Hence\n$|T(x)|\\ge|S(y)|-1>y^s-1\\ge x^t\\ge x^{1/108-\\varepsilon}$.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), the last paragraph of the proofs of Theorems 1.3 and 1.6 in Section 5 (distinct seeds give distinct multiples, and $(x/P)^{1/108-\\varepsilon}-1>x^{1/108-2\\varepsilon}$ for large $x$). The method, and every result of Larsen that the manuscript's Proposition 4.1 builds on, is D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; this step uses none of his results directly. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246b_transfer",
+ "has_solution": true
+}

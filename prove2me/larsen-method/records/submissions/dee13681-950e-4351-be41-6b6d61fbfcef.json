@@ -1,0 +1,15 @@
+{
+ "id": "dee13681-950e-4351-be41-6b6d61fbfcef",
+ "theorem_id": "0c036d9f-4155-535f-a701-90f1bc414d0b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:24:11.022986+00:00",
+ "updated_at": "2026-12-31T13:19:23.851587+00:00",
+ "accepted_at": "2026-12-29T23:25:10.863654+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $v\\ne1$ be squarefree and $8v\\mid W$. There is $C$ such that for all real $t\\ge2$,\n$$\\Bigl|\\sum_{\\ell\\le t,\\ \\ell\\text{ prime},\\ (\\ell,W)=1}\\Bigl(\\frac v\\ell\\Bigr)\\Bigr|\\le\\frac{Ct}{\\log^2t}.$$\n\n**Idea.** The prime number theorem in the reduced classes modulo $W$, weighted by the character $a\\mapsto(v/a)$: the main terms cancel.\n\n**Steps.**\n1. Group the primes $\\ell\\le t$ prime to $W$ by $a=\\ell\\bmod W$. As $\\ell$ is odd and $4|v|\\mid W$, $(v/\\ell)=(v/a)$. So the sum is $\\sum_a(v/a)\\,\\pi(t;W,a)$ over the reduced residues $a<W$.\n2. $\\sum_a(v/a)=0$ (the child `p246s_jacobi_sum`), so the sum equals $\\sum_a(v/a)\\bigl(\\pi(t;W,a)-\\mathrm{Li}(t)/\\varphi(W)\\bigr)$.\n3. Each term is at most $C_0t/\\log^2t$ by `p246s_class_count`; there are at most $W$ terms.\n\n**Credit.** This is part of the proof of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). That lemma replaces the large-sieve step of Larsen's Lemma 18 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 50) by H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1), at the level of distribution given by the Bombieri--Vinogradov theorem, and removes the survivors with two large prime factors by the upper bound for prime pairs of H. Halberstam and H.-E. Richert (*Sieve Methods*, Theorem 3.12). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246s_chi_count",
+ "has_solution": true
+}

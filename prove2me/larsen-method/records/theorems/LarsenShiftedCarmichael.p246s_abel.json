@@ -1,0 +1,20 @@
+{
+ "theorem_id": "b5ff6a62-5c1b-5be3-b915-98021547a9e1",
+ "theorem_name": "LarsenShiftedCarmichael.p246s_abel",
+ "theorem_title": "Partial summation: a sum with partial sums $O(t/\\log^2t)$ has $\\sum_{z_1<k\\le z_2}c_k/k=O(1/\\log z_1)$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246s_abel (c : ℕ → ℝ) (C : ℝ)\n    (hc : ∀ t : ℝ, 2 ≤ t → |∑ k ∈ Finset.Icc 0 ⌊t⌋₊, c k| ≤ C * t / Real.log t ^ 2) :\n    ∃ K : ℝ, 0 ≤ K ∧ ∀ z₁ z₂ : ℝ, 2 ≤ z₁ → z₁ ≤ z₂ →\n      |∑ k ∈ Finset.Ioc ⌊z₁⌋₊ ⌊z₂⌋₊, c k / k| ≤ K / Real.log z₁ := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $c:\\mathbb N\\to\\mathbb R$ have partial sums $A(t)=\\sum_{k\\le t}c_k$ with $|A(t)|\\le Ct/\\log^2t$ for $t\\ge2$. Then there is $K\\ge0$ with $|\\sum_{\\lfloor z_1\\rfloor<k\\le\\lfloor z_2\\rfloor}c_k/k|\\le K/\\log z_1$ for all $2\\le z_1\\le z_2$. By Abel summation the sum is $A(z_2)/z_2-A(z_1)/z_1+\\int_{z_1}^{z_2}A(t)t^{-2}dt$, and $\\int_{z_1}^\\infty dt/(t\\log^2t)=1/\\log z_1$.",
+ "created_at": "2026-12-29T23:11:42.682739+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_5_split`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

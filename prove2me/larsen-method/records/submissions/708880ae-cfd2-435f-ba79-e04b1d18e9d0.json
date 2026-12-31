@@ -1,0 +1,15 @@
+{
+ "id": "708880ae-cfd2-435f-ba79-e04b1d18e9d0",
+ "theorem_id": "7de9d008-6934-5ec7-bf4f-c18eed995706",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T18:56:12.869807+00:00",
+ "updated_at": "2026-12-31T13:14:43.666911+00:00",
+ "accepted_at": "2026-12-29T18:57:35.347615+00:00",
+ "vote_count": 0,
+ "explanation": "## Many zero-sum subsets when every long sequence has one (Alford--Granville--Pomerance, Proposition 1.2)\n\n**Statement.** Let $A$ be a commutative group and $D$ a natural number such that every sequence $s_1,\\dots,s_n$ in $A$ with\n$n\\ge D$ has a non-empty $I\\subseteq\\{1,\\dots,n\\}$ with $\\prod_{i\\in I}s_i=1$. Then for every $n\\ge 2D$ and every sequence\n$s_1,\\dots,s_n$ in $A$, the number of subsets $I\\subseteq\\{1,\\dots,n\\}$ with $\\prod_{i\\in I}s_i=1$ (the empty set counts) is at\nleast $2^n/n^{D+1}$.\n\n**Idea.** Put $t=\\lfloor n/2\\rfloor$. Every set $S$ of $t$ indices contains a subset $W(S)$ with product $1$ that leaves fewer than $D$\nindices over: take a non-empty zero-sum subset $I\\subseteq S$ (the hypothesis applies as long as $|S|\\ge D$), delete it and repeat\non $S\\setminus I$; the union of the pieces has product $1$. The map $S\\mapsto W(S)$ sends the $\\binom nt$ sets of size $t$ to\nzero-sum sets. The preimage of a zero-sum set $W_0$ injects, by $S\\mapsto S\\setminus W_0$, into the subsets of $\\{1,\\dots,n\\}$ of\nthe fixed size $k=t-|W_0|<D$, so it has at most $\\binom nk\\le n^{k}\\le n^{D-1}$ elements. Hence\n$\\binom nt\\le n^{D-1}\\cdot\\#\\{\\text{zero-sum sets}\\}$. Finally $2^n=\\sum_i\\binom ni\\le (n+1)\\binom nt$ and $n+1\\le n^2$, which gives\n$2^n\\le n^{D+1}\\cdot\\#\\{\\text{zero-sum sets}\\}$.\n\n**Steps in Lean.**\n1. `sub_zero_sum`: the hypothesis, stated for sequences indexed by `Fin m`, applies to the subsequence indexed by a subset\n   $S$ of `Fin n` (transport along `S.equivFin`).\n2. `greedy`: strong induction on $|S|$ gives $W\\subseteq S$ with product $1$ and $|S\\setminus W|<D$.\n3. `count_main`: `Finset.card_le_mul_card_image` for the map $W$ on the sets of size $n/2$, the injection into subsets of fixed\n   size, `Nat.choose_le_pow`, `Nat.sum_range_choose` and `Nat.choose_le_middle`.\n\n**Credit.** The count is Proposition 1.2 of W. R. Alford, A. Granville and C. Pomerance, \"There are infinitely many Carmichael\nnumbers\", Ann. of Math. 139 (1994), in the form with a general bound $D$ for the Davenport constant and the weaker constant\n$2^n/n^{D+1}$ (their argument also counts only subsequences of bounded length). Larsen's method, D. Larsen, \"Carmichael numbers in\nall possible arithmetic progressions\", arXiv:2504.09056v2, rests on this AGP count. It is a lemma in V. Mele, \"Larsen's method for\n$(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$\", preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246e_agp_count",
+ "has_solution": true
+}

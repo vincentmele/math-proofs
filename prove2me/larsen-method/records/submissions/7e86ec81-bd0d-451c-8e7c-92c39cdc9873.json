@@ -1,0 +1,15 @@
+{
+ "id": "7e86ec81-bd0d-451c-8e7c-92c39cdc9873",
+ "theorem_id": "a09ce5ba-cb93-5705-a77e-dc20b299d5cd",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T03:07:42.636273+00:00",
+ "updated_at": "2026-12-31T13:15:10.096278+00:00",
+ "accepted_at": "2026-12-31T03:10:14.922388+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** The reduction at $3$ and $4$: a compatible progression $r\\bmod m$ becomes, after at most two auxiliary primes for $a=-1$ and at most one for $a=1$, a compatible progression $r'\\bmod P_0m$ with gcd $P_0\\gcd(r,m)$ whose class satisfies (★).\n\n**Steps.** The two cases are the children `p246b_ab1_red_minus` ($a=-1$, at most two primes) and `p246b_ab1_red_plus` ($a=1$, at most one prime); the bound on the number of prime factors is `if a = 1 then 1 else 2`.\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.ab_reduction",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "82e67172-2402-5e03-be29-45fb50420eb0",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_deg_one",
+ "theorem_title": "Ideals of prime norm l in Q(m^(1/s)) and the s-th roots of m modulo l",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField Polynomial in\ntheorem p246n_deg_one (s m ℓ : ℕ) (hℓ : ℓ.Prime) (hℓsm : ¬ ℓ ∣ s * m)\n    (hirr : Irreducible (X ^ s - C (m : ℚ))) (F : Type) [Field F] [NumberField F]\n    (hF : Module.finrank ℚ F = s) (α : F) (hα : α ^ s = m) :\n    Nat.card {I : Ideal (𝓞 F) // Ideal.absNorm I = ℓ} = Nat.card {z : ZMod ℓ // z ^ s = (m : ZMod ℓ)} := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $s,m\\ge0$ be integers with $X^s-m$ irreducible over $\\mathbb Q$, let $F$ be a number field of degree $s$ containing an element $\\alpha$ with $\\alpha^s=m$ (so $F=\\mathbb Q(\\alpha)$), and let $\\ell$ be a prime not dividing $sm$. Then the number of ideals of $\\mathcal O_F$ of norm $\\ell$ equals the number of $z\\in\\mathbb Z/\\ell\\mathbb Z$ with $z^s=m$.",
+ "created_at": "2026-12-30T04:50:58.98248+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

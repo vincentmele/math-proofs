@@ -1,0 +1,15 @@
+{
+ "id": "152bad85-89ef-4267-a869-c1eefbcaf948",
+ "theorem_id": "f778e736-3add-537e-97a3-2bf34f1d8918",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:15:47.208355+00:00",
+ "updated_at": "2026-12-31T13:12:33.957156+00:00",
+ "accepted_at": "2026-12-30T05:16:42.150488+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $L,\\ell_0>0$, $\\lambda=\\lambda(L)\\ge2$ with $\\lambda\\ell_0(2+\\log(L\\ell_0))\\le\\lambda^2$, $C$ a finite set of integers prime to $L$, and $J$ with $\\lceil J/2\\rceil+\\lambda^2\\le J$. Then one can choose, for every $J$-element subset $T\\subseteq C$, a subset $B_T\\subseteq T$ with\n$$\\lceil J/2\\rceil\\le|B_T|<\\lceil J/2\\rceil+\\lambda^2,\\qquad \\prod_{p\\in B_T}p\\equiv1\\pmod L,\\qquad |B_T|\\equiv0\\pmod{\\ell_0}.$$\n\n**Idea.** In the group $\\Gamma=(\\mathbb Z/L)^\\times\\times\\mathbb Z/\\ell_0$ every sequence of $\\lambda^2$ elements has a non-empty zero-sum subsequence; removing such blocks from $T$ repeatedly leaves a subset of the required size with trivial product.\n\n**Steps.** (1) The exponent of $\\Gamma$ divides $\\lambda(L)\\ell_0$ and $|\\Gamma|=\\varphi(L)\\ell_0\\le L\\ell_0$, so the numerical hypothesis gives $\\exp(\\Gamma)(2+\\log|\\Gamma|)\\le\\lambda^2$. (2) The first part of `LarsenShiftedCarmichael.lemma_4_8_davenport` (the Davenport bound) then says that every sequence of $n\\ge\\lambda^2$ elements of $\\Gamma$ has a non-empty subsequence with product $1$. (3) Apply `LarsenShiftedCarmichael.p246z_zero_sum_piece` with $D=\\lambda^2$, $a=\\lceil J/2\\rceil$ (so $a+D\\le J$) and $g(p)=(p\\bmod L,\\,1)$: for every $J$-subset $T$ of $C$ it gives $B_T\\subseteq T$ with $a\\le|B_T|<a+D$ and $\\prod_{p\\in B_T}g(p)=1$ in $\\Gamma$. (4) The first coordinate of this product is $\\prod_{B_T}p\\bmod L$ (all $p\\in C$ are prime to $L$), and the second is $|B_T|\\bmod\\ell_0$; so both are trivial, which are the two congruences.\n\n**Credit.** This is the zero-sum construction of the pieces $B_T$ in Section 4.3 \"the pieces\" of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (see Fact F10), following D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Proposition 4, Section 7), with the Davenport bound of Alford–Granville–Pomerance via van Emde Boas–Kruyswijk and Meshulam. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_zerosum",
+ "has_solution": true
+}

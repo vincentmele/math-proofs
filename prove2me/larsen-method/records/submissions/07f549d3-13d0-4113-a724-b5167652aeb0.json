@@ -1,0 +1,15 @@
+{
+ "id": "07f549d3-13d0-4113-a724-b5167652aeb0",
+ "theorem_id": "2722f752-63ed-50b3-bc97-245c054b8efb",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:01:38.437019+00:00",
+ "updated_at": "2026-12-31T13:12:09.741254+00:00",
+ "accepted_at": "2026-12-29T23:03:22.294493+00:00",
+ "vote_count": 0,
+ "explanation": "## The first primes of Larsen's multiplier\n\n**Statement.** Let $q\\ge1$, $g$ a positive odd integer, and $a_0,\\dots,a_{n-1}$ integers prime to $\\mathrm{lcm}(q,4)$ with $a_i\\equiv3\\pmod4$ and $a_i\\not\\equiv1$ modulo every odd prime of $q$. There is a set $S$ of $n$ primes, each $\\equiv3\\pmod4$ and larger than $\\max(3,q,g)$, such that\n$\\frac{p-1}2$ is prime to $3qg\\prod_{p'\\in S}p'$ for every $p\\in S$, and $\\prod_{p\\in S}p\\equiv\\prod a_i\\pmod q$.\n\n**Idea.** Induction on $n$. Given $S$ for $n$, put $Q=\\mathrm{lcm}(q,8)$ and let $B$ be the set of primes dividing $3qg\\prod_{p'\\in S}p'$ but not $Q$ (all odd). By the Chinese remainder theorem there is $c$ with $c\\equiv a_n\\pmod Q$ and $c\\equiv2\\pmod\\ell$ for $\\ell\\in B$;\n$c$ is prime to $Q\\prod_B\\ell$, so Dirichlet's theorem gives a prime $p>N$ in that class, with $N$ larger than everything chosen so far. Then $p\\equiv3\\pmod4$, $p\\equiv a_n\\pmod q$, and a prime $\\ell\\mid 3qg\\prod p'$ does not divide $\\frac{p-1}2$:\nfor $\\ell=2$ because $\\frac{p-1}2$ is odd, for an odd $\\ell\\mid q$ because $p\\equiv a_n\\not\\equiv1\\pmod\\ell$, and for $\\ell\\in B$ because $p\\equiv2\\pmod\\ell$. The new prime is prime to $\\frac{p'-1}2$ for the older primes $p'$ because $p>p'$.\n\n**Steps in Lean.** `crt_system` (`Nat.chineseRemainderOfFinset`), `dir_system` (`Nat.forall_exists_prime_gt_and_eq_mod`), `nextprime` (one step), `primes` (the induction).\n\n**Credit.** This is a lemma in the proof of Lemma 9.6 of V. Mele, \"Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$\", preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which corrects and follows Lemma 18 of D. Larsen, \"Carmichael numbers in all possible arithmetic progressions\", arXiv:2504.09056v2 (pp. 50--51). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246y_primes",
+ "has_solution": true
+}

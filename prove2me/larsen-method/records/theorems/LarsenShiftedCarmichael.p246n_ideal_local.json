@@ -1,0 +1,20 @@
+{
+ "theorem_id": "90a4ab5a-c8ce-58ae-a4dc-625bff6efc3d",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_ideal_local",
+ "theorem_title": "Ideals of prime-power norm in a number field: the local factor prod (1 - T^f_i)^(-1)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField in\ntheorem p246n_ideal_local (K : Type) [Field K] [NumberField K] (ℓ : ℕ) (hℓ : ℓ.Prime) :\n    ∃ (g : ℕ) (d : Fin g → ℕ), (∀ i, 1 ≤ d i) ∧ ∑ i, d i ≤ Module.finrank ℚ K ∧\n      ∀ k : ℕ, Nat.card {I : Ideal (𝓞 K) // Ideal.absNorm I = ℓ ^ k} =\n        Nat.card {e : Fin g → ℕ // ∑ i, e i * d i = k} := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$ be a number field of degree $n$ and $\\ell$ a prime. There are integers $d_1,\\dots,d_g\\ge1$ (the residue degrees of the primes of $\\mathcal O_K$ above $\\ell$) with $\\sum_i d_i\\le n$ such that for every $k\\ge0$ the number of ideals of $\\mathcal O_K$ of norm $\\ell^k$ is\n$$\\#\\{(e_1,\\dots,e_g)\\in\\mathbb N^g:\\ e_1d_1+\\dots+e_gd_g=k\\};$$\nequivalently $\\sum_k a_K(\\ell^k)T^k=\\prod_{i}(1-T^{d_i})^{-1}$.",
+ "created_at": "2026-12-30T04:50:37.189687+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

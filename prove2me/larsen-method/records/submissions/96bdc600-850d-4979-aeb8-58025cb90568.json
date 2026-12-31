@@ -1,0 +1,15 @@
+{
+ "id": "96bdc600-850d-4979-aeb8-58025cb90568",
+ "theorem_id": "c68fd0d5-b957-5ce5-9971-417979537133",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:13:39.418672+00:00",
+ "updated_at": "2026-12-31T13:15:50.289964+00:00",
+ "accepted_at": "2026-12-30T05:14:27.719857+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $Q$ be a finite set of primes, $b\\in\\mathbb Z$, $m,\\tau\\in\\mathbb N$, such that $bm$ has odd multiplicative order modulo every $q\\in Q$ and $m\\tau\\equiv b\\pmod{\\prod_{q\\in Q}q}$. Then $\\tau$ is a square in $\\mathbb Z/\\prod_Qq$ and $\\gcd\\bigl(\\tau,\\prod_Qq\\bigr)=1$.\n\n**Idea.** Modulo one prime $q$, $x=bm\\equiv m^2\\tau$ has odd order, so $x$ is a square, hence so is $\\tau$; the squares glue over the distinct primes by the Chinese remainder theorem.\n\n**Steps.** (1) Fix $q\\in Q$; since $q\\mid\\prod_Qq$, $m\\tau\\equiv b\\pmod q$, so $x=bm\\equiv m^2\\tau\\pmod q$. (2) Let the order of $x$ be $2j+1$. Then $x^{2j+1}=1$, so $x\\ne0$, and consequently $m\\not\\equiv0$ and $\\tau\\not\\equiv0\\pmod q$. Moreover $x=x^{2j+2}=(x^{j+1})^2$. (3) Therefore $\\tau\\equiv x\\,m^{-2}=(x^{j+1}m^{-1})^2$ is a square modulo $q$, and $q\\nmid\\tau$. (4) If $t$ is a square modulo coprime $m_1$ and $m_2$, it is a square modulo $m_1m_2$ (`ZMod.chineseRemainder`: combine the two square roots); induction on $Q$ (the empty product is $1$, where everything is a square) shows that $\\tau$ is a square modulo $\\prod_Qq$. (5) $\\tau$ is prime to each $q\\in Q$, hence to $\\prod_Qq$.\n\n**Credit.** This is Lemma 3.1 (Property (2$'$)) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, used in the choice of the residue $\\tau$ in the method of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Proposition 4, Lemma 15, Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_square",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "722d66dc-8190-5a4b-a85a-bfdb5bdf0488",
+ "theorem_name": "LarsenShiftedCarmichael.p246k_class_minus",
+ "theorem_title": "The residue class of primes $p$ with $p\\equiv bd-1\\ (dr)$ and $p\\equiv-1\\ (de)$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246k_class_minus (d r e : ℕ) (b : ℤ) (hd : 0 < d) (hr : 0 < r) (he : 0 < e)\n    (hre : Nat.Coprime r e) (hcop : Int.gcd (b * d - 1) r = 1) :\n    ∃ c : ℕ, c < d * r * e ∧ Nat.Coprime c (d * r * e) ∧ ∀ p : ℕ,\n      ((p : ℤ) ≡ c [ZMOD ((d * r * e : ℕ) : ℤ)] ↔\n        ((p : ℤ) ≡ b * d - 1 [ZMOD ((d * r : ℕ) : ℤ)] ∧ (p : ℤ) ≡ -1 [ZMOD ((d * e : ℕ) : ℤ)])) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $d,r,e\\ge1$ with $\\gcd(r,e)=1$, $b\\in\\mathbb Z$ and $\\gcd(bd-1,r)=1$. There is a residue $c$ modulo $dre$, coprime to $dre$, such that for every integer $p\\ge0$: $p\\equiv c\\pmod{dre}$ if and only if $p\\equiv bd-1\\pmod{dr}$ and $p\\equiv-1\\pmod{de}$ (Chinese remainder theorem for moduli with common factor $d$).",
+ "created_at": "2026-12-29T21:06:26.088741+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_4_2_minus`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

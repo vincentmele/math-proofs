@@ -1,0 +1,20 @@
+{
+ "theorem_id": "958d508f-4802-592f-bd86-2c96efa4fbbb",
+ "theorem_name": "LarsenShiftedCarmichael.p246c_sum_chars",
+ "theorem_title": "The sum of the characters of $2$-power order at an element of even order",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246c_sum_chars (T q : ℕ) (hq : Odd q) (hT : ∀ ℓ ∈ q.primeFactors, ¬ ℓ ≡ 1 [MOD 2 ^ T])\n    (g : ZMod q) (hg : IsUnit g) (hord : Even (orderOf g)) :\n    ∑ χ ∈ chars2T T q, χ g = -1 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $T\\ge0$ and let $q$ be an odd positive integer none of whose prime factors is $\\equiv1\\pmod{2^T}$. Let $g$ be a unit modulo $q$ of even multiplicative order. Then $\\sum\\chi(g)=-1$, the sum over the non-principal Dirichlet characters $\\chi$ modulo $q$ with $\\chi^{2^T}=\\chi_0$. (The exponent of the unit group modulo $q$ is the least common multiple of the $\\ell^{k-1}(\\ell-1)$ over the prime powers $\\ell^k\\parallel q$, so its $2$-part is less than $2^T$; hence every $2^T$-th power in the unit group has odd order, so $g$ is not one, and some character with $\\chi^{2^T}=\\chi_0$ is non-trivial at $g$; the sum over all such characters, the principal one included, is therefore $0$.)",
+ "created_at": "2026-12-28T01:08:08.164111+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `LarsenShiftedCarmichael.prop_5_5_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

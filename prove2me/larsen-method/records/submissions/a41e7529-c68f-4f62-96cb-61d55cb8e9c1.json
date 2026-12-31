@@ -1,0 +1,15 @@
+{
+ "id": "a41e7529-c68f-4f62-96cb-61d55cb8e9c1",
+ "theorem_id": "58459528-aace-5991-a9fd-731a6fa78fd7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:44:51.620566+00:00",
+ "updated_at": "2026-12-31T13:16:10.383619+00:00",
+ "accepted_at": "2026-12-29T17:45:35.256905+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $S$ be a sieve problem in the sense of Mathlib's `BoundingSieve`: a finite support of natural numbers with non-negative weights $w_n$, a squarefree product $P$ of sifting primes, a total mass $X$ and a density $\\nu$, with remainders $R_d=\\sum_{d\\mid n}w_n-\\nu(d)X$. Let $\\mu:\\mathbb N\\to\\mathbb R$ satisfy the *lower Möbius condition* $\\sum_{d\\mid n}\\mu(d)\\le[n=1]$ for every divisor $n$ of $P$. Then\n$$X\\sum_{d\\mid P}\\mu(d)\\nu(d)-\\sum_{d\\mid P}|\\mu(d)|\\,|R_d|\\ \\le\\ \\sum_{n\\in\\mathrm{supp},\\ (n,P)=1}w_n .$$\nIn Lean: `S.totalMass * S.mainSum μ - S.errSum μ ≤ S.siftedSum`.\n\n**Idea.** This is the fundamental inequality of every lower-bound sieve; it is the mirror image of the inequality that Mathlib proves for upper bound sieves.\n\n**Steps.**\n1. For each $n$ in the support, $[(n,P)=1]=[\\gcd(P,n)=1]\\ge\\sum_{d\\mid\\gcd(P,n)}\\mu(d)$, by the lower Möbius condition applied to the divisor $\\gcd(P,n)$ of $P$.\n2. Multiply by $w_n\\ge0$ and sum over $n$. Interchanging the sums, $\\sum_n w_n\\sum_{d\\mid(P,n)}\\mu(d)=\\sum_{d\\mid P}\\mu(d)\\sum_{d\\mid n}w_n=\\sum_{d\\mid P}\\mu(d)\\,\\mathrm{multSum}(d)$.\n3. Write $\\mathrm{multSum}(d)=\\nu(d)X+R_d$ to get $X\\sum_d\\mu(d)\\nu(d)+\\sum_d\\mu(d)R_d$, and bound $\\sum_d\\mu(d)R_d\\ge-\\sum_d|\\mu(d)||R_d|$.\n\n**Credit.** The inequality is the standard fundamental lemma of lower-bound sieves (see H. Halberstam and H.-E. Richert, *Sieve Methods*, Chapter 2, and H. Iwaniec, *Rosser's sieve*, Acta Arith. 36 (1980)). The Lean proof follows the proof of the upper-bound analogue `BoundingSieve.siftedSum_le_mainSum_errSum_of_upperMoebius` in Mathlib (A. Mellendijk et al., after D. R. Heath-Brown's lecture notes on sieves), with the inequalities reversed. It is used in the proof of Lemma 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as formalised in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246g_l2_sieve_lower",
+ "has_solution": true
+}

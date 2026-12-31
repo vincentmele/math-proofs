@@ -1,0 +1,15 @@
+{
+ "id": "3714b1d3-7627-4c12-8a50-5996d07a928a",
+ "theorem_id": "45719194-2e50-5e00-b75e-f22734efee4f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:58:25.745058+00:00",
+ "updated_at": "2026-12-31T13:13:11.89727+00:00",
+ "accepted_at": "2026-12-31T03:10:14.922388+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Existence, compatibility and the count are equivalent.\n\n**Steps.** (i)⇒(ii) is `ab_necessity`. (ii)⇒(iii) is `thm_ab_compat`. (iii)⇒(i): the count with $\\varepsilon=1/216$ exceeds $x^{1/216}>1$ for large $x$, so the set of such numbers up to $x$ is nonempty, and a number prime to $2b$ is prime to $b$.\n\n**Credit.** The notion of compatibility, the witness idea and the necessity argument are those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (compatibility on p. 5, necessity on p. 48), here for $(a,b)$-Carmichael numbers with $a=\\pm1$ and $b$ odd, where $p-a\\mid n-b$ for every prime $p\\mid n$. For $a=-1$ these are the numbers that go back to É. Lucas (Lucas–Carmichael numbers); for $a=1$, Carmichael's numbers. Dirichlet's theorem on primes in arithmetic progressions and the Chinese remainder theorem are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_ab_iff",
+ "has_solution": true
+}

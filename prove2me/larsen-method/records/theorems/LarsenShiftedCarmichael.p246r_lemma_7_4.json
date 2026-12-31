@@ -1,0 +1,20 @@
+{
+ "theorem_id": "553ec41d-84e4-5f81-ae2a-cab077889b49",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_lemma_7_4",
+ "theorem_title": "Lemma 7.4: a variance bound from typicality",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246r_lemma_7_4 (Q₀ T : Finset ℕ) (hQ : ∀ q ∈ Q₀, q.Prime) (hT : T ⊆ Q₀) (hs : 1 ≤ T.card)\n    (hN : 4 * T.card ^ 2 + 2 * T.card ≤ Q₀.card)\n    (χ : DirichletCharacter ℂ (∏ q ∈ T, q))\n    (htyp : ‖∑ U ∈ Q₀.powersetCard (2 * T.card), χ ((∏ q ∈ U, q : ℕ) : ZMod (∏ q ∈ T, q))‖ ≤\n      (Q₀.card.choose (2 * T.card) : ℝ) / 4)\n    (β : ℝ) :\n    ((Q₀ \\ T).card : ℝ) ≤ 8 * Real.pi ^ 2 * T.card *\n      ∑ q ∈ Q₀ \\ T, distNearestInt (Complex.arg (χ (q : ZMod (∏ q ∈ T, q))) / (2 * Real.pi) - β) ^ 2 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Lemma 7.4 (variance from typicality).** Let $\\mathcal Q_0$ be a finite set of primes, $T\\subseteq\\mathcal Q_0$ with $s=|T|\\ge1$ and $4s^2+2s\\le|\\mathcal Q_0|$, $n=\\prod_{q\\in T}q$, and $\\chi$ a Dirichlet character modulo $n$ with\n$$\\Bigl|\\sum_{U\\subseteq\\mathcal Q_0,\\ |U|=2s}\\chi\\Bigl(\\prod_{q\\in U}q\\Bigr)\\Bigr|\\ \\le\\ \\tfrac14\\binom{|\\mathcal Q_0|}{2s}.$$\nFor $q\\notin T$ write $\\beta_q=\\arg\\chi(q)/(2\\pi)$. Then for every real $\\beta$,\n$$\\#(\\mathcal Q_0\\setminus T)\\ \\le\\ 8\\pi^2 s\\sum_{q\\in\\mathcal Q_0\\setminus T}\\|\\beta_q-\\beta\\|^2 ,$$\nwhere $\\|u\\|$ is the distance from $u$ to the nearest integer; that is, the mean square of $\\|\\beta_q-\\beta\\|$ over $\\mathcal Q_0\\setminus T$ is at least $1/(8\\pi^2s)$.",
+ "created_at": "2026-12-30T00:44:49.590292+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_far`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

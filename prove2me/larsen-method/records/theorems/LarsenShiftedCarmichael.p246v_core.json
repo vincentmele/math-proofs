@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3bbfee51-1e56-5b08-9d27-c84294237450",
+ "theorem_name": "LarsenShiftedCarmichael.p246v_core",
+ "theorem_title": "Larsen's Proposition 2 with abstract hypotheses on the moduli d",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246v_core (A : ℕ) (hA : 7 ≤ A) (γ : ℝ) (hγ : 1 ≤ γ) (δ : ℝ) (hδ : 0 < δ) (hδ' : δ ≤ 1 / 3)\n    (c : ℝ) (hc : 0 < c) (s : ℕ → ℕ)\n    (hs : ∀ X : ℕ, vaughanSum (Real.exp (c * Real.sqrt (Real.log X))) (Real.sqrt X) X (s X)\n        (fun X' => 1 / X') ≤ 1 / Real.exp (c * Real.sqrt (Real.log X)))\n    (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ (T D₀ : ℝ) (N w : ℕ), Squarefree N →\n      (∀ p ∈ N.primeFactors, 3 ≤ p ∧ (p : ℝ) ≤ Real.log x ^ γ) → 2 * w < N.primeFactors.card →\n      1 ≤ D₀ → T ≤ Real.sqrt x → x ^ (6 * δ) ≤ D₀ * x →\n      (∀ d ∈ (Nat.divisors N).filter (fun d => d.primeFactors.card = w),\n          D₀ ≤ (d : ℝ) ∧ (d : ℝ) ≤ T ∧ (d : ℝ) ≤ 2 * (Nat.totient d : ℝ)) →\n      (Nat.gcd (s ⌊T * x⌋₊) N : ℝ) < (s ⌊T * x⌋₊ : ℝ) / Real.log x ^ (2 * A) →\n      ((((Nat.divisors N).filter fun d => d.primeFactors.card = w).filter fun d : ℕ =>\n          ¬ (∑ q ∈ (Finset.Icc 1 ⌊x ^ δ⌋₊).filter (fun q => 2 * d ∣ q), apError ((d : ℝ) * x) q <\n            x / Real.log x ^ A)).card : ℝ) ≤\n        ε * (((Nat.divisors N).filter fun d => d.primeFactors.card = w).card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Larsen's Proposition 2 with abstract hypotheses on the moduli. Let $A\\ge7$ be an integer, $\\gamma\\ge1$, $0<\\delta\\le\\frac13$, $c>0$, and let $s:\\mathbb N\\to\\mathbb N$ satisfy, for every integer $X\\ge0$,\n$$\\sum_{\\substack{q\\le e^{c\\sqrt{\\log X}}\\\\ s(X)\\nmid q}}\\frac q{\\varphi(q)}\\sideset{}{^\\ast}\\sum_{\\chi\\bmod q}\\ \\sup_{\\sqrt X\\le X'\\le X}\\frac{|\\psi'(X',\\chi)|}{X'}\\le e^{-c\\sqrt{\\log X}}$$\n(the conclusion of Larsen's Lemma 6). Then for every $\\varepsilon>0$ there is $x_0$ such that for all real $x\\ge x_0$, all reals $T,D_0$ and all $N,w\\in\\mathbb N$ with: $N$ squarefree, every prime factor $p$ of $N$ with $3\\le p\\le(\\log x)^\\gamma$; $2w<\\omega(N)$; $D_0\\ge1$, $T\\le\\sqrt x$, $x^{6\\delta}\\le D_0x$; every $d\\in\\mathcal D=\\{d\\mid N:\\omega(d)=w\\}$ with $D_0\\le d\\le T$ and $d\\le2\\varphi(d)$; and $(s(\\lfloor Tx\\rfloor),N)<s(\\lfloor Tx\\rfloor)/\\log^{2A}x$:\n$$\\#\\Bigl\\{d\\in\\mathcal D:\\ \\sum_{\\substack{q\\le x^\\delta\\\\2d\\mid q}}\\max_{(c,q)=1}\\Bigl|\\pi(dx;q,c)-\\frac{\\pi(dx)}{\\varphi(q)}\\Bigr|\\ \\ge\\ \\frac x{\\log^Ax}\\Bigr\\}\\ \\le\\ \\varepsilon\\,\\#\\mathcal D .$$",
+ "created_at": "2026-12-29T21:34:59.301168+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246v_prop_6_1`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b19cf063-9eb3-47ad-ac16-33dbc457126b",
+ "theorem_id": "c56d8c81-eab4-5b43-ae7c-66c71780379d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:50:08.19297+00:00",
+ "updated_at": "2026-12-31T13:16:49.02416+00:00",
+ "accepted_at": "2026-12-30T02:53:48.298721+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $a=\\pm1$ and $0<\\iota\\le\\frac14$ there are $C,x_0$ such that for $x\\ge x_0$, $d\\ge1$ and $1\\le r\\le x^{\\iota/2}$, the number of even $k\\le x$ with $P^-(k/2)>x^\\iota$, $k/2$ composite, $|dk+a|$ prime, and an odd prime $\\ell\\mid k$ with $r\\mid\\ell-1$, is at most $C\\prod_{p\\mid d,\\,p>2}(1-2/p)^{-1}x/(\\varphi(r)\\log^2x)$.\n\n**Idea.** Write $k=2\\ell n$ and apply Larsen's Lemma 3 to $2\\ell d$ and $x/(2\\ell)$, then sum over $\\ell\\equiv1\\ (r)$ by Brun–Titchmarsh.\n\n**Steps.** (1) $k/2=\\ell n$ with $n>1$, $P^-(n)>x^\\iota$, so $x^\\iota<\\ell$ and $2\\ell\\le x^{1-\\iota}$, $x/(2\\ell)\\ge x^\\iota$. (2) `LarsenShiftedCarmichael.larsen_lemma_3` (`lemma_4_3_minus` for $a=-1$): $\\ll\\prod_{p\\mid2\\ell d,\\,p>2}(1-2/p)^{-1}\\,x/(\\ell\\log^2x)$, and the factor at $\\ell$ is at most $2$. (3) `LarsenShiftedCarmichael.p246u_bt_recip` with $A=x^\\iota$, $B=x$: $\\sum_{\\ell\\equiv1\\,(r)}1/\\ell\\le4C_B/(\\iota\\varphi(r))$.\n\n**Credit.** The bound for $\\mathcal K_d'$ on p. 25 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, used to remove the cofactors with $r\\mid\\ell-1$ ($r\\in[R_1,R_2]$, $r=2^T$, $r\\mid\\varphi(L)$) in Lemma 6.2 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (with Lemma 4.3 for $a=-1$). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_badr",
+ "has_solution": true
+}

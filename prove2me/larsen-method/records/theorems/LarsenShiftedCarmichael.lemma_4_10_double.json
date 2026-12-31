@@ -1,0 +1,21 @@
+{
+ "theorem_id": "a3b26330-0d1a-50a3-8c7f-cf5c0965c817",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_4_10_double",
+ "theorem_title": "Lemma 4.10 (the double count), abstract form",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_4_10_double {α : Type} [DecidableEq α] (U : Finset α) (J' : ℕ) (γ : ℝ) (hγ : 0 < γ)\n    (hγ' : γ < 1 / 4) (hJ'U : (1 / 2 + γ) * (J' : ℝ) ≤ (U.card : ℝ) / 2)\n    (Z : Finset (Finset α))\n    (hZ : ∀ T ∈ Z, T ⊆ U ∧ (1 / 2 - γ) * (J' : ℝ) ≤ (T.card : ℝ) ∧ (T.card : ℝ) ≤ (1 / 2 + γ) * (J' : ℝ))\n    (M δ : ℝ) (hM : 0 ≤ M)\n    (hgood : (1 - δ) * ((U.powersetCard J').card : ℝ) ≤\n      (((U.powersetCard J').filter fun Ps => M ≤ (((Z.filter fun T => T ⊆ Ps).card : ℕ) : ℝ)).card : ℝ)) :\n    (1 - δ) * ((U.card.choose ⌈(1 / 2 - γ) * (J' : ℝ)⌉₊ : ℕ) : ℝ) * M / (2 : ℝ) ^ J' ≤ (Z.card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $U$ be a finite set of $n'$ elements, $\\gamma\\in(0,\\frac14)$, $J'\\ge0$ with $(\\frac12+\\gamma)J'\\le n'/2$, and $\\mathcal Z$ a family of subsets $T\\subseteq U$ with $(\\frac12-\\gamma)J'\\le|T|\\le(\\frac12+\\gamma)J'$. If at least $(1-\\delta)\\binom{n'}{J'}$ of the $J'$-subsets $P^*\\subseteq U$ contain at least $M\\ge0$ members of $\\mathcal Z$, then $$|\\mathcal Z|\\ge(1-\\delta)\\binom{n'}{s_0}\\frac M{2^{J'}},\\qquad s_0=\\lceil(\\tfrac12-\\gamma)J'\\rceil.$$\n\n**Formalization Note** This is the double count of the source's proof (its second paragraph). With $M=2^{J'}J'^{-\\lambda^2-1}/(2|G_2||G_3|)$, which the first paragraph obtains from Lemma 4.9, Hoeffding's inequality and the sizes, it gives the lemma's bound $|\\mathcal Z_I|\\ge(1-o(1))\\binom{n'}{s_0}J'^{-\\lambda^2-1}/(2|G_2||G_3|)$.",
+ "created_at": "2026-12-29T18:21:13.92889+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 4.10 (Section 4.6).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

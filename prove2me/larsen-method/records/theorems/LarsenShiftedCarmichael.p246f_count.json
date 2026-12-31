@@ -1,0 +1,20 @@
+{
+ "theorem_id": "81e4e724-4e55-59af-b67c-4cb7808f67ee",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_count",
+ "theorem_title": "The count of seeds for every large x, for one value of iota",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246f_count (a b : ℤ) (m q₀ : ℕ) (a₀ : ℤ) (ℓ₀ : ℕ) (ha : a = 1 ∨ a = -1) (hb : Odd b)\n    (hm : 0 < m) (hmo : Odd m) (hms : Squarefree m) (hbm : Int.gcd b m = 1) (hE : ¬ InE (b * m))\n    (hq₀ : 0 < q₀) (hq₀e : Even q₀) (ha₀ : Int.gcd a₀ q₀ = 1) (ha₀' : Int.gcd (a₀ - a) q₀ = 2)\n    (hℓ₀ : 0 < ℓ₀) (hpar : a = -1 → Even ℓ₀)\n    (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 1000) (η : ℝ) (hη : 0 < η) :\n    ∃ X₁ : ℝ, ∀ X : ℝ, X₁ ≤ X →\n      X ^ ((1 - 2 * ι) / (1 + 2 * ι) * (1 - ι) * ((1 / 18 - 3 * ι) * (1 - ι) * (1 / 5 - 5 * ι) / (6 / 5 - 5 * ι)) - η) < (seedCount a b m q₀ a₀ ℓ₀ X : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The count of seeds for every large $x$, for one $\\iota$.** With $a,b,m,q_0,a_0,\\ell_0$ as in Proposition 4.1 but with $\\ell_0$ only required to be even when $a=-1$, $0<\\iota\\le\\frac1{1000}$, $E(\\iota)=\\frac{1-2\\iota}{1+2\\iota}(1-\\iota)\\frac{(\\frac1{18}-3\\iota)(1-\\iota)(\\frac15-5\\iota)}{\\frac65-5\\iota}$ and $\\eta>0$: for every large $X$, $X^{E(\\iota)-\\eta}<\\mathrm{seedCount}(X)$, the number of squarefree $N\\le X$ prime to $2|b|mq_0$ with $\\omega(N)\\equiv2\\pmod{\\ell_0}$ and $p\\equiv a_0\\pmod{q_0}$, $p-a\\mid mN-b$ for every prime $p\\mid N$.",
+ "created_at": "2026-12-30T04:42:53.162236+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_general`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

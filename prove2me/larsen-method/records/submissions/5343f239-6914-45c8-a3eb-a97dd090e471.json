@@ -1,0 +1,15 @@
+{
+ "id": "5343f239-6914-45c8-a3eb-a97dd090e471",
+ "theorem_id": "bf5a002d-70ed-51dd-bdb9-2d31a35b891d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T18:30:47.144741+00:00",
+ "updated_at": "2026-12-31T13:14:01.015485+00:00",
+ "accepted_at": "2026-12-29T18:32:38.549375+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $B>0$ such that for $h,M\\ge1$, $a\\in\\{1,-1\\}$, $r$, $K_1\\le K_2$ with $X=(K_2-K_1)/M\\ge3$ and $2\\le z\\le X$,\n$$\\#\\{x\\in[K_1,K_2):x\\equiv r\\ (M),\\ q\\nmid x(hx+a)\\ \\forall q<z,\\ q\\nmid 2hM\\}\\le B\\,X\\prod_{q<z,\\ q\\nmid 2hM}\\Bigl(1-\\frac2q\\Bigr).$$\n\n**Idea.** This is the upper half of the fundamental lemma of Halberstam and Richert applied to the sequence $\\mathcal A=\\{x(hx+a)\\}$ with sifting primes $q\\nmid 2hM$ and density $\\omega(q)=2$.\n\n**Steps.** We apply `L2MinusVanishing.p245e_fl_upper` with dimension $\\kappa=8$, $\\alpha=1/4$, $A_1=3$, $A_2=6$, $A_0'=2$, $U=1$. Condition $(\\Omega_1)$: $2/q\\le 2/3$ for $q\\ge3$. Condition $(\\Omega_2(8))$: $\\sum_{w\\le q<z}2\\log q/q\\le 8\\log(z/w)+6$, from Chebyshev's bound $\\theta(x)\\le x\\log4$ on dyadic blocks. Conditions $(R_0)$, $(R_1)$: by `LarsenShiftedCarmichael.p246p_pairrem` the remainder satisfies $|R_d|\\le 2^{\\omega(d)}\\le d$, so the sum over $d<X^{1/4}$ is at most $2X^{1/2}$, which is $\\le K(U')X/\\log^{8+U'}X$. The product $W(z)$ of the lemma is the displayed product, and $1+\\log^{-1}X\\le2$.\n\n**Credit.** The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions* (arXiv:2504.09056v2, Lemma 18), as adapted in V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, where this estimate enters the proof of the sieve counts of Proposition 5.5 (Larsen's Lemma 18 with the shift). Platform theorems used: `L2MinusVanishing.p245e_fl_upper` and `LarsenShiftedCarmichael.p246p_pairrem`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246p_pairsieve",
+ "has_solution": true
+}

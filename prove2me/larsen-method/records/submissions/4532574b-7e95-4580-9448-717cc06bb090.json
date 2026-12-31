@@ -1,0 +1,15 @@
+{
+ "id": "4532574b-7e95-4580-9448-717cc06bb090",
+ "theorem_id": "4e07d3e1-cbf9-52ca-94b8-fca7c9c8e253",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:36:50.198149+00:00",
+ "updated_at": "2026-12-31T13:13:35.688489+00:00",
+ "accepted_at": "2026-12-29T23:37:33.715694+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement (Lemma 9.5).** Let $v\\ne1$ be a squarefree integer and $W\\ge1$ with $8v\\mid W$. There are $\\eta_0>0$ and $x_0$ such that for every $c$ with $(c,W)=1$, $c\\equiv3\\pmod4$, $((c-1)/2,W/2)=1$ and $(v/\\frac{c-1}2)=1$, and every $x\\ge x_0$,\n$$\\#\\Bigl\\{p\\le x:\\ p\\equiv c\\ (W),\\ \\Bigl(\\frac v\\ell\\Bigr)=1\\text{ for every prime }\\ell\\mid\\tfrac{p-1}2\\Bigr\\}\\ge\\eta_0\\frac x{(\\log x)^{3/2}} .$$\n\n**Proof.** Take $c_1$ from `p246s_sifted_lower` and $C_2$ from `p246s_two_inert`, and fix $\\eta=\\min(\\frac16,c_1/(2\\max(C_2,1)))$, which depends on $v$ and $W$ only; then $C_2\\eta\\le c_1/2$. Put $z=x^{1/2-\\eta}$.\n1. The sifted primes ($p\\le x$, $p\\equiv c$, no prime $\\ell<z$ with $\\ell\\nmid W$, $(v/\\ell)=-1$ dividing $(p-1)/2$) number at least $c_1\\sqrt\\eta\\,x/(\\log x)^{3/2}$ (`p246s_sifted_lower`).\n2. For a sifted $p$, $(p-1)/2<x/2\\le z^3$ (as $\\eta\\le\\frac16$), so by the parity step (`p246s_parity`) either $p$ is counted by the lemma, or $\\ell^2\\mid(p-1)/2$ for a prime $\\ell\\ge z$, or $(p-1)/2=s\\ell_1\\ell_2$ with $s\\in\\mathcal U$ and primes $z\\le\\ell_1<\\ell_2$.\n3. The second kind number at most $x/z+1$ (`p246s_square_count`), the third at most $C_2\\eta^{3/2}x/(\\log x)^{3/2}\\le\\frac{c_1}2\\sqrt\\eta\\,x/(\\log x)^{3/2}$ (`p246s_two_inert`).\n4. For large $x$, $x/z+1=x^{1/2+\\eta}+1\\le\\frac{c_1}4\\sqrt\\eta\\,x/(\\log x)^{3/2}$. So the count is at least $\\eta_0x/(\\log x)^{3/2}$ with $\\eta_0=\\frac{c_1}4\\sqrt\\eta$.\n\n**Imported.** The children `p246s_sifted_lower`, `p246s_parity`, `p246s_square_count`, `p246s_two_inert` (and through them the Bombieri--Vinogradov theorem, Mertens' theorem, the mission's `p246h_sieve_lower_half`, `larsen_lemma_3` and `p246g_l2_phi_facts`).\n\n**Credit.** This is Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). That lemma replaces the large-sieve step of Larsen's Lemma 18 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 50) by H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1), at the level of distribution given by the Bombieri--Vinogradov theorem, and removes the survivors with two large prime factors by the upper bound for prime pairs of H. Halberstam and H.-E. Richert (*Sieve Methods*, Theorem 3.12). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_5_split",
+ "has_solution": true
+}

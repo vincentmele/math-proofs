@@ -1,0 +1,32 @@
+== 1. the constructed multipliers (construct.out) ==
+   rows: 2004;  square-admissible: 2004;  odd-order admissible: 978;  odd-order flag agrees with the Go program: 2004
+PASS  1a every constructed multiplier is square-admissible
+PASS  1b the Go odd-order flag agrees with znorder on every row
+   square-admissible but not odd-order: 1026 (these need the square relaxation)
+   first examples: [[1, -1, 11, "B"], [1, -3, 38137, "D"], [-1, -3, 73, "C"], [1, -27, 38137, "D"], [-1, -27, 73, "C"], [1, -25, 59, "B"]]
+== 2. must-fail: corrupted multipliers (corrupt.out), last prime replaced by a prime of the same class failing the split condition ==
+   rows: 1503;  accepted: 0
+PASS  (control failed as it must) 2a some corrupted multiplier is square-admissible
+== 3. positive control: the paper's table (odd-order multipliers) ==
+   rows: 50;  odd-order admissible: 50;  square-admissible: 50
+PASS  3a every table entry is odd-order admissible
+PASS  3b every table entry is square-admissible (odd order implies square)
+== 4. least multipliers (least.out) against an independent search, products of <= 2 primes < 400 ==
+   rows: 50;  least square and least odd-order multipliers agree with this search: 50;  least odd-order equals the paper's table: 50
+PASS  4a least multipliers reproduced
+PASS  4b least odd-order multipliers equal Table 1 of the paper
+== 5. the parity obstruction: (1, -3s^2) has no single-prime square multiplier ==
+   primes r < 10^6, r = 3 mod 4, square-admissible for some b in [-3, -27, -75, -147, -243, -363, -675]: 0
+PASS  5a no single prime below 10^6 is a square multiplier for (1, -3s^2), s = 1..15
+   the same search for b in [-1, -9, -25, -49]: 18997
+PASS  (control failed as it must) 5b the same search finds nothing for (1, -s^2) either
+PASS  5c every class c mod 24 with c = 3 (4), c = 2 (3) has kronecker(-3, (c-1)/2) = -1
+   classes: [11, 23]
+== 6. the elementary half of Theorem 9.15: a0, l0, and r - a | n - b for r | P, with omega(Pi) = 2 ==
+   multipliers with M <= 10^12: 2004;  4 | l0: 1026;  square-not-odd-order: 1026 (of which 4 | l0: 1026);  odd-order with 4 | l0: 0
+PASS  6a for every multiplier, two primes = a0 (mod 4M) give r - a | P Pi - b for every r | P
+PASS  6b every square-not-odd-order multiplier has 4 | l0 (so Prop. 4.1 for every l0 is needed)
+PASS  6c no odd-order multiplier gets 4 | l0 from this choice of a0
+   control: omega(Pi) = 3 (not = 2 mod l0) for the 1666 multipliers with a0 != 1 mod M: passes 0
+PASS  (control failed as it must) 6d omega(Pi) = 3 also gives r - a | P Pi - b for every such multiplier
+== summary: 14 passed, 0 failed ==

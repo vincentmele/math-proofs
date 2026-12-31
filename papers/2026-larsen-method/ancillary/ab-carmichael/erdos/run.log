@@ -1,0 +1,90 @@
+== carm11: (a,b) = (1,1), g0 = 1, parity 1, S = 5,7,11,13,17,19,23,29, stated class 11 mod 12
+solutions found: 17159
+  ok   n mod 12 = 11, n mod 36 = 35, omega = 9, digits = 36, primes mod 12: [11]
+  ok   n mod 12 = 11, n mod 36 = 35, omega = 9, digits = 38, primes mod 12: [11]
+  ok   n mod 12 = 11, n mod 36 = 35, omega = 11, digits = 39, primes mod 12: [11]
+checked 3 (stated class 11 mod 12), failures 0
+== carm3mod36: (a,b) = (1,1), g0 = 3, parity 0, S = 5,7,11,13,17,19,23,29, stated class 3 mod 36
+solutions found: 17075
+  ok   n mod 12 = 3, n mod 36 = 3, omega = 11, digits = 40, primes mod 12: [3, 11]
+  ok   n mod 12 = 3, n mod 36 = 3, omega = 11, digits = 40, primes mod 12: [3, 11]
+  ok   n mod 12 = 3, n mod 36 = 3, omega = 11, digits = 40, primes mod 12: [3, 11]
+checked 3 (stated class 3 mod 36), failures 0
+== lc1: (a,b) = (-1,-1), g0 = 1, parity -1, S = 5,7,11,13,17,19,23,29, stated class 1 mod 12
+solutions found: 34028
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 9, digits = 39, primes mod 12: [1]
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 11, digits = 41, primes mod 12: [1]
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 11, digits = 41, primes mod 12: [1]
+checked 3 (stated class 1 mod 12), failures 0
+== a208728_1: (a,b) = (1,-1), g0 = 1, parity 0, S = 5,7,11,13,17,19,23,29, stated class 1 mod 12
+solutions found: 17207
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 8, digits = 33, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 10, digits = 36, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 10, digits = 38, primes mod 12: [11]
+checked 3 (stated class 1 mod 12), failures 0
+== p1_3_1: (a,b) = (1,3), g0 = 1, parity 0, S = 5,7,11,13,17,19,23,29, stated class 1 mod 12
+solutions found: 17326
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 12, digits = 41, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 10, digits = 41, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 12, digits = 42, primes mod 12: [11]
+checked 3 (stated class 1 mod 12), failures 0
+== p1_m3_11: (a,b) = (1,-3), g0 = 1, parity 1, S = 5,7,11,13,17,19,23,29, stated class 11 mod 12
+solutions found: 17126
+  ok   n mod 12 = 11, n mod 36 = 23, omega = 11, digits = 35, primes mod 12: [11]
+  ok   n mod 12 = 11, n mod 36 = 23, omega = 9, digits = 37, primes mod 12: [11]
+  ok   n mod 12 = 11, n mod 36 = 23, omega = 9, digits = 38, primes mod 12: [11]
+checked 3 (stated class 11 mod 12), failures 0
+== pm1_3_1: (a,b) = (-1,3), g0 = 1, parity -1, S = 5,7,11,13,17,19,23,29, stated class 1 mod 12
+solutions found: 34478
+  ok   n mod 12 = 1, n mod 36 = 1, omega = 9, digits = 41, primes mod 12: [1]
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 11, digits = 42, primes mod 12: [1]
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 11, digits = 44, primes mod 12: [1]
+checked 3 (stated class 1 mod 12), failures 0
+== p1_5_3: (a,b) = (1,5), g0 = 3, parity 0, S = 7,11,13,17,19,23,29,31, stated class 3 mod 36
+solutions found: 70
+  ok   n mod 12 = 3, n mod 36 = 3, omega = 15, digits = 60, primes mod 12: [3, 11]
+  ok   n mod 12 = 3, n mod 36 = 3, omega = 15, digits = 64, primes mod 12: [3, 11]
+  ok   n mod 12 = 3, n mod 36 = 3, omega = 17, digits = 65, primes mod 12: [3, 11]
+checked 3 (stated class 3 mod 36), failures 0
+== p1_9_11: (a,b) = (1,9), g0 = 1, parity 1, S = 5,7,11,13,17,19,23,29, stated class 11 mod 12
+solutions found: 17468
+  ok   n mod 12 = 11, n mod 36 = 23, omega = 9, digits = 31, primes mod 12: [11]
+  ok   n mod 12 = 11, n mod 36 = 35, omega = 9, digits = 38, primes mod 12: [11]
+  ok   n mod 12 = 11, n mod 36 = 35, omega = 11, digits = 39, primes mod 12: [11]
+checked 3 (stated class 11 mod 12), failures 0
+== p1_m9_1: (a,b) = (1,-9), g0 = 1, parity 0, S = 5,7,11,13,17,19,23,29, stated class 1 mod 12
+solutions found: 17169
+  ok   n mod 12 = 1, n mod 36 = 1, omega = 10, digits = 35, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 10, digits = 36, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 10, digits = 39, primes mod 12: [11]
+checked 3 (stated class 1 mod 12), failures 0
+== p1_15_1: (a,b) = (1,15), g0 = 1, parity 0, S = 7,11,13,17,19,23,29,31, stated class 1 mod 12
+solutions found: 63
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 10, digits = 48, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 12, digits = 60, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 14, digits = 60, primes mod 12: [11]
+checked 3 (stated class 1 mod 12), failures 0
+== pm1_m9_1: (a,b) = (-1,-9), g0 = 1, parity -1, S = 5,7,11,13,17,19,23,29, stated class 1 mod 12
+solutions found: 34641
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 9, digits = 38, primes mod 12: [1]
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 10, digits = 38, primes mod 12: [1]
+  ok   n mod 12 = 1, n mod 36 = 25, omega = 10, digits = 41, primes mod 12: [1]
+checked 3 (stated class 1 mod 12), failures 0
+== pm1_45_1: (a,b) = (-1,45), g0 = 1, parity -1, S = 7,11,13,17,19,23,29,31, stated class 1 mod 12
+solutions found: 4668
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 10, digits = 46, primes mod 12: [1]
+  ok   n mod 12 = 1, n mod 36 = 1, omega = 11, digits = 50, primes mod 12: [1]
+  ok   n mod 12 = 1, n mod 36 = 13, omega = 10, digits = 51, primes mod 12: [1]
+checked 3 (stated class 1 mod 12), failures 0
+== p1_35_11: (a,b) = (1,35), g0 = 1, parity 1, S = 11,13,17,19,23,29,31,37, stated class 11 mod 12
+solutions found: 82
+  ok   n mod 12 = 11, n mod 36 = 35, omega = 17, digits = 75, primes mod 12: [11]
+  ok   n mod 12 = 11, n mod 36 = 35, omega = 17, digits = 75, primes mod 12: [11]
+  ok   n mod 12 = 11, n mod 36 = 35, omega = 15, digits = 77, primes mod 12: [11]
+checked 3 (stated class 11 mod 12), failures 0
+== p1_35_1: (a,b) = (1,35), g0 = 1, parity 0, S = 11,13,17,19,23,29,31,37, stated class 1 mod 12
+solutions found: 98
+  ok   n mod 12 = 1, n mod 36 = 1, omega = 14, digits = 64, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 1, omega = 16, digits = 74, primes mod 12: [11]
+  ok   n mod 12 = 1, n mod 36 = 1, omega = 16, digits = 74, primes mod 12: [11]
+checked 3 (stated class 1 mod 12), failures 0

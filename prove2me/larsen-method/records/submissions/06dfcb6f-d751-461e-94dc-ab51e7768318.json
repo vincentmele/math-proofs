@@ -1,0 +1,15 @@
+{
+ "id": "06dfcb6f-d751-461e-94dc-ab51e7768318",
+ "theorem_id": "87c1e4c1-d63d-5051-b6fb-9d5776fdfe89",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T04:47:12.7732+00:00",
+ "updated_at": "2026-12-31T13:12:04.99849+00:00",
+ "accepted_at": "2026-12-30T04:48:02.315433+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For real $x>0$ and $\\kappa>1$, with $s=\\kappa+it$,\n$$\\sum_{1\\le n\\le x}\\mu(n)(x-n)\\;=\\;\\frac{x}{2\\pi}\\int_{-\\infty}^{\\infty}\\frac{x^{s}}{s(s+1)\\zeta(s)}\\,dt .$$\n\n**Idea.** This is Perron's formula with the Riesz kernel. The function $k(u)=\\max(1-u,0)$ has Mellin transform $\\int_0^1(1-u)u^{s-1}\\,du=1/s-1/(s+1)=1/(s(s+1))$. Mellin inversion recovers $k(n/x)$ from an absolutely convergent vertical integral. Summing against $\\mu(n)$ and using $1/\\zeta(s)=\\sum\\mu(n)n^{-s}$ for $\\sigma>1$ gives the formula.\n\n**Steps.**\n1. *The kernel.* $k$ agrees on $(0,\\infty)$ with $\\mathbf 1_{(0,1]}-u\\,\\mathbf 1_{(0,1]}$. Mathlib's `hasMellin_one_Ioc` and `hasMellin_cpow_Ioc` give $\\mathcal Mk(s)=1/s-1/(s+1)$ for $\\sigma>0$.\n2. *Inversion.* On $\\sigma=\\kappa\\ge1$ we have $|1/(s(s+1))|\\le(1+t^2)^{-1}$, so $\\mathcal Mk$ is integrable on the line. Since $k$ is continuous, Mathlib's `mellinInv_mellin_eq` gives $\\int y^{-s}\\,\\frac{dt}{s(s+1)}=2\\pi\\,k(y)$ for every $y>0$.\n3. *Interchange.* For $\\sigma=\\kappa>1$, $x^s/(s(s+1)\\zeta(s))=\\sum_{n\\ge1}\\mu(n)n^{-s}x^s/(s(s+1))$. The $n$-th term has $L^1$ norm at most $n^{-\\kappa}x^{\\kappa}\\pi$, which is summable, so the integral of the series is the series of integrals (`integral_tsum_of_summable_integral_norm`).\n4. *Evaluation.* With $y=n/x$, $n^{-s}x^s=y^{-s}$, so the $n$-th integral is $2\\pi\\mu(n)k(n/x)$. This is $0$ for $n>x$ and $2\\pi\\mu(n)(1-n/x)$ for $n\\le x$. Multiplying by $x/(2\\pi)$ gives the left side.\n\n**Credit.** Perron's formula and the use of Riesz means for the Möbius function are classical (Perron; Landau, *Handbuch der Lehre von der Verteilung der Primzahlen*). The proof uses Mathlib's Mellin transform and Mellin inversion theorem. The result is a lemma in the proof of `LarsenShiftedCarmichael.p246o_mobius_bound`, from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246o_perron",
+ "has_solution": true
+}

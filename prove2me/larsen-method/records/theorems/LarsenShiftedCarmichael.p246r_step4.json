@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3148ae6c-5a27-56ed-8359-9f44732a326a",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_step4",
+ "theorem_title": "From far sets at net points to the variance form of Property 7",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246r_step4 (Q₁ Q₂ : Finset ℕ) (hQ : ∀ q ∈ Q₁ ∪ Q₂, q.Prime) (hdisj : Disjoint Q₁ Q₂)\n    (R V₀ : ℝ) (N : ℕ) (hN : 1 ≤ N)\n    (H : ∀ T ⊆ Q₁, T.Nonempty → (T.card : ℝ) ≤ R → ∀ (d : ℕ), d = ∏ q ∈ T, q →\n      ∀ χ₁ : DirichletCharacter ℂ d, χ₁.IsPrimitive → ∀ k : ℕ, k < N → ∃ η : ℝ, 2 / N ≤ η ∧\n        V₀ ≤ η ^ 2 * ((Q₂.filter fun q : ℕ =>\n          η ≤ distNearestInt (Complex.arg (χ₁ (q : ZMod d)) / (2 * Real.pi) - k / N)).card : ℝ)) :\n    ∀ S ⊆ Q₁, (S.card : ℝ) ≤ R → ∀ χ : DirichletCharacter ℂ (∏ q ∈ S, q), χ ≠ 1 → ∀ β : ℝ,\n      V₀ / 4 ≤ ∑ q ∈ Q₂, distNearestInt (Complex.arg (χ (q : ZMod (∏ q ∈ S, q))) / (2 * Real.pi) - β) ^ 2 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**From far sets at net points to the variance form.** Let $\\mathcal Q_1,\\mathcal Q_2$ be disjoint finite sets of primes, $R,V_0$ real and $N\\ge1$. Suppose that for every nonempty $T\\subseteq\\mathcal Q_1$ with $|T|\\le R$, every primitive character $\\chi_1$ modulo $d=\\prod_{q\\in T}q$ and every $k<N$ there is $\\eta\\ge2/N$ with $V_0\\le\\eta^2\\,\\#\\{q\\in\\mathcal Q_2:\\ \\|\\arg\\chi_1(q)/(2\\pi)-k/N\\|\\ge\\eta\\}$. Then for every $S\\subseteq\\mathcal Q_1$ with $|S|\\le R$, every non-principal $\\chi$ modulo $\\prod_{q\\in S}q$ and every real $\\beta$,\n$$\\sum_{q\\in\\mathcal Q_2}\\|\\arg\\chi(q)/(2\\pi)-\\beta\\|^2\\ \\ge\\ V_0/4 .$$",
+ "created_at": "2026-12-30T00:51:08.054484+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_qsplit`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

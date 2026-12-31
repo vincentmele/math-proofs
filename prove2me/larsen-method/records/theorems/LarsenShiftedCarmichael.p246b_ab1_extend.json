@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e3573f09-4f14-5b1c-b31e-fc448b3e3d8c",
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_extend",
+ "theorem_title": "Adding one prime to the gcd of a progression keeps conditions (C1) and (C2)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246b_ab1_extend (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : Odd b) (m : ℕ) (hm : 0 < m) (r : ℤ)\n    (hC1 : Odd (Int.gcd r m) ∧ Squarefree (Int.gcd r m) ∧ Int.gcd b (Int.gcd r m) = 1 ∧\n      Nat.Coprime (Int.gcd r m) (lambdaA a (Int.gcd r m)) ∧ Int.gcd b (lambdaA a (Int.gcd r m)) = 1)\n    (hC2 : ((Nat.gcd (lambdaA a (Int.gcd r m)) m : ℕ) : ℤ) ∣ r - b)\n    (p : ℕ) (hp : p.Prime) (hpm : m + b.natAbs + 1 < p)\n    (hpg : ∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ Int.gcd r m * b.natAbs → ¬ (ℓ : ℤ) ∣ (p : ℤ) - a)\n    (hpr : ((Nat.gcd m ((p : ℤ) - a).natAbs : ℕ) : ℤ) ∣ r - b) :\n    ∃ r₁ : ℤ, r₁ ≡ r [ZMOD m] ∧ r₁ ≡ 0 [ZMOD p] ∧\n      Int.gcd r₁ ((p * m : ℕ) : ℤ) = p * Int.gcd r m ∧\n      lambdaA a (p * Int.gcd r m) = Nat.lcm (lambdaA a (Int.gcd r m)) ((p : ℤ) - a).natAbs ∧\n      (Odd (Int.gcd r₁ ((p * m : ℕ) : ℤ)) ∧ Squarefree (Int.gcd r₁ ((p * m : ℕ) : ℤ)) ∧\n        Int.gcd b (Int.gcd r₁ ((p * m : ℕ) : ℤ)) = 1 ∧\n        Nat.Coprime (Int.gcd r₁ ((p * m : ℕ) : ℤ)) (lambdaA a (Int.gcd r₁ ((p * m : ℕ) : ℤ))) ∧\n        Int.gcd b (lambdaA a (Int.gcd r₁ ((p * m : ℕ) : ℤ))) = 1) ∧\n      ((Nat.gcd (lambdaA a (Int.gcd r₁ ((p * m : ℕ) : ℤ))) (p * m) : ℕ) : ℤ) ∣ r₁ - b := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For $a\\in\\{1,-1\\}$ and $g\\ge1$, $\\lambda_a(g)$ (`lambdaA a g`) is $\\operatorname{lcm}\\{|p-a|: p\\mid g \\text{ prime}\\}$ for $g>1$, and $\\lambda_a(1)=2$. Conditions (C1) and (C2) for a progression $r\\bmod m$ with $g=\\gcd(r,m)$ are: (C1) $g$ is odd and squarefree, $\\gcd(b,g)=1$, $\\gcd(g,\\lambda_a(g))=1$ and $\\gcd(b,\\lambda_a(g))=1$; (C2) $\\gcd(\\lambda_a(g),m)\\mid r-b$. **Statement.** Let $a\\in\\{1,-1\\}$, let $b$ be odd, $m\\ge1$, $r\\in\\mathbb Z$ and $g=\\gcd(r,m)$, and suppose that $r\\bmod m$ satisfies (C1) and (C2). Let $p>m+|b|+1$ be a prime such that no prime dividing $g\\,|b|$ divides $p-a$, and such that $\\gcd(m,|p-a|)\\mid r-b$. Then there is an integer $r_1$ with $r_1\\equiv r\\pmod m$, $r_1\\equiv0\\pmod p$, $\\gcd(r_1,pm)=pg$ and $\\lambda_a(pg)=\\operatorname{lcm}(\\lambda_a(g),|p-a|)$, such that $r_1\\bmod pm$ satisfies (C1) and (C2).",
+ "created_at": "2026-12-31T02:33:13.151751+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.ab_reduction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

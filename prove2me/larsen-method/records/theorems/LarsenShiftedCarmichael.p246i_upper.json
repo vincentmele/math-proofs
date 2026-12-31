@@ -1,0 +1,20 @@
+{
+ "theorem_id": "9dd5e9c5-9ce9-50e2-b319-7d6af2f7a68d",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_upper",
+ "theorem_title": "The residue and the ideal count are O((log|disc|)^(n-1)) times linear",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField in\ntheorem p246i_upper (K : Type) [Field K] [NumberField K] (n : ℕ) (hn : Module.finrank ℚ K = n)\n    (hn2 : 2 ≤ n) :\n    dedekindZeta_residue K ≤ ((n : ℝ) + 1) ^ (8 * ((n : ℝ) + 1)) * Real.log |(discr K : ℝ)| ^ (n - 1) ∧\n      ∀ k : ℕ, 1 ≤ k →\n        ∑ m ∈ Finset.Icc 1 k, (Nat.card {I : Ideal (𝓞 K) // Ideal.absNorm I = m} : ℝ) ≤\n          ((n : ℝ) + 1) ^ (8 * ((n : ℝ) + 1)) * Real.log |(discr K : ℝ)| ^ (n - 1) * (k : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$ be a number field of degree $n\\ge 2$ with discriminant $\\Delta_K$, residue $\\kappa_K$ of $\\zeta_K$ at $s=1$, and let $\\tau_m$ be the number of integral ideals of norm $m$. Put $B_n=(n+1)^{8(n+1)}$. Then\n$$\\kappa_K\\le B_n(\\log|\\Delta_K|)^{n-1},\\qquad \\sum_{m=1}^{k}\\tau_m\\le B_n(\\log|\\Delta_K|)^{n-1}\\,k\\quad\\text{for every integer }k\\ge1 .$$\n(An explicit form of the residue bound and of the uniform linear bound for the ideal count, as in Lee's Theorem 3.1 and Louboutin's bound, with a weaker constant.)",
+ "created_at": "2026-12-30T06:10:10.603918+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_landau`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

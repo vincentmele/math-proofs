@@ -1,0 +1,21 @@
+{
+ "theorem_id": "b69bca40-8270-5ae8-a91c-641eec10669e",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_6_square_multiplier",
+ "theorem_title": "Lemma 9.6 (Lemma 18 with a square target): a multiplier $P$ with $a^{-1}P\\equiv1\\pmod q$ and $gP$ a square modulo $\\lambda(P)/2$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_9_6_square_multiplier (q : ℕ) (hq : 0 < q) (a : ℤ) (ha : Int.gcd a q = 1)\n    (h12 : ∃ n : ℤ, n ≡ a [ZMOD q] ∧ PlusMinusOne12 n) (g : ℕ) (hg : 0 < g) (hgodd : Odd g)\n    (hgsq : Squarefree g) :\n    ∃ P : ℕ, Squarefree P ∧ Odd P ∧ 2 ≤ P.primeFactors.card ∧\n      (∀ p ∈ P.primeFactors, p % 4 = 3 ∧ ¬ p ∣ g) ∧\n      Odd (carLam P / 2) ∧ Nat.Coprime (carLam P / 2) q ∧ Nat.Coprime (carLam P / 2) (g * P) ∧\n      (a : ZMod q)⁻¹ * (P : ZMod q) = 1 ∧ IsSquare (((g * P : ℕ) : ZMod (carLam P / 2))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\bmod q$ be a reduced residue class containing integers $\\equiv1$ or $11\\pmod{12}$, and let $g$ be a positive odd squarefree integer. There is a squarefree odd integer $P$ with at least two prime factors, all $\\equiv3\\pmod4$ and none dividing $g$, such that $\\lambda(P)/2$ is odd and prime to $q$ and to $gP$, $$a^{-1}P\\equiv1\\pmod q,$$ and $gP$ is a square modulo $\\lambda(P)/2$.\n\n**Formalization Note** $\\lambda$ is Carmichael's function (`carLam`, bundle V3); \"a square modulo $\\lambda(P)/2$\" is `IsSquare` in $\\mathbb Z/(\\lambda(P)/2)\\mathbb Z$. Larsen's Lemma 18 asks instead that $gP$ have odd order; that form is not stated or used.",
+ "created_at": "2026-12-29T18:24:09.416534+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 9.6 (proof in Section 9.2).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

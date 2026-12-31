@@ -1,0 +1,20 @@
+{
+ "theorem_id": "349e0d35-c7ed-5902-9719-bcee213fa77b",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_split",
+ "theorem_title": "The split of the moduli by a random partition of the primes",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246r_split (Q : Finset ℕ) (A : ℕ → Finset ℕ) (ℓ D : ℕ) (hℓ : 1 ≤ ℓ)\n    (hA : ∀ q ∈ Q, (A q).card = ℓ) (hD : ∀ g, (Q.filter fun q => g ∈ A q).card ≤ D)\n    (τ : Type) [Fintype τ] (G : τ → Finset ℕ) (hG : ∀ i, G i ⊆ Q)\n    (hsum : 2 * Real.exp (-((Q.card : ℝ) / 2 ^ ℓ) / (8 * ℓ * D)) +\n      ∑ i, 2 * Real.exp (-(((G i).card : ℝ) / 2 ^ ℓ) / (8 * ℓ * D)) < 1) :\n    ∃ Q₁ Q₂ : Finset ℕ, Q₁ ⊆ Q ∧ Q₂ ⊆ Q ∧ Disjoint Q₁ Q₂ ∧\n      (∀ q₁ ∈ Q₁, ∀ q₂ ∈ Q₂, Disjoint (A q₁) (A q₂)) ∧\n      (Q.card : ℝ) / 2 ^ ℓ / 2 < Q₁.card ∧ (Q.card : ℝ) / 2 ^ ℓ / 2 < Q₂.card ∧\n      ∀ i, ((G i).card : ℝ) / 2 ^ ℓ / 2 < ((G i ∩ Q₁).card : ℝ) ∧\n        ((G i).card : ℝ) / 2 ^ ℓ / 2 < ((G i ∩ Q₂).card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The split by a random partition of the primes.** Let $\\mathcal Q$ be a finite set, $A:\\mathcal Q\\to$ finite sets with $|A_q|=\\ell\\ge1$, and suppose each $g$ lies in at most $D$ of the sets $A_q$. Let $(G_i)_{i\\in\\tau}$ be a finite family of subsets of $\\mathcal Q$, and suppose\n$$2\\exp\\Bigl(-\\frac{|\\mathcal Q|/2^\\ell}{8\\ell D}\\Bigr)+\\sum_i2\\exp\\Bigl(-\\frac{|G_i|/2^\\ell}{8\\ell D}\\Bigr)<1 .$$\nThen there are $\\mathcal Q_1,\\mathcal Q_2\\subseteq\\mathcal Q$, disjoint, with $A_{q_1}\\cap A_{q_2}=\\emptyset$ for $q_1\\in\\mathcal Q_1$, $q_2\\in\\mathcal Q_2$, with $|\\mathcal Q_j|>|\\mathcal Q|/2^{\\ell+1}$ and $|G_i\\cap\\mathcal Q_j|>|G_i|/2^{\\ell+1}$ for $j=1,2$ and every $i$. (Take $\\mathcal Q_1=\\{q:\\ A_q\\subseteq\\Gamma'\\}$, $\\mathcal Q_2=\\{q:\\ A_q\\subseteq\\Gamma\\setminus\\Gamma'\\}$ for a suitable $\\Gamma'\\subseteq\\Gamma=\\bigcup A_q$.)",
+ "created_at": "2026-12-30T00:46:04.884974+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_qsplit`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

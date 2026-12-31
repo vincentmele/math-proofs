@@ -1,0 +1,15 @@
+{
+ "id": "d829e579-e755-46ff-b561-282fd1f3877d",
+ "theorem_id": "6e7b603b-f4e3-590e-a901-712c82a2d854",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T01:01:51.076935+00:00",
+ "updated_at": "2026-12-31T13:18:55.878544+00:00",
+ "accepted_at": "2026-12-30T01:02:51.929295+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $y\\ge1$, $Y\\ge0$ and $\\ell\\in\\mathbb N$, and let $\\mathcal Q$ be a finite set of odd integers $q$ with $3\\le q\\le y$ such that $m_q=(q-1)/2$ is squarefree with exactly $\\ell$ prime factors. Write $P(m)$ for the set of prime factors of $m$. Then for every finite set $C$ of natural numbers\n\n$$\\sum_{\\substack{q\\in\\mathcal Q\\\\ C\\subseteq P(m_q)}}\\ \\prod_{p\\in P(m_q)\\setminus C}\\frac Yp\\ \\le\\ Y^{\\ell-|C|}\\,(1+\\log y),$$\n\nwhere $\\ell-|C|$ is read as $0$ when $|C|>\\ell$ (then the sum is empty).\n\n**Idea.** For each $q$ in the sum the product equals $Y^{\\ell-|C|}/j_q$ with $j_q=m_q/\\prod_{p\\in C}p$. Distinct $q$ give distinct integers $j_q\\in[1,y]$, so the sum is at most $Y^{\\ell-|C|}$ times a harmonic sum.\n\n**Steps.**\n\n1. If no $q\\in\\mathcal Q$ has $C\\subseteq P(m_q)$, the sum is $0$ and the right side is nonnegative.\n2. Otherwise $C$ consists of primes, and $c=\\prod_{p\\in C}p\\ge1$. Since $m_q$ is squarefree it is the product of its prime factors, so $j_q\\,c=m_q$ with $j_q=\\prod_{p\\in P(m_q)\\setminus C}p$.\n3. $1\\le j_q\\le m_q\\le q\\le y$, since $m_q\\ge1$ for $q\\ge3$.\n4. The map $q\\mapsto j_q$ is injective on the sum: $j_q=j_{q'}$ gives $m_q=m_{q'}$, and $q=2m_q+1$ because $q$ is odd.\n5. Each term equals $Y^{|P(m_q)\\setminus C|}/j_q=Y^{\\ell-|C|}/j_q$.\n6. Hence the sum is at most\n$$Y^{\\ell-|C|}\\sum_{n\\le\\lfloor y\\rfloor}\\frac1n=Y^{\\ell-|C|}H_{\\lfloor y\\rfloor}\\le Y^{\\ell-|C|}\\bigl(1+\\log\\lfloor y\\rfloor\\bigr)\\le Y^{\\ell-|C|}(1+\\log y).$$\n\n**Credit.** In the application $Y=y^{\\theta}$ and $Y/p$ is the probability that the prime $p$ is kept, so the sum is an expected overlap count in the random construction of the moduli of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, pp. 19–23. The Lean route bounds these overlaps explicitly by this harmonic sum. The child is a lemma in the proof of Proposition 7.6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246r_harmonic",
+ "has_solution": true
+}

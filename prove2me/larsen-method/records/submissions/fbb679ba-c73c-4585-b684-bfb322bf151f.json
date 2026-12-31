@@ -1,0 +1,15 @@
+{
+ "id": "fbb679ba-c73c-4585-b684-bfb322bf151f",
+ "theorem_id": "86bbce40-ee72-5b33-8ac1-bc8caf673baf",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T18:30:53.859817+00:00",
+ "updated_at": "2026-12-31T13:20:53.136478+00:00",
+ "accepted_at": "2026-12-29T18:34:30.365194+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $c_1>0$ such that for $a\\in\\{1,-1\\}$, $N\\ge1$, $\\gcd(c,N)=\\gcd(c-a,N)=1$, for all large $n$: $\\#\\{p\\in[n,2n)\\text{ prime}:p\\equiv c\\ (N),\\ P^-((p-a)/2)\\ge n^{1/100}\\}\\ge c_1n/(\\varphi(N)\\log^2n)$.\n\n**Idea.** A lower bound sieve of dimension one on $\\mathcal A=\\{(p-a)/2\\}$ with level of distribution from Bombieri–Vinogradov, sifting the primes below $z=D^{1/5}$, $D=\\lceil n^{1/20}\\rceil$, so $t=\\log D/\\log z=5$.\n\n**Steps.** The bounding sieve has support $\\{(p-a)/2\\}$, sifting primes $q<z$, $q\\nmid N$, density $\\nu(2)=1/2$, $\\nu(q)=1/(q-1)$, and total mass $X=(\\operatorname{li}(2n-1)-\\operatorname{li}(n-1))/\\varphi(N)\\ge n/(2\\varphi(N)\\log n)$. `p246p_rosser` with the local product bound `p246p_locprod` gives $S\\ge XV(f(5)-o(1))-\\sum|R_d|$; $f(5)\\ge1/2$ from `GapTwo.Chen.at_five` ($5f(5)=2e^\\gamma(\\log4+J)$, $J\\ge0$); $V\\ge\\log2/((1+K/\\log2)\\log z)$ from `p246p_locprod` again; $\\sum|R_d|\\le n/\\log^3n$ from `p246p_bvsum`. An element coprime to the sifting product has least prime factor $\\ge z\\ge n^{1/100}$, since a prime factor of $(p-a)/2$ cannot divide $N$.\n\n**Credit.** The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions* (arXiv:2504.09056v2, Lemma 18), as adapted in V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, where this estimate enters the proof of the sieve counts of Proposition 5.5 (Larsen's Lemma 18 with the shift). Platform theorems used: `LarsenShiftedCarmichael.p246p_rosser`, `LarsenShiftedCarmichael.p246p_locprod`, `LarsenShiftedCarmichael.p246p_bvsum`, `GapTwo.Chen.at_five`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246p_lower",
+ "has_solution": true
+}

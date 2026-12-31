@@ -1,0 +1,15 @@
+{
+ "id": "26cbe4cc-0a6d-4c32-a7ee-0235391e5724",
+ "theorem_id": "d024d21b-34c3-589b-bccd-fbe69f4f5e0f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T18:28:10.152101+00:00",
+ "updated_at": "2026-12-31T13:12:59.166916+00:00",
+ "accepted_at": "2026-12-30T18:29:24.459592+00:00",
+ "vote_count": 0,
+ "explanation": "Throughout, for $a\\in\\{1,-1\\}$, an odd integer $b$ and a positive odd squarefree integer $P$, write $\\lambda_a(P)=\\operatorname{lcm}\\{r-a:\\ r\\mid P\\text{ prime}\\}$ ($\\lambda_a(1)=2$) and $M_P=\\lambda_a(P)/2$. $P$ is a *square multiplier* for $(a,b)$ if (i) every prime $r\\mid P$ satisfies $r\\nmid b$ and $r\\equiv a+2\\pmod 4$, (ii) $\\gcd(M_P,bP)=1$, (iii) $bP^{-1}$ is a square in $\\mathbb Z/M_P\\mathbb Z$, and (iv) $bP\\notin E$, where $E=\\{-s^2,-3s^2: s\\text{ odd}\\}$. (An admissible multiplier, with (iii) replaced by 'odd multiplicative order', is a square multiplier.)\n\n**A square multiplier for $(-1,-3s^2)$.** For every odd integer $s$ there is a prime $P$ that is a square multiplier for $(a,b)=(-1,-3s^2)$.\n\n**Idea.** Put $t=|s|$, $W=24t$ and $c=1$. The mirror of the last-prime lemma for the shift $p+1$, with $v=3$, gives a prime $p>W$, $p\\equiv1\\pmod{24t}$, such that $\\left(\\frac3\\ell\\right)=1$ for every prime $\\ell\\mid(p+1)/2$. Take $P=p$.\n\n**Steps.** (1) $2M_p=p+1$, $p=1+24tj$, so $M_p=1+12tj$ is odd, prime to $3$ and to $t$, and prime to $p$ since $M_p<p$. (2) (i) $p\\equiv1=a+2\\pmod 4$; $p\\nmid b=-3t^2$ since $p>3t$ is prime. (3) (ii) $M_p$ is prime to $3$, $t$, $p$, hence to $bp$. (4) (iii) For a prime $\\ell\\mid M_p$ we have $p\\equiv-1\\pmod\\ell$, so $bp\\equiv3t^2\\pmod\\ell$ and $\\left(\\frac{3t^2}{\\ell}\\right)=\\left(\\frac3\\ell\\right)=1$ as $\\ell\\nmid t$; hence $bp$ and $bp^{-1}$ are squares modulo $M_p$. (5) (iv) $p\\nmid b$ and $p\\ne3$.\n\n**Credit.** The existence of the prime uses the lemma for the shift $p+1$, the exact mirror of the lemma of Section 9. The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Larsen's construction of Carmichael numbers, and his treatment of the moduli $p-1$), as adapted to $(\\pm1,b)$-Carmichael numbers in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, whose Section 9 gives the lemma on primes $p$ in a residue class with $\\chi(\\ell)=1$ for every prime $\\ell\\mid(p-1)/2$ that is used here; the special case $b=-1$ of the multiplier construction goes back to W. D. Banks and T. Freiberg (Lemma 3.4 of their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions, and the Gauss–Jacobi law of quadratic reciprocity for the Jacobi symbol, are used as stated in Mathlib. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246j_sqmult_c",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "2722f752-63ed-50b3-bc97-245c054b8efb",
+ "theorem_name": "LarsenShiftedCarmichael.p246y_primes",
+ "theorem_title": "Choosing the first primes of Larsen's multiplier: Dirichlet's theorem with congruence conditions at the earlier primes",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246y_primes (q g : ℕ) (hq : 0 < q) (hgodd : Odd g) (n : ℕ) (as : ℕ → ℤ)\n    (has : ∀ i < n, Int.gcd (as i) (Nat.lcm q 4) = 1 ∧ as i ≡ 3 [ZMOD 4] ∧\n      ∀ ℓ ∈ q.primeFactors, ℓ ≠ 2 → ¬ (ℓ : ℤ) ∣ as i - 1) :\n    ∃ S : Finset ℕ, S.card = n ∧\n      (∀ p ∈ S, p.Prime ∧ p % 4 = 3 ∧ max 3 (max q g) < p ∧\n        Nat.Coprime ((p - 1) / 2) (3 * q * g * ∏ p' ∈ S, p')) ∧\n      ((∏ p ∈ S, p : ℕ) : ℤ) ≡ ∏ i ∈ Finset.range n, as i [ZMOD q] := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $q\\ge1$, let $g$ be a positive odd integer, and let $a_0,\\dots,a_{n-1}$ be integers prime to $\\mathrm{lcm}(q,4)$ with $a_i\\equiv3\\pmod4$ and $a_i\\not\\equiv1$ modulo every odd prime dividing $q$. Then there is a set $S$ of $n$ primes $p$, each $\\equiv3\\pmod4$ and larger than $\\max(3,q,g)$, such that $\\frac{p-1}2$ is prime to $3qg\\prod_{p'\\in S}p'$ for every $p\\in S$, and $\\prod_{p\\in S}p\\equiv a_0\\cdots a_{n-1}\\pmod q$. The primes are chosen one at a time by Dirichlet's theorem with $p\\equiv a_i\\pmod{\\mathrm{lcm}(q,8)}$ and $p\\equiv2$ modulo every odd prime of $3qg\\prod p'$ not dividing $q$ (Step 2 of the proof of Lemma 9.6).",
+ "created_at": "2026-12-29T22:59:40.538628+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_6_square_multiplier`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

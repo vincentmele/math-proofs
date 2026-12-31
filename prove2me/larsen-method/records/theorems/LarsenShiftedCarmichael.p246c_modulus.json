@@ -1,0 +1,20 @@
+{
+ "theorem_id": "5a2a7a93-15d2-59f5-af32-be12017c7489",
+ "theorem_name": "LarsenShiftedCarmichael.p246c_modulus",
+ "theorem_title": "The modulus $M_P$ of a product of two odd primes",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246c_modulus (a : ℤ) (ha : a = 1 ∨ a = -1) (p₂ p₃ : ℕ) (h₂ : p₂.Prime) (h₃ : p₃.Prime) (hne : p₂ ≠ p₃)\n    (hp₂ : 3 ≤ p₂) (hp₃ : 3 ≤ p₃) :\n    multModulus a (p₂ * p₃) = Nat.lcm (halfShift a p₂) (halfShift a p₃) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a=\\pm1$ and let $p_2\\ne p_3$ be primes, both at least $3$. Then $M_{p_2p_3}=\\lambda_a(p_2p_3)/2=\\operatorname{lcm}\\big(\\tfrac{p_2-a}2,\\tfrac{p_3-a}2\\big)$, since $\\lambda_a(p_2p_3)=\\operatorname{lcm}(p_2-a,p_3-a)$ and $p_2-a$, $p_3-a$ are even.",
+ "created_at": "2026-12-28T01:07:33.392542+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `LarsenShiftedCarmichael.prop_5_5_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

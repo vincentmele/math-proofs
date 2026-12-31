@@ -1,0 +1,8 @@
+device: reduced classes r mod m, 2 <= m <= 30: 277; p0 = least prime > max(m,3) in the class; 8 primes per class
+(a) hypotheses of Theorem 1.5 (m0 = p0 odd prime, a0 = q0-1 unit, (a0-1,q0) = 2, 4 does not divide l0 = 2, p0 does not divide q0) hold in 277 classes
+(a) classes where every product of 2 or 4 primes = -1 (mod q0) gives Pi = 1 (mod q0), n = r (mod m), p0-1 | n-1: 277; failures []
+(a) control, odd products (1 or 3 primes): break n = r (mod m) or p0-1 | n-1 in 17728 of 17728 (must be all)
+(b) hypotheses of Prop 4.1 (b = -1, m = p0: -p0 not in E, q0 even, (a0+1,q0) = 2, l0 = 2 = 2 mod 4) hold in 277 classes
+(b) classes where every product of 2 or 4 primes = 1 (mod q0) gives Pi = 1, n = r (mod m), p0+1 | n+1: 277; failures []
+(b) control, modulus lcm(4,m) without p0+1: p0+1 does not divide n+1 for 3331 products, in 261 of 277 classes (must be > 0)
+products formed: 93903 (above 2^64: 2512); int64 running residue vs math/big mismatches: 0

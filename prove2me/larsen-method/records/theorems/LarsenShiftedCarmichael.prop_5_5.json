@@ -1,0 +1,21 @@
+{
+ "theorem_id": "5a9fc453-4a55-5271-b6ad-cf48e8a2b89c",
+ "theorem_name": "LarsenShiftedCarmichael.prop_5_5",
+ "theorem_title": "Proposition 5.5: under Hypothesis 5.3 every $b\\in E$ has a two-prime multiplier, and then Theorem 1.3 holds for every odd $b$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem prop_5_5 :\n    ∃ T₀ : ℕ,\n      (∀ a b : ℤ, (a = 1 ∨ a = -1) → InE b → ∀ T : ℕ, T₀ ≤ T → HypothesisLS a b T →\n        ∃ p₂ p₃ : ℕ, p₂.Prime ∧ p₃.Prime ∧ p₂ < p₃ ∧ AdmissibleMultiplier a b (p₂ * p₃)) ∧\n      ((∀ a b : ℤ, (a = 1 ∨ a = -1) → InE b → ∃ T : ℕ, T₀ ≤ T ∧ HypothesisLS a b T) →\n        ∀ a b : ℤ, (a = 1 ∨ a = -1) → Odd b → ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n          x ^ ((1 : ℝ) / 108 - ε) < ABCarmichael.countPrimeTo a b (2 * b) x) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There is $T_0$ such that:\n\n(1) for every $a\\in\\{1,-1\\}$, every $b\\in E$ and every $T\\ge T_0$, if Hypothesis 5.3 holds for $(a,b,T)$ then $(a,b)$ has an admissible multiplier that is a product of two primes $p_2<p_3$;\n\n(2) if, for every $a\\in\\{1,-1\\}$ and every $b\\in E$, Hypothesis 5.3 holds for $(a,b)$ and some $T\\ge T_0$, then for every $a\\in\\{1,-1\\}$ and every odd $b$ the conclusion of Theorem 1.3 holds:\n$$\\forall\\varepsilon>0\\ \\exists x_0\\ \\forall x\\ge x_0:\\quad\\#\\{n\\le x:\\ n\\ (a,b)\\text{-Carmichael},\\ \\gcd(n,2b)=1\\}>x^{1/108-\\varepsilon}.$$\n\nThis is the source's conditional result for the $b\\in E$ that no explicit multiplier covers. Hypothesis 5.3 is unproved.\n\n**Formalization Note** Hypothesis 5.3 is the bundle's `HypothesisLS a b T`, with the sets `P2set`, `N2`, `P3set` and the characters `chars2T` of Appendix B; its $\\limsup$ is written as: for every $\\varepsilon>0$, for all large admissible $n_3$, the absolute value of the mean is at most $1/|P_2(n_2)|+\\varepsilon$. It is unproved and appears only as a hypothesis. \"For some sufficiently large $T$\" is the existential $T_0$; part (2) quantifies \"for every $(a,b)$, some $T\\ge T_0$\". `ABCarmichael.IsABCarmichael a b n` (platform bundle `ABCarmichael`): $n>1$, $n$ squarefree and not prime, $n\\ne b$, and $p-a\\mid n-b$ in $\\mathbb Z$ for every prime $p\\mid n$. `ABCarmichael.countPrimeTo a b (2 * b) x` is the number of such $n\\le x$ with $\\gcd(n,2b)=1$. Real powers are `Real.rpow`.",
+ "created_at": "2026-12-27T17:54:47.052763+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "large-sieve",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Proposition 5.5 (Larsen's Lemma 18 adapted to the shift, with Lemma 5.4 in place of the step through his Proposition 6, see Remark 5.6; the deduction is re-derived in the source, the sieve counts are taken from Larsen); D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, preprint, arXiv:2504.09056v2 (15 October 2025), https://arxiv.org/abs/2504.09056, Lemma 18, pp. 50–52.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

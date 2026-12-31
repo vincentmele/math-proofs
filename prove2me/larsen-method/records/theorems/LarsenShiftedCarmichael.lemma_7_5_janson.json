@@ -1,0 +1,21 @@
+{
+ "theorem_id": "d8fe9107-ce67-5ca2-a97c-8c03f9efa786",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_7_5_janson",
+ "theorem_title": "Lemma 7.5: a lower-tail inequality of Janson type for a random half of a finite set",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_7_5_janson {α ι : Type*} [DecidableEq α] (Γ : Finset α) (F : Finset ι) (A : ι → Finset α)\n    (ℓ D : ℕ) (hA : ∀ q ∈ F, A q ⊆ Γ ∧ (A q).card = ℓ)\n    (hD : ∀ g ∈ Γ, (F.filter fun q => g ∈ A q).card ≤ D) :\n    ((Γ.powerset.filter fun Γ' =>\n          ((F.filter fun q => A q ⊆ Γ').card : ℝ) ≤ (F.card : ℝ) / 2 ^ ℓ / 2).card : ℝ) /\n        2 ^ Γ.card ≤\n      Real.exp (-((F.card : ℝ) / 2 ^ ℓ) / (8 * ℓ * D)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $\\Gamma$ be a finite set and $\\Gamma'$ a random subset containing each element independently with probability $\\frac12$. Let $(A_q)_{q\\in\\mathcal F}$ be subsets of $\\Gamma$ with $|A_q|=\\ell$, such that each element of $\\Gamma$ lies in at most $D$ of them, and let $X=\\#\\{q\\in\\mathcal F:A_q\\subset\\Gamma'\\}$ and $\\mu=\\mathbb EX=2^{-\\ell}|\\mathcal F|$. Then\n$$\\mathbb P\\bigl(X\\le\\mu/2\\bigr)\\le\\exp\\Bigl(-\\frac{\\mu}{8\\ell D}\\Bigr).$$\n\n**Formalization Note** $\\Gamma'$ is uniform over the $2^{|\\Gamma|}$ subsets of $\\Gamma$, so the probability is a count divided by $2^{|\\Gamma|}$; $\\mathcal F$ is a `Finset` of indices and $A$ a family of `Finset`s; $\\ell$ and $D$ are natural numbers (if $\\ell D=0$ the right side is $e^0=1$ by Lean's division, and the inequality still holds).",
+ "created_at": "2026-12-27T19:16:49.1042+00:00",
+ "vote_count": 0,
+ "tags": [
+  "combinatorics",
+  "concentration-inequalities",
+  "probability"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 7.5 (from Janson's inequality in the form of DeMarco and Kahn, arXiv:1501.01340, Theorem 4.12).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

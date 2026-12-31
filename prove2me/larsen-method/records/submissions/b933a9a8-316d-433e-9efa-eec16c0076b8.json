@@ -1,0 +1,15 @@
+{
+ "id": "b933a9a8-316d-433e-9efa-eec16c0076b8",
+ "theorem_id": "5a9fc453-4a55-5271-b6ad-cf48e8a2b89c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:55:23.524225+00:00",
+ "updated_at": "2026-12-31T13:17:11.987847+00:00",
+ "accepted_at": "2026-12-30T11:02:15.907552+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Proposition 5.5: there is $T_0$ such that (i) for $a=\\pm1$, $b\\in E$ and every $T\\ge T_0$ for which Hypothesis 5.3 holds (`HypothesisLS`), there are primes $p_2<p_3$ with $p_2p_3$ an admissible multiplier for $(a,b)$; and (ii) if for every $a=\\pm1$ and $b\\in E$ some $T\\ge T_0$ satisfies Hypothesis 5.3, then for every $a=\\pm1$, every odd $b$ and every $\\varepsilon>0$, for large $x$ there are more than $x^{1/108-\\varepsilon}$ $(a,b)$-Carmichael numbers $n\\le x$ prime to $2b$ (the count `countPrimeTo a b (2*b) x`).\n\n**Proof.** Take $T_0$ from the sieve counts (`prop_5_5_sieve_counts`, Proved): for $T\\ge T_0$ and $b\\in E$ they give $|P_2(n_2)|\\ge n_2^{1-\\varepsilon}$ and, for large $n_2$, $|P_3(n_2;n_3)|\\ge n_3^{1-\\varepsilon}$. With $\\varepsilon=1/2$ the first gives $|P_2(n_2)|\\to\\infty$ (as $\\sqrt{n_2}\\ge K$ once $n_2\\ge K^2$), and the second gives $P_3(n_2;n_3)\\ne\\emptyset$ for every large $n_3$ (a lower bound $n_3^{1/2}\\ge1$ forces a positive cardinality). These are the two analytic hypotheses of the deduction `prop_5_5_core` (Proved), which together with Hypothesis 5.3 yields part (i). For part (ii), Theorem 1.3 from Proposition 4.1 (`thm_1_3_from_prop_4_1`, Proved) applied to the seed property `prop_4_1_seeds` gives the count as soon as an admissible multiplier exists. If $b\\notin E$ the multiplier $P=1$ is admissible: $M_1=1$, so conditions (i)-(iii) of Definition 1.2 are empty (the group $(\\mathbb Z/1\\mathbb Z)^\\times$ is trivial, and the order of its only element is $1$, which is odd) and (iv) is $b\\notin E$. If $b\\in E$, the assumed Hypothesis 5.3 at some $T\\ge T_0$ and part (i) give an admissible $p_2p_3$.\n\n**Credit.** The statement and the deduction are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Proposition 5.5 and Section 5. The method, the sieve for $P_2,P_3$ (Larsen's Lemma 18) and Proposition 4.1 are due to D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; the device of fixing a prime factor to absorb a parity is that of D. Larsen and T. Wright, *Carmichael numbers with a specified number of prime factors*, arXiv:2510.16632v1. This step uses only the imported theorems named above. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.prop_5_5",
+ "has_solution": true
+}

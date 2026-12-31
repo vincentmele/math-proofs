@@ -1,0 +1,20 @@
+{
+ "theorem_id": "385cfe47-914d-5a86-8e5c-48f91fe2e6b7",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_poolprops",
+ "theorem_title": "The pool of a cofactor: size and the shape of its primes",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246f_poolprops (a : ℤ) (ha : a = 1 ∨ a = -1) (q₀ : ℕ) (a₀ : ℤ) (y x : ℝ) (hy : 1 ≤ y) (w : ℕ)\n    (Q : Finset ℕ) (hQ : ∀ q ∈ Q, q.Prime ∧ Real.sqrt y ≤ q ∧ (q : ℝ) ≤ y)\n    (dstar k : ℕ) (hk : 0 < k) (hkx : (k : ℝ) ≤ x) (hbig : x + 1 < Real.sqrt y ^ w * k)\n    (hres : ((dstar * k : ℕ) : ℤ) ≡ a₀ - a [ZMOD q₀]) :\n    (((((Nat.divisors (∏ q ∈ Q, q)).filter fun d => d.primeFactors.card = w).filter fun d : ℕ => d ≡ dstar [MOD q₀] ∧ (((d * k : ℕ) : ℤ) + a).natAbs.Prime).image fun d => (((d * k : ℕ) : ℤ) + a).natAbs).card = (((Nat.divisors (∏ q ∈ Q, q)).filter fun d => d.primeFactors.card = w).filter fun d : ℕ => d ≡ dstar [MOD q₀] ∧ (((d * k : ℕ) : ℤ) + a).natAbs.Prime).card) ∧\n    ∀ p ∈ (((Nat.divisors (∏ q ∈ Q, q)).filter fun d => d.primeFactors.card = w).filter fun d : ℕ => d ≡ dstar [MOD q₀] ∧ (((d * k : ℕ) : ℤ) + a).natAbs.Prime).image fun d => (((d * k : ℕ) : ℤ) + a).natAbs,\n      p.Prime ∧ x < p ∧ p ≤ ⌊y⌋₊ ^ w * ⌊x⌋₊ + 1 ∧ (p : ℤ) ≡ a₀ [ZMOD q₀] ∧\n        ∃ d : ℕ, d ∣ ∏ q ∈ Q, q ∧ (p : ℤ) = d * k + a := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The pools.** Let $a=\\pm1$, $q_0\\in\\mathbb N$, $a_0\\in\\mathbb Z$, $y\\ge1$, $x\\in\\mathbb R$, $w\\in\\mathbb N$, $Q$ a finite set of primes in $[\\sqrt y,y]$, $d^\\star$ and $0<k\\le x$ with $x+1<(\\sqrt y)^wk$ and $d^\\star k\\equiv a_0-a\\pmod{q_0}$. Let $\\mathcal P$ be the set of divisors $d$ of $\\prod_Qq$ with $\\omega(d)=w$, $d\\equiv d^\\star\\pmod{q_0}$ and $|dk+a|$ prime, and $C=\\{|dk+a|:d\\in\\mathcal P\\}$. Then $|C|=|\\mathcal P|$, and every $p\\in C$ is a prime with $x<p\\le\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1$, $p\\equiv a_0\\pmod{q_0}$ and $p=dk+a$ for some $d\\mid\\prod_Qq$.",
+ "created_at": "2026-12-30T05:00:00.819199+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_stage2`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

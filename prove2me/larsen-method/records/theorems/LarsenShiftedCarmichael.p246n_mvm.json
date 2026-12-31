@@ -1,0 +1,20 @@
+{
+ "theorem_id": "00199f64-a7e2-5877-b0d2-5c2459bd6b47",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_mvm",
+ "theorem_title": "From a de la Vallee-Poussin bound for the Mertens function to the same kind of bound for the sum of mu(d)/d",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246n_mvm (A c : ℝ) (hA : 0 < A) (hc : 0 < c)\n    (hM : ∀ y : ℝ, 2 ≤ y → |∑ d ∈ Finset.Icc 1 ⌊y⌋₊, ((ArithmeticFunction.moebius d : ℤ) : ℝ)| ≤\n      A * y * Real.exp (-c * Real.sqrt (Real.log y))) :\n    ∃ A' c' : ℝ, 0 < A' ∧ 0 < c' ∧ ∀ y : ℝ, 2 ≤ y →\n      |∑ d ∈ Finset.Icc 1 ⌊y⌋₊, ((ArithmeticFunction.moebius d : ℤ) : ℝ) / d| ≤\n        A' * Real.exp (-c' * Real.sqrt (Real.log y)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $M(y)=\\sum_{d\\le y}\\mu(d)$. Suppose that there are $A,c>0$ with $|M(y)|\\le A\\,y\\,e^{-c\\sqrt{\\log y}}$ for all $y\\ge 2$. Then there are $A',c'>0$ such that for all $y\\ge 2$\n$$\\Bigl|\\sum_{d\\le y}\\frac{\\mu(d)}{d}\\Bigr|\\le A'\\,e^{-c'\\sqrt{\\log y}}.$$",
+ "created_at": "2026-12-30T04:17:37.650506+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

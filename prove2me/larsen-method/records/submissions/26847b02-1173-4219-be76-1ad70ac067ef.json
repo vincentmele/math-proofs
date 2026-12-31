@@ -1,0 +1,15 @@
+{
+ "id": "26847b02-1173-4219-be76-1ad70ac067ef",
+ "theorem_id": "0f988f63-d17b-5e29-9bc2-44ff90b4935f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:18:46.858886+00:00",
+ "updated_at": "2026-12-31T13:02:06.629146+00:00",
+ "accepted_at": "2026-12-28T01:19:46.329635+00:00",
+ "vote_count": 0,
+ "explanation": "# Lemma 7.1 (sampling without replacement)\n\n**Statement.** Let $u_1,\\dots,u_n$ be real, $1\\le k\\le n$, $\\mu=\\frac1n\\sum u_i$, $V=\\frac1n\\sum(u_i-\\mu)^2$. For a uniformly random $k$-subset $S$ of $\\{1,\\dots,n\\}$,\n$$\\Bigl|\\mathbb E\\,\\mathbf e\\Bigl(\\sum_{i\\in S}u_i\\Bigr)\\Bigr|\\ge1-2\\pi^2kV.$$\n\n**Idea.** Centre the $u_i$, bound the modulus below by the real part, use $\\cos x\\ge1-x^2/2$, and compute the second moment of the centred sum by counting pairs.\n\n**Steps.**\n1. With $w_i=u_i-\\mu$ (so $\\sum w_i=0$) and $X_S=\\sum_{i\\in S}w_i$: $\\sum_{i\\in S}u_i=k\\mu+X_S$, so $|\\sum_S\\mathbf e(\\sum_Su_i)|=|\\sum_S\\mathbf e(X_S)|\\ge\\sum_S\\cos2\\pi X_S\\ge\\sum_S(1-2\\pi^2X_S^2)$.\n2. Expand $X_S^2=\\sum_{i,j}w_iw_j[i,j\\in S]$. The number of $k$-subsets containing $i$ is $N_1=\\binom{n-1}{k-1}$, and containing two given $i\\ne j$ is a constant $c_2\\ge0$ ($\\binom{n-2}{k-2}$ for $k\\ge2$, and $0$ for $k=1$; Mathlib `Finset.card_filter_powersetCard_subset`).\n3. Hence $\\sum_SX_S^2=(N_1-c_2)\\sum w_i^2+c_2(\\sum w_i)^2=(N_1-c_2)\\sum w_i^2\\le N_1\\cdot nV$.\n4. $nN_1=k\\binom nk$ (`Nat.add_one_mul_choose_eq`), so $\\sum_SX_S^2\\le kV\\binom nk$; dividing by $\\binom nk=|\\mathrm{powersetCard}\\ k|$ gives the claim.\n\n**Credit.** Lemma 7.1 (Section 7.1) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_7_1_ksubset",
+ "has_solution": true
+}

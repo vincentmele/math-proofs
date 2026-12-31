@@ -1,0 +1,20 @@
+{
+ "theorem_id": "a7f1501a-91e4-5926-a028-8af296318999",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_prop8",
+ "theorem_title": "Property 8: removing the prime factors of one divisor of s(z)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246r_prop8 (N : ℕ) (G : ℝ) (hG : 1 ≤ G) (hNG : G < N) (Q₀ : Finset ℕ)\n    (hQ : ∀ q ∈ Q₀, q.Prime) :\n    ∃ R ⊆ Q₀, (R.card : ℝ) ≤ 1 + Real.logb 2 G ∧\n      ∀ Q ⊆ Q₀ \\ R, (Nat.gcd N (∏ q ∈ Q, q) : ℝ) < N / G := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Property 8 (Larsen, p. 24).** Let $N\\in\\mathbb N$ and $G\\ge1$ real with $G<N$, and let $\\mathcal Q_0$ be a finite set of primes. There is $R\\subseteq\\mathcal Q_0$ with $|R|\\le1+\\log_2G$ such that for every $\\mathcal Q\\subseteq\\mathcal Q_0\\setminus R$,\n$$\\gcd\\Bigl(N,\\prod_{q\\in\\mathcal Q}q\\Bigr)\\ <\\ N/G .$$\n(Take $R$ = the elements of $\\mathcal Q_0$ dividing the least divisor of $N$ exceeding $G$.)",
+ "created_at": "2026-12-30T00:49:40.266059+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_prop_7_6`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "c1603faf-b73f-5ad5-9c39-c78587f20699",
+ "theorem_name": "LarsenShiftedCarmichael.p246s_sieve",
+ "theorem_title": "The sieve problem of Lemma 9.5: $(p-1)/2$ for $p\\le x$, $p\\equiv c\\ (W)$, sifted by the inert primes below $z$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246s_sieve (v : ℤ) (W c : ℕ) (hW : 0 < W) (hW2 : 2 ∣ W) (hc : Nat.Coprime c W) (x z : ℝ) :\n    ∃ (S : BoundingSieve) (j : ℕ → ℕ),\n      (∀ p ∈ S.prodPrimes.primeFactors, ¬ p ∣ W ∧ jacobiSym v p = -1 ∧ (p : ℝ) < z) ∧\n      (∀ p ∈ S.prodPrimes.primeFactors, S.nu p = 1 / ((p : ℝ) - 1)) ∧\n      S.totalMass = (∫ t in (2 : ℝ)..x, 1 / Real.log t) / (Nat.totient W : ℝ) ∧\n      (∀ q : ℕ, Nat.Coprime (j q) q) ∧\n      (∀ d ∈ S.prodPrimes.divisors, |S.rem d| =\n        |((((Finset.range (⌊x⌋₊ + 1)).filter\n            (fun p : ℕ => p.Prime ∧ p ≡ j (d * W) [MOD d * W])).card : ℕ) : ℝ) -\n          (∫ t in (2 : ℝ)..x, 1 / Real.log t) / (Nat.totient (d * W) : ℝ)|) ∧\n      S.siftedSum = ({p : ℕ | p.Prime ∧ (p : ℝ) ≤ x ∧ p ≡ c [MOD W] ∧\n        ∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ (p - 1) / 2 → ¬ ℓ ∣ W → jacobiSym v ℓ = -1 → z ≤ (ℓ : ℝ)}.ncard : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $W$ be even, $c$ prime to $W$, and $x,z$ real. There is a sieve problem in the sense of Mathlib's `BoundingSieve` whose support is the set of $(p-1)/2$ for the primes $p\\le x$ with $p\\equiv c\\pmod W$ (weights $1$), whose sifting primes are exactly the primes $\\ell<z$ with $\\ell\\nmid W$ and $(v/\\ell)=-1$, with density $\\nu(\\ell)=1/(\\ell-1)$ and total mass $\\mathrm{Li}(x)/\\varphi(W)$, and whose remainders are $|R_d|=|\\pi(x;dW,j_{dW})-\\mathrm{Li}(x)/\\varphi(dW)|$ for a choice of classes $j_q$ prime to $q$ (the class $\\equiv c\\ (W)$, $\\equiv1\\ (d)$). Its sifted sum is the number of primes $p\\le x$, $p\\equiv c\\ (W)$, such that every prime $\\ell\\mid(p-1)/2$ with $\\ell\\nmid W$ and $(v/\\ell)=-1$ is at least $z$.",
+ "created_at": "2026-12-29T23:13:08.700495+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_5_split`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

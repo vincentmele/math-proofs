@@ -1,0 +1,15 @@
+{
+ "id": "c926c609-1fa0-4cce-8244-4d43aa749e58",
+ "theorem_id": "8b796d0b-0c9a-5d4d-8a86-6e4e4d9699cc",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:57:42.301995+00:00",
+ "updated_at": "2026-12-31T13:18:03.366375+00:00",
+ "accepted_at": "2026-12-31T02:59:24.081451+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Reduce to the two signed multiplier lemmas (children `p246b_ab1_mult_plus` for $a=1$ and `p246b_ab1_mult_minus` for $a=-1$) applied to the modulus $q|b|$, the integer $gc_0$ and the sign $\\sigma=\\operatorname{sign}b$, where $|b|=s^2c_0$ with $c_0$ squarefree, so that $b\\,gP=s^2\\cdot\\sigma(gc_0)P$.\n\n**Steps.** (1) Write $|b|=s^2c_0$ ($c_0$ squarefree, odd, prime to $g$) and $\\sigma=\\operatorname{sign}b$; then $gc_0$ is odd and squarefree. (2) Given $n\\equiv A\\pmod q$ with (★), Dirichlet's theorem gives a prime $p'>|b|$ with $p'\\equiv n\\pmod{12q}$; $A'=p'$ is prime to $q|b|$, $A'\\equiv A\\pmod q$, and $A'$ itself is $\\equiv\\pm1\\pmod{12}$ (resp. $\\equiv1$). (3) The child gives $P$ for $(q|b|,A',gc_0,\\sigma)$. (4) Transfer: $P\\equiv A'\\pmod{q|b|}$, so $P$ is prime to $b$ and its primes do not divide $b$; $P\\equiv A\\pmod q$ gives $A^{-1}P=1$ modulo $q$; $M=\\lambda_a(P)/2$ is prime to $q$, to $b$ and to $gP$; the primes are $\\equiv a+2\\pmod 4$; and $b\\,gP=s^2\\cdot\\sigma gc_0P$ is a square modulo $M$.\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.ab_square_multiplier",
+ "has_solution": true
+}

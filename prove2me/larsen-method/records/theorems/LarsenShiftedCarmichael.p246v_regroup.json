@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e5a1653c-4e96-5343-b683-02999d0a3aac",
+ "theorem_name": "LarsenShiftedCarmichael.p246v_regroup",
+ "theorem_title": "Grouping the characters of all moduli by their primitive characters",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246v_regroup (S : Finset ℕ) (Q : ℕ) (hS : ∀ q ∈ S, 1 ≤ q ∧ q ≤ Q)\n    (f : (n : ℕ) → DirichletCharacter ℂ n → ℝ) (hf : ∀ n χ, 0 ≤ f n χ) :\n    ∑ q ∈ S, (1 / (Nat.totient q : ℝ)) *\n        ∑ χ : DirichletCharacter ℂ q, f χ.conductor χ.primitiveCharacter ≤\n      ∑ q₁ ∈ Finset.Icc 1 Q,\n        (∑ χ ∈ (Finset.univ : Finset (DirichletCharacter ℂ q₁)).filter (fun χ => χ.IsPrimitive), f q₁ χ) *\n          ∑ q ∈ S.filter (fun q => q₁ ∣ q), (1 / (Nat.totient q : ℝ)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $S$ be a finite set of integers in $[1,Q]$ and let $f$ assign a real number $f(\\psi)\\ge0$ to every Dirichlet character $\\psi$ (of any modulus). Writing $\\chi^\\ast$ for the primitive character inducing $\\chi$ and $\\sum^\\ast$ for a sum over primitive characters,\n$$\\sum_{q\\in S}\\frac1{\\varphi(q)}\\sum_{\\chi\\bmod q}f(\\chi^\\ast)\\ \\le\\ \\sum_{q_1=1}^{Q}\\Bigl(\\sideset{}{^\\ast}\\sum_{\\psi\\bmod q_1}f(\\psi)\\Bigr)\\sum_{\\substack{q\\in S\\\\ q_1\\mid q}}\\frac1{\\varphi(q)} .$$",
+ "created_at": "2026-12-29T21:18:00.144824+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246v_reduction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

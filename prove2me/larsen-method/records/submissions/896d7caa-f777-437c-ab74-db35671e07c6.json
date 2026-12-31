@@ -1,0 +1,15 @@
+{
+ "id": "896d7caa-f777-437c-ab74-db35671e07c6",
+ "theorem_id": "9b3b67aa-de7e-5396-9ed3-a6aa0458f9de",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:50:48.290838+00:00",
+ "updated_at": "2026-12-31T13:15:23.08771+00:00",
+ "accepted_at": "2026-12-30T19:53:00.867858+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Reduce to a progression whose class is $\\equiv1\\pmod{12}$, take a multiplier $P$ with a square target, and apply the witness lemma.\n\n**Steps.** (1) `lc_reduction` gives $P_0$, $r'$ and $t\\equiv1\\pmod{12}$ in the class of $r'\\bmod P_0m$, with $G=P_0g$, $\\mu=m/g$, $\\lambda=\\lambda_+(G)$. (2) The multiplier property (hypothesis) with $q=\\operatorname{lcm}(\\mu,\\lambda)$, $a=t$ gives $P=p_1p_2$ with $\\lambda_+(P)/2$ prime to $q$ and to $GP$, $P\\equiv t\\pmod q$, and $-GP$ a square modulo $M_P=\\lambda_+(P)/2$. (3) $M=GP$ is a square witness for $r\\bmod m$: the coprimality conditions follow from those of $P$ and $G$, $\\gcd(M,m)=g$, and the solution $t'$ of the system is $\\equiv1\\pmod q$ and $\\equiv-(GP)^{-1}$ modulo $M_P$, a square (Chinese remainder theorem). (4) `lc_witness` gives more than $x^{1/108-\\varepsilon}$ Lucas–Carmichael numbers in the progression.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_lc_from_route",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "0cafc22d-ada3-5725-9baf-069a57ec5059",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_vdc",
+ "theorem_title": "A uniform bound for oscillatory integrals with phase lambda t - n (t log t - t)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246i_vdc (n : ℕ) (hn : 1 ≤ n) (lam a b t₁ T : ℝ) (ht₁ : 1 ≤ t₁) (hT : t₁ ≤ T) (h h' : ℝ → ℂ)\n    (hd : ∀ t ∈ Set.Icc t₁ T, HasDerivAt h (h' t) t) (hc : ContinuousOn h' (Set.Icc t₁ T))\n    (ha : ∀ t ∈ Set.Icc t₁ T, ‖h t‖ ≤ a * t ^ (-(1 / 2 : ℝ)))\n    (hb : ∀ t ∈ Set.Icc t₁ T, ‖h' t‖ ≤ b * t ^ (-(3 / 2 : ℝ))) :\n    ‖∫ t in t₁..T, Complex.exp ((((lam * t - (n : ℝ) * (t * Real.log t - t)) : ℝ) : ℂ) * Complex.I) * h t‖ ≤\n      1000 * (a + b) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $n\\ge1$ be an integer, $\\lambda\\in\\mathbb R$, $1\\le t_1\\le T$, and let $h$ be a continuously differentiable complex function on $[t_1,T]$ with $|h(t)|\\le a\\,t^{-1/2}$ and $|h'(t)|\\le b\\,t^{-3/2}$ there. Then, with the phase $\\Phi(t)=\\lambda t-n(t\\log t-t)$,\n$$\\Big|\\int_{t_1}^{T}e^{i\\Phi(t)}h(t)\\,dt\\Big|\\le 1000\\,(a+b),$$\nuniformly in $\\lambda$, $n$, $t_1$ and $T$.\n(Here $\\Phi'(t)=\\lambda-n\\log t$ and $\\Phi''(t)=-n/t$. Near the stationary point $t_0=e^{\\lambda/n}$, on $[t_0/2,2t_0]$, van der Corput's second-derivative test gives $O((a+b)/\\sqrt n)$. On the dyadic blocks above and below, $|\\Phi'|\\ge nk\\log2$ on the $k$-th block and the first-derivative test with partial integration gives a convergent series. This is a version of Landau's lemma on $\\int u^{-1/2}e^{-iu(\\log u-c)}du$.)",
+ "created_at": "2026-12-30T09:07:32.279274+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_koscmu`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

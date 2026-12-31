@@ -1,0 +1,20 @@
+{
+ "theorem_id": "9e5ce060-4afa-5583-9456-47b0f1aedbc6",
+ "theorem_name": "LarsenShiftedCarmichael.p246x_lemma14",
+ "theorem_title": "Larsen's Lemma 14: the larger sieve with an explicit constant",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246x_lemma14 (z : ℝ) (hz : 1 < z) (K B : Finset ℕ)\n    (hK : ∀ k ∈ K, 0 < k ∧ Even k ∧ ∀ p : ℕ, p.Prime → p ∣ k / 2 → z < p)\n    (Bb : ℝ) (hB : ∀ b ∈ B, 0 < b ∧ (b : ℝ) < Bb) :\n    ∑ k ∈ K, ∑ a ∈ Finset.range k, (((B.filter fun b => b % k = a).card : ℕ) : ℝ) ^ 2 ≤\n      (K.card : ℝ) * B.card + Bb ^ (Real.log 2 / Real.log z) * (B.card : ℝ) ^ 2 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $z>1$. Let $K$ be a finite set of even positive integers $k$ such that every prime factor of $k/2$ exceeds $z$, and let $B$ be a finite set of positive integers, all less than $B_b$. Then\n$$\\sum_{k\\in K}\\ \\sum_{0\\le a<k}\\#\\{b\\in B:\\ b\\equiv a\\ (\\mathrm{mod}\\ k)\\}^2\\ \\le\\ |K|\\,|B|+B_b^{\\log 2/\\log z}\\,|B|^2 .$$\n(Larsen's Lemma 14, with an explicit constant: a pair $b\\neq b'$ contributes the number of $k\\in K$ dividing $|b-b'|$, which is at most the number of divisors of $|b-b'|/2$ all of whose prime factors exceed $z$, and that is at most $B_b^{\\log 2/\\log z}$.)",
+ "created_at": "2026-12-30T00:31:19.74627+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246x_cover`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

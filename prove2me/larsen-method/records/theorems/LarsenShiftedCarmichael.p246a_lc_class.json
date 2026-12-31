@@ -1,0 +1,20 @@
+{
+ "theorem_id": "5e17165e-8678-5a10-9aa8-8c0e156285c3",
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_class",
+ "theorem_title": "Solving the class congruences together with $t\\equiv 1 \\pmod{12}$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246a_lc_class (g μ lam : ℕ) (ρ : ℤ) (hμ : 0 < μ) (hlam : 0 < lam) (hgl : Nat.Coprime g lam)\n    (hgo : Odd g) (hl2 : 2 ∣ lam) (hρ : Int.gcd ρ μ = 1)\n    (hC2 : ((Nat.gcd μ lam : ℕ) : ℤ) ∣ (g : ℤ) * ρ + 1)\n    (hB3 : 3 ∣ μ → ρ ≡ 1 [ZMOD 3]) (hB4 : 4 ∣ μ → ρ ≡ 1 [ZMOD 4])\n    (hA3 : 3 ∣ lam → (g : ℤ) ≡ 2 [ZMOD 3]) (hA4 : 4 ∣ lam → (g : ℤ) ≡ 3 [ZMOD 4]) :\n    ∃ t : ℤ, t ≡ ρ [ZMOD (μ : ℤ)] ∧ t * (g : ℤ) ≡ -1 [ZMOD (lam : ℤ)] ∧ t ≡ 1 [ZMOD 12] := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $g,\\mu,\\lambda\\ge1$ be integers with $g$ odd, $2\\mid\\lambda$, $\\gcd(g,\\lambda)=1$, and let $\\rho$ be an integer with $\\gcd(\\rho,\\mu)=1$ and $\\gcd(\\mu,\\lambda)\\mid g\\rho+1$. Assume: if $3\\mid\\mu$ then $\\rho\\equiv1\\pmod3$; if $4\\mid\\mu$ then $\\rho\\equiv1\\pmod4$; if $3\\mid\\lambda$ then $g\\equiv2\\pmod3$; if $4\\mid\\lambda$ then $g\\equiv3\\pmod4$. **Statement.** There is an integer $t$ with $t\\equiv\\rho\\pmod\\mu$, $tg\\equiv-1\\pmod\\lambda$ and $t\\equiv1\\pmod{12}$.",
+ "created_at": "2026-12-30T19:08:26.45704+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lc_reduction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

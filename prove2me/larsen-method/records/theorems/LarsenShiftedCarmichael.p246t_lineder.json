@@ -1,0 +1,20 @@
+{
+ "theorem_id": "88259c82-af12-5eed-84f6-e62d9c70c91c",
+ "theorem_name": "LarsenShiftedCarmichael.p246t_lineder",
+ "theorem_title": "The derivative of the gamma kernel along a vertical line",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246t_lineder (n r1 r2 m k : ℕ) (hn : r1 + 2 * r2 = n) (σ : ℝ)\n    (hσ : ∀ j : ℤ, σ ≠ (j : ℝ)) (hm : 0 < σ + (m : ℝ)) (f : ℝ → ℂ)\n    (hf : ∀ t : ℝ, f t =\n      (Complex.Gammaℝ (1 - ((σ : ℂ) + (t : ℂ) * Complex.I)) ^ r1 *\n          Complex.Gammaℂ (1 - ((σ : ℂ) + (t : ℂ) * Complex.I)) ^ r2) /\n        ((Complex.Gammaℝ ((σ : ℂ) + (t : ℂ) * Complex.I) ^ r1 *\n            Complex.Gammaℂ ((σ : ℂ) + (t : ℂ) * Complex.I) ^ r2) *\n          ∏ j ∈ Finset.range k, (((σ : ℂ) + (t : ℂ) * Complex.I) + (j : ℂ))))\n    (L : ℝ → ℂ)\n    (hL : ∀ t : ℝ, L t =\n      (n : ℂ) * ((Real.log (2 * Real.pi) : ℝ) : ℂ)\n        - (n : ℂ) * Complex.digamma ((σ : ℂ) + (t : ℂ) * Complex.I + (m : ℂ))\n        + (r1 : ℂ) * ((Real.pi : ℂ) / 2) *\n            (Complex.sin ((Real.pi : ℂ) * ((σ : ℂ) + (t : ℂ) * Complex.I) / 2) /\n              Complex.cos ((Real.pi : ℂ) * ((σ : ℂ) + (t : ℂ) * Complex.I) / 2))\n        - (r2 : ℂ) * (Real.pi : ℂ) *\n            (Complex.cos ((Real.pi : ℂ) * ((σ : ℂ) + (t : ℂ) * Complex.I)) /\n              Complex.sin ((Real.pi : ℂ) * ((σ : ℂ) + (t : ℂ) * Complex.I)))\n        + (n : ℂ) * ∑ j ∈ Finset.range m, 1 / ((σ : ℂ) + (t : ℂ) * Complex.I + (j : ℂ))\n        - ∑ j ∈ Finset.range k, 1 / ((σ : ℂ) + (t : ℂ) * Complex.I + (j : ℂ))) :\n    (∀ t : ℝ, HasDerivAt f (f t * (Complex.I * L t)) t) ∧\n      Continuous (fun t : ℝ => f t * (Complex.I * L t)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "The derivative of the gamma kernel along a vertical line. Let $n,r_1,r_2,m,k$ be natural numbers with $r_1+2r_2=n$, let $\\sigma$ be a real number that is not an integer, with $\\sigma+m>0$, put $s(t)=\\sigma+it$, $\\gamma=\\Gamma_{\\mathbb R}^{r_1}\\Gamma_{\\mathbb C}^{r_2}$, and let\n$$f(t)=\\frac{\\gamma(1-s)}{\\gamma(s)\\,\\prod_{j=0}^{k-1}(s+j)},\\qquad L(t)=n\\log(2\\pi)-n\\,\\psi(s+m)+r_1\\frac\\pi2\\frac{\\sin(\\pi s/2)}{\\cos(\\pi s/2)}-r_2\\pi\\frac{\\cos(\\pi s)}{\\sin(\\pi s)}+n\\sum_{j=0}^{m-1}\\frac1{s+j}-\\sum_{j=0}^{k-1}\\frac1{s+j},$$\nwith $\\psi$ the digamma function. Then $f$ is differentiable on $\\mathbb R$ with $f'(t)=f(t)\\cdot iL(t)$ for every $t$, and $t\\mapsto f(t)\\,iL(t)$ is continuous.\n(By the reflection formula, $f$ is $e^{n\\log(2\\pi)s}\\prod_{j<m}(s+j)^n$ divided by $\\Gamma(s+m)^n(2\\cos\\frac{\\pi s}2)^{r_1}(2\\sin\\pi s)^{r_2}\\prod_{j<k}(s+j)$, and $L$ is its logarithmic derivative in $s$.)",
+ "created_at": "2026-12-30T10:22:45.648705+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_stirmu`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

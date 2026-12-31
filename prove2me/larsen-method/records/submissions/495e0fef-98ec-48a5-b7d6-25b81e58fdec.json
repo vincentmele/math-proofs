@@ -1,0 +1,15 @@
+{
+ "id": "495e0fef-98ec-48a5-b7d6-25b81e58fdec",
+ "theorem_id": "3f70182e-8247-5956-949e-93713ca97fb3",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:49:03.131436+00:00",
+ "updated_at": "2026-12-31T13:13:46.840184+00:00",
+ "accepted_at": "2026-12-29T17:50:41.235865+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K\\ge1$ and $c\\equiv3\\pmod4$ with no prime divisor of $K$ dividing $c$ or $c-1$. For a prime $p>2K$ there is an integer $b$ such that (1) every $k\\equiv b\\pmod{2K}$ has $2pk+1\\equiv c\\pmod{4K}$, (2) $\\gcd(2pb+1,2K)=1$, (3) $\\gcd(b,2K)=1$.\n\n**Idea.** $p$ is a unit modulo $2K$: let $up+v\\cdot2K=1$. Write $c=4m+3$ and take $b=(2m+1)u$. Then $c-1=2pb+4Kv(2m+1)$.\n\n**Steps.**\n1. The identity $c-1=2p\\,b+4Kv(2m+1)$ is $2(2m+1)(up+2Kv)=2(2m+1)$.\n2. If $b-k=2Kj$ then $c-(2pk+1)=2p(b-k)+4Kv(2m+1)=4K\\bigl(pj+v(2m+1)\\bigr)$, which is (1).\n3. $2pb+1=c-4Kv(2m+1)$ is odd and, modulo each prime $\\ell\\mid K$, congruent to $c\\not\\equiv0$: coprime to $2K$.\n4. $b=(2m+1)u$ is odd (if $2\\mid u$ then $2\\mid up+2Kv=1$), and a prime $\\ell\\mid K$ dividing $b$ would divide $2pb$ and hence $c-1$, contrary to hypothesis.\n\n**Credit.** This is the choice of the residue class $b\\equiv\\bar p\\frac{c-1}2\\pmod{2K}$ in the proof of Lemma 7 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as quoted in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 3.2 (the replacement of Lemma 7 of Larsen's paper). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246m_cong",
+ "has_solution": true
+}

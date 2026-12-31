@@ -1,0 +1,21 @@
+{
+ "theorem_id": "0b2296a9-550f-5d69-813d-62de91f3ed55",
+ "theorem_name": "LarsenShiftedCarmichael.cor_ab_divisor",
+ "theorem_title": "$(a,b)$-Carmichael numbers divisible by $d$: more than $x^{1/108-\\varepsilon}$ exactly when $d$ is odd, squarefree, prime to $b$, and $(d,\\lambda_a(d))=(b,\\lambda_a(d))=1$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem cor_ab_divisor (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : Odd b) (d : ℕ) (hd : 0 < d) :\n    (Odd d ∧ Squarefree d ∧ Int.gcd b d = 1 ∧ Nat.Coprime d (lambdaA a d) ∧ Int.gcd b (lambdaA a d) = 1) ↔\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → x ^ ((1 : ℝ) / 108 - ε) < (abCountAP a b 0 d x : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$ and an odd integer $b$ and $d\\ge1$. Then $d$ is odd and squarefree with $(b,d)=1$, $(d,\\lambda_a(d))=1$ and $(b,\\lambda_a(d))=1$ if and only if, for every $\\varepsilon>0$ and every large $x$, there are more than $$x^{1/108-\\varepsilon}$$ $(a,b)$-Carmichael numbers $n\\le x$ prime to $2b$ and divisible by $d$.\n\n**Formalization Note** The count is `abCountAP a b 0 d x`; $\\lambda_a$ is `lambdaA a`.",
+ "created_at": "2026-12-31T02:23:32.376073+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelAB",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the corollary on $(a,b)$-Carmichael numbers divisible by $d$, part of the extension of Theorems 1.3, 1.6 and 1.8 to every progression that the local conditions allow, for $a=\\pm1$ and every odd $b$.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

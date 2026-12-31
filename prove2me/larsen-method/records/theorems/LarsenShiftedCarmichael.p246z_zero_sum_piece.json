@@ -1,0 +1,20 @@
+{
+ "theorem_id": "a4165def-3fbd-57c0-aa00-aebf2f6fa1ee",
+ "theorem_name": "LarsenShiftedCarmichael.p246z_zero_sum_piece",
+ "theorem_title": "Zero-sum pieces of at least a elements in every J-subset",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246z_zero_sum_piece {Γ : Type} [CommGroup Γ] (D : ℕ)\n    (hzs : ∀ n : ℕ, D ≤ n → ∀ s : Fin n → Γ, ∃ I : Finset (Fin n), I.Nonempty ∧ ∏ i ∈ I, s i = 1)\n    (g : ℕ → Γ) (J a : ℕ) (hJ : a + D ≤ J) (C : Finset ℕ) :\n    ∃ Bf : Finset ℕ → Finset ℕ, ∀ T ∈ C.powersetCard J,\n      Bf T ⊆ T ∧ a ≤ (Bf T).card ∧ (Bf T).card < a + D ∧ ∏ p ∈ Bf T, g p = 1 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $\\Gamma$ be an abelian group and $D\\ge0$ such that every sequence of $n\\ge D$ elements of $\\Gamma$ has a non-empty subsequence with product $1$ (a bound on the Davenport constant). Let $g:\\mathbb N\\to\\Gamma$, $a+D\\le J$, and $C$ a finite set. Then there is a function $T\\mapsto B_f(T)$ such that for every $J$-element subset $T\\subseteq C$: $B_f(T)\\subseteq T$, $a\\le|B_f(T)|<a+D$ and $\\prod_{p\\in B_f(T)}g(p)=1$. (Repeatedly extract from $D$ unused elements a non-empty zero-sum subset, of at most $D$ elements, until at least $a$ elements are collected.)",
+ "created_at": "2026-12-30T03:00:17.201705+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.prop_4_1_seeds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "60875538-ea3d-4fea-9043-71db2f264727",
+ "theorem_id": "acd4b078-9407-5b3b-a3f2-a2c1af94c1de",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T01:46:57.977176+00:00",
+ "updated_at": "2026-12-31T13:14:18.070904+00:00",
+ "accepted_at": "2026-12-30T01:48:56.034038+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $C$ be a finite set, $J\\le|C|$, $s$ a finite index set and, for $k\\in s$, $K_k$ a set with $|C\\cap K_k|\\le|C|/4$. Then at most $|s|\\,e^{-J/16}\\binom{|C|}{J}$ of the $J$-element subsets $T\\subseteq C$ have $|T\\cap K_k|>J/2$ for some $k\\in s$.\n\n**Idea.** A union bound over $k\\in s$ of the Chernoff bound for the hypergeometric distribution.\n\n**Steps.** (1) Fix $k$ and put $I=C\\cap K_k$, $N=|C|$. Transport along a bijection $\\mathrm{Fin}\\,N\\simeq C$ to the setting of Lemma 4.1 of Liu, Xu, Yang and Zhou (the Chernoff bound for a uniform $J$-subset of $[N]$ meeting a set $I$): its mean is $\\mu=J|I|/N\\le J/4$, so for the threshold $J/2\\ge2\\mu$ the probability of meeting $I$ in at least $J/2$ points is at most $e^{-(J/2)/8}=e^{-J/16}$. (2) If $I=\\emptyset$ or $J=0$ there is nothing to prove. (3) A subset with $|T\\cap K_k|>J/2$ for some $k$ lies in one of $|s|$ exceptional families, each of size at most $e^{-J/16}\\binom NJ$.\n\n**Credit.** The choice of the $J$ primes in the proof of Proposition 4 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (p. 31), made explicit as Fact F10 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189; the hypergeometric tail is Lemma 4.1 of Liu, Xu, Yang and Zhou (platform theorem `LinearSetReconciliation327.Main.lemma_4_1`). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246d_choice",
+ "has_solution": true
+}

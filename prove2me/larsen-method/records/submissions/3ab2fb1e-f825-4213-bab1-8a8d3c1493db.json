@@ -1,0 +1,15 @@
+{
+ "id": "3ab2fb1e-f825-4213-bab1-8a8d3c1493db",
+ "theorem_id": "958d508f-4802-592f-bd86-2c96efa4fbbb",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:14:35.493512+00:00",
+ "updated_at": "2026-12-31T13:02:14.291924+00:00",
+ "accepted_at": "2026-12-28T01:15:29.078506+00:00",
+ "vote_count": 0,
+ "explanation": "## The sum of the characters of $2$-power order at an element of even order\n\n**Statement.** Let $T\\ge0$, $q$ odd with no prime factor $\\equiv1\\pmod{2^T}$, and $g$ a unit modulo $q$ of even multiplicative order. Then $\\sum\\chi(g)=-1$ over the non-principal $\\chi$ modulo $q$ with $\\chi^{2^T}=\\chi_0$.\n\n**Steps.** (1) $T=0$ forces $q=1$, where every unit has order $1$; so assume $T\\ge1$. (2) The Carmichael function $\\lambda(q)$ (the exponent of the unit group, Mathlib `ArithmeticFunction.carmichael`) is the least common multiple of the $\\varphi(\\ell^k)=\\ell^{k-1}(\\ell-1)$ over $\\ell^k\\parallel q$ (`carmichael_factorization`); the $2$-adic valuation of each is below $T$ since $2^T\\nmid\\ell-1$, so $\\lambda(q)=2^vL'$ with $v<T$ and $L'$ odd (`Finset.factorization_lcm`). (3) Write the order of $g$ as $2^sm$ with $s\\ge1$, $m$ odd, put $h=g^m\\ne1$. Some character $\\chi'$ has $\\chi'(h)\\ne1$ (Mathlib's duality). Then $\\psi=\\chi'^{L'}$ satisfies $\\psi^{2^T}=\\chi_0$ (because $L'2^T=2^{T-v}\\lambda(q)$) and $\\psi(g)\\ne1$: otherwise $\\chi'(h)^{L'}=1$ and $\\chi'(h)^{2^s}=1$ with $\\gcd(L',2^s)=1$ give $\\chi'(h)=1$. (4) The set $F$ of characters with $\\chi^{2^T}=\\chi_0$ is a group; multiplication by $\\psi$ permutes it, so $\\psi(g)\\sum_F\\chi(g)=\\sum_F\\chi(g)$ and $\\sum_F\\chi(g)=0$. Removing the principal character, which contributes $1$, gives $-1$.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), the proof of Proposition 5.5 (\"the characters of $2$-power order modulo $\\frac{p_3-a}2$ sum to $0$ at every element of even order\"), which adapts the proof of Lemma 18 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, to the shift $p\\mapsto(p-a)/2$. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246c_sum_chars",
+ "has_solution": true
+}

@@ -1,0 +1,7 @@
+# must-fail controls of the class check in verify_big.gp
+carm11: checked 3 (stated class 1 mod 12), failures 3
+old_carm11: checked 3 (stated class 11 mod 12), failures 2
+old_a208728_1: checked 3 (stated class 1 mod 12), failures 2
+old_p1_35_11: checked 3 (stated class 11 mod 12), failures 2
+old_p1_35_1: checked 3 (stated class 1 mod 12), failures 1
+(carm11: the numbers of erdos/out/carm11.txt against the wrong class 1 mod 12, must fail 3 of 3; old_*: an earlier version of four files of erdos/out/ (not shipped) against their stated classes: they find its 7 numbers divisible by 3, 2 + 2 + 2 + 1)

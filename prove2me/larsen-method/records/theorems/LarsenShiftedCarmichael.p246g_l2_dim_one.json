@@ -1,0 +1,20 @@
+{
+ "theorem_id": "24b9c6ad-907d-5bd3-a2a4-5fc5563f11b6",
+ "theorem_name": "LarsenShiftedCarmichael.p246g_l2_dim_one",
+ "theorem_title": "Sieves with densities $\\nu(p)\\le 1/p+2/p^2$ have the dimension-one local product bound",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246g_l2_dim_one : ∃ K : ℝ, 2 ≤ K ∧ ∀ S : BoundingSieve,\n    (∀ p : ℕ, p.Prime → p ∣ S.prodPrimes →\n      S.nu p ≤ 1 / (p : ℝ) + 2 / (p : ℝ) ^ 2 ∧ S.nu p ≤ 1 / 2) →\n    MathlibNt.SieveTheory.SwitchingPrinciple.HasDimensionOneLocalProductBound S K := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There is an absolute constant $K\\ge 2$ such that every sieve problem $S$ whose densities satisfy $\\nu(p)\\le 1/p+2/p^2$ and $\\nu(p)\\le 1/2$ for the primes $p\\mid P$ satisfies the dimension-one condition $\\prod_{z_1\\le p<z_2,\\,p\\mid P}(1-\\nu(p))^{-1}\\le \\frac{\\log z_2}{\\log z_1}\\bigl(1+\\frac{K}{\\log z_1}\\bigr)$ for all $2\\le z_1\\le z_2$. This follows from Mertens' second theorem.",
+ "created_at": "2026-12-29T17:41:52.819893+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_TPB_MathlibNt_SieveTheory_Switching_SuzukiPrimeSums\nimport Theorems.Thm_MertensTheorems_mertens_second",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.larsen_lemma_2`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

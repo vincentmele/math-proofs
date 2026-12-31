@@ -1,0 +1,15 @@
+{
+ "id": "30f52cc1-0da7-4a2d-a7d8-4861fec5b4a3",
+ "theorem_id": "b2b29511-6455-561f-ae2e-bbb5b07e642a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:46:50.986565+00:00",
+ "updated_at": "2026-12-31T13:13:07.681041+00:00",
+ "accepted_at": "2026-12-29T21:49:17.215481+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is an absolute $C>0$ such that for every $0<\\eta\\le1/2$ there is $Y_0$ with the following property. For all natural $Y\\ge Y_0$ and $Z$ with $Y\\le Z\\le Y^{1+\\eta}$, the number of primes $p\\in(Z,2Z]$ such that $p-1$ has a prime factor $q>Y$ is at most $C\\eta\\,Z/\\log Z$.\n\n**Idea.** A prime $p\\le 2Z\\le 2Y^{1+\\eta}<Y^2$ can have at most one prime factor $q>Y$ in $p-1$, so $p-1=qm$ with $m<2Z/Y$, and $q$, $mq+1$ are both prime. The pairs $(q,m)$ are counted by the prime-pair upper bound for each $m$ (Larsen's Lemma 3, in the mission), and the sum over $m$ of the constant $\\prod_{p\\mid m,p>2}(1-2/p)^{-1}/m$ is $O(\\log(Z/Y))=O(\\eta\\log Z)$.\n\n**Steps.**\n1. $p-1=qm$ gives $m\\le\\lfloor 2Z/Y\\rfloor=:M_n$ and $q\\le 2Z/m$; since $2Z\\le Y^2$ (as $2Y^{1+\\eta}\\le Y^2$ for $Y\\ge4$, $\\eta\\le1/2$) and $q>Y$, we have $q\\ge(2Z/m)^{1/2}$. So $p=mq+1$ with $q$ in the set counted by Lemma 3 (with $d=m$, $x=2Z/m\\ge Y\\ge4$, $\\iota=1/2$; $P^-(q)=q$).\n2. By Lemma 3 each $m$ contributes at most $C_3\\,h(m)\\,x/\\log^2x$ with $x=2Z/m$ and $h(m)=\\prod_{p\\mid m,p>2}(1-2/p)^{-1}$. Since $x\\ge Y\\ge Z^{1/(1+\\eta)}$ we have $\\log x\\ge\\frac23\\log Z$, so the contribution is at most $\\frac92C_3\\frac{Z}{\\log^2Z}\\frac{h(m)}m$.\n3. By the child `p246q_hsum`, $\\sum_{m\\le M_n}h(m)/m\\le C_h(1+\\log M_n)$, and $\\log M_n\\le\\log2+\\log Z-\\log Y\\le\\log2+\\eta\\log Z$. If $Y\\ge e^{1/\\eta}$ then $\\log Z\\ge1/\\eta$, so $1+\\log M_n\\le3\\eta\\log Z$.\n4. Collecting: the number is at most $\\frac{27}2C_3C_h\\,\\eta Z/\\log Z$.\n\n**Credit.** The prime-pair bound is Lemma 3 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 3), proved in the mission (`larsen_lemma_3`); the counting of the primes $p$ with a large prime factor of $p-1$ is the standard \"smooth shifted primes\" count used by P. Erdős, *On a problem of G. Golomb*, J. Austral. Math. Soc. 2 (1961/62), and recorded by Larsen (p. 54), in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Corollary 1.9 (b). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246q_kills",
+ "has_solution": true
+}

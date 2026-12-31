@@ -1,0 +1,20 @@
+{
+ "theorem_id": "25eea60d-44d0-5db6-8a4d-158ebdcc98cb",
+ "theorem_name": "LarsenShiftedCarmichael.p246m_pnt",
+ "theorem_title": "Prime number theorem with a logarithmic power saving, from Bombieri-Vinogradov",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246m_pnt (A : ℕ) :\n    ∃ C W₀ : ℝ, ∀ w : ℝ, W₀ ≤ w →\n      |(Nat.primeCounting ⌊w⌋₊ : ℝ) - ∫ t in (2 : ℝ)..w, 1 / Real.log t| ≤\n        C * w / Real.log w ^ A := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Prime number theorem with a logarithmic power saving.** For every $A\\in\\mathbb N$ there are constants $C$ and $W_0$ such that for all real $w\\ge W_0$\n$$\\Bigl|\\pi(w)-\\int_2^{w}\\frac{dt}{\\log t}\\Bigr|\\ \\le\\ \\frac{C\\,w}{(\\log w)^{A}} ,$$\nwhere $\\pi(w)$ is the number of primes $\\le w$. (A consequence of the Bombieri--Vinogradov theorem: it is the term $q=1$ of the sum.)",
+ "created_at": "2026-12-29T17:43:17.701683+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_3_2_moduli`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

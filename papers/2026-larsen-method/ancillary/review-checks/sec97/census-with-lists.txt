@@ -1,0 +1,2 @@
+m <= 300: compatible 1712235, incompatible by C1 861216, C2 16408, C3 119141, total 2709000
+  with the lists of sievelists: compatible classes holding a listed number 819220; incompatible classes holding one 0

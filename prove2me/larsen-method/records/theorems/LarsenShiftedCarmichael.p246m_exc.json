@@ -1,0 +1,20 @@
+{
+ "theorem_id": "1d1d7aca-4961-5800-a8e2-d23ad7ee7b02",
+ "theorem_name": "LarsenShiftedCarmichael.p246m_exc",
+ "theorem_title": "Removing the exceptional cofactors (k=1, p divides k, k not squarefree)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246m_exc (x ε : ℝ) (p K : ℕ) (b : ℤ) (hx : 1 ≤ x) (hε : 0 < ε) (hxε : 2 ≤ x ^ ε)\n    (hp : p.Prime) :\n    ∃ T : Finset ℕ, (∀ k ∈ T, 1 ≤ k ∧ (k : ℝ) ≤ x ∧ (k : ℤ) ≡ b [ZMOD ((2 * K : ℕ) : ℤ)] ∧\n        (2 * p * k + 1).Prime ∧ x ^ ε ≤ (k.minFac : ℝ) ∧ 1 < k ∧ ¬ p ∣ k ∧ Squarefree k) ∧\n      ({k : ℕ | 1 ≤ k ∧ (k : ℝ) ≤ x ∧ (k : ℤ) ≡ b [ZMOD ((2 * K : ℕ) : ℤ)] ∧\n        (2 * p * k + 1).Prime ∧ x ^ ε ≤ (k.minFac : ℝ)}.ncard : ℝ) ≤\n        (T.card : ℝ) + 1 + x / p + 2 * x / x ^ ε := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Removing the exceptional cofactors.** Let $x\\ge1$ and $\\varepsilon>0$ be real with $x^{\\varepsilon}\\ge2$, let $p$ be a prime, $K\\ge0$ an integer and $b$ an integer. Let $\\mathcal A$ be the set of integers $1\\le k\\le x$ with $k\\equiv b\\pmod{2K}$, $2pk+1$ prime and $P^-(k)\\ge x^{\\varepsilon}$. Then there is a finite set $\\mathcal A^{*}$ of integers $k$ in $\\mathcal A$, all of which also satisfy $k>1$, $p\\nmid k$ and $k$ squarefree, with\n$$|\\mathcal A|\\ \\le\\ |\\mathcal A^{*}|+1+\\frac xp+\\frac{2x}{x^{\\varepsilon}} .$$\nTake for $\\mathcal A^*$ the elements of $\\mathcal A$ with $k>1$, $p\\nmid k$ and $k$ squarefree. The excluded $k$ are $k=1$, the multiples of $p$ (at most $x/p$ of them), and the non-squarefree $k$ with all prime factors $\\ge x^\\varepsilon$: such a $k$ is divisible by $\\ell^2$ for an integer $\\ell\\ge m_0=\\lceil x^\\varepsilon\\rceil$, and $\\sum_{\\ell>m_0-1}x/\\ell^2\\le x/(m_0-1)\\le 2x/x^{\\varepsilon}$.",
+ "created_at": "2026-12-29T17:43:39.243536+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_3_2_moduli`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "240f5f24-053a-4140-af4a-120af6a7d3f8",
+ "theorem_id": "1418f906-bec2-578b-a8fe-307b7711d2c4",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:27:27.334571+00:00",
+ "updated_at": "2026-12-31T13:12:53.337761+00:00",
+ "accepted_at": "2026-12-29T23:28:34.639489+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $v\\ne1$ be squarefree, $8v\\mid W$, and let $\\mathcal U$ be the positive integers all of whose prime factors $q$ have $q\\nmid W$ and $(v/q)=1$. With $\\mathfrak S(s)=\\prod_{p\\mid s,\\ p>2}(1-2/p)^{-1}$ there is $E$ such that for every integer $T\\ge3$\n$$\\sum_{s\\le T,\\ s\\in\\mathcal U}\\frac{\\mathfrak S(s)}s\\le E\\sqrt{\\log T}.$$\n\n**Idea.** Bound the sum by an Euler product over the split primes up to $T$, whose logarithm is $\\frac12\\log\\log T+O(1)$.\n\n**Steps.**\n1. $f(s)=\\mathfrak S(s)/s$ is multiplicative, and the sum is a finite part of $\\sum_{m}f(m)$ over the integers factored over $Q=\\{q\\le T:\\ q\\nmid W,\\ (v/q)=1\\}$; Mathlib's Euler product for factored numbers gives that sum as $\\prod_{q\\in Q}\\sum_{n\\ge0}f(q^n)$ (`EulerProduct.summable_and_hasSum_factoredNumbers_prod_filter_prime_tsum`), and the terms are non-negative.\n2. For $q\\ge3$: $\\sum_nf(q^n)=1+\\frac{(1-2/q)^{-1}}{q}\\cdot\\frac1{1-1/q}=1+\\frac q{(q-2)(q-1)}\\le1+\\frac1q+\\frac{12}{q^2}$.\n3. So the product is at most $\\exp(\\sum_Q1/q+12\\sum_q q^{-2})\\le\\exp(\\frac12\\log\\log T+E_0+24)$ by `p246s_split_recip`.\n\n**Credit.** This is part of the proof of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). That lemma replaces the large-sieve step of Larsen's Lemma 18 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 50) by H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1), at the level of distribution given by the Bombieri--Vinogradov theorem, and removes the survivors with two large prime factors by the upper bound for prime pairs of H. Halberstam and H.-E. Richert (*Sieve Methods*, Theorem 3.12). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246s_euler_split",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5c10b4ab-abb9-441a-b51c-3b944f820a4f",
+ "theorem_id": "385cfe47-914d-5a86-8e5c-48f91fe2e6b7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:17:52.551177+00:00",
+ "updated_at": "2026-12-31T13:14:11.581981+00:00",
+ "accepted_at": "2026-12-30T05:19:01.828654+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $a=\\pm1$, $q_0\\in\\mathbb N$, $a_0\\in\\mathbb Z$, $y\\ge1$, $x\\in\\mathbb R$, $w\\in\\mathbb N$, $Q$ a finite set of primes in $[\\sqrt y,y]$, and $d^\\star$, $0<k\\le x$ with $x+1<(\\sqrt y)^wk$ and $d^\\star k\\equiv a_0-a\\pmod{q_0}$. Let $\\mathcal P$ be the set of divisors $d$ of $\\prod_Qq$ with $\\omega(d)=w$, $d\\equiv d^\\star\\ (q_0)$ and $|dk+a|$ prime, and $C=\\{|dk+a|:d\\in\\mathcal P\\}$. Then $|C|=|\\mathcal P|$, and every $p\\in C$ is a prime with $x<p\\le\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1$, $p\\equiv a_0\\ (q_0)$ and $p=dk+a$ for some $d\\mid\\prod_Qq$.\n\n**Idea.** Since $d,k\\ge1$ and $a=\\pm1$, the number $dk+a$ is non-negative, so $|dk+a|=dk+a$; its size and residue are controlled by those of $d$, and $d\\mapsto dk+a$ is injective.\n\n**Steps.** (1) A divisor $d$ of the squarefree $\\prod_Qq$ with $w$ prime factors is a product of $w$ distinct primes of $Q$, each in $[\\sqrt y,y]$; so $(\\sqrt y)^w\\le d\\le\\lfloor y\\rfloor^w$. (2) $dk+a\\ge dk-1\\ge(\\sqrt y)^wk-1>x$, and $dk+a\\le\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1$ (as $k\\le\\lfloor x\\rfloor$). (3) $d\\equiv d^\\star\\ (q_0)$ gives $dk+a\\equiv d^\\star k+a\\equiv a_0\\ (q_0)$. (4) $d\\mapsto dk+a$ is injective because $k>0$, hence $|C|=|\\mathcal P|$; primality of $p=dk+a$ holds by the definition of $\\mathcal P$.\n\n**Credit.** This is Lemma 6.2 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (the properties of the pools of primes $dk+a$), following the construction of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_poolprops",
+ "has_solution": true
+}

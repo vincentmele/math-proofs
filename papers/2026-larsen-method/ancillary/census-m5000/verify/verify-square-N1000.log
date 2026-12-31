@@ -1,0 +1,2 @@
+square mode, moduli 2..1000: gp totals I,A,B,C = [136025, 304191, 21698, 38585]; moduli with a mismatch: 0
+controls: sq(1,0,15) = 0 (0); sq(1,0,105) = 0 (0); sq(1,0,561) = 1 (1); sq(1,0,33) = 0 (33 = 3 mod 10, 3 not a square mod 5: 0)

@@ -1,0 +1,15 @@
+{
+ "id": "861655b9-37e2-42a8-90ce-77ed3b0ff5c8",
+ "theorem_id": "f7388733-82d2-50a2-a898-a28e5151f91c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:17:51.618379+00:00",
+ "updated_at": "2026-12-31T13:15:20.181706+00:00",
+ "accepted_at": "2026-12-30T19:20:26.571534+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Read off from C1–C3 the congruence facts at $3$ and $4$ that the reduction needs.\n\n**Steps.** Write $r=g\\rho$, $m=g\\mu$ with $\\gcd(\\rho,\\mu)=1$. (1) $g$ is odd and prime to $\\lambda_+(g)$ (C1), so $3\\mid\\lambda_+(g)$ forces $3\\nmid g$. (2) If $3\\nmid\\lambda_+(g)$ then no prime $\\ell\\mid g$, $\\ell\\ne3$, has $\\ell\\equiv2\\pmod3$ (else $3\\mid\\ell+1\\mid\\lambda_+(g)$), so these primes are $\\equiv1$ and the squarefree $g$ (or $g/3$) is $\\equiv1\\pmod 3$. The same argument modulo $4$ gives $g\\equiv1\\pmod 4$ if $4\\nmid\\lambda_+(g)$. (3) C2 gives $r\\equiv-1\\pmod 3$ if $3\\mid\\lambda_+(g)$ and $3\\mid m$, and $r\\equiv-1\\pmod4$ if $4\\mid\\lambda_+(g)$ and $4\\mid m$. (4) If $3\\mid g$ and $3\\mid\\mu$ then $9\\mid m$, C3 gives $r\\equiv3\\pmod 9$, and with $g/3\\equiv1\\pmod 3$ this gives $\\rho\\equiv1\\pmod3$. (5) Coprimality of $\\rho$ and $\\mu$ gives $\\rho\\not\\equiv0\\pmod 3$ if $3\\mid\\mu$ and $\\rho$ odd if $2\\mid\\mu$; $4\\mid m$ forces $4\\mid\\mu$ since $g$ is odd.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_resid",
+ "has_solution": true
+}

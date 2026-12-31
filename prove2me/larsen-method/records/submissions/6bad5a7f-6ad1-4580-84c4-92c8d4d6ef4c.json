@@ -1,0 +1,15 @@
+{
+ "id": "6bad5a7f-6ad1-4580-84c4-92c8d4d6ef4c",
+ "theorem_id": "01a797b0-a07a-56a4-859c-f1788f2549b9",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:23:42.645485+00:00",
+ "updated_at": "2026-12-31T13:02:24.893649+00:00",
+ "accepted_at": "2026-12-28T01:24:25.57696+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every prime $r$, $r$ is not an admissible multiplier for $(a,b)=(1,-1)$ (Definition 1.2 of the source, `AdmissibleMultiplier 1 (-1) r`).\n\n**Idea.** For a single prime $P=r$ the modulus is $M_P=\\lfloor\\lambda_1(r)/2\\rfloor=(r-1)/2$ and $r\\equiv1\\pmod{M_P}$, so the element of condition (iii) is $bP^{-1}\\equiv-1\\pmod{M_P}$. The element $-1$ has order $2$ as soon as $M_P\\ge3$, and an even order contradicts (iii). The only prime with $M_P=1$ is $r=3$, and it fails condition (iv).\n\n**Steps.**\n1. Assume $r$ admissible, with conditions (i) to (iv). Condition (i) gives $r\\equiv1+2=3\\pmod 4$. Since $r$ is prime, $\\lambda_1(r)=|r-1|=r-1$, so $M_P=(r-1)/2$ (the lemma `multModulus_one_prime`, by unfolding the definitions).\n2. If $M_P=1$, then $r=3$. Then $bP=-3=-3\\cdot1^2$ with $1$ odd, so $bP\\in E$, contradicting (iv).\n3. If $M_P\\ge3$, then $r=2M_P+1\\equiv1\\pmod{M_P}$, so $P^{-1}=1$ in $\\mathbb Z/M_P\\mathbb Z$ and $bP^{-1}=-1$. In $\\mathbb Z/M_P\\mathbb Z$ with $M_P>2$ we have $-1\\ne1$ and $(-1)^2=1$, so `orderOf (-1) = 2` (`orderOf_eq_prime`). Condition (iii) says that this order is odd, which is false for $2$.\n4. Both cases are contradictory, so no prime is admissible. (The prime $2$ is covered too: it does not satisfy $r\\equiv3\\pmod 4$.)\n\nOnly Mathlib is used. This is why the multiplier for $(1,-1)$ in the source has two prime factors.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Proposition 5.2 and its proof. The notion of multiplier used in the argument is the manuscript's adaptation of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; this step uses none of his results directly. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.prop_5_2_no_single_prime",
+ "has_solution": true
+}

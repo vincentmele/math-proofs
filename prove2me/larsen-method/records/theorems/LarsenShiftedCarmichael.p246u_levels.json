@@ -1,0 +1,20 @@
+{
+ "theorem_id": "13b7a1e8-2cd6-5e22-8734-67f2fb1ce3c2",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_levels",
+ "theorem_title": "The exponents of Lemma 2 at the modulus 2pd and the length x/(2p)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246u_levels (ι δ : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 100) (hδ : 4 * ι < δ) (hδ' : δ ≤ 1 / 5) (M X₀ : ℝ) :\n    ∃ L₀ : ℝ, 1 ≤ L₀ ∧ ∀ x : ℝ, 1 < x → L₀ ≤ Real.log x → ∀ d p : ℕ, 1 ≤ d → (d : ℝ) ≤ x ^ (δ - 4 * ι) →\n      x ^ ι < (p : ℝ) → (p : ℝ) ≤ x ^ (5 * ι / 4) →\n      ((2 * p * d : ℕ) : ℝ) ≤ (x / (2 * p)) ^ (δ - 2 * ι - 7 * ι ^ 2) ∧\n      (x / (2 * p)) ^ ((δ - 2 * ι - 7 * ι ^ 2) + 2 * (1 + ι) * (ι * (1 + 2 * ι))) ≤ x ^ δ ∧\n      x ^ ι < (x / (2 * p)) ^ (ι * (1 + 2 * ι)) ∧ M ≤ Real.log (x / (2 * p)) ∧ X₀ ≤ x / (2 * p) ∧\n      Real.log (x / (2 * p)) ≤ Real.log x ∧ 0 < Real.log (x / (2 * p)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $0<\\iota\\le\\frac1{100}$, $4\\iota<\\delta\\le\\frac15$, and $M,X_0\\in\\mathbb R$; put $\\delta'=\\delta-2\\iota-7\\iota^2$ and $\\varepsilon'=\\iota(1+2\\iota)$. There is $L_0\\ge1$ such that for every real $x>1$ with $\\log x\\ge L_0$, all integers $d\\ge1$ with $d\\le x^{\\delta-4\\iota}$ and all $p$ with $x^{\\iota}<p\\le x^{5\\iota/4}$, writing $\\tilde x=x/(2p)$:\n$2pd\\le\\tilde x^{\\delta'}$; $\\tilde x^{\\delta'+2(1+\\iota)\\varepsilon'}\\le x^{\\delta}$; $x^{\\iota}<\\tilde x^{\\varepsilon'}$; $M\\le\\log\\tilde x$; $X_0\\le\\tilde x$; $\\log\\tilde x\\le\\log x$; and $\\log\\tilde x>0$.",
+ "created_at": "2026-12-30T02:14:05.725374+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

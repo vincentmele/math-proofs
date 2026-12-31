@@ -1,0 +1,20 @@
+{
+ "theorem_id": "271e4d32-5d06-54f5-a6f8-28e2f739a1eb",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_7_2_jordan",
+ "theorem_title": "Lemma 7.2: $|(1-\\varepsilon)+\\varepsilon\\,\\mathbf e(u)|\\le\\exp(-8\\varepsilon(1-\\varepsilon)\\lVert u\\rVert^2)$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_7_2_jordan (ε : ℝ) (h₀ : 0 ≤ ε) (h₁ : ε ≤ 1) (u : ℝ) :\n    ‖((1 - ε : ℝ) : ℂ) + (ε : ℂ) * ephase u‖ ≤ Real.exp (-(8 * ε * (1 - ε) * distNearestInt u ^ 2)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For $0\\le\\varepsilon\\le1$ and real $u$,\n$$\\bigl|(1-\\varepsilon)+\\varepsilon\\,\\mathbf e(u)\\bigr|\\le\\exp\\bigl(-8\\varepsilon(1-\\varepsilon)\\lVert u\\rVert^2\\bigr),$$\nwhere $\\mathbf e(u)=e^{2\\pi iu}$ and $\\lVert u\\rVert$ is the distance from $u$ to the nearest integer.\n\n**Formalization Note** $\\lVert u\\rVert$ is the bundle's `distNearestInt u` $=|u-\\operatorname{round}(u)|$; $\\mathbf e$ is `ephase`.",
+ "created_at": "2026-12-27T18:47:07.484709+00:00",
+ "vote_count": 0,
+ "tags": [
+  "fourier-analysis",
+  "inequalities"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 7.2.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

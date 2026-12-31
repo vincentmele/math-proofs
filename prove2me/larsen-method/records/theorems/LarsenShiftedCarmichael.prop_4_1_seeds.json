@@ -1,0 +1,21 @@
+{
+ "theorem_id": "17a8dc51-d488-57c4-b1e2-225e5b5c6e2a",
+ "theorem_name": "LarsenShiftedCarmichael.prop_4_1_seeds",
+ "theorem_title": "Proposition 4.1: seeds for $a=\\pm1$ and a target $b/m$, with the exponent $1/108$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem prop_4_1_seeds : SeedProperty (1 / 108) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$; let $b$ be odd and $m$ a positive odd squarefree integer with $\\gcd(b,m)=1$ and $bm\\notin E$. Let $q_0>0$ be even, $a_0$ an integer prime to $q_0$ with $(a_0-a,q_0)=2$, and $\\ell_0$ a positive integer with $4\\nmid\\ell_0$, and with $\\ell_0\\equiv2\\pmod4$ if $a=-1$. Then for every $\\varepsilon>0$ there is $x_0$ such that for every $x\\ge x_0$ there are more than $x^{1/108-\\varepsilon}$ squarefree integers $N\\le x$, prime to $2bmq_0$, with $\\omega(N)\\equiv2\\pmod{\\ell_0}$, such that every prime $p\\mid N$ satisfies\n$$p\\equiv a_0\\pmod{q_0}\\qquad\\text{and}\\qquad p-a\\mid mN-b.$$\n\nFor $(a,b,m)=(1,1,m_0)$ this is Larsen's Proposition 1 with $1/108$ in place of $1/168$. The source proves it first with Larsen's exponent $1/168$ and then with $1/108$; the statement with $1/108$ implies the other.\n\n**Formalization Note** `SeedProperty (1 / 108)` is the conclusion of Proposition 4.1 with exponent $1/108$, written out in the bundle: for $a\\in\\{1,-1\\}$, odd $b$, positive odd squarefree $m$ with $\\gcd(b,m)=1$ and $bm\\notin E$, an even modulus $q_0>0$, an integer $a_0$ prime to $q_0$ with $(a_0-a,q_0)=2$, and a positive integer $\\ell_0$ with $4\\nmid\\ell_0$ (and $\\ell_0\\equiv2\\pmod 4$ if $a=-1$), for every $\\varepsilon>0$ and all large $x$ there are more than $x^{1/108-\\varepsilon}$ squarefree $N\\le x$, prime to $2bmq_0$, with $\\omega(N)\\equiv2\\pmod{\\ell_0}$ and $p\\equiv a_0\\pmod{q_0}$, $p-a\\mid mN-b$ for every prime $p\\mid N$ (`seedCount`).",
+ "created_at": "2026-12-26T22:04:30.314529+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Proposition 4.1 (proof: Sections 4, 6, 7 and 8; the changes to Larsen's argument are re-derived in the source, the rest of Larsen's Sections 3–8 is used as written, Section 2.7); D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, preprint, arXiv:2504.09056v2 (15 October 2025), https://arxiv.org/abs/2504.09056, Proposition 1, p. 6.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

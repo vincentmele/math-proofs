@@ -1,0 +1,21 @@
+{
+ "theorem_id": "e52f5e12-7d9d-5987-9443-80da81e78a3d",
+ "theorem_name": "LarsenShiftedCarmichael.prop_5_5_sieve_counts",
+ "theorem_title": "Proposition 5.5 (the sieve counts of its proof): $|P_2(n_2)|=n_2^{1-o(1)}$ and $|P_3(n_3)|=n_3^{1-o(1)}$ for large $T$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem prop_5_5_sieve_counts :\n    ∃ T₀ : ℕ, ∀ T : ℕ, T₀ ≤ T → ∀ a b : ℤ, (a = 1 ∨ a = -1) → InE b →\n      (∀ ε : ℝ, 0 < ε → ∀ᶠ n₂ : ℕ in Filter.atTop, (n₂ : ℝ) ^ (1 - ε) ≤ (P2set a T n₂).card) ∧\n      (∀ᶠ n₂ : ℕ in Filter.atTop, ∀ ε : ℝ, 0 < ε →\n        ∀ᶠ n₃ : ℕ in Filter.atTop, (n₃ : ℝ) ^ (1 - ε) ≤ (P3set a b T n₂ n₃).card) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There is $T_0$ such that for every $T\\ge T_0$, every $a\\in\\{1,-1\\}$ and every $b\\in E$:\n\n(1) for every $\\varepsilon>0$ and all large $n_2$, $|P_2(n_2)|\\ge n_2^{1-\\varepsilon}$;\n\n(2) for all large $n_2$: for every $\\varepsilon>0$ and all large $n_3$,\n$$|P_3(n_3)|\\ge n_3^{1-\\varepsilon}.$$\n\nThe source obtains these \"by the argument Larsen gives for his $P_3$\": Larsen's Lemma 2 (or its analogue for $dk-1$) with the Bombieri–Vinogradov theorem for the lower bound, the Selberg sieve to remove the $p$ for which $\\frac{p-a}2$ has a prime factor $\\equiv1\\pmod{2^T}$ (this is where $T$ must be large), and the Siegel–Walfisz theorem for the fixed modulus $N_2$.\n\n**Formalization Note** The sets are the bundle's `P2set` and `P3set`; $|P_2(n_2)|\\le n_2$, so (1) is the lower half of $|P_2(n_2)|=n_2^{1-o(1)}$.",
+ "created_at": "2026-12-27T17:53:09.900346+00:00",
+ "vote_count": 0,
+ "tags": [
+  "number-theory",
+  "primes-in-progressions",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, proof of Proposition 5.5 (taken from Larsen's argument for his $P_3$, not re-derived); D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, preprint, arXiv:2504.09056v2 (15 October 2025), https://arxiv.org/abs/2504.09056, Lemma 18, p. 51 (its proof).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

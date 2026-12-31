@@ -1,0 +1,20 @@
+{
+ "theorem_id": "33857058-5c6b-5eca-99aa-b58463f025fb",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_fiber",
+ "theorem_title": "Counting the products 2pk' with p in a set of large primes",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246u_fiber (x z : ℝ) (hz : 1 < z) (P : Finset ℕ) (hP : ∀ p ∈ P, p.Prime ∧ z < p)\n    (S : ℕ → Finset ℕ) (hS : ∀ p ∈ P, ∀ k' ∈ S p, 1 ≤ k' ∧ ((2 * p * k' : ℕ) : ℝ) ≤ x) :\n    ∑ p ∈ P, ((S p).card : ℝ) ≤\n      (Real.log x / Real.log z) * ((P.biUnion fun p => (S p).image fun k' => 2 * p * k').card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $z>1$, let $P$ be a finite set of primes all $>z$, and for each $p\\in P$ let $S_p$ be a finite set of positive integers $k'$ with $2pk'\\le x$. Then\n$$\\sum_{p\\in P}|S_p|\\ \\le\\ \\frac{\\log x}{\\log z}\\,\\Bigl|\\{2pk':\\ p\\in P,\\ k'\\in S_p\\}\\Bigr| .$$",
+ "created_at": "2026-12-30T02:12:08.414573+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

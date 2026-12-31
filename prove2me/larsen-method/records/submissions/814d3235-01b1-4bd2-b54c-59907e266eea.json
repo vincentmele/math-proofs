@@ -1,0 +1,15 @@
+{
+ "id": "814d3235-01b1-4bd2-b54c-59907e266eea",
+ "theorem_id": "27fa818a-9a2d-5bba-b263-d78eac083277",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T18:09:16.307663+00:00",
+ "updated_at": "2026-12-31T13:15:17.15002+00:00",
+ "accepted_at": "2026-12-30T18:10:19.132682+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $8v\\mid W$, $c\\equiv1\\pmod 4$, $((c+1)/2,W/2)=1$ and $(v/\\frac{c+1}2)=1$. Let $p\\equiv c\\pmod W$ be prime, $n=\\frac{p+1}2$ with $n<z^3$, and suppose every prime $\\ell\\mid n$ with $\\ell\\nmid W$ and $(v/\\ell)=-1$ is at least $z$. Then one of:\n(a) $(v/\\ell)=1$ for every prime $\\ell\\mid n$;\n(b) $\\ell^2\\mid n$ for some prime $\\ell\\ge z$;\n(c) $n=s\\ell_1\\ell_2$ with primes $z\\le\\ell_1<\\ell_2$ and every prime factor $q$ of $s$ satisfying $q\\nmid W$, $(v/q)=1$.\n\n**Idea.** The parity congruence: $(v/n)=1$, so the number of prime factors $\\ell$ of $n$ with $(v/\\ell)=-1$, counted with multiplicity, is even.\n\n**Steps.**\n1. $4\\mid W$ gives $p\\equiv c\\equiv1\\pmod4$. From $p+1\\equiv c+1\\pmod W$, $n\\equiv\\frac{c+1}2\\pmod{W/2}$, so $n$ is prime to $W/2$; as $W/2$ is even, $n$ is odd, hence prime to $W$.\n2. $4|v|$ divides $W/2$, and the Jacobi symbol $(v/\\cdot)$ on odd numbers is periodic modulo $4|v|$; so $(v/n)=(v/\\frac{c+1}2)=1$.\n3. Every prime factor of $n$ is prime to $v$, so its symbol is $\\pm1$. If (a) fails, take $\\ell_1\\mid n$ with $(v/\\ell_1)=-1$; then $(v/(n/\\ell_1))=-1$, so $n/\\ell_1$ has a prime factor $\\ell_2$ with $(v/\\ell_2)=-1$. Both are $\\ge z$.\n4. If $\\ell_1=\\ell_2$, (b) holds. Otherwise write $n=s\\ell_1\\ell_2$; a prime $q\\mid s$ with $(v/q)=-1$ would be $\\ge z$, giving $n\\ge z^3$. So (c) holds, after ordering $\\ell_1<\\ell_2$.\n\n**Credit.** This is a step in the proof of the form with $p+1$ in place of $p-1$ of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), proved by the same argument with the signs changed. The method is that of W. D. Banks and T. Freiberg (*Carmichael numbers and the sieve*, J. Number Theory 165 (2016), 15--29, Lemma 3.4 and its proof): H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1) at the level of distribution given by the Bombieri--Vinogradov theorem, the parity of the number of inert prime factors, and an upper bound sieve for the survivors with two large prime factors (here Lemma 4.3 of the same paper, the form for $dk-1$ of Lemma 3 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2). The lemma replaces the large-sieve step of Larsen's Lemma 18. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246j_parity",
+ "has_solution": true
+}

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4aceb4f8-b932-5769-8b00-5354c68adaa1",
+ "theorem_name": "LarsenShiftedCarmichael.carmichael_class_step",
+ "theorem_title": "Theorem 1.6 (a), the pointwise step: an auxiliary prime $p_0\\equiv r\\pmod m$ and a seed $N\\ne1$ give a Carmichael number $p_0N\\equiv r\\pmod m$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem carmichael_class_step (m : ℕ) (hm : 1 ≤ m) (r : ℤ) (hr : Int.gcd r m = 1) (p₀ : ℕ)\n    (hp₀ : p₀.Prime) (hp₀m : m < p₀) (hp₀3 : 3 < p₀) (hp₀r : (p₀ : ℤ) ≡ r [ZMOD m])\n    (q₀ : ℕ) (hq₀ : q₀ = Nat.lcm 4 (Nat.lcm m (p₀ - 1)))\n    (N : ℕ) (hN₁ : N ≠ 1) (hNsq : Squarefree N) (hNcop : Nat.Coprime N (2 * p₀))\n    (hNω : N.primeFactors.card ≡ 2 [MOD 2])\n    (hNp : ∀ p ∈ N.primeFactors, (p : ℤ) ≡ (q₀ : ℤ) - 1 [ZMOD q₀] ∧ ((p : ℤ) - 1) ∣ ((p₀ : ℤ) * N - 1)) :\n    ABCarmichael.IsABCarmichael 1 1 (p₀ * N) ∧ ((p₀ * N : ℕ) : ℤ) ≡ r [ZMOD m] := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $m\\ge1$ and $r$ be coprime, let $p_0>\\max(m,3)$ be a prime with $p_0\\equiv r\\pmod m$, and let $q_0=\\operatorname{lcm}(4,m,p_0-1)$. Let $N\\ne1$ be a squarefree integer, prime to $2p_0$, with $\\omega(N)$ even, such that every prime $p\\mid N$ satisfies $p\\equiv-1\\pmod{q_0}$ and $p-1\\mid p_0N-1$ (an integer that Theorem 1.5 gives for $m_0=p_0$, $a_0=q_0-1$, $\\ell_0=2$). Then\n$$n=p_0N\\ \\text{ is a Carmichael number with }n\\equiv r\\pmod m.$$\n\nIn the source's proof: $N\\equiv(-1)^{\\omega(N)}=1\\pmod{q_0}$, so $n\\equiv p_0\\equiv r\\pmod m$, and $n-1=p_0(N-1)+(p_0-1)$ is divisible by $p_0-1$; with $p-1\\mid n-1$ for $p\\mid N$, Korselt's criterion applies. $N\\ne1$ makes $n$ composite.\n\n**Formalization Note** Carmichael numbers in Korselt's form (`ABCarmichael.IsABCarmichael 1 1`); $a_0=q_0-1$ appears as the congruence $p\\equiv q_0-1\\pmod{q_0}$; $\\omega(N)$ even is `N.primeFactors.card ≡ 2 [MOD 2]`, the form Theorem 1.5 gives with $\\ell_0=2$.",
+ "created_at": "2026-12-27T18:18:55.66258+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "elementary-number-theory",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, proof of Theorem 1.6 assuming Theorem 1.5 and Proposition 4.1, part (a).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4284346f-c2b8-477a-b343-9224c4902aa4",
+ "theorem_id": "676debfb-1bf0-55d6-8c2f-b56e3c07fb0c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:37:34.18906+00:00",
+ "updated_at": "2026-12-31T13:13:26.620868+00:00",
+ "accepted_at": "2026-12-30T02:40:39.411471+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\gamma<\\alpha$, $c_0>0$. For $y$ large, all $x$ with $e\\le\\log x\\le y^\\gamma$, all finite sets $Q$ of primes such that every odd prime $p$ with $q\\equiv1\\ (p)$ for some $q\\in Q$ has $p\\ge y^\\alpha$, and all non-empty $\\mathcal D$ prime to $L=\\prod_Qq$ with $\\#\\{d\\equiv c\\ (L(p))\\}\\le2|\\mathcal D|/\\varphi(L(p))$ for every odd prime $p$ with $L(p)>1$: for every $k$ prime to $L$, $\\sigma\\in\\mathbb Z$ and proper subgroup $H$ of odd index of $(\\mathbb Z/L)^\\times$,\n$$\\#\\{d\\in\\mathcal D:\\ dk+\\sigma\\bmod L\\in H\\}<\\frac{c_0|\\mathcal D|}{\\log x\\log\\log x}.$$\n\n**Idea.** An odd prime $p$ divides $[\\,:H]$; modulo $L(p)$ the residues of $H$ lie in a subgroup of index divisible by $p$ (`LarsenShiftedCarmichael.p246u_reduce`), and Lemma 4.4 (`LarsenShiftedCarmichael.p246u_index`) bounds the count by $2|\\mathcal D|/p\\le2|\\mathcal D|/y^\\alpha$, which is far below the threshold.\n\n**Steps.** (1) $[\\,:H]\\ne1$ is odd, so its least prime factor $p$ is odd. (2) $p$ divides the index of a subgroup of $(\\mathbb Z/L(p))^\\times$, so $L(p)>1$ and some $q\\equiv1\\ (p)$ lies in $Q$, whence $p\\ge y^\\alpha$. (3) Lemma 4.4 with $\\eta=1$. (4) $2\\log x\\log\\log x\\le2\\gamma y^\\gamma\\log y<c_0y^\\alpha$ for large $y$, as $\\gamma<\\alpha$.\n\n**Credit.** This is Fact K\\* of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (with $c_0=\\frac14$), the statement on p. 30 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2. With the bound of Lemma 4.4 uniform in $k$, every cofactor prime to $L_2$ escapes the subgroups of odd index, so the exceptional set is empty and the moment argument of p. 30 is not needed. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_kstar",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "db9b2df5-263f-456f-bf1f-2863bd6eed31",
+ "theorem_id": "b48ce0c2-065f-5299-abaa-626960e36c4e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:13:35.084538+00:00",
+ "updated_at": "2026-12-31T13:19:14.082686+00:00",
+ "accepted_at": "2026-12-30T02:15:09.800235+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $P_k\\subseteq\\mathcal D$ for $k\\in K$, $A\\le\\sum_k|P_k|$, $|K|\\le B$, $\\sum_{d,d'\\in\\mathcal D}\\#\\{k:\\ d,d'\\in P_k\\}\\le E$, $\\theta\\ge0$, $B\\theta\\le A/2$ and $A>0$. Then $\\#\\{k\\in K:\\ |P_k|\\ge\\theta\\}\\ge A^2/(4E)$.\n\n**Idea.** The $k$ with small pools carry at most half the first moment; Cauchy–Schwarz on the rest.\n\n**Steps.** (1) $\\sum_{|P_k|<\\theta}|P_k|\\le|K|\\theta\\le B\\theta\\le A/2$. (2) $(A/2)^2\\le(\\sum_{|P_k|\\ge\\theta}|P_k|)^2\\le\\#\\{|P_k|\\ge\\theta\\}\\sum_k|P_k|^2$, and $\\sum_k|P_k|^2=\\sum_{d,d'}\\#\\{k:\\ d,d'\\in P_k\\}\\le E$. (3) $E>0$ follows, and the bound.\n\n**Credit.** This is the second-moment step of the construction of $\\mathcal K_i$ in Section 5 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (p. 27), used in Lemma 6.2 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_cs",
+ "has_solution": true
+}

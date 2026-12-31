@@ -1,0 +1,20 @@
+{
+ "theorem_id": "4a2cd53f-1188-5580-aafc-f38cfa491df7",
+ "theorem_name": "LarsenShiftedCarmichael.p246m_bvap",
+ "theorem_title": "Bombieri-Vinogradov for the maximal error against pi(Y)/phi(q)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246m_bvap (A : ℕ) (κ : ℝ) (hκ : 0 < κ) :\n    ∃ C Y₀ : ℝ, ∀ Y : ℝ, Y₀ ≤ Y → ∀ Q : ℝ, Q ≤ Y ^ ((1 : ℝ) / 2 - κ) →\n      ∑ q ∈ Finset.Icc 1 ⌊Q⌋₊, apError Y q ≤ C * Y / Real.log Y ^ A := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Bombieri--Vinogradov in the form $\\pi(Y;q,c)-\\pi(Y)/\\varphi(q)$.** For every $A\\in\\mathbb N$ and every $\\kappa>0$ there are constants $C$ and $Y_0$ such that for all real $Y\\ge Y_0$ and all real $Q\\le Y^{1/2-\\kappa}$\n$$\\sum_{q\\le Q}\\ \\max_{(c,q)=1}\\Bigl|\\pi(Y;q,c)-\\frac{\\pi(Y)}{\\varphi(q)}\\Bigr|\\ \\le\\ \\frac{C\\,Y}{(\\log Y)^{A}} ,$$\nwhere $\\pi(Y;q,c)$ counts the primes $p\\le Y$ with $p\\equiv c \\pmod q$ and the maximum is over the reduced residues $0\\le c<q$ (in Lean `apError Y q`). The proof replaces $\\mathrm{li}(Y)/\\varphi(q)$ by $\\pi(Y)/\\varphi(q)$ in the Bombieri--Vinogradov bound; the error is $|\\pi(Y)-\\mathrm{li}(Y)|\\sum_{q\\le Q}1/\\varphi(q)$, which is small by the term $q=1$ of the same bound and by the bound for $\\sum 1/\\varphi(q)$.",
+ "created_at": "2026-12-29T17:45:42.62078+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_3_2_moduli`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

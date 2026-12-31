@@ -1,0 +1,15 @@
+{
+ "id": "6bb021c1-b631-457f-b3f7-202cccca2a28",
+ "theorem_id": "5e80b9e8-41b5-5da0-a66a-f6d790c42083",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T06:49:05.113451+00:00",
+ "updated_at": "2026-12-31T13:14:37.273943+00:00",
+ "accepted_at": "2026-12-30T06:51:50.306642+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ be a number field, $\\tau_m$ the number of ideals of norm $m$ and $\\zeta_K(s)=\\sum_m\\tau_mm^{-s}$. For integers $k\\ge1$ and reals $c>1$, $y>0$, with $s=c+it$,\n$$\\frac1{k!}\\sum_{1\\le m\\le y}\\tau_m(y-m)^k=\\frac1{2\\pi}\\int_{-\\infty}^\\infty\\frac{y^{s+k}\\zeta_K(s)}{s(s+1)\\cdots(s+k)}\\,dt.$$\n\n**Idea.** This is Perron's formula for the Riesz mean of order $k$. The kernel $u\\mapsto(1-u)_+^k/k!$ has Mellin transform $1/(s(s+1)\\cdots(s+k))$. Mellin inversion at $u=m/y$, summed against the Dirichlet series of $\\zeta_K$, gives the formula.\n\n**Steps.**\n1. *The Mellin transform.* On $(0,\\infty)$, $(1-u)_+^k=\\sum_{i=0}^k\\binom ki(-1)^iu^i\\mathbf 1_{(0,1]}(u)$, and $u^i\\mathbf 1_{(0,1]}$ has Mellin transform $1/(s+i)$. The partial-fraction identity $\\sum_i\\binom ki(-1)^i/(s+i)=k!/(s(s+1)\\cdots(s+k))$ follows by induction on $k$: both sides satisfy $P_{k+1}(s)=P_k(s)-P_k(s+1)$, by Pascal's rule on the left and by $s(s+1)\\cdots(s+k+1)=s\\cdot(s+1)\\cdots(s+k+1)$ on the right.\n2. *Inversion.* Since $k\\ge1$, the kernel is continuous. On $\\mathrm{Re}\\,s=c\\ge1$ we have $|1/(s(s+1)\\cdots(s+k))|\\le(1+t^2)^{-1}$, which is integrable. Mellin inversion therefore gives $\\frac1{2\\pi}\\int x^{-s}/(s\\cdots(s+k))\\,dt=(1-x)_+^k/k!$ for $x>0$.\n3. *The series.* For $\\mathrm{Re}\\,s=c>1$, $\\sum_m\\tau_mm^{-c}<\\infty$: by Landau's asymptotic $\\#\\{\\mathfrak a:N\\mathfrak a\\le x\\}\\sim\\kappa x$ the partial sums of $\\tau$ are $O(x)$. The integrand is $\\sum_m\\tau_mm^{-s}y^{s+k}/(s\\cdots(s+k))$, dominated by $\\tau_mm^{-c}y^{c+k}(1+t^2)^{-1}$. Sum and integral therefore interchange.\n4. *Evaluation.* The $m$-th integral is $\\tau_my^k(1-m/y)_+^k/k!=\\tau_m(y-m)_+^k/k!$, which vanishes for $m>y$.\n\n**Credit.** This is the classical Perron formula for Riesz means, as used in Landau's method for the ideal count (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale; Sunley; E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2, (12)). The structure follows the order-one formula `LarsenShiftedCarmichael.p246o_perron`. It is a lemma in the proof of `LarsenShiftedCarmichael.p246n_hsl`, from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_perron",
+ "has_solution": true
+}

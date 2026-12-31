@@ -1,0 +1,15 @@
+{
+ "id": "7f3d2e53-19fc-4123-af4f-24331c874658",
+ "theorem_id": "83e4be26-9264-57fc-8d5d-b23406e4ce0a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T04:47:14.469732+00:00",
+ "updated_at": "2026-12-31T13:15:12.099853+00:00",
+ "accepted_at": "2026-12-30T04:48:43.939596+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $x>0$, $0<\\sigma_1<1<\\kappa$ and $T>0$, and suppose $\\zeta(s)\\ne0$ for every $s\\ne1$ with $\\sigma_1\\le\\sigma\\le\\kappa$ and $|t|\\le T$. With $G(s)=x^s/(s(s+1)\\zeta(s))$,\n$$i\\int_{-T}^{T}G(\\kappa+it)\\,dt-i\\int_{-T}^{T}G(\\sigma_1+it)\\,dt=\\int_{\\sigma_1}^{\\kappa}G(u+iT)\\,du-\\int_{\\sigma_1}^{\\kappa}G(u-iT)\\,du .$$\n\n**Idea.** This is Cauchy's theorem for the rectangle $[\\sigma_1,\\kappa]\\times[-T,T]$. The only point needing care is the pole $s=1$ of $\\zeta$, which is a removable zero of $1/\\zeta$.\n\n**Steps.**\n1. Let $Z(s)=1/\\zeta(s)$ for $s\\ne1$ and $Z(1)=0$. Since $(s-1)\\zeta(s)\\to1$ as $s\\to1$ (Mathlib's `riemannZeta_residue_one`), $1/\\zeta(s)=(s-1)\\cdot\\bigl((s-1)\\zeta(s)\\bigr)^{-1}\\to0$. So $Z$ is continuous at $1$. At every other point of the rectangle $\\zeta$ is holomorphic and non-zero, so $Z$ is holomorphic there.\n2. The function $F(s)=x^s/(s(s+1))\\cdot Z(s)$ is therefore continuous on the closed rectangle and holomorphic on its interior away from the single point $1$ (note $s(s+1)\\ne0$ because $\\sigma>0$). Mathlib's `integral_boundary_rect_eq_zero_of_differentiable_on_off_countable`, with corners $\\sigma_1-iT$ and $\\kappa+iT$ and exceptional set $\\{1\\}$, says the boundary integral of $F$ vanishes.\n3. None of the four sides contains $1$: the vertical sides have $\\sigma\\ne1$ and the horizontal sides have $t=\\pm T\\ne0$. So $F=G$ on the boundary, and rearranging the vanishing boundary integral gives the identity.\n\n**Credit.** This is the standard contour shift in the proof of the prime number theorem and of the Möbius bound (de la Vallée Poussin; Landau). It uses Mathlib's Cauchy–Goursat theorem for rectangles and its residue of $\\zeta$ at $1$. The result is a lemma in the proof of `LarsenShiftedCarmichael.p246o_mobius_bound`, from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246o_rect",
+ "has_solution": true
+}

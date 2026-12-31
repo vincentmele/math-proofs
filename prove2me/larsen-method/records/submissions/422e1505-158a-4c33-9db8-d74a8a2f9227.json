@@ -1,0 +1,15 @@
+{
+ "id": "422e1505-158a-4c33-9db8-d74a8a2f9227",
+ "theorem_id": "a0d532ed-2649-58ee-8b50-875601fb507d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:14:42.385073+00:00",
+ "updated_at": "2026-12-31T13:13:25.575212+00:00",
+ "accepted_at": "2026-12-29T21:16:02.163872+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For squarefree $N$, $2w<\\omega(N)$ and $g\\mid N$, with $\\mathcal D=\\{d\\mid N:\\omega(d)=w\\}$,\n$$\\#\\{d\\in\\mathcal D: g\\mid d\\}\\le 2^{-\\omega(g)}\\,\\#\\mathcal D .$$\n\n**Idea.** Divisors of a squarefree $N$ are the products of subsets of its $n=\\omega(N)$ prime factors. The map $d\\mapsto$ (set of prime factors of $d$) is a bijection from $\\mathcal D$ onto the $w$-subsets, and $g\\mid d$ means that the $k=\\omega(g)$ primes of $g$ lie in the subset.\n\n**Steps.** (1) $\\#\\mathcal D=\\binom nw$ and $\\#\\{d\\in\\mathcal D:g\\mid d\\}$ is the number of $w$-subsets containing a fixed $k$-set, which is at most $\\binom{n-k}{w-k}$ (remove the $k$-set; injective), and $0$ if $k>w$. (2) From $m\\binom{m-1}{r-1}=r\\binom mr$ and $2r\\le m$ one gets $2\\binom{m-1}{r-1}\\le\\binom mr$; applied $k$ times with $m=n-j$, $r=w-j$ (here $2(w-j)\\le n-j$ because $2w<n$) this gives $2^k\\binom{n-k}{w-k}\\le\\binom nw$.\n\n**Credit.** This is the combinatorial step in the proof of Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (the bound $\\#\\{d\\in\\mathcal D: d'\\mid d\\}<2^{-\\omega(d')}\\#\\mathcal D$ on p. 16), used in the proof of Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_divdensity",
+ "has_solution": true
+}

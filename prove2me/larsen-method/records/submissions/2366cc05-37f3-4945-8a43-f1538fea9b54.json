@@ -1,0 +1,15 @@
+{
+ "id": "2366cc05-37f3-4945-8a43-f1538fea9b54",
+ "theorem_id": "bcd320bb-e74e-5f02-99b3-82c080cce52b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:39:26.758815+00:00",
+ "updated_at": "2026-12-31T13:12:50.61969+00:00",
+ "accepted_at": "2026-12-29T21:41:01.812416+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement (Proposition 6.1).** Let $0<\\iota\\le1/100$, $4\\iota<\\delta\\le\\frac15-\\iota$, $0\\le\\rho\\le1$, $A\\ge7$, $c>0$, and $s$ satisfying the conclusion of Larsen's Lemma 6. For every $\\varepsilon>0$ and all large $y$: with $w=\\lfloor y^{1/6-2\\iota+\\iota\\rho}\\rfloor$, $t=y^w$, $x=t^{1/(\\delta-4\\iota)}$, $\\ell\\le6$, $N$ squarefree with every prime factor in $[y/(2^\\ell\\log^{10}y),y]$, $w<\\omega(N)/2$ and $(s(\\lfloor tx\\rfloor),N)<s(\\lfloor tx\\rfloor)/\\log^{2A}x$, all but at most $\\varepsilon\\#\\mathcal D$ of the $d\\in\\mathcal D=\\{d\\mid N:\\omega(d)=w\\}$ satisfy\n$$\\sum_{\\substack{q\\le x^\\delta\\2d\\mid q}}\\max_{(c,q)=1}\\Bigl|\\pi(dx;q,c)-\\frac{\\pi(dx)}{\\varphi(q)}\\Bigr|<\\frac x{\\log^Ax}.$$\n\n**Idea.** Apply the abstract form `LarsenShiftedCarmichael.p246v_core` with $\\gamma=8$, $T=t$ and $D_0=(y/(2^\\ell\\log^{10}y))^w$. The point of the proposition is that every $d\\in\\mathcal D$ is $t^{1-o(1)}$, which lets Lemma 4 be used at the scale $dx$ for moduli up to $x^\\delta$ with $\\delta$ up to $\\frac15-\\iota$.\n\n**Steps.** For large $y$: (1) each $d\\in\\mathcal D$ is a product of $w$ primes in $[y/b,y]$ ($b=2^\\ell\\log^{10}y\\le64\\log^{10}y$), so $D_0\\le d\\le t$; and $\\varphi(d)/d\\ge(1-b/y)^w\\ge1-wb/y\\ge\\frac12$ since $w\\le y^{1/6}$. (2) $t=x^{\\delta-4\\iota}\\le\\sqrt x$. (3) The primes are $\\ge y/b\\ge3$ and $\\le y\\le w^8\\le(\\log x)^8$, as $w\\ge y^{1/8}$ and $\\log x=w\\log y/(\\delta-4\\iota)\\ge w$. (4) $x^{6\\delta}\\le D_0x$: taking logarithms, this is $(6\\delta-1)w\\log y/(\\delta-4\\iota)\\le w(\\log y-\\log b)$, which follows from $\\log b\\le\\iota\\log y$ and $6\\delta-1\\le(\\delta-4\\iota)(1-\\iota)$, i.e. from $\\delta\\le\\frac15-\\iota$. (5) Then `p246v_core` gives the conclusion.\n\n**Credit.** Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which is Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (pp. 13–16) at the scale of the primes, with the level extended from $\\frac16$ to $\\frac15-\\iota$. The proof follows Larsen's, which rests on his Lemmas 4–6 (Vaughan's inequality as in the Bombieri–Vinogradov theorem, Siegel–Walfisz, and the zero-free region with Landau–Page and Siegel's theorem). Imports `LarsenShiftedCarmichael.p246v_core`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_prop_6_1",
+ "has_solution": true
+}

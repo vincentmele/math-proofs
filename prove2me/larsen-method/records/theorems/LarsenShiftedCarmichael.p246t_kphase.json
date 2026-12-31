@@ -1,0 +1,20 @@
+{
+ "theorem_id": "6974597f-4894-5dda-84e7-e783ddcfe742",
+ "theorem_name": "LarsenShiftedCarmichael.p246t_kphase",
+ "theorem_title": "The phase of the reflected gamma kernel on a vertical line, with an explicit O(n/t) error",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246t_kphase (n r1 r2 m : ℕ) (hn : r1 + 2 * r2 = n) (σ t : ℝ)\n    (hx0 : 0 < σ + (m : ℝ)) (hx1 : σ + (m : ℝ) ≤ 3 / 2)\n    (hcos : 1 / 16 ≤ Real.cos (Real.pi * σ / 2) ^ 2) (hsin : 1 / 4 ≤ Real.sin (Real.pi * σ) ^ 2)\n    (ht : 1 ≤ t) :\n    ‖(n : ℂ) * ((Real.log (2 * Real.pi) : ℝ) : ℂ)\n        - (n : ℂ) * Complex.digamma ((σ : ℂ) + (t : ℂ) * Complex.I + (m : ℂ))\n        + (r1 : ℂ) * ((Real.pi : ℂ) / 2) *\n            (Complex.sin ((Real.pi : ℂ) * ((σ : ℂ) + (t : ℂ) * Complex.I) / 2) /\n              Complex.cos ((Real.pi : ℂ) * ((σ : ℂ) + (t : ℂ) * Complex.I) / 2))\n        - (r2 : ℂ) * (Real.pi : ℂ) *\n            (Complex.cos ((Real.pi : ℂ) * ((σ : ℂ) + (t : ℂ) * Complex.I)) /\n              Complex.sin ((Real.pi : ℂ) * ((σ : ℂ) + (t : ℂ) * Complex.I)))\n        + (n : ℂ) * ((Real.log (t / (2 * Real.pi)) : ℝ) : ℂ)‖ ≤ 12 * (n : ℝ) / t := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "The phase of the gamma kernel on a vertical line. Let $n,r_1,r_2,m$ be natural numbers with $r_1+2r_2=n$, let $\\sigma$ be real with $0<\\sigma+m\\le\\frac32$, $\\cos^2(\\pi\\sigma/2)\\ge\\frac1{16}$ and $\\sin^2(\\pi\\sigma)\\ge\\frac14$, and put $s=\\sigma+it$ with $t\\ge1$. Then, with $\\psi$ the digamma function,\n$$\\Bigl|\\,n\\log(2\\pi)-n\\,\\psi(s+m)+r_1\\frac\\pi2\\,\\frac{\\sin(\\pi s/2)}{\\cos(\\pi s/2)}-r_2\\,\\pi\\,\\frac{\\cos(\\pi s)}{\\sin(\\pi s)}+n\\log\\frac t{2\\pi}\\Bigr|\\;\\le\\;\\frac{12n}{t}.$$\n(The sum is $-n(\\psi(s+m)-\\log t-\\frac{i\\pi}2)+r_1\\frac\\pi2(\\tan\\frac{\\pi s}2-i)-r_2\\pi(\\cot\\pi s+i)$, because $r_1+2r_2=n$; the first term is $O(n/t)$ by the explicit Stirling bound for $\\psi$, the other two are exponentially small.)",
+ "created_at": "2026-12-30T10:21:39.290317+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_stirmu`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

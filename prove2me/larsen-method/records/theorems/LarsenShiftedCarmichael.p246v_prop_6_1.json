@@ -1,0 +1,20 @@
+{
+ "theorem_id": "bcd320bb-e74e-5f02-99b3-82c080cce52b",
+ "theorem_name": "LarsenShiftedCarmichael.p246v_prop_6_1",
+ "theorem_title": "Proposition 6.1: Larsen's Proposition 2 at the level 1/5",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246v_prop_6_1 (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 100) (δ : ℝ) (hδ : 4 * ι < δ)\n    (hδ' : δ ≤ 1 / 5 - ι) (ρ : ℝ) (hρ : 0 ≤ ρ) (hρ' : ρ ≤ 1) (A : ℕ) (hA : 7 ≤ A)\n    (c : ℝ) (hc : 0 < c) (s : ℕ → ℕ)\n    (hs : ∀ X : ℕ, vaughanSum (Real.exp (c * Real.sqrt (Real.log X))) (Real.sqrt X) X (s X)\n        (fun X' => 1 / X') ≤ 1 / Real.exp (c * Real.sqrt (Real.log X)))\n    (ε : ℝ) (hε : 0 < ε) :\n    ∃ y₀ : ℝ, ∀ y : ℝ, y₀ ≤ y → ∀ (ℓ N w : ℕ) (t x : ℝ),\n      w = ⌊y ^ (1 / 6 - 2 * ι + ι * ρ)⌋₊ → t = y ^ w → x = t ^ (1 / (δ - 4 * ι)) →\n      ℓ ≤ 6 → Squarefree N →\n      (∀ p ∈ N.primeFactors, y / (2 ^ ℓ * Real.log y ^ 10) ≤ (p : ℝ) ∧ (p : ℝ) ≤ y) →\n      2 * w < N.primeFactors.card →\n      (Nat.gcd (s ⌊t * x⌋₊) N : ℝ) < (s ⌊t * x⌋₊ : ℝ) / Real.log x ^ (2 * A) →\n      ((((Nat.divisors N).filter fun d => d.primeFactors.card = w).filter fun d : ℕ =>\n          ¬ (∑ q ∈ (Finset.Icc 1 ⌊x ^ δ⌋₊).filter (fun q => 2 * d ∣ q), apError ((d : ℝ) * x) q <\n            x / Real.log x ^ A)).card : ℝ) ≤\n        ε * (((Nat.divisors N).filter fun d => d.primeFactors.card = w).card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Proposition 6.1** (Larsen's Proposition 2 at the scale of the primes, level up to $\\frac15-\\iota$). Let $0<\\iota\\le\\frac1{100}$, $4\\iota<\\delta\\le\\frac15-\\iota$, $0\\le\\rho\\le1$, let $A\\ge7$ be an integer, $c>0$, and let $s:\\mathbb N\\to\\mathbb N$ satisfy the conclusion of Larsen's Lemma 6 with the constant $c$: for every integer $X\\ge0$,\n$$\\sum_{\\substack{q\\le e^{c\\sqrt{\\log X}}\\\\ s(X)\\nmid q}}\\frac q{\\varphi(q)}\\sideset{}{^\\ast}\\sum_{\\chi\\bmod q}\\ \\sup_{\\sqrt X\\le X'\\le X}\\frac{|\\psi'(X',\\chi)|}{X'}\\le e^{-c\\sqrt{\\log X}} .$$\nThen for every $\\varepsilon>0$ there is $y_0$ such that the following holds for all real $y\\ge y_0$. Let $w=\\lfloor y^{\\theta+\\iota\\rho}\\rfloor$ with $\\theta=\\frac16-2\\iota$, $t=y^w$, $x=t^{1/(\\delta-4\\iota)}$, let $\\ell\\le6$, and let $N$ be squarefree with every prime factor in $[y/(2^\\ell\\log^{10}y),\\,y]$ and $w<\\omega(N)/2$. Assume $(s(\\lfloor tx\\rfloor),N)<s(\\lfloor tx\\rfloor)/\\log^{2A}x$. Then, with $\\mathcal D=\\{d\\mid N:\\omega(d)=w\\}$,\n$$\\#\\Bigl\\{d\\in\\mathcal D:\\ \\sum_{\\substack{q\\le x^{\\delta}\\\\ 2d\\mid q}}\\ \\max_{(c,q)=1}\\Bigl|\\pi(dx;q,c)-\\frac{\\pi(dx)}{\\varphi(q)}\\Bigr|\\ \\ge\\ \\frac{x}{\\log^Ax}\\Bigr\\}\\ \\le\\ \\varepsilon\\,\\#\\mathcal D ,$$\nthat is, the sum is less than $x/\\log^Ax$ for almost all $d\\in\\mathcal D$.",
+ "created_at": "2026-12-29T21:39:19.403754+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.prop_4_1_seeds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

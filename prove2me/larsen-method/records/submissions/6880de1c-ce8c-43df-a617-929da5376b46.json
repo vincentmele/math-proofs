@@ -1,0 +1,15 @@
+{
+ "id": "6880de1c-ce8c-43df-a617-929da5376b46",
+ "theorem_id": "ce1eb4f0-98fc-50c4-acb5-dd6f97fa3bba",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:19:15.016548+00:00",
+ "updated_at": "2026-12-31T13:14:29.691924+00:00",
+ "accepted_at": "2026-12-30T02:20:00.539756+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $B\\ne B'$ be odd squarefree positive integers and $N\\ge0$. Then\n$$\\Bigl|\\sum_{\\substack{n\\le N\\\\ n\\text{ odd}}}\\Bigl(\\frac{BB'}{n}\\Bigr)\\Bigr|\\le 4BB',$$\nwith the Jacobi symbol $(\\cdot/n)$.\n\n**Idea.** For odd $n$ the symbol $(D/n)$, $D=BB'$, depends only on $n\\bmod 4D$, and $D$ is not a square, so the symbol sums to $0$ over a full period; the incomplete period at the end contributes at most $4D$.\n\n**Steps.** (1) Put $g(n)=(D/n)$ for odd $n$ and $g(n)=0$ for even $n$; then $|g|\\le1$ and $g$ has period $4D$ (`jacobiSym.mod_right'`). (2) A prime $\\ell$ divides exactly one of $B,B'$ (they are squarefree and distinct), so $D=\\ell D_1$ with $\\ell\\nmid D_1$. Take a non-residue $c$ modulo $\\ell$ and, by the Chinese remainder theorem, an odd $q_0$ with $q_0\\equiv c\\ (\\ell)$ and $q_0\\equiv1\\ (4D_1)$. Quadratic reciprocity ($q_0\\equiv1\\ (4)$) gives $(D/q_0)=(q_0/D)=(c/\\ell)(1/D_1)=-1$. (3) Hence $g(q_0n)=-g(n)$, and multiplication by $q_0$ permutes the residues modulo $4D$ (it is a unit there), so $\\sum_{n<4D}g(n)=-\\sum_{n<4D}g(n)=0$. (4) Split $[0,N]$ into whole periods, each summing to $0$, and a remainder of fewer than $4D$ terms, each of modulus at most $1$.\n\n**Credit.** The quadratic mean value over odd integers is the elementary step of the large-sieve comparison in D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7, pp. 42–44), carried out here for Jacobi symbols alone; it is used as a lemma in the proof of Lemma 4.6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. The Jacobi symbol and its reciprocity law are due to Jacobi and Gauss. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246z_jacobi_sum",
+ "has_solution": true
+}

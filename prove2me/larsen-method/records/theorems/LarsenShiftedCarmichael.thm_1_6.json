@@ -1,0 +1,21 @@
+{
+ "theorem_id": "8fff4ce1-6cb0-5d6c-adb9-f878cdffb2fe",
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_6",
+ "theorem_title": "Theorem 1.6: more than $x^{1/108-\\varepsilon}$ Carmichael numbers and Lucas–Carmichael numbers up to $x$ in every reduced residue class",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem thm_1_6 (m : ℕ) (hm : 1 ≤ m) (r : ℤ) (hr : Int.gcd r m = 1) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      x ^ ((1 : ℝ) / 108 - ε) <\n          ({n : ℕ | ABCarmichael.IsABCarmichael 1 1 n ∧ (n : ℤ) ≡ r [ZMOD m] ∧ (n : ℝ) ≤ x}.ncard : ℝ) ∧\n        x ^ ((1 : ℝ) / 108 - ε) <\n          ({n : ℕ | ABCarmichael.IsABCarmichael (-1) (-1) n ∧ (n : ℤ) ≡ r [ZMOD m] ∧ (n : ℝ) ≤ x}.ncard : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $m\\ge1$ and $r$ be coprime integers. For every $\\varepsilon>0$ there is $x_0=x_0(\\varepsilon,r,m)$ such that for every $x\\ge x_0$:\n\n(a) there are more than $x^{1/108-\\varepsilon}$ Carmichael numbers $n\\le x$ with $n\\equiv r\\pmod m$;\n\n(b) there are more than $x^{1/108-\\varepsilon}$ Lucas–Carmichael numbers $n\\le x$ (squarefree composite $n$ with $p+1\\mid n+1$ for every prime $p\\mid n$) with\n$$n\\equiv r\\pmod m.$$\n\nThe source notes that $x_0$ is ineffective, and that Larsen's Proposition 1 in place of Theorem 1.5 gives (a) with $x^{1/168-\\varepsilon}$; neither remark is part of the statement.\n\n**Formalization Note** Carmichael numbers are counted in Korselt's form: `ABCarmichael.IsABCarmichael 1 1 n` ($n>1$ squarefree, not prime, $p-1\\mid n-1$ for every prime $p\\mid n$), which by Korselt's criterion is exactly the set of Carmichael numbers; Lucas–Carmichael numbers are `ABCarmichael.IsABCarmichael (-1) (-1) n`. The congruence is in $\\mathbb Z$; \"coprime\" is `Int.gcd r m = 1`; the counts are `ncard`s of sets bounded by $x$.",
+ "created_at": "2026-12-27T17:50:52.71069+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Theorem 1.6 (proof in Section 5.3).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

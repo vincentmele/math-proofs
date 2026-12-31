@@ -1,0 +1,15 @@
+{
+ "id": "806c8b64-95af-4463-9d9e-05f266880856",
+ "theorem_id": "cfd276b4-b9d0-57c6-b5d7-9210354b61b8",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T06:16:21.217392+00:00",
+ "updated_at": "2026-12-31T13:15:15.156479+00:00",
+ "accepted_at": "2026-12-30T06:17:57.505312+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $a_m\\ge0$, $B\\in\\mathbb R$ and $\\alpha\\ge1$, and suppose $\\sum_{m=1}^ka_m\\le Bk^\\alpha$ for every integer $k\\ge1$.\n(1) If $\\alpha=1$, $0<\\theta<1$ and $X\\ge1$, then $\\sum_{1\\le m\\le X}a_mm^{-\\theta}\\le\\frac B{1-\\theta}X^{1-\\theta}$.\n(2) If $\\theta>\\alpha$ and $X\\ge1$, then $\\sum_{m\\ge1}a_mm^{-\\theta}$ converges, and\n$$\\sum_{m>X}a_mm^{-\\theta}\\le B\\alpha2^\\theta\\Bigl(1+\\frac1{\\theta-\\alpha}\\Bigr)X^{\\alpha-\\theta}.$$\n\n**Idea.** Compare $a$ with $b_m=B(m^\\alpha-(m-1)^\\alpha)$, whose partial sums are exactly $Bk^\\alpha$. For nonnegative weights $w$ that decrease for $m\\ge1$, Abel summation gives $\\sum_{m\\le N}a_mw_m\\le\\sum_{m\\le N}b_mw_m$. The remaining sums of powers telescope.\n\n**Steps.**\n1. *Abel's inequality.* Let $D_k=\\sum_{m\\le k}(b_m-a_m)\\ge0$. By induction on $N$, $\\sum_{m\\le N}(b_m-a_m)w_m\\ge D_Nw_N\\ge0$: the step uses $D_N\\ge0$ and $w_{N+1}\\le w_N$.\n2. *Three elementary inequalities.* For $t\\ge1$:\n   - $t^\\alpha-(t-1)^\\alpha\\le\\alpha t^{\\alpha-1}$ for $\\alpha\\ge1$ (Bernoulli);\n   - $pt^{p-1}\\le t^p-(t-1)^p$ for $0\\le p\\le1$ (weighted arithmetic–geometric mean);\n   - $qt^{-q-1}\\le(t-1)^{-q}-t^{-q}$ for $q>0$ and $t>1$, from $e^u\\ge1+u$ and $\\log u\\le u-1$.\n   By telescoping, $\\sum_{m\\le N}m^{-\\theta}\\le N^{1-\\theta}/(1-\\theta)$ and $\\sum_{M<m\\le N}m^{-q-1}\\le M^{-q}/q$.\n3. *Part (1).* Take $w_m=m^{-\\theta}$ and $b_m=B$.\n4. *Part (2).* Take $w_m=\\max(m,X)^{-\\theta}$ and $M=\\lfloor X\\rfloor\\ge X/2$.\n   - The terms $m\\le M$ contribute $X^{-\\theta}\\sum_{m\\le M}b_m\\le BX^{\\alpha-\\theta}$.\n   - The terms $m>M$ contribute at most $B\\alpha\\sum_{m>M}m^{\\alpha-1-\\theta}\\le B\\alpha M^{\\alpha-\\theta}/(\\theta-\\alpha)\\le B\\alpha2^\\theta X^{\\alpha-\\theta}/(\\theta-\\alpha)$.\n   - With $X=1$ this bounds the partial sums of the full series, which gives convergence.\n\n**Credit.** Abel summation, in the form used for the τ-sums in Landau's method (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale; E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2, Lemma 3.3, after Sunley). A lemma in the proof of `LarsenShiftedCarmichael.p246n_hsl`, from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_abel",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "aeb2e647-dbb7-480c-a47b-fb39f147d6b0",
+ "theorem_id": "d2771023-ae18-5fe6-8b2e-0d8adbbe4625",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:33:29.147633+00:00",
+ "updated_at": "2026-12-31T13:16:30.988672+00:00",
+ "accepted_at": "2026-12-30T19:34:53.155985+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** A square witness $M$ turns the seed count of Proposition 4.1 (every even $\\ell_0$, $a=b=-1$) into Lucas–Carmichael numbers $n=M\\Pi$ in the progression.\n\n**Steps.** (1) Let $t$ solve the system, $Q=\\operatorname{lcm}(\\lambda_+(M),m/g)$, and $s^2\\equiv t\\pmod Q$. Using the Chinese remainder theorem choose a square root $a_0$ of $t$ with $a_0\\equiv1\\pmod4$ and $a_0\\not\\equiv-1$ modulo every odd prime of $q_0=\\operatorname{lcm}(4,Q)$; put $\\ell_0=\\operatorname{lcm}(2,\\operatorname{ord}_{q_0}a_0)$, which is even. (2) The hypotheses of Proposition 4.1 hold: $\\gcd(-1,M)=1$, $-M\\notin E$ because $M$ is squarefree and not $1$ or $3$, $q_0$ even, $\\gcd(a_0+1,q_0)=2$. It gives more than $(x/M)^{1/108-\\varepsilon}$ seeds $\\Pi\\le x/M$. (3) For $\\omega(\\Pi)\\equiv2\\pmod{\\ell_0}$, $\\Pi\\equiv a_0^{2}\\equiv t\\pmod Q$. Discarding $\\Pi=1$, $n=M\\Pi$ is squarefree and composite, $n\\equiv-1\\pmod{\\lambda_+(M)}$ and $n\\equiv r\\pmod m$, and $p+1\\mid n+1$ for $p\\mid\\Pi$ by the seed property. The map $\\Pi\\mapsto M\\Pi$ is injective. (4) An odd-order witness is a square witness: $t^{(o+1)/2}$ is a square root.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lc_witness",
+ "has_solution": true
+}

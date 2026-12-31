@@ -1,0 +1,15 @@
+{
+ "id": "f8da160e-bbd0-4ec7-92d1-26342af924b0",
+ "theorem_id": "cf598fe4-0382-5b0c-9b1a-015d23ecd62b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T22:41:49.274478+00:00",
+ "updated_at": "2026-12-31T13:20:41.581508+00:00",
+ "accepted_at": "2026-12-30T22:43:31.739314+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every $\\varepsilon>0$ there are infinitely many Lucas–Carmichael numbers $n$ (squarefree composite $n>1$ with $p+1\\mid n+1$ for every prime $p\\mid n$) with $\\varphi(n)/n<\\varepsilon$. Equivalently, $\\liminf\\varphi(n)/n=0$ over the Lucas–Carmichael numbers.\n\n**Idea.** Larsen's deduction of his Theorem 2, with Lucas–Carmichael numbers in place of Carmichael numbers. Take an odd squarefree $Q$ prime to $\\prod_{p\\mid Q}(p+1)$ with $\\varphi(Q)/Q<\\varepsilon$. The progression $0\\bmod Q$ is LC compatible, so it contains infinitely many Lucas–Carmichael numbers, and each such $n$ has $\\varphi(n)/n\\le\\varphi(Q)/Q$.\n\n**Steps.**\n1. `erdos_coprime_products_plus` gives $Q$: odd, squarefree, $\\gcd(Q,\\prod_{p\\mid Q}(p+1))=1$, $\\varphi(Q)/Q<\\varepsilon$.\n2. $\\gcd(Q,2\\lambda_+(Q))=1$: $Q$ is odd, and $\\lambda_+(Q)=\\operatorname{lcm}\\{p+1:p\\mid Q\\}$ divides $\\prod_{p\\mid Q}(p+1)$ (for $Q=1$, $\\lambda_+(1)=2$).\n3. `cor_lc_divisor` (for squarefree $d$ with $(d,2\\lambda_+(d))=1$, more than $x^{1/108-\\varepsilon'}$ Lucas–Carmichael $n\\le x$ divisible by $d$ for large $x$), with $d=Q$ and $\\varepsilon'=1/216$, gives more than $x^{1/216}$ such $n\\le x$. If the set of the statement were finite, of size $N$, take $x\\ge\\max(x_0,(N+1)^{216})$: there would be more than $N$ Lucas–Carmichael $n\\le x$ with $Q\\mid n$, all in the set by step 4. A contradiction.\n4. For $Q\\mid n$, $n>0$: $\\varphi(n)/n=\\prod_{p\\mid n}(1-1/p)\\le\\prod_{p\\mid Q}(1-1/p)=\\varphi(Q)/Q<\\varepsilon$, since the primes of $Q$ are among those of $n$ and every factor lies in $[0,1]$.\n\n**Credit.** The deduction is that of Theorem 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (p. 54), which rests on the construction of P. Erdős, *On a problem of G. Golomb*, J. Austral. Math. Soc. 2 (1961/62), 1--8; here it is applied to Lucas–Carmichael numbers, with Theorem 1.14 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189) (`thm_lc_compat`, through `cor_lc_divisor`) in place of Larsen's Theorem 1, and the analogue of Erdős's construction for $p+1$. It is the Lucas–Carmichael analogue of Corollary 1.9 (b) of that paper. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.cor_lc_liminf",
+ "has_solution": true
+}

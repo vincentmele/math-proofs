@@ -1,0 +1,6 @@
+== N. Section 9.3: the residues mod 12 of Larsen's class (the gap at [L, p. 50]) and Lemma 9.7 ==
+   compatible progressions, 2 <= m <= 5000: 9108233; failing the step of [L, p. 50] after Lemmas 16-17: 53115 (case A: 12206, case B: 40909, other: 0); repaired by Lemma 9.7: 53115, not repaired: 0
+PASS    N1 10 mod 15, 21 mod 28 and 77 mod 308 are compatible, meet the conclusions of Lemmas 16 and 17, and fail the step of [L, p. 50]
+PASS    N2 every failing progression is in case (A) or (B) of Lemma 9.7, and the prime of Lemma 9.7 gives a compatible progression whose Larsen class (after the choice of representative) is reduced and contains 1 or 11 mod 12
+control fails as required: N-c1 a prime p = 11 (mod 12) in place of 7 or 5 repairs some failing progression
+passes: 2   failures: 0   controls: 1   controls that held (defects): 0

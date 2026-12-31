@@ -1,0 +1,15 @@
+{
+ "id": "ef4d3fbf-fde6-4f76-bd28-c228cad1da64",
+ "theorem_id": "d650bb76-ff03-569e-8fea-8df0982fa654",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:23:04.46234+00:00",
+ "updated_at": "2026-12-31T13:20:10.938144+00:00",
+ "accepted_at": "2026-12-30T05:25:40.397433+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Fix $0<\\iota\\le\\frac1{1000}$, $\\ell_0,n,B_0\\in\\mathbb N$, $c>0$ and $X_0$. For every large $y$, with $w=\\lfloor y^{\\theta'}\\rfloor$, $t=y^w$, $x=t^{1/(\\frac15-5\\iota)}$: $16\\le y\\le x$, $8\\le x$, $X_0\\le x$, $B_0<x$, $\\ell_0<y^{1/6-\\iota}$, $\\sqrt y\\le y/(2^6\\log^{10}y)$, $x+1<(\\sqrt y)^wx/\\log^3x$, $\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1\\le x^2$, and for all $K_1,K_2\\ge cx/(\\log x\\log\\log x)$,\n$$(K_1+K_2)\\,e<K_1K_2,\\qquad e=\\frac{2x}{\\log^2x}+\\bigl(1+2^{(2n+1)/\\iota}\\bigr)\\frac{\\ell_0x}{\\log x(\\log\\log x)^2}.$$\n\n**Idea.** All conclusions follow from the size of $x$ and of $\\log x$ in terms of $y$, together with finitely many facts of the form $C\\log^ky\\le y^\\varepsilon$, $y^\\varepsilon\\to\\infty$, $\\log y\\to\\infty$.\n\n**Steps.** (1) Write $A=y^{\\theta'}$, $w=\\lfloor A\\rfloor$ and $k=1/(\\frac15-5\\iota)\\in[5,6]$. Then $A/2\\le w\\le A\\le y$, $t=y^w\\ge y$, $x=t^k\\ge t^2\\ge t+1$, and $\\log x=kw\\log y\\in[5w\\log y,6w\\log y]$; hence $A\\le\\log x\\le y^2$ and $\\frac17\\log y\\le\\log\\log x\\le2\\log y$. (2) The conditions $16\\le y\\le x$, $8\\le x$, $X_0,B_0<x$ and $\\ell_0<y^{1/6-\\iota}$ hold for large $y$ from these bounds and $y^{1/6-\\iota}\\to\\infty$; $\\sqrt y\\le y/(2^6\\log^{10}y)$ is the same type of fact. (3) $x+1<(\\sqrt y)^wx/\\log^3x$ follows from $x+1\\le2x$ and $2\\log^3x<(\\sqrt y)^w$, i.e. $\\log(2\\log^3x)<\\frac w2\\log y$, and $\\log(2\\log^3x)\\le\\log2+6\\log y<\\frac12w\\log y$ for large $y$ since $w\\to\\infty$. (4) $\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1\\le tx+1\\le x^2$ since $t\\le x$. (5) For the pair condition put $p=\\log x$, $q=\\log\\log x$, $u=x/(pq)$; then $e\\le u\\,(2q/p+K\\ell_0/q)$ with $K=1+2^{(2n+1)/\\iota}$, which is less than $\\frac c2u$ for large $y$ as $q\\to\\infty$ and $q/p\\to0$. For $K_1,K_2\\ge cu$ we get $(K_1+K_2)e<K_1K_2$ since $e<\\frac c2u\\le\\frac12\\min(K_1,K_2)$.\n\n**Credit.** These are numerical conditions of §6 (e) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (including the comparison $|K_1|e_1+|K_2|e_2<|K_1||K_2|$ for the choice of a good pair), following D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_sizes_y",
+ "has_solution": true
+}

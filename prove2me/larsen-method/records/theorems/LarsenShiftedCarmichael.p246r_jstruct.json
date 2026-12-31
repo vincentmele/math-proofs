@@ -1,0 +1,20 @@
+{
+ "theorem_id": "09500d56-b908-575b-8a4c-14780b9cb08f",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_jstruct",
+ "theorem_title": "Janson's inequality for the two-stage random choice of the moduli",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246r_jstruct (Q₀ : Finset ℕ) (A : ℕ → Finset ℕ) (π : ℕ → ℝ) (π₃ : ℝ)\n    (hπ : ∀ p ∈ Q₀.biUnion A, 0 ≤ π p ∧ π p ≤ 1) (hπ₃ : 0 ≤ π₃ ∧ π₃ ≤ 1) (D : ℝ) (hD0 : 0 ≤ D)\n    (hD : ∀ q ∈ Q₀, ∑ q' ∈ Q₀.filter (fun q' => q' ≠ q ∧ ¬ Disjoint (A q) (A q')),\n      π₃ * ∏ a ∈ A q' \\ A q, π a ≤ D)\n    (F : Finset ℕ) (hF : F ⊆ Q₀) :\n    ∑ S ∈ ((Q₀.biUnion A).disjSum Q₀).powerset.filter (fun S =>\n        ((F.filter fun q => (A q).disjSum {q} ⊆ S).card : ℝ) ≤ π₃ * (∑ q ∈ F, ∏ a ∈ A q, π a) / 2),\n      (∏ a ∈ (Q₀.biUnion A).disjSum Q₀,\n        if a ∈ S then Sum.elim π (fun _ => π₃) a else 1 - Sum.elim π (fun _ => π₃) a) ≤\n      Real.exp (-(π₃ * ∑ q ∈ F, ∏ a ∈ A q, π a) / (8 * (1 + D))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Janson's inequality for the two-stage choice of the moduli.** Let $\\mathcal Q_0$ be finite, $A_q$ ($q\\in\\mathcal Q_0$) finite sets with union $U$, $\\pi:U\\to[0,1]$ and $\\pi_3\\in[0,1]$. A random $S\\subseteq U\\sqcup\\mathcal Q_0$ keeps each $p\\in U$ with probability $\\pi(p)$ and each $q\\in\\mathcal Q_0$ with probability $\\pi_3$, independently; $q$ *survives* if $A_q\\sqcup\\{q\\}\\subseteq S$. Let $D\\ge0$ with\n$$\\sum_{q'\\ne q,\\ A_{q'}\\cap A_q\\ne\\emptyset}\\pi_3\\prod_{a\\in A_{q'}\\setminus A_q}\\pi(a)\\le D\\qquad(q\\in\\mathcal Q_0).$$\nThen for every $F\\subseteq\\mathcal Q_0$, with $\\mu_F=\\pi_3\\sum_{q\\in F}\\prod_{a\\in A_q}\\pi(a)$ the expected number of survivors in $F$,\n$$\\Pr\\bigl(\\#\\{q\\in F\\ \\text{surviving}\\}\\le\\mu_F/2\\bigr)\\ \\le\\ \\exp\\bigl(-\\mu_F/(8(1+D))\\bigr).$$",
+ "created_at": "2026-12-30T00:46:30.355089+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_stage`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

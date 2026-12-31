@@ -1,0 +1,15 @@
+{
+ "id": "2baa2a0c-6201-4d5c-b736-123a93936966",
+ "theorem_id": "10842019-33f0-5f7b-9a82-8966ab2879a4",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T19:05:02.032512+00:00",
+ "updated_at": "2026-12-31T13:13:04.643337+00:00",
+ "accepted_at": "2026-12-29T19:06:03.03148+00:00",
+ "vote_count": 0,
+ "explanation": "## Lemma 4.11: from a count along a dense set of scales to a count for all large $X$\n\n**Statement.** Let $c>0$, let $S\\subseteq\\mathbb R$, and let $\\mathrm{cnt}:\\mathbb R\\to\\mathbb R$ be monotone. Suppose\n(a) for every $\\eta>0$ there is $X_1$ such that for every $X\\ge X_1$ some $s\\in S$ has $1<s\\le X$ and $\\log X\\le(1+\\eta)\\log s$;\n(b) for every $\\varepsilon>0$ there is $s_1$ such that $s^{c-\\varepsilon}<\\mathrm{cnt}(s)$ for all $s\\in S$ with $s\\ge s_1$.\nThen for every $\\varepsilon>0$ there is $X_0$ with $X^{c-\\varepsilon}<\\mathrm{cnt}(X)$ for all $X\\ge X_0$.\n\n**Idea.** Given $\\varepsilon$, put $\\eta=\\varepsilon/(2(|c|+\\varepsilon+1))$, take the scale $s\\in S$ below $X$ from (a), and use (b) with\n$\\varepsilon/2$. The scale satisfies $s\\ge X^{1/(1+\\eta)}$, so it is large once $X$ is, and by monotonicity\n$\\mathrm{cnt}(X)\\ge\\mathrm{cnt}(s)>s^{c-\\varepsilon/2}$. It remains to compare exponents: with $L=\\log X$ and $\\ell=\\log s$ we have\n$\\ell\\le L\\le(1+\\eta)\\ell$, and $(c-\\varepsilon)L\\le(c-\\varepsilon/2)\\ell$ in every case: if $c-\\varepsilon/2<0$ this holds because\n$\\ell\\le L$; if $c-\\varepsilon\\le0\\le c-\\varepsilon/2$ it holds trivially; if $c-\\varepsilon>0$ it holds because\n$(1+\\eta)(c-\\varepsilon)\\le c-\\varepsilon/2$, which is $\\eta(c-\\varepsilon)\\le\\varepsilon/2$.\n\n**Steps in Lean.**\n1. `rpow_compare`: $X^{c-\\varepsilon}\\le s^{c-\\varepsilon/2}$ from $1<s\\le X$ and $\\log X\\le(1+\\eta)\\log s$, by the three cases above\n   (`Real.rpow_def_of_pos`).\n2. `scales`: the choice of $\\eta$, $X_0=\\max(X_1,m^{1+\\eta})$ with $m=\\max(s_1,1)$, so that $\\log s\\ge\\log m$ and hence $s\\ge s_1$,\n   and the chain $X^{c-\\varepsilon}\\le s^{c-\\varepsilon/2}<\\mathrm{cnt}(s)\\le\\mathrm{cnt}(X)$.\n\n**Credit.** The lemma is Lemma 4.11 of V. Mele, \"Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every\ncompatible progression, and the exponent $1/108$\", preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. The passage from a dense family of scales to all\nlarge $X$ is the final step of the counting argument of D. Larsen, \"Carmichael numbers in all possible arithmetic progressions\",\narXiv:2504.09056v2, which follows W. R. Alford, A. Granville and C. Pomerance, \"There are infinitely many Carmichael numbers\",\nAnn. of Math. 139 (1994). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_4_11_scales",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "a326e2bb-5a61-5c66-8dd3-6f54e9c21934",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_euler",
+ "theorem_title": "Factorisation f = (mu * a) * h for multiplicative functions with prescribed local factors, and a bound for h",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246n_euler : ∃ A₁ : ℝ, 0 < A₁ ∧ ∀ s : ℕ, 3 ≤ s → ∀ (a f : ℕ → ℝ) (B : Finset ℕ),\n    a 1 = 1 → (∀ m n, m.Coprime n → a (m * n) = a m * a n) →\n    (∀ ℓ, ℓ.Prime → ∃ (g : ℕ) (d : Fin g → ℕ), (∀ i, 1 ≤ d i) ∧ ∑ i, d i ≤ s ∧\n      ∀ k, a (ℓ ^ k) = Nat.card {e : Fin g → ℕ // ∑ i, e i * d i = k}) →\n    f 1 = 1 → (∀ m n, m.Coprime n → f (m * n) = f m * f n) →\n    (∀ ℓ k, ℓ.Prime → 2 ≤ k → f (ℓ ^ k) = 0) →\n    (∀ ℓ, ℓ.Prime → -1 ≤ f ℓ ∧ f ℓ ≤ (s : ℝ) - 1) →\n    (∀ ℓ, ℓ.Prime → ℓ ∉ B → f ℓ = a ℓ - 1) → B.card ≤ 3 →\n    ∃ h : ℕ → ℝ, (∀ q, 1 ≤ q → f q = ∑ x ∈ q.divisorsAntidiagonal,\n        (∑ y ∈ x.1.divisorsAntidiagonal, ((ArithmeticFunction.moebius y.1 : ℤ) : ℝ) * a y.2) * h x.2) ∧\n      ∀ N : ℕ, ∑ e ∈ Finset.Icc 1 N, |h e| * (e : ℝ) ^ (-(1 - 1 / ((s : ℝ) + 1))) ≤\n        Real.exp (A₁ * ((s : ℝ) + 1) * Real.log ((s : ℝ) + 1)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There is an absolute constant $A_1>0$ with the following property. Let $s\\ge3$, $\\sigma=1-\\frac1{s+1}$, $B$ a finite set with $|B|\\le3$, and $a,f:\\mathbb N\\to\\mathbb R$ multiplicative ($a(1)=f(1)=1$, $a(mn)=a(m)a(n)$ and $f(mn)=f(m)f(n)$ for coprime $m,n$) such that:\n- for every prime $\\ell$ there are integers $d_1,\\dots,d_g\\ge1$ with $\\sum_i d_i\\le s$ and $a(\\ell^k)=\\#\\{e\\in\\mathbb N^g:\\sum_i e_id_i=k\\}$ for all $k$ (that is, $\\sum_k a(\\ell^k)T^k=\\prod_i(1-T^{d_i})^{-1}$);\n- $f(\\ell^k)=0$ for every prime $\\ell$ and $k\\ge2$, and $-1\\le f(\\ell)\\le s-1$;\n- $f(\\ell)=a(\\ell)-1$ for every prime $\\ell\\notin B$.\n\nThen there is $h:\\mathbb N\\to\\mathbb R$ with $f(q)=\\sum_{de=q}\\bigl(\\sum_{d'e'=d}\\mu(d')a(e')\\bigr)h(e)$ for all $q\\ge1$, that is $f=(\\mu*a)*h$, and\n$$\\sum_{1\\le e\\le N}|h(e)|\\,e^{-\\sigma}\\le e^{A_1(s+1)\\log(s+1)}\\qquad\\text{for all }N .$$",
+ "created_at": "2026-12-30T04:49:30.775079+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

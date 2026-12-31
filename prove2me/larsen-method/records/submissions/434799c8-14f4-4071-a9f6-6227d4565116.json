@@ -1,0 +1,15 @@
+{
+ "id": "434799c8-14f4-4071-a9f6-6227d4565116",
+ "theorem_id": "5e17165e-8678-5a10-9aa8-8c0e156285c3",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:13:40.404065+00:00",
+ "updated_at": "2026-12-31T13:13:31.904953+00:00",
+ "accepted_at": "2026-12-30T19:15:17.489484+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Chinese remainder theorem for moduli that need not be coprime: two congruences $x\\equiv a\\ (m)$, $x\\equiv b\\ (n)$ are solvable as soon as $a\\equiv b \\pmod{\\gcd(m,n)}$.\n\n**Steps.** (1) Let $u$ be an inverse of $g$ modulo $\\lambda$. From $\\gcd(\\mu,\\lambda)\\mid g\\rho+1$ and $gu\\equiv1$ one gets $g(\\rho+u)\\equiv 0$ modulo $d=\\gcd(\\mu,\\lambda)$, hence $\\rho\\equiv-u\\pmod d$, and there is $t_0\\equiv\\rho\\ (\\mu)$, $t_0\\equiv-u\\ (\\lambda)$. (2) Modulo $\\operatorname{lcm}(\\mu,\\lambda)$ the class of $t_0$ must agree with $1$ modulo $\\gcd(\\operatorname{lcm}(\\mu,\\lambda),12)=\\operatorname{lcm}(\\gcd(\\mu,12),\\gcd(\\lambda,12))$. (3) Modulo $d_1=\\gcd(\\mu,12)\\in\\{1,2,3,4,6,12\\}$ one has $t_0\\equiv\\rho\\equiv1$ by the hypotheses at $3$ and $4$ (and $\\rho$ odd when $\\mu$ is even, since $\\gcd(\\rho,\\mu)=1$). Modulo $d_2=\\gcd(\\lambda,12)$ one has $g\\equiv-1$ (the hypotheses at $3$ and $4$, and $g$ odd), so $-u\\equiv1$. (4) A second application of the same lemma gives $t\\equiv t_0\\pmod{\\operatorname{lcm}(\\mu,\\lambda)}$, $t\\equiv1\\pmod{12}$.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_class",
+ "has_solution": true
+}

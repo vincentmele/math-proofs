@@ -1,0 +1,20 @@
+{
+ "theorem_id": "af265366-ae2d-5b43-b736-922a0f9f3e2f",
+ "theorem_name": "LarsenShiftedCarmichael.p246l_l6region",
+ "theorem_title": "Zero-free region, exceptional real zeros, and psi(N, chi) with a cap on real zeros (Larsen's Lemma 6)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246l_l6region :\n    ∃ c' c₁ c₂ C : ℝ, 0 < c' ∧ 0 < c₁ ∧ 0 < c₂ ∧ 0 < C ∧\n      (∀ (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q) (β : ℝ),\n        1 - c' / Real.log ((q : ℝ) * 2) ≤ β → β < 1 →\n          DirichletCharacter.LFunction χ (β : ℂ) = 0 → χ ≠ 1 ∧ χ.IsQuadratic) ∧\n      (∀ (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q) (N : ℕ), 2 ≤ N →\n        (q : ℝ) ≤ Real.exp (c₂ * Real.sqrt (Real.log N)) → ∀ T : ℝ,\n        (∀ β : ℝ, 1 - c' / Real.log ((q : ℝ) * 2) ≤ β → β < 1 →\n          DirichletCharacter.LFunction χ (β : ℂ) = 0 → β ≤ T) →\n          ‖(∑ n ∈ Finset.range N, ((ArithmeticFunction.vonMangoldt n : ℝ) : ℂ) * χ (n : ZMod q)) -\n              (if χ = 1 then (N : ℂ) else 0)‖\n            ≤ C * N * Real.exp (-c₁ * Real.sqrt (Real.log N)) + 4 * (N : ℝ) ^ T) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Zero-free region, exceptional real zeros, and the explicit formula for $\\psi(N,\\chi)$ with a cap on the real zeros.** There are constants $c',c_1,c_2,C>0$ such that, for every modulus $q\\ge1$ and every Dirichlet character $\\chi$ modulo $q$:\n\n(a) if $\\beta\\in\\mathbb R$ satisfies $1-c'/\\log(2q)\\le\\beta<1$ and $L(\\beta,\\chi)=0$, then $\\chi$ is non-principal and quadratic;\n\n(b) for every integer $N\\ge2$ with $q\\le\\exp(c_2\\sqrt{\\log N})$ and every real $T$ such that every real zero $\\beta\\in[1-c'/\\log(2q),1)$ of $L(s,\\chi)$ satisfies $\\beta\\le T$, one has\n$$\\Bigl\\|\\sum_{n<N}\\Lambda(n)\\chi(n)-\\mathbf 1_{\\chi=\\chi_0}\\,N\\Bigr\\|\\ \\le\\ C\\,N\\,e^{-c_1\\sqrt{\\log N}}+4N^{T}.$$\nThis is the classical zero-free region with at most one exceptional real zero, packaged for use in Larsen's Lemma 6 (Davenport, *Multiplicative Number Theory*, Chapters 14, 19 and 20).",
+ "created_at": "2026-12-29T16:47:48.32448+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.larsen_lemma_6`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

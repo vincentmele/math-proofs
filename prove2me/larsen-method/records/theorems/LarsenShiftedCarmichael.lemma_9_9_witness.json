@@ -1,0 +1,21 @@
+{
+ "theorem_id": "b9b2cbc4-c7f9-57e3-b5e6-ef612d3a1722",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_9_witness",
+ "theorem_title": "Lemma 9.9: an odd-order or square witness gives more than $x^{1/108-\\varepsilon}$ Carmichael numbers in the progression",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_9_9_witness (m : ℕ) (hm : 0 < m) (r : ℤ) (M : ℕ) :\n    (OddOrderWitness r m M →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) <\n          ({n : ℕ | ABCarmichael.IsABCarmichael 1 1 n ∧ (n : ℤ) ≡ r [ZMOD m] ∧ M ∣ n ∧ (n : ℝ) ≤ x}.ncard : ℝ)) ∧\n    (SquareWitness r m M →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) <\n          ({n : ℕ | ABCarmichael.IsABCarmichael 1 1 n ∧ (n : ℤ) ≡ r [ZMOD m] ∧ M ∣ n ∧ (n : ℝ) ≤ x}.ncard : ℝ)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $r\\bmod m$ be a progression ($m\\ge1$) and $g=(r,m)$, with $(0,m)=m$. A positive integer $M$ is an odd-order witness (respectively a square witness) for $r\\bmod m$ if (W1) $M$ is odd and squarefree and $(M,\\varphi(M))=1$; (W2) $(M,m)=g$; and (W3) the system $t\\equiv M^{-1}\\pmod{\\lambda(M)}$, $t\\equiv\\frac rg(\\frac Mg)^{-1}\\pmod{\\frac mg}$ has a solution, and its solution has odd order (respectively is a square) in $(\\mathbb Z/Q\\mathbb Z)^\\times$, where $Q=\\mathrm{lcm}(\\lambda(M),m/g)$. If $r\\bmod m$ has an odd-order witness $M$, then there are more than $$x^{1/108-\\varepsilon}$$ Carmichael numbers $n\\le x$ with $n\\equiv r\\pmod m$ and $M\\mid n$, for every $\\varepsilon>0$ and every $x\\ge x_0(\\varepsilon,r,m,M)$. With a square witness the same holds. The source adds that the odd-order case rests on Theorem 1.5 and the square case on Theorem 1.7.\n\n**Formalization Note** The witnesses are `OddOrderWitness` and `SquareWitness` of the bundle V3; the two congruences of (W3) are written $tM\\equiv1\\pmod{\\lambda(M)}$ and $t\\,(M/g)\\equiv r/g\\pmod{m/g}$, which is the same system because $M$ is a unit modulo $\\lambda(M)$ and $M/g$ modulo $m/g$.",
+ "created_at": "2026-12-29T18:28:23.652721+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Definition 9.8 and Lemma 9.9 (proof in Section 9.4).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

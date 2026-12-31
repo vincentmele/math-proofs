@@ -1,0 +1,20 @@
+{
+ "theorem_id": "b8edbaa6-b1dd-52e8-bb09-858e28b33b87",
+ "theorem_name": "LarsenShiftedCarmichael.p246c_shift_data",
+ "theorem_title": "Elementary properties of $(p-a)/2$ for a prime $p\\sim n$ with no small prime factor of $(p-a)/2$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246c_shift_data (a : ℤ) (ha : a = 1 ∨ a = -1) (T n p : ℕ) (hn : 2 ^ 100 < n) (hp : p.Prime)\n    (hnp : n ≤ p) (hp2 : p < 2 * n) (hT : InTT T (halfShift a p))\n    (hmin : (n : ℝ) ^ ((1 : ℝ) / 100) ≤ ((halfShift a p).minFac : ℝ)) :\n    (p : ℤ) = 2 * (halfShift a p : ℤ) + a ∧ Odd p ∧ Odd (halfShift a p) ∧ halfShift a p ≤ n ∧\n      (∀ ℓ ∈ (halfShift a p).primeFactors, (n : ℝ) ^ ((1 : ℝ) / 100) ≤ ℓ) ∧\n      (halfShift a p).primeFactors.card ≤ 100 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a=\\pm1$, let $n>2^{100}$ and let $p$ be a prime with $n\\le p<2n$, such that $q=(p-a)/2$ is a positive integer all of whose prime factors are at least $n^{1/100}$ (and $q\\in\\mathcal T$). Then $p=2q+a$, $p$ and $q$ are odd, $q\\le n$, every prime factor of $q$ is at least $n^{1/100}$, and $q$ has at most $100$ distinct prime factors (otherwise $q\\ge (n^{1/100})^{101}>n$).",
+ "created_at": "2026-12-28T01:07:50.867598+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `LarsenShiftedCarmichael.lemma_5_4_large_sieve`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

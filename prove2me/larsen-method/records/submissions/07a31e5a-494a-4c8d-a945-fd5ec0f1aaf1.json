@@ -1,0 +1,15 @@
+{
+ "id": "07a31e5a-494a-4c8d-a945-fd5ec0f1aaf1",
+ "theorem_id": "1d1d7aca-4961-5800-a8e2-d23ad7ee7b02",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:47:57.085251+00:00",
+ "updated_at": "2026-12-31T13:12:07.773719+00:00",
+ "accepted_at": "2026-12-29T17:48:53.783342+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $x\\ge1$, $\\varepsilon>0$ with $x^\\varepsilon\\ge2$, $p$ prime, $K\\ge0$, $b\\in\\mathbb Z$. Let $\\mathcal A=\\{1\\le k\\le x:\\ k\\equiv b\\ (2K),\\ 2pk+1\\text{ prime},\\ P^-(k)\\ge x^\\varepsilon\\}$. Then there is a finite set $\\mathcal A^*$ of elements $k\\in\\mathcal A$ with $k>1$, $p\\nmid k$ and $k$ squarefree, such that $|\\mathcal A|\\le|\\mathcal A^*|+1+x/p+2x/x^\\varepsilon$.\n\n**Idea.** Take $\\mathcal A^*$ to be the elements of $\\mathcal A$ that are not $1$, not divisible by $p$ and squarefree, and count the three kinds of exceptions.\n\n**Steps.**\n1. $k=1$: one element.\n2. $p\\mid k$: at most $\\lfloor x\\rfloor/p\\le x/p$ integers $\\le x$.\n3. $k$ not squarefree with $P^-(k)\\ge x^\\varepsilon$: some prime $\\ell$ has $\\ell^2\\mid k$, and $\\ell\\ge P^-(k)\\ge x^\\varepsilon$, so $\\ell\\ge m_0=\\lceil x^\\varepsilon\\rceil\\ge2$ and $\\ell\\le\\sqrt x$. The number of $k\\le x$ divisible by some $\\ell^2$ with $m_0\\le\\ell\\le x$ is at most $\\sum_{\\ell>m_0-1}x/\\ell^2\\le x/(m_0-1)\\le2x/x^\\varepsilon$ (telescoping, `sum_Ioc_inv_sq_le_sub`; $m_0-1\\ge m_0/2\\ge x^\\varepsilon/2$).\n\n**Credit.** The removal of $k=1$, $p\\mid k$ and $\\ell^2\\mid k$ is the first step of the proof of Lemma 7 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (there $k>1$, $p\\nmid k$, $k$ squarefree), as quoted in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 3.2 (the replacement of Lemma 7 of Larsen's paper). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246m_exc",
+ "has_solution": true
+}

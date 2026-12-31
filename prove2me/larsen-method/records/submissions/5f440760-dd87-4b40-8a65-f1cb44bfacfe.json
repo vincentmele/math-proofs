@@ -1,0 +1,15 @@
+{
+ "id": "5f440760-dd87-4b40-8a65-f1cb44bfacfe",
+ "theorem_id": "e06d67ff-d2b9-51a9-b0aa-35cf17ecaddb",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:46:37.091056+00:00",
+ "updated_at": "2026-12-31T13:14:14.850982+00:00",
+ "accepted_at": "2026-12-30T02:49:54.43704+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** (Per modulus.) For $a=\\pm1$, $q_0,a_0$ as in Proposition 4.1 and $0<\\iota\\le\\frac1{100}$, $4\\iota<\\delta\\le\\frac15$ there are $c>0$ and $x_0$ such that for $x\\ge x_0$, every odd $d\\le x^{\\delta-4\\iota}$ with $d\\le2\\varphi(d)$, $(d,q_0)=1$, $d\\equiv d^\\star\\ (q_0)$ and $\\sum_{q\\le x^\\delta,\\,2d\\mid q}\\max_{(c,q)=1}|\\pi(dx;q,c)-\\pi(dx)/\\varphi(q)|<x/\\log^{10}x$ has at least $cx/\\log^2x$ values $k\\le x$ with $k$ even, $P^-(k/2)>x^\\iota$, $k/2$ composite, $d^\\star k\\equiv a_0-a\\ (q_0)$ and $|dk+a|$ prime.\n\n**Idea.** Larsen's Lemma 2 at $\\tilde d=2pd$, $\\tilde x=x/(2p)$ for primes $p$ in a window, as in Section 5 of Larsen.\n\n**Steps.** (1) For $p\\in(x^\\iota,x^{5\\iota/4}]$ choose $b_p$ with $pd^\\star b_p\\equiv(a_0-a)/2\\ (q_0/2)$; then $k=2pk'$ with $k'\\equiv b_p\\ (q_0/2)$ has $d^\\star k\\equiv a_0-a\\ (q_0)$, and $(2pdb_p+a,q_0)=1$. (2) `LarsenShiftedCarmichael.p246u_levels` checks the exponents; $\\varphi(2pd)\\ge2pd/8$. (3) Where the Bombieri–Vinogradov hypothesis of Lemma 2 holds at $2pd$, `LarsenShiftedCarmichael.larsen_lemma_2` (`lemma_4_2_minus` for $a=-1$) gives $\\ge c_L\\tilde x/(\\varphi(q_0/2)\\log^2\\tilde x)$ values $k'$ with $P^-(k')\\ge\\tilde x^{\\varepsilon'}>x^\\iota$. (4) The hypothesis fails only for $p$ with $\\sum1/p\\le\\frac1{12}$ (`LarsenShiftedCarmichael.p246u_avgp`, as $\\tilde d\\tilde x=dx$), while $\\sum1/p\\ge\\frac16$ over the window (`LarsenShiftedCarmichael.p246u_window`). (5) Each $k$ arises from at most $1/\\iota$ primes $p$ (`LarsenShiftedCarmichael.p246u_fiber`).\n\n**Credit.** The derivation of (3) in Section 5 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (pp. 25–26), in the form of Lemma 6.2 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (with Lemma 4.2 for $a=-1$). Larsen takes $p\\in(x^\\iota,2x^\\iota)$; there $\\sum1/p=O(1/\\log x)$ and the count would be $\\gg x/\\log^3x$ only, so the window $(x^\\iota,x^{5\\iota/4}]$ is used. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_lower",
+ "has_solution": true
+}

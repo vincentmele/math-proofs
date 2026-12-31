@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3f70182e-8247-5956-949e-93713ca97fb3",
+ "theorem_name": "LarsenShiftedCarmichael.p246m_cong",
+ "theorem_title": "A residue class b with 2pb = c-1 modulo 4K and the coprimality conditions",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246m_cong (K : ℕ) (hK : 0 < K) (c : ℤ) (hc4 : c % 4 = 3)\n    (hcK : ∀ ℓ ∈ K.primeFactors, ¬ (ℓ : ℤ) ∣ c ∧ ¬ (ℓ : ℤ) ∣ c - 1) (p : ℕ) (hp : p.Prime)\n    (hpK : 2 * K < p) :\n    ∃ b : ℤ, (∀ k : ℕ, (k : ℤ) ≡ b [ZMOD ((2 * K : ℕ) : ℤ)] →\n        ((2 * p * k + 1 : ℕ) : ℤ) ≡ c [ZMOD ((4 * K : ℕ) : ℤ)]) ∧\n      Int.gcd (b * ((2 * p : ℕ) : ℤ) + 1) ((2 * K : ℕ) : ℤ) = 1 ∧\n      Int.gcd b ((2 * K : ℕ) : ℤ) = 1 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**A residue class for the cofactor.** Let $K\\ge1$ be an integer and $c$ an integer with $c\\equiv3\\pmod4$ such that no prime divisor $\\ell$ of $K$ divides $c$ or $c-1$. Let $p$ be a prime with $p>2K$. Then there is an integer $b$ such that\n1. every integer $k\\equiv b\\pmod{2K}$ satisfies $2pk+1\\equiv c\\pmod{4K}$;\n2. $\\gcd(2pb+1,\\,2K)=1$;\n3. $\\gcd(b,\\,2K)=1$.\n(Take $b=\\frac{c-1}{2}u$ where $up\\equiv1\\pmod{2K}$; then $2pb\\equiv c-1\\pmod{4K}$, and $\\frac{c-1}{2}$ is odd.)",
+ "created_at": "2026-12-29T17:44:10.738485+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_3_2_moduli`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

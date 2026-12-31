@@ -1,0 +1,15 @@
+{
+ "id": "c30b7546-4365-445e-9216-f4295bd833de",
+ "theorem_id": "f7e753a7-6fc8-5cd1-bd9f-3aed4d044b1d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T04:50:34.125756+00:00",
+ "updated_at": "2026-12-31T13:17:31.338788+00:00",
+ "accepted_at": "2026-12-30T04:53:58.212689+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $0<\\theta<\\theta'\\le1$, $0<\\iota\\le\\frac1{1000}$, $H\\ge1$, $y_1\\ge2$ and functions $J(y),P(y)\\in\\mathbb N$, $N(y)\\in\\mathbb R$ such that for every $y\\ge y_1$: $y\\le J(y)$, $P(y)\\ge2$, $\\log P(y)\\le7y^{\\theta'}\\log y$, $\\log J(y)\\le400y^{\\theta}\\log y$, $y^{\\theta'}\\log y/100\\le\\log N(y)\\le y$. Put $s(y,J')=P(y)^{2HJ(y)+(1+2\\iota)J'}$. Then for every $\\eta>0$ and every large $X$ there are $y\\ge y_1$ and an integer $J'$ with $J(y)^2\\le J'\\le N(y)^\\iota$, $1<s(y,J')\\le X$ and $\\log X\\le(1+\\eta)\\log s(y,J')$.\n\n**Idea.** For each $y$ the logarithms $f(y,j)=(2HJ(y)+(1+2\\iota)j)\\log P(y)$ of the scales run through an interval, with consecutive steps of relative size $\\le1/j$; the intervals for $y$ and $2y$ overlap, so they cover all large $\\log X$.\n\n**Steps.** (1) Write $A(y)=J(y)^2$, $B(y)=\\lfloor N(y)^\\iota\\rfloor$, $g=3200\\,y^\\theta\\log y$ and $G=\\iota y^{\\theta'}\\log y/100$. Since $\\iota\\le\\frac1{1000}$, $N(y)^\\iota\\ge\\frac12e^{\\iota\\log|N(y)|}\\ge\\frac12e^{G}$ (even if $N(y)$ is negative, as only $\\log|N|$ is controlled). (2) Because $\\theta<\\theta'$, for $y\\ge y_0$ one has $C_1y^2e^g\\le\\frac12e^G$ with $C_1=56(2H+3)+1$. This gives, for $y\\ge y_0$: (R) $J(y)^2\\le e^g\\le N(y)^\\iota$, i.e. $A(y)\\le B(y)$; and (O) the bottom of the scale $2y$, $f(2y,A(2y))$, is at most the top of the scale $y$, $f(y,B(y))$. (3) By induction along $y_k=2^ky_0$ (the tops $f(y_k,B(y_k))\\ge y_k/2$ are unbounded), every large $\\log X$ lies in some $[f(y,A(y)),f(y,B(y))]$ with $y\\ge y_0$. (4) Take the largest $J'\\le B(y)$ with $f(y,J')\\le\\log X$. Then $J'\\ge A(y)\\ge y\\ge1/\\eta$ and either $J'=B(y)$, so $\\log X\\le f(y,B(y))=f(y,J')$, or $\\log X<f(y,J'+1)\\le(1+1/J')f(y,J')\\le(1+\\eta)f(y,J')$. Also $s(y,J')\\le X$ and $s(y,J')>1$.\n\n**Credit.** This is the density of the scales used with Lemma 4.11 (Lemmas 4.9–4.11) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (§4.5 \"the assembly\" of Proposition 4.1), following the method of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Proposition 4, Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_dense",
+ "has_solution": true
+}

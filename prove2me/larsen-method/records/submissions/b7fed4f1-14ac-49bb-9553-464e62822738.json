@@ -1,0 +1,15 @@
+{
+ "id": "b7fed4f1-14ac-49bb-9553-464e62822738",
+ "theorem_id": "b9b2cbc4-c7f9-57e3-b5e6-ef612d3a1722",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:52:37.338222+00:00",
+ "updated_at": "2026-12-31T13:17:09.545562+00:00",
+ "accepted_at": "2026-12-30T11:02:15.907552+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Lemma 9.9: let $m>0$, $r\\in\\mathbb Z$, $M\\in\\mathbb N$. If $(r,m,M)$ has an odd-order witness, then for every $\\varepsilon>0$ more than $x^{1/108-\\varepsilon}$ Carmichael numbers $n\\le x$ satisfy $n\\equiv r \\pmod m$ and $M\\mid n$, for large $x$; the same conclusion holds if $(r,m,M)$ has a square witness.\n\n**Proof.** The first conjunct is the first conjunct of `lemma_9_9_from_prop1` applied to Theorem 1.5 (`thm_1_5`, as `Prop1Holds (1/108)`); the second is the second conjunct applied to Theorem 1.7 (`thm_1_7`, as `Prop1HoldsAllL0 (1/108)`). The proof is this pairing, with the two hypotheses eta-expanded to the exact shapes the reduction takes.\n\n**Credit.** The statement and the deduction are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 9.9. The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, entering through Theorem 1.5 (odd-order witnesses) and Theorem 1.7 (square witnesses, which removes the hypothesis $4\\nmid\\ell_0$ by the device of Proposition 5 of D. Larsen and T. Wright, *Carmichael numbers with a specified number of prime factors*, arXiv:2510.16632v1); this step uses only these two theorems. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_9_witness",
+ "has_solution": true
+}

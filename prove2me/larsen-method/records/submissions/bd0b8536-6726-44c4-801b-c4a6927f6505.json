@@ -1,0 +1,15 @@
+{
+ "id": "bd0b8536-6726-44c4-801b-c4a6927f6505",
+ "theorem_id": "e450a76e-a718-55a3-bf53-99615de32f53",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T08:58:47.594821+00:00",
+ "updated_at": "2026-12-31T13:17:23.160793+00:00",
+ "accepted_at": "2026-12-30T09:00:51.660738+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ have degree $n\\ge2$, $\\gamma=\\Gamma_{\\mathbb R}^{r_1}\\Gamma_{\\mathbb C}^{r_2}$ and $G(s)=\\gamma(1-s)/(\\gamma(s)s(s+1)\\cdots(s+n))$. Then there is $C$ with $|G(s)|\\le C|t|^{-3/2}$ for $-\\frac14\\le\\sigma\\le\\frac12-\\frac1{2n}$ and $|t|\\ge1$, where $s=\\sigma+it$.\n\n**Idea.** By Stirling's formula $|G(\\sigma+it)|\\asymp|t|^{n(1/2-\\sigma)-n-1}$. The exponent is $-1-\\frac n4\\le-\\frac32$ at $\\sigma=-\\frac14$ and $-n-\\frac12$ at $\\sigma=\\frac12-\\frac1{2n}$. Uniformity across the strip comes from the Phragmén–Lindelöf principle. The strip contains $s=0$, a removable singularity of $G$, so the argument uses the holomorphic version of $G$.\n\n**Steps.**\n1. *Holomorphic kernel.* Off $s=0$, $G=\\tilde G$, where $\\tilde G(s)=\\gamma(1-s)E(s)/\\prod_{j=1}^n(s+j)$ and $E(s)=1/(s\\gamma(s))$ is entire, built from $1/\\Gamma$. $\\tilde G$ is holomorphic on $-1<\\mathrm{Re}\\,s<1$. Put $f(s)=\\tilde G(s)(s-3)^2$.\n2. *Edges.* On $\\mathrm{Re}\\,s=\\sigma$:\n   - the vertical-line gamma-ratio bound and $r_1+2r_2=n$ give $|\\gamma(1-s)/\\gamma(s)|\\ll|t|^{n(1/2-\\sigma)}$, while $|s+j|\\ge|t|$;\n   - hence $|G|\\ll|t|^{-3/2}$, and $|f|\\ll|t|^{-3/2}(1+|t|)^2\\ll(1+|t|)^{1/2}$, with continuity for small $|t|$.\n3. *A priori growth.* The two-sided vertical-strip bound for $\\Gamma$ makes the exponential factors cancel, so $|f|\\ll(1+|t|)^N$. This is within the Phragmén–Lindelöf condition $\\exp(Be^{|t|})$, since $1<\\pi/(\\frac34-\\frac1{2n})$.\n4. *Interpolation.* Phragmén–Lindelöf with $\\alpha=\\frac12$ gives $|f|\\le C'(1+|t|)^{1/2}$ on the strip. Since $|s-3|^2\\ge t^2$ and $(1+|t|)^{1/2}\\le2|t|^{1/2}$, $|G(s)|\\le2C'|t|^{-3/2}$.\n\n**Credit.** The uniform Stirling estimate for the gamma factors of Hecke's functional equation, as used in Landau's method for the ideal count (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale; Sunley; E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2). The platform theorems used are the vertical-line gamma-ratio bound, the two-sided vertical-strip bound for $\\Gamma$, and Phragmén–Lindelöf in a strip. It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_nushift`, toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_nudecay",
+ "has_solution": true
+}

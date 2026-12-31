@@ -1,0 +1,21 @@
+{
+ "theorem_id": "ce8f2ad8-4e79-516b-bc04-736e25926d18",
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_3_sq",
+ "theorem_title": "Theorem 1.3 for square multipliers: the target $bP^{-1}$ need only be a square modulo $M_P$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem thm_1_3_sq (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : Odd b)\n    (hP : ∃ P : ℕ, SquareMultiplier a b P) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      x ^ ((1 : ℝ) / 108 - ε) < ABCarmichael.countPrimeTo a b (2 * b) x := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$ and let $b$ be odd, and suppose that $(a,b)$ has a square multiplier: a positive squarefree odd $P$ such that every prime $r\\mid P$ has $r\\nmid b$ and $r\\equiv a+2\\pmod 4$, $M_P=\\lambda_a(P)/2$ is prime to $bP$, $bP^{-1}$ is a square modulo $M_P$, and $bP\\notin E$. Then for every $\\varepsilon>0$ and all large $x$ $$\\#\\{n\\le x:\\ n\\text{ an }(a,b)\\text{-Carmichael number},\\ \\gcd(n,2b)=1\\}>x^{1/108-\\varepsilon}.$$ Every admissible multiplier is a square multiplier, so this contains Theorem 1.3.\n\n**Formalization Note** The count is the one of the mission's `thm_1_3`; a square multiplier is `SquareMultiplier a b P` of the bundle `Def_LarsenShiftedCarmichaelSq`, which is the mission's `AdmissibleMultiplier` with its odd-order condition replaced by `IsSquare` in `ZMod (multModulus a P)`.",
+ "created_at": "2026-12-30T17:57:44.747612+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelSq",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: Theorem 1.3 for square multipliers, part of the strengthening of Theorem 1.3 and Corollary 1.4 to every odd $b$.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

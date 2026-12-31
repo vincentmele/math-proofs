@@ -1,0 +1,20 @@
+{
+ "theorem_id": "b5bf93b3-84e9-53eb-acb7-5ebe102c6989",
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_3",
+ "theorem_title": "Theorem 1.3: more than $x^{1/108-\\varepsilon}$ $(\\pm1,b)$-Carmichael numbers up to $x$ when $(a,b)$ has an admissible multiplier",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem thm_1_3 (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : Odd b)\n    (hP : ∃ P : ℕ, AdmissibleMultiplier a b P) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      x ^ ((1 : ℝ) / 108 - ε) < ABCarmichael.countPrimeTo a b (2 * b) x := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$ and let $b$ be an odd integer for which $(a,b)$ has an admissible multiplier. Then for every $\\varepsilon>0$ there is $x_0=x_0(\\varepsilon,a,b)$ such that for every $x\\ge x_0$\n$$\\#\\{n\\le x:\\ n\\text{ is an }(a,b)\\text{-Carmichael number and }\\gcd(n,2b)=1\\}>x^{1/108-\\varepsilon}.$$\n\nThe source notes that $x_0$ is ineffective (through Siegel's theorem in Larsen's construction); the statement asserts only existence.\n\n**Formalization Note** `ABCarmichael.IsABCarmichael a b n` (platform bundle `ABCarmichael`): $n>1$, $n$ squarefree and not prime, $n\\ne b$, and $p-a\\mid n-b$ in $\\mathbb Z$ for every prime $p\\mid n$. `ABCarmichael.countPrimeTo a b (2 * b) x` is the number of such $n\\le x$ with $\\gcd(n,2b)=1$. Real powers are `Real.rpow`. Admissible multipliers are the bundle's `AdmissibleMultiplier`.",
+ "created_at": "2026-12-26T21:30:35.094048+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Theorem 1.3.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

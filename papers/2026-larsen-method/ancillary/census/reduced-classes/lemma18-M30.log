@@ -1,0 +1,5 @@
+lemma18 (g = 1): reduced classes r mod m, 2 <= m <= 30: 277
+P = 1 (r of odd order mod m): 89; a single prime <= 10^5: 159; two or three primes < 600: 23; none: 6 [5 mod 12 7 mod 12 5 mod 24 7 mod 24 17 mod 24 19 mod 24]
+single-prime rule ('4 does not divide m or r = 3 mod 4, and r != 1 mod every Fermat prime dividing m') disagrees in 0 classes (expected 0)
+control (must fail): the rule without the Fermat-prime clause disagrees in 15 classes
+oddOrder vs brute-force order, all units mod M, 3 <= M <= 400: 48676 comparisons, 0 disagreements

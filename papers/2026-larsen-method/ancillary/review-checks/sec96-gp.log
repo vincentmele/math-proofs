@@ -1,0 +1,15 @@
+ok   1105 is a Carmichael number in 10 mod 15
+ok   10 mod 15: Carmichael compatible, LC: fails C2 (h = 3, r+1 = 11)
+ok   399 = 3*7*19 is an LC number in 0 mod 21
+ok   0 mod 21: LC compatible, Carmichael incompatible by (g, 2phi(g)) = 3
+ok   6 mod 9 fails only C3
+ok   0 mod 15: Carmichael compatible, fails C1 (3 | 5+1)
+ok   14658349 = 97*349*433, LC, = 1 mod 12
+ok   395032609 = 37*1861*5737, LC, = 1 mod 12
+ok   d = 35: lam+ = 24, t = -35^{-1} = 13 mod 24, not a square mod 8
+ok   LC numbers <= 10^7 divisible by 3: 3; violations of the C3 argument: 0
+ok   first LC numbers by brute force: [399, 935, 2015, 2915, 4991, 5719, 7055, 8855, 12719, 18095]
+ok   E2: witnesses read 14295 (in LC-compatible classes 14295); square witnesses by Def. 9.18: 14295
+ok   E2 control (must reject all): t times a non-residue at one odd prime of Q: rejected 14295 of 14295
+E2 wall 11 s
+all passed

@@ -1,0 +1,15 @@
+{
+ "id": "e7690e98-8d93-4659-8ed0-5a2bf81b848a",
+ "theorem_id": "ec4773dd-390e-5c71-a2a7-4e6bb6a6304e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:46:10.079517+00:00",
+ "updated_at": "2026-12-31T13:19:40.276736+00:00",
+ "accepted_at": "2026-12-30T05:47:05.923839+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ be a number field of degree $n\\ge1$, $\\tau_m$ the number of integral ideals of norm $m$, and $N(y)$ the number of nonzero integral ideals of norm at most $y$. For $y\\ge0$ put $\\Omega(y)=\\frac1{n!}\\sum_{1\\le m\\le y}\\tau_m(y-m)^n$, and for $z>0$ let $\\Xi_z\\Omega(x)=\\sum_{\\ell=0}^n(-1)^{n-\\ell}\\binom n\\ell\\,\\Omega(x+\\ell z)$. Then for $x\\ge0$ and $z>0$\n$$z^n N(x)\\le\\Xi_z\\Omega(x)\\le z^nN(x+nz).$$\n\n**Idea.** Write $\\Omega(y)=\\sum_m\\tau_mP_n(y-m)$ with the truncated power $P_k(t)=\\max(t,0)^k/k!$. Then $\\Xi_z\\Omega(x)=\\sum_m\\tau_m\\,G_n(x-m)$, where $G_k=\\Delta_z^kP_k$ is the $k$-th forward difference with step $z$ (a cumulative B-spline). It lies between $0$ and $z^k$, and it equals $z^k$ on $[0,\\infty)$.\n\n**Steps.**\n1. *A recursion.* For $k\\ge1$ the function $P_{k+1}$ is an antiderivative of $P_k$. Checking the cases $v\\ge0$, $v+z\\le0$ and $v<0<v+z$ separately with $\\int t^k=t^{k+1}/(k+1)$ gives $P_{k+1}(v+z)-P_{k+1}(v)=\\int_0^zP_k(v+t)\\,dt$. Since $\\Delta_z^k$ commutes with $v\\mapsto\\int_0^zf(v+t)\\,dt$ (expand it as a finite sum of shifts), $G_{k+1}(u)=\\int_0^zG_k(u+t)\\,dt$.\n2. *Induction.* $G_1(u)=\\max(u+z,0)-\\max(u,0)$ lies in $[0,z]$ and equals $z$ for $u\\ge0$. The recursion carries both facts from $k$ to $k+1$.\n3. *The ideal count.* Every inner sum $\\sum_{m\\le x+\\ell z}\\tau_m(x+\\ell z-m)^n/n!$ equals $\\sum_{m\\le M}\\tau_mP_n(x-m+\\ell z)$ with $M=\\lfloor x+nz\\rfloor$, because the extra terms vanish. Interchanging the sums gives $\\Xi_z\\Omega(x)=\\sum_{m\\le M}\\tau_mG_n(x-m)$. Finally, $N(y)=\\sum_{1\\le m\\le y}\\tau_m$: the ideals of norm at most $\\lfloor y\\rfloor$ are counted by norm, the zero ideal being the only ideal of norm $0$.\n4. *The sandwich.* Drop the terms with $m>x$, which are nonnegative, and use $G_n(x-m)=z^n$ for $m\\le x$: this gives the lower bound. Use $G_n\\le z^n$ for every $m\\le M$: this gives the upper bound.\n\n**Credit.** This is the inequality (14) of E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2, which Lee takes from Landau's method (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale) as made explicit by Sunley. It is a lemma in the proof of `LarsenShiftedCarmichael.p246n_hsl`, from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_sandwich",
+ "has_solution": true
+}

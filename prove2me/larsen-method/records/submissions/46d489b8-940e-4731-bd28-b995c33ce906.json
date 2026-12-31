@@ -1,0 +1,15 @@
+{
+ "id": "46d489b8-940e-4731-bd28-b995c33ce906",
+ "theorem_id": "983acd17-f0ad-5696-a640-b3130863b53f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:47:12.513883+00:00",
+ "updated_at": "2026-12-31T13:13:40.161511+00:00",
+ "accepted_at": "2026-12-29T17:48:42.867466+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $2\\le t\\le3$ the lower function $f$ of Jurkat and Richert's linear sieve, in the platform's definition `jr1965f` (the lower delay function with initial constant $2e^{\\gamma}$), is\n$$f(t)=\\frac{2e^{\\gamma}\\log(t-1)}{t},$$\nwhere $\\gamma$ is Euler's constant. In particular $f>0$ on $(2,3]$.\n\n**Idea.** The delay function is defined by the method of steps, $F(t)=A+\\int_2^{t}f(s-1)\\,ds/(s-1)$ and $f(t)=\\int_2^{t}F(s-1)\\,ds/(s-1)$ (times $1/t$), with $A=2e^\\gamma$. On $[2,3]$ the inner argument $s-1\\in[1,2]$ lies in the region where the upper function is constant.\n\n**Steps.**\n1. For $m\\ge0$ and $s\\le2$ the $m$-th upper step equals the initial constant $A$ (the integral over $[2,\\max(2,s)]$ is empty).\n2. For $2\\le u\\le3$ and every $n\\ge0$ the $(n+1)$-st lower step equals $\\int_2^{u}A\\,/\\max(1,s-1)\\,ds=A\\log(u-1)$, since $s-1\\ge1$ and $s-1\\le2$ on the interval.\n3. The delay weight at $u\\in[2,3]$ uses $\\lceil u\\rceil\\ge2$ steps, so it equals $A\\log(u-1)$, and dividing by $u$ gives the formula.\n\n**Credit.** The functions $F,f$ are those of M. Jurkat and H.-E. Richert, *An improvement of Selberg's sieve method I*, Acta Arith. 11 (1965), 217--240; the formula $f(s)=2e^{\\gamma}\\log(s-1)/s$ for $2\\le s\\le4$ is classical (see H. Halberstam and H.-E. Richert, *Sieve Methods*, Chapter 8, and H. Iwaniec and E. Kowalski, *Analytic Number Theory*, Chapter 6). The Lean definitions are from the platform's sieve bundle by B. Mingus (*A Calculator for Twin-Prime Bounds*, https://hexagonmath.org/2612.06377v3). The statement is used to get a positive lower bound from the Jurkat--Richert sieve in the proof of Lemma 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as formalised in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246g_l2_jr_formula",
+ "has_solution": true
+}

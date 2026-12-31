@@ -1,0 +1,15 @@
+{
+ "id": "68cc71fd-af48-4549-b910-5edc686389b6",
+ "theorem_id": "f523b9f6-e84f-50fd-9df2-d1b472a24584",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T00:35:49.172477+00:00",
+ "updated_at": "2026-12-31T13:14:33.06169+00:00",
+ "accepted_at": "2026-12-30T00:36:38.56664+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For finite sets $P,S$ and $m\\le J$, the number of $J$-element subsets $P_0\\subseteq P$ with $|P_0\\cap S|<m$ is at most $\\binom Jm\\bigl(|P\\setminus S|/|P|\\bigr)^{J-m}\\binom{|P|}{J}$.\n\n**Idea.** A union bound for a random $J$-subset: if it meets $S$ in fewer than $m$ points it contains $k=J-m$ points of $F=P\\setminus S$.\n\n**Steps.** (1) If $J>|P|$ both sides vanish, and for $m=0$ nothing is counted. (2) A bad $P_0$ has $|P_0\\setminus S|=J-|P_0\\cap S|>k$, so it contains a $k$-subset $Y\\subseteq F$; the number of $J$-subsets of $P$ containing a fixed $k$-set $Y\\subseteq P$ is at most $\\binom{n-k}{J-k}$, $n=|P|$ (the map $P_0\\mapsto P_0\\setminus Y$ is injective into the $(J-k)$-subsets of $P\\setminus Y$). So the count is at most $\\binom{|F|}{k}\\binom{n-k}{J-k}$. (3) $\\binom nJ\\binom Jk=\\binom nk\\binom{n-k}{J-k}$ and $\\binom fk n^k\\le\\binom nk f^k$ for $f\\le n$ (by induction on $k$ through falling factorials, as $(f-i)n\\le(n-i)f$), with $\\binom Jk=\\binom Jm$, give the bound.\n\n**Credit.** A standard counting lemma, used for the genericity statement (Fact F12(a)) in the proof of Lemma 4.9 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which formalises the probabilistic step in the proof of Lemma 15 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, pp. 44–46. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246x_tail",
+ "has_solution": true
+}

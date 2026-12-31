@@ -1,0 +1,15 @@
+{
+ "id": "11819e29-8e1d-41ba-9346-4a7e02a36fd4",
+ "theorem_id": "e5a1653c-4e96-5343-b683-02999d0a3aac",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:18:10.297988+00:00",
+ "updated_at": "2026-12-31T13:12:30.013484+00:00",
+ "accepted_at": "2026-12-29T21:19:32.618755+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For a finite set $S\\subset[1,Q]$ and $f\\ge0$ on Dirichlet characters,\n$$\\sum_{q\\in S}\\frac1{\\varphi(q)}\\sum_{\\chi\\bmod q}f(\\chi^\\ast)\\le\\sum_{q_1\\le Q}\\Bigl(\\sideset{}{^\\ast}\\sum_{\\psi\\bmod q_1}f(\\psi)\\Bigr)\\sum_{\\substack{q\\in S\\q_1\\mid q}}\\frac1{\\varphi(q)} .$$\n\n**Idea.** Each character modulo $q$ is induced by exactly one primitive character, of conductor $q_1\\mid q$.\n\n**Steps.** (1) For fixed $q$, the map $\\chi\\mapsto(\\mathrm{cond}\\,\\chi,\\chi^\\ast)$ is injective, since $\\chi$ is recovered as $\\chi^\\ast$ with its level changed to $q$ (`DirichletCharacter.changeLevel_primitiveCharacter`); its image lies in the pairs $(q_1,\\psi)$ with $q_1\\mid q$, $q_1\\le Q$ and $\\psi$ primitive. So $\\sum_\\chi f(\\chi^\\ast)\\le\\sum_{q_1\\mid q}\\sum^\\ast_\\psi f(\\psi)$. (2) Exchange the sums over $q\\in S$ and $q_1$.\n\n**Credit.** This is the regrouping by primitive characters in the proof of Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 14 (the step from $\\sum_q\\sum_{\\chi}$ to $\\sum_{q_1}\\sum^\\ast_\\chi\\sum_{[q_1,2d]\\mid q}$), as in the proof of the Bombieri–Vinogradov theorem; used in the proof of Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_regroup",
+ "has_solution": true
+}

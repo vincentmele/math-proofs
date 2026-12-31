@@ -1,0 +1,20 @@
+{
+ "theorem_id": "2157fc34-f0f5-563d-afc0-f3db65c64bfa",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_numpool",
+ "theorem_title": "Numerical conditions of the count for one pool, for large y",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246f_numpool (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 1000) (ℓ₀ H n : ℕ) (hℓ₀ : 0 < ℓ₀) (hn : n = 400) :\n    ∃ y₀ : ℝ, ∀ y : ℝ, y₀ ≤ y → ∀ (w : ℕ) (t x : ℝ), w = ⌊y ^ (1 / 6 - 2 * ι + ι * (1 / 18 - 3 * ι))⌋₊ → t = y ^ w → x = t ^ (1 / (1 / 5 - 5 * ι)) →\n      ∀ (lam L k Cc Ac J' : ℕ), y ^ (1 / 6 - 2 * ι) / (7 * Real.log y ^ 20) ≤ Real.log lam →\n      Real.log lam ≤ Real.log 2 + 30 * y ^ (1 / 6 - 2 * ι) * Real.log y →\n      (Real.log ((L : ℕ) : ℝ) ≤ y ^ (1 / 6 - 2 * ι + (1 / 18 - 3 * ι))) → 1 ≤ L → 0 < k → (k : ℝ) ≤ x →\n      ((y ^ (1 / 6 - 2 * ι + (1 / 18 - 3 * ι)) / Real.log y ^ 21) / w) ^ w ≤ (Cc : ℝ) * (Real.log x * Real.log (Real.log x)) →\n      Real.log (Cc : ℝ) ≤ y → Ac ≤ H * lam ^ 10 → Ac ≤ Cc →\n      lam ^ 20 ≤ J' → (J' : ℝ) ≤ ((Cc - Ac : ℕ) : ℝ) ^ ι →\n      1 ≤ Real.log x ∧ 1 ≤ Real.log x * Real.log (Real.log x) ^ 3 ∧ n ≤ Cc ∧ (n : ℝ) / Real.log x + (Real.sqrt (Real.log (Real.log x)))⁻¹ ≤ 1 ∧\n      2 ≤ lam ∧ ((lam * H * ℓ₀ : ℕ) : ℝ) * (2 + Real.log ((L * k * ℓ₀ : ℕ) : ℝ)) ≤ (lam : ℝ) ^ 2 ∧\n      4 * (n : ℝ) * ((lam * H * ℓ₀ : ℕ) : ℝ) * (Real.log x * Real.log (Real.log x) ^ 3) ≤ (lam : ℝ) ^ 2 ∧\n      16 * lam ^ 9 ≤ lam ^ 10 ∧\n      Real.cos (1 / (2 * (lam : ℝ) ^ 2)) ^ (16 * lam ^ 9) ≤ Real.exp (-(lam : ℝ) ^ 5) ∧\n      ((L * k * ℓ₀ : ℕ) : ℝ) * ((lam ^ 10).choose (16 * lam ^ 9) : ℝ) *\n        (1 - 1 / Real.log x) ^ (lam ^ 10 - 16 * lam ^ 9) ≤ 1 / 4 ∧\n      lam ^ 10 ≤ J' ∧ (1 / 2 + ι) * (J' : ℝ) ≤ ((Cc - Ac : ℕ) : ℝ) / 2 ∧\n      Real.exp (-(lam : ℝ) ^ 5) + Real.cos (1 / (2 * (lam : ℝ) ^ 2)) ^ J' + 2 * Real.exp (-2 * ι ^ 2 * J') ≤\n        ((L * k * ℓ₀ : ℕ) : ℝ)⁻¹ * (J' : ℝ)⁻¹ ^ (lam ^ 2 + 1) / 2 ∧\n      (Ac : ℝ) * ((lam ^ 10 : ℕ) : ℝ) / Cc ≤ 1 / 4 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Numerical conditions of the count for one pool.** Fix $0<\\iota\\le\\frac1{1000}$, $\\ell_0>0$, $H$ and $n=400$. For every large $y$ (with $w,t,x$ as in the source), all naturals $\\lambda,L,k,C,A,J'$ with $y^{\\theta}/(7\\log^{20}y)\\le\\log\\lambda\\le\\log2+30y^{\\theta}\\log y$, $\\log L\\le y^{\\theta+\\rho}$, $L\\ge1$, $0<k\\le x$, $((y^{\\theta+\\rho}/\\log^{21}y)/w)^w\\le C\\log x\\log\\log x$, $\\log C\\le y$, $A\\le H\\lambda^{10}$, $A\\le C$ and $\\lambda^{20}\\le J'\\le(C-A)^{\\iota}$ satisfy the numerical hypotheses of the count for one pool with $D=\\log x$, $R=\\log x(\\log\\log x)^3$, $\\eta=(\\log\\log x)^{-1/2}$, $m=16\\lambda^9$, $\\delta=\\frac14$, $\\gamma=\\iota$ (as listed in the Lean text), the error terms are at most half the main term $(Lk\\ell_0)^{-1}J'^{-\\lambda^2-1}$, and $A\\lambda^{10}/C\\le\\frac14$.",
+ "created_at": "2026-12-30T04:50:10.149274+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_at_scale`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

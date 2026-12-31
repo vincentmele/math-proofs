@@ -1,0 +1,15 @@
+{
+ "id": "bfb32bb9-191e-43e1-b643-ba5c9ab810a3",
+ "theorem_id": "e90baf7d-51a2-5cc7-b72e-202695590a0b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T22:30:24.682289+00:00",
+ "updated_at": "2026-12-31T13:17:25.932512+00:00",
+ "accepted_at": "2026-12-30T22:33:21.890422+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is an absolute $C>0$ such that for every $0<\\eta\\le1/2$ there is $Y_0$ with the following property. For all natural $Y\\ge Y_0$ and $Z$ with $Y\\le Z\\le Y^{1+\\eta}$, the number of primes $p\\in(Z,2Z]$ such that $p+1$ has a prime factor $q>Y$ is at most $C\\eta\\,Z/\\log Z$.\n\n**Idea.** A prime $p\\in(Z,2Z]$ is odd and $2Z$ is even, so $p+1\\le2Z<Y^2$. If $q>Y$ is a prime factor, then $p+1=qm$ with $m\\le2Z/Y$, and $q$ and $mq-1$ are both prime. For each $m$ the pairs are counted by the prime-pair upper bound with $dk-1$ (Lemma 4.3 of the paper, `lemma_4_3_minus`), and the sum over $m$ of its constant $\\prod_{p\\mid m,p>2}(1-2/p)^{-1}/m$ is $O(\\log(Z/Y))=O(\\eta\\log Z)$.\n\n**Steps.**\n1. $p+1=cq$ with $c\\ge1$ ($p+1\\ne0$), so $p=cq-1$, $cq\\le2Z$ (as $p$ is odd, $p\\le2Z-1$), $c\\le\\lfloor2Z/Y\\rfloor$ and $q\\le2Z/c$. Since $2Z\\le Y^2$ (from $Z\\le Y^{3/2}$, $Y\\ge4$) and $q>Y$, $q\\ge(2Z/c)^{1/2}$. So $p=cq-1$ with $q$ in the set counted by `lemma_4_3_minus` with $d=c$, $x=2Z/c\\ge Y$, $\\iota=1/2$ ($P^-(q)=q$).\n2. Each $c$ contributes at most $C_3h(c)x/\\log^2x$, $h(c)=\\prod_{p\\mid c,p>2}(1-2/p)^{-1}$; as $\\log x\\ge\\log Y\\ge\\frac23\\log Z$, this is at most $\\frac92C_3\\frac{Z}{\\log^2Z}\\frac{h(c)}c$.\n3. By the child `p246q_hsum`, $\\sum_{c\\le M_n}h(c)/c\\le C_h(1+\\log M_n)$ with $M_n=\\lfloor2Z/Y\\rfloor$, and $1+\\log M_n\\le3\\eta\\log Z$ once $\\log Y\\ge1/\\eta$.\n4. Collecting: the number is at most $\\frac{27}2C_3C_h\\,\\eta Z/\\log Z$.\n\n**Credit.** The prime-pair bound for $dk-1$ is Lemma 4.3 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189) (the analogue of Lemma 3 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, Section 3), proved in the mission (`lemma_4_3_minus`). The count of the primes $p$ with a large prime factor of $p+1$ is the analogue, for $p+1$, of the count used by P. Erdős, *On a problem of G. Golomb*, J. Austral. Math. Soc. 2 (1961/62), 1--8, as recorded by Larsen on p. 54; it serves the Lucas–Carmichael analogue of Corollary 1.9 (b) of the paper. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246q_plus_kills",
+ "has_solution": true
+}

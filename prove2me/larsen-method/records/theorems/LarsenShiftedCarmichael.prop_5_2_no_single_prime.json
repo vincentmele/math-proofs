@@ -1,0 +1,20 @@
+{
+ "theorem_id": "01a797b0-a07a-56a4-859c-f1788f2549b9",
+ "theorem_name": "LarsenShiftedCarmichael.prop_5_2_no_single_prime",
+ "theorem_title": "Proposition 5.2 (second part): no single prime is an admissible multiplier for $(1,-1)$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem prop_5_2_no_single_prime (r : ℕ) (hr : r.Prime) : ¬ AdmissibleMultiplier 1 (-1) r := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "No prime $r$ is an admissible multiplier for $(a,b)=(1,-1)$. Indeed, for $P=r$ odd one has $M_P=\\frac{r-1}2$ and\n$$bP^{-1}\\equiv-1\\pmod{\\tfrac{r-1}2},$$\nwhich has even order unless $r=3$, and $P=3$ violates condition (iv) since $-3\\in E$.\n\n**Formalization Note** The statement is $\\neg\\,$`AdmissibleMultiplier 1 (-1) r` for every prime `r : ℕ` (the prime $2$ fails \"odd\").",
+ "created_at": "2026-12-27T17:51:18.319678+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Proposition 5.2.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

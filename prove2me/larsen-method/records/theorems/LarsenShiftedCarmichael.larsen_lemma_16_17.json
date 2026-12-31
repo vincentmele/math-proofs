@@ -1,0 +1,21 @@
+{
+ "theorem_id": "df0f11a8-5257-5179-805d-37352dcad66f",
+ "theorem_name": "LarsenShiftedCarmichael.larsen_lemma_16_17",
+ "theorem_title": "Larsen's Lemmas 16 and 17, in the form used for Theorem 1.8: a compatible subprogression in which each condition of (9.8) is met by some $t\\equiv\\pm1\\pmod{12}$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem larsen_lemma_16_17 (m : ℕ) (hm : 0 < m) (r : ℤ) (hr : IsCompatible r m) :\n    ∃ (m' : ℕ) (r' : ℤ), 0 < m' ∧ m ∣ m' ∧ r' ≡ r [ZMOD m] ∧ IsCompatible r' m' ∧\n      (∃ t : ℤ, PlusMinusOne12 t ∧ Mod12First r' m' t) ∧\n      (∃ t : ℤ, PlusMinusOne12 t ∧ Mod12Second r' m' t) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $r\\bmod m$ be a Carmichael compatible progression ($m\\ge1$). There is a compatible progression $r'\\bmod m'$ with $m\\mid m'$ and $r'\\equiv r\\pmod m$ such that, with $g'=(r',m')$, $d_1'=(m'/g',12)$ and $d_2'=(\\lambda(g'),12)$, some $t\\equiv\\pm1\\pmod{12}$ satisfies $$t\\equiv r'/g'\\pmod{d_1'},$$ and some, possibly different, $t\\equiv\\pm1\\pmod{12}$ satisfies $t\\equiv g'^{-1}\\pmod{d_2'}$; that is, the progressions $\\frac{r'}{g'}\\bmod\\frac{m'}{g'}$ and $g'^{-1}\\bmod\\lambda(g')$ each contain integers $\\equiv\\pm1\\pmod{12}$. The source uses Larsen's Lemmas 16 and 17 as written, in this form.\n\n**Formalization Note** The two conditions are `Mod12First` and `Mod12Second` of the bundle V3 ($t\\equiv g'^{-1}$ is written $tg'\\equiv1\\pmod{d_2'}$); $t\\equiv\\pm1\\pmod{12}$ is `PlusMinusOne12 t`.",
+ "created_at": "2026-12-29T18:25:05.712684+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Section 9.3, and the proof of Theorem 1.8 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, Lemmas 16 and 17, pp. 49–50).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

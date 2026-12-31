@@ -10,7 +10,7 @@
 #   lean-toolchain, lakefile.lean, lake-manifest.json  (Lean v4.33.1, Mathlib 0df444a, autoImplicit false)
 #   P2MRelease/Close.lean        the tactic `p2m_close e`: revert every hypothesis, then `exact e` (meta code only)
 #   Definitions/Def_<name>.lean  each platform definition bundle, verbatim, except the documented renames (RENAMES
-#                                below; author's decision of 2026-12-23) that remove two duplicate-name pairs
+#                                below; author's decisions of 2026-12-23 and 2026-12-27) that remove the duplicate-name pairs
 #   CHANGES-FROM-PROVE2ME.md     every such rename: module, original and new name, reason, Prove2Me id, edited lines
 #   Proofs/Sol_<slug>.lean       the chosen ACCEPTED solution of theorem <name>, with three mechanical edits:
 #                                  (1) `theorem solution` is renamed `_root_.P2MRelease.sol_<slug>` (when a text
@@ -345,7 +345,7 @@ def main():
     for p in problems[:30]: print(" ", p)
 
 # ---------------------------------------------------------------------------------------------------------------
-# Documented renames (author's decision of 2026-12-23). Two pairs of vendored modules declare the same public
+# Documented renames (author's decision of 2026-12-23; pairs three to seven on 2026-12-30). Pairs of vendored modules declare the same public
 # constant, and Lean refuses to import two modules that do. In each pair the two declarations have the same
 # statement, so either copy serves; the copy inside a definition bundle is renamed by a `_vendored_<module>`
 # suffix, and every reference to it in a module that sees that bundle (on the platform: through its Definitions
@@ -371,6 +371,40 @@ for _n in ("zeta_three_halves_eq", "zeta_three_halves_nonneg", "rpow_three_halve
                                    "same statement and proof text",
                         reason="both bundles declare it; the bundle `V2T33_TIIDefs2` imports both (through "
                                "`V2T9_T2Defs`), so the pair may already clash on the platform itself"))
+# Third pair (2026-12-30, the mission on Larsen's method; the author's "Rename duplicates" of 2026-12-27): both
+# PrimeNumberTheoremAnd ports declare the lemma `Finset.Ioc_eq_Ico`. The lemmas are theorems of the same type, which
+# Lean accepts twice on import, but their auxiliary matchers are definitions, which it does not. The TPB copy is the
+# one renamed: of the two bundles it has fewer dependants (12 modules see it on the platform, 28 import it here,
+# against 30 and 82), and in either bundle the rename touches only the bundle itself (2 occurrences).
+RENAMES.append(dict(module="Definitions.Def_TPB_PrimeNumberTheoremAnd_ZetaBounds", bundle="TPB_PrimeNumberTheoremAnd_ZetaBounds",
+                    old="Finset.Ioc_eq_Ico", full="Finset.Ioc_eq_Ico",
+                    other="Definitions.Def_HughesCSP_LeanLabBV_PNTPort_StrongPNT_ZetaBounds",
+                    other_desc="the definition bundle `HughesCSP_LeanLabBV_PNTPort_StrongPNT_ZetaBounds` (definition "
+                               "4f225a4b-6218-5f70-8d70-33d291317d45), which declares the same lemma (as "
+                               "`_root_.Finset.Ioc_eq_Ico`) with the same statement",
+                    reason="both bundles declare it; the two lemmas have the same type, but their auxiliary matchers "
+                           "`Finset.Ioc_eq_Ico.match_1_3` and `match_1_5` are definitions, which Lean does not accept twice "
+                           "on import; the two bundles first meet in `Proofs.Sol_LarsenShiftedCarmichael_prop_5_5`, and "
+                           "in `Check.lean`"))
+# Pairs four to seven (2026-12-30, the same decision): four TPB_PrimeNumberTheoremAnd_* bundles and four
+# Zeta23_FromPNTPlus_* bundles (two ports of the same PrimeNumberTheoremAnd files) define the same ten constants, with
+# the same text. Definitions are never accepted twice on import; only Check.lean (which imports every item) sees both
+# sides. The TPB copies are renamed: on that side the renames reach only TPB bundles, whereas on the Zeta23 side the
+# ResidueCalcOnRectangles names reach a published statement, which the generator refuses.
+for _b, _names, _zid in (
+        ("EulerMaclaurin", ("B1",), "e61bbf74-9e4f-4778-9819-e2bc0f854389"),
+        ("Rectangle", ("RectangleBorder",), "eecb5b52-3102-4960-8727-baa0c0253630"),
+        ("ResidueCalcOnRectangles", ("HIntegral", "HolomorphicOn", "RectangleBorderIntegrable", "RectangleIntegral",
+                                     "RectangleIntegral'", "VIntegral"), "8a9abcbc-cb2f-466c-a6dc-8858ca37dc65"),
+        ("ZetaBounds", ("riemannZeta0", "ζ₀'"), "1f12b5e3-7845-44ed-a604-740cc4b5c9ba")):
+    for _n in _names:
+        RENAMES.append(dict(module="Definitions.Def_TPB_PrimeNumberTheoremAnd_" + _b, bundle="TPB_PrimeNumberTheoremAnd_" + _b,
+                            old=_n, full=_n, other="Definitions.Def_Zeta23_FromPNTPlus_" + _b,
+                            other_desc="the definition bundle `Zeta23_FromPNTPlus_" + _b + "` (definition " + _zid + "), which "
+                                       "defines the same constant with the same text",
+                            reason="both bundles define it; Lean does not accept a definition twice on import, and the two "
+                                   "bundles meet in `Check.lean` (the TPB side through the items `prop_5_5`, "
+                                   "`prop_5_5_sieve_counts`, `p246p_heart` and `p246p_lower`, the other through 64 earlier items)"))
 
 def code_spans(text):
     """[(start, end)] of the parts of `text` outside comments and string literals."""
@@ -457,13 +491,17 @@ def apply_renames(problems):
                          other_desc=rn["other_desc"].format(tid=tid), reason=rn["reason"], edited=refs))
     return done
 
+def npairs(done):
+    """Number of distinct (renamed module, clashing module) pairs among the renames."""
+    return len({(d["module"], d["other"]) for d in done})
+
 def write_changes(done, nhdr=0, nthm=0, ncrlf=0):
     L = ["# Changes from Prove2Me in the vendored closure", "",
          "Generated by `tools/generate_lake.py`. Nothing on Prove2Me is changed. Apart from the mechanical edits of the",
          "solutions and statement modules that the repository README describes (renaming `theorem solution`, making",
          "the other declarations of a solution `private`, the `sorry` of a statement module replaced by its proof),",
          "the vendored files differ from the platform's texts in two ways, both listed here: an attribution header in",
-         "every file, and the renames of two duplicate-name pairs.", "",
+         f"every file, and the renames of {npairs(done)} duplicate-name pairs.", "",
          "## Attribution headers", "",
          f"Every vendored file ({nhdr} files: {nthm} statement modules `Theorems/Thm_*.lean`, {nthm} solution modules",
          f"`Proofs/Sol_*.lean` and {nhdr - 2 * nthm} definition bundles `Definitions/Def_*.lean`) begins with a block comment, added",
@@ -482,8 +520,10 @@ def write_changes(done, nhdr=0, nthm=0, ncrlf=0):
          "generator has always read solutions as text, so their vendored copies end lines with LF. Their headers say so.",
          "Statements and bundles are written as the platform returns them.", "",
          "## Renames", "",
-         "The author decided on 2026-12-23 that the two duplicate-name pairs of the vendored closure may be fixed by a",
-         "documented rename in these vendored copies only.", "",
+         "The author decided on 2026-12-23 that the two duplicate-name pairs of the vendored closure then known may be",
+         "fixed by a documented rename in these vendored copies only, and on 2026-12-27 (\"Rename duplicates\") the same for",
+         f"later ones; {npairs(done)} pairs are renamed here (the third to the seventh on 2026-12-30, for the mission on",
+         "Larsen's method).", "",
          "Lean refuses to import two modules that declare the same constant. In each pair below the two declarations",
          "have the same statement, so either copy serves. The copy inside a definition bundle is renamed with a",
          "`_vendored_<module>` suffix, and so is every reference to it in a module that sees that bundle. Comments and",

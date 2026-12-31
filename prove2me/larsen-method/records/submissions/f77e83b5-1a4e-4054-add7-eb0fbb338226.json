@@ -1,0 +1,15 @@
+{
+ "id": "f77e83b5-1a4e-4054-add7-eb0fbb338226",
+ "theorem_id": "631e5019-794c-5963-96af-6746dcfc90f9",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:52:52.761942+00:00",
+ "updated_at": "2026-12-31T13:20:29.924359+00:00",
+ "accepted_at": "2026-12-29T17:53:57.695511+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K\\ge0$, $c\\equiv3\\pmod4$, $y,\\iota\\in\\mathbb R$, $p$ prime and $k>1$ squarefree with $p\\nmid k$, such that $q=2pk+1$ is prime, $q\\equiv c\\pmod{4K}$, $q\\le y$, $p\\ge y^{1/6-\\iota}$ and every prime factor of $k$ is $\\ge y^{1/6-\\iota}$. Then $(q-1)/2=pk$ is odd and squarefree, has at least two distinct prime factors, each $\\ge y^{1/6-\\iota}$.\n\n**Steps.**\n1. $(q-1)/2=pk$. Since $4\\mid4K$, $q\\equiv c\\equiv3\\pmod4$, so $2pk\\equiv2\\pmod4$ and $pk$ is odd.\n2. $pk$ is squarefree because $p\\nmid k$ makes $p,k$ coprime and both are squarefree (`Nat.squarefree_mul_iff`).\n3. The primes $p$ and $P^-(k)$ are distinct prime factors of $pk$ ($P^-(k)\\mid k$ and $p\\nmid k$).\n4. The prime factors of $pk$ are $p$ and those of $k$, all $\\ge y^{1/6-\\iota}$ by assumption.\n\n**Credit.** This is the check, in the proof of Lemma 7 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, that $q=2pk+1$ has the required shape, as quoted in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 3.2 (the replacement of Lemma 7 of Larsen's paper). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246m_member",
+ "has_solution": true
+}

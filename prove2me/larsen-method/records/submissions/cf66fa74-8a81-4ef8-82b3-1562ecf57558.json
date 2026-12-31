@@ -1,0 +1,15 @@
+{
+ "id": "cf66fa74-8a81-4ef8-82b3-1562ecf57558",
+ "theorem_id": "8fff4ce1-6cb0-5d6c-adb9-f878cdffb2fe",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:40:15.039621+00:00",
+ "updated_at": "2026-12-31T13:02:36.23959+00:00",
+ "accepted_at": "2026-12-30T11:02:15.907552+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Theorem 1.6: for $m\\ge1$ and $r$ coprime to $m$, for every $\\varepsilon>0$ and large $x$ there are more than $x^{1/108-\\varepsilon}$ Carmichael numbers $n\\le x$ with $n\\equiv r\\pmod m$, and the same for Lucas--Carmichael numbers.\n\n**Proof.** The two reductions `thm_1_6_a_from_prop_4_1` and `thm_1_6_b_from_prop_4_1`, applied to `prop_4_1_seeds`, give thresholds $x_1,x_2$; take $x_0=\\max(x_1,x_2)$.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Theorem 1.6 and its proof (Section 5). The method, and every result of Larsen that the manuscript's Proposition 4.1 builds on, is D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; this step uses none of his results directly. Larsen proved Carmichael numbers in every reduced class with the exponent $1/168$ (Theorem 1 of his paper). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_6",
+ "has_solution": true
+}

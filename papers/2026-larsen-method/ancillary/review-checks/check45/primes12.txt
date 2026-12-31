@@ -1,0 +1,1 @@
+all primes 11 mod 12: 27; all 1 mod 12: 12; 3 and 11 mod 12: 6; other: 0

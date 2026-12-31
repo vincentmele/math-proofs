@@ -1,0 +1,42 @@
+# the 11 witnesses over the 60 s limit of check_constr.gp: wit() without a limit (t*.gp, 11 parallel gp), witfast (fast.gp), and the witfast control (fastctl.gp)
+[-1, 13, 0, 23]
+[-1, 13, 33, 44]
+[-1, 13, 33, 55]
+[-1, 13, 0, 59]
+[1, 17, 0, 35]
+[1, 19, 0, 37]
+[-1, -35, 0, 11]
+[-1, -35, 0, 23]
+[-1, -35, 22, 55]
+[-1, -35, 33, 55]
+[-1, -35, 44, 55]
+## wit() without limit
+[-1, -35, 33, 55] primes 5, last prime digits 90: [1, 1, -1], 122 s
+[-1, -35, 44, 55] primes 5, last prime digits 90: [1, 1, -1], 1568 s
+[-1, 13, 0, 23] primes 5, last prime digits 83: [1, 1, -1], 418 s
+[-1, 13, 33, 44] primes 5, last prime digits 88: [1, 1, -1], 233 s
+[-1, 13, 33, 55] primes 5, last prime digits 89: [1, 1, -1], 983 s
+[-1, 13, 0, 59] primes 5, last prime digits 97: [1, 1, -1], 218 s
+[1, 17, 0, 35] primes 6, last prime digits 97: [1, 1, -1], 313 s
+[1, 19, 0, 37] primes 5, last prime digits 103: [1, 1, -1], 357 s
+[-1, -35, 0, 11] primes 5, last prime digits 92: [1, 1, -1], 208 s
+[-1, -35, 0, 23] primes 5, last prime digits 94: [1, 1, -1], 107 s
+[-1, -35, 22, 55] primes 5, last prime digits 90: [1, 1, -1], 101 s
+
+real	26m8.693s
+user	77m8.397s
+sys	0m2.264s
+## witfast
+[-1, 13, 0, 23]: witfast [1, 1], 22 ms
+[-1, 13, 33, 44]: witfast [1, 1], 30 ms
+[-1, 13, 33, 55]: witfast [1, 1], 27 ms
+[-1, 13, 0, 59]: witfast [1, 1], 19 ms
+[1, 17, 0, 35]: witfast [1, 1], 12 ms
+[1, 19, 0, 37]: witfast [1, 1], 16 ms
+[-1, -35, 0, 11]: witfast [1, 1], 23 ms
+[-1, -35, 0, 23]: witfast [1, 1], 23 ms
+[-1, -35, 22, 55]: witfast [1, 1], 19 ms
+[-1, -35, 33, 55]: witfast [1, 1], 21 ms
+[-1, -35, 44, 55]: witfast [1, 1], 23 ms
+## witfast control
+control: b replaced by b + 2j (j = 1..10): rejected 110 of 110

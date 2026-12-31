@@ -1,0 +1,21 @@
+{
+ "theorem_id": "7c8c65c2-b7d4-54e2-bc73-d20d1cfa621c",
+ "theorem_name": "LarsenShiftedCarmichael.prop_5_5_core",
+ "theorem_title": "Proposition 5.5 (the deduction): Hypothesis 5.3 and the two sieve counts give a two-prime multiplier for $b\\in E$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem prop_5_5_core (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : InE b) (T : ℕ)\n    (hLS : HypothesisLS a b T)\n    (hP₂ : Filter.Tendsto (fun n₂ => (P2set a T n₂).card) Filter.atTop Filter.atTop)\n    (hP₃ : ∀ᶠ n₂ in Filter.atTop, ∀ N : ℕ, ∃ n₃ : ℕ, N ≤ n₃ ∧ (P3set a b T n₂ n₃).Nonempty) :\n    ∃ p₂ p₃ : ℕ, p₂.Prime ∧ p₃.Prime ∧ p₂ < p₃ ∧ AdmissibleMultiplier a b (p₂ * p₃) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$, $b\\in E$ and $T\\ge0$. Assume Hypothesis 5.3 for $(a,b,T)$, and the two sieve counts that the proof of Proposition 5.5 takes from Larsen's argument, in the weak form it uses: $|P_2(n_2)|\\to\\infty$ as $n_2\\to\\infty$, and for all large $n_2$ the set $P_3(n_3)$ is non-empty for arbitrarily large $n_3$. Then there are primes $p_2<p_3$ such that\n$$P=p_2p_3\\ \\text{ is an admissible multiplier for }(a,b).$$\n\nThe source's proof: if $(ab)^{-1}p_2$ had even order modulo $\\frac{p_3-a}2$ for every pair, the $2$-power characters would sum to $-|P_2||P_3|$, against Lemma 5.4 and the Cauchy–Schwarz inequality; for a good pair, $bP^{-1}\\equiv1$ modulo $\\frac{p_2-a}2$ and has odd order modulo $\\frac{p_3-a}2$.\n\n**Formalization Note** Hypothesis 5.3 is the bundle's `HypothesisLS a b T`, with the sets `P2set`, `N2`, `P3set` and the characters `chars2T` of Appendix B; its $\\limsup$ is written as: for every $\\varepsilon>0$, for all large admissible $n_3$, the absolute value of the mean is at most $1/|P_2(n_2)|+\\varepsilon$. It is unproved and appears only as a hypothesis. The sieve counts are the hypotheses `hP₂` (a `Tendsto` to `atTop`) and `hP₃` (eventually in $n_2$, for every $N$ some $n_3\\ge N$ with $P_3(n_3)\\ne\\emptyset$); their stronger forms are the milestone \"Proposition 5.5 (the sieve counts of its proof)\".",
+ "created_at": "2026-12-27T17:52:47.749825+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "large-sieve",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Proposition 5.5 and its proof (Larsen's Lemma 18 in its two-prime form, with the step through his Proposition 6 replaced by Lemma 5.4; re-derived in the source); D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, preprint, arXiv:2504.09056v2 (15 October 2025), https://arxiv.org/abs/2504.09056, Lemma 18, pp. 50–52.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

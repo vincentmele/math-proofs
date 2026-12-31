@@ -1,0 +1,20 @@
+{
+ "theorem_id": "8f55d354-ba48-5580-a2ca-c103ee94085b",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_nubound",
+ "theorem_title": "Bound for the truncated integral of the n-th difference on Re s = 1/2 - 1/(2n)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField NumberField.InfinitePlace in\ntheorem p246i_nubound (K : Type) [Field K] [NumberField K] (n : ℕ) (hn : Module.finrank ℚ K = n)\n    (hn2 : 2 ≤ n) (A : ℝ)\n    (hA : ∀ lam T : ℝ, ‖∫ t in (-T)..T, Complex.exp ((lam : ℂ) * (t : ℂ) * Complex.I) *\n        ((Complex.Gammaℝ (1 - (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrRealPlaces K *\n            Complex.Gammaℂ (1 - (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrComplexPlaces K) /\n          ((Complex.Gammaℝ (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrRealPlaces K *\n              Complex.Gammaℂ (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrComplexPlaces K) * (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)))‖ ≤ A)\n    (w z T : ℝ) (hw : 0 < w) (hz : 0 < z) :\n    ‖∫ t in (-T)..T,\n      (∑ l ∈ Finset.range (n + 1), (((-1 : ℝ) ^ (n - l) * (n.choose l : ℝ) : ℝ) : ℂ) *\n          (((w + (l : ℝ) * z : ℝ)) : ℂ) ^ ((((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) + (n : ℂ))) *\n        ((|(discr K : ℝ)| : ℝ) : ℂ) ^ ((1 / 2 : ℂ) - (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) *\n        ((Complex.Gammaℝ (1 - (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrRealPlaces K *\n            Complex.Gammaℂ (1 - (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrComplexPlaces K) /\n          ((Complex.Gammaℝ (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrRealPlaces K *\n              Complex.Gammaℂ (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrComplexPlaces K) *\n            ∏ j ∈ Finset.range (n + 1), ((((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) + (j : ℂ))))‖ ≤\n      A * z ^ n * (w + (n : ℝ) * z) ^ (1 / 2 - 1 / (2 * (n : ℝ))) * |(discr K : ℝ)| ^ (1 / (2 * (n : ℝ))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$, $\\Delta$, $\\gamma$, $G$, $\\nu$ and $\\Xi$ be as in the shift lemma, with $w,z>0$, and let $H(s)=\\gamma(1-s)/(\\gamma(s)s)$. If $A$ bounds $|\\int_{-T}^{T}e^{i\\lambda t}H(\\nu+it)\\,dt|$ for all real $\\lambda,T$, then for every real $T$\n$$\\Big|\\int_{-T}^{T}\\Xi(\\nu+it)\\,|\\Delta|^{1/2-\\nu-it}\\,G(\\nu+it)\\,dt\\Big|\\le A\\,z^n\\,(w+nz)^{\\nu}\\,|\\Delta|^{\\frac1{2n}} .$$\n(Write $\\Xi(s)=(s+1)\\cdots(s+n)\\int_{[0,z]^n}(w+x_1+\\dots+x_n)^s\\,dx$, so that $\\Xi(s)G(s)$ becomes an integral of $(w+\\Sigma x)^sH(s)$. Exchange the two integrals over the compact set $[-T,T]\\times[0,z]^n$, apply the hypothesis with $\\lambda=\\log((w+\\Sigma x)/|\\Delta|)$, and use $(w+\\Sigma x)^\\nu\\le(w+nz)^\\nu$.)",
+ "created_at": "2026-12-30T08:34:36.43101+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_knu`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "f26945f0-ad18-500c-a4c7-08e507b13065",
+ "theorem_name": "LarsenShiftedCarmichael.thm_ab_compat",
+ "theorem_title": "$(a,b)$-Carmichael numbers in every $(a,b)$-compatible progression: more than $x^{1/108-\\varepsilon}$ up to $x$, for $a=\\pm1$ and every odd $b$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem thm_ab_compat (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : Odd b) (m : ℕ) (hm : 0 < m) (r : ℤ)\n    (hr : IsABCompatible a b r m) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → x ^ ((1 : ℝ) / 108 - ε) < (abCountAP a b r m x : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$ and an odd integer $b$, and let $r\\bmod m$ ($m\\ge1$) be $(a,b)$-compatible, with $g=(r,m)$ ($g=m$ for $r=0$), $\\lambda=\\lambda_a(g)=\\operatorname{lcm}\\{p-a:p\\mid g\\text{ prime}\\}$ ($\\lambda_a(1)=2$), $m'=m/g$ and $r'=r/g$: (C1) $g$ is odd and squarefree and $(g,b)=(g,\\lambda)=(b,\\lambda)=1$; (C2) $(\\lambda,m)\\mid r-b$; (C3) writing N4 for \"$4\\mid m$ and $r\\not\\equiv b\\pmod 4$\" and N3 for \"$3\\mid b$, or $3\\mid m$ and $r\\not\\equiv b\\pmod 3$\": for $a=-1$, N4 implies $r'\\equiv1\\pmod 4$, and N3 with $3\\mid m'$ implies $r'\\equiv1\\pmod 3$; for $a=1$, N4, N3 and $3\\mid m'$ together imply $r'\\equiv\\pm1\\pmod{12}$. For every $\\varepsilon>0$ there is $x_0$ such that for every $x\\ge x_0$ $$\\#\\{n\\le x:\\ n\\text{ an }(a,b)\\text{-Carmichael number},\\ \\gcd(n,2b)=1,\\ n\\equiv r\\ (\\mathrm{mod}\\ m)\\}>x^{1/108-\\varepsilon}$$ At $m=1$ this is Theorem 1.3 for every odd $b$; at $(a,b)=(1,1)$ it is Theorem 1.8, and at $(-1,-1)$ the count of Lucas–Carmichael numbers in every LC compatible progression.\n\n**Formalization Note** $(a,b)$-Carmichael numbers are `ABCarmichael.IsABCarmichael a b`; $(a,b)$-compatibility is `IsABCompatible` of the bundle `Def_LarsenShiftedCarmichaelAB` (N4, N3 are `ABN4`, `ABN3`), with $\\lambda_a$ the mission's `lambdaA a`; the count is `abCountAP a b r m x` (with $\\gcd(n,2b)=1$).",
+ "created_at": "2026-12-31T02:22:09.253272+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelAB",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the theorem on every $(a,b)$-compatible progression, part of the extension of Theorems 1.3, 1.6 and 1.8 to every progression that the local conditions allow, for $a=\\pm1$ and every odd $b$.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

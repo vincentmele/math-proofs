@@ -1,0 +1,15 @@
+{
+ "id": "ad17acc2-aefb-410a-99f0-3adb0fefadc3",
+ "theorem_id": "e3573f09-4f14-5b1c-b31e-fc448b3e3d8c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:43:50.022703+00:00",
+ "updated_at": "2026-12-31T13:16:24.213072+00:00",
+ "accepted_at": "2026-12-31T02:45:56.415748+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Adding one large prime $p$ to the gcd of a progression: $r_1\\equiv r\\pmod m$, $r_1\\equiv0\\pmod p$.\n\n**Steps.** (1) $r_1$ by the Chinese remainder theorem ($p\\nmid m$ as $p>m$). (2) $\\gcd(r_1,pm)=\\gcd(r_1,p)\\gcd(r_1,m)=pg$. (3) $\\lambda_a(pg)=\\operatorname{lcm}(\\lambda_a(g),|p-a|)$ (the primes of $pg$ are those of $g$ and $p$). (4) (C1): $pg$ is odd and squarefree; $p\\nmid b$ since $p>|b|$; $p$ is prime to $\\lambda_a(g)$ since every $|\\ell-a|\\le m+1<p$, and to $|p-a|$; $g$ and $b$ are prime to $|p-a|$ by hypothesis. (5) (C2): since $p$ is prime to the new $\\lambda$, $\\gcd(\\lambda_a(pg),pm)=\\gcd(\\lambda_a(pg),m)=\\operatorname{lcm}(\\gcd(\\lambda_a(g),m),\\gcd(|p-a|,m))$, which divides $r-b$, and $m\\mid r_1-r$.\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_extend",
+ "has_solution": true
+}

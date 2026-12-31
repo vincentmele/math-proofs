@@ -1,0 +1,21 @@
+{
+ "theorem_id": "880aa8d2-baca-5a93-8e9e-3b87ceb256f8",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_4_residues",
+ "theorem_title": "Lemma 9.4: a class $a\\bmod q$ with integers $\\equiv\\pm1\\pmod{12}$ is a product of two or three units $\\equiv3\\pmod4$, none $\\equiv1$ modulo an odd prime of $q$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_9_4_residues (q : ℕ) (hq : 0 < q) (a : ℤ) (ha : Int.gcd a q = 1)\n    (h12 : ∃ n : ℤ, n ≡ a [ZMOD q] ∧ (n ≡ 1 [ZMOD 12] ∨ n ≡ 11 [ZMOD 12])) :\n    ∃ k : ℕ, (k = 2 ∨ k = 3) ∧ ∃ as : Fin k → ℤ,\n      (∀ i, Int.gcd (as i) (Nat.lcm q 4) = 1 ∧ as i ≡ 3 [ZMOD 4] ∧\n        ∀ ℓ ∈ q.primeFactors, ℓ ≠ 2 → ¬ (ℓ : ℤ) ∣ as i - 1) ∧\n      (∏ i, as i) ≡ a [ZMOD q] := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\bmod q$ be a reduced residue class containing integers $\\equiv1$ or $11\\pmod{12}$, and put $Q=\\mathrm{lcm}(q,4)$. There are $k\\in\\{2,3\\}$ and units $a_1,\\dots,a_k$ modulo $Q$ with $a_i\\equiv3\\pmod4$ and $a_i\\not\\equiv1$ modulo every odd prime dividing $q$, and with $$a_1\\cdots a_k\\equiv a\\pmod q.$$\n\n**Formalization Note** The units are integers prime to $Q$; $q\\ge1$.",
+ "created_at": "2026-12-29T18:23:07.879879+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 9.4 (Larsen, p. 51, with the condition modulo 4).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

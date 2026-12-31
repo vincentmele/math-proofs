@@ -1,0 +1,15 @@
+{
+ "id": "eff65df1-271e-4570-9c3b-f4152dcedae3",
+ "theorem_id": "33ce6dc9-dbd0-5087-b931-cbd101b97a3a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T04:37:39.370497+00:00",
+ "updated_at": "2026-12-31T13:20:18.839791+00:00",
+ "accepted_at": "2026-12-30T04:39:10.214491+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nFor every integer $j\\ge0$ and real $Q\\ge1$, with $\\omega(q)$ the number of distinct prime factors of $q$,\n$$\\sum_{\\substack{1\\le q\\le Q\\\\ q\\text{ squarefree}}} j^{\\omega(q)}\\le Q\\,(1+\\log Q)^j .$$\n\n## Idea\n\nFor squarefree $q$, $j^{\\omega(q)}$ is the number of ways to write $q$ as an ordered product of $j$ factors. Summing $j^{\\omega(q)}/q$ therefore gives at most the $j$-th power of the harmonic sum. Write $F_j(n)=j^{\\omega(n)}$ for squarefree $n$ and $F_j(n)=0$ otherwise, $N=\\lfloor Q\\rfloor$, $H_N=\\sum_{n\\le N}1/n$ and $S_j(N)=\\sum_{n\\le N}F_j(n)/n$.\n\n## Steps\n\n1. **Divisor identity.** For squarefree $n$, the map $T\\mapsto\\prod_{p\\in T}p$ is injective on the subsets $T$ of the prime factors of $n$, with values among the divisors of $n$. Hence\n$$(j+1)^{\\omega(n)}=\\sum_{T}j^{|T|}\\le\\sum_{d\\mid n}j^{\\omega(d)},$$\nand every divisor of $n$ is squarefree.\n2. **Pointwise convolution bound.** For $n\\ge1$,\n$$\\frac{F_{j+1}(n)}n\\le\\sum_{de=n}\\frac{F_j(d)}d\\cdot\\frac1e .$$\n3. **Convolution of partial sums.** For nonnegative $g,h$,\n$$\\sum_{n\\le N}\\sum_{de=n}g(d)h(e)\\le\\Bigl(\\sum_{d\\le N}g(d)\\Bigr)\\Bigl(\\sum_{e\\le N}h(e)\\Bigr),$$\nsince the pairs with $de\\le N$ are among the pairs with $d,e\\le N$.\n4. **Induction on $j$.** Steps 2 and 3 give $S_{j+1}(N)\\le S_j(N)H_N$. The base case is $S_0(N)\\le1$, since $F_0(n)$ is $1$ at $n=1$ and $0$ otherwise. So $S_j(N)\\le H_N^j$.\n5. **Conclusion.** The sum is $\\sum_{q\\le N}F_j(q)\\le N\\,S_j(N)\\le Q\\,H_N^j$, and $H_N\\le1+\\log N\\le1+\\log Q$.\n\n**Credit.** An elementary divisor-sum bound used for the diagonal term of the large sieve in the proof of a non-concentration estimate for characters in V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246n_tau_sum",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "c77ca09e-4e4e-59f0-9165-179acd4906e4",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_amplify",
+ "theorem_title": "Amplification: products of families of concentrated local characters with disjoint supports",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246n_amplify (s n w : ℕ) (hn : 0 < n) (X D : ℝ) (hnD : 4 * (n : ℝ) ≤ D)\n    (P : Finset ℕ) (S : ((ℓ : ℕ) → DirichletCharacter ℂ ℓ) → Finset ℕ)\n    (𝒴 : Finset ((ℓ : ℕ) → DirichletCharacter ℂ ℓ))\n    (h𝒴 : ∀ ψ ∈ 𝒴, (∀ ℓ ∈ S ψ, ℓ.Prime ∧ ψ ℓ ≠ 1 ∧ ψ ℓ ^ s = 1 ∧ ∀ p ∈ P, ¬ ℓ ∣ p) ∧\n      (∀ ℓ ∉ S ψ, ψ ℓ = 1) ∧ (S ψ).card ≤ w ∧ ((∏ ℓ ∈ S ψ, ℓ : ℕ) : ℝ) < 2 * X ∧\n      ∃ z : ℂ, D * ((P.filter fun p => ∏ ℓ ∈ S ψ, ψ ℓ (p : ZMod ℓ) ≠ z).card : ℝ) < P.card)\n    (hcross : ∀ ℓ : ℕ, 2 * n * w * (𝒴.filter fun ψ => ℓ ∈ S ψ).card ≤ 𝒴.card) :\n    ∃ Z : Finset ((ℓ : ℕ) → DirichletCharacter ℂ ℓ),\n      ((𝒴.card : ℝ) / 2) ^ n ≤ (Z.card : ℝ) * (n : ℝ) ^ (n * w) ∧\n      ∀ Ψ ∈ Z, ∃ T : Finset ℕ, (∀ ℓ ∈ T, ℓ.Prime ∧ Ψ ℓ ≠ 1 ∧ Ψ ℓ ^ s = 1) ∧ (∀ ℓ ∉ T, Ψ ℓ = 1) ∧\n        ((∏ ℓ ∈ T, ℓ : ℕ) : ℝ) ≤ (2 * X) ^ n ∧\n        (P.card : ℝ) ≤ 2 * ‖∑ p ∈ P, ∏ ℓ ∈ T, Ψ ℓ (p : ZMod ℓ)‖ := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $s,w\\ge0$ and $n\\ge1$ be integers, $X,D$ real with $D\\ge 4n$, $P$ a finite set of integers, and $\\mathcal Y$ a finite set of families $\\psi=(\\psi_\\ell)_\\ell$ of Dirichlet characters ($\\psi_\\ell$ modulo $\\ell$) with finite sets $S(\\psi)$ attached, such that for every $\\psi\\in\\mathcal Y$: every $\\ell\\in S(\\psi)$ is a prime dividing no element of $P$, with $\\psi_\\ell\\ne1$ and $\\psi_\\ell^s=1$; $\\psi_\\ell=1$ for $\\ell\\notin S(\\psi)$; $|S(\\psi)|\\le w$; $\\prod_{\\ell\\in S(\\psi)}\\ell<2X$; and for some $z\\in\\mathbb C$, $D\\cdot\\#\\{p\\in P:\\prod_{\\ell\\in S(\\psi)}\\psi_\\ell(p)\\ne z\\}<|P|$. Suppose that $2nw\\cdot\\#\\{\\psi\\in\\mathcal Y:\\ell\\in S(\\psi)\\}\\le|\\mathcal Y|$ for every $\\ell$. Then there is a finite set $\\mathcal Z$ of families with\n$$\\Bigl(\\frac{|\\mathcal Y|}{2}\\Bigr)^{n}\\le |\\mathcal Z|\\,n^{nw},$$\neach $\\Psi\\in\\mathcal Z$ having a set $T$ of primes with $\\Psi_\\ell\\ne1$ and $\\Psi_\\ell^s=1$ for $\\ell\\in T$, $\\Psi_\\ell=1$ for $\\ell\\notin T$, $\\prod_{\\ell\\in T}\\ell\\le(2X)^n$, and $|P|\\le 2\\,\\bigl|\\sum_{p\\in P}\\prod_{\\ell\\in T}\\Psi_\\ell(p)\\bigr|$. (The products of $n$ elements of $\\mathcal Y$ with pairwise disjoint supports.)",
+ "created_at": "2026-12-30T04:19:48.665113+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

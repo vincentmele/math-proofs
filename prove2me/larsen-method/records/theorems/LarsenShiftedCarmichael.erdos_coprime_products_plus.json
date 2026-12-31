@@ -1,0 +1,20 @@
+{
+ "theorem_id": "36787dc1-f0f3-5cb1-80d6-c69d231015c6",
+ "theorem_name": "LarsenShiftedCarmichael.erdos_coprime_products_plus",
+ "theorem_title": "Erdős's construction for $p+1$: odd squarefree $Q$ prime to $\\prod_{p\\mid Q}(p+1)$ with $\\varphi(Q)/Q$ arbitrarily small",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem erdos_coprime_products_plus (ε : ℝ) (hε : 0 < ε) :\n    ∃ Q : ℕ, Odd Q ∧ Squarefree Q ∧ Nat.Coprime Q (∏ p ∈ Q.primeFactors, (p + 1)) ∧\n      (Nat.totient Q : ℝ) / Q < ε := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For every $\\varepsilon>0$ there is an odd squarefree integer $Q$ with $$\\gcd\\Bigl(Q,\\prod_{p\\mid Q}(p+1)\\Bigr)=1$$ (that is, no prime factor of $Q$ divides $q+1$ for a prime $q\\mid Q$) and $\\varphi(Q)/Q<\\varepsilon$. This is the analogue, with $q+1$ in place of $q-1$, of Erdős's construction used for Corollary 1.9 (b) (`erdos_coprime_products`).",
+ "created_at": "2026-12-30T22:22:06.428281+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the analogue for $p+1$ of Erdős's construction, in the proof of the analogue of Corollary 1.9 (b) for Lucas–Carmichael numbers.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

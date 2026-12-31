@@ -1,0 +1,20 @@
+{
+ "theorem_id": "9c6c8c46-3345-595c-836d-e33b2e1fa56a",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_dm",
+ "theorem_title": "The two overlap sums of the random construction",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246r_dm (y Y : ℝ) (hy : 1 ≤ y) (hY : 1 ≤ Y) (ℓ k : ℕ) (hℓ : ℓ ≤ 6) (hk : 1 ≤ k)\n    (Q₀ : Finset ℕ)\n    (hQ : ∀ q ∈ Q₀, Odd q ∧ 3 ≤ q ∧ (q : ℝ) ≤ y ∧ Squarefree ((q - 1) / 2) ∧\n      ((q - 1) / 2).primeFactors.card = ℓ)\n    (hbig : ∀ q ∈ Q₀, ∀ p ∈ ((q - 1) / 2).primeFactors, Y ≤ (p : ℝ)) :\n    (∀ q ∈ Q₀, ∑ q' ∈ Q₀.filter (fun q' => q' ≠ q ∧\n        ¬ Disjoint ((q - 1) / 2).primeFactors ((q' - 1) / 2).primeFactors),\n        ∏ a ∈ ((q' - 1) / 2).primeFactors \\ ((q - 1) / 2).primeFactors, (Y / a) ≤\n      2 ^ ℓ * (Y ^ (ℓ - 1) * (1 + Real.log y))) ∧\n    (∀ p ∈ Q₀.biUnion (fun q => ((q - 1) / 2).primeFactors),\n      ∀ C ⊆ Q₀.biUnion (fun q => ((q - 1) / 2).primeFactors), C.card ≤ (k - 1) * (ℓ + 1) →\n        ∑ q ∈ Q₀.filter (fun q => p ∈ ((q - 1) / 2).primeFactors),\n          ∏ a ∈ ((q - 1) / 2).primeFactors \\ C, (Y / a) ≤\n        (7 * (k : ℝ)) ^ 6 * (Y ^ (ℓ - 1) * (1 + Real.log y))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The two overlap sums.** Let $1\\le y$, $1\\le Y$, $\\ell\\le6$, $k\\ge1$, and let $\\mathcal Q_0$ be a finite set of odd $q$ with $3\\le q\\le y$ such that $m_q=(q-1)/2$ is squarefree with $\\ell$ prime factors, each at least $Y$. Write $A_q$ for the set of prime factors of $m_q$ and $U=\\bigcup_qA_q$. Then\n(D) for every $q\\in\\mathcal Q_0$: $\\displaystyle\\sum_{q'\\ne q,\\ A_q\\cap A_{q'}\\ne\\emptyset}\\ \\prod_{a\\in A_{q'}\\setminus A_q}\\frac Ya\\le2^\\ell\\,Y^{\\ell-1}(1+\\log y)$;\n(M) for every $p\\in U$ and every $C\\subseteq U$ with $|C|\\le(k-1)(\\ell+1)$: $\\displaystyle\\sum_{q:\\ p\\in A_q}\\ \\prod_{a\\in A_q\\setminus C}\\frac Ya\\le(7k)^6\\,Y^{\\ell-1}(1+\\log y)$.",
+ "created_at": "2026-12-30T00:51:59.132481+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_qrand`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

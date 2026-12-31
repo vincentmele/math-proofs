@@ -1,0 +1,20 @@
+{
+ "theorem_id": "c58e93d8-cfb0-5e0c-a8e6-7e495286b007",
+ "theorem_name": "LarsenShiftedCarmichael.p246k_ap_sieve_minus",
+ "theorem_title": "A weighted sieve on primes $dk-1$ in a progression with exact local densities",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246k_ap_sieve_minus (d r : ℕ) (b : ℤ) (x z : ℝ) (hd : 0 < d) (hdev : Even d) (hr : 0 < r)\n    (hcop : Int.gcd (b * d - 1) r = 1) (hbr : Int.gcd b r = 1) :\n    ∃ S : BoundingSieve,\n      (∀ p ∈ S.prodPrimes.primeFactors, (p : ℝ) < z) ∧\n      (∀ p : ℕ, p.Prime → p ∣ S.prodPrimes →\n        S.nu p ≤ 1 / (p : ℝ) + 2 / (p : ℝ) ^ 2 ∧ S.nu p ≤ 1 / 2) ∧\n      S.totalMass = (Nat.primeCounting ⌊(d : ℝ) * x⌋₊ : ℝ) / (Nat.totient (d * r) : ℝ) ∧\n      (∀ e ∈ S.prodPrimes.divisors, |S.rem e| ≤ apError ((d : ℝ) * x) (d * r * e)) ∧\n      S.siftedSum ≤\n        ({k : ℕ | 1 ≤ k ∧ (k : ℝ) ≤ x ∧ (k : ℤ) ≡ b [ZMOD r] ∧ (d * k - 1).Prime ∧\n          z ≤ (k.minFac : ℝ)}.ncard : ℝ) + 2 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $d$ be even, $r\\ge1$, $b\\in\\mathbb Z$ with $\\gcd(bd-1,r)=\\gcd(b,r)=1$, and $x,z$ real. Consider the integers $k$ with $k\\equiv b\\pmod r$ and $dk-1$ a prime $\\le dx$ (these satisfy $k\\le x+1$), sifted by the primes $p<z$ not dividing $r$. There is a sieve problem (Mathlib's `BoundingSieve`: support these $k$, all weights $1$, total mass $\\pi(dx)/\\varphi(dr)$, density $\\nu(p)=\\varphi(dr)/\\varphi(drp)$) whose sifting primes are all $<z$, whose densities satisfy $\\nu(p)\\le1/p+2/p^2$ and $\\nu(p)\\le 1/2$, whose remainders satisfy $|R_e|\\le\\max_{(c,dre)=1}|\\pi(dx;dre,c)-\\pi(dx)/\\varphi(dre)|$, and whose sifted sum is at most $2+\\#\\{k\\le x:\\ k\\equiv b\\ (r),\\ dk-1\\text{ prime},\\ P^-(k)\\ge z\\}$ (the $2$ accounts for $k=1$ and for the one possible $k\\in(x,x+1]$).",
+ "created_at": "2026-12-29T21:06:58.708834+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_4_2_minus`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6cd56660-3834-42ee-a17a-dbf081c156ae",
+ "theorem_id": "f1c06194-8140-5f8a-85c9-f5ea94185f70",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:24:44.308478+00:00",
+ "updated_at": "2026-12-31T13:14:38.983591+00:00",
+ "accepted_at": "2026-12-29T21:25:53.161991+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $N$ be odd and squarefree, $2w<\\omega(N)$, every prime factor of $N$ at most $P$ ($P>1$), $q\\ge1$, $L\\ge1$, and $\\mathcal D=\\{d\\mid N:\\omega(d)=w\\}$. Then\n$$\\#\\{d\\in\\mathcal D:(q,2d)>2q/L\\}\\le L\\,\\#\\mathcal D\\,(1/2)^{\\log(q/L)/\\log P}.$$\n\n**Idea.** If $(q,2d)>2q/L$, then $g=(q,d)$ is a large divisor of $m=(q,N)$, and few divisors of $N$ contain a given large $g$.\n\n**Steps.** (1) $(q,2d)\\mid 2(q,d)$, so $g=(q,d)>q/L$, and $g\\mid m$. (2) The divisors $g\\mid m$ with $g>q/L$ number at most $L$: the map $g\\mapsto m/g$ is injective into the integers in $[1,L)$, since $m\\le q$. (3) $g$ is squarefree with prime factors at most $P$, so $g\\le P^{\\omega(g)}$ and $\\omega(g)\\ge\\log g/\\log P>\\log(q/L)/\\log P$. (4) By `LarsenShiftedCarmichael.p246v_divdensity`, at most $2^{-\\omega(g)}\\#\\mathcal D\\le(1/2)^{\\log(q/L)/\\log P}\\#\\mathcal D$ elements of $\\mathcal D$ are multiples of a given $g$; sum over the at most $L$ values of $g$.\n\n**Credit.** This is the estimate for $D(q_1)$ in the proof of Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, pp. 15–16 (here with the cruder count $L$ for the number of $g$), used in the proof of Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. It imports `LarsenShiftedCarmichael.p246v_divdensity`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_badcount",
+ "has_solution": true
+}

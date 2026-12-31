@@ -1,0 +1,15 @@
+{
+ "id": "a8ff2257-9082-4269-858e-0c2fa191a9d4",
+ "theorem_id": "b2e25225-981a-5bf4-b02d-54719987f302",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:31:32.65991+00:00",
+ "updated_at": "2026-12-31T13:02:31.617773+00:00",
+ "accepted_at": "2026-12-28T01:33:54.505654+00:00",
+ "vote_count": 0,
+ "explanation": "## Lemma 5.4 (large sieve inequality) from Hypothesis 5.3\n\n**Statement.** Let $a=\\pm1$, $b\\in E$, $T\\ge0$, and assume Hypothesis 5.3 for $(a,b,T)$ in the bound form of the definition `HypothesisLS` (the $\\limsup$ written as: for every $\\varepsilon>0$ the mean is at most $1/|P_2(n_2)|+\\varepsilon$ for all large admissible $n_3$). Then there is $N_0$ such that for every $n_2\\ge N_0$ there is $N_3$ with, for all $n_3\\ge N_3$,\n$$\\sum_{p\\in P_3(n_3)}\\ \\sum_{\\substack{\\chi\\bmod\\frac{p-a}2,\\ \\chi\\ne\\chi_0\\\\ \\chi^{2^T}=\\chi_0}}\\Bigl|\\sum_{p_2\\in P_2(n_2)}\\chi(p_2)\\Bigr|^2\\le(2^{100T}+1)\\,|P_3(n_3)|\\,|P_2(n_2)|.$$\n\n**Idea.** Expand the square; the diagonal $p_2=p_2'$ contributes at most the number of characters, the off-diagonal pairs are controlled by the hypothesis.\n\n**Steps.** (1) For $n_3$ large (at least $(2n_2+3)^{100}$) every $p_2\\in P_2(n_2)$ is a unit modulo $q=\\frac{p-a}2$ for $p\\in P_3(n_3)$, because the prime factors of $q$ are at least $n_3^{1/100}>2n_2>p_2$, and $q$ is odd with at most $100$ prime factors (child `p246c_shift_data`). (2) For a character $\\chi$ with $\\chi^{2^T}=\\chi_0$ and a unit $y$, $\\chi(y^{-1})=\\overline{\\chi(y)}$, so $|\\sum_{p_2}\\chi(p_2)|^2=\\sum_{p_2,p_2'}\\chi(p_2p_2'^{-1})$. (3) The diagonal terms equal $1$ each; the number of characters modulo $q$ with $\\chi^{2^T}=\\chi_0$ is at most $2^{T\\omega(q)}\\le2^{100T}$ (child `p246c_card_chars`), so the diagonal contributes at most $2^{100T}|P_3||P_2|$. (4) For the $m(m-1)$ ordered pairs $p_2\\ne p_2'$, $m=|P_2(n_2)|$, apply the hypothesis with $\\varepsilon=1/m^2$; take $N_3$ the maximum of the finitely many thresholds. The off-diagonal total is at most $m(m-1)(1/m+1/m^2)|P_3|\\le m|P_3|$. (5) Add. If $P_3(n_3)=\\emptyset$ both sides are $0$.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 5.4 and its proof in Appendix B, which adapts the proof of Lemma 18 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, to the shift $p\\mapsto(p-a)/2$. Hypothesis 5.3 itself is not proved and is used only as the hypothesis `hLS`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_5_4_large_sieve",
+ "has_solution": true
+}

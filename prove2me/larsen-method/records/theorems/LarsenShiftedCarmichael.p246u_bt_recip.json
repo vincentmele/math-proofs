@@ -1,0 +1,20 @@
+{
+ "theorem_id": "2fcb7e6d-097c-5b86-8267-4759e8083902",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_bt_recip",
+ "theorem_title": "Reciprocals of primes 1 modulo r, from the Brun-Titchmarsh inequality",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246u_bt_recip :\n    ∃ C : ℝ, 0 < C ∧ ∀ (r : ℕ) (A B : ℝ), 1 ≤ r → 2 * (r : ℝ) ≤ A → A ≤ B →\n      ∑ ℓ ∈ (Finset.Icc 1 ⌊B⌋₊).filter (fun ℓ : ℕ => ℓ.Prime ∧ A < (ℓ : ℝ) ∧ ℓ ≡ 1 [MOD r]), (1 : ℝ) / ℓ ≤\n        C * (Real.log (B / A) + 1) / (Nat.totient r * Real.log (A / r)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There is $C>0$ such that for all integers $r\\ge1$ and reals $A,B$ with $2r\\le A\\le B$,\n$$\\sum_{\\substack{A<\\ell\\le B\\ \\text{prime}\\\\ \\ell\\equiv1\\ (\\mathrm{mod}\\ r)}}\\frac1\\ell\\le\\frac{C\\,(\\log(B/A)+1)}{\\varphi(r)\\log(A/r)} .$$",
+ "created_at": "2026-12-30T02:12:28.589855+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_badr`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

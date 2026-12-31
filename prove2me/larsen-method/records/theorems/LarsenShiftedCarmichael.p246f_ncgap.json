@@ -1,0 +1,20 @@
+{
+ "theorem_id": "851a6b7b-6192-5994-a37a-426ccfefaab6",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_ncgap",
+ "theorem_title": "Non-concentration up to R_2 from non-concentration up to R_1 and the excluded window",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246f_ncgap (k : ℕ) (hk : 0 < k) (hk4 : k % 4 = 2) (R₁ R₂ : ℝ)\n    (hbig : ∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ k / 2 → R₂ ≤ (ℓ : ℝ))\n    (hgap : ∀ ℓ ∈ k.primeFactors, ℓ ≠ 2 → ∀ r : ℕ, r.Prime → R₁ ≤ (r : ℝ) → (r : ℝ) ≤ R₂ → ¬ r ∣ ℓ - 1)\n    (C : Finset ℕ) (D : ℝ)\n    (hNC : ∀ r : ℕ, r.Prime → 3 ≤ r → (r : ℝ) < R₁ → ∀ χ : DirichletCharacter ℂ k, χ ≠ 1 → χ ^ r = 1 →\n      ∀ z : ℂ, (C.card : ℝ) ≤ D * ((C.filter fun p : ℕ => χ (p : ZMod k) ≠ z).card : ℝ)) :\n    ∀ s : ℕ, s.Prime → 3 ≤ s → (s : ℝ) < R₂ → ∀ χ : DirichletCharacter ℂ k, χ ≠ 1 → χ ^ s = 1 →\n      ∀ z : ℂ, (C.card : ℝ) ≤ D * ((C.filter fun p : ℕ => χ (p : ZMod k) ≠ z).card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Closing the window $[R_1,R_2]$.** Let $k\\equiv2\\pmod4$, $R_1,R_2\\in\\mathbb R$, every prime factor of $k/2$ at least $R_2$, and for every odd prime $\\ell\\mid k$ no prime $r\\in[R_1,R_2]$ divides $\\ell-1$. Let $C$ be a finite set and $D\\in\\mathbb R$, and suppose that for every prime $3\\le r<R_1$, every Dirichlet character $\\chi\\ne1$ mod $k$ with $\\chi^r=1$ and every $z\\in\\mathbb C$, $|C|\\le D\\,\\#\\{p\\in C:\\chi(p)\\ne z\\}$. Then the same holds for every prime $3\\le s<R_2$.",
+ "created_at": "2026-12-30T04:57:04.441653+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_stage2`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

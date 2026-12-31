@@ -1,0 +1,15 @@
+{
+ "id": "b6716e8b-1aa2-47fa-aa0a-5f68ee5cb759",
+ "theorem_id": "00199f64-a7e2-5877-b0d2-5c2459bd6b47",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T04:35:15.845874+00:00",
+ "updated_at": "2026-12-31T13:17:05.644607+00:00",
+ "accepted_at": "2026-12-30T04:37:25.704661+00:00",
+ "vote_count": 0,
+ "explanation": "## Statement\n\nLet $M(y)=\\sum_{d\\le y}\\mu(d)$ and $m(y)=\\sum_{d\\le y}\\mu(d)/d$. If $|M(y)|\\le A\\,y\\,e^{-c\\sqrt{\\log y}}$ for all $y\\ge 2$, with $A,c>0$, then\n$$|m(y)|\\le (2+4A)\\,e^{-(c/4)\\sqrt{\\log y}}\\qquad(y\\ge 2).$$\n\n## Idea\n\nThe bound for $m$ does not follow from the bound for $M$ by partial summation alone, because that needs $\\sum_n\\mu(n)/n=0$. The proof uses the identity $\\sum_{n\\le x}\\mu(n)\\lfloor x/n\\rfloor=1$ ($x\\ge1$) at a dilated point $x=KN$. This leaves only Mertens sums at points $\\ge N$, where the hypothesis applies.\n\n## Steps\n\n1. **The identity.** $\\sum_{n\\le x}\\mu(n)\\lfloor x/n\\rfloor=\\sum_{n\\le x}(\\mu*1)(n)=1$, by $\\mu*1=\\varepsilon$.\n2. **Split at $N$.** Let $N=\\lfloor y\\rfloor\\ge2$ and $K\\ge1$ an integer. For $N<n\\le KN$ we have $\\lfloor KN/n\\rfloor=\\#\\{1\\le k\\le K-1: n\\le KN/k\\}$. Exchanging the sums gives\n$$1=\\sum_{n\\le N}\\mu(n)\\Big\\lfloor\\frac{KN}{n}\\Big\\rfloor+\\sum_{k=1}^{K-1}\\Big(M\\big(\\lfloor KN/k\\rfloor\\big)-M(N)\\Big).$$\n3. **Fractional parts.** Since $|\\mu|\\le1$, we have $\\bigl|KN\\,m(N)-\\sum_{n\\le N}\\mu(n)\\lfloor KN/n\\rfloor\\bigr|\\le N$.\n4. **The hypothesis.** It applies at $\\lfloor KN/k\\rfloor\\ge N\\ge2$ and at $N$. With $\\sum_{k<K}1/k\\le 1+\\log K$ this gives\n$$|m(N)|\\le\\frac1{KN}+\\frac1K+A(2+\\log K)\\,e^{-c\\sqrt{\\log N}}.$$\n5. **Choice of $K$.** Take $t=(c/2)\\sqrt{\\log N}$ and $K=\\lceil e^{t}\\rceil$. Then $1/K\\le e^{-t}$ and $\\log K\\le 1+t$. Since $(3+t)e^{-t}\\le4$, this gives $|m(N)|\\le(2+4A)e^{-t}$.\n6. **Back to $y$.** We have $y\\le 2N$, so $\\log y\\le 4\\log N$ and $(c/4)\\sqrt{\\log y}\\le t$. Finally $m(y)=m(N)$.\n\n**Credit.** The bound for the Mertens function in the hypothesis is the classical consequence of de la Vallée-Poussin's zero-free region. The derivation is a lemma in the proof of a non-concentration estimate for characters in V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246n_mvm",
+ "has_solution": true
+}

@@ -82,3 +82,11 @@ references:
         orcid: "https://orcid.org/0009-0003-1099-9225"
     year: 2026
     notes: "Manuscript, papers/2026-gk-correction/. The text is licensed CC BY 4.0. DOI 10.5281/zenodo.25820032. No Prove2Me mission."
+  - type: unpublished
+    title: "Larsen's method for (+-1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2026
+    notes: "Manuscript, papers/2026-larsen-method/. The text is licensed CC BY 4.0. DOI 10.5281/zenodo.25760189. Prove2Me mission b288e535-cea8-409d-83de-eaedfe5dfb53."

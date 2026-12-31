@@ -1,0 +1,20 @@
+{
+ "theorem_id": "5efdd669-9ffa-55b1-ab94-07ca249c8df8",
+ "theorem_name": "LarsenShiftedCarmichael.p246v_apchar",
+ "theorem_title": "One modulus: the prime-counting error through primitive characters",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246v_apchar (q : ℕ) (hq : 1 ≤ q) (X : ℝ) (hX : 1 ≤ X) :\n    apError X q ≤\n      2 * ((1 / (Nat.totient q : ℝ)) *\n          (∑ χ : DirichletCharacter ℂ q, ⨆ X' : Set.Icc (0 : ℝ) X, ‖psiPrime χ.primitiveCharacter X'‖) +\n        2 * Real.log q + 2 * Real.sqrt X * Real.log X) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For integers $q\\ge1$ and real $X\\ge1$, writing $\\chi^\\ast$ for the primitive character that induces a Dirichlet character $\\chi$ modulo $q$, and $\\psi'(X',\\chi)=\\psi(X',\\chi)-[\\chi=\\chi_0]X'$,\n$$\\max_{\\substack{0\\le c<q\\\\(c,q)=1}}\\Bigl|\\pi(X;q,c)-\\frac{\\pi(X)}{\\varphi(q)}\\Bigr|\\ \\le\\ 2\\Bigl(\\frac1{\\varphi(q)}\\sum_{\\chi\\bmod q}\\ \\sup_{0\\le X'\\le X}|\\psi'(X',\\chi^\\ast)|\\ +\\ 2\\log q\\ +\\ 2\\sqrt X\\log X\\Bigr).$$",
+ "created_at": "2026-12-29T21:16:31.251941+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246v_reduction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

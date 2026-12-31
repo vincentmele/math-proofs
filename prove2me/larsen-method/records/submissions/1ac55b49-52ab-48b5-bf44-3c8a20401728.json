@@ -1,0 +1,15 @@
+{
+ "id": "1ac55b49-52ab-48b5-bf44-3c8a20401728",
+ "theorem_id": "4c3f41eb-dc30-5afe-ab3b-6fc322fc8f89",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:24:50.800633+00:00",
+ "updated_at": "2026-12-31T13:12:43.455029+00:00",
+ "accepted_at": "2026-12-30T19:26:15.841042+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Dirichlet's theorem for a class modulo $\\operatorname{lcm}(q,4)\\cdot R$, with $R$ the product of the primes of $3g$ not dividing $\\operatorname{lcm}(q,4)$.\n\n**Steps.** (1) The pair $(a_1\\bmod\\operatorname{lcm}(q,4),\\ 1\\bmod R)$ is a unit modulo $\\operatorname{lcm}(q,4)R$. (2) Dirichlet gives a prime $p>N$ in this class; then $p\\equiv a_1$ modulo $\\operatorname{lcm}(q,4)$, so $p\\equiv1\\pmod4$, and $p\\equiv1\\pmod\\ell$ for each prime $\\ell\\mid R$. (3) $(p+1)/2$ is odd. A prime $\\ell$ dividing $(p+1)/2$ and $3qgp$ is odd; $\\ell\\mid p$ is impossible; $\\ell\\mid q$ would give $\\ell\\mid a_1+1$, excluded by hypothesis; and otherwise $\\ell\\mid3g$, $\\ell\\nmid\\operatorname{lcm}(q,4)$, so $\\ell\\mid R$ and $p\\equiv1\\pmod\\ell$ gives $\\ell\\nmid p+1$.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_prime",
+ "has_solution": true
+}

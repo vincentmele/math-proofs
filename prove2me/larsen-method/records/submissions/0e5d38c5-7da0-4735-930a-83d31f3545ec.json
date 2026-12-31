@@ -1,0 +1,15 @@
+{
+ "id": "0e5d38c5-7da0-4735-930a-83d31f3545ec",
+ "theorem_id": "d8fe9107-ce67-5ca2-a97c-8c03f9efa786",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:21:35.147482+00:00",
+ "updated_at": "2026-12-31T13:02:02.438977+00:00",
+ "accepted_at": "2026-12-28T01:22:29.248855+00:00",
+ "vote_count": 0,
+ "explanation": "# Lemma 7.5 (a lower-tail inequality of Janson type)\n\n**Statement.** Let $\\Gamma$ be finite, $(A_q)_{q\\in\\mathcal F}$ subsets of $\\Gamma$ with $|A_q|=\\ell$, each element of $\\Gamma$ in at most $D$ of them. Let $\\Gamma'$ be a uniformly random subset of $\\Gamma$, $X=\\#\\{q: A_q\\subset\\Gamma'\\}$ and $\\mu=2^{-\\ell}|\\mathcal F|$. Then $\\Pr(X\\le\\mu/2)\\le\\exp(-\\mu/(8\\ell D))$.\n\n**Idea.** The proof does not follow Janson's argument (Harris's inequality). It colours the intersection graph of the $A_q$ and averages the exponential moments of the colour classes (AM-GM), which is enough for the constant $\\frac18$.\n\n**Steps.** (Trivial cases $\\ell=0$ or $D=0$: the right side is $\\exp(0)=1$.)\n1. *Colouring.* Greedily (induction on the family) colour $\\mathcal F$ with $m=\\ell(D-1)+1\\le\\ell D$ colours so that sets meeting each other get different colours: a set meets at most $\\ell(D-1)$ earlier ones.\n2. *One class.* If $C$ is a colour class, the $A_q$ ($q\\in C$) are pairwise disjoint. Expanding $\\prod_{q\\in C}(1+cI_q)$ over subsets $T\\subseteq C$, and using $\\#\\{\\Gamma'\\subseteq\\Gamma: U\\subseteq\\Gamma'\\}=2^{|\\Gamma|-|U|}$ with $|U|=\\ell|T|$ for $U=\\bigcup_{q\\in T}A_q$, gives $\\sum_{\\Gamma'}\\prod_{q\\in C}(1+cI_q)=2^{|\\Gamma|}(1+c2^{-\\ell})^{|C|}$. With $c=e^{-1}-1$ and $e^{-I}=1+cI$ for $I\\in\\{0,1\\}$, and $1+x\\le e^x$: $\\sum_{\\Gamma'}e^{-X_C(\\Gamma')}\\le2^{|\\Gamma|}\\exp(-\\mu_C(1-e^{-1}))$ with $\\mu_C=|C|2^{-\\ell}$.\n3. *Averaging the classes.* Put $a_j=-X_j+\\mu_j(1-e^{-1})$, so $\\sum_{\\Gamma'}e^{a_j}\\le2^{|\\Gamma|}$ for each class $j<m$. Weighted AM-GM with weights $1/m$ (`Real.geom_mean_le_arith_mean_weighted`) gives $\\sum_{\\Gamma'}\\exp\\bigl(\\tfrac1m\\sum_ja_j\\bigr)\\le2^{|\\Gamma|}$, and $\\sum_ja_j=-X+\\mu(1-e^{-1})$.\n4. *Markov.* If $X\\le\\mu/2$ then $\\frac1m(-X+\\mu(1-e^{-1}))\\ge\\frac\\mu m(\\frac12-e^{-1})\\ge\\frac{\\mu}{8m}$ (as $e^{-1}\\le\\frac38$). So $\\#\\{X\\le\\mu/2\\}\\,e^{\\mu/(8m)}\\le2^{|\\Gamma|}$, i.e. the probability is at most $e^{-\\mu/(8m)}\\le e^{-\\mu/(8\\ell D)}$.\n\n**Credit.** Lemma 7.5 (Section 7.3) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which cites Janson's inequality (Janson, Łuczak and Ruciński, *Random Graphs*, Theorem 2.14, in the form of DeMarco and Kahn, Theorem 4.12); the colouring and averaging route here is different and needs no Harris inequality. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_7_5_janson",
+ "has_solution": true
+}

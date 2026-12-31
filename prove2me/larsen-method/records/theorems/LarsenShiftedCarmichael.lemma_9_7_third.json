@@ -1,0 +1,21 @@
+{
+ "theorem_id": "131d9c2c-a897-5170-a9ce-582a8a2c710d",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_7_third",
+ "theorem_title": "Lemma 9.7 (a third reduction): one $t\\equiv\\pm1\\pmod{12}$ for both conditions of (9.8), after at most one more prime",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_9_7_third (m : ℕ) (hm : 0 < m) (r : ℤ) (hr : IsCompatible r m)\n    (h1 : ∃ t : ℤ, PlusMinusOne12 t ∧ Mod12First r m t)\n    (h2 : ∃ t : ℤ, PlusMinusOne12 t ∧ Mod12Second r m t) :\n    (∃ t : ℤ, PlusMinusOne12 t ∧ Mod12First r m t ∧ Mod12Second r m t) ∨\n    ∃ p : ℕ, p.Prime ∧ m < p ∧ (p % 12 = 7 ∨ p % 12 = 5) ∧\n      ∃ r' : ℤ, r' ≡ r [ZMOD m] ∧ r' ≡ 0 [ZMOD p] ∧ IsCompatible r' (p * m) ∧\n        Int.gcd r' (p * m) = p * Int.gcd r m ∧ p * m / Int.gcd r' (p * m) = m / Int.gcd r m ∧\n        ∃ t : ℤ, PlusMinusOne12 t ∧ Mod12First r' (p * m) t ∧ Mod12Second r' (p * m) t := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $r\\bmod m$ be a compatible progression, $g=(r,m)$, $d_1=(m/g,12)$ and $d_2=(\\lambda(g),12)$, and suppose that each of the two conditions $$t\\equiv r/g\\pmod{d_1},\\qquad t\\equiv g^{-1}\\pmod{d_2}$$ alone is met by some $t\\in\\{1,11\\}$ modulo $12$. Then either one $t\\in\\{1,11\\}$ meets both, or there is a prime $p>m$ with $p\\equiv7$ or $p\\equiv5\\pmod{12}$ such that the progression $r'\\bmod pm$ given by $n\\equiv r\\pmod m$ and $n\\equiv0\\pmod p$ is compatible, has $g'=(r',pm)=pg$ and $pm/g'=m/g$, and meets both conditions, for $r'\\bmod pm$, with one $t\\in\\{1,11\\}$.\n\n**Formalization Note** The conditions are `Mod12First` and `Mod12Second` of the bundle V3; the progression $r'\\bmod pm$ is given by one representative $r'$.",
+ "created_at": "2026-12-29T18:25:28.325358+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 9.7 (proof in Section 9.3).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

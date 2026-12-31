@@ -1,0 +1,20 @@
+{
+ "theorem_id": "5df28c61-6e1b-55b9-823f-60490e3c5bbe",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_hyp_est",
+ "theorem_title": "Partial sums of (mu * a) * h from an ideal-count estimate and de la Vallee-Poussin bounds",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246n_hyp_est (s : ℕ) (hs : 1 ≤ s) (a b h f : ℕ → ℝ) (κ E H A A' c c' : ℝ)\n    (hκ : 0 ≤ κ) (hE : 0 ≤ E) (hA : 0 < A) (hA' : 0 < A') (hc : 0 < c) (hc' : 0 < c')\n    (ha0 : ∀ n, 1 ≤ n → 0 ≤ a n)\n    (ha1 : ∀ Y : ℝ, 1 ≤ Y → ∑ n ∈ Finset.Icc 1 ⌊Y⌋₊, a n / n ≤ (1 + Real.log Y) ^ s)\n    (hb : ∀ n, 1 ≤ n → b n = ∑ x ∈ n.divisorsAntidiagonal, ((ArithmeticFunction.moebius x.1 : ℤ) : ℝ) * a x.2)\n    (hb1 : ∀ Y : ℝ, 1 ≤ Y → ∑ n ∈ Finset.Icc 1 ⌊Y⌋₊, |b n| ≤ Y * (1 + Real.log Y) ^ s)\n    (hf : ∀ q, 1 ≤ q → f q = ∑ x ∈ q.divisorsAntidiagonal, b x.1 * h x.2)\n    (hI : ∀ Y : ℝ, 1 ≤ Y → |∑ n ∈ Finset.Icc 1 ⌊Y⌋₊, a n - κ * Y| ≤ E * Y ^ (1 - 2 / ((s : ℝ) + 1)))\n    (hh : ∀ N : ℕ, ∑ e ∈ Finset.Icc 1 N, |h e| * (e : ℝ) ^ (-(1 - 1 / ((s : ℝ) + 1))) ≤ H)\n    (hM : ∀ y : ℝ, 2 ≤ y → |∑ d ∈ Finset.Icc 1 ⌊y⌋₊, ((ArithmeticFunction.moebius d : ℤ) : ℝ)| ≤\n      A * y * Real.exp (-c * Real.sqrt (Real.log y)))\n    (hm : ∀ y : ℝ, 2 ≤ y → |∑ d ∈ Finset.Icc 1 ⌊y⌋₊, ((ArithmeticFunction.moebius d : ℤ) : ℝ) / d| ≤\n      A' * Real.exp (-c' * Real.sqrt (Real.log y)))\n    (Q : ℝ) (hQ : 16 ≤ Q) :\n    |∑ q ∈ Finset.Icc 1 ⌊Q⌋₊, f q| ≤\n      H * Q * ((κ * A' + 2 * A * (1 + Real.log Q) ^ s) * Real.exp (-(min c c' / 2) * Real.sqrt (Real.log Q)) +\n        ((s : ℝ) + 3) * E * Q ^ (-1 / ((s : ℝ) + 1)) + (1 + Real.log Q) ^ s * Q ^ (-1 / (2 * ((s : ℝ) + 1)))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $s\\ge1$, $\\sigma=1-\\frac1{s+1}$, and let $a,b,h,f:\\mathbb N\\to\\mathbb R$ and $\\kappa,E\\ge0$, $H$, $A,A',c,c'>0$ be such that, for $n,q\\ge1$ and real $Y\\ge1$, $y\\ge2$, $N\\ge0$:\n- $a(n)\\ge0$ and $\\sum_{n\\le Y}a(n)/n\\le(1+\\log Y)^s$;\n- $b=\\mu*a$, i.e. $b(n)=\\sum_{de=n}\\mu(d)a(e)$, and $\\sum_{n\\le Y}|b(n)|\\le Y(1+\\log Y)^s$;\n- $f=b*h$, i.e. $f(q)=\\sum_{de=q}b(d)h(e)$;\n- $\\bigl|\\sum_{n\\le Y}a(n)-\\kappa Y\\bigr|\\le E\\,Y^{1-2/(s+1)}$;\n- $\\sum_{e\\le N}|h(e)|e^{-\\sigma}\\le H$;\n- $|\\sum_{d\\le y}\\mu(d)|\\le A\\,y\\,e^{-c\\sqrt{\\log y}}$ and $|\\sum_{d\\le y}\\mu(d)/d|\\le A'e^{-c'\\sqrt{\\log y}}$.\n\nThen for every real $Q\\ge16$\n$$\\Bigl|\\sum_{1\\le q\\le Q}f(q)\\Bigr|\\le H\\,Q\\Bigl(\\bigl(\\kappa A'+2A(1+\\log Q)^s\\bigr)e^{-\\frac{\\min(c,c')}{2}\\sqrt{\\log Q}}+(s+3)E\\,Q^{-\\frac1{s+1}}+(1+\\log Q)^sQ^{-\\frac1{2(s+1)}}\\Bigr).$$",
+ "created_at": "2026-12-30T04:49:10.11251+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

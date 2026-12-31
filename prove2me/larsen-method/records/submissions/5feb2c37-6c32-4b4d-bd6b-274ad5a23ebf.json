@@ -1,0 +1,15 @@
+{
+ "id": "5feb2c37-6c32-4b4d-bd6b-274ad5a23ebf",
+ "theorem_id": "61468963-3d8a-5094-a061-30083d392dc5",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:21:00.132427+00:00",
+ "updated_at": "2026-12-31T13:14:16.945526+00:00",
+ "accepted_at": "2026-12-30T05:22:46.849484+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Fix $0<\\iota\\le\\frac1{1000}$ and $B_0\\in\\mathbb N$. For every large $y$, with $w=\\lfloor y^{\\theta'}\\rfloor$, $t=y^w$, $x=t^{1/(\\frac15-5\\iota)}$ and $\\theta'=\\frac16-2\\iota+\\iota(\\frac1{18}-3\\iota)$: $w\\ge1$, $B_0<x^\\iota$, $y<x^\\iota$, $1<x^\\iota$, $\\log x(\\log\\log x)^3<x^\\iota$, and $y^{\\theta+\\rho}\\log2/\\log^{20}y\\le y$ with $\\theta+\\rho=\\frac16-2\\iota+\\frac1{18}-3\\iota$.\n\n**Idea.** $\\log x$ is a bounded multiple of $w\\log y$, hence a large power of $y$ times a logarithm, while $x^\\iota=\\exp(\\iota\\log x)$ grows much faster than any power of $\\log x$.\n\n**Steps.** (1) Put $A=y^{\\theta'}$, $w=\\lfloor A\\rfloor\\ge A/2$ and $u=\\log x$. From the scale facts, $u\\in[5w\\log y,6w\\log y]$ and $x^\\iota=e^{\\iota u}$. (2) For large $y$, $A\\ge30+2/\\iota+120/\\iota^5+1$, so $\\iota w\\ge1$ (hence $w\\ge1$) and $\\iota u\\ge5\\iota w\\log y\\ge5\\log y>\\log y$; thus $y<x^\\iota$, and so $B_0<y<x^\\iota$ and $1<x^\\iota$ for large $y$. (3) Since $u>120/\\iota^5$, we get $u(\\log u)^3\\le u^4<(\\iota u)^5/5!\\le e^{\\iota u}=x^\\iota$. (4) The last inequality holds because $\\theta+\\rho\\le1$, $\\log^{20}y\\ge1$ and $\\log2<1$.\n\n**Credit.** These are numerical conditions of §6 (e) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (the sizes of $x^\\iota$ used in Lemma 4.6), following D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_sizes_x",
+ "has_solution": true
+}

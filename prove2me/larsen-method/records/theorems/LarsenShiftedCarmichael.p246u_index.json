@@ -1,0 +1,20 @@
+{
+ "theorem_id": "921bf0af-dc5c-5208-8941-3f19f95b018d",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_index",
+ "theorem_title": "Lemma 4.4: few dk + a lie in a subgroup of index p",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246u_index (M : ℕ) (hM : 0 < M) (D : Finset ℕ) (η : ℝ)\n    (hD : ∀ d ∈ D, Nat.Coprime d M)\n    (hequi : ∀ c : ℕ, Nat.Coprime c M →\n      ((D.filter fun d => d ≡ c [MOD M]).card : ℝ) ≤ (1 + η) * D.card / Nat.totient M)\n    (k : ℕ) (hk : Nat.Coprime k M) (σ : ℤ) (G : Subgroup (ZMod M)ˣ) (p : ℕ) (hp : 0 < p)\n    (hG : p ≤ G.index) :\n    ((D.filter fun d => ∃ u ∈ G, (u : ZMod M) = ((((d * k : ℕ) : ℤ) + σ : ℤ) : ZMod M)).card : ℝ) ≤\n      (1 + η) * D.card / p := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Lemma 4.4, abstract form.** Let $M\\ge1$, let $\\mathcal D$ be a finite set of positive integers prime to $M$, and let $\\eta$ be real with\n$$\\#\\{d\\in\\mathcal D:\\ d\\equiv c\\ (\\mathrm{mod}\\ M)\\}\\le\\frac{(1+\\eta)|\\mathcal D|}{\\varphi(M)}\\qquad\\text{for every }c\\text{ prime to }M .$$\nLet $k$ be prime to $M$, $\\sigma\\in\\mathbb Z$, and let $G$ be a subgroup of $(\\mathbb Z/M\\mathbb Z)^\\times$ of index at least $p\\ge1$. Then\n$$\\#\\{d\\in\\mathcal D:\\ dk+\\sigma\\bmod M\\in G\\}\\le\\frac{(1+\\eta)|\\mathcal D|}{p}.$$\n(Here \"$dk+\\sigma\\bmod M\\in G$\" means that the residue of $dk+\\sigma$ is a unit lying in $G$.)",
+ "created_at": "2026-12-30T02:09:12.450686+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_kstar`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "83e4be26-9264-57fc-8d5d-b23406e4ce0a",
+ "theorem_name": "LarsenShiftedCarmichael.p246o_rect",
+ "theorem_title": "Shifting the Perron contour for 1/ζ across a zero-free rectangle",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246o_rect (x σ₁ κ T : ℝ) (hx : 0 < x) (hσ₁ : 0 < σ₁) (hσ₁1 : σ₁ < 1) (hκ : 1 < κ)\n    (hT : 0 < T)\n    (hzf : ∀ s : ℂ, σ₁ ≤ s.re → s.re ≤ κ → |s.im| ≤ T → s ≠ 1 → riemannZeta s ≠ 0) :\n    Complex.I * (∫ t in (-T)..T, (x : ℂ) ^ ((κ : ℂ) + t * Complex.I) /\n        (((κ : ℂ) + t * Complex.I) * ((κ : ℂ) + t * Complex.I + 1) *\n          riemannZeta ((κ : ℂ) + t * Complex.I))) -\n      Complex.I * (∫ t in (-T)..T, (x : ℂ) ^ ((σ₁ : ℂ) + t * Complex.I) /\n        (((σ₁ : ℂ) + t * Complex.I) * ((σ₁ : ℂ) + t * Complex.I + 1) *\n          riemannZeta ((σ₁ : ℂ) + t * Complex.I))) =\n    (∫ u in σ₁..κ, (x : ℂ) ^ ((u : ℂ) + T * Complex.I) /\n        (((u : ℂ) + T * Complex.I) * ((u : ℂ) + T * Complex.I + 1) *\n          riemannZeta ((u : ℂ) + T * Complex.I))) -\n      ∫ u in σ₁..κ, (x : ℂ) ^ ((u : ℂ) - T * Complex.I) /\n        (((u : ℂ) - T * Complex.I) * ((u : ℂ) - T * Complex.I + 1) *\n          riemannZeta ((u : ℂ) - T * Complex.I)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $x>0$, $0<\\sigma_1<1<\\kappa$ and $T>0$ be real, and suppose that $\\zeta(s)\\ne0$ for every complex $s\\ne1$ with $\\sigma_1\\le\\operatorname{Re}s\\le\\kappa$ and $|\\operatorname{Im}s|\\le T$. Put $G(s)=x^{s}/\\bigl(s(s+1)\\zeta(s)\\bigr)$. Then\n$$i\\int_{-T}^{T}G(\\kappa+it)\\,dt\\;-\\;i\\int_{-T}^{T}G(\\sigma_1+it)\\,dt\\;=\\;\\int_{\\sigma_1}^{\\kappa}G(u+iT)\\,du\\;-\\;\\int_{\\sigma_1}^{\\kappa}G(u-iT)\\,du .$$\n(Cauchy's theorem on the rectangle $[\\sigma_1,\\kappa]\\times[-T,T]$: the pole of $\\zeta$ at $s=1$ is a zero of $1/\\zeta$, so $G$ extends holomorphically there.)",
+ "created_at": "2026-12-30T04:45:10.966527+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246o_mobius_bound`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

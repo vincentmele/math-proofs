@@ -1,0 +1,20 @@
+{
+ "theorem_id": "987af389-de1e-50d1-a61e-e6b5d55a3908",
+ "theorem_name": "LarsenShiftedCarmichael.cor_1_4",
+ "theorem_title": "Corollary 1.4: every odd $b\\notin E$, every $b\\in E$ with $|b|\\le1000$, and the parity criterion for $|b|\\le1000$ and $b\\notin E$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem cor_1_4 :\n    (∀ a b : ℤ, (a = 1 ∨ a = -1) → Odd b → ¬ InE b →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) < ABCarmichael.countPrimeTo a b (2 * b) x) ∧\n    (∀ a b : ℤ, (a = 1 ∨ a = -1) → InE b → |b| ≤ 1000 →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) < ABCarmichael.countPrimeTo a b (2 * b) x) ∧\n    (∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      x ^ ((1 : ℝ) / 108 - ε) < ABCarmichael.count 1 (-1) x ∧\n        x ^ ((1 : ℝ) / 108 - ε) < ABCarmichael.count (-1) (-1) x) ∧\n    (∀ a b : ℤ, (a = 1 ∨ a = -1) → (|b| ≤ 1000 ∨ ¬ InE b) →\n      ({n : ℕ | ABCarmichael.IsABCarmichael a b n ∧ Nat.Coprime n b.natAbs}.Infinite ↔ Odd b)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$, and let $E=\\{-s^2: s \\text{ odd}\\}\\cup\\{-3s^2: s\\text{ odd}\\}=\\{-1,-3,-9,-25,-27,-49,\\dots\\}$ (`InE`).\n\n(a) For every odd $b\\notin E$, the conclusion of Theorem 1.3 holds: for every $\\varepsilon>0$ and all large $x$, more than $x^{1/108-\\varepsilon}$ $(a,b)$-Carmichael numbers $n\\le x$ have $\\gcd(n,2b)=1$.\n\n(b) For every $b\\in E$ with $|b|\\le1000$, the conclusion of Theorem 1.3 holds. In particular, for every $\\varepsilon>0$ and all large $x$,\n$$\\#\\{n\\le x: n\\text{ squarefree composite},\\ p-1\\mid n+1\\ \\forall p\\mid n\\}>x^{1/108-\\varepsilon},$$\nand there are more than $x^{1/108-\\varepsilon}$ Lucas–Carmichael numbers ($(-1,-1)$-Carmichael numbers) up to $x$.\n\n(c) For every integer $b$ with $|b|\\le1000$, and for every $b\\notin E$, there are infinitely many $(a,b)$-Carmichael numbers prime to $b$ if and only if $b$ is odd.\n\n**Formalization Note** `ABCarmichael.IsABCarmichael a b n` (platform bundle `ABCarmichael`): $n>1$, $n$ squarefree and not prime, $n\\ne b$, and $p-a\\mid n-b$ in $\\mathbb Z$ for every prime $p\\mid n$. `ABCarmichael.countPrimeTo a b (2 * b) x` is the number of such $n\\le x$ with $\\gcd(n,2b)=1$. Real powers are `Real.rpow`. The counts in (b)'s particular cases are `ABCarmichael.count 1 (-1) x` and `ABCarmichael.count (-1) (-1) x`. \"Prime to $b$\" in (c) is `Nat.Coprime n b.natAbs`.",
+ "created_at": "2026-12-26T21:33:05.080511+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Corollary 1.4.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

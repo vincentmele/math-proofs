@@ -1,0 +1,15 @@
+{
+ "id": "93cb76d5-6434-474b-bbd3-db7e01833914",
+ "theorem_id": "68c8d924-df44-5d2e-970b-b335e489dcbf",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:22:46.965889+00:00",
+ "updated_at": "2026-12-31T13:15:43.587484+00:00",
+ "accepted_at": "2026-12-30T19:24:42.25055+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Choose the class $c$ modulo $W$ by the Chinese remainder theorem, adjusting the residue at $p_1$ so that the Jacobi symbol $\\left(\\frac{g p_1}{(c+1)/2}\\right)$ equals $1$.\n\n**Steps.** (1) $Q=\\operatorname{lcm}(q,8)$ and $W=Q\\prod_{\\ell\\in B}\\ell$, with $B$ consisting of $p_1$ and the primes of $g$ and of $L$ not dividing $Q$. (2) Residues: $c\\equiv a\\ (Q)$; at $p_1$ a free residue $x_1$ with $x_1\\not\\equiv0,-1$; at a prime of $L$ a residue $r$ with $r\\not\\equiv 0,-1$ and $\\left(\\frac r\\ell\\right)=\\left(\\frac g\\ell\\right)$ (the residue $1$ or a non-residue chosen away from $-1$); at the other primes of $g$ the residue $1$. (3) Then $\\gcd(c,W)=1$, $c\\equiv1\\pmod4$ and $\\gcd((c+1)/2,W/2)=1$. (4) Quadratic reciprocity gives $\\left(\\frac{g p_1}{n}\\right)=\\left(\\frac n{p_1}\\right)\\left(\\frac{gp_1}{n_0}\\right)$ for $n=(c+1)/2$ and $n_0$ the same quantity for the class with residue $1$ at $p_1$ (they agree modulo $4$ and modulo $g$). Choosing the residue of $n$ modulo $p_1$ with the right Legendre symbol, and $\\not\\equiv0,2^{-1}$ (possible since $p_1\\ge5$), makes the symbol equal to $1$.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_cls",
+ "has_solution": true
+}

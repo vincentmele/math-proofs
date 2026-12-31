@@ -1,0 +1,21 @@
+{
+ "theorem_id": "f19f9960-fdde-5aa4-a7e3-e8f01c3e6daa",
+ "theorem_name": "LarsenShiftedCarmichael.prop_5_2_table",
+ "theorem_title": "Proposition 5.2 (Table 1): an admissible multiplier for each $a=\\pm1$ and each $b\\in E$ with $|b|\\le1000$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem prop_5_2_table :\n    (∀ t ∈ multiplierTable, AdmissibleMultiplier t.1 t.2.1 t.2.2) ∧\n    (∀ a b : ℤ, (a = 1 ∨ a = -1) → InE b → |b| ≤ 1000 → ∃ P : ℕ, (a, b, P) ∈ multiplierTable) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Every triple $(a,b,P)$ of Table 1 has $P$ an admissible multiplier for $(a,b)$, and the table has a triple for each $a\\in\\{1,-1\\}$ and each $b\\in E$ with $|b|\\le1000$. For example $P=7\\cdot23$ for $(1,-1)$: $M_P=\\operatorname{lcm}(3,11)=33$ and\n$$bP^{-1}\\equiv-8\\equiv25\\pmod{33},$$\nof order $5$; and $P=5$ for $(-1,-1)$, with $M_P=3$ and $bP^{-1}\\equiv1$.\n\n**Formalization Note** Table 1 is the bundle's `multiplierTable` (a list of $50$ triples $(a,b,P)$); membership of $(a,b,P)$ is list membership.",
+ "created_at": "2026-12-27T00:34:49.397496+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "computation",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Proposition 5.2 and Table 1.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "477588a6-52e4-49d1-8bea-05a7d3305181",
+ "theorem_id": "4a2cd53f-1188-5580-aafc-f38cfa491df7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:55:40.700966+00:00",
+ "updated_at": "2026-12-31T13:13:42.497387+00:00",
+ "accepted_at": "2026-12-29T17:56:46.367462+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $A\\in\\mathbb N$ and $\\kappa>0$ there are $C,Y_0$ such that for $Y\\ge Y_0$ and $Q\\le Y^{1/2-\\kappa}$, $\\sum_{q\\le Q}\\max_{(c,q)=1}|\\pi(Y;q,c)-\\pi(Y)/\\varphi(q)|\\le CY/\\log^AY$ (in Lean `apError Y q`).\n\n**Idea.** Bombieri--Vinogradov bounds the same sum with $\\mathrm{li}(Y)/\\varphi(q)$ in place of $\\pi(Y)/\\varphi(q)$. By the triangle inequality the difference is at most $|\\pi(Y)-\\mathrm{li}(Y)|\\sum_{q\\le Q}1/\\varphi(q)$, small by the term $q=1$ and by a logarithmic-power bound for $\\sum1/\\varphi(q)$.\n\n**Steps.**\n1. Apply `ABCarmichael.bombieri_vinogradov` with exponent $A+2$, $x=Y$, $y_q=Y$, and for $q\\ge1$ the class $j_q$ that realises the maximum in `apError` (a finite maximum over a non-empty set; $j_q=1$ for $q=0$).\n2. Since $Q\\le Y^{1/2-\\kappa}\\le Y^{1/2}(\\log Y)^{-B}$ for large $Y$, the sum over $q\\le Q$ is at most the sum over the full range, by non-negativity.\n3. For each $q$, $\\mathrm{apError}(Y,q)\\le T_q+b_1/\\varphi(q)$ where $T_q$ is the Bombieri--Vinogradov term and $b_1=|\\pi(Y)-\\mathrm{li}(Y)|=T_1\\le\\sum_qT_q\\le C_1Y/\\log^{A+2}Y$.\n4. `p246m_invphi` gives $\\sum_{q\\le M}1/\\varphi(q)\\le3(1+\\log M)^2\\le12\\log^2Y$ (here $M\\le Y$ and $\\log Y\\ge1$). Hence the total is at most $C_1Y/\\log^{A+2}Y\\,(1+12\\log^2Y)\\le13C_1Y/\\log^AY$.\n\n**What the imported theorems say.** `ABCarmichael.bombieri_vinogradov` as in `p246m_pnt`; `p246m_invphi` is the child bound for $\\sum1/\\varphi(n)$.\n\n**Credit.** Bombieri--Vinogradov in this form is as used in the proof of Lemma 7 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as quoted in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 3.2 (the replacement of Lemma 7 of Larsen's paper). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246m_bvap",
+ "has_solution": true
+}

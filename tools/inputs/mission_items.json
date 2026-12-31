@@ -3544,5 +3544,3139 @@
     "title": "Display (9.1) of the proof of Theorem 1.9: $C_k(x)\\le x^{t}+2x^{1-s}+x^{t+s}+(k+1)(1+\\log x)x^{1-t+\\sigma(t+s)}e^{c(\\sigma)k(\\log x)^{1-\\sigma}}$"
    }
   ]
+ },
+ {
+  "paper": "larsen-method",
+  "mission_id": "b288e535-cea8-409d-83de-eaedfe5dfb53",
+  "proposal_id": "d19de661-72a9-4e3f-8ebc-5601af2c30ea",
+  "namespace": "LarsenShiftedCarmichael",
+  "mission_name": "Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every reduced class, and the exponent $1/108$",
+  "items": [
+   {
+    "name": "LarsenShiftedCarmichael",
+    "id": "b94b9333-9af0-55fd-9ac1-bf04784e89fc",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_3",
+    "id": "b5bf93b3-84e9-53eb-acb7-5ebe102c6989",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.3",
+    "title": "Theorem 1.3: more than $x^{1/108-\\varepsilon}$ $(\\pm1,b)$-Carmichael numbers up to $x$ when $(a,b)$ has an admissible multiplier"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_5",
+    "id": "80c468ea-4ae5-5b02-b038-0c303a3b781f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.5",
+    "title": "Theorem 1.5: Larsen's Proposition 1 with the exponent $1/108$ in place of $1/168$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_6",
+    "id": "8fff4ce1-6cb0-5d6c-adb9-f878cdffb2fe",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.6",
+    "title": "Theorem 1.6: more than $x^{1/108-\\varepsilon}$ Carmichael numbers and Lucas–Carmichael numbers up to $x$ in every reduced residue class"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_1_4",
+    "id": "987af389-de1e-50d1-a61e-e6b5d55a3908",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.4",
+    "title": "Corollary 1.4 (every odd $b\\notin E$, every $b\\in E$ with $|b|\\le1000$, and the parity criterion)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.larsen_lemma_2",
+    "id": "909267c3-4bb1-5dc7-ba16-22231c318821",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Fact F1 (Larsen's Lemma 2)",
+    "title": "Fact F1 (Larsen's Lemma 2, lower bound for shifted primes $dk+1$ with $P^-(k)\\ge x^{\\varepsilon}$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.larsen_lemma_3",
+    "id": "6e6f1f77-7c89-5d26-af47-5decdc6fd1f5",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Fact F2 (Larsen's Lemma 3)",
+    "title": "Fact F2 (Larsen's Lemma 3, the Selberg upper bound for shifted primes $dk+1$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.larsen_lemma_4",
+    "id": "be2a7778-be44-56b5-b511-2013ba544c43",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Fact F3 (Larsen's Lemma 4)",
+    "title": "Fact F3 (Larsen's Lemma 4, Vaughan's mean value bound)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.larsen_lemma_5",
+    "id": "8311ef80-59b5-5189-baed-64363111c386",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Fact F3 (Larsen's Lemma 5)",
+    "title": "Fact F3 (Larsen's Lemma 5, Siegel–Walfisz for primitive characters)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.larsen_lemma_6",
+    "id": "be4f5b08-e222-5404-8911-0a5ee327f0b5",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Fact F3 (Larsen's Lemma 6)",
+    "title": "Fact F3 (Larsen's Lemma 6, the exceptional modulus $s(x)$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_3_1_targets",
+    "id": "bb6032b7-6249-59e6-a6a7-d3c273d3f722",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 3.1",
+    "title": "Lemma 3.1 (which targets Larsen's moduli carry)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_3_2_moduli",
+    "id": "1519f1ab-aad0-54a3-8057-c30be4333fd4",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 3.2",
+    "title": "Lemma 3.2 (Larsen's moduli in the class $c\\bmod4K$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.prop_4_1_seeds",
+    "id": "17a8dc51-d488-57c4-b1e2-225e5b5c6e2a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 4.1",
+    "title": "Proposition 4.1 (seeds for $a=\\pm1$ and a target $b/m$, exponent $1/108$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_5_1_residue",
+    "id": "83913df0-275e-5e0d-adab-2baca4bd39c4",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.1",
+    "title": "Lemma 5.1 (the residue $a_0$ and $\\ell_0\\equiv2\\pmod4$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.seed_to_carmichael",
+    "id": "292ed3ca-34b1-50ef-8c0c-0ab5e9987607",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.3, pointwise step",
+    "title": "Theorem 1.3 (the pointwise step of its proof: a seed $N\\ne1$ gives the $(a,b)$-Carmichael number $PN$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_3_from_prop_4_1",
+    "id": "3e207d72-dfa5-57b9-b8d1-fd44f01b6d8e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.3 from Proposition 4.1",
+    "title": "Theorem 1.3 from Proposition 4.1 (the deduction through the multiplier $P$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.prop_5_2_table",
+    "id": "f19f9960-fdde-5aa4-a7e3-e8f01c3e6daa",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.2, Table 1",
+    "title": "Proposition 5.2 (Table 1: the 50 explicit multipliers)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.prop_5_2_no_single_prime",
+    "id": "01a797b0-a07a-56a4-859c-f1788f2549b9",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.2, no single prime for (1,-1)",
+    "title": "Proposition 5.2 (no single prime is a multiplier for $(1,-1)$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_5_4_large_sieve",
+    "id": "b2e25225-981a-5bf4-b02d-54719987f302",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.4",
+    "title": "Lemma 5.4 (the large sieve inequality under Hypothesis 5.3)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.prop_5_5_core",
+    "id": "7c8c65c2-b7d4-54e2-bc73-d20d1cfa621c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.5, deduction from Hypothesis 5.3",
+    "title": "Proposition 5.5 (the deduction from Hypothesis 5.3 and the sieve counts)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.prop_5_5_sieve_counts",
+    "id": "e52f5e12-7d9d-5987-9443-80da81e78a3d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.5, sieve counts",
+    "title": "Proposition 5.5 (the sieve counts of its proof)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.prop_5_5",
+    "id": "5a9fc453-4a55-5271-b6ad-cf48e8a2b89c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 5.5",
+    "title": "Proposition 5.5 (conditional: Hypothesis 5.3 gives a multiplier for every $b\\in E$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.carmichael_class_step",
+    "id": "4aceb4f8-b932-5769-8b00-5354c68adaa1",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.6 (a), pointwise step",
+    "title": "Theorem 1.6 (the pointwise step of (a): $p_0N$ is a Carmichael number $\\equiv r\\pmod m$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lucas_carmichael_class_step",
+    "id": "cc6b57f3-018c-5c2f-b585-9182e2de5e1b",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.6 (b), pointwise step",
+    "title": "Theorem 1.6 (the pointwise step of (b): $p_0N$ is a Lucas–Carmichael number $\\equiv r\\pmod m$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_6_a_from_prop_4_1",
+    "id": "bacde737-6d8e-56c6-8523-2419e47e73f4",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.6 (a) from Proposition 4.1",
+    "title": "Theorem 1.6 (a) from Proposition 4.1 (Carmichael numbers in every reduced class)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_6_b_from_prop_4_1",
+    "id": "82cd01a7-a7e4-54ea-8b3a-bf8b323a9a33",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.6 (b) from Proposition 4.1",
+    "title": "Theorem 1.6 (b) from Proposition 4.1 (Lucas–Carmichael numbers in every reduced class)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_7_1_ksubset",
+    "id": "0f988f63-d17b-5e29-9bc2-44ff90b4935f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 7.1",
+    "title": "Lemma 7.1 (the phase over a random $k$-subset)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_7_2_jordan",
+    "id": "271e4d32-5d06-54f5-a6f8-28e2f739a1eb",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 7.2",
+    "title": "Lemma 7.2 (Jordan's inequality for a two-point average)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_7_3_dyadic",
+    "id": "9b99b788-7ae7-531e-9132-ecfc7b7b69fb",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 7.3",
+    "title": "Lemma 7.3 (dyadic pigeonhole for a mean square)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_7_5_janson",
+    "id": "d8fe9107-ce67-5ca2-a97c-8c03f9efa786",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 7.5",
+    "title": "Lemma 7.5 (a Janson-type lower tail)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_5_from_prop_4_1",
+    "id": "b86a988c-b6b2-506f-a493-cc49f8b4249d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.5 from Proposition 4.1",
+    "title": "Theorem 1.5 from Proposition 4.1 (the case $(a,b,m)=(1,1,m_0)$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichaelV3",
+    "id": "c278ef47-9c69-5f0e-a050-ddcc8f532ff1",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission (Section 9 statements)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_7",
+    "id": "e403ee1b-6151-5805-9a7b-eecd061ece7f",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.7",
+    "title": "Theorem 1.7: Theorem 1.5 (Larsen's Proposition 1 with the exponent $1/108$) for every positive $\\ell_0$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_8",
+    "id": "b30a6259-47e1-5d8d-bdb7-77b2ef1f2a10",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.8",
+    "title": "Theorem 1.8: more than $x^{1/108-\\varepsilon}$ Carmichael numbers up to $x$ in every Carmichael compatible progression"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_4_2_minus",
+    "id": "fa581554-6d32-5f23-a1e0-9349cdd5f9bb",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.2",
+    "title": "Lemma 4.2 (Larsen's Lemma 2 for $dk-1$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_4_3_minus",
+    "id": "5fc463cf-cd67-5744-9cd7-c458afec6993",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.3",
+    "title": "Lemma 4.3 (Larsen's Lemma 3 for $dk-1$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_4_8_davenport",
+    "id": "da468cc0-94f4-59bd-a13f-8f559ec849b9",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.8",
+    "title": "Lemma 4.8 (a Davenport bound)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_4_9_count",
+    "id": "d9621c19-2251-5251-ae61-0fc154899a46",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.9",
+    "title": "Lemma 4.9 (Lemma 15 as a count)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_4_10_double",
+    "id": "a3b26330-0d1a-50a3-8c7f-cf5c0965c817",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.10",
+    "title": "Lemma 4.10 (the double count)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_4_11_scales",
+    "id": "10842019-33f0-5f7b-9a82-8966ab2879a4",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 4.11",
+    "title": "Lemma 4.11 (the scales step)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_9_1_square_char",
+    "id": "087c3079-9e09-5236-b353-14ec94c18c8c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.1",
+    "title": "Lemma 9.1 (characters of $2$-power order at least $4$ on the target component)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.prop_9_2_even_target",
+    "id": "af980b77-0f20-527d-8443-ab4016a13ee9",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Proposition 9.2",
+    "title": "Proposition 9.2 (Larsen's Proposition 4 at an even target)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_9_4_residues",
+    "id": "880aa8d2-baca-5a93-8e9e-3b87ceb256f8",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.4",
+    "title": "Lemma 9.4 (the residues of the multiplier)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_9_5_split",
+    "id": "4e07d3e1-cbf9-52ca-94b8-fca7c9c8e253",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.5",
+    "title": "Lemma 9.5 (split primes in shifted primes)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_9_6_square_multiplier",
+    "id": "b69bca40-8270-5ae8-a91c-641eec10669e",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.6",
+    "title": "Lemma 9.6 (Lemma 18 with a square target)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.larsen_lemma_16_17",
+    "id": "df0f11a8-5257-5179-805d-37352dcad66f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Larsen's Lemmas 16 and 17",
+    "title": "Larsen's Lemmas 16 and 17 (each condition of (9.8) on its own)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_9_7_third",
+    "id": "131d9c2c-a897-5170-a9ce-582a8a2c710d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.7",
+    "title": "Lemma 9.7 (a third reduction)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_8_from_route",
+    "id": "b400c9f2-5929-534b-ad84-e05da2b5b168",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.8 from Theorem 1.7 and Lemma 9.6",
+    "title": "Theorem 1.8 from Theorem 1.7 and Lemma 9.6"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.erdos_coprime_products",
+    "id": "2d2d9758-1660-5a94-bf90-90c3a6b14c59",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Erdős's theorem (input to Corollary 1.9 (b))",
+    "title": "Erdős's theorem (input to Corollary 1.9(b))"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_1_9_from_thm_1_8",
+    "id": "e88ae758-0a46-515c-b800-80f8333d5004",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.9 from Theorem 1.8",
+    "title": "Corollary 1.9 from Theorem 1.8 and Erdős's theorem"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_1_9",
+    "id": "0cb57657-4460-580f-b42b-2bae4e095496",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.9",
+    "title": "Corollary 1.9 (Larsen's abstract claim and his Theorem 2, exponent $1/108$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_9_9_from_prop1",
+    "id": "03bd68cd-6833-5e3d-8275-e97af9f3b863",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.9 from Theorems 1.5 and 1.7",
+    "title": "Lemma 9.9 from Theorems 1.5 and 1.7"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_9_9_witness",
+    "id": "b9b2cbc4-c7f9-57e3-b5e6-ef612d3a1722",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.9",
+    "title": "Lemma 9.9 (the witness lemma)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_1_10_from_prop1",
+    "id": "4813a395-fc7b-5374-809f-87890ac6212a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.10 from Theorem 1.5",
+    "title": "Corollary 1.10 from Theorem 1.5"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_1_10",
+    "id": "2705a8da-5f5b-5b62-88ba-b9dbf265f3a2",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.10",
+    "title": "Corollary 1.10 (one Carmichael number in a progression gives many)"
+   },
+   {
+    "name": "LarsenShiftedCarmichaelLC",
+    "id": "36f3b237-02e1-5da7-87df-20280d9b9ea5",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission (extension statements)"
+   },
+   {
+    "name": "LarsenShiftedCarmichaelSq",
+    "id": "eb5ab1f5-bbda-5e18-b9ee-25d69f2ac186",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission (extension statements)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_every_odd_b",
+    "id": "cc1db2f1-a162-5660-b961-9933599e5dd1",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Theorem 1.3 for every odd b",
+    "title": "Theorem 1.3 for every odd $b$: more than $x^{1/108-\\varepsilon}$ $(\\pm1,b)$-Carmichael numbers up to $x$ prime to $2b$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_every_b",
+    "id": "1d95a077-c575-5c7c-b040-0f671949140d",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "Corollary 1.4 for every integer b",
+    "title": "Corollary 1.4 for every integer $b$: infinitely many $(\\pm1,b)$-Carmichael numbers prime to $b$ if and only if $b$ is odd"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_lc_compat",
+    "id": "cacad798-b7ec-5bca-8994-7d77f265ec2a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lucas–Carmichael numbers in every LC compatible progression",
+    "title": "Lucas–Carmichael numbers in every LC compatible progression: more than $x^{1/108-\\varepsilon}$ up to $x$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.residue_sq",
+    "id": "cb39bdb7-faa9-563b-a653-e4c30a19d34f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 5.1 for square multipliers",
+    "title": "Lemma 5.1 for square multipliers (the residue $a_0$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.seed_to_carmichael_sq",
+    "id": "27048dc6-1afd-5c7c-abaf-c759720b9ee9",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.3, last step, for square multipliers",
+    "title": "Theorem 1.3, last step, for square multipliers (seeds give $(a,b)$-Carmichael numbers)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_3_sq",
+    "id": "ce8f2ad8-4e79-516b-bc04-736e25926d18",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.3 for square multipliers",
+    "title": "Theorem 1.3 for square multipliers"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_9_5_split_minus",
+    "id": "fdcbbda4-56f9-5011-a5e2-dbda91645880",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.5 for p + 1",
+    "title": "Lemma 9.5 for $p+1$ (split primes in $(p+1)/2$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.square_multiplier_E",
+    "id": "5873dcc0-49e8-566c-a1ed-4fc594d20497",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Square multipliers for every b in E (in place of Proposition 5.5)",
+    "title": "A square multiplier for every $b\\in E$, without Hypothesis 5.3 (in place of Proposition 5.5)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lc_necessity",
+    "id": "2d9e1506-201c-52f8-93f2-821f41ab34aa",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lucas–Carmichael compatibility is necessary",
+    "title": "Lucas–Carmichael compatibility is necessary (the analogue of Larsen's incompatible progressions)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lc_witness",
+    "id": "d2771023-ae18-5fe6-8b2e-0d8adbbe4625",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.9, Lucas–Carmichael analogue",
+    "title": "Lucas–Carmichael analogue of Lemma 9.9 (the witness lemma)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lc_witness_odd_from_seeds",
+    "id": "61440cb6-606c-57c3-a108-d6f74749563c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.9, Lucas–Carmichael analogue, odd-order case, from Proposition 4.1",
+    "title": "Lucas–Carmichael analogue of Lemma 9.9, odd-order case, from Proposition 4.1"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_lc_one_from_seeds",
+    "id": "adb99a18-473f-5dfb-8d41-45fd2313fa52",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.10, Lucas–Carmichael analogue, from Proposition 4.1",
+    "title": "Lucas–Carmichael analogue of Corollary 1.10, from Proposition 4.1"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_lc_one",
+    "id": "78205dd0-8808-5555-afbc-ea83ff35d19d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.10, Lucas–Carmichael analogue",
+    "title": "Lucas–Carmichael analogue of Corollary 1.10 (one in a progression gives many; divisors)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_lc_residues",
+    "id": "f8cd6538-27ad-56ab-af4e-994b2b03362a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.4, Lucas–Carmichael analogue",
+    "title": "Lucas–Carmichael analogue of Lemma 9.4 (the residues of the multiplier)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lemma_lc_square_multiplier",
+    "id": "8b061875-3a17-5c84-b4f9-aa5d851a2af8",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.6, Lucas–Carmichael analogue",
+    "title": "Lucas–Carmichael analogue of Lemma 9.6 (a multiplier with a square target)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.lc_reduction",
+    "id": "6df5dd31-2778-5bc9-975e-e6ab2b58eee3",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.7, Lucas–Carmichael analogue",
+    "title": "Lucas–Carmichael analogue of Lemma 9.7 (a reduction to a class with $t\\equiv1\\pmod{12}$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_lc_from_route",
+    "id": "9b3b67aa-de7e-5396-9ed3-a6aa0458f9de",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.8, Lucas–Carmichael analogue, from its route",
+    "title": "Lucas–Carmichael analogue of Theorem 1.8, from its route"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_lc_iff",
+    "id": "02e89bda-47ae-50ba-b478-d7dd5c05707d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Larsen's compatibility criterion, Lucas–Carmichael analogue",
+    "title": "Lucas–Carmichael analogue of Larsen's compatibility criterion: a progression contains a Lucas–Carmichael number if and only if it is LC compatible"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_lc_divisor",
+    "id": "0ab3e862-fd9c-52cf-a207-8bb819181f1b",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.9 (a), Lucas–Carmichael analogue",
+    "title": "Lucas–Carmichael analogue of Corollary 1.9 (a) (divisible by $d$ when $d$ is squarefree with $(d,2\\lambda_+(d))=1$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichaelAB",
+    "id": "14619b4b-281f-5667-a9ff-64a092c6cdb7",
+    "kind": "definition",
+    "role": "definition",
+    "paper_label": "",
+    "title": "Definition bundle of the mission (extension statements)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_ab_compat",
+    "id": "f26945f0-ad18-500c-a4c7-08e507b13065",
+    "kind": "theorem",
+    "role": "goal",
+    "paper_label": "(a, b)-Carmichael numbers in every (a, b)-compatible progression",
+    "title": "$(a,b)$-Carmichael numbers in every $(a,b)$-compatible progression: more than $x^{1/108-\\varepsilon}$ up to $x$, for $a=\\pm1$ and every odd $b$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.residue_sq_four",
+    "id": "3e862f75-8083-550a-bd93-1721e1d87d0d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Remark 9.14 (4 divides l_0 for square multipliers)",
+    "title": "Remark 9.14 ($4\\mid\\ell_0$ when $bP^{-1}$ is a square modulo $M_P$ without odd order)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.erdos_coprime_products_plus",
+    "id": "36787dc1-f0f3-5cb1-80d6-c69d231015c6",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Erdős's theorem for p + 1 (input to Corollary 1.9 (b), Lucas–Carmichael analogue)",
+    "title": "Erdős's construction for $p+1$ (odd squarefree $Q$ prime to $\\prod_{p\\mid Q}(p+1)$, $\\varphi(Q)/Q$ arbitrarily small)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_lc_liminf",
+    "id": "cf598fe4-0382-5b0c-9b1a-015d23ecd62b",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.9 (b), Lucas–Carmichael analogue",
+    "title": "Lucas–Carmichael analogue of Corollary 1.9 (b) ($\\liminf\\varphi(n)/n=0$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.ab_necessity",
+    "id": "e0cd4ae1-dc13-5e41-bfaa-1abd27ea87b8",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(a, b)-compatibility is necessary",
+    "title": "$(a,b)$-compatibility is necessary (the analogue of Larsen's incompatible progressions)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.ab_witness",
+    "id": "86fb8a9e-74c0-599c-ac9d-7fe5f63b742d",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.9, (a, b)-analogue",
+    "title": "$(a,b)$-analogue of Lemma 9.9 (the witness lemma)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.ab_witness_odd_from_seeds",
+    "id": "9cd379f8-f992-5777-9c1f-bc074c63b518",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.9, (a, b)-analogue, odd-order case, from Proposition 4.1",
+    "title": "$(a,b)$-analogue of Lemma 9.9, odd-order case, from Proposition 4.1"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_ab_one",
+    "id": "74df3359-5db8-5cd3-b55f-082031056272",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.10, (a, b)-analogue",
+    "title": "$(a,b)$-analogue of Corollary 1.10 (one in a progression gives many; divisors)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.ab_reduction",
+    "id": "a09ce5ba-cb93-5705-a77e-dc20b299d5cd",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.7, (a, b)-analogue",
+    "title": "$(a,b)$-analogue of Lemma 9.7 (a reduction to a class satisfying (★))"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.ab_square_multiplier",
+    "id": "8b796d0b-0c9a-5d4d-8a86-6e4e4d9699cc",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Lemma 9.6, (a, b)-analogue",
+    "title": "$(a,b)$-analogue of Lemma 9.6 (a multiplier with a square target)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_ab_from_route",
+    "id": "bf06e643-1b3d-5c2d-b26c-78b1c8e66d80",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.8, (a, b)-analogue, from its route",
+    "title": "$(a,b)$-analogue of Theorem 1.8, from its route"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_ab_iff",
+    "id": "45719194-2e50-5e00-b75e-f22734efee4f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Larsen's compatibility criterion, (a, b)-analogue",
+    "title": "$(a,b)$-analogue of Larsen's compatibility criterion (one, compatible, many)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_ab_divisor",
+    "id": "0b2296a9-550f-5d69-813d-62de91f3ed55",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Corollary 1.9 (a), (a, b)-analogue",
+    "title": "$(a,b)$-analogue of Corollary 1.9 (a) (divisible by $d$, as an equivalence)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.cor_ab_reduced",
+    "id": "ed7cee5c-caef-5e35-a48e-4fdc2e54944c",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "Theorem 1.6, (a, b)-analogue",
+    "title": "$(a,b)$-analogue of Theorem 1.6 (every reduced class, exactly when $a=1$, $b\\equiv\\pm1$ or $a=-1$, $b\\equiv-1\\pmod{12}$)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.ab_compat_one_one",
+    "id": "1970e3f9-8742-5d30-9b6c-fdbcfa577e5a",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(a, b)-compatibility at (1, 1)",
+    "title": "$(a,b)$-compatibility at $(1,1)$ is Larsen's compatibility"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.ab_compat_minus_minus",
+    "id": "c59f5c4c-d9de-5357-99f4-c3b75fe3dc7f",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(a, b)-compatibility at (-1, -1)",
+    "title": "$(a,b)$-compatibility at $(-1,-1)$ is LC compatibility"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.ab_count_specialise",
+    "id": "42b0f8b4-1181-55f0-9c3e-d2fd13eff6ef",
+    "kind": "theorem",
+    "role": "milestone",
+    "paper_label": "(a, b) count specialisations (Theorems 1.3 and 1.8)",
+    "title": "$(a,b)$ count specialisations (Theorems 1.3 and 1.8, Lucas–Carmichael)"
+   }
+  ],
+  "slug": "larsen-method",
+  "dir": "2026-larsen-method",
+  "layout": "lean-only",
+  "references": [
+   {
+    "name": "ABCarmichael.bombieri_vinogradov",
+    "id": "32c69cbe-d8b2-53e2-a695-00a1308241f7",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "ABCarmichael.brun_titchmarsh_mv",
+    "id": "8197add1-dd59-520d-8bc6-47720bf69a35",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "ABCarmichael.classification",
+    "id": "a874f61f-34a9-57b0-8e07-b555d572779a",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "ArtinPrimitiveRoots.mertens_prime_reciprocals",
+    "id": "4d30bcc4-4fed-4f27-8016-77311a1cb137",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "ArtinPrimitiveRoots.mertens_product",
+    "id": "fe3358fb-cb55-41dd-b18d-946e48527d97",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "ArtinPrimitiveRoots.multiplicative_large_sieve",
+    "id": "bca6f0b1-35e1-4320-ac57-776fa37ee430",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "ArtinPrimitiveRoots.psi_prime_number_theorem",
+    "id": "602312bc-4b5d-419c-bc5f-dcb64e83f854",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "ArtinPrimitiveRoots.psi_small_conductor_bound",
+    "id": "f3731b95-55e2-4baa-bcb1-af3bf06be634",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "BombieriVinogradov.VaughanMeanValue.vaughanMean_le_sourceScale_nat",
+    "id": "378aada3-f440-5101-9c28-fa780d1cb6ed",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "Complex.exists_forall_norm_Gamma_le_mul_exp_and_exp_le_mul_norm_Gamma_of_re_mem_Icc_of_one_le_abs_im",
+    "id": "e820e6f6-16ac-5143-abd3-035156eea834",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "Complex.gamma_ratio_fixed_shift_vertical_bound",
+    "id": "20e39f57-31ae-4b78-a16b-0300ee00fb9a",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "GapTwo.Chen.at_five",
+    "id": "e53931aa-aa21-568b-8c85-fa5ff7185801",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "HigherCarmichael.davenport_bound",
+    "id": "614ac437-6d53-57e7-8f34-e0651771fa57",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "HughesCSP.LeanLabBV.PNTPort.DirichletZF.one_exceptional",
+    "id": "bac35582-3aba-5aa7-80d6-9a278cb316b2",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "HughesCSP.Paper.pollack_brun_upper_corrected",
+    "id": "bb79a02d-9587-5afd-b1d1-a5fe1d321222",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "KStar.IdealCounting.card_ideals_le_tuples",
+    "id": "30e1db02-e86a-45ab-90f9-b02b17ee5c54",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "KStar.IdealCounting.card_tuples_le",
+    "id": "2cfa0b0f-bab5-4b79-b109-37dc9cb68a38",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "L2MinusVanishing.p245e_fl_upper",
+    "id": "452beff1-7e5f-51d5-92eb-bc5ad5b535e7",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "LinearSetReconciliation327.Main.lemma_4_1",
+    "id": "64616e85-2370-4fb9-b86c-79425af7645d",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "MathlibNt.SieveTheory.exists_actual_lowerRosser_jr_powerBudget",
+    "id": "f8f7f93e-3964-5727-abb8-c6b5c1d6bb5a",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "MertensTheorems.mertens_second",
+    "id": "1e9b6ab8-670b-4ffa-88f9-7a1dd65658fe",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "NumberField.exists_completedDedekindZeta_package",
+    "id": "7f1aa5b8-5c71-5ea9-9805-e278dd59f14d",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "NumberField.exists_norm_sub_one_mul_dedekindZeta_continuation_le_mul_exp_mul_im_sq",
+    "id": "616197a5-15ab-5fe8-8e05-7ca67902c97c",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "PhragmenLindelof.exists_norm_le_mul_one_add_abs_im_rpow_of_vertical_strip",
+    "id": "40726dc6-1347-574d-9c62-e0dd6538fc48",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "SWPort.Davenport.logDeriv_LFunction_region_bound",
+    "id": "884918dd-54a9-4609-8b7d-ed4b88d38526",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "SWPort.Davenport.psi_char_of_region",
+    "id": "5b54cbc4-e957-46aa-a69d-ba8d97fef7f7",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "SWPort.Davenport.siegel_zero",
+    "id": "703d9f34-e4b4-4bcb-9450-6a3b28aa0d64",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "SWPort.Davenport.zero_free_region",
+    "id": "cf5fec90-27e4-4617-a6fe-2dd0eef76a4d",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "SWPort.Davenport.zeta_zero_free_region",
+    "id": "f054cd95-77a2-429b-8dc8-31b38c607856",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   },
+   {
+    "name": "Zeta23.StirlingVert.digamma_stirling",
+    "id": "0d2e50fb-fdc7-47be-ad04-d41bc947a65c",
+    "role": "reference",
+    "note": "a platform theorem outside the mission, imported by accepted proofs of the mission or by its statements"
+   }
+  ],
+  "helpers": [
+   {
+    "name": "LarsenShiftedCarmichael.p246b_transfer",
+    "id": "e6ef4c1f-f98c-5bf2-8cc7-b514f187752b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A power-count of seeds with every exponent below $1/108$ gives a power-count of their multiples by a fixed positive integer"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246c_card_chars",
+    "id": "91fa1698-c2af-5a20-9a00-9fd299eca6cc",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Characters of order dividing $2^T$ modulo an odd integer"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246c_modulus",
+    "id": "5a2a7a93-15d2-59f5-af32-be12017c7489",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The modulus $M_P$ of a product of two odd primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246c_pair_basic",
+    "id": "d1e7bad7-6b62-5381-be1d-52fbe61df0a8",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "All conditions of an admissible multiplier for $p_2p_3$ except the odd order"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246c_pair_coprime",
+    "id": "07214552-dfd8-5a19-aced-f48bc33f6cad",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The modulus of a pair $p_2p_3$ is prime to $bp_2p_3$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246c_pair_data",
+    "id": "3377e8b2-394d-53c2-8439-5eabb62dcd06",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Elementary facts about a pair $p_2\\in P_2(n_2)$, $p_3\\in P_3(n_3)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246c_pair_order",
+    "id": "877b7f7f-ffb8-58a9-a752-222db167521e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Odd order of $(ab)^{-1}p_2$ modulo $\\frac{p_3-a}2$ gives odd order of $bP^{-1}$ modulo $M_P$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246c_shift_data",
+    "id": "b8edbaa6-b1dd-52e8-bb09-858e28b33b87",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Elementary properties of $(p-a)/2$ for a prime $p\\sim n$ with no small prime factor of $(p-a)/2$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246c_sum_chars",
+    "id": "958d508f-4802-592f-bd86-2c96efa4fbbb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The sum of the characters of $2$-power order at an element of even order"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246d_choice",
+    "id": "acd4b078-9407-5b3b-a3f2-a2c1af94c1de",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Most J-subsets of a pool meet each of few sparse sets in at most J/2 points"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246d_hoeff",
+    "id": "2944e65f-7bf7-5984-a6de-282e0207ed05",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A Chernoff-Hoeffding bound for the sizes of the subsets of a finite set"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246d_pieces",
+    "id": "ab1b029f-00ef-5b8b-b8cf-d880c8c0b2da",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Pieces with at least (1/2 - gamma) J prime factors in a prescribed class"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246d_pool",
+    "id": "68e49019-1168-5446-b8db-8c3c5893a7c6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Fact F10 and Proposition 4: most choices of the J primes give pieces for every target"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246d_products",
+    "id": "95b69511-ef34-54b2-8562-a71fc423187a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Larsen's Proposition 4 for every target in 2Z/l0: the count of products in a prescribed class"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246e_agp_count",
+    "id": "7de9d008-6934-5ec7-bf4f-c18eed995706",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Many zero-sum subsequences when the Davenport constant is at most D (Alford--Granville--Pomerance, Proposition 1.2)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_abscount",
+    "id": "242c841e-d003-598e-bc1c-b1abb37e3adc",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lemmas 4.9 and 4.10 in a finite abelian group split by three coprime exponents"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_assemble",
+    "id": "8924baf0-98d1-54dd-a506-7830051c0072",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Seeds from the four pieces of the construction"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_at_scale",
+    "id": "8188572a-6965-5441-a3a8-d65480d767c1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The count of seeds at the scales of the construction"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_badsets",
+    "id": "b61e196f-62e9-5413-be89-36a577daddc2",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few cofactors are bad for a pool: (NC), the covering property and Lemma 4.6"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_config",
+    "id": "f9dcd105-953b-51b5-9c74-5b4b173d8c08",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The configuration at the scale y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_count",
+    "id": "81e4e724-4e55-59af-b67c-4cb7808f67ee",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The count of seeds for every large x, for one value of iota"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_dense",
+    "id": "f7e753a7-6fc8-5cd1-bd9f-3aed4d044b1d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The scales of the construction are dense on a logarithmic scale"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_divcount",
+    "id": "7c8ffc61-b5ce-5cba-8c13-322f89113482",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The divisors with w prime factors of a product of primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_expchoice",
+    "id": "6285107a-9e97-5e27-83bb-74d6d24e78c4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The exponent of the construction tends to 1/108"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_general",
+    "id": "6c2f7205-54fc-590f-9c9e-05c5c8bf844d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Proposition 4.1 for every l0 (l0 even when a = -1), from the targets (2, 0, 0, 0)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_lam",
+    "id": "3a7ca00d-83c8-5379-87ef-a234dc3b8bad",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Bounds for the exponent lambda(L) of the moduli"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_ncgap",
+    "id": "851a6b7b-6192-5994-a37a-426ccfefaab6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Non-concentration up to R_2 from non-concentration up to R_1 and the excluded window"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_ncsmall",
+    "id": "82c8776c-6e74-50be-b349-52828d80ab82",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Non-concentration of the pool for characters of small odd prime order, for almost all cofactors"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_numfinal",
+    "id": "50070f04-0519-57cc-9870-4149053212e0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The exponent of the count, for large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_numpool",
+    "id": "2157fc34-f0f5-563d-afc0-f3db65c64bfa",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Numerical conditions of the count for one pool, for large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_numscale",
+    "id": "c02efbe7-0968-573c-a439-60af8a80fe4b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The size bounds of the scales, for large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_pair",
+    "id": "aa481e79-b39d-504f-ad26-19e47289905b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A pair of cofactors that is good both ways"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_piece",
+    "id": "347c5c35-aed5-5ca8-9ffa-16842f3536ed",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The fixed piece A with the target modulo the moduli and odd order modulo the other cofactor"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_poolcount",
+    "id": "11412847-9419-5c9c-8df5-cddc4429b561",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The count of the products of pool primes with a prescribed residue"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_poolprops",
+    "id": "385cfe47-914d-5a86-8e5c-48f91fe2e6b7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The pool of a cofactor: size and the shape of its primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_sizes_cfg",
+    "id": "746c6c93-13bf-5b24-b539-a3249e61281e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Numerical conditions of the configuration for large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_sizes_j",
+    "id": "9f48f606-69bd-5068-b5cb-8c66ae6bfedd",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The choice of j in Lemma 4.6, for large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_sizes_lam",
+    "id": "939ea51e-76cf-5a17-aaaf-6b3936d2b4c9",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Numerical conditions on lambda(L), L and the pool size, for large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_sizes_x",
+    "id": "61468963-3d8a-5094-a061-30083d392dc5",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Further numerical conditions of the configuration for large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_sizes_y",
+    "id": "d650bb76-ff03-569e-8fea-8df0982fa654",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Numerical conditions of the configuration that involve only y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_square",
+    "id": "c68fd0d5-b957-5ce5-9971-417979537133",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The target is a square modulo the product of the moduli"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_stage2",
+    "id": "7d324dee-5470-58d0-8e03-b80da7be3eb0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The configuration from the moduli and the cofactors"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246f_zerosum",
+    "id": "f778e736-3add-537e-97a3-2bf34f1d8918",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Zero-sum pieces of the J-subsets of a pool"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246g_l2_ap_sieve",
+    "id": "e07fd86e-10ab-53b6-bb5f-dda757f29478",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A weighted sieve on shifted primes in a progression with exact local densities"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246g_l2_class_exists",
+    "id": "84011384-6c4f-5f22-852c-4b55b4e9b014",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The residue class of primes $p$ with $p\\equiv bd+1\\ (dr)$ and $p\\equiv1\\ (de)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246g_l2_dim_one",
+    "id": "24b9c6ad-907d-5bd3-a2a4-5fc5563f11b6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Sieves with densities $\\nu(p)\\le 1/p+2/p^2$ have the dimension-one local product bound"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246g_l2_jr_formula",
+    "id": "983acd17-f0ad-5696-a640-b3130863b53f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The Jurkat--Richert lower function on $[2,3]$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246g_l2_phi_facts",
+    "id": "ae234f99-2293-50eb-9c04-30095db9a561",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Two facts about Euler's totient"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246g_l2_rosser_cert",
+    "id": "71c2e225-0c17-5f1d-b5f0-3a1e21977489",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The lower Rosser coefficients satisfy the lower Möbius inequality"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246g_l2_sieve_lower",
+    "id": "58459528-aace-5991-a9fd-731a6fa78fd7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A lower-bound sieve inequality for Möbius-type coefficients"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246h_rosser_cert_half",
+    "id": "cb903757-fd5c-509e-bf40-967ee3e7bde9",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The half-dimensional lower sieve weights (Rosser's weights with beta = 1) satisfy the lower Möbius inequality"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246h_sieve_lower_half",
+    "id": "9f966d3b-53dd-596b-8559-0c8dd83b23a3",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Iwaniec's half-dimensional lower sieve bound, for 1 ≤ log D/log z ≤ 3"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_abel",
+    "id": "cfd276b4-b9d0-57c6-b5d7-9210354b61b8",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Abel summation for weighted sums under a power bound on partial sums"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_contin",
+    "id": "c5aba2f6-f063-5589-8921-7db96b10742e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The continuation of (s-1) zeta_K, its value at 1, the functional equation and zeta_K(0)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_gdecay",
+    "id": "924690fa-8fc0-5590-9fde-bbf87dee55f0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Uniform decay of the gamma kernel in the strip -1/2 - 1/(2n) <= Re s <= -1/4"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_gint",
+    "id": "07e77c91-5dc5-57b6-9779-cd768f4a875a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The gamma-factor kernel of the functional equation is integrable on Re s = -1/4"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_growth",
+    "id": "93015652-6bc2-54ef-82ce-cf1b2386b6d3",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Polynomial growth of (s-1) zeta_K in the strip -1/4 <= Re s <= 2"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_gsmallmu",
+    "id": "48cf4693-fe0a-5bed-a6c4-884252d5b91b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The gamma kernel on Re s = -1/2 - 1/(2n) is bounded for |t| <= 4(n+1)^2"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_gsmallnu",
+    "id": "dac682db-7f84-56d6-994f-76d1c33c6550",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The gamma kernel on Re s = 1/2 - 1/(2n) is bounded for |t| <= 4(n+1)^2"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_kbound",
+    "id": "5334df60-dc61-5e68-bd57-954c7a890917",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Landau's bounds for the kernel K(w) and for its n-th difference"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_kernel",
+    "id": "599a4ec0-a296-59b2-92fd-2fe877741f5d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Landau's kernel: the Riesz mean of the ideal count through the functional equation"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_kmu",
+    "id": "625b98f4-a06e-579d-9982-107d2185baa4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Landau's bound for K(w) from the oscillatory bound on Re s = -1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_knu",
+    "id": "6761da16-2e94-5352-aa8f-543f93e8e01b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Landau's bound for the n-th difference of K from the oscillatory bound on Re s = 1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_koscmu",
+    "id": "04cf810d-5c34-5cab-95a2-2a5029eeb481",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Uniform bound for the oscillatory gamma integral on Re s = -1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_koscnu",
+    "id": "a9b11739-fbf3-55a5-8162-999a72e5867d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Uniform bound for the oscillatory gamma integral on Re s = 1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_landau",
+    "id": "7e1a23cd-7b6c-5301-8f45-3391a7fa0706",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Landau's estimate for the n-th difference of the smoothed ideal count"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_nubound",
+    "id": "8f55d354-ba48-5580-a2ca-c103ee94085b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Bound for the truncated integral of the n-th difference on Re s = 1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_nudecay",
+    "id": "e450a76e-a718-55a3-bf53-99615de32f53",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Uniform decay of the gamma kernel in the strip -1/4 <= Re s <= 1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_nushift",
+    "id": "327e535d-b581-593e-aa01-3e0ae3af787f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The n-th difference of Landau's kernel as an integral on Re s = 1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_perron",
+    "id": "5e80b9e8-41b5-5da0-a66a-f6d790c42083",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Perron's formula for the Riesz mean of order k of the ideal count"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_sandwich",
+    "id": "ec4773dd-390e-5c71-a2a7-4e6bb6a6304e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The n-th difference of the smoothed ideal count lies between z^n I_K(x) and z^n I_K(x+nz)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_shift",
+    "id": "0d59f7a4-cde5-5fee-b868-f4e379cb4022",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Moving the line of integration from Re s = 2 to Re s = c across the poles at 1 and 0"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_stirmu",
+    "id": "c6739057-39a3-5c6a-8254-04946d9e1f6f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Stirling's formula with its phase for the gamma kernel on Re s = -1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_stirnu",
+    "id": "3247840d-b974-5c33-ab94-f5f7d2a326a5",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Stirling's formula with its phase for the gamma kernel on Re s = 1/2 - 1/(2n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_upper",
+    "id": "9dd5e9c5-9ce9-50e2-b319-7d6af2f7a68d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The residue and the ideal count are O((log|disc|)^(n-1)) times linear"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246i_vdc",
+    "id": "0cafc22d-ada3-5725-9baf-069a57ec5059",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A uniform bound for oscillatory integrals with phase lambda t - n (t log t - t)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246k_ap_sieve_minus",
+    "id": "c58e93d8-cfb0-5e0c-a8e6-7e495286b007",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A weighted sieve on primes $dk-1$ in a progression with exact local densities"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246k_class_minus",
+    "id": "722d66dc-8190-5a4b-a85a-bfdb5bdf0488",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The residue class of primes $p$ with $p\\equiv bd-1\\ (dr)$ and $p\\equiv-1\\ (de)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246l_l6region",
+    "id": "af265366-ae2d-5b43-b736-922a0f9f3e2f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Zero-free region, exceptional real zeros, and psi(N, chi) with a cap on real zeros (Larsen's Lemma 6)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246l_l6unique",
+    "id": "2c0235df-cf74-5b4a-83f6-dfce256bda04",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Landau-Page: real zeros near 1 of primitive characters have the same modulus (Larsen's Lemma 6)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_bvap",
+    "id": "4a2cd53f-1188-5580-aafc-f38cfa491df7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Bombieri-Vinogradov for the maximal error against pi(Y)/phi(q)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_cong",
+    "id": "3f70182e-8247-5956-949e-93713ca97fb3",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A residue class b with 2pb = c-1 modulo 4K and the coprimality conditions"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_dyadic",
+    "id": "6edd2dd7-5235-53fd-a63e-d1696d95a758",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Primes in a dyadic interval"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_exc",
+    "id": "1d1d7aca-4961-5800-a8e2-d23ad7ee7b02",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Removing the exceptional cofactors (k=1, p divides k, k not squarefree)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_fiber",
+    "id": "2b0bec1b-9b40-507e-bf42-5dd5ec45d88a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Each q = 2pk+1 arises from at most six pairs (p,k)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_goodp",
+    "id": "17ca91ed-cc78-5587-850c-fa9bccc61dfd",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Most primes p near y^(1/6) satisfy the Bombieri-Vinogradov hypothesis for 2p"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_invphi",
+    "id": "26599099-e5c8-5e7b-b513-f72c9edde845",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A logarithmic bound for the sum of 1/phi(n) up to N"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_member",
+    "id": "631e5019-794c-5963-96af-6746dcfc90f9",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The prime q = 2pk+1 has the required shape (odd, squarefree half, two large prime factors)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_mult",
+    "id": "c08aef5e-329a-550e-898f-6182cf539a9d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Averaging over primes p: multiplicity at most three"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246m_pnt",
+    "id": "25eea60d-44d0-5db6-8a4d-158ebdcc98cb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Prime number theorem with a logarithmic power saving, from Bombieri-Vinogradov"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_amplify",
+    "id": "c77ca09e-4e4e-59f0-9165-179acd4906e4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Amplification: products of families of concentrated local characters with disjoint supports"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_data_count",
+    "id": "187c09fa-3df7-5da5-b6b3-40452b511918",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Families of local characters whose support contains a given prime: a count"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_deg_one",
+    "id": "82e67172-2402-5e03-be29-45fb50420eb0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Ideals of prime norm l in Q(m^(1/s)) and the s-th roots of m modulo l"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_discr",
+    "id": "73d87988-d9d2-5517-a7ff-e5811b30875f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Discriminant of the pure field Q((p p'^(s-1))^(1/s))"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_eu_genfun",
+    "id": "3b15dd37-24d5-55aa-bb38-15c89e48242a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Generating function of the solutions of e_1 d_1 + ... + e_g d_g = k: the product of (1 - T^d_i)^(-1)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_eu_local",
+    "id": "704a3239-3389-5cf5-873f-ab0199d4f701",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Bounds for the truncated majorant of (1 + phi T) prod (1 - T^d_i) (1 - T)^(-1)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_eu_product",
+    "id": "4c9db894-9df7-5669-a626-4bdfb85a396d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Euler-product inequality for nonnegative multiplicative functions"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_eu_sums",
+    "id": "d6daec33-bad9-5c9d-8ad4-38ff0a8ab341",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A sum over primes of p^(-sigma) and p^(-2 sigma), sigma = 1 - 1/(s+1), is O((s+1) log(s+1))"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_euler",
+    "id": "a326e2bb-5a61-5c66-8dd3-6f54e9c21934",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Factorisation f = (mu * a) * h for multiplicative functions with prescribed local factors, and a bound for h"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_euler_tau",
+    "id": "3878362b-b2da-5885-9a54-eb7efe9f5410",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Multiplicative functions with local factors prod (1 - T^d_i)^(-1): sums of a(n)/n and of |mu * a|"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_hsl",
+    "id": "3c822cb0-b0cd-524a-81ff-fbd6fe9af9e7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Explicit count of the ideals of a number field (Sunley, in Lee's form), weak constant (n+1)^(29(n+1))"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_hyp_est",
+    "id": "5df28c61-6e1b-55b9-823f-60490e3c5bbe",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Partial sums of (mu * a) * h from an ideal-count estimate and de la Vallee-Poussin bounds"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_hyperbola",
+    "id": "a75ed7a0-ac96-5453-821c-3c38a154f18e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Dirichlet's hyperbola identity for a convolution sum"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_ideal_local",
+    "id": "90a4ab5a-c8ce-58ae-a4dc-625bff6efc3d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Ideals of prime-power norm in a number field: the local factor prod (1 - T^f_i)^(-1)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_ideal_mult",
+    "id": "9f122b42-b338-5f95-9942-08a6b8db32e0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The number of ideals of norm n in a number field is multiplicative in n"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_local_sum",
+    "id": "826f8d59-4624-556c-97e0-e668c07ffb1b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Sum over the non-trivial characters of order dividing s modulo a prime: a count of s-th roots, minus one"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_localize",
+    "id": "ec80fae4-f4d8-547e-892c-7633572ca199",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A character of prime order r modulo k, with r not dividing k, is a product of characters modulo the primes of k"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_mvm",
+    "id": "00199f64-a7e2-5877-b0d2-5c2459bd6b47",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "From a de la Vallee-Poussin bound for the Mertens function to the same kind of bound for the sum of mu(d)/d"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_offdiag",
+    "id": "ff2aef0b-9cb2-543a-b80d-d75f54ed9627",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Off-diagonal term of the large sieve over characters of prime order s, through the pure field Q(m^(1/s))"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_sieve",
+    "id": "8f44d7d8-9845-53c7-b5f6-78bdd1c643e9",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Large sieve over families of local characters of order dividing s: diagonal and off-diagonal terms"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_tau_sum",
+    "id": "33ce6dc9-dbd0-5087-b931-cbd101b97a3a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Sum of j^omega(q) over squarefree q up to Q"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246n_window",
+    "id": "37afc006-5db6-59c3-b556-6d844f13cf2d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The numerical window of the amplified large sieve for characters of odd prime order below log x/(log log x)^3"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246o_mobius_bound",
+    "id": "342ddd0b-b518-5440-8498-b36702ca2e05",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The Mertens function with the de la Vallée Poussin error term"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246o_perron",
+    "id": "87c1e4c1-d63d-5051-b6fb-9d5776fdfe89",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Perron's formula for the Riesz mean of the Möbius function"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246o_rect",
+    "id": "83e4be26-9264-57fc-8d5d-b23406e4ce0a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Shifting the Perron contour for 1/ζ across a zero-free rectangle"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246o_riesz_bound",
+    "id": "07a337cc-b5f2-5dac-a709-52a66c2171e3",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The Riesz mean of the Möbius function with the de la Vallée Poussin error term"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246o_zeta_inv",
+    "id": "f3b0b1ff-4926-5139-b5d4-91e8244eb884",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A polynomial bound for 1/ζ in a de la Vallée Poussin zero-free region"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_bad",
+    "id": "23961317-99d5-50e0-b1f5-867b70879aa1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few primes p with a prime factor 1 mod 2^T in (p-a)/2"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_bvsum",
+    "id": "06086c49-f0d4-521d-a40a-14946fb70f46",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Bombieri-Vinogradov remainder sum for the sieve on (p-a)/2"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_heart",
+    "id": "9480a400-ad98-58c6-8c4a-cadb20d1e256",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Large sets of primes with rough shifted half in a fixed class, free of prime factors $\\equiv 1 \\pmod{2^T}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_locprod",
+    "id": "a77d9fc7-6501-50e3-992e-95d5dd195d26",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Local product bound for the density 1/(p-1)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_lower",
+    "id": "86bbce40-ee72-5b33-8ac1-bc8caf673baf",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Many primes p in a progression with (p-a)/2 free of small prime factors"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_pairrem",
+    "id": "6229b30e-d8f8-5617-90a8-04d73439adeb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Remainder in the sieve for x(hx+a) on a residue class"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_pairsieve",
+    "id": "bf5a002d-70ed-51dd-bdb9-2d31a35b891d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Upper bound sieve for x(hx+a) on a residue class"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_recipap",
+    "id": "f02f7ab0-a796-5945-a276-c37e80231ec7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Reciprocals of primes 1 mod 2^T in a window"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_rosser",
+    "id": "daabeb1b-2f40-5973-a9c2-da55178bbbf5",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The lower Rosser sieve as a lower bound for a sifted sum"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246p_wprod",
+    "id": "1fbb4109-3a70-5461-93a3-a3f29e978e97",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Mertens bounds for the sieve products"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_hsum",
+    "id": "0c044bd0-f343-5211-80ee-e5ac06c88f18",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A divisor-sum bound for the prime-pair constant $\\prod_{p\\mid m,\\,p>2}(1-2/p)^{-1}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_key",
+    "id": "4c5307ec-bf46-5719-a4f1-7b3aca70d284",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Erd\\H{o}s's step: a set of odd primes with pairwise $q\\nmid q'-1$ and bounded $\\sum 1/(q-1)$ can be extended by a set of mass at least $\\delta(M)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_kills",
+    "id": "b2b29511-6455-561f-ae2e-bbb5b07e642a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few primes $p\\in(Z,2Z]$ have a prime factor $>Y$ in $p-1$ when $Z\\le Y^{1+\\eta}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_sieve",
+    "id": "152c6cd4-0044-5c49-acfa-ad9e7d5c0e55",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A weighted sieve on the shifted primes $p-1$, $Z<p\\le 2Z$, sifted by a finite set of odd primes with densities $1/(q-1)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_survivors",
+    "id": "a56df4bc-849f-5394-848b-f987abdcfd87",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A positive proportion of the primes $p\\in(Z,2Z]$ have $p-1$ free of a given sparse set of odd primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_asymp",
+    "id": "5072452a-0e8d-56e0-b80e-d6f9e04e28d2",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The numerical conditions of the construction hold for every large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_atypical",
+    "id": "bdc0c967-4275-525c-8ae3-c93e63c1cc91",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few atypical moduli: Larsen's large-sieve count"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_atysum",
+    "id": "6524b549-52e7-509c-85ac-0cfefc0a2d81",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The expected number of atypical products in the random set of moduli"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_base",
+    "id": "a1f1df83-98b7-5d9e-94f0-3771a93b4c02",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The set Q^(1): Lemma 3.2 with q >= y/log^4 y and a fixed number of prime factors"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_count",
+    "id": "eee06e2a-54d0-5a3f-8b8e-a3b8770351d4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The number of subsets with at most m elements"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_dm",
+    "id": "9c6c8c46-3345-595c-836d-e33b2e1fa56a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The two overlap sums of the random construction"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_famb",
+    "id": "d2209a52-7014-5293-8f78-546ce4b4ff3e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "One far family with the bounds used in the union bound"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_far",
+    "id": "ee6e6ca6-9178-50d1-bf85-f335e4a6cd16",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Far sets for typical moduli (Lemmas 7.3 and 7.4)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_group",
+    "id": "f3ac694e-62d9-5c43-a1b2-e71f1f1a87a1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Grouping the overlap sums by the common prime factors"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_harmonic",
+    "id": "6e7b603b-f4e3-590e-a901-712c82a2d854",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A harmonic-sum bound for moduli q with prescribed prime factors of (q-1)/2"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_janson",
+    "id": "a5dd8851-c8a0-5950-bce2-c458d0e6a35c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Janson's lower-tail inequality for independent inclusions with arbitrary probabilities"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_jstruct",
+    "id": "09500d56-b908-575b-8a4c-14780b9cb08f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Janson's inequality for the two-stage random choice of the moduli"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_lemma_11",
+    "id": "6052ce2e-94b8-5c3b-85e2-78c6cab5952f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Larsen's Lemma 11 in a quantitative form"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_lemma_7_4",
+    "id": "553ec41d-84e4-5f81-ae2a-cab077889b49",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lemma 7.4: a variance bound from typicality"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_lemma_7_7",
+    "id": "d7d45f2b-f7e6-58ac-96ad-1ca2475386bb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lemma 7.7: Larsen's Lemma 10 from the variance form of Property 7"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_moduli",
+    "id": "58516efe-93a7-509c-8ddf-6572b76d141d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The moduli Q_1, Q_2 of Larsen's Proposition 3, with Property 8 and Larsen's Lemmas 10 and 11"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_moment",
+    "id": "f3548fea-2c30-567a-91ff-a2dec95c9b8a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A moment bound for the number of sets of a family that lie in a random subset"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_pm_basic",
+    "id": "6bccb479-e747-5a58-aaa0-f20927e0259e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Product measures on the subsets of a finite set: total mass and independence"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_prop8",
+    "id": "a7f1501a-91e4-5926-a028-8af296318999",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Property 8: removing the prime factors of one divisor of s(z)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_prop_7_6",
+    "id": "ca6250fb-ee88-58e2-a17e-c025414ea392",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Proposition 7.6: the sets Q_1, Q_2 with Properties (2'), (3)-(6), 8 and (7^V)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_qfinish",
+    "id": "c89aa310-eda7-51a2-b254-a51d08638531",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The random stage with the far families as index set"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_qnum",
+    "id": "6396f3db-dfd9-5de7-b778-8da03537fe0d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The thinning probability of the moduli and its bounds"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_qrand",
+    "id": "fc5caa7c-508b-544e-9511-ff7288adee9e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Steps 1-2 of Proposition 7.6: the random set of moduli and its far sets"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_qsplit",
+    "id": "a152de43-3d48-5578-92e5-d920012b0061",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Steps 3-4 of Proposition 7.6: the split and the variance form of Property 7"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_split",
+    "id": "349e0d35-c7ed-5902-9719-bcee213fa77b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The split of the moduli by a random partition of the primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_stage",
+    "id": "1afae4ba-a5d6-5c42-8578-fe76efaa8a21",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The random choice of the moduli: an outcome avoiding every bad event"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246r_step4",
+    "id": "3148ae6c-5a27-56ed-8359-9f44732a326a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "From far sets at net points to the variance form of Property 7"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_abel",
+    "id": "b5ff6a62-5c1b-5be3-b915-98021547a9e1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Partial summation: a sum with partial sums $O(t/\\log^2t)$ has $\\sum_{z_1<k\\le z_2}c_k/k=O(1/\\log z_1)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_chi_count",
+    "id": "0c036d9f-4155-535f-a701-90f1bc414d0b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Primes weighted by the Jacobi symbol $(v/\\ell)$: $\\sum_{\\ell\\le t,\\,(\\ell,W)=1}(v/\\ell)=O(t/\\log^2t)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_class_count",
+    "id": "326e213c-3390-5261-bd50-3cea01458146",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The prime number theorem in one reduced class modulo a fixed $W$, with error $O_W(t/\\log^2t)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_euler_split",
+    "id": "1418f906-bec2-578b-a8fe-307b7711d2c4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The prime-pair weights over integers built from split primes: $\\sum_{s\\le T}\\mathfrak S(s)/s\\ll(\\log T)^{1/2}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_inert_omega",
+    "id": "c99d9769-e934-508f-b1bc-817b397d622f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The half-dimensional local product bound for the primes inert in $\\mathbb Q(\\sqrt v)$, with density $1/(\\ell-1)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_jacobi_sum",
+    "id": "2219dcdd-27f4-56a1-beea-41a1b9283923",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Half of the reduced classes modulo $W$ have $(v/a)=1$: $\\sum_{a<W,\\,(a,W)=1}(v/a)=0$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_parity",
+    "id": "8646dead-a56f-54f8-82da-180b616c11a7",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The parity step of Lemma 9.5: a survivor $(p-1)/2<z^3$ of the sieve has no inert factor, a square factor $\\ell^2$, $\\ell\\ge z$, or exactly two"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_sieve",
+    "id": "c1603faf-b73f-5ad5-9c39-c78587f20699",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The sieve problem of Lemma 9.5: $(p-1)/2$ for $p\\le x$, $p\\equiv c\\ (W)$, sifted by the inert primes below $z$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_sifted_lower",
+    "id": "ebe99bba-96e5-5f87-97af-b9536f008a7f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The half-dimensional sieve at the Bombieri--Vinogradov level: $S(\\mathcal A,x^{1/2-\\eta})\\gg\\sqrt\\eta\\,x/(\\log x)^{3/2}$, uniformly in $c$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_split_recip",
+    "id": "c7369ab0-756e-51ad-8e3a-990c4d7067a0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Mertens' theorem for the split primes: $\\sum_{\\ell\\le T,\\,(v/\\ell)=1}1/\\ell\\le\\frac12\\log\\log T+O(1)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_square_count",
+    "id": "ac64dc8a-3bba-584d-a306-ff53354945d5",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few shifted primes are divisible by the square of a large prime: $\\#\\{p\\le x:\\ \\ell^2\\mid(p-1)/2,\\ \\ell\\ge z\\}\\le x/z+1$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246s_two_inert",
+    "id": "13762bf0-e624-5c2f-be17-63e255cbb906",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The survivors with two large prime factors: $\\#\\{p\\le x:\\ (p-1)/2=s\\ell_1\\ell_2,\\ s\\in\\mathcal U,\\ x^{1/2-\\eta}\\le\\ell_1<\\ell_2\\}\\ll\\eta^{3/2}x/(\\log x)^{3/2}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246t_gamlow",
+    "id": "ade22803-5e3a-5200-b5c1-e7c3f76f9cfa",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Explicit lower bounds for the gamma function on the strip 1 <= Re s <= 3/2"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246t_kmod",
+    "id": "9c92f3bc-269e-5fdb-bed8-09e47300b8f4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lower bounds for the modulus of the reflected gamma kernel on a vertical line"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246t_kphase",
+    "id": "6974597f-4894-5dda-84e7-e783ddcfe742",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The phase of the reflected gamma kernel on a vertical line, with an explicit O(n/t) error"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246t_lineder",
+    "id": "88259c82-af12-5eed-84f6-e62d9c70c91c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The derivative of the gamma kernel along a vertical line"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246t_refl",
+    "id": "9d8a45cb-87ae-5ed0-ac7f-c8cdf4d08ae3",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The gamma factor of a number field through the reflection formula"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_avgp",
+    "id": "94d1286c-7f6a-5b95-9e47-434657fb0708",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Averaging a sum over moduli 2pd over primes p"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_badr",
+    "id": "c56d8c81-eab4-5b43-ae7c-66c71780379d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few k with dk + a prime have a prime factor 1 modulo r"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_bt_recip",
+    "id": "2fcb7e6d-097c-5b86-8267-4759e8083902",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Reciprocals of primes 1 modulo r, from the Brun-Titchmarsh inequality"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_classes",
+    "id": "8261a969-f5f4-506f-852a-5ece0b7b4d4a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The forbidden classes of n, 2dn + a, 2d'n + a modulo a prime"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_cofactors",
+    "id": "4d439c5f-8680-510c-a2b4-f2a74456ad65",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The cofactors k of Larsen's Section 5: Lemma 6.2 and Fact K* together"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_cs",
+    "id": "b48ce0c2-065f-5299-abaa-626960e36c4e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "From a first and a second moment to many large pools"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_divisors",
+    "id": "cceada12-b5f4-5947-9582-8defce9a4da2",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The w-fold products of primes in [sqrt y, y]"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_fiber",
+    "id": "33857058-5c6b-5eca-99aa-b58463f025fb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Counting the products 2pk' with p in a set of large primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_index",
+    "id": "921bf0af-dc5c-5208-8941-3f19f95b018d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lemma 4.4: few dk + a lie in a subgroup of index p"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_kernel",
+    "id": "235f1f2b-efc7-5fdf-bcfb-5d0104dd4557",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The kernel of a non-trivial Dirichlet character of odd order"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_kstar",
+    "id": "676debfb-1bf0-55d6-8c2f-b56e3c07fb0c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Fact K*: no proper subgroup of odd index holds many of the primes dk + a"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_levels",
+    "id": "13b7a1e8-2cd6-5e22-8734-67f2fb1ce3c2",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The exponents of Lemma 2 at the modulus 2pd and the length x/(2p)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_lower",
+    "id": "e06d67ff-d2b9-51a9-b0aa-35cf17ecaddb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Many k with dk + a prime, k/2 rough and composite, in a residue class"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_reduce",
+    "id": "fdd00e25-565f-525b-935e-871404785448",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A subgroup of index divisible by p is seen modulo L(p)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_rint",
+    "id": "9ffb913f-4151-5e85-bc92-797ae9563545",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The reciprocals of the primes in [R_1, R_2] are negligible"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_rough_upper",
+    "id": "66d78b2f-0f30-55ef-accf-18818d8c3d79",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Integers up to x free of prime factors up to x^iota"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_s5",
+    "id": "0cd83a8c-1cb5-518c-8e72-f3fc1953c0a6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lemma 6.2 (Fact S5): many cofactors k with many primes dk + a"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_scale",
+    "id": "d264856e-2f84-5a74-90d2-5780e625c930",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The parametrization w, t, x of Section 2.1 for large y"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_sing",
+    "id": "fdc5ed3f-c71a-5d65-8c77-c8d7cfa93932",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The singular series of a pair of linear forms is O(log log n)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_twoval",
+    "id": "5038a035-66c5-54e4-b069-d77913f50256",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "An upper bound for k with dk + a and d'k + a both prime"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246u_window",
+    "id": "3f12cbbd-d537-5d36-9ca0-fa170ae00724",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The reciprocals of the primes in (x^iota, x^(5 iota/4)] sum to at least 1/6"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_apchar",
+    "id": "5efdd669-9ffa-55b1-ab94-07ca249c8df8",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "One modulus: the prime-counting error through primitive characters"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_badcount",
+    "id": "f1c06194-8140-5f8a-85c9-f5ea94185f70",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few divisors d of N share a large factor with a given modulus"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_core",
+    "id": "3bbfee51-1e56-5b08-9d27-c84294237450",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Larsen's Proposition 2 with abstract hypotheses on the moduli d"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_divdensity",
+    "id": "a0d532ed-2649-58ee-8b50-875601fb507d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The proportion of w-element divisors of N that are multiples of g"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_dyadic",
+    "id": "95104d51-8541-5930-b54e-6e530b6c6cec",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Lemma 4 with the weight 1/max(X', X_0), by dyadic decomposition"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_perd",
+    "id": "a68af6b3-15d8-542a-8cc0-86f7e1df83e0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "One modulus d: Larsen's first three buckets, and the fourth as a sum"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_prop_6_1",
+    "id": "bcd320bb-e74e-5f02-99b3-82c080cce52b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Proposition 6.1: Larsen's Proposition 2 at the level 1/5"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_reduction",
+    "id": "bed58c2e-0249-5a28-bae1-8331392183d9",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "From primes in progressions to primitive characters, for moduli divisible by 2d"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_regroup",
+    "id": "e5a1653c-4e96-5343-b683-02999d0a3aac",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Grouping the characters of all moduli by their primitive characters"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_split",
+    "id": "e0cb7ed2-cb96-584c-88e7-e3b0c32228d2",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Larsen's four buckets for the pairs (d, q_1)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246v_sumbound",
+    "id": "30eecfad-f491-5501-9759-eedba0f5059e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The double sum over d and q bounded by explicit functions of x"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246w_class",
+    "id": "61be5c7f-0258-5deb-9240-c11652b3563e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Larsen's class $a \\bmod q$ of a compatible progression, with an integer $\\equiv\\pm1\\pmod{12}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246w_witness",
+    "id": "3b540119-b210-5dea-b4be-55aaca7965fd",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A square witness $gP$ from a multiplier $P$ with $P\\equiv a \\pmod q$ and $gP$ a square modulo $\\lambda(P)/2$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246x_arc",
+    "id": "ded67b7e-ad1d-5036-ba4b-5a1ec25167ff",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Values of a character of a finite abelian group: roots of unity, kernel, arcs"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246x_cover",
+    "id": "41b730dd-c1e0-50cc-a87b-32e036529402",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The covering property: few moduli carry a large part of a set in few residues"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246x_cover_units",
+    "id": "9b29bb36-5c74-552a-8d42-e3e9a01612e3",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The covering property for products of units modulo k"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246x_f12a",
+    "id": "6ee713cc-3b23-5f87-9f6c-5834c084801e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Fact F12(a): genericity of random J-subsets of the pool (Larsen, Lemma 15)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246x_lemma14",
+    "id": "9e5ce060-4afa-5583-9456-47b0f1aedbc6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Larsen's Lemma 14: the larger sieve with an explicit constant"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246x_noncon",
+    "id": "e2230af4-e1bc-5d44-a8bf-b4507f8cf2f4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Non-concentration of the pool for each character non-trivial on G_2"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246x_root",
+    "id": "fea4eeca-84fb-57b5-86e3-126f1dc84592",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Two facts on complex numbers of modulus one"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246x_tail",
+    "id": "f523b9f6-e84f-50fd-9df2-d1b472a24584",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few random J-subsets meet a dense set in fewer than m points"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246y_class",
+    "id": "ecdd5a84-ba4c-5955-b25b-1efcd5b41d15",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The class $c$ modulo $W$ for the last prime of Larsen's multiplier: Chinese remainder theorem, reciprocity and a non-residue"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246y_lastprime",
+    "id": "9f26b33e-be00-581a-88bc-f8e07f9613fc",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The last prime of Larsen's multiplier from the sieve lemma for split primes in shifted primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246y_primes",
+    "id": "2722f752-63ed-50b3-bc97-245c054b8efb",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Choosing the first primes of Larsen's multiplier: Dirichlet's theorem with congruence conditions at the earlier primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246y_sqmod",
+    "id": "26894f41-3201-5349-8469-46a51317da93",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A unit that is a quadratic residue modulo every prime of an odd modulus is a square modulo it (Hensel lifting)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246y_verify",
+    "id": "41c98fc5-e75b-5e84-b6d8-e3ac539fdf89",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The checks of Larsen's multiplier $P=p_1\\cdots p_k$: $\\lambda(P)/2$, coprimality, and $gP$ a square modulo $\\lambda(P)/2$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_dichotomy",
+    "id": "a1fbeb5b-9943-5318-bdb8-dddf6f00fee0",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Generation dichotomy in the 2-part of a finite abelian group: short words or a sign character"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_eff_size",
+    "id": "25e02aaf-36f6-5f76-9df0-a1f3c16eea6e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Effective size of a family of products of at least a primes of J-subsets"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_greedy",
+    "id": "453d71ac-1ec3-547c-a1db-08a0ae6d2a0d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Greedy choice of pairwise disjoint J-subsets with prescribed classes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_jacobi_sum",
+    "id": "ce1eb4f0-98fc-50c4-acb5-dd6f97fa3bba",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Jacobi symbols of a non-square sum to a bounded amount over odd integers"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_lemma_4_6",
+    "id": "521d2668-d6bd-5ba9-9266-20988ed0ff3d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Odd order of the shifted product modulo k_2 for all but x/log^2 x moduli, by quadratic characters only"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_per_modulus",
+    "id": "643b8b5a-01d1-5bb1-87ab-c6f379de778f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "For one modulus k: odd-order target reached by disjoint pieces, or a quadratic character (./q) almost always 1"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_quad_amplify",
+    "id": "6114c7b4-a693-5c29-b660-5516c432d24a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Larsen-style amplification: products of moduli on which a weighted family of Jacobi symbols is almost always 1"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_quad_char",
+    "id": "01c2a06f-3104-576c-b9c7-d0de1c76e510",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Homomorphisms from the unit group modulo an odd m to the signs are Jacobi symbols"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_quad_mean",
+    "id": "4c08ceb0-3e23-5211-bba0-1658d87e9c16",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A mean value of weighted sums of Jacobi symbols over odd integers"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_sieve",
+    "id": "b77a2762-90b7-55b4-b4e7-dd2177712028",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few moduli k have a divisor q on which a weighted family of Jacobi symbols is almost always 1"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_two_dual",
+    "id": "30929e3b-634d-56fe-8fa6-e45172169195",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A set not generating a finite abelian 2-group lies in the kernel of a non-trivial sign character"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_two_part",
+    "id": "62388fbe-c644-56fd-9db8-a8884e8c4038",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The 2-part of Euler's function of a modulus whose prime factors p have 2^T not dividing p-1"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246z_zero_sum_piece",
+    "id": "a4165def-3fbd-57c0-aa00-aebf2f6fa1ee",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Zero-sum pieces of at least a elements in every J-subset"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246a_lc_class",
+    "id": "5e17165e-8678-5a10-9aa8-8c0e156285c3",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Solving the class congruences together with $t\\equiv 1 \\pmod{12}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246a_lc_cls",
+    "id": "68c8d924-df44-5d2e-970b-b335e489dcbf",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A residue class for the last prime of the multiplier"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246a_lc_dirichlet",
+    "id": "d206612d-71f4-5fdf-a4fd-0be57e76cdda",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A prime in a class modulo $K$ that is $1$ modulo the large primes of $n$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246a_lc_extend",
+    "id": "4029ed86-bc45-5ffb-bfd1-cdc1bdce0d11",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Adding one large prime to a Lucas–Carmichael compatible progression"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246a_lc_final",
+    "id": "bcc1b727-90d5-573f-8706-ec9b933ca502",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The class condition modulo $12$ for the reduced progression"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246a_lc_prime",
+    "id": "4c3f41eb-dc30-5afe-ab3b-6fc322fc8f89",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The first prime of the multiplier"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246a_lc_resid",
+    "id": "f7388733-82d2-50a2-a898-a28e5151f91c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Residues modulo $3$ and $4$ attached to a Lucas–Carmichael compatible progression"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_lastprime_minus",
+    "id": "a6fbbe2b-b803-5905-ad05-20eff1f2aaf4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The last prime of a multiplier from the $p+1$ form of the sieve lemma for split primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_parity",
+    "id": "27fa818a-9a2d-5bba-b263-d78eac083277",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The parity step of the $p+1$ form of Lemma 9.5: a survivor $(p+1)/2<z^3$ of the sieve has no inert factor, a square factor $\\ell^2$, $\\ell\\ge z$, or exactly two"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_sieve",
+    "id": "cd2121bc-a3fb-51da-ba7d-477dad5251c1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The sieve problem of the $p+1$ form of Lemma 9.5: $(p+1)/2$ for $p\\le x$, $p\\equiv c\\ (W)$, sifted by the inert primes below $z$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_sifted_lower",
+    "id": "4546de97-1afa-5bb9-87d1-d4f0094290d6",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The half-dimensional sieve for $(p+1)/2$ at the Bombieri--Vinogradov level: $S(\\mathcal A,x^{1/2-\\eta})\\gg\\sqrt\\eta\\,x/(\\log x)^{3/2}$, uniformly in $c$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_sqmult_a",
+    "id": "4b9a7b0b-0d50-5aad-9c52-13bb9c2dbc89",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A square multiplier for $(-1,-s^2)$: one prime, by Dirichlet's theorem"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_sqmult_b",
+    "id": "b23297f2-f778-53c9-a529-d409afea7041",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A square multiplier for $(1,-s^2)$: one prime, from a prime all of whose $(P-1)/2$ factors are $1\\bmod4$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_sqmult_c",
+    "id": "d024d21b-34c3-589b-bccd-fbe69f4f5e0f",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A square multiplier for $(-1,-3s^2)$: one prime, from a prime all of whose $(P+1)/2$ factors have $(3/\\ell)=1$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_sqmult_d",
+    "id": "15b28d0e-9af4-51df-965a-1cde3afdc46e",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A square multiplier for $(1,-3s^2)$: a product of two primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_sqmult_no_prime",
+    "id": "e44e7ff7-8015-566f-88dd-b7cabadad58b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "No prime is a square multiplier for $(1,-3s^2)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_square_count",
+    "id": "770790ba-b26c-5d04-a27a-ec30091996f4",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few primes $p$ have $(p+1)/2$ divisible by the square of a large prime: $\\#\\{p\\le x:\\ \\ell^2\\mid(p+1)/2,\\ \\ell\\ge z\\}\\le (x+1)/z$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246j_two_inert",
+    "id": "fd28fa48-881b-50d5-9275-650bfe2f1991",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The survivors with two large prime factors in $p+1$: $\\#\\{p\\le x:\\ (p+1)/2=s\\ell_1\\ell_2,\\ s\\in\\mathcal U,\\ x^{1/2-\\eta}\\le\\ell_1<\\ell_2\\}\\ll\\eta^{3/2}x/(\\log x)^{3/2}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_class",
+    "id": "e20faef3-b237-5f3b-bb24-c3e3fa835871",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A member of the class of a progression with prescribed residue modulo 12"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_cls_minus",
+    "id": "d22dc617-548b-5616-bf10-646b61d5a117",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A residue class for the last prime of the multiplier, a = -1, with a sign"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_cls_plus",
+    "id": "8120be28-0b0a-51dc-9c7e-d4289dfe7a14",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A residue class for the last prime of the multiplier, a = 1, with a sign"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_dir",
+    "id": "31177d60-77d5-5f43-85ab-519c3a9ba4ad",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Primes in a progression with a fixed residue at the primes of a number (Dirichlet)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_extend",
+    "id": "e3573f09-4f14-5b1c-b31e-fc448b3e3d8c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Adding one prime to the gcd of a progression keeps conditions (C1) and (C2)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_final",
+    "id": "e22c1a7c-0759-5d67-827f-c6b0b10886e1",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The reduced progression is (a, b)-compatible and its class satisfies (★)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_mult_minus",
+    "id": "7e25c9be-c2a7-550d-91e6-554d69bc563b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The Lucas-Carmichael multiplier (a = -1) with the target sign ε g P"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_mult_plus",
+    "id": "a83709dd-549f-567b-b739-bd72a728be6d",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Larsen's multiplier for a = 1 with the target sign ε g P"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_red_minus",
+    "id": "4f595d32-0ab1-5bf8-9921-6600b779c03a",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The reduction at 3 and 4 for a = -1: at most two auxiliary primes"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_red_plus",
+    "id": "a19f8c73-7e9c-5583-b51a-c7305671bc91",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "The reduction at 3 and 4 for a = 1: at most one auxiliary prime"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246b_ab1_resid",
+    "id": "c6ac83bf-252f-5ac0-ba9f-3d97d6f4504c",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Local consequences of (a, b)-compatibility at 2, 3 and 4"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_plus_key",
+    "id": "7d180800-87b6-5355-8b53-ca9e018a30af",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Erdős's step for $p+1$: a set of odd primes with pairwise $q\\nmid q'+1$ and bounded $\\sum 1/(q-1)$ can be extended by a set of mass at least $\\delta(M)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_plus_kills",
+    "id": "e90baf7d-51a2-5cc7-b72e-202695590a0b",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "Few primes $p\\in(Z,2Z]$ have a prime factor $>Y$ in $p+1$ when $Z\\le Y^{1+\\eta}$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_plus_sieve",
+    "id": "39d7fd5d-0e7d-5509-b9ae-5720b61b1279",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A weighted sieve on the shifted primes $p+1$, $Z<p\\le 2Z$, sifted by a finite set of odd primes with densities $1/(q-1)$"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.p246q_plus_survivors",
+    "id": "57887930-0c18-5587-9127-560b8a646918",
+    "kind": "theorem",
+    "role": "helper",
+    "paper_label": "",
+    "title": "A positive proportion of the primes $p\\in(Z,2Z]$ have $p+1$ free of a given sparse set of odd primes"
+   }
+  ],
+  "excluded": [
+   {
+    "name": "LarsenShiftedCarmichael.p246x_ncsmall",
+    "id": "eba82841-3949-5e27-9dc5-3ffe25227d9d",
+    "status": "Open",
+    "reason": "retired, defective statement, Open on Prove2Me; superseded by p246f_ncsmall; imported by no accepted proof"
+   }
+  ],
+  "role_changes": [
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_3",
+    "old": "goal",
+    "new": "milestone",
+    "when": "2026-12-30 (the mission as read after extensions 260 and 261)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_5",
+    "old": "goal",
+    "new": "milestone",
+    "when": "2026-12-30 (the mission as read after extensions 260 and 261)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_1_6",
+    "old": "goal",
+    "new": "milestone",
+    "when": "2026-12-30 (the mission as read after extensions 260 and 261)"
+   },
+   {
+    "name": "LarsenShiftedCarmichael.thm_lc_compat",
+    "old": "goal",
+    "new": "milestone",
+    "when": "2026-12-31 (the mission as read after extension 262 and lanes X and AB1)"
+   }
+  ]
  }
 ]

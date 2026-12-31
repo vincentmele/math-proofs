@@ -1,0 +1,15 @@
+{
+ "id": "2252cb7c-3381-4236-baa9-95efe2e5849c",
+ "theorem_id": "ab1b029f-00ef-5b8b-b8cf-d880c8c0b2da",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T01:51:07.253115+00:00",
+ "updated_at": "2026-12-31T13:12:49.488836+00:00",
+ "accepted_at": "2026-12-30T01:52:03.707118+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** In the setting of the counting statement `p246d_products` (with $w\\equiv2u\\ (\\ell_0)$, $|P|=\\lambda^{10}$ and the half-hypothesis on odd-order characters), let $\\gamma>0$. For $\\lambda\\ge l_0(\\ell_0,w,\\gamma)$ and every square $\\mathrm{sq}$ modulo $L_2$ prime to $L_2$ there is $A\\subseteq P$ with $|A|\\ge(\\tfrac12-\\gamma)|P|$, $|A|\\equiv w\\ (\\ell_0)$, $\\prod_Ap\\equiv1\\ (L_1)$ and $\\prod_Ap\\equiv\\mathrm{sq}\\ (L_2)$.\n\n**Idea.** There are far more subsets with the prescribed residues than subsets with fewer than $(\\frac12-\\gamma)J$ elements.\n\n**Steps.** (1) By `p246d_products` there are at least $2^J/D$ subsets with the prescribed residues, $D=2\\ell_0^2\\varphi(L_2)J^{\\lambda^2}$, $J=\\lambda^{10}$. (2) By `p246d_hoeff` at most $2^Je^{-2\\gamma^2J}$ subsets have fewer than $(\\frac12-\\gamma)J$ elements. (3) $\\varphi(L_2)\\le L\\le e^\\lambda$, $J^{\\lambda^2}\\le e^{10\\lambda^3}$ and $2\\ell_0^2\\le e^{2\\ell_0^2}$, so $D<e^{2\\gamma^2J}$ as soon as $\\lambda\\ge(2\\ell_0^2+11)/\\gamma^2$; then $2^J/D>2^Je^{-2\\gamma^2J}$ and one of the subsets of (1) is not among those of (2).\n\n**Credit.** The remark after Fact P4 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (choosing, for each $J$-subset, a divisor with $(\\frac12-o(1))J$ prime factors), which refines the choice of the sets $\\mathcal A$ in Section 7 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (his divisors have $J(1-o(1))$ prime factors); it rests on the counting statement `p246d_products` and on Hoeffding's inequality. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246d_pieces",
+ "has_solution": true
+}

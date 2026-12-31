@@ -1,0 +1,15 @@
+{
+ "id": "411bceeb-8db3-4ef4-bd30-8c373e925e05",
+ "theorem_id": "9b29bb36-5c74-552a-8d42-e3e9a01612e3",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T00:43:16.67546+00:00",
+ "updated_at": "2026-12-31T13:13:24.489365+00:00",
+ "accepted_at": "2026-12-30T00:45:01.146371+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $P$ be a finite set of primes, $k\\ge1$, $n\\ge0$, and let $u_p\\in(\\mathbb Z/k\\mathbb Z)^\\times$ be the class of $p$ for $p\\in P$. Let $B$ be the set of products of $n$ distinct elements of $P$, and suppose that every set $S'$ of residues modulo $k$ with $R|S'|\\le k$ contains the residues of fewer than $\\eta|B|$ elements of $B$. Then for every set $S$ of units modulo $k$ with $R|S|\\le k$,\n$$\\#\\Bigl\\{T\\subseteq P:\\ |T|=n,\\ \\prod_{p\\in T}u_p\\in S\\Bigr\\}\\le\\eta\\binom{|P|}{n}.$$\n\n**Idea.** This restates the conclusion of the covering property (\"$k$ is not badly covered\", the complement of the set counted in `p246x_cover`) for products of units, the form in which it enters the genericity statement (hypothesis (Cov) of `p246x_f12a`).\n\n**Steps.** (1) A set of primes is the set of prime factors of its product, so $T\\mapsto\\prod_{p\\in T}p$ is injective on the $n$-subsets of $P$ and $|B|=\\binom{|P|}n$. (2) The residues $S'=\\{w\\bmod k: w\\in S\\}$ (the values $\\mathrm{val}(w)<k$) form a set of $|S|$ residues, as units with equal values are equal; so $R|S'|\\le k$ and the hypothesis applies to $S'$. (3) If $\\prod_{p\\in T}u_p=w\\in S$ then, in $\\mathbb Z/k\\mathbb Z$, $\\prod_{p\\in T}p=w$, so $(\\prod_{p\\in T}p)\\bmod k=\\mathrm{val}(w)\\in S'$. The map $T\\mapsto\\prod_{p\\in T}p$ is therefore an injection into $\\{b\\in B: b\\bmod k\\in S'\\}$, which has fewer than $\\eta|B|=\\eta\\binom{|P|}n$ elements.\n\n**Credit.** The covering property (\"$\\mathcal P_{k_1}$ covers $(\\mathbb Z/k_2\\mathbb Z)^\\times$ sufficiently\") of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, Section 7, pp. 42–43, in the form used for Facts F11(b) and F12(a) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246x_cover_units",
+ "has_solution": true
+}

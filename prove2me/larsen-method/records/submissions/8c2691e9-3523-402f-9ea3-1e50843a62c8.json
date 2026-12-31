@@ -1,0 +1,15 @@
+{
+ "id": "8c2691e9-3523-402f-9ea3-1e50843a62c8",
+ "theorem_id": "877b7f7f-ffb8-58a9-a752-222db167521e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:42:19.637721+00:00",
+ "updated_at": "2026-12-31T13:02:30.699483+00:00",
+ "accepted_at": "2026-12-28T01:43:05.224618+00:00",
+ "vote_count": 0,
+ "explanation": "## Odd order of $(ab)^{-1}p_2$ modulo $\\frac{p_3-a}2$ gives odd order of $bP^{-1}$ modulo $M_P$\n\n**Statement.** In the setting of `p246c_pair_data`, if $(ab)^{-1}p_2$ has odd order $o$ modulo $q_3=\\frac{p_3-a}2$, then $bP^{-1}$ has odd order modulo $M_P=\\mathrm{lcm}(q_2,q_3)$.\n\n**Steps.** $P$ is a unit modulo $M_P$. It suffices that $b^o\\equiv P^o$ modulo $q_2$ and modulo $q_3$. Modulo $q_2$: $p_2\\equiv a$ (as $p_2=2q_2+a$) and $p_3\\equiv ab$ (class condition modulo $N_2$ and $q_2\\mid N_2$), so $P\\equiv a^2b=b$. Modulo $q_3$: $p_3\\equiv a$, and $g^o=1$ with $g=(ab)^{-1}p_2$ and $ab$ a unit gives $p_2^o=(ab)^o$, so $P^o=a^{2o}b^o=b^o$.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), the proof of Proposition 5.5 (\"modulo $\\frac{p_2-a}2$ we have $p_2\\equiv a$ and $p_3\\equiv ab$ ...\"), which adapts the proof of Lemma 18 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, to the shift $p\\mapsto(p-a)/2$. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246c_pair_order",
+ "has_solution": true
+}

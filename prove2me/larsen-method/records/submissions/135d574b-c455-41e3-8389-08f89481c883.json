@@ -1,0 +1,15 @@
+{
+ "id": "135d574b-c455-41e3-8389-08f89481c883",
+ "theorem_id": "9e5ce060-4afa-5583-9456-47b0f1aedbc6",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T00:35:44.119701+00:00",
+ "updated_at": "2026-12-31T13:12:31.569114+00:00",
+ "accepted_at": "2026-12-30T00:37:07.320078+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $z>1$, let $K$ be a finite set of even positive integers $k$ such that every prime factor of $k/2$ exceeds $z$, and let $B$ be a finite set of positive integers less than $B_b$. Then\n$$\\sum_{k\\in K}\\sum_{0\\le a<k}\\#\\{b\\in B: b\\equiv a\\ (k)\\}^2\\le |K||B|+B_b^{\\log2/\\log z}|B|^2 .$$\n\n**Idea.** The larger-sieve count of Larsen's Lemma 14, with an explicit constant: the left side counts triples $(k,b,b')$ with $b\\equiv b'\\ (k)$; the diagonal $b=b'$ gives $|K||B|$, and for $b\\ne b'$ few moduli of the given shape divide $|b-b'|$.\n\n**Steps.** (1) For each $k$, $\\sum_{a<k}N_a^2=\\sum_{b,b'\\in B}[b\\equiv b'\\ (k)]$ (each $b$ lies in exactly one class $a=b\\bmod k$). (2) Swapping the sums, the left side is $\\sum_{b,b'}\\#\\{k\\in K: b\\equiv b'\\ (k)\\}$, and the terms $b=b'$ give $|K||B|$. (3) For $b\\ne b'$ put $n=|b-b'|<B_b$. If $k\\in K$ and $k\\mid n$ then $k/2$ divides $n/2$ and all its prime factors exceed $z$; $k\\mapsto k/2$ is injective on even numbers. (4) A positive integer $N$ has at most $N^{c}$ divisors all of whose prime factors exceed $z$, $c=\\log2/\\log z$: by strong induction, if a prime $p>z$ divides $N=pM$, every such divisor either is a divisor of $M$ of the same kind (if $p\\nmid d$, as $\\gcd(d,p)=1$) or is $p$ times one, so the count at most doubles, while $p^c\\ge z^c=2$; if no prime above $z$ divides $N$, only $d=1$ qualifies. (5) Hence each ordered pair $b\\ne b'$ contributes at most $(n/2)^c\\le B_b^c$, and there are at most $|B|^2$ of them.\n\n**Credit.** Lemma 14 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 42, used in Section 7 there and in the proof of Fact F11 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189; the method is the larger sieve of P. X. Gallagher. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246x_lemma14",
+ "has_solution": true
+}

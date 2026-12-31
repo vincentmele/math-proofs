@@ -1,0 +1,20 @@
+{
+ "theorem_id": "8646dead-a56f-54f8-82da-180b616c11a7",
+ "theorem_name": "LarsenShiftedCarmichael.p246s_parity",
+ "theorem_title": "The parity step of Lemma 9.5: a survivor $(p-1)/2<z^3$ of the sieve has no inert factor, a square factor $\\ell^2$, $\\ell\\ge z$, or exactly two",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246s_parity (v : ℤ) (W c : ℕ) (hW : 0 < W) (hWv : 8 * v ∣ (W : ℤ)) (hc4 : c % 4 = 3)\n    (hcW : Nat.Coprime ((c - 1) / 2) (W / 2)) (hJ : jacobiSym v ((c - 1) / 2) = 1)\n    (z : ℝ) (p : ℕ) (hp : p.Prime) (hpc : p ≡ c [MOD W]) (hz : (((p - 1) / 2 : ℕ) : ℝ) < z ^ 3)\n    (hsift : ∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ (p - 1) / 2 → ¬ ℓ ∣ W → jacobiSym v ℓ = -1 → z ≤ (ℓ : ℝ)) :\n    (∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ (p - 1) / 2 → jacobiSym v ℓ = 1) ∨\n    (∃ ℓ : ℕ, ℓ.Prime ∧ z ≤ (ℓ : ℝ) ∧ ℓ ^ 2 ∣ (p - 1) / 2) ∨\n    (∃ s ℓ₁ ℓ₂ : ℕ, (∀ q ∈ s.primeFactors, ¬ q ∣ W ∧ jacobiSym v q = 1) ∧ ℓ₁.Prime ∧ ℓ₂.Prime ∧\n      z ≤ (ℓ₁ : ℝ) ∧ ℓ₁ < ℓ₂ ∧ (p - 1) / 2 = s * ℓ₁ * ℓ₂) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $8v\\mid W$, $c\\equiv3\\pmod4$, $((c-1)/2,W/2)=1$ and $(v/\\frac{c-1}2)=1$. Let $p\\equiv c\\pmod W$ be prime, $n=(p-1)/2<z^3$, and suppose every prime $\\ell\\mid n$ with $\\ell\\nmid W$ and $(v/\\ell)=-1$ is $\\ge z$. Then either every prime factor $\\ell$ of $n$ has $(v/\\ell)=1$; or $\\ell^2\\mid n$ for a prime $\\ell\\ge z$; or $n=s\\ell_1\\ell_2$ with primes $z\\le\\ell_1<\\ell_2$ and $s$ composed of primes $q\\nmid W$ with $(v/q)=1$. The reason is the parity congruence $(v/n)=(v/\\frac{c-1}2)=1$, as $n\\equiv\\frac{c-1}2\\pmod{W/2}$ and $4|v|\\mid W/2$.",
+ "created_at": "2026-12-29T23:12:17.627645+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_5_split`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

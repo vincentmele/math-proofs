@@ -1,0 +1,10 @@
+[0;31m  ***   Warning: new stack size = 200000000 (190.735 Mbytes).[0m
+classes 14952, OK 14952, tags Mat(["OK", 14952]), wall 10.735000000000000000000000000000000000 s
+[0;31m  ***   Warning: new stack size = 200000000 (190.735 Mbytes).[0m
+classes 13361, OK 13361, tags Mat(["OK", 13361]), wall 6.6090000000000000000000000000000000000 s
+[0;31m  ***   Warning: new stack size = 200000000 (190.735 Mbytes).[0m
+classes 14964, OK 14964, tags Mat(["OK", 14964]), wall 12.485000000000000000000000000000000000 s
+[0;31m  ***   Warning: new stack size = 200000000 (190.735 Mbytes).[0m
+classes 9098, OK 9098, tags Mat(["OK", 9098]), wall 3.5120000000000000000000000000000000000 s
+m <= 60: compatible 52375, incompatible by C1 23988, C2 710, C3 3447, total 80520
+dc92cb8c61dba966db6bb5ea3fa74d69d406ae4a310d361bb56a3a19e6d951a6  all.gp

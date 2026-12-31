@@ -1,0 +1,15 @@
+{
+ "id": "686d8167-6ecd-4f94-812d-cadea9827cbe",
+ "theorem_id": "5efdd669-9ffa-55b1-ab94-07ca249c8df8",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:16:40.331418+00:00",
+ "updated_at": "2026-12-31T13:14:28.484484+00:00",
+ "accepted_at": "2026-12-29T21:17:27.779627+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $q\\ge1$, $X\\ge1$, with $\\chi^\\ast$ the primitive character inducing $\\chi$,\n$$\\max_{(c,q)=1}\\Bigl|\\pi(X;q,c)-\\frac{\\pi(X)}{\\varphi(q)}\\Bigr|\\le2\\Bigl(\\frac1{\\varphi(q)}\\sum_{\\chi\\bmod q}\\sup_{0\\le X'\\le X}|\\psi'(X',\\chi^\\ast)|+2\\log q+2\\sqrt X\\log X\\Bigr).$$\n\n**Idea.** The \"standard manipulations\" at the start of the proof of Larsen's Proposition 2: pass from $\\pi$ to $\\theta$, expand the progression in characters, replace each character by its primitive one, and $\\theta$ by $\\psi$.\n\n**Steps.** (1) $\\pi(X;q,c)-\\pi(X)/\\varphi(q)=\\sum_{p\\le X}b(p)/\\log p$ with $b(p)=\\log p\\,([p\\equiv c]-1/\\varphi(q))$; Abel's inequality (summation by parts, the weights $1/\\log p$ decrease) bounds it by $(1/\\log2)\\max_{k\\le X}|\\sum_{p\\le k}b(p)|\\le2\\max_k|\\cdots|$. (2) Orthogonality (`DirichletCharacter.sum_char_inv_mul_char_eq`): $\\sum_{p\\le k}b(p)=\\varphi(q)^{-1}\\sum_\\chi\\bar\\chi(c)\\,(\\theta(k,\\chi)-[\\chi=\\chi_0]\\theta(k))$. (3) $\\theta(k,\\chi)$ and $\\theta(k,\\chi^\\ast)$ differ only at primes $p\\mid q$, by at most $2\\log q$. (4) For $\\chi=\\chi_0$, $\\chi^\\ast$ is trivial and $\\theta(k,\\chi^\\ast)-\\theta(k)=0$; for $\\chi\\ne\\chi_0$, $\\chi^\\ast\\ne1$, so $\\psi'(k,\\chi^\\ast)=\\psi(k,\\chi^\\ast)$, and $|\\theta(k,\\chi^\\ast)-\\psi(k,\\chi^\\ast)|\\le\\psi(k)-\\theta(k)\\le2\\sqrt k\\log k$ (Mathlib's `Chebyshev.psi_sub_theta_le`). There are $\\varphi(q)$ characters.\n\n**Credit.** The reduction is the one at the start of the proof of Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 14, used in the proof of Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189; it is the classical first step of the Bombieri–Vinogradov theorem. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_apchar",
+ "has_solution": true
+}

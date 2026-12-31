@@ -1,0 +1,21 @@
+{
+ "theorem_id": "8b061875-3a17-5c84-b4f9-aa5d851a2af8",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_lc_square_multiplier",
+ "theorem_title": "The Lucas–Carmichael multiplier with a square target: $P$ with $a^{-1}P\\equiv1\\pmod q$ and $-gP$ a square modulo $\\lambda_+(P)/2$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_lc_square_multiplier : LCSquareMultiplierProperty := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For the integers $\\lambda_+(P)=\\operatorname{lcm}\\{p+1:p\\mid P\\text{ prime}\\}$: for every reduced class $a\\bmod q$ ($q\\ge1$) that contains integers $\\equiv1\\pmod{12}$ and every positive odd squarefree $g$ there is a squarefree odd $P$ with at least two prime factors, all $\\equiv1\\pmod 4$ and none dividing $g$, such that $\\lambda_+(P)/2$ is odd and prime to $q$ and to $gP$, $a^{-1}P\\equiv1\\pmod q$, and $$-gP\\text{ is a square modulo }\\lambda_+(P)/2.$$\n\n**Formalization Note** The statement is the property `LCSquareMultiplierProperty` of the bundle `Def_LarsenShiftedCarmichaelLC`; $\\lambda_+$ is `lambdaA (-1)`, and \"a square modulo $\\lambda_+(P)/2$\" is `IsSquare` in `ZMod (lambdaA (-1) P / 2)`.",
+ "created_at": "2026-12-30T19:00:51.072884+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelLC",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the Lucas–Carmichael multiplier lemma, part of the extension of Theorem 1.6 (b) to every progression that the local conditions allow.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

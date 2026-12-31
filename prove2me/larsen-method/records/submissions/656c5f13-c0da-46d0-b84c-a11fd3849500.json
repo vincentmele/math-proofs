@@ -1,0 +1,15 @@
+{
+ "id": "656c5f13-c0da-46d0-b84c-a11fd3849500",
+ "theorem_id": "2705a8da-5f5b-5b62-88ba-b9dbf265f3a2",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:48:35.277906+00:00",
+ "updated_at": "2026-12-31T13:14:24.854349+00:00",
+ "accepted_at": "2026-12-30T11:02:15.907552+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Corollary 1.10: (a) if a Carmichael number $n_1$ lies in the class $r \\pmod m$, then for every $\\varepsilon>0$ more than $x^{1/108-\\varepsilon}$ Carmichael numbers $n\\le x$ lie in that class, for large $x$; (b) if $n_1$ is a Carmichael number and $d\\mid n_1$, then the same holds in the class $0 \\pmod d$.\n\n**Proof.** The reduction `cor_1_10_from_prop1` takes Theorem 1.5 (the exponent-$1/108$ count of seeds, `thm_1_5`) in the form of the property `Prop1Holds (1/108)`. Theorem 1.5 is exactly this property, so the proof is the application of the reduction to the theorem, eta-expanded.\n\n**Credit.** The statement and the deduction are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Corollary 1.10 and Section 9. It rests on the method of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, through Theorem 1.5 (Larsen's Proposition 1 with the exponent $1/168$ replaced by $1/108$); this step uses only that theorem. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.cor_1_10",
+ "has_solution": true
+}

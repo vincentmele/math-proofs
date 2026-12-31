@@ -1,0 +1,20 @@
+{
+ "theorem_id": "41c98fc5-e75b-5e84-b6d8-e3ac539fdf89",
+ "theorem_name": "LarsenShiftedCarmichael.p246y_verify",
+ "theorem_title": "The checks of Larsen's multiplier $P=p_1\\cdots p_k$: $\\lambda(P)/2$, coprimality, and $gP$ a square modulo $\\lambda(P)/2$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246y_verify (q g : ℕ) (hq : 0 < q) (hgodd : Odd g) (a : ℤ) (ha : Int.gcd a q = 1)\n    (S : Finset ℕ) (hSne : S.Nonempty) (pk : ℕ)\n    (hS : ∀ p ∈ S, p.Prime ∧ p % 4 = 3 ∧ g < p ∧ p < pk)\n    (hpk : pk.Prime ∧ pk % 4 = 3 ∧ g < pk)\n    (hcopS : ∀ p ∈ S, Nat.Coprime ((p - 1) / 2) (q * g * ∏ p' ∈ S, p'))\n    (hcopk : Nat.Coprime ((pk - 1) / 2) (q * g * ∏ p' ∈ S, p'))\n    (hmod : ((pk * ∏ p ∈ S, p : ℕ) : ℤ) ≡ a [ZMOD q])\n    (hsq : ∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ ∏ p ∈ insert pk S, (p - 1) / 2 →\n      jacobiSym ((g * (pk * ∏ p ∈ S, p) : ℕ) : ℤ) ℓ = 1) :\n    ∃ P : ℕ, Squarefree P ∧ Odd P ∧ 2 ≤ P.primeFactors.card ∧\n      (∀ p ∈ P.primeFactors, p % 4 = 3 ∧ ¬ p ∣ g) ∧\n      Odd (carLam P / 2) ∧ Nat.Coprime (carLam P / 2) q ∧ Nat.Coprime (carLam P / 2) (g * P) ∧\n      (a : ZMod q)⁻¹ * (P : ZMod q) = 1 ∧ IsSquare (((g * P : ℕ) : ZMod (carLam P / 2))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $T=S\\cup\\{p_k\\}$ be a set of at least two primes $\\equiv3\\pmod4$ larger than the odd integer $g$, with $p_k>p$ for $p\\in S$, and put $P=\\prod_{p\\in T}p$, $M_p=\\frac{p-1}2$. Suppose every $M_p$ is prime to $qg\\prod_{p'\\in S}p'$, $P\\equiv a\\pmod q$ for a unit $a$ modulo $q$, and $\\left(\\frac{gP}\\ell\\right)=1$ for every prime $\\ell\\mid\\prod_{p\\in T}M_p$. Then $P$ is squarefree and odd with at least two prime factors, all $\\equiv3\\pmod4$ and not dividing $g$; $\\lambda(P)=\\mathrm{lcm}(p-1)=2\\,\\mathrm{lcm}(M_p)$, so $\\lambda(P)/2$ is odd and prime to $q$ and to $gP$; $a^{-1}P\\equiv1\\pmod q$; and $gP$ is a square modulo $\\lambda(P)/2$ (Hensel's lemma, child `p246y_sqmod`).",
+ "created_at": "2026-12-29T23:00:40.337153+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_6_square_multiplier`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

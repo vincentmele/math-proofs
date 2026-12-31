@@ -1,0 +1,15 @@
+{
+ "id": "ca796900-1f23-4d40-8762-c83664127f64",
+ "theorem_id": "7e25c9be-c2a7-550d-91e6-554d69bc563b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:53:13.02992+00:00",
+ "updated_at": "2026-12-31T13:18:12.875206+00:00",
+ "accepted_at": "2026-12-31T02:54:36.958497+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** The multiplier $P=p_1p_2$ for $a=-1$, with target $\\varepsilon gP$ a square modulo $M=\\lambda_{-1}(P)/2$: the second prime splits in $\\mathbb Q(\\sqrt{-\\varepsilon gp_1})$.\n\n**Steps.** (1) Residues $a_1,a_2\\equiv1\\pmod4$ with $a_1a_2\\equiv A\\pmod q$, both $\\not\\equiv-1$ modulo the odd primes of $q$. (2) $p_1\\equiv a_1\\pmod{\\operatorname{lcm}(q,4)}$ by Dirichlet's theorem, with $(p_1+1)/2$ prime to $3qgp_1$. (3) The class $c$ for $-\\varepsilon gp_1$ (child `p246b_ab1_cls_minus` with sign $-\\varepsilon$), with $\\left(\\frac c\\ell\\right)=\\left(\\frac{-\\varepsilon g}\\ell\\right)$ at the primes $\\ell$ of $(p_1+1)/2$. (4) The last prime $p_2\\equiv c\\pmod W$ with every prime of $(p_2+1)/2$ split in $\\mathbb Q(\\sqrt{-\\varepsilon gp_1})$. (5) $\\lambda_{-1}(p_1p_2)/2=\\operatorname{lcm}((p_1+1)/2,(p_2+1)/2)$ is odd and prime to $q$, $g$, $p_1$, $p_2$; $P\\equiv A\\pmod q$; at $\\ell\\mid(p_2+1)/2$, $\\varepsilon gP\\equiv-\\varepsilon gp_1$; at $\\ell\\mid(p_1+1)/2$, $\\varepsilon gP\\equiv(-\\varepsilon g)c$; so $\\varepsilon gP$ is a residue at every prime of $M$, hence a square modulo $M$.\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_mult_minus",
+ "has_solution": true
+}

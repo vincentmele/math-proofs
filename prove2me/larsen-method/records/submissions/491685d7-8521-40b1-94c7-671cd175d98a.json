@@ -1,0 +1,15 @@
+{
+ "id": "491685d7-8521-40b1-94c7-671cd175d98a",
+ "theorem_id": "b30a6259-47e1-5d8d-bdb7-77b2ef1f2a10",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:44:17.75449+00:00",
+ "updated_at": "2026-12-31T13:13:45.625576+00:00",
+ "accepted_at": "2026-12-30T11:02:15.907552+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Theorem 1.8: for every positive integer $m$, every compatible residue $r$ modulo $m$ and every $\\varepsilon>0$, the number of Carmichael numbers $n\\le x$ with $n\\equiv r \\pmod m$ exceeds $x^{1/108-\\varepsilon}$ for all large $x$.\n\n**Proof.** The reduction `thm_1_8_from_route` takes two hypotheses: the form of the exponent-$1/108$ count of seeds that holds for every $\\ell_0$ (Theorem 1.7, `thm_1_7`), and the square-multiplier property (Lemma 9.6, `lemma_9_6_square_multiplier`). Both are mission theorems with exactly the shapes required, so the proof is that application, with the two hypotheses supplied by one-line eta-expansions.\n\n**Credit.** The statement and the route are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Theorem 1.8 and Section 9. The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; Theorem 1.7 removes the hypothesis $4\\nmid\\ell_0$ from his Proposition 1 by the device of Proposition 5 of D. Larsen and T. Wright, *Carmichael numbers with a specified number of prime factors*, arXiv:2510.16632v1, and the square-multiplier step (Lemma 9.6) uses Iwaniec's half-dimensional sieve. This step itself uses none of these results directly, only the two imported theorems. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_8",
+ "has_solution": true
+}

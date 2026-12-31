@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ff2aef0b-9cb2-543a-b80d-d75f54ed9627",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_offdiag",
+ "theorem_title": "Off-diagonal term of the large sieve over characters of prime order s, through the pure field Q(m^(1/s))",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246n_offdiag : ∃ A c : ℝ, 0 < A ∧ 0 < c ∧\n    ∀ s p p' : ℕ, s.Prime → 3 ≤ s → p.Prime → p'.Prime → p ≠ p' → p ≠ s → p' ≠ s → ∀ Q : ℝ, 16 ≤ Q →\n      |∑ q ∈ Finset.Icc 1 ⌊Q⌋₊, (if Squarefree q then\n          ∏ ℓ ∈ q.primeFactors, ((Nat.card {z : ZMod ℓ // z ^ s = ((p * p' ^ (s - 1) : ℕ) : ZMod ℓ)} : ℝ) - 1)\n          else 0)| ≤\n        Q * Real.exp (A * (s + 1) * Real.log (s + Real.log Q + Real.log (p * p'))) *\n          (Real.exp (-c * Real.sqrt (Real.log Q)) + (p * p' : ℝ) * Q ^ (-1 / ((s : ℝ) + 1)) +\n            Q ^ (-1 / (2 * ((s : ℝ) + 1)))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There are absolute constants $A,c>0$ with the following property. Let $s\\ge3$ be a prime and $p\\ne p'$ primes different from $s$; put $m=p\\,p'^{\\,s-1}$, $\\rho(\\ell)=\\#\\{z\\in\\mathbb Z/\\ell\\mathbb Z:z^s=m\\}$ and $f(q)=\\mu^2(q)\\prod_{\\ell\\mid q}(\\rho(\\ell)-1)$. Then for every real $Q\\ge16$\n$$\\Bigl|\\sum_{1\\le q\\le Q}f(q)\\Bigr|\\le Q\\,e^{A(s+1)\\log(s+\\log Q+\\log(pp'))}\\Bigl(e^{-c\\sqrt{\\log Q}}+pp'\\,Q^{-1/(s+1)}+Q^{-1/(2(s+1))}\\Bigr).$$\n(The sum is the off-diagonal term of the large sieve over the primitive characters of order $s$ with conductor at most $Q$; it is the partial sum of the coefficients of $\\zeta_F/\\zeta$, up to a factor with small coefficients, where $F=\\mathbb Q(m^{1/s})$.)",
+ "created_at": "2026-12-30T04:20:46.394855+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

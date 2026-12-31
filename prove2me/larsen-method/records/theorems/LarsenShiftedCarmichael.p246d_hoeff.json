@@ -1,0 +1,20 @@
+{
+ "theorem_id": "2944e65f-7bf7-5984-a6de-282e0207ed05",
+ "theorem_name": "LarsenShiftedCarmichael.p246d_hoeff",
+ "theorem_title": "A Chernoff-Hoeffding bound for the sizes of the subsets of a finite set",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246d_hoeff {ι : Type} (T : Finset ι) (γ : ℝ) (hγ : 0 ≤ γ) :\n    (((T.powerset.filter fun S => (S.card : ℝ) < (1 / 2 - γ) * T.card).card : ℕ) : ℝ) ≤\n      (2 : ℝ) ^ T.card * Real.exp (-2 * γ ^ 2 * T.card) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $T$ be a finite set with $J$ elements and let $\\gamma\\ge0$. Then the number of subsets $S\\subseteq T$ with $|S|<(\\tfrac12-\\gamma)J$ is at most\n$$2^{J}e^{-2\\gamma^{2}J}.$$\n(The Chernoff–Hoeffding bound for a uniformly random subset of $T$, in counting form. Proof: bound the indicator of $|S|<m$, $m=(\\frac12-\\gamma)J$, by $e^{t(m-|S|)}$ with $t=4\\gamma$, sum over all subsets, and use $\\cosh x\\le e^{x^2/2}$.)",
+ "created_at": "2026-12-30T01:41:51.42468+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246d_pieces`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

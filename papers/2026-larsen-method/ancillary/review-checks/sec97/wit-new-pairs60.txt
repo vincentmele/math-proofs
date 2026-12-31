@@ -1,0 +1,4 @@
+lines read 52375, checked every 1-th; classes not compatible by Def. 1.16: 0
+  ok: 52307
+  skip: 68
+control (t times a non-residue at one odd prime of Q): rejected 52307, accepted 0, not applicable (Q a power of 2) 0

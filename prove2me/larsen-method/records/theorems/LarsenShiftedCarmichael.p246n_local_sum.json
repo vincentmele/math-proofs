@@ -1,0 +1,20 @@
+{
+ "theorem_id": "826f8d59-4624-556c-97e0-e668c07ffb1b",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_local_sum",
+ "theorem_title": "Sum over the non-trivial characters of order dividing s modulo a prime: a count of s-th roots, minus one",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246n_local_sum (ℓ s : ℕ) (hℓ : ℓ.Prime) (hs : 0 < s) (a b : ℕ) :\n    ∑ χ ∈ (Finset.univ : Finset (DirichletCharacter ℂ ℓ)).filter (fun χ => χ ≠ 1 ∧ χ ^ s = 1),\n        χ (a : ZMod ℓ) * (starRingEnd ℂ) (χ (b : ZMod ℓ)) =\n      (Nat.card {z : ZMod ℓ // z ^ s = (a : ZMod ℓ) * (b : ZMod ℓ) ^ (s - 1)} : ℂ) - 1 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $\\ell$ be a prime, $s\\ge 1$, and $a,b\\ge 0$ integers. Summing over the non-trivial Dirichlet characters $\\chi$ modulo $\\ell$ with $\\chi^s=1$ (characters vanish at non-units),\n$$\\sum_{\\substack{\\chi\\bmod \\ell\\\\ \\chi\\ne 1,\\ \\chi^s=1}}\\chi(a)\\,\\overline{\\chi(b)}=\\#\\{z\\in\\mathbb Z/\\ell\\mathbb Z:\\ z^s=a\\,b^{s-1}\\}-1 .$$",
+ "created_at": "2026-12-30T04:18:03.835477+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

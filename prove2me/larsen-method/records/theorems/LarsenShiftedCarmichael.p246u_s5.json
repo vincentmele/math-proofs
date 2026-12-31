@@ -1,0 +1,20 @@
+{
+ "theorem_id": "0cd83a8c-1cb5-518c-8e72-f3fc1953c0a6",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_s5",
+ "theorem_title": "Lemma 6.2 (Fact S5): many cofactors k with many primes dk + a",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246u_s5 (a : ℤ) (ha : a = 1 ∨ a = -1) (q₀ : ℕ) (hq₀ : 0 < q₀) (hq₀e : Even q₀) (a₀ : ℤ)\n    (ha₀ : Int.gcd a₀ q₀ = 1) (ha₀' : Int.gcd (a₀ - a) q₀ = 2) (ι δ : ℝ) (hι : 0 < ι)\n    (hι' : ι ≤ 1 / 100) (hδ : 4 * ι < δ) (hδ' : δ ≤ 1 / 5) :\n    ∃ c η₀ : ℝ, 0 < c ∧ 0 < η₀ ∧ ∃ T₀ : ℕ, ∀ T : ℕ, T₀ ≤ T → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n    ∀ (R₁ R₂ : ℝ) (RL D : Finset ℕ),\n      Real.log x / Real.log (Real.log x) ^ 3 ≤ R₁ → R₂ ≤ Real.log x * Real.log (Real.log x) ^ 3 →\n      (∀ r ∈ RL, r.Prime ∧ r ≠ 2 ∧ (r : ℝ) ≤ x ^ (ι / 2)) → ∑ r ∈ RL, (1 : ℝ) / ((r : ℝ) - 1) ≤ η₀ →\n      (∀ d ∈ D, Odd d ∧ (d : ℝ) ≤ x ^ (δ - 4 * ι) ∧ d ≤ 2 * Nat.totient d ∧ Nat.Coprime d q₀) →\n      (∀ d ∈ D, ∀ d' ∈ D, ∏ p ∈ (d * d').primeFactors, (1 + 6 / (p : ℝ)) ≤ 3) →\n      Real.log x ≤ D.card →\n      ((D.filter fun d : ℕ => ¬ (∑ q ∈ (Finset.Icc 1 ⌊x ^ δ⌋₊).filter (fun q => 2 * d ∣ q),\n          apError ((d : ℝ) * x) q < x / Real.log x ^ 10)).card : ℝ) ≤ D.card / 2 →\n      ∃ dstar : ℕ, Nat.Coprime dstar q₀ ∧\n        c * x / (Real.log x * Real.log (Real.log x)) ≤\n          (((Finset.Icc 1 ⌊x⌋₊).filter fun k => Even k ∧ x ^ ι < ((k / 2).minFac : ℝ) ∧\n            ¬ (k / 2).Prime ∧ ((dstar * k : ℕ) : ℤ) ≡ a₀ - a [ZMOD q₀] ∧\n            (∀ ℓ ∈ k.primeFactors, ℓ ≠ 2 →\n              (∀ r : ℕ, r.Prime → R₁ ≤ (r : ℝ) → (r : ℝ) ≤ R₂ → ¬ r ∣ ℓ - 1) ∧ ¬ 2 ^ T ∣ ℓ - 1 ∧\n                ∀ r ∈ RL, ¬ r ∣ ℓ - 1) ∧\n            (D.card : ℝ) / (Real.log x * Real.log (Real.log x)) ≤\n              ((D.filter fun d => d ≡ dstar [MOD q₀] ∧ (((d * k : ℕ) : ℤ) + a).natAbs.Prime).card : ℝ)).card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Lemma 6.2 (Fact S5), abstract form.** Let $a\\in\\{1,-1\\}$, let $q_0>0$ be even, let $(a_0,q_0)=1$ and $(a_0-a,q_0)=2$, and let $0<\\iota\\le\\frac1{100}$, $4\\iota<\\delta\\le\\frac15$. There are $c,\\eta_0>0$ and $T_0$ such that for every $T\\ge T_0$ there is $x_0$ with the following property. Let $x\\ge x_0$, $R_1\\ge\\log x/(\\log\\log x)^3$, $R_2\\le\\log x(\\log\\log x)^3$; let $R_L$ be a set of odd primes $r\\le x^{\\iota/2}$ with $\\sum_{r\\in R_L}1/(r-1)\\le\\eta_0$; let $\\mathcal D$ be a finite set of odd $d\\le x^{\\delta-4\\iota}$ with $d\\le2\\varphi(d)$, $(d,q_0)=1$, $\\prod_{p\\mid dd'}(1+6/p)\\le3$ for $d,d'\\in\\mathcal D$, and $|\\mathcal D|\\ge\\log x$, such that at most $|\\mathcal D|/2$ elements $d$ fail\n$$\\sum_{\\substack{q\\le x^{\\delta}\\\\ 2d\\mid q}}\\max_{(c,q)=1}\\Bigl|\\pi(dx;q,c)-\\frac{\\pi(dx)}{\\varphi(q)}\\Bigr|<\\frac{x}{\\log^{10}x}.$$\nThen there is $d^\\star$ prime to $q_0$ such that at least $c\\,x/(\\log x\\log\\log x)$ integers $k\\le x$ have: $k$ even; every prime factor of $k/2$ exceeds $x^{\\iota}$; $k/2$ not prime; $d^\\star k\\equiv a_0-a\\ (\\mathrm{mod}\\ q_0)$; every odd prime $\\ell\\mid k$ has $r\\nmid\\ell-1$ for every prime $r\\in[R_1,R_2]$, $2^T\\nmid\\ell-1$, and $r\\nmid\\ell-1$ for every $r\\in R_L$; and\n$$\\#\\{d\\in\\mathcal D:\\ d\\equiv d^\\star\\ (\\mathrm{mod}\\ q_0),\\ |dk+a|\\ \\text{prime}\\}\\ \\ge\\ \\frac{|\\mathcal D|}{\\log x\\,\\log\\log x}.$$",
+ "created_at": "2026-12-30T02:16:22.219463+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_cofactors`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

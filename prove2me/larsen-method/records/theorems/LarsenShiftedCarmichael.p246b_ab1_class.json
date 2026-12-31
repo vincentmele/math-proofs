@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e20faef3-b237-5f3b-bb24-c3e3fa835871",
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_class",
+ "theorem_title": "A member of the class of a progression with prescribed residue modulo 12",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246b_ab1_class (g μ lam : ℕ) (ρ b e : ℤ) (hμ : 0 < μ) (hlam : 0 < lam) (hgl : Nat.Coprime g lam)\n    (hgo : Odd g) (hbo : Odd b) (heo : Odd e) (hρ : Int.gcd ρ μ = 1)\n    (hC2 : ((Nat.gcd μ lam : ℕ) : ℤ) ∣ (g : ℤ) * ρ - b)\n    (hB3 : 3 ∣ μ → ρ ≡ e [ZMOD 3]) (hB4 : 4 ∣ μ → ρ ≡ e [ZMOD 4])\n    (hA3 : 3 ∣ lam → (g : ℤ) * e ≡ b [ZMOD 3]) (hA4 : 4 ∣ lam → (g : ℤ) * e ≡ b [ZMOD 4]) :\n    ∃ t : ℤ, t ≡ ρ [ZMOD (μ : ℤ)] ∧ t * (g : ℤ) ≡ b [ZMOD (lam : ℤ)] ∧ t ≡ e [ZMOD 12] := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Statement.** Let $g,\\mu,\\lambda\\ge1$ be natural numbers with $g$ odd and $\\gcd(g,\\lambda)=1$, let $b$ and $e$ be odd integers, and let $\\rho$ be an integer with $\\gcd(\\rho,\\mu)=1$ and $\\gcd(\\mu,\\lambda)\\mid g\\rho-b$. Suppose that $\\rho\\equiv e\\pmod3$ if $3\\mid\\mu$, $\\rho\\equiv e\\pmod4$ if $4\\mid\\mu$, $ge\\equiv b\\pmod3$ if $3\\mid\\lambda$, and $ge\\equiv b\\pmod4$ if $4\\mid\\lambda$. Then there is an integer $t$ with $t\\equiv\\rho\\pmod\\mu$, $tg\\equiv b\\pmod\\lambda$ and $t\\equiv e\\pmod{12}$.",
+ "created_at": "2026-12-31T02:32:36.122488+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246b_ab1_final`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

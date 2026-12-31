@@ -1,0 +1,15 @@
+{
+ "id": "bab21a13-add1-49da-91e7-250a12381246",
+ "theorem_id": "6761da16-2e94-5352-aa8f-543f93e8e01b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T08:34:43.991932+00:00",
+ "updated_at": "2026-12-31T13:17:18.251916+00:00",
+ "accepted_at": "2026-12-30T09:00:51.660738+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ have degree $n\\ge2$ and discriminant $\\Delta$, let $\\nu=\\frac12-\\frac1{2n}$ and $H(s)=\\gamma(1-s)/(\\gamma(s)s)$, and let $K(w)$ be Landau's kernel on $\\mathrm{Re}\\,s=-\\frac14$. Suppose $|\\int_{-T}^{T}e^{i\\lambda t}H(\\nu+it)\\,dt|\\le A$ for all real $\\lambda$ and $T$. Then for $0<z\\le w$\n$$\\Big|\\sum_{l=0}^n(-1)^{n-l}\\binom nlK(w+lz)\\Big|\\le\\frac A{2\\pi}(n+1)\\,z^n\\,|\\Delta|^{\\frac1{2n}}\\,w^{\\nu}.$$\n\n**Idea.** Move the $n$-th difference of the kernel to the line $\\mathrm{Re}\\,s=\\nu$. There the hypothesis bounds the truncated integrals uniformly, after the $n$-th difference of $w^{s+n}$ is written as an integral over $[0,z]^n$.\n\n**Steps.**\n1. *Shift.* By `p246i_nushift`,\n   $$\\sum_l(-1)^{n-l}\\binom nlK(w+lz)=\\frac1{2\\pi}\\int\\Xi(\\nu+it)\\,|\\Delta|^{1/2-\\nu-it}\\,G(\\nu+it)\\,dt,\\qquad \\Xi(s)=\\sum_l(-1)^{n-l}\\binom nl(w+lz)^{s+n},$$\n   and the integrand is integrable.\n2. *Truncations.* By `p246i_nubound`, every truncation $\\int_{-T}^{T}$ of that integral is at most $A z^n(w+nz)^\\nu|\\Delta|^{\\frac1{2n}}$ in modulus. Since the integrand is integrable, the truncations converge to the full integral, which obeys the same bound.\n3. *Constants.* For $z\\le w$ and $0\\le\\nu\\le1$, $(w+nz)^\\nu\\le((n+1)w)^\\nu=(n+1)^\\nu w^\\nu\\le(n+1)w^\\nu$.\n\n**Credit.** This is the second kernel estimate in Landau's method for the ideal count (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale; Sunley; E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2, Lemma 3.4). It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_kbound`, toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_knu",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "09c0a6ca-29a8-46c5-a049-00ed8c57cf55",
+ "theorem_id": "f02f7ab0-a796-5945-a276-c37e80231ec7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T18:26:38.498487+00:00",
+ "updated_at": "2026-12-31T13:12:17.480815+00:00",
+ "accepted_at": "2026-12-29T18:27:48.932877+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There is $C>0$ such that for $T\\ge1$ and $2^{2T+2}\\le z\\le w$,\n$$\\sum_{z\\le\\ell\\le w,\\ \\ell\\equiv1\\ (2^T)}\\frac1\\ell\\le\\frac{C}{2^T}\\Bigl(\\log\\frac{\\log w}{\\log z}+1\\Bigr)$$\n(sum over primes).\n\n**Idea and steps.** Split the primes into dyadic blocks $[2^i,2^{i+1})$, $i$ between $\\log_2z$ and $\\log_2w$. On each block, $1/\\ell\\le2^{-i}$ and the Brun–Titchmarsh inequality `ABCarmichael.brun_titchmarsh_mv` (interval $(2^i-1,2^{i+1}-1]$, modulus $2^T<2^i$, $\\varphi(2^T)=2^{T-1}$) bounds the number of primes $\\equiv1\\pmod{2^T}$ by $2\\cdot2^i/(2^{T-1}(i-T)\\log2)$, so the block contributes at most $4/(2^T(i-T)\\log2)$. The harmonic sum $\\sum_{i_0\\le i\\le i_1}1/(i-T)\\le1/(i_0-T)+\\log\\frac{i_1-T}{i_0-T}$ and $i_0\\ge2T+2$ give the bound with $C=4(1+\\log4)/\\log2$.\n\n**Credit.** The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions* (arXiv:2504.09056v2, Lemma 18), as adapted in V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, where this estimate enters the proof of the sieve counts of Proposition 5.5 (Larsen's Lemma 18 with the shift). Platform theorem used: `ABCarmichael.brun_titchmarsh_mv`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246p_recipap",
+ "has_solution": true
+}

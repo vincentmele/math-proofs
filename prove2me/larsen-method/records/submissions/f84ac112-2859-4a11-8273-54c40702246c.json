@@ -1,0 +1,15 @@
+{
+ "id": "f84ac112-2859-4a11-8273-54c40702246c",
+ "theorem_id": "d206612d-71f4-5fdf-a4fd-0be57e76cdda",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:15:27.259595+00:00",
+ "updated_at": "2026-12-31T13:20:35.237468+00:00",
+ "accepted_at": "2026-12-30T19:17:44.317646+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Dirichlet's theorem for the modulus $KR$, where $R$ is the product of the primes $\\ell\\ge5$ dividing $n$.\n\n**Steps.** (1) $R$ is prime to $K$, since the primes of $R$ exceed $3$. (2) By the Chinese remainder theorem the pair $(\\pi \\bmod K,\\ 1\\bmod R)$ is a unit of $\\mathbb Z/K\\times\\mathbb Z/R\\cong\\mathbb Z/KR$. (3) Mathlib's form of Dirichlet's theorem gives a prime $p>N$ in the corresponding class modulo $KR$. (4) Reading the class modulo $K$ and modulo each prime $\\ell\\mid R$ gives the claim.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_dirichlet",
+ "has_solution": true
+}

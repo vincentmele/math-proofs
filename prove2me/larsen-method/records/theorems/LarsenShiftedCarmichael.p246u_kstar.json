@@ -1,0 +1,20 @@
+{
+ "theorem_id": "676debfb-1bf0-55d6-8c2f-b56e3c07fb0c",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_kstar",
+ "theorem_title": "Fact K*: no proper subgroup of odd index holds many of the primes dk + a",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246u_kstar (α γ c₀ : ℝ) (hγα : γ < α) (hc₀ : 0 < c₀) :\n    ∃ y₀ : ℝ, ∀ y : ℝ, y₀ ≤ y → ∀ x : ℝ, Real.exp 1 ≤ Real.log x → Real.log x ≤ y ^ γ →\n    ∀ Q : Finset ℕ, (∀ q ∈ Q, q.Prime) →\n      (∀ p : ℕ, p.Prime → p ≠ 2 → ∀ q ∈ Q, q ≡ 1 [MOD p] → y ^ α ≤ (p : ℝ)) →\n    ∀ D : Finset ℕ, D.Nonempty → (∀ d ∈ D, Nat.Coprime d (∏ q ∈ Q, q)) →\n      (∀ p : ℕ, p.Prime → p ≠ 2 → 1 < ∏ q ∈ Q.filter (fun q => q ≡ 1 [MOD p]), q →\n        ∀ c : ℕ, Nat.Coprime c (∏ q ∈ Q.filter (fun q => q ≡ 1 [MOD p]), q) →\n          ((D.filter fun d => d ≡ c [MOD ∏ q ∈ Q.filter (fun q => q ≡ 1 [MOD p]), q]).card : ℝ) ≤\n            2 * D.card / Nat.totient (∏ q ∈ Q.filter (fun q => q ≡ 1 [MOD p]), q)) →\n    ∀ k : ℕ, Nat.Coprime k (∏ q ∈ Q, q) → ∀ σ : ℤ, ∀ H : Subgroup (ZMod (∏ q ∈ Q, q))ˣ, H ≠ ⊤ →\n      Odd H.index →\n      ((D.filter fun d => ∃ u ∈ H, (u : ZMod (∏ q ∈ Q, q)) =\n          ((((d * k : ℕ) : ℤ) + σ : ℤ) : ZMod (∏ q ∈ Q, q))).card : ℝ) <\n        c₀ * D.card / (Real.log x * Real.log (Real.log x)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Fact K\\* (every cofactor escapes the subgroups of odd index).** Let $\\gamma<\\alpha$ and $c_0>0$. There is $y_0$ such that the following holds for all $y\\ge y_0$ and all real $x$ with $e\\le\\log x\\le y^{\\gamma}$. Let $Q$ be a finite set of primes such that every odd prime $p$ with $q\\equiv1\\ (\\mathrm{mod}\\ p)$ for some $q\\in Q$ satisfies $p\\ge y^{\\alpha}$; put $L=\\prod_{q\\in Q}q$ and $L(p)=\\prod_{q\\in Q,\\ q\\equiv1\\ (p)}q$. Let $\\mathcal D$ be a non-empty finite set of positive integers prime to $L$ such that for every odd prime $p$ with $L(p)>1$ and every $c$ prime to $L(p)$,\n$$\\#\\{d\\in\\mathcal D:\\ d\\equiv c\\ (\\mathrm{mod}\\ L(p))\\}\\le\\frac{2|\\mathcal D|}{\\varphi(L(p))}.$$\nThen for every $k$ prime to $L$, every $\\sigma\\in\\mathbb Z$ and every proper subgroup $H$ of odd index of $(\\mathbb Z/L\\mathbb Z)^\\times$,\n$$\\#\\{d\\in\\mathcal D:\\ dk+\\sigma\\bmod L\\in H\\}<\\frac{c_0\\,|\\mathcal D|}{\\log x\\,\\log\\log x}.$$",
+ "created_at": "2026-12-30T02:14:56.99651+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_cofactors`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

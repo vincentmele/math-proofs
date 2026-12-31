@@ -1,0 +1,7 @@
+slug	definition_id	visibility	author	deprecated_at	length	sha256	scan
+ABCarmichael	d3a3e716-d2c8-5397-8cac-41e8d8a68f73	public	vincentmele		5061	9595ba647f0bd518ce6a79c59e79659233361bb517e4777a251f367c07867751	{}
+ArtinBV	83645d5b-b2ea-4509-b7e8-b0992a85c88f	public	dbenbenn		911	e305804c3452688a94b2d5106cee297f2ce93b8b777b8423000cc037d3794892	{}
+ArtinSieve	afa4afb0-d3d0-443b-a960-d134ce161bb2	public	dbenbenn		6565	759d96eb1643671145cf46e69df17737459508bf93f458a7d5a566b9098a2cb5	{}
+LarsenShiftedCarmichael	b94b9333-9af0-55fd-9ac1-bf04784e89fc	private	vincentmele		10769	7fd7bedfa701092b4c7d1e410f6f1d76a9c7a45866a8254ff36b6fb97d48733e	{}
+SWPort_000	adee1278-fa10-4480-ba73-737393b44493	public	dbenbenn		88989	abf2b0307242d497de2a7b4fa472dd21b1635b7eec8581a0c1fe2abad477e240	{}
+SWPort_001	62b32f72-8d37-4281-a8bc-d937e7bd5c97	public	dbenbenn		87083	8332163f807e4922b1feded32533d6b4fb52a48b78474ff6d8b53b371adde677	{}

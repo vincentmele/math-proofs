@@ -1,0 +1,20 @@
+{
+ "theorem_id": "187c09fa-3df7-5da5-b6b3-40452b511918",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_data_count",
+ "theorem_title": "Families of local characters whose support contains a given prime: a count",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246n_data_count (s w : ℕ) (hs : 0 < s) (z Y : ℝ) (hz : 0 < z) (hY : 0 ≤ Y) (ℓ₀ : ℕ)\n    (S : ((ℓ : ℕ) → DirichletCharacter ℂ ℓ) → Finset ℕ) (𝒴 : Finset ((ℓ : ℕ) → DirichletCharacter ℂ ℓ))\n    (h𝒴 : ∀ ψ ∈ 𝒴, (∀ ℓ ∈ S ψ, ℓ.Prime ∧ z < ℓ ∧ ψ ℓ ^ s = 1) ∧ (∀ ℓ ∉ S ψ, ψ ℓ = 1) ∧\n      (S ψ).card ≤ w ∧ ((∏ ℓ ∈ S ψ, ℓ : ℕ) : ℝ) < Y) :\n    ((𝒴.filter fun ψ => ℓ₀ ∈ S ψ).card : ℝ) ≤ (s : ℝ) ^ w * (Y / z) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $s\\ge1$, $w\\ge0$, $z>0$, $Y\\ge0$ and $\\ell_0\\ge 0$. Let $\\mathcal Y$ be a finite set of families $\\psi=(\\psi_\\ell)_{\\ell\\ge0}$ of Dirichlet characters ($\\psi_\\ell$ modulo $\\ell$), with a finite set $S(\\psi)$ attached to each family, such that for every $\\psi\\in\\mathcal Y$: every $\\ell\\in S(\\psi)$ is a prime with $\\ell>z$ and $\\psi_\\ell^s=1$; $\\psi_\\ell=1$ for $\\ell\\notin S(\\psi)$; $|S(\\psi)|\\le w$; and $\\prod_{\\ell\\in S(\\psi)}\\ell<Y$. Then\n$$\\#\\{\\psi\\in\\mathcal Y:\\ \\ell_0\\in S(\\psi)\\}\\le s^{w}\\,\\frac{Y}{z}.$$",
+ "created_at": "2026-12-30T04:19:27.135739+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

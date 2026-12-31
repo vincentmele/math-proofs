@@ -1,0 +1,15 @@
+{
+ "id": "b580ea7e-3923-499c-abcf-c2692552e740",
+ "theorem_id": "3878362b-b2da-5885-9a54-eb7efe9f5410",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T04:59:23.526481+00:00",
+ "updated_at": "2026-12-31T13:17:03.305262+00:00",
+ "accepted_at": "2026-12-30T05:01:00.762253+00:00",
+ "vote_count": 0,
+ "explanation": "## Multiplicative functions with local factors $\\prod_i(1-T^{d_i})^{-1}$\n\n**Statement.** Let $s\\ge1$. Let $a:\\mathbb N\\to\\mathbb R$ be multiplicative, with $a(1)=1$ and $a(mn)=a(m)a(n)$ for coprime $m,n$. Suppose that for every prime $\\ell$ there are integers $d_1,\\dots,d_g\\ge1$ with $\\sum_i d_i\\le s$ and\n$$a(\\ell^k)=\\#\\{e\\in\\mathbb N^g:\\textstyle\\sum_i e_id_i=k\\}\\qquad(k\\ge0).$$\nThen $a(n)\\ge0$ for $n\\ge1$, and for every real $Y\\ge1$\n$$\\sum_{n\\le Y}\\frac{a(n)}n\\le(1+\\log Y)^s,\\qquad\\sum_{n\\le Y}\\Bigl|\\sum_{de=n}\\mu(d)a(e)\\Bigr|\\le Y(1+\\log Y)^s .$$\n\n**Idea.** Compare $a$ pointwise with the divisor function $\\tau_s=\\zeta^{*s}$, the $s$-fold Dirichlet power of $\\zeta$.\n\n**Steps.**\n1. *Prime powers.* By induction on $g$, splitting off the first coordinate,\n$$\\#\\{e\\in\\mathbb N^g:\\textstyle\\sum e_id_i=k\\}\\le\\tau_g(\\ell^k).$$\nThe fibre over $e_1=t$ is the solution set of $g-1$ variables with right-hand side $k-td_1$. The map $t\\mapsto k-td_1$ is injective because $d_1\\ge1$, and $\\tau_{g}(\\ell^k)=\\sum_{j\\le k}\\tau_{g-1}(\\ell^j)$.\n2. *From $\\tau_g$ to $\\tau_s$.* Since $g\\le\\sum d_i\\le s$ and $\\tau_{k+1}(n)=\\sum_{d\\mid n}\\tau_k(d)\\ge\\tau_k(n)$, we have $\\tau_g\\le\\tau_s$. So $0\\le a(\\ell^k)\\le\\tau_s(\\ell^k)$.\n3. *All $n$.* Both $a$ and $\\tau_s$ are multiplicative, so they are products of their values at the prime powers in the factorisation of $n$. Hence $0\\le a(n)\\le\\tau_s(n)$ for $n\\ge1$.\n4. *First sum.* By induction on $k$,\n$$\\sum_{n\\le N}\\frac{\\tau_k(n)}n\\le\\Bigl(\\sum_{m\\le N}\\frac1m\\Bigr)^k,$$\nbecause $\\tau_{k+1}(n)/n=\\sum_{de=n}(\\tau_k(d)/d)(1/e)$. Then use $\\sum_{m\\le N}1/m\\le1+\\log N$.\n5. *Second sum.* First, $|(\\mu*a)(n)|\\le\\sum_{d\\mid n}a(d)\\le(\\tau_s*\\zeta)(n)$. Then\n$$\\sum_{n\\le N}(\\tau_s*\\zeta)(n)=\\sum_{d\\le N}\\tau_s(d)\\lfloor N/d\\rfloor\\le N\\sum_{d\\le N}\\tau_s(d)/d .$$\nStep 4 finishes the bound.\n\n**Credit.** This is an elementary lemma on multiplicative functions, used for the ideal counts of number fields in V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246n_euler_tau",
+ "has_solution": true
+}

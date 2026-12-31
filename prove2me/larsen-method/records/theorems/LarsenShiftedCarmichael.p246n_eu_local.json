@@ -1,0 +1,20 @@
+{
+ "theorem_id": "704a3239-3389-5cf5-873f-ab0199d4f701",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_eu_local",
+ "theorem_title": "Bounds for the truncated majorant of (1 + phi T) prod (1 - T^d_i) (1 - T)^(-1)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen PowerSeries in\ntheorem p246n_eu_local (s : ℕ) (hs : 3 ≤ s) (g : ℕ) (d : Fin g → ℕ) (hd : ∀ i, 1 ≤ d i) (hds : ∑ i, d i ≤ s)\n    (φ : ℝ) (hφ : -1 ≤ φ ∧ φ ≤ (s : ℝ) - 1) (x : ℝ) (hx0 : 0 ≤ x) (hx : x ≤ 3 / 5) (K : ℕ) :\n    (∑ k ∈ Finset.range (K + 1), |coeff k ((1 + C φ * X) * (∏ i, (1 - X ^ d i)) * PowerSeries.mk 1)| * x ^ k ≤\n        Real.exp (2 * s)) ∧\n    (φ = ((Finset.univ.filter fun i => d i = 1).card : ℝ) - 1 →\n      (∑ k ∈ Finset.range (K + 1), |coeff k ((1 + C φ * X) * (∏ i, (1 - X ^ d i)) * PowerSeries.mk 1)| *\n          x ^ k ≤ Real.exp (3 * s * x)) ∧\n      (2 * s * x ≤ 1 → ∑ k ∈ Finset.range (K + 1),\n          |coeff k ((1 + C φ * X) * (∏ i, (1 - X ^ d i)) * PowerSeries.mk 1)| * x ^ k ≤\n            Real.exp (5 * s ^ 2 * x ^ 2))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $s\\ge3$, let $d_1,\\dots,d_g\\ge1$ be integers with $\\sum_id_i\\le s$, let $-1\\le\\varphi\\le s-1$, and let $H(T)=(1+\\varphi T)\\prod_i(1-T^{d_i})(1-T)^{-1}=\\sum_k h_kT^k$. For $0\\le x\\le 3/5$ and every $K\\ge0$:\n- $\\sum_{k\\le K}|h_k|x^k\\le e^{2s}$;\n- if $\\varphi=\\#\\{i:d_i=1\\}-1$ (so that $h_1=0$), then $\\sum_{k\\le K}|h_k|x^k\\le e^{3sx}$, and moreover $\\sum_{k\\le K}|h_k|x^k\\le e^{5s^2x^2}$ when $2sx\\le1$.",
+ "created_at": "2026-12-30T05:24:50.727783+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

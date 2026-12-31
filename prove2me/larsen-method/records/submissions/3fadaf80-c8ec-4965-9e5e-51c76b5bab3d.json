@@ -1,0 +1,15 @@
+{
+ "id": "3fadaf80-c8ec-4965-9e5e-51c76b5bab3d",
+ "theorem_id": "3a7ca00d-83c8-5379-87ef-a234dc3b8bad",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:14:42.232639+00:00",
+ "updated_at": "2026-12-31T13:13:22.274713+00:00",
+ "accepted_at": "2026-12-30T05:15:34.385477+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $y\\ge16$, $0<\\iota\\le\\frac1{100}$, $\\rho>0$, and $Q_1,Q_2$ disjoint finite sets of primes $q\\le y$ with $(q-1)/2$ odd, squarefree, having at least one prime factor, all of them $\\ge y^{1/6-\\iota}$; $|Q_1|\\ge y^{1/6-2\\iota+\\rho}/\\log^{21}y$, $|Q_1|+|Q_2|\\le y^{1/6-2\\iota+\\rho}/\\log^{20}y$; at most $30y^{1/6-2\\iota}$ primes divide some $(q-1)/2$, $q\\in Q_1\\cup Q_2$; each prime divides $(q-1)/2$ for at most $y^\\rho$ of the $q$. Let $L=\\prod_{Q_1\\cup Q_2}q$ and $\\lambda=\\lambda(L)$ the exponent of $(\\mathbb Z/L)^\\times$. Then $4\\nmid\\lambda$, $\\lambda\\ge2$, $\\ y^{1/6-2\\iota}/(7\\log^{20}y)\\le\\log\\lambda\\le\\log2+30y^{1/6-2\\iota}\\log y$, $\\log L\\le y^{1/6-2\\iota+\\rho}$, $\\varphi(L)$ has at most $31y^{1/6-2\\iota}$ prime factors, and every odd prime factor of $\\varphi(L)$ is $\\ge y^{1/6-\\iota}$.\n\n**Idea.** For distinct odd primes $\\lambda(L)=\\operatorname{lcm}_q(q-1)$ and $q-1=2\\prod_{p\\mid(q-1)/2}p$, so $\\lambda$ is $2$ times an odd squarefree product over the set $U$ of primes dividing some $(q-1)/2$.\n\n**Steps.** (1) `ArithmeticFunction.carmichael_finsetProd` gives $\\lambda(L)=\\operatorname{lcm}_{q}(q-1)$. Let $U=\\bigcup_q\\{p\\mid(q-1)/2\\}$. (2) Upper bound: each $q-1=2\\prod_{p\\mid(q-1)/2}p$ divides $2\\prod_Up$, so $\\lambda\\mid2\\prod_Up$ with $\\prod_Up$ odd; hence $4\\nmid\\lambda$ and $\\log\\lambda\\le\\log2+|U|\\log y\\le\\log2+30y^{1/6-2\\iota}\\log y$, since each $p\\in U$ is at most $y$. (3) Lower bound: each $p\\in U_1=\\bigcup_{q\\in Q_1}\\{p\\mid(q-1)/2\\}$ divides $q-1\\mid\\lambda$, so $\\prod_{U_1}p\\mid\\lambda$. Double counting with $q\\mapsto\\operatorname{minFac}((q-1)/2)$ gives $|Q_1|\\le y^\\rho|U_1|$, so $|U_1|\\ge y^{1/6-2\\iota}/\\log^{21}y$ and $\\log\\lambda\\ge|U_1|(\\frac16-\\iota)\\log y\\ge y^{1/6-2\\iota}/(7\\log^{20}y)>0$; hence $\\lambda\\ge2$. (4) $\\log L\\le|Q_1\\cup Q_2|\\log y\\le y^{1/6-2\\iota+\\rho}/\\log^{19}y\\le y^{1/6-2\\iota+\\rho}$ as $\\log y\\ge1$. (5) $\\varphi(L)=\\prod(q-1)$ has its prime factors in $\\{2\\}\\cup U$, so at most $1+30y^{1/6-2\\iota}\\le31y^{1/6-2\\iota}$ of them, and every odd one is $\\ge y^{1/6-\\iota}$.\n\n**Credit.** This is the computation of the exponent $\\lambda(L)$ in Section 2.1 and Properties 4–6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, following D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_lam",
+ "has_solution": true
+}

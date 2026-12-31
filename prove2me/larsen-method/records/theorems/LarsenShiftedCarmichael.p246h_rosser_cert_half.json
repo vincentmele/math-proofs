@@ -1,0 +1,20 @@
+{
+ "theorem_id": "cb903757-fd5c-509e-bf40-967ee3e7bde9",
+ "theorem_name": "LarsenShiftedCarmichael.p246h_rosser_cert_half",
+ "theorem_title": "The half-dimensional lower sieve weights (Rosser's weights with beta = 1) satisfy the lower Möbius inequality",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246h_rosser_cert_half (P D : ℕ) (hP : Squarefree P) (hD : ∀ p ∈ P.primeFactors, p < D)\n    (n : ℕ) (hn : n ∣ P) :\n    ∑ d ∈ n.divisors, (if d ∈ P.divisors ∧ d < D ∧\n          ∀ p ∈ d.primeFactors, Even (d.primeFactors.filter (fun q => p ≤ q)).card →\n            (d.primeFactors.filter (fun q => p ≤ q)).prod id * p < D\n        then (-1 : ℝ) ^ d.primeFactors.card else 0) ≤\n      if n = 1 then 1 else 0 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $P$ be squarefree and $D$ a natural number exceeding every prime factor of $P$. For $d\\mid P$, $d=p_1\\cdots p_m$ with $p_1>\\dots>p_m$, put $\\lambda_d=(-1)^m$ if $d<D$ and $p_1\\cdots p_{2l}\\,p_{2l}<D$ for every even position $2l\\le m$, and $\\lambda_d=0$ otherwise (the lower Rosser weights with $\\beta=1$ of Iwaniec's half-dimensional sieve). Then $\\sum_{d\\mid n}\\lambda_d\\le[n=1]$ for every divisor $n$ of $P$.",
+ "created_at": "2026-12-29T19:01:11.143483+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_5_split`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

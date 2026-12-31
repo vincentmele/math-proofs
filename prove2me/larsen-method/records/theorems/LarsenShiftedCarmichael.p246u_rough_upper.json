@@ -1,0 +1,20 @@
+{
+ "theorem_id": "66d78b2f-0f30-55ef-accf-18818d8c3d79",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_rough_upper",
+ "theorem_title": "Integers up to x free of prime factors up to x^iota",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246u_rough_upper (ι : ℝ) (hι : 0 < ι) :\n    ∃ C : ℝ, 0 < C ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      (((Finset.Icc 1 ⌊x⌋₊).filter fun n => x ^ ι < (n.minFac : ℝ)).card : ℝ) ≤ C * x / Real.log x := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For every $\\iota>0$ there are $C>0$ and $x_0$ such that for all $x\\ge x_0$, the number of integers $1\\le n\\le x$ whose least prime factor exceeds $x^{\\iota}$ (so $n\\ne1$) is at most $Cx/\\log x$.",
+ "created_at": "2026-12-30T02:10:26.417418+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_s5`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

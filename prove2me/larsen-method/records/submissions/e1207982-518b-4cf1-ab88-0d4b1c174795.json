@@ -1,0 +1,15 @@
+{
+ "id": "e1207982-518b-4cf1-ab88-0d4b1c174795",
+ "theorem_id": "a75ed7a0-ac96-5453-821c-3c38a154f18e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:08:15.907805+00:00",
+ "updated_at": "2026-12-31T13:19:26.892092+00:00",
+ "accepted_at": "2026-12-30T05:09:15.399697+00:00",
+ "vote_count": 0,
+ "explanation": "## Dirichlet's hyperbola identity\n\n**Statement.** Let $g,a:\\mathbb N\\to\\mathbb R$ and $1\\le D\\le X$. Write $G(t)=\\sum_{1\\le d\\le t}g(d)$ and $A(t)=\\sum_{1\\le m\\le t}a(m)$. Then\n$$\\sum_{1\\le n\\le X}\\sum_{de=n}g(d)a(e)=\\sum_{d\\le D}g(d)A(X/d)+\\sum_{m\\le X/D}a(m)G(X/m)-G(D)A(X/D).$$\n\n**Idea.** The left side is a sum over the lattice points $(d,m)$ with $dm\\le X$, and every such point has $d\\le D$ or $m\\le X/D$.\n\n**Steps.** Write $N=\\lfloor X\\rfloor$, and use $\\lfloor X/d\\rfloor=\\lfloor N/d\\rfloor$ for integers $d\\ge1$.\n\n1. *Rewrite the left side.* Grouping the terms by $d$ gives $\\sum_{d\\le N}g(d)A(N/d)$; this is Mathlib's formula for the partial sums of a Dirichlet convolution.\n2. *Split at $D$.* Separate the range $d\\le\\lfloor D\\rfloor$ from the range $\\lfloor D\\rfloor<d\\le N$.\n3. *Exchange the second range.* In the second range, the conditions $d>D$ and $m\\le N/d$ are equivalent to $m\\le X/D$ and $\\lfloor D\\rfloor<d\\le N/m$. So that part equals $\\sum_{m\\le X/D}a(m)\\bigl(G(X/m)-G(D)\\bigr)$.\n4. *Check the cut-off.* For $m\\le X/D$ we have $D\\le X/m$, hence $\\lfloor D\\rfloor\\le\\lfloor X/m\\rfloor$. The difference $G(X/m)-G(D)$ is therefore the sum over $\\lfloor D\\rfloor<d\\le N/m$, as needed in step 3.\n\n**Credit.** This is Dirichlet's hyperbola method, used here in the proof of a lemma of V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246n_hyperbola",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "80138dfa-7e39-4f33-80f6-6a3481b0e6cf",
+ "theorem_id": "a83709dd-549f-567b-b739-bd72a728be6d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:50:23.40655+00:00",
+ "updated_at": "2026-12-31T13:15:14.265749+00:00",
+ "accepted_at": "2026-12-31T02:53:10.147297+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Larsen's multiplier $P=p_1\\cdots p_k$ ($k\\in\\{2,3\\}$) for $a=1$, with target $\\varepsilon gP$ a square modulo $M=\\lambda_1(P)/2$: the last prime splits in $\\mathbb Q(\\sqrt{\\varepsilon v})$, $v=g\\,p_1\\cdots p_{k-1}$.\n\n**Steps.** (1) The residues $a_1,\\dots,a_k\\equiv3\\pmod 4$ with $\\prod a_i\\equiv A\\pmod q$ (the residue lemma for $a=1$). (2) The first primes $p_i\\equiv a_i$ by Dirichlet's theorem, with $(p_i-1)/2$ prime to $3qg\\prod p_j$. (3) The class $c$ for the field $\\varepsilon v$ (child `p246b_ab1_cls_plus`), with $\\left(\\frac c\\ell\\right)=\\left(\\frac{\\varepsilon v}\\ell\\right)$ at the primes $\\ell$ of the $(p_i-1)/2$. (4) The last prime $p_k\\equiv c\\pmod W$, above every earlier prime, with every prime of $(p_k-1)/2$ split in $\\mathbb Q(\\sqrt{\\varepsilon v})$ (the sieve lemma). (5) Checks: $\\lambda_1(P)=\\operatorname{lcm}(p-1)$, so $M$ divides $\\prod(p-1)/2$, is odd and prime to $q$ and $gP$; $P\\equiv A\\pmod q$; at a prime $\\ell\\mid(p_k-1)/2$, $\\varepsilon gP\\equiv\\varepsilon v$ is a residue; at $\\ell\\mid(p_i-1)/2$, $\\left(\\frac{\\varepsilon gP}{\\ell}\\right)=\\left(\\frac{\\varepsilon v}{\\ell}\\right)\\left(\\frac{c}{\\ell}\\right)=1$; a unit that is a residue modulo every prime of the odd $M$ is a square modulo $M$ (Hensel).\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_mult_plus",
+ "has_solution": true
+}

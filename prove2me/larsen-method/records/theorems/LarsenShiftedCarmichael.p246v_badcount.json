@@ -1,0 +1,20 @@
+{
+ "theorem_id": "f1c06194-8140-5f8a-85c9-f5ea94185f70",
+ "theorem_name": "LarsenShiftedCarmichael.p246v_badcount",
+ "theorem_title": "Few divisors d of N share a large factor with a given modulus",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246v_badcount (N w : ℕ) (hN : Squarefree N) (hodd : ¬ 2 ∣ N)\n    (hw : 2 * w < N.primeFactors.card) (P : ℝ) (hP : 1 < P)\n    (hNP : ∀ p ∈ N.primeFactors, (p : ℝ) ≤ P) (q : ℕ) (hq : 1 ≤ q) (L : ℝ) (hL : 1 ≤ L) :\n    ((((Nat.divisors N).filter fun d => d.primeFactors.card = w).filter\n        fun d => 2 * (q : ℝ) / L < (Nat.gcd q (2 * d) : ℝ)).card : ℝ) ≤\n      L * (((Nat.divisors N).filter fun d => d.primeFactors.card = w).card : ℝ) *\n        (1 / 2 : ℝ) ^ (Real.log (q / L) / Real.log P) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $N$ be odd and squarefree, let $w$ be a natural number with $2w<\\omega(N)$, and let $P>1$ be such that every prime factor of $N$ is at most $P$. Write $\\mathcal D=\\{d\\mid N:\\ \\omega(d)=w\\}$. Then for every integer $q\\ge1$ and every real $L\\ge1$,\n$$\\#\\Bigl\\{d\\in\\mathcal D:\\ (q,2d)>\\frac{2q}{L}\\Bigr\\}\\ \\le\\ L\\,\\#\\mathcal D\\,\\Bigl(\\frac12\\Bigr)^{\\log(q/L)/\\log P}.$$",
+ "created_at": "2026-12-29T21:24:34.07767+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246v_sumbound`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

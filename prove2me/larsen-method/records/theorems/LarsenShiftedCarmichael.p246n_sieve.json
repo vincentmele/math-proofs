@@ -1,0 +1,20 @@
+{
+ "theorem_id": "8f44d7d8-9845-53c7-b5f6-78bdd1c643e9",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_sieve",
+ "theorem_title": "Large sieve over families of local characters of order dividing s: diagonal and off-diagonal terms",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246n_sieve (s : ℕ) (hs : 0 < s) (P : Finset ℕ) (Q : ℝ)\n    (Z : Finset ((ℓ : ℕ) → DirichletCharacter ℂ ℓ))\n    (hZ : ∀ Ψ ∈ Z, ∃ T : Finset ℕ, (∀ ℓ ∈ T, ℓ.Prime ∧ Ψ ℓ ≠ 1 ∧ Ψ ℓ ^ s = 1) ∧ (∀ ℓ ∉ T, Ψ ℓ = 1) ∧\n      ((∏ ℓ ∈ T, ℓ : ℕ) : ℝ) ≤ Q ∧ (P.card : ℝ) ≤ 2 * ‖∑ p ∈ P, ∏ ℓ ∈ T, Ψ ℓ (p : ZMod ℓ)‖) :\n    (Z.card : ℝ) * (P.card : ℝ) ^ 2 ≤\n      4 * ((P.card : ℝ) * ∑ q ∈ (Finset.Icc 1 ⌊Q⌋₊).filter Squarefree, ((s - 1 : ℕ) : ℝ) ^ q.primeFactors.card +\n        ∑ p ∈ P, ∑ p' ∈ P.erase p, |∑ q ∈ Finset.Icc 1 ⌊Q⌋₊, (if Squarefree q then\n          ∏ ℓ ∈ q.primeFactors, ((Nat.card {z : ZMod ℓ // z ^ s = ((p * p' ^ (s - 1) : ℕ) : ZMod ℓ)} : ℝ) - 1)\n          else 0)|) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $s\\ge1$, $P$ a finite set of integers, $Q$ real, and $\\mathcal Z$ a finite set of families $\\Psi=(\\Psi_\\ell)_\\ell$ of Dirichlet characters ($\\Psi_\\ell$ modulo $\\ell$) such that each $\\Psi\\in\\mathcal Z$ has a set $T$ of primes with $\\Psi_\\ell\\ne 1$ and $\\Psi_\\ell^s=1$ for $\\ell\\in T$, $\\Psi_\\ell=1$ for $\\ell\\notin T$, $\\prod_{\\ell\\in T}\\ell\\le Q$, and $|P|\\le 2\\,\\bigl|\\sum_{p\\in P}\\prod_{\\ell\\in T}\\Psi_\\ell(p)\\bigr|$. Write $\\rho_m(\\ell)=\\#\\{z\\in\\mathbb Z/\\ell\\mathbb Z: z^s=m\\}$ and $f_{p,p'}(q)=\\mu^2(q)\\prod_{\\ell\\mid q}(\\rho_{pp'^{s-1}}(\\ell)-1)$. Then\n$$|\\mathcal Z|\\,|P|^2\\le 4\\Bigl(|P|\\sum_{\\substack{1\\le q\\le Q\\\\ q\\text{ squarefree}}}(s-1)^{\\omega(q)}+\\sum_{p\\in P}\\sum_{\\substack{p'\\in P\\\\ p'\\ne p}}\\Bigl|\\sum_{1\\le q\\le Q}f_{p,p'}(q)\\Bigr|\\Bigr).$$",
+ "created_at": "2026-12-30T04:20:20.157923+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

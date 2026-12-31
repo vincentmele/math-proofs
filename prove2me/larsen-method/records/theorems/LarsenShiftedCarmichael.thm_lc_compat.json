@@ -1,0 +1,21 @@
+{
+ "theorem_id": "cacad798-b7ec-5bca-8994-7d77f265ec2a",
+ "theorem_name": "LarsenShiftedCarmichael.thm_lc_compat",
+ "theorem_title": "Lucas–Carmichael numbers in every LC compatible progression: more than $x^{1/108-\\varepsilon}$ up to $x$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem thm_lc_compat (m : ℕ) (hm : 0 < m) (r : ℤ) (hr : IsLCCompatible r m) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → x ^ ((1 : ℝ) / 108 - ε) < (lcCountAP r m x : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $r\\bmod m$ ($m\\ge1$) be LC compatible, with $g=(r,m)$ ($g=m$ for $r=0$) and $\\lambda_+(g)=\\operatorname{lcm}\\{p+1:p\\mid g\\text{ prime}\\}$: (C1) $g$ is squarefree and $(g,2\\lambda_+(g))=1$; (C2) $(\\lambda_+(g),m)\\mid r+1$; (C3) if $3\\mid g$ and $9\\mid m$, then $r\\equiv3\\pmod 9$. For every $\\varepsilon>0$ there is $x_0$ such that for every $x\\ge x_0$ $$\\#\\{n\\le x:\\ n\\text{ a Lucas–Carmichael number},\\ n\\equiv r\\ (\\mathrm{mod}\\ m)\\}>x^{1/108-\\varepsilon}$$ Every reduced class is LC compatible, so this contains the part of Theorem 1.6 on Lucas–Carmichael numbers.\n\n**Formalization Note** Lucas–Carmichael numbers are `ABCarmichael.IsABCarmichael (-1) (-1)` (squarefree composite $n>1$ with $p+1\\mid n+1$ for every prime $p\\mid n$); LC compatibility is `IsLCCompatible` of the bundle `Def_LarsenShiftedCarmichaelLC`, with $\\lambda_+$ the mission's `lambdaA (-1)` (which is $2$ at $g=1$; this changes nothing); the count is `lcCountAP r m x`, the same set as in the mission's `thm_1_6`.",
+ "created_at": "2026-12-30T19:02:55.925358+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelLC",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the theorem on every LC compatible progression, part of the extension of Theorem 1.6 (b) to every progression that the local conditions allow.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

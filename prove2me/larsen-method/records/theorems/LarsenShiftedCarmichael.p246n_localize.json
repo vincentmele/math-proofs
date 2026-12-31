@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ec80fae4-f4d8-547e-892c-7633572ca199",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_localize",
+ "theorem_title": "A character of prime order r modulo k, with r not dividing k, is a product of characters modulo the primes of k",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246n_localize (k r : ℕ) (hk : 0 < k) (hr : r.Prime) (hrk : ¬ r ∣ k)\n    (χ : DirichletCharacter ℂ k) (hχ : χ ^ r = 1) :\n    ∃ (S : Finset ℕ) (ψ : (ℓ : ℕ) → DirichletCharacter ℂ ℓ), S ⊆ k.primeFactors ∧\n      (∀ ℓ ∈ S, ψ ℓ ≠ 1 ∧ ψ ℓ ^ r = 1) ∧ (∀ ℓ ∉ S, ψ ℓ = 1) ∧\n      ∀ n : ℕ, n.Coprime k → χ (n : ZMod k) = ∏ ℓ ∈ S, ψ ℓ (n : ZMod ℓ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $k\\ge 1$, let $r$ be a prime not dividing $k$, and let $\\chi$ be a Dirichlet character modulo $k$ with $\\chi^r=1$. Then there are a set $S$ of prime divisors of $k$ and Dirichlet characters $\\psi_\\ell$ modulo $\\ell$ (one for every $\\ell\\ge0$), with $\\psi_\\ell\\ne 1$ and $\\psi_\\ell^r=1$ for $\\ell\\in S$ and $\\psi_\\ell=1$ for $\\ell\\notin S$, such that\n$$\\chi(n)=\\prod_{\\ell\\in S}\\psi_\\ell(n)\\qquad\\text{for every integer } n\\ge 0 \\text{ prime to } k .$$",
+ "created_at": "2026-12-30T04:18:25.78965+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

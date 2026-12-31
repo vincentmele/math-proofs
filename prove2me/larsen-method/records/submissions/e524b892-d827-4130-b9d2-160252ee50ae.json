@@ -1,0 +1,15 @@
+{
+ "id": "e524b892-d827-4130-b9d2-160252ee50ae",
+ "theorem_id": "5038a035-66c5-54e4-b069-d77913f50256",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:40:46.189333+00:00",
+ "updated_at": "2026-12-31T13:19:30.462482+00:00",
+ "accepted_at": "2026-12-30T02:46:31.046866+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For $a=\\pm1$, $\\iota>0$ there are $C,x_0$ such that for $x\\ge x_0$ and distinct $1\\le d,d'\\le x$,\n$$\\#\\{k\\le x\\ \\text{even}:\\ P^-(k/2)>x^\\iota,\\ |dk+a|,\\ |d'k+a|\\ \\text{prime}\\}\\le C\\prod_{p\\mid dd'}\\Bigl(1+\\frac6p\\Bigr)\\frac{x\\log\\log x}{\\log^3x}.$$\n\n**Idea.** An upper-bound sieve for the three forms $n,2dn+a,2d'n+a$ ($k=2n$), with the singular series bounded by $O(\\log\\log x)$.\n\n**Steps.** (1) For $z=\\lfloor x^{\\iota'}\\rfloor$, every counted $n$ avoids the classes $\\Omega_p$ of `LarsenShiftedCarmichael.p246u_classes` at all $p\\le z$, except when $2dn+a$ or $2d'n+a$ is a prime $\\le z$ (then $n\\le z$). (2) `HughesCSP.Paper.pollack_brun_upper_corrected` with $k=2$: at most $C_1x/\\log z\\cdot\\prod_{p\\le z}(1-\\nu_p/p)+C_1z^2(1+\\log z)^9$. (3) $\\prod(1-\\nu_p/p)\\le(\\prod_{p\\le z}(1-1/p))^2\\prod w_p$, $\\prod_{p\\le z}(1-1/p)\\le2e^{-\\gamma}/\\log z$ (`ArtinPrimitiveRoots.mertens_product`), and $\\prod w_p\\le4\\prod_{p\\mid dd'}(1+6/p)\\prod_{p\\mid d-d',\\,p>2}(1+\\frac1{p-2})$, the last factor $\\ll\\log\\log x$ by `LarsenShiftedCarmichael.p246u_sing`.\n\n**Credit.** The upper bound \"$O(x/\\log^3x)$\" of p. 27 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Selberg's sieve, Friedlander–Iwaniec, *Opera de Cribro*, (7.143) and Theorem 7.14), with $dk-1$ for $a=-1$ as in Lemma 4.3 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Its dependence on $d-d'$ is made explicit here: a factor $\\log\\log x$ uniformly in $d,d'\\le x$. Pollack's form of the upper-bound sieve (Glasgow Math. J. 62 (2020)) and Mertens' product theorem, as stated on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_twoval",
+ "has_solution": true
+}

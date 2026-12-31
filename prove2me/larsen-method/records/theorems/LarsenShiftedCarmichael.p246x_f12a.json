@@ -1,0 +1,20 @@
+{
+ "theorem_id": "6ee713cc-3b23-5f87-9f6c-5834c084801e",
+ "theorem_name": "LarsenShiftedCarmichael.p246x_f12a",
+ "theorem_title": "Fact F12(a): genericity of random J-subsets of the pool (Larsen, Lemma 15)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246x_f12a {G₁ G₂ G₃ H : Type} [CommGroup G₁] [CommGroup G₂] [CommGroup G₃] [CommGroup H]\n    [Fintype G₁] [Fintype G₂] [Fintype G₃] [Fintype H] {ι : Type} (P : Finset ι)\n    (a : ι → G₁ × G₂ × G₃ × H) (lam : ℝ) (J m₁ n m : ℕ) (D R η δ : ℝ)\n    (hm₁ : ∀ g : G₁ × G₂ × G₃ × H, g.2.1 = 1 → g ^ m₁ = 1)\n    (hcop : Nat.Coprime (Fintype.card G₂) m₁)\n    (hn : 1 ≤ n) (hnP : n ≤ P.card) (hD : 1 ≤ D) (hR : 1 ≤ R) (hnDη : (n : ℝ) / D + η ≤ 1)\n    (hlamR : 4 * (n : ℝ) * m₁ * R ≤ lam ^ 2)\n    (hNC : ∀ ξ : G₂ →* ℂ, ξ ≠ 1 → ∀ s : ℕ, s.Prime → (s : ℝ) < R → ξ ^ s = 1 →\n      (P.card : ℝ) ≤ D * ((P.filter fun p => ξ (a p).2.1 ≠ 1).card : ℝ))\n    (hCov : ∀ S : Finset G₂, R * (S.card : ℝ) ≤ Fintype.card G₂ →\n      (((P.powersetCard n).filter fun T => (∏ p ∈ T, (a p).2.1) ∈ S).card : ℝ) ≤\n        η * (P.card.choose n : ℝ))\n    (hmJ : m ≤ J) (hcosm : Real.cos (1 / (2 * lam ^ 2)) ^ m ≤ Real.exp (-lam ^ 5))\n    (hδ : (Fintype.card (G₁ × G₂ × G₃ × H) : ℝ) * (J.choose m : ℝ) * (1 - 1 / D) ^ (J - m) ≤ δ) :\n    ∃ 𝔊 : Finset (Finset ι), (∀ P₀ ∈ 𝔊, P₀ ⊆ P ∧ P₀.card = J) ∧\n      (1 - δ) * ((P.powersetCard J).card : ℝ) ≤ (𝔊.card : ℝ) ∧\n      ∀ P₀ ∈ 𝔊, ∀ χ : (G₁ × G₂ × G₃ × H) →* ℂ, (∃ x : G₂, χ (1, x, 1, 1) ≠ 1) →\n        ∏ p ∈ P₀, ‖1 + χ (a p)‖ / 2 ≤ Real.exp (-lam ^ 5) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "In the setting and under the hypotheses of the per-character statement (finite abelian groups $G_1,G_2,G_3,H$, $a:P\\to G=G_1\\times G_2\\times G_3\\times H$, exponent bound $m_1$ off $G_2$ with $\\gcd(|G_2|,m_1)=1$, $1\\le n\\le|P|$, $R\\ge1$, $n/D+\\eta\\le1$, $4nm_1R\\le\\lambda^2$, and the hypotheses (NC) and (Cov)), assume moreover $D\\ge1$, $m\\le J$, $\\cos(1/(2\\lambda^2))^m\\le e^{-\\lambda^5}$ and\n$$|G|\\binom Jm(1-1/D)^{J-m}\\le\\delta .$$\nThen there is a family $\\mathfrak G$ of $J$-element subsets of $P$ with $|\\mathfrak G|\\ge(1-\\delta)\\binom{|P|}{J}$ such that for every $P_0\\in\\mathfrak G$ and every character $\\chi$ of $G$ that is non-trivial on $G_2$,\n$$\\prod_{p\\in P_0}\\frac{|1+\\chi(a(p))|}{2}\\le e^{-\\lambda^5}.$$\n(Fact F12(a), the genericity statement in Larsen's proof of his Lemma 15; it is exactly the hypotheses $\\mathfrak G\\subseteq\\binom PJ$, $|\\mathfrak G|\\ge(1-\\delta)\\binom{|P|}J$ and (L15) of Lemma 4.9.)",
+ "created_at": "2026-12-30T00:33:33.709315+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.prop_4_1_seeds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

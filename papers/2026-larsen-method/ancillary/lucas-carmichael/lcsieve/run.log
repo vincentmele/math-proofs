@@ -1,0 +1,10 @@
+# lcsieve run, 2026-12-30T16:12:22Z
+cmd: ./lcsieve -N 100000000000 -threads 8 > lc1e11.txt
+go: go version go1.27.3 linux/amd64
+N=100000000000: 4216 Lucas-Carmichael numbers
+wall 2m35s, user 20m36s
+sha256 lc1e11.txt: b45f1b46561797e54c7c5e3d45ea4e9e548a1d9fea42084bb50d63a1daa24e94
+counts <=10^k (k=3..11): 2 8 26 60 135 323 791 1840 4216 
+lcverify -mode list < lc1e11.txt: checked 4216 lines, 0 failures
+lcverify -mode brute -B 1e8 (spf sieve, separate code): 323 numbers, identical to the head of lc1e11.txt
+first terms: 399 935 2015 2915 4991 5719 7055 8855 12719 18095 20705 20999 22847 29315 31535 46079 51359 60059 63503 67199 73535 76751 80189 81719 88559 90287 

@@ -1,0 +1,21 @@
+{
+ "theorem_id": "087c3079-9e09-5236-b353-14ec94c18c8c",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_1_square_char",
+ "theorem_title": "Lemma 9.1: a character $\\chi$ with $\\zeta_\\chi^2\\ne1$ is not $1$ at any element $(u_1,u_2,1)$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_9_1_square_char (L₁ L₂ ℓ₀ : ℕ) (hℓ₀ : 0 < ℓ₀) (hL₁ : Squarefree L₁)\n    (hL₂ : Squarefree L₂) (h3 : ∀ q ∈ (L₁ * L₂).primeFactors, q % 4 = 3)\n    (χ : ((ZMod L₁)ˣ × (ZMod L₂)ˣ × Multiplicative (ZMod ℓ₀)) →* ℂ)\n    (c : ℕ) (hc : c ≡ 1 [MOD 2 ^ padicValNat 2 ℓ₀]) (hc' : ℓ₀ / 2 ^ padicValNat 2 ℓ₀ ∣ c)\n    (hζ : χ (1, 1, Multiplicative.ofAdd (c : ZMod ℓ₀)) ^ 2 ≠ 1)\n    (u₁ : (ZMod L₁)ˣ) (u₂ : (ZMod L₂)ˣ) :\n    χ (u₁, u₂, Multiplicative.ofAdd 1) ≠ 1 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $L_1,L_2$ be squarefree with every prime factor $\\equiv3\\pmod4$, $\\ell_0\\ge1$, $G=(\\mathbb Z/L_1)^\\times\\oplus(\\mathbb Z/L_2)^\\times\\oplus\\mathbb Z/\\ell_0$, $C$ the $2$-Sylow subgroup of $\\mathbb Z/\\ell_0$ and $1_C$ the component of $1\\in\\mathbb Z/\\ell_0$ in $C$. For a character $\\chi$ of $G$ put $\\zeta_\\chi=\\chi(1,1,1_C)$. If $\\zeta_\\chi^2\\ne1$, then $$\\chi(u_1,u_2,1)\\ne1$$ for all units $u_1\\bmod L_1$ and $u_2\\bmod L_2$ (in particular at every prime of the pool).\n\n**Formalization Note** $\\mathbb Z/\\ell_0$ is written multiplicatively (`Multiplicative (ZMod ℓ₀)`); a character is a monoid homomorphism to $\\mathbb C$; $1_C=c\\cdot1$ for any $c\\equiv1\\pmod{2^e}$ divisible by $\\ell_0/2^e$, $2^e\\parallel\\ell_0$.",
+ "created_at": "2026-12-29T18:21:55.355598+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 9.1 (Section 9.1).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

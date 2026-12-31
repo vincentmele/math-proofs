@@ -1,0 +1,15 @@
+{
+ "id": "1a851c87-21bf-4516-ae2a-d365ff246c49",
+ "theorem_id": "a9b11739-fbf3-55a5-8162-999a72e5867d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T09:27:24.619277+00:00",
+ "updated_at": "2026-12-31T13:12:42.444291+00:00",
+ "accepted_at": "2026-12-30T11:02:15.907552+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ have degree $n\\ge2$, $\\gamma=\\Gamma_{\\mathbb R}^{r_1}\\Gamma_{\\mathbb C}^{r_2}$, $\\nu=\\frac12-\\frac1{2n}$ and $H(s)=\\gamma(1-s)/(\\gamma(s)s)$. Then $|\\int_{-T}^{T}e^{i\\lambda t}\\,k(t)\\,dt|\\le(n+1)^{12(n+1)}$ for all real $\\lambda$ and $T$, where $k$ is the kernel on the line.\n\n**Idea.** This is Landau's uniform oscillatory estimate. On the line the kernel has size $t^{-1/2}$ and phase $-n(t\\log\\frac t{2\\pi}-t)$. After pulling out the phase, the uniform bound for oscillatory integrals with phase $\\lambda't-n(t\\log t-t)$ applies. The compact part is bounded trivially, and the negative half follows by conjugation.\n\n**Steps.**\n1. *Reduction.* By orientation it suffices to take $T\\ge0$. Put $t_1=4(n+1)^2$, $a=(n+1)^{4(n+1)}$ and $b=M=(n+1)^{6(n+1)}$.\n2. *Compact part.* By `p246i_gsmallnu`, $|k|\\le M$ for $|t|\\le t_1$, so this part contributes at most $2t_1M$.\n3. *Large $t$.* Write $e^{i\\lambda t}k(t)=e^{i\\Phi(t)}h(t)$ with $\\Phi(t)=(\\lambda+n\\log2\\pi)t-n(t\\log t-t)$ and $h(t)=k(t)e^{in(t\\log(t/2\\pi)-t)}$. Then $h'=(k'+in\\log\\frac t{2\\pi}k)e^{in(\\dots)}$. By `p246i_stirnu`, $|h|\\le a t^{-1/2}$ and $|h'|\\le b t^{-3/2}$, so `p246i_vdc` bounds $|\\int_{t_1}^T|$ by $1000(a+b)$.\n4. *Negative $t$.* $\\Gamma$, $\\Gamma_{\\mathbb R}$ and $\\Gamma_{\\mathbb C}$ commute with complex conjugation, so $k(-t)=\\overline{k(t)}$. After the substitution $t\\mapsto-t$, $\\int_{-T}^{-t_1}$ is the conjugate of $\\int_{t_1}^T$.\n5. *Constants.* $2t_1M+2000(a+b)\\le(n+1)^{12(n+1)}$.\n\n**Credit.** This is Landau's kernel estimate (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale, Satz 204 and its use in the lattice-point problem for ideals; Sunley; E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2, §§5–6). The gamma factors are those of Hecke's functional equation. It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_kbound`, toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_koscnu",
+ "has_solution": true
+}

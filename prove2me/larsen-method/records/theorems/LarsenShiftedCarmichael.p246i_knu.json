@@ -1,0 +1,20 @@
+{
+ "theorem_id": "6761da16-2e94-5352-aa8f-543f93e8e01b",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_knu",
+ "theorem_title": "Landau's bound for the n-th difference of K from the oscillatory bound on Re s = 1/2 - 1/(2n)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField NumberField.InfinitePlace in\ntheorem p246i_knu (K : Type) [Field K] [NumberField K] (n : ℕ) (hn : Module.finrank ℚ K = n)\n    (hn2 : 2 ≤ n) (A : ℝ)\n    (hA : ∀ lam T : ℝ, ‖∫ t in (-T)..T, Complex.exp ((lam : ℂ) * (t : ℂ) * Complex.I) *\n        ((Complex.Gammaℝ (1 - (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrRealPlaces K *\n            Complex.Gammaℂ (1 - (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrComplexPlaces K) /\n          ((Complex.Gammaℝ (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrRealPlaces K *\n              Complex.Gammaℂ (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrComplexPlaces K) * (((1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)))‖ ≤ A)\n    (Kc : ℝ → ℂ)\n    (hKc : ∀ w : ℝ, Kc w = ((1 / (2 * Real.pi) : ℝ) : ℂ) * ∫ t : ℝ,\n      (w : ℂ) ^ ((((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) + (n : ℂ)) *\n        ((|(discr K : ℝ)| : ℝ) : ℂ) ^ ((1 / 2 : ℂ) - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) *\n        ((Complex.Gammaℝ (1 - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrRealPlaces K *\n            Complex.Gammaℂ (1 - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrComplexPlaces K) /\n          ((Complex.Gammaℝ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrRealPlaces K *\n              Complex.Gammaℂ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrComplexPlaces K) *\n            ∏ j ∈ Finset.range (n + 1), ((((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) + (j : ℂ))))) :\n    ∀ w z : ℝ, 0 < z → z ≤ w →\n      ‖∑ l ∈ Finset.range (n + 1), (((-1 : ℝ) ^ (n - l) * (n.choose l : ℝ) : ℝ) : ℂ) * Kc (w + (l : ℝ) * z)‖ ≤\n        A / (2 * Real.pi) * ((n : ℝ) + 1) * z ^ n * |(discr K : ℝ)| ^ (1 / (2 * (n : ℝ))) *\n          w ^ (1 / 2 - 1 / (2 * (n : ℝ))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$ be a number field of degree $n\\ge2$ with discriminant $\\Delta$, let $\\gamma$, $\\nu=\\frac12-\\frac1{2n}$ and $H(s)=\\gamma(1-s)/(\\gamma(s)s)$ be as usual, and let $K(w)$ be Landau's kernel $\\frac1{2\\pi}\\int w^{s+n}|\\Delta|^{1/2-s}\\gamma(1-s)/(\\gamma(s)s(s+1)\\cdots(s+n))\\,dt$ on $s=-\\frac14+it$. If $A$ bounds $|\\int_{-T}^{T}e^{i\\lambda t}H(\\nu+it)\\,dt|$ for all real $\\lambda,T$, then for $0<z\\le w$\n$$\\Big|\\sum_{l=0}^{n}(-1)^{n-l}\\binom nl K(w+lz)\\Big|\\le\\frac{A}{2\\pi}(n+1)\\,z^n\\,|\\Delta|^{\\frac1{2n}}\\,w^{\\frac12-\\frac1{2n}} .$$\n(The $n$-th difference of $w^{s+n}$ is $(s+1)\\cdots(s+n)\\int_{[0,z]^n}(w+x_1+\\dots+x_n)^s\\,dx$. Move the line to $\\mathrm{Re}\\,s=\\nu$, where the difference integral converges absolutely and no pole intervenes ($1/\\gamma$ vanishes at $s=0$), truncate at height $T$, exchange the $t$- and $x$-integrals, and bound the inner integral by $A\\,(w+nz)^{\\nu}|\\Delta|^{1/2-\\nu}$; finally $(w+nz)^\\nu\\le(n+1)w^\\nu$.)",
+ "created_at": "2026-12-30T08:08:19.550479+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_kbound`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

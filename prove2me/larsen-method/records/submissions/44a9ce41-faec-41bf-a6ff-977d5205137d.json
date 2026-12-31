@@ -1,0 +1,15 @@
+{
+ "id": "44a9ce41-faec-41bf-a6ff-977d5205137d",
+ "theorem_id": "4f595d32-0ab1-5bf8-9921-6600b779c03a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:59:24.922479+00:00",
+ "updated_at": "2026-12-31T13:13:34.169796+00:00",
+ "accepted_at": "2026-12-31T03:03:00.560429+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** The reduction at $3$ and $4$ for $a=-1$: if the class of $r\\bmod m$ is not $\\equiv1$ modulo $3$ (resp. $4$) where it is fixed, add a prime $p_3\\equiv5\\pmod{36}$ (resp. $p_4\\equiv19\\pmod{24}$), $\\equiv1$ modulo the primes $\\ge5$ of $m b$.\n\n**Steps.** (1) The local facts of compatibility (child `p246b_ab1_resid`). (2) If the class is not $\\equiv1\\pmod3$: then $3\\nmid g$, $3\\nmid b$, $r\\equiv b\\pmod3$ when $3\\mid m$, $2g\\equiv b\\pmod3$ and $\\rho\\equiv2\\pmod3$ when $3\\mid\\mu$ (a finite check, using (C3) at $3$). Adding $p_3$ keeps (C1), (C2) (child `p246b_ab1_extend`: $\\gcd(m,p_3+1)\\mid6$), and the new class is $\\equiv1\\pmod3$, since $p_3\\equiv2$. (3) If the class is not $\\equiv1\\pmod4$: $r\\equiv b\\pmod4$ when $4\\mid m$, $3g\\equiv b\\pmod4$, $\\rho\\equiv3\\pmod4$ when $4\\mid\\mu$ (using (C3) at $4$); adding $p_4$ ($\\gcd(\\cdot,p_4+1)\\mid4$) makes the class $\\equiv1\\pmod4$, with nothing changed at $3$. (4) The final step (child `p246b_ab1_final`) gives compatibility and $t\\equiv1\\pmod{12}$ in all four cases ($P_0=1$, $p_3$, $p_4$, $p_4p_3$).\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_red_minus",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "25e02aaf-36f6-5f76-9df0-a1f3c16eea6e",
+ "theorem_name": "LarsenShiftedCarmichael.p246z_eff_size",
+ "theorem_title": "Effective size of a family of products of at least a primes of J-subsets",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246z_eff_size (C : Finset ℕ) (hC : ∀ p ∈ C, p.Prime) (J a : ℕ) (haJ : a ≤ J) (hJN : J ≤ C.card)\n    (Bf : Finset ℕ → Finset ℕ) (hBf : ∀ T ∈ C.powersetCard J, Bf T ⊆ T ∧ a ≤ (Bf T).card)\n    (𝔅 : Finset ℕ) (h𝔅 : 𝔅 = (C.powersetCard J).image (fun T => ∏ p ∈ Bf T, p)) (w : ℕ → ℝ)\n    (hw : ∀ B, w B = (((C.powersetCard J).filter (fun T => ∏ p ∈ Bf T, p = B)).card : ℝ)) :\n    ∑ B ∈ 𝔅, w B = (C.card.choose J : ℝ) ∧\n      ((C.card : ℝ) / J) ^ a * ∑ B ∈ 𝔅, w B ^ 2 ≤ (∑ B ∈ 𝔅, w B) ^ 2 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $C$ be a finite set of primes, $N=|C|$, $a\\le J\\le N$, and for each $J$-element subset $T\\subseteq C$ let $B_f(T)\\subseteq T$ be a set of at least $a$ primes. For a natural number $B$ let $w_B$ be the number of $J$-subsets $T$ with $\\prod_{p\\in B_f(T)}p=B$, and let $\\mathfrak B$ be the set of values $\\prod_{p\\in B_f(T)}p$. Then\n$$\\sum_{B\\in\\mathfrak B}w_B=\\binom NJ\\qquad\\text{and}\\qquad \\Bigl(\\frac NJ\\Bigr)^a\\sum_{B\\in\\mathfrak B}w_B^2\\le\\Bigl(\\sum_{B\\in\\mathfrak B}w_B\\Bigr)^2 .$$\n(Equal products of primes are equal sets, so each fibre has at most $\\binom{N-a}{J-a}$ elements; and $\\binom NJ\\big/\\binom{N-a}{J-a}\\ge (N/J)^a$.)",
+ "created_at": "2026-12-30T03:03:07.88779+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.prop_4_1_seeds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

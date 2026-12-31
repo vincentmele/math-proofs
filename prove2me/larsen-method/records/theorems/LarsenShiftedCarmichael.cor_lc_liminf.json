@@ -1,0 +1,20 @@
+{
+ "theorem_id": "cf598fe4-0382-5b0c-9b1a-015d23ecd62b",
+ "theorem_name": "LarsenShiftedCarmichael.cor_lc_liminf",
+ "theorem_title": "Lucas–Carmichael analogue of Corollary 1.9 (b): $\\liminf\\varphi(n)/n=0$ over the Lucas–Carmichael numbers",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem cor_lc_liminf (ε : ℝ) (hε : 0 < ε) :\n    {n : ℕ | ABCarmichael.IsABCarmichael (-1) (-1) n ∧ (Nat.totient n : ℝ) / n < ε}.Infinite := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For every $\\varepsilon>0$ there are infinitely many Lucas–Carmichael numbers $n$ (squarefree composite $n>1$ with $p+1\\mid n+1$ for every prime $p\\mid n$) with $\\varphi(n)/n<\\varepsilon$; that is, $$\\liminf\\varphi(n)/n=0,$$ where $n$ runs over the Lucas–Carmichael numbers.\n\n**Formalization Note** Lucas–Carmichael numbers are `ABCarmichael.IsABCarmichael (-1) (-1)`; the statement is written, as Corollary 1.9 (b) is in the second conjunct of `cor_1_9`, as the infinitude of the set of those with $\\varphi(n)/n<\\varepsilon$, for every $\\varepsilon>0$.",
+ "created_at": "2026-12-30T22:22:38.134485+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the analogue of Corollary 1.9 (b) for Lucas–Carmichael numbers.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

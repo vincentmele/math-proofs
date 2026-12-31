@@ -1,0 +1,20 @@
+{
+ "theorem_id": "a19f8c73-7e9c-5583-b51a-c7305671bc91",
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_red_plus",
+ "theorem_title": "The reduction at 3 and 4 for a = 1: at most one auxiliary prime",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246b_ab1_red_plus (b : ℤ) (hb : Odd b) (m : ℕ) (hm : 0 < m) (r : ℤ) (hr : IsABCompatible 1 b r m) :\n    ∃ (P₀ : ℕ) (r' : ℤ), 0 < P₀ ∧ Squarefree P₀ ∧ Nat.Coprime P₀ (m * b.natAbs) ∧\n      P₀.primeFactors.card ≤ 1 ∧\n      r' ≡ r [ZMOD m] ∧ r' ≡ 0 [ZMOD P₀] ∧ IsABCompatible 1 b r' (P₀ * m) ∧\n      Int.gcd r' (P₀ * m) = P₀ * Int.gcd r m ∧ ∃ t : ℤ, ABClass 1 b r' (P₀ * m) t ∧ ABStar 1 t := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "(★) for $a=1$ (`ABStar 1 t`) means $t\\equiv1$ or $t\\equiv11\\pmod{12}$. **Statement.** Let $b$ be odd, $m\\ge1$, and let $r\\bmod m$ be $(1,b)$-compatible (`IsABCompatible 1 b r m`). Then there are $P_0\\ge1$, squarefree, prime to $m|b|$ and with at most one prime factor, and an integer $r'$ with $r'\\equiv r\\pmod m$ and $r'\\equiv0\\pmod{P_0}$, such that $r'\\bmod P_0m$ is $(1,b)$-compatible, $\\gcd(r',P_0m)=P_0\\gcd(r,m)$, and the class of $r'\\bmod P_0m$ (`ABClass 1 b r' (P₀ * m)`) contains an integer $t$ with (★).",
+ "created_at": "2026-12-31T02:37:41.157811+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelAB",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.ab_reduction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

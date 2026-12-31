@@ -1,0 +1,7 @@
+# census runs (2026-12-30T16:18:46Z)
+go: go version go1.27.3 linux/amd64; gp: 2.19.1
+cmd: ./census -lc ../lcsieve/lc1e11.txt -Mmax 1000 -B 200 -B2 6000 -k 3 -out out1000 -threads 8 > out1000/summary.txt   (9.4 s wall)
+witnesses1000.txt sha256: 8a299f8cb9ac10ea6034a17692fec133c6da19ad4be9537ce8eda4ec6970a61a
+PARI check: lcdata.gp and witdata.gp written by awk from lc1e11.txt and witnesses1000.txt (data only, as described in census_check.gp), then gp -q census_check.gp < /dev/null  (25.6 s)
+earlier runs: -Mmax 300 -B 200 -k 3: 252 classes with a square witness only; -B 1000: 0. -Mmax 1000 -B 200 -B2 1000: 13 square-only, all mod 771 = 3*257; -Mmin 771 -Mmax 771 -B2 6000: 0.
+LC numbers <= 1e11 mod 12: 1:2 3:24 5:95 7:57 11:4038; divisible by 3: 24, all = 3 mod 9 (C3).

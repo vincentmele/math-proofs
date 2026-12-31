@@ -1,0 +1,15 @@
+{
+ "id": "882969b1-37f7-4d20-8737-68e1f393324b",
+ "theorem_id": "93015652-6bc2-54ef-82ce-cf1b2386b6d3",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T07:55:26.508519+00:00",
+ "updated_at": "2026-12-31T13:15:22.056752+00:00",
+ "accepted_at": "2026-12-30T07:57:15.83606+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ be a number field of degree $n$ and $R$ an entire function with $R(s)=(s-1)\\zeta_K(s)$ for $\\mathrm{Re}\\,s>1$. Then there is $C$ with $|R(s)|\\le C|t|^{n+3/4}$ for $-\\frac14\\le\\sigma\\le2$ and $|t|\\ge1$, where $s=\\sigma+it$.\n\n**Idea.** This is the convexity bound. Bound $R$ on the two edges of the strip, check that it grows at most like $e^{Ct^2}$ inside, and interpolate with the Phragmén–Lindelöf principle.\n\n**Steps.**\n1. *Identification.* $R$ agrees on $\\mathrm{Re}\\,s>1$ with Hecke's continuation from `p246i_contin`. Both are entire, so by the identity theorem they are equal, and $R$ satisfies the functional equation.\n2. *Right edge.* On $\\mathrm{Re}\\,s=2$, $|R(s)|\\le|s-1|\\sum_m\\tau_mm^{-2}\\le\\zeta_K(2)(1+|t|)$. The partial sums of $\\tau$ are $O(x)$, so the series converges.\n3. *Left edge.* On $\\mathrm{Re}\\,s=-\\frac14$, the functional equation and $R(1-s)/(-s)=\\zeta_K(1-s)$ give\n   $$R(s)=(s-1)\\,|\\Delta|^{1/2-s}\\,\\frac{\\gamma(1-s)}{\\gamma(s)}\\,\\zeta_K(1-s),\\qquad \\mathrm{Re}(1-s)=\\tfrac54.$$\n   - The vertical-line gamma-ratio bound, with $r_1+2r_2=n$, gives $|\\gamma(1-s)/\\gamma(s)|\\ll(1+|t|)^{3n/4}$ for large $|t|$; continuity covers the rest.\n   - Hence $|R(s)|\\ll(1+|t|)^{1+3n/4}\\le(1+|t|)^{n+3/4}$, since $n\\ge1$.\n4. *A priori growth.* By the Gaussian growth bound, $|R(s)|\\le Be^{Ct^2}$ in the strip. Since $t^2\\le2e^{|t|}$, this is at most $\\exp(B'e^{|t|})$, and $1<\\pi/(9/4)$.\n5. *Interpolation.* Phragmén–Lindelöf in the polynomial form gives $|R(s)|\\le C'(1+|t|)^{n+3/4}$ on the closed strip. For $|t|\\ge1$, $(1+|t|)^{n+3/4}\\le2^{n+3/4}|t|^{n+3/4}$.\n\n**Credit.** This is the convexity (Phragmén–Lindelöf) bound for $\\zeta_K$ in the form used in Landau's method for the ideal count (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale; Sunley; E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2). The functional equation is Hecke's. The platform theorems used are the Phragmén–Lindelöf strip bound, the Gaussian growth bound for $(s-1)\\zeta_K$, and the vertical-line gamma-ratio bound. It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_kernel`, toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_growth",
+ "has_solution": true
+}

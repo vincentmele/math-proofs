@@ -1,0 +1,19 @@
+construct60/w1.gp: lines 17684, square witnesses verified 17684, failed 0, timeouts 0, not constructed 0; wall 37.416000000000000000000000000000000000 s
+[k, #P0, #primes of P0*P] -> count: [[2, 0, 2], 14527; [2, 1, 3], 1101; [2, 2, 4], 33; [3, 0, 3], 1910; [3, 1, 4], 113]
+TIMEOUT [-1, 13, 0, 23]
+TIMEOUT [-1, 13, 33, 44]
+TIMEOUT [-1, 13, 33, 55]
+TIMEOUT [-1, 13, 0, 59]
+construct60/w2.gp: lines 17420, square witnesses verified 17416, failed 0, timeouts 4, not constructed 0; wall 501.55000000000000000000000000000000000 s
+[k, #P0, #primes of P0*P] -> count: [[2, 0, 2], 14289; [2, 1, 3], 1305; [2, 2, 4], 44; [3, 0, 3], 1662; [3, 1, 4], 116]
+TIMEOUT [1, 17, 0, 35]
+TIMEOUT [1, 19, 0, 37]
+construct60/w3.gp: lines 17337, square witnesses verified 17335, failed 0, timeouts 2, not constructed 0; wall 321.86600000000000000000000000000000000 s
+[k, #P0, #primes of P0*P] -> count: [[2, 0, 2], 14333; [2, 1, 3], 1037; [2, 2, 4], 15; [3, 0, 3], 1864; [3, 1, 4], 86]
+TIMEOUT [-1, -35, 0, 11]
+TIMEOUT [-1, -35, 0, 23]
+TIMEOUT [-1, -35, 22, 55]
+TIMEOUT [-1, -35, 33, 55]
+TIMEOUT [-1, -35, 44, 55]
+construct60/w4.gp: lines 16530, square witnesses verified 16525, failed 0, timeouts 5, not constructed 0; wall 447.04900000000000000000000000000000000 s
+[k, #P0, #primes of P0*P] -> count: [[2, 0, 2], 13920; [2, 1, 3], 931; [2, 2, 4], 45; [3, 0, 3], 1534; [3, 1, 4], 95]

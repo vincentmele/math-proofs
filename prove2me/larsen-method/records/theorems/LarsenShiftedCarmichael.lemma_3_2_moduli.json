@@ -1,0 +1,21 @@
+{
+ "theorem_id": "1519f1ab-aad0-54a3-8057-c30be4333fd4",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_3_2_moduli",
+ "theorem_title": "Lemma 3.2: Larsen's Lemma 7 in the class $c\\bmod 4K$ of Lemma 3.1",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_3_2_moduli (t : ℤ) (ht : Odd t) (htE : ¬ InE t) (c : ℤ) (hc4 : c % 4 = 3)\n    (hcK : ∀ ℓ ∈ (Klcm t).primeFactors, ¬ (ℓ : ℤ) ∣ c ∧ ¬ (ℓ : ℤ) ∣ c - 1)\n    (hct : ∀ q : ℕ, q.Prime → (q : ℤ) ≡ c [ZMOD (4 * Klcm t : ℕ)] → jacobiSym t q = 1)\n    (ι : ℝ) (hι : 0 < ι) :\n    (∃ C : ℝ, 0 < C ∧ ∃ y₀ : ℝ, ∀ y : ℝ, y₀ ≤ y →\n      C * y / Real.log y ^ 3 ≤\n        ({q : ℕ | q.Prime ∧ (q : ℝ) ≤ y ∧ (q : ℤ) ≡ c [ZMOD (4 * Klcm t : ℕ)] ∧\n          Odd ((q - 1) / 2) ∧ Squarefree ((q - 1) / 2) ∧ 2 ≤ ((q - 1) / 2).primeFactors.card ∧\n          ∀ ℓ ∈ ((q - 1) / 2).primeFactors, y ^ ((1 : ℝ) / 6 - ι) ≤ (ℓ : ℝ)}.ncard : ℝ)) ∧\n    ∀ q : ℕ, q.Prime → (q : ℤ) ≡ c [ZMOD (4 * Klcm t : ℕ)] →\n      jacobiSym t q = 1 ∧ Odd (orderOf (t : ZMod q)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $t$ be an odd integer with $t\\notin E$, $K=\\operatorname{lcm}(3,\\operatorname{rad}|t|)$, and $c$ a class as in Lemma 3.1 (d): $c\\equiv3\\pmod4$, $c\\not\\equiv0,1\\pmod\\ell$ for every prime $\\ell\\mid K$, and $\\left(\\frac tq\\right)=1$ for every prime $q\\equiv c\\pmod{4K}$. Let $\\iota>0$. There are $C>0$ and $y_0$ such that for every $y\\ge y_0$\n$$\\#\\Bigl\\{q\\le y\\text{ prime}:\\ q\\equiv c\\ (\\mathrm{mod}\\ 4K),\\ \\tfrac{q-1}2\\text{ odd, squarefree, with}\\ge2\\text{ prime factors, each}\\ge y^{1/6-\\iota}\\Bigr\\}\\ge C\\,\\frac{y}{\\log^3y},$$\nand every prime $q\\equiv c\\pmod{4K}$ has $\\left(\\frac tq\\right)=1$, so $t$ has odd order modulo $q$.\n\n**Formalization Note** $C$ and $y_0$ may depend on $t$, $c$ and $\\iota$ (the source's \"$\\gg_t$\"). The statement is for every $\\iota>0$: the counted set grows with $\\iota$, so this is the same as the source's statement for a small fixed $\\iota$.",
+ "created_at": "2026-12-26T22:02:49.789085+00:00",
+ "vote_count": 0,
+ "tags": [
+  "number-theory",
+  "primes-in-progressions",
+  "sieve-methods"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 3.2 (re-derived in the source from Larsen's Lemma 2 and the Bombieri–Vinogradov theorem; it replaces D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, preprint, arXiv:2504.09056v2 (15 October 2025), https://arxiv.org/abs/2504.09056, Lemma 7, p. 19).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

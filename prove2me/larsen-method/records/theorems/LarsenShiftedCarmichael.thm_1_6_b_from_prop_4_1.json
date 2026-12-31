@@ -1,0 +1,20 @@
+{
+ "theorem_id": "82cd01a7-a7e4-54ea-8b3a-bf8b323a9a33",
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_6_b_from_prop_4_1",
+ "theorem_title": "Theorem 1.6 (b) from Proposition 4.1: Lucas–Carmichael numbers in every reduced residue class, through an auxiliary prime",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem thm_1_6_b_from_prop_4_1 (hseed : SeedProperty (1 / 108)) (m : ℕ) (hm : 1 ≤ m) (r : ℤ)\n    (hr : Int.gcd r m = 1) (ε : ℝ) (hε : 0 < ε) :\n    ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n      x ^ ((1 : ℝ) / 108 - ε) <\n        ({n : ℕ | ABCarmichael.IsABCarmichael (-1) (-1) n ∧ (n : ℤ) ≡ r [ZMOD m] ∧ (n : ℝ) ≤ x}.ncard : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Assume the conclusion of Proposition 4.1 with exponent $1/108$. Let $m\\ge1$ and $r$ be coprime. Then for every $\\varepsilon>0$ there is $x_0$ such that for every $x\\ge x_0$ there are more than $x^{1/108-\\varepsilon}$ Lucas–Carmichael numbers $n\\le x$ with\n$$n\\equiv r\\pmod m.$$\n\nIn the source: a prime $p_0>\\max(m,3)$ with $p_0\\equiv r\\pmod m$; Proposition 4.1 with $a=b=-1$, the multiplier $p_0$ ($-p_0\\notin E$ as $p_0\\ge5$), $q_0=\\operatorname{lcm}(4,m,p_0+1)$, $a_0=1$, $\\ell_0=2$; the pointwise step; the count as in part (a).\n\n**Formalization Note** `SeedProperty (1 / 108)` is the conclusion of Proposition 4.1 with exponent $1/108$, written out in the bundle: for $a\\in\\{1,-1\\}$, odd $b$, positive odd squarefree $m$ with $\\gcd(b,m)=1$ and $bm\\notin E$, an even modulus $q_0>0$, an integer $a_0$ prime to $q_0$ with $(a_0-a,q_0)=2$, and a positive integer $\\ell_0$ with $4\\nmid\\ell_0$ (and $\\ell_0\\equiv2\\pmod 4$ if $a=-1$), for every $\\varepsilon>0$ and all large $x$ there are more than $x^{1/108-\\varepsilon}$ squarefree $N\\le x$, prime to $2bmq_0$, with $\\omega(N)\\equiv2\\pmod{\\ell_0}$ and $p\\equiv a_0\\pmod{q_0}$, $p-a\\mid mN-b$ for every prime $p\\mid N$ (`seedCount`). Lucas–Carmichael numbers are `ABCarmichael.IsABCarmichael (-1) (-1)`.",
+ "created_at": "2026-12-27T18:20:03.255588+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, proof of Theorem 1.6 assuming Theorem 1.5 and Proposition 4.1, part (b).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

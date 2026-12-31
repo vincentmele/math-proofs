@@ -1,0 +1,15 @@
+{
+ "id": "ebde5cd6-bb96-44fb-af3e-a1954c1dd287",
+ "theorem_id": "68e49019-1168-5446-b8db-8c3c5893a7c6",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T01:52:14.758989+00:00",
+ "updated_at": "2026-12-31T13:19:59.471082+00:00",
+ "accepted_at": "2026-12-30T01:53:09.790385+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\ell_0\\ge1$, $w\\equiv2u\\ (\\ell_0)$, $\\gamma>0$. For $\\lambda=\\lambda(L_1L_2)\\ge l_0$ with $\\log(L_1L_2)\\le\\lambda/(4\\ell_0)$ (and the arithmetic hypotheses on $Q_1,Q_2$ of `p246d_products`), $J=\\lambda^{10}$, and a set $C$ of at least $J$ primes prime to $L_1L_2$ such that every non-trivial Dirichlet character of odd order modulo $L_2$ is $1$ on at most $|C|/4$ of $C$: all but a proportion $e^{-J/32}$ of the $J$-subsets $T\\subseteq C$ have the property that for every square $\\mathrm{sq}$ modulo $L_2$ prime to $L_2$ some $A\\subseteq T$ has $|A|\\ge(\\frac12-\\gamma)J$, $|A|\\equiv w\\ (\\ell_0)$, $\\prod_Ap\\equiv1\\ (L_1)$, $\\prod_Ap\\equiv\\mathrm{sq}\\ (L_2)$.\n\n**Idea.** A random $J$-subset of the pool puts at most half of its elements in the kernel of each odd-order character, with overwhelming probability, and then the counting statement applies for all targets at once.\n\n**Steps.** (1) Apply `p246d_choice` to the sets $K_\\chi=\\{p\\in C:\\chi(p)=1\\}$ for the non-trivial odd-order characters $\\chi$ modulo $L_2$; there are at most $\\varphi(L_2)\\le L\\le e^{\\lambda}$ of them, and $e^{\\lambda}e^{-J/16}\\le e^{-J/32}$ for $\\lambda\\ge2$. (2) A $J$-subset outside the exceptional family meets each $K_\\chi$ in at most $J/2$ points, so `p246d_pieces` applies to it with $P=T$ and gives the pieces for every target.\n\n**Credit.** Fact F10 and Proposition 4 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (the choice of the primes $p_1,\\dots,p_J$ and the remark after it), after D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (pp. 30–33), with the Davenport bound of van Emde Boas–Kruyswijk and Meshulam in the counting statement and the hypergeometric Chernoff bound of Liu, Xu, Yang and Zhou. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246d_pool",
+ "has_solution": true
+}

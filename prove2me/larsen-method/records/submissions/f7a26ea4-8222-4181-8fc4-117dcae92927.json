@@ -1,0 +1,15 @@
+{
+ "id": "f7a26ea4-8222-4181-8fc4-117dcae92927",
+ "theorem_id": "26599099-e5c8-5e7b-b513-f72c9edde845",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:45:10.995316+00:00",
+ "updated_at": "2026-12-31T13:20:32.411487+00:00",
+ "accepted_at": "2026-12-29T17:45:57.431574+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every natural number $N$, $\\sum_{n\\le N}1/\\varphi(n)\\le 3(1+\\log N)^2$.\n\n**Idea.** Euler's formula gives $n/\\varphi(n)=\\prod_{p\\mid n}(1+\\frac1{p-1})$. If the primes dividing $n$ are $p_1<\\dots<p_\\omega$ then $p_i-1\\ge i$, so the product is at most $\\prod_{i\\le\\omega}(1+\\frac1i)=\\omega+1$. Since $2^{\\omega(n)}\\mid\\prod_{p\\mid n}p\\le n$ we get $\\omega(n)\\le\\log n/\\log2\\le\\frac32\\log n$, hence $1/\\varphi(n)\\le\\frac32(1+\\log N)/n$ for $n\\le N$, and the harmonic sum is at most $1+\\log N$.\n\n**Steps.**\n1. *Product bound.* For a finite set $S$ of integers $\\ge2$, $\\prod_{p\\in S}(1+\\frac1{p-1})\\le|S|+1$, by induction removing the largest element $a$ (then $a\\ge|S|+1$, so $a-1\\ge|S|$ and the new factor is at most $1+1/|S|$).\n2. *One term.* `Nat.totient_mul_prod_primeFactors` (Mathlib) gives $\\varphi(n)\\prod_{p\\mid n}p=n\\prod_{p\\mid n}(p-1)$, so $1/\\varphi(n)\\le(1+\\omega(n))/n$.\n3. *Number of prime factors.* $2^{\\omega(n)}\\le\\prod_{p\\mid n}p\\le n$.\n4. *Summation.* `harmonic_le_one_add_log` (Mathlib) bounds $\\sum_{n\\le N}1/n$.\n\n**Credit.** This is an elementary auxiliary estimate (classical: $n/\\varphi(n)\\ll\\log\\log n$) used for the passage from $\\mathrm{li}(Y)/\\varphi(q)$ to $\\pi(Y)/\\varphi(q)$ in Bombieri--Vinogradov, as quoted in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 3.2 (the replacement of Lemma 7 of Larsen's paper). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246m_invphi",
+ "has_solution": true
+}

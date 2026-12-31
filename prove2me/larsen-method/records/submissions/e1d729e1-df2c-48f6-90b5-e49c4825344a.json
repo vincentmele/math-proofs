@@ -1,0 +1,15 @@
+{
+ "id": "e1d729e1-df2c-48f6-90b5-e49c4825344a",
+ "theorem_id": "73d87988-d9d2-5517-a7ff-e5811b30875f",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:03:54.41288+00:00",
+ "updated_at": "2026-12-31T13:19:28.354874+00:00",
+ "accepted_at": "2026-12-30T05:05:11.677365+00:00",
+ "vote_count": 0,
+ "explanation": "## The discriminant of a pure field of prime degree\n\n**Statement.** Let $s$ be a prime and $p\\ne p'$ primes different from $s$. Let $F$ be a number field of degree $s$ containing $\\alpha$ with $\\alpha^s=p\\,p'^{\\,s-1}$. Then\n$$|\\Delta_F|\\le s^s\\,(pp')^{s-1}.$$\n\n**Idea.** The proof uses two integral generators of $F$ and the fact that $\\Delta_F$ divides the discriminant of each of their power bases.\n\n**Steps.**\n1. *Irreducibility.* If $n\\ge1$ and some prime $q$ divides $n$ exactly once, then $X^s-n$ is irreducible over $\\mathbb Q$. Indeed, $b^s=n$ with $b\\in\\mathbb Q$ would give $s\\,v_q(b)=v_q(n)=1$. This is the situation of Eisenstein's criterion at $q$; the proof uses the Kummer criterion for $X^s-a$ with $s$ prime.\n2. *One generator.* Let $\\gamma\\in F$ satisfy $\\gamma^s=c\\in\\mathbb Z$, with $X^s-c$ irreducible.\n   - Then $X^s-c$ is the minimal polynomial of $\\gamma$. Since its degree is $[F:\\mathbb Q]$, $\\gamma$ generates $F$.\n   - The discriminant of the power basis $1,\\gamma,\\dots,\\gamma^{s-1}$ is $\\pm N_{F/\\mathbb Q}(s\\gamma^{s-1})=\\pm s^s N(\\gamma)^{s-1}=\\pm s^s c^{s-1}$.\n   - The powers $\\gamma^j$ are algebraic integers, so their coordinates in an integral basis of $\\mathcal O_F$ form an integer matrix $M$.\n   - Hence this discriminant equals $\\det(M)^2\\,\\Delta_F$, and $|\\Delta_F|$ divides $s^s|c|^{s-1}$.\n3. *Two generators.*\n   - Applied to $\\gamma=\\alpha$, with $c=p\\,p'^{\\,s-1}$ and $q=p$, step 2 gives $|\\Delta_F|\\mid T\\,p'^{(s-1)(s-2)}$, where $T=s^s(pp')^{s-1}$.\n   - Applied to $\\gamma=\\beta=\\alpha^{s-1}/p'^{\\,s-2}$, with $\\beta^s=p^{s-1}p'$, $c=p^{s-1}p'$ and $q=p'$, it gives $|\\Delta_F|\\mid T\\,p^{(s-1)(s-2)}$.\n4. *Conclusion.* The two cofactors are coprime, so $|\\Delta_F|$ divides $T$, and $|\\Delta_F|\\le T$.\n\n**Credit.** The irreducibility of $X^s-p\\,p'^{\\,s-1}$ is an instance of Eisenstein's criterion at $p$. This estimate is used in the proof of a lemma of V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246n_discr",
+ "has_solution": true
+}

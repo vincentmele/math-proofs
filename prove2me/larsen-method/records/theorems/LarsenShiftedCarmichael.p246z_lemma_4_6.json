@@ -1,0 +1,20 @@
+{
+ "theorem_id": "521d2668-d6bd-5ba9-9266-20988ed0ff3d",
+ "theorem_name": "LarsenShiftedCarmichael.p246z_lemma_4_6",
+ "theorem_title": "Odd order of the shifted product modulo k_2 for all but x/log^2 x moduli, by quadratic characters only",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246z_lemma_4_6 (x z : ℝ) (t J a j Hmax M : ℕ) (C K : Finset ℕ) (Bf : Finset ℕ → Finset ℕ)\n    (hx : 8 ≤ x) (hz : 1 ≤ z) (hxz : x < z ^ (t + 1))\n    (hC : ∀ p ∈ C, p.Prime ∧ x < p) (hJ : 0 < J) (hJN : J ≤ C.card)\n    (hBf : ∀ T ∈ C.powersetCard J, Bf T ⊆ T ∧ a ≤ (Bf T).card ∧ ∏ p ∈ Bf T, p ≤ M)\n    (hK : ∀ k ∈ K, (k : ℝ) ≤ x ∧ k % 4 = 2 ∧ (∀ p : ℕ, p.Prime → p ∣ k / 2 → z < p) ∧\n      2 ^ padicValNat 2 (Nat.totient k) ≤ Hmax)\n    (hN : Hmax ^ 2 * J ^ 4 < C.card) (hj : 1 ≤ j) (hjJ : 4 * j ≤ J ^ 2)\n    (hM4 : (M : ℝ) ^ 4 ≤ (z / 2) ^ j)\n    (hM2 : 32 * ((j : ℝ) * Real.log x ^ 3 * ((j * t + 1 : ℕ) : ℝ) ^ t) ^ j < (M : ℝ) ^ 2)\n    (hRj : 16 * (2 * (j : ℝ) * Real.log x ^ 3 * ((j * t + 1 : ℕ) : ℝ) ^ t) ^ j < ((C.card : ℝ) / J) ^ a) :\n    ∃ E ⊆ K, (E.card : ℝ) ≤ x / Real.log x ^ 2 ∧ ∀ k ∈ K, k ∉ E →\n      ∀ A ⊆ C, A.card ≤ J → ∀ τ : ℕ, Nat.Coprime τ k → ∃ s < Hmax, ∃ T : Fin s → Finset ℕ,\n        (∀ i, T i ∈ C.powersetCard J) ∧ (∀ i i', i ≠ i' → Disjoint (T i) (T i')) ∧ (∀ i, Disjoint (T i) A) ∧\n        ∃ m : ℕ, Odd m ∧ ((∏ p ∈ A, p) * ∏ i, ∏ p ∈ Bf (T i), p) ^ m ≡ τ ^ m [MOD k] := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $x\\ge8$, $z\\ge1$, $t,J,a,j,H_{\\max},M\\in\\mathbb N$ with $x<z^{t+1}$ and $4j\\le J^2$, $j\\ge1$. Let $C$ be a set of primes $>x$ with $J\\le|C|$ and $H_{\\max}^2J^4<|C|$, and for each $J$-element subset $T\\subseteq C$ let $B_f(T)\\subseteq T$ have at least $a$ elements and $\\prod_{p\\in B_f(T)}p\\le M$. Let $K$ be a set of integers $k\\le x$ with $k\\equiv2\\pmod4$, every prime factor of $k/2$ above $z$, and $2^{v_2(\\varphi(k))}\\le H_{\\max}$. Assume\n$$M^4\\le(z/2)^j,\\quad 32\\bigl(j\\log^3x\\,(jt+1)^t\\bigr)^j<M^2,\\quad 16\\bigl(2j\\log^3x\\,(jt+1)^t\\bigr)^j<(|C|/J)^a .$$\nThen there is a subset $E\\subseteq K$ with $|E|\\le x/\\log^2x$ such that for every $k\\in K\\setminus E$, every $A\\subseteq C$ with $|A|\\le J$ and every $\\tau$ prime to $k$, there are $s<H_{\\max}$ pairwise disjoint $J$-subsets $T_i\\subseteq C$, disjoint from $A$, and an odd $m$ with $\\bigl(\\prod_{p\\in A}p\\prod_{i}\\prod_{p\\in B_f(T_i)}p\\bigr)^m\\equiv\\tau^m\\pmod k$.\n(The moduli failing the conclusion are those having a divisor $q$ on which the Jacobi symbols of the pieces $\\prod B_f(T)$ are almost always $1$; by the amplification and mean-value bounds these are few.)",
+ "created_at": "2026-12-30T03:21:35.749084+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.prop_4_1_seeds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

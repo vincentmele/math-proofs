@@ -1,0 +1,15 @@
+{
+ "id": "07a2dfff-222d-4255-89f2-98665ca6f477",
+ "theorem_id": "fdd00e25-565f-525b-935e-871404785448",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:12:12.605105+00:00",
+ "updated_at": "2026-12-31T13:12:06.804069+00:00",
+ "accepted_at": "2026-12-30T02:13:20.036489+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $Q$ be a finite set of primes, $L=\\prod_{q\\in Q}q$, $p$ a prime and $L(p)=\\prod_{q\\in Q,\\,q\\equiv1\\,(p)}q$. If $H\\le(\\mathbb Z/L)^\\times$ has index divisible by $p$, there is $G\\le(\\mathbb Z/L(p))^\\times$ of index divisible by $p$ such that every integer $n$ with $n\\bmod L\\in H$ has $n\\bmod L(p)\\in G$.\n\n**Idea.** Take $G=\\pi(H)$ for the reduction $\\pi:(\\mathbb Z/L)^\\times\\to(\\mathbb Z/L(p))^\\times$. The kernel of $\\pi$ has order prime to $p$, so the $p$-part of the index survives.\n\n**Steps.** (1) An element $u\\in\\ker\\pi$ is $1$ modulo every $q\\equiv1\\ (p)$ and satisfies $u^{q-1}\\equiv1$ modulo every other $q$ (Fermat), so $u^m=1$ with $m=\\prod_{q\\not\\equiv1\\,(p)}(q-1)$, which is prime to $p$; by Cauchy's theorem $p\\nmid|\\ker\\pi|$. (2) $\\pi$ is surjective (`ZMod.unitsMap_surjective`), so $[\\,(\\mathbb Z/L(p))^\\times:\\pi(H)]=[\\,(\\mathbb Z/L)^\\times:H\\ker\\pi]$, and $[\\,:H]=[\\,:H\\ker\\pi]\\,[H\\ker\\pi:H]$ with $[H\\ker\\pi:H]$ dividing $|\\ker\\pi|$. (3) Membership passes through $\\pi$.\n\n**Credit.** This is the step \"clustering in a subgroup implies poor equidistribution modulo $L_2(p)$\" on p. 30 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, used for Fact K\\* in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_reduce",
+ "has_solution": true
+}

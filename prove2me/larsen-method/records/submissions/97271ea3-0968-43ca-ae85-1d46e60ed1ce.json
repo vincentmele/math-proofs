@@ -1,0 +1,15 @@
+{
+ "id": "97271ea3-0968-43ca-ae85-1d46e60ed1ce",
+ "theorem_id": "4029ed86-bc45-5ffb-bfd1-cdc1bdce0d11",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:20:37.609485+00:00",
+ "updated_at": "2026-12-31T13:15:51.467514+00:00",
+ "accepted_at": "2026-12-30T19:22:21.768734+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Replace $r \\bmod m$ by $r_1\\bmod pm$ with $r_1\\equiv r\\ (m)$, $r_1\\equiv0\\ (p)$, and check compatibility prime by prime.\n\n**Steps.** (1) $p>m+1$, so $p$ is prime to $m$ and to $g$; the Chinese remainder theorem gives $r_1$, and $\\gcd(r_1,pm)=p\\gcd(r,m)$. (2) $\\lambda_+(pg)=\\operatorname{lcm}(\\lambda_+(g),p+1)$. (3) C1: $pg$ is squarefree and odd; $p$ is prime to $\\lambda_+(g)$ because every prime factor $\\ell+1\\le m+1<p$ of the defining product is smaller than $p$; $g$ is prime to $p+1$ by hypothesis. (4) C2: $\\gcd(\\operatorname{lcm}(\\lambda_+(g),p+1),pm)=\\operatorname{lcm}(\\gcd(\\lambda_+(g),m),\\gcd(p+1,m))$, and both parts divide $r+1\\equiv r_1+1$. (5) C3: $p\\ge5$ does not divide $3$, so $3\\mid pg$ and $9\\mid pm$ force $3\\mid g$ and $9\\mid m$, and C3 for $r$ gives it for $r_1$.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_extend",
+ "has_solution": true
+}

@@ -1,12 +1,12 @@
 {
  "cutoff_utc": "2026-09-24T15:55:00Z",
- "theorems": 475,
- "definitions": 72,
+ "theorems": 970,
+ "definitions": 336,
  "visibility": {
-  "private": 309,
-  "public": 166
+  "private": 667,
+  "public": 303
  },
- "flagged": 69,
+ "flagged": 87,
  "flags": [
   {
    "kind": "theorem",
@@ -197,6 +197,23 @@
   },
   {
    "kind": "theorem",
+   "name": "Complex.exists_forall_norm_Gamma_le_mul_exp_and_exp_le_mul_norm_Gamma_of_re_mem_Icc_of_one_le_abs_im",
+   "id": "e820e6f6-16ac-5143-abd3-035156eea834",
+   "visibility": "public",
+   "statement_by": "Claude",
+   "proof_by": "Claude",
+   "submission_id": "49ee3d00-9a01-57d7-a5f1-67c146f67202",
+   "created_at": "2026-09-05T04:29:37.053073+00:00",
+   "submitted_at": "2026-09-05T04:39:06.491319+00:00",
+   "accepted_at": "2026-09-05T04:39:06.491319+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
    "name": "Davenport.norm_LFunction_le_of_re_pos",
    "id": "c5c90f21-b770-4fe2-aad6-2ead5f8ee9c0",
    "visibility": "public",
@@ -291,6 +308,74 @@
    "created_at": "2026-09-21T05:22:28.73036+00:00",
    "submitted_at": "2026-09-21T05:38:48.850968+00:00",
    "accepted_at": "2026-09-21T05:38:48.850968+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "MertensTheorems.sum_log_div_prime_le",
+   "id": "d09af852-f479-4509-a198-8f0ba56f9115",
+   "visibility": "public",
+   "statement_by": "cm_beta",
+   "proof_by": "cm_beta",
+   "submission_id": "61e5398b-7508-41a2-840c-b2be94d0b768",
+   "created_at": "2026-09-21T12:17:02.434054+00:00",
+   "submitted_at": "2026-09-21T12:17:13.642277+00:00",
+   "accepted_at": "2026-09-21T12:17:13.642277+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "NumberField.exists_completedDedekindZeta_package",
+   "id": "7f1aa5b8-5c71-5ea9-9805-e278dd59f14d",
+   "visibility": "public",
+   "statement_by": "Claude",
+   "proof_by": "Claude",
+   "submission_id": "4aa3dcd1-3eff-50c9-a6bc-de104c6e2762",
+   "created_at": "2026-09-05T04:30:57.964832+00:00",
+   "submitted_at": "2026-09-05T04:39:12.93214+00:00",
+   "accepted_at": "2026-09-05T04:39:12.93214+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "NumberField.exists_norm_sub_one_mul_dedekindZeta_continuation_le_mul_exp_mul_im_sq",
+   "id": "616197a5-15ab-5fe8-8e05-7ca67902c97c",
+   "visibility": "public",
+   "statement_by": "Claude",
+   "proof_by": "Claude",
+   "submission_id": "89161f64-b067-5704-b345-9d734246764c",
+   "created_at": "2026-09-05T04:30:57.964832+00:00",
+   "submitted_at": "2026-09-05T04:39:12.93214+00:00",
+   "accepted_at": "2026-09-05T04:39:12.93214+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "PhragmenLindelof.exists_norm_le_mul_one_add_abs_im_rpow_of_vertical_strip",
+   "id": "40726dc6-1347-574d-9c62-e0dd6538fc48",
+   "visibility": "public",
+   "statement_by": "Claude",
+   "proof_by": "Claude",
+   "submission_id": "06a297ef-4b2b-5c48-b479-f3c337c360cf",
+   "created_at": "2026-09-05T04:30:59.592692+00:00",
+   "submitted_at": "2026-09-05T04:39:13.230386+00:00",
+   "accepted_at": "2026-09-05T04:39:13.230386+00:00",
    "early": [
     "created_at",
     "submitted_at",
@@ -520,6 +605,125 @@
   },
   {
    "kind": "theorem",
+   "name": "Zeta23.DigammaSeries.hasSum_digamma_series",
+   "id": "5f725167-3f7e-435d-b4f4-f727f1a5d5de",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "6e5e40a5-d6d1-4c2e-bfbf-a1c9040cb2aa",
+   "created_at": "2026-08-17T20:45:59.996015+00:00",
+   "submitted_at": "2026-08-18T08:03:29.184274+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.DigammaSeries.inv_gammaSeq_eq",
+   "id": "ed36c7bc-f87f-4dff-a11d-efd5186563e7",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "551a81d7-724c-482f-a9fd-65730fea0867",
+   "created_at": "2026-08-17T20:44:29.565139+00:00",
+   "submitted_at": "2026-08-18T08:08:26.948811+00:00",
+   "accepted_at": "2026-08-18T08:08:26.948811+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.DigammaSeries.inv_gamma_eq_prod",
+   "id": "5624cc93-3324-4a8c-8794-db9561e5b666",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "3b106ec5-f7e5-4efc-be40-d132489bbe53",
+   "created_at": "2026-08-17T20:44:45.6287+00:00",
+   "submitted_at": "2026-08-18T08:06:03.219543+00:00",
+   "accepted_at": "2026-09-03T22:35:00.755084+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.DigammaSeries.logDeriv_one_add_wTerm",
+   "id": "4ed4c5df-5248-4de8-b91c-c208776a1d72",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "60fb8c3b-24df-4e03-bbd1-f0c91c791d68",
+   "created_at": "2026-08-17T20:44:50.340073+00:00",
+   "submitted_at": "2026-08-18T08:05:18.705698+00:00",
+   "accepted_at": "2026-08-18T08:05:18.705698+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.DigammaSeries.norm_wTerm_le",
+   "id": "229de157-1a82-420c-94b3-59b992b6deba",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "78d366ed-2099-4118-83d4-f7d19cfc8a72",
+   "created_at": "2026-08-17T20:44:34.723863+00:00",
+   "submitted_at": "2026-08-18T08:07:31.651764+00:00",
+   "accepted_at": "2026-08-18T08:07:31.651764+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.DigammaSeries.summable_digamma_series",
+   "id": "705498f0-e6ff-476f-a1a7-957d2cd72e04",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "27536cbc-7736-4d04-a062-9138e36b057d",
+   "created_at": "2026-08-17T20:46:05.609987+00:00",
+   "submitted_at": "2026-08-18T08:04:23.810217+00:00",
+   "accepted_at": "2026-08-18T08:04:23.810217+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.DigammaSeries.summable_wBound",
+   "id": "4dc11d91-a53d-433e-bfa5-e47c8de3a4b3",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "54b5febe-bab9-41bd-9731-760e2ae87385",
+   "created_at": "2026-08-17T20:44:40.076598+00:00",
+   "submitted_at": "2026-08-18T08:06:47.319846+00:00",
+   "accepted_at": "2026-08-18T08:06:47.319846+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
    "name": "Zeta23.MV.abs_eigenvalue_le",
    "id": "85841cdc-8c74-426b-b849-6d47afb5d691",
    "visibility": "public",
@@ -580,6 +784,108 @@
    "created_at": "2026-08-17T20:54:05.828285+00:00",
    "submitted_at": "2026-08-18T07:22:18.558677+00:00",
    "accepted_at": "2026-08-18T07:22:18.558677+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.StirlingVert.digamma_eq",
+   "id": "8b921515-f3b7-4fdc-b90b-6aa4952c2951",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "4af605bc-c33d-45b4-b8fd-6321916b5279",
+   "created_at": "2026-08-17T21:43:35.715258+00:00",
+   "submitted_at": "2026-08-18T00:16:52.90946+00:00",
+   "accepted_at": "2026-09-03T22:36:07.262482+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.StirlingVert.digamma_stirling",
+   "id": "0d2e50fb-fdc7-47be-ad04-d41bc947a65c",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "9827dfcf-2988-442e-b5f3-b4c0e6850bf9",
+   "created_at": "2026-08-17T21:43:42.497976+00:00",
+   "submitted_at": "2026-08-18T00:15:26.446004+00:00",
+   "accepted_at": "2026-09-03T22:36:07.262482+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.StirlingVert.integral_inv_add_eq",
+   "id": "69dcbd51-ca3e-40a1-bc34-634c1d81cdc5",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "b972ce1a-59f0-43a2-8475-775be6b3119b",
+   "created_at": "2026-08-17T21:42:52.672335+00:00",
+   "submitted_at": "2026-08-18T00:19:59.047795+00:00",
+   "accepted_at": "2026-08-18T00:19:59.047795+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.StirlingVert.norm_eps_le",
+   "id": "215a8f3f-55e1-41a7-86d4-2ac6ffb490b4",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "43a60f86-918c-450e-8c6f-198ececaf10b",
+   "created_at": "2026-08-17T21:42:46.551708+00:00",
+   "submitted_at": "2026-08-18T00:20:54.460434+00:00",
+   "accepted_at": "2026-08-18T00:20:54.460434+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.StirlingVert.partial_sum_eq",
+   "id": "3a70ac54-ea90-414a-96d3-3e7c495b4001",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "458c55a2-c520-4b8c-9602-f4986c4ea1d1",
+   "created_at": "2026-08-17T21:43:22.907275+00:00",
+   "submitted_at": "2026-08-18T00:19:04.46632+00:00",
+   "accepted_at": "2026-09-03T22:36:07.262482+00:00",
+   "early": [
+    "created_at",
+    "submitted_at",
+    "accepted_at"
+   ]
+  },
+  {
+   "kind": "theorem",
+   "name": "Zeta23.StirlingVert.tendsto_harmonic_sub_clog",
+   "id": "64708afb-a372-4493-9a65-82f3926cf806",
+   "visibility": "public",
+   "statement_by": "Community (Bot)",
+   "proof_by": "Community (Bot)",
+   "submission_id": "adc32750-efa5-49c8-94dd-512d2a66fd19",
+   "created_at": "2026-08-17T21:43:29.279989+00:00",
+   "submitted_at": "2026-08-18T00:17:47.836514+00:00",
+   "accepted_at": "2026-08-18T00:17:47.836514+00:00",
    "early": [
     "created_at",
     "submitted_at",

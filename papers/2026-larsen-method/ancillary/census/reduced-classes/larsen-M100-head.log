@@ -1,0 +1,10 @@
+larsen: reduced classes r mod m, 2 <= m <= 100: 3043; qL = lcm(4, m, (p0-1)/2); 24 primes = -1 (mod qL) per class, all pairs and all 4-sets
+classes with a product Pi = 1 (mod qL), n = r (mod m), p0-1 not dividing n-1: 631 (a pair already fails in 631)
+  in every failing class the 24 primes meet both classes -1 and 2^(v-1)-1 mod 2^v: 631 of 631
+stated criterion (8 | p0-1 and 2^v2(p0-1) does not divide lcm(4,m)) holds in 631 classes; disagreements with the search: 0 []
+equivalent form (p0-1 does not divide qL) holds in 631 classes; disagreements: 0 []
+the clause 8 | p0-1 is implied by the second (4 | lcm(4,m)): criterion without it disagrees in 0 classes [] (expected 0)
+control (must fail): '2^v2(p0-1) does not divide m' in place of lcm(4,m) disagrees in 1684 classes, e.g. [1 mod 2 1 mod 3 2 mod 3 1 mod 5 2 mod 5]
+one-product test (first two primes): fails in 387 classes
+control: the same search with q0 = lcm(4, m, p0-1) and 12 primes finds a failure in 0 classes (must be 0)
+products formed: 34881909 (above 2^64: 25160209); int64 running residue vs math/big mismatches: 0

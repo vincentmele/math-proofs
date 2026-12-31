@@ -1,0 +1,15 @@
+{
+ "id": "4cbd3bb0-0941-42fa-bff3-9faadd228ec7",
+ "theorem_id": "30929e3b-634d-56fe-8fa6-e45172169195",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T03:07:41.053832+00:00",
+ "updated_at": "2026-12-31T13:13:56.690651+00:00",
+ "accepted_at": "2026-12-30T03:08:52.664089+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $H$ be a finite abelian group in which every element has $2$-power order and $S\\subseteq H$ a subset generating a proper subgroup. Then there is a non-trivial homomorphism $\\xi:H\\to\\{\\pm1\\}$ with $\\xi(s)=1$ for all $s\\in S$.\n\n**Idea.** The quotient $H/\\langle S\\rangle$ is a non-trivial abelian $2$-group; characters separate its points, and a suitable power of one is a non-trivial sign character.\n\n**Steps.** (1) Take $a\\notin\\langle S\\rangle$; its image in $Q=H/\\langle S\\rangle$ is non-trivial. (2) Characters $Q\\to\\mathbb C^\\times$ separate points (duality for finite abelian groups), so there is $\\varphi$ with $\\varphi(\\bar a)\\ne1$. (3) $Q$ has exponent $2^N$ for some $N$, so there is a least $e$ with $\\varphi^{2^e}=1$; $e\\ge1$ because $\\varphi\\ne1$. (4) $f=\\varphi^{2^{e-1}}$ satisfies $f^2=1$, so takes values in $\\{\\pm1\\}$, and $f\\ne1$ by minimality of $e$. (5) Composing with $H\\to Q$ gives $\\xi$; it is $1$ on $S$ and non-trivial.\n\n**Credit.** The argument is a step in the proof of Lemma 4.6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7, pp. 42–44: choosing pieces of a product of pool primes so that a character sum over moduli is controlled). Duality for finite abelian groups is classical; the use of a sign character trivial on a generating set follows the reduction to quadratic characters in the repair of Lemma 4.6. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246z_two_dual",
+ "has_solution": true
+}

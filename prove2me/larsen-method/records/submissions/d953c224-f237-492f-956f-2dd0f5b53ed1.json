@@ -1,0 +1,15 @@
+{
+ "id": "d953c224-f237-492f-956f-2dd0f5b53ed1",
+ "theorem_id": "e0cb7ed2-cb96-584c-88e7-e3b0c32228d2",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T21:19:57.935485+00:00",
+ "updated_at": "2026-12-31T13:19:04.268528+00:00",
+ "accepted_at": "2026-12-29T21:21:27.194465+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $d$ be odd with $d\\le2\\varphi(d)$, $L\\ge1$, and $s$ such that no $q_1$ divisible by $s$ has $(q_1,2d)>2q_1/L$; let $M\\ge0$. With $r(q_1)=(q_1/\\varphi(q_1))M(q_1)$ and $q_1$ in $[1,Q]$,\n$$\\sum_{q_1}\\frac{(q_1,2d)}{\\varphi(q_1)\\varphi(2d)}M(q_1)\\le\\frac4d\\Bigl(\\sum_{q_1\\le L}r+\\sum_{\\substack{2\\le q_1\\le E\\s\\nmid q_1}}r+\\frac1L\\sum_{q_1}r+\\sum_{\\substack{q_1>E\\(q_1,2d)>2q_1/L}}r\\Bigr).$$\n\n**Idea.** Larsen's four buckets.\n\n**Steps.** $\\varphi(2d)=\\varphi(d)\\ge d/2$ since $d$ is odd, so the weight is at most $(2/d)(q_1/\\varphi(q_1))$ (as $(q_1,2d)\\le q_1$), and at most $(4/d)(q_1/\\varphi(q_1))/L$ when $(q_1,2d)\\le2q_1/L$. Every $q_1$ lies in one bucket: $q_1\\le L$; or $(q_1,2d)\\le 2q_1/L$; or $(q_1,2d)>2q_1/L$ and $L<q_1\\le E$, when $s\\nmid q_1$ by hypothesis and $q_1\\ge2$; or $(q_1,2d)>2q_1/L$ and $q_1>E$. All terms are nonnegative.\n\n**Credit.** The buckets are those of the proof of Proposition 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, pp. 14–15 (bucket 1 by Lemma 5, bucket 2 by Lemma 6, bucket 3 by Lemma 4, and the remainder), as used in the proof of Proposition 6.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246v_split",
+ "has_solution": true
+}

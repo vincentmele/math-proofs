@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e44e7ff7-8015-566f-88dd-b7cabadad58b",
+ "theorem_name": "LarsenShiftedCarmichael.p246j_sqmult_no_prime",
+ "theorem_title": "No prime is a square multiplier for $(1,-3s^2)$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246j_sqmult_no_prime (s : ℤ) (hs : Odd s) (r : ℕ) (hr : r.Prime) :\n    ¬ SquareMultiplier 1 (-3 * s ^ 2) r := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Throughout, $E=\\{-s^2,\\,-3s^2: s \\text{ odd}\\}$; for an integer $a\\in\\{1,-1\\}$, an odd integer $b$ and a positive odd squarefree integer $P$, let $\\lambda_a(P)=\\operatorname{lcm}\\{r-a: r\\mid P \\text{ prime}\\}$ (with $\\lambda_a(1)=2$) and $M_P=\\lambda_a(P)/2$. $P$ is a *square multiplier* for $(a,b)$ if: (i) every prime $r\\mid P$ satisfies $r\\nmid b$ and $r\\equiv a+2\\pmod 4$; (ii) $\\gcd(M_P,bP)=1$; (iii) $bP^{-1}$ is a square in $\\mathbb Z/M_P\\mathbb Z$; (iv) $bP\\notin E$. **Statement.** For every odd integer $s$ and every prime $r$, $r$ is not a square multiplier for $(a,b)=(1,-3s^2)$. The idea: if it were, $M=(r-1)/2$ is prime to $3s$ and $-3s^2\\equiv bP^{-1}$ is a square modulo every prime $\\ell\\mid M$, so $-3$ is a square modulo $\\ell$, hence $\\ell\\equiv1\\pmod3$; then $M\\equiv1\\pmod 3$ and $r=2M+1\\equiv0\\pmod3$, so $r=3\\mid b$, contradicting (i).",
+ "created_at": "2026-12-30T18:17:18.273705+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelSq",
+ "source": "V. Mele, Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.square_multiplier_E`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

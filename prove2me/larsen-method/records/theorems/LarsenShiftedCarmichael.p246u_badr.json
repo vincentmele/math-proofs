@@ -1,0 +1,20 @@
+{
+ "theorem_id": "c56d8c81-eab4-5b43-ae7c-66c71780379d",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_badr",
+ "theorem_title": "Few k with dk + a prime have a prime factor 1 modulo r",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246u_badr (a : ℤ) (ha : a = 1 ∨ a = -1) (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 4) :\n    ∃ C : ℝ, 0 < C ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ d r : ℕ, 0 < d → 1 ≤ r → (r : ℝ) ≤ x ^ (ι / 2) →\n      (((Finset.Icc 1 ⌊x⌋₊).filter fun k => Even k ∧ x ^ ι < ((k / 2).minFac : ℝ) ∧\n          ¬ (k / 2).Prime ∧ (((d * k : ℕ) : ℤ) + a).natAbs.Prime ∧\n          ∃ ℓ ∈ k.primeFactors, ℓ ≠ 2 ∧ r ∣ ℓ - 1).card : ℝ) ≤\n        C * (∏ p ∈ d.primeFactors.filter (fun p => 2 < p), (1 - 2 / (p : ℝ))⁻¹) * x /\n          (Nat.totient r * Real.log x ^ 2) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$ and $0<\\iota\\le\\frac14$. There are $C>0$ and $x_0$ such that for all $x\\ge x_0$, all integers $d\\ge1$ and all integers $1\\le r\\le x^{\\iota/2}$, the number of $k\\le x$ such that $k$ is even, every prime factor of $k/2$ exceeds $x^{\\iota}$, $k/2$ is not prime, $|dk+a|$ is prime, and some odd prime $\\ell\\mid k$ has $r\\mid\\ell-1$, is at most\n$$C\\prod_{p\\mid d,\\ p>2}\\Bigl(1-\\frac2p\\Bigr)^{-1}\\frac{x}{\\varphi(r)\\log^2x}.$$",
+ "created_at": "2026-12-30T02:16:02.228885+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_s5`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

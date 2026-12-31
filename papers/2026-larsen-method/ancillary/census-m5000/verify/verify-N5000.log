@@ -1,0 +1,8 @@
+1. categories, moduli 2..5000: gp totals I,A,B,C = [3394266, 7600457, 302308, 1205468]; moduli with a mismatch: 0
+2. Carmichael witnesses of category-C classes: 1025480 checked, 1025480 pass, 0 fail
+3. multiplier witnesses: 179988 checked, 179988 pass, 0 fail; omega(P) = 1..5+: [90086, 87170, 2732, 0, 0]
+4a. M = g passes for 0 of 179988 category-C classes (must be 0)
+4b. corrupted multiplier witnesses (one prime moved within its class mod 4m): 21956 of 179988 still pass
+4c. corrupted Carmichael witnesses n0 + 2m: 13 of 1025480 still Carmichael
+4d. witnessQ(1,0,15) = 0 (must be 0: 15 = 3 mod lambda(15) = 4, even order); witnessQ(1,0,561) = 1 (must be 1)
+4d. Carmichael numbers below 10^6 that are witnesses of their class mod 480: 43 of 43

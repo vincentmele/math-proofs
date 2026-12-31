@@ -401,8 +401,9 @@ def formal_md(p, cfg, formal):
 
 def notice(vendored):
     L = ["math-proofs", "Copyright 2026 Vincent Mele", "",
-         "The Lean code is licensed under the Apache License, Version 2.0 (LICENSE). The papers under papers/ are",
-         "licensed under CC BY 4.0 (LICENSES/CC-BY-4.0.txt).", "",
+         "The Lean code is licensed under the Apache License, Version 2.0 (LICENSE). The papers under papers/ (their TeX",
+         "sources and PDFs) are licensed under CC BY 4.0 (LICENSES/CC-BY-4.0.txt). The programs, scripts and logs in",
+         "papers/*/ancillary/ are licensed under the Apache License, Version 2.0 (LICENSE), not under CC BY 4.0.", "",
          "This repository vendors, under lean/vendor/, theorem statements, accepted proofs and definition bundles",
          "published on Prove2Me (https://prove2.me) by the users named below. Each is listed with its Prove2Me id,",
          "its author's username and a link. The vendored Proofs/ and Theorems/ modules carry mechanical edits made",

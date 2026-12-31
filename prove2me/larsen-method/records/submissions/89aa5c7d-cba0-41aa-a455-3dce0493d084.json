@@ -1,0 +1,15 @@
+{
+ "id": "89aa5c7d-cba0-41aa-a455-3dce0493d084",
+ "theorem_id": "e22c1a7c-0759-5d67-827f-c6b0b10886e1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:54:56.971963+00:00",
+ "updated_at": "2026-12-31T13:15:24.18664+00:00",
+ "accepted_at": "2026-12-31T02:57:32.910651+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** For the progression $r_1\\bmod P_0m$, with gcd $P_0g$, the class is determined modulo $\\mu$ and modulo $\\lambda_a(P_0g)$; the hypotheses at $3$ and $4$ make $e$ compatible with it, and condition (C3) follows from (★) for the class.\n\n**Steps.** (1) $\\rho_1=r_1/(P_0g)$, $(P_0m)/(P_0g)=\\mu$, $\\gcd(\\rho_1,\\mu)=1$, and $P_0\\rho_1\\equiv\\rho\\pmod\\mu$ (from $r_1\\equiv r\\pmod m$). (2) At $3$: if $3\\mid\\mu$, $c_3\\rho_1\\equiv P_0\\rho_1\\equiv\\rho\\equiv c_3e$, so $\\rho_1\\equiv e$; if $3\\mid\\lambda_a(P_0g)$, $P_0ge\\equiv c_3ge\\equiv b$. Likewise at $4$. (3) The class lemma (child `p246b_ab1_class`) gives $t\\equiv\\rho_1\\pmod\\mu$, $tP_0g\\equiv b\\pmod{\\lambda_a(P_0g)}$, $t\\equiv e\\pmod{12}$, so $t$ satisfies (★). (4) (C3): if $4\\mid P_0m$ then $4\\mid\\mu$ ($P_0$ and $g$ odd), so $\\rho_1\\equiv t\\equiv e\\pmod4$; if $3\\mid\\mu$, $\\rho_1\\equiv e\\pmod3$; for $a=1$ both give $\\rho_1\\equiv e\\equiv\\pm1\\pmod{12}$.\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_final",
+ "has_solution": true
+}

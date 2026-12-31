@@ -1,0 +1,1 @@
+classes=2001000 (1 <= m <= 2000); disagreements: (1,1) vs Larsen 0, (-1,-1) vs Def 1.13 0; compatible: 1457532 and 1426633; control (Larsen without his third condition) disagrees 1419 times

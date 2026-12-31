@@ -1,0 +1,15 @@
+{
+ "id": "c05756db-a63b-437e-8f4e-4651b86ef8d8",
+ "theorem_id": "3e207d72-dfa5-57b9-b8d1-fd44f01b6d8e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:33:58.063665+00:00",
+ "updated_at": "2026-12-31T13:02:34.375944+00:00",
+ "accepted_at": "2026-12-28T01:34:50.128633+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume the conclusion of Proposition 4.1 with exponent $1/108$ (`SeedProperty (1/108)`). Let $a\\in\\{1,-1\\}$, $b$ odd,\nand suppose $(a,b)$ has an admissible multiplier $P$. Then for every $\\varepsilon>0$ and all large $x$, the number of\n$(a,b)$-Carmichael numbers $n\\le x$ with $\\gcd(n,2b)=1$ exceeds $x^{1/108-\\varepsilon}$.\n\n**Idea.** Apply Proposition 4.1 at $x/P$ with $m=P$ and the data $a_0,q_0=4M_P,\\ell_0$ of Lemma 5.1, and multiply each seed by $P$.\n\n**Steps.**\n1. Lemma 5.1 (`lemma_5_1_residue`) gives $a_0$ with $a_0^2\\equiv bP^{-1}\\pmod{M}$, $a_0\\equiv a+2\\pmod4$, $(a_0-a,4M)=2$ and\n$\\ell_0=\\operatorname{lcm}(2,\\operatorname{ord}_{4M}(a_0))\\equiv2\\pmod4$.\n2. The hypotheses of Proposition 4.1 hold for $(a,b,m=P,q_0=4M,a_0,\\ell_0)$: $P$ is odd, squarefree, positive, prime to $b$ (every prime $r\\mid P$ has $r\\nmid b$),\n$bP\\notin E$ (Definition 1.2 (iv)); $q_0$ is even and positive ($M>0$, as every $r-a\\ne0$); $\\gcd(a_0,q_0)=1$ because $a_0$ is odd and\n$a_0^2\\equiv bP^{-1}$ is a unit modulo $M$; $\\gcd(a_0-a,q_0)=2$ and $\\ell_0\\equiv2\\pmod4$ from Lemma 5.1.\n3. By `seed_to_carmichael`, every seed $N\\ne1$ gives an $(a,b)$-Carmichael number $PN$ prime to $2b$; and $PN\\le P\\cdot(x/P)=x$.\n4. The counting lemma `p246b_transfer` (injectivity of $N\\mapsto PN$, discarding $N=1$, and $(x/P)^{1/108-\\varepsilon/2}-1\\ge x^{1/108-\\varepsilon}$ for large $x$)\nturns the seed count into the count of $\\{n\\le x\\}$. The exception $PN=b$ of the manuscript is already excluded inside `seed_to_carmichael`.\nThe proof goes through `seed_to_carmichael` and the hypothesis `hseed`; it uses no result on primes in progressions.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), the proof of Theorem 1.3 assuming Proposition 4.1 (Section 5). The method, and every result of Larsen that the manuscript's Proposition 4.1 builds on, is D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; this step uses none of his results directly. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_3_from_prop_4_1",
+ "has_solution": true
+}

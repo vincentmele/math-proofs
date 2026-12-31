@@ -1,0 +1,15 @@
+{
+ "id": "91b67acc-9a30-4e10-8c61-0cf63a760da4",
+ "theorem_id": "a4165def-3fbd-57c0-aa00-aebf2f6fa1ee",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T03:00:21.166488+00:00",
+ "updated_at": "2026-12-31T13:15:40.242566+00:00",
+ "accepted_at": "2026-12-30T03:02:33.250901+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $\\Gamma$ be an abelian group and $D\\ge0$ such that every sequence of $n\\ge D$ elements of $\\Gamma$ has a non-empty subsequence with product $1$. Let $g:\\mathbb N\\to\\Gamma$, $a+D\\le J$, and let $C$ be a finite set. Then there is $T\\mapsto B_f(T)$ such that for every $J$-element $T\\subseteq C$: $B_f(T)\\subseteq T$, $a\\le|B_f(T)|<a+D$ and $\\prod_{p\\in B_f(T)}g(p)=1$.\n\n**Idea.** Collect zero-sum blocks of at most $D$ elements, one after another, until at least $a$ elements are collected; the total stays below $a+D$.\n\n**Steps.** (1) $D\\ge1$, since for $D=0$ the hypothesis at $n=0$ would give a non-empty subset of the empty index set. (2) Induction on the deficit $a-|B|$: if $B\\subseteq T$ has product $1$, $|B|<a$ and $|B|<a+D$, then $|T\\setminus B|\\ge|T|-|B|>D$; choose $D$ elements of $T\\setminus B$, list them as a sequence of length $D$, and take the non-empty zero-sum index set $I$ the hypothesis gives; then $B\\cup I'$ ($I'$ the corresponding elements, $1\\le|I'|\\le D$) has product $1$, is larger, and has size $<a+D$. (3) Start from $B=\\emptyset$; choose the resulting set for each $T$ with the axiom of choice.\n\n**Credit.** The argument is a step in the proof of Lemma 4.6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7, pp. 42–44: choosing pieces of a product of pool primes so that a character sum over moduli is controlled). The hypothesis on $\\Gamma$ is the Davenport-constant bound, which for finite abelian groups goes back to van Emde Boas and Kruyswijk and to Meshulam; the extraction of zero-sum blocks is the iteration used by Larsen (pp. 30–33). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246z_zero_sum_piece",
+ "has_solution": true
+}

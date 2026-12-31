@@ -1,0 +1,20 @@
+{
+ "theorem_id": "07214552-dfd8-5a19-aced-f48bc33f6cad",
+ "theorem_name": "LarsenShiftedCarmichael.p246c_pair_coprime",
+ "theorem_title": "The modulus of a pair $p_2p_3$ is prime to $bp_2p_3$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246c_pair_coprime (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : b ≠ 0) (T n₂ n₃ : ℕ)\n    (hn₂ : 2 ^ 100 < n₂) (hbn : (b.natAbs : ℝ) < (n₂ : ℝ) ^ ((1 : ℝ) / 100))\n    (hn₃ : (2 * n₂ : ℝ) < (n₃ : ℝ) ^ ((1 : ℝ) / 100)) (p₂ p₃ : ℕ)\n    (hp₂ : p₂ ∈ P2set a T n₂) (hp₃ : p₃ ∈ P3set a b T n₂ n₃) :\n    Nat.Coprime (multModulus a (p₂ * p₃)) (b.natAbs * (p₂ * p₃)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a=\\pm1$, let $b\\ne0$ be an integer and $T\\ge0$. Let $n_2>2^{100}$ with $|b|<n_2^{1/100}$ and let $n_3$ satisfy $2n_2<n_3^{1/100}$. Let $p_2\\in P_2(n_2)$ and $p_3\\in P_3(n_3)$ (the sets of Appendix B). Then $M_{p_2p_3}=\\operatorname{lcm}(\\frac{p_2-a}2,\\frac{p_3-a}2)$ is prime to $b\\,p_2p_3$: the prime factors of $\\frac{p_2-a}2$ exceed $n_2^{1/100}>|b|$ and the prime factors of $\\frac{p_3-a}2$ exceed $n_3^{1/100}>2n_2>p_2$; and $\\gcd(\\frac{p-a}2,p)=1$ because $p=2\\cdot\\frac{p-a}2+a$ with $a=\\pm1$.",
+ "created_at": "2026-12-28T01:08:47.789489+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `LarsenShiftedCarmichael.prop_5_5_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

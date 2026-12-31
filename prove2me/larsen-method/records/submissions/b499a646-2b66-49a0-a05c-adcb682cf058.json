@@ -1,0 +1,15 @@
+{
+ "id": "b499a646-2b66-49a0-a05c-adcb682cf058",
+ "theorem_id": "25e02aaf-36f6-5f76-9df0-a1f3c16eea6e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T03:03:17.275173+00:00",
+ "updated_at": "2026-12-31T13:16:57.365067+00:00",
+ "accepted_at": "2026-12-30T03:04:37.418279+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $C$ be a finite set of primes, $N=|C|$, $a\\le J\\le N$, and for each $J$-subset $T\\subseteq C$ let $B_f(T)\\subseteq T$ have at least $a$ elements. Let $w_B=\\#\\{T:\\prod_{p\\in B_f(T)}p=B\\}$ and let $\\mathfrak B$ be the set of values $\\prod_{p\\in B_f(T)}p$. Then $\\sum_{B\\in\\mathfrak B}w_B=\\binom NJ$ and $(N/J)^a\\sum_Bw_B^2\\le(\\sum_Bw_B)^2$.\n\n**Idea.** The weights are small, because a product of primes determines the set of primes, and a set of at least $a$ primes lies in few $J$-subsets.\n\n**Steps.** (1) The fibres of $T\\mapsto\\prod_{B_f(T)}p$ partition the $J$-subsets, so the weights sum to $\\binom NJ$. (2) By unique factorisation, $\\prod_{B_f(T)}p=B$ forces $B_f(T)$ to be the set of prime factors of $B$, which has at least $a$ elements and lies in $T$; so each fibre lies in the family of $J$-subsets containing a fixed $a$-set, of size $\\binom{N-a}{J-a}$. (3) Hence $\\sum w_B^2\\le\\binom{N-a}{J-a}\\binom NJ$. (4) $\\binom NJ\\binom Ja=\\binom Na\\binom{N-a}{J-a}$ and $\\binom Ja N^a\\le\\binom Na J^a$ (induction on $a$ through falling factorials) give $(N/J)^a\\binom{N-a}{J-a}\\le\\binom NJ$.\n\n**Credit.** The argument is a step in the proof of Lemma 4.6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7, pp. 42–44: choosing pieces of a product of pool primes so that a character sum over moduli is controlled). The effective-size count is the one used for the family of pieces in the repaired Lemma 4.6; the Davenport-constant bounds (van Emde Boas–Kruyswijk, Meshulam) produce the pieces, see `p246z_zero_sum_piece`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246z_eff_size",
+ "has_solution": true
+}

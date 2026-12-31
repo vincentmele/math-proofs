@@ -1,0 +1,20 @@
+{
+ "theorem_id": "9b99b788-7ae7-531e-9132-ecfc7b7b69fb",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_7_3_dyadic",
+ "theorem_title": "Lemma 7.3: a dyadic level carrying a $1/(16J^2)$ share of a mean square",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_7_3_dyadic {α : Type*} (Ω : Finset α) (v : α → ℝ)\n    (hv : ∀ ω ∈ Ω, 0 ≤ v ω ∧ v ω ≤ 1 / 2) (V : ℝ) (hVdef : V = (∑ ω ∈ Ω, v ω ^ 2) / Ω.card)\n    (hV : 0 < V) (J : ℕ) (hJ : J = ⌈Real.logb 4 (2 / V)⌉₊) :\n    ∃ j : ℕ, 1 ≤ j ∧ j ≤ J ∧\n      V / (16 * (J : ℝ) ^ 2) ≤\n        ((Ω.filter fun ω => ((1 : ℝ) / 2) ^ j ≤ v ω).card : ℝ) / Ω.card * (((1 : ℝ) / 2) ^ j) ^ 2 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $\\Omega$ be a finite set, $v:\\Omega\\to[0,\\frac12]$, $V=\\frac1{|\\Omega|}\\sum_\\omega v_\\omega^2>0$, $J=\\lceil\\log_4(2/V)\\rceil$, and $f(\\eta)=\\#\\{\\omega:v_\\omega\\ge\\eta\\}/|\\Omega|$. There is $\\eta\\in\\{2^{-1},2^{-2},\\dots,2^{-J}\\}$ with\n$$f(\\eta)\\,\\eta^2\\ge\\frac{V}{16J^2}.$$\n\n**Formalization Note** $\\Omega$ is a `Finset`; $V$ and $J$ are given by defining equations ($J$ is `Nat.ceil (Real.logb 4 (2 / V))`); $\\eta=(1/2)^j$ with $1\\le j\\le J$.",
+ "created_at": "2026-12-27T19:16:33.913483+00:00",
+ "vote_count": 0,
+ "tags": [
+  "combinatorics",
+  "inequalities"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 7.3.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

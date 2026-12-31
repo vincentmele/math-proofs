@@ -1,0 +1,15 @@
+{
+ "id": "4c200904-c135-4709-a4d3-7c9a55e5b0c6",
+ "theorem_id": "c08aef5e-329a-550e-898f-6182cf539a9d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:51:49.59918+00:00",
+ "updated_at": "2026-12-31T13:13:54.543502+00:00",
+ "accepted_at": "2026-12-29T17:52:32.025283+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $z>0$, $G$ a finite set of primes $p\\ge z/2$, $M<(z/2)^4$ a natural number and $f\\ge0$. Then $\\sum_{p\\in G}\\sum_{q\\le M,\\ 2p\\mid q}f(q)\\le3\\sum_{q\\le M}f(q)$.\n\n**Idea.** Exchange the order of summation; each $q\\le M$ is counted once for every $p\\in G$ with $2p\\mid q$, and there are at most three such $p$.\n\n**Steps.**\n1. Write the inner sum with an indicator, swap the sums (`Finset.sum_comm`), and the coefficient of $f(q)$ is $\\#\\{p\\in G:2p\\mid q\\}\\le\\#\\{p\\in G:p\\mid q\\}$.\n2. If four such primes divided $q\\ge1$, their product (which divides $q$) would be $\\ge(z/2)^4>M\\ge q$.\n\n**Credit.** This is the remark that each modulus $q$ is divisible by at most three primes $p\\ge\\frac12y^{1/6}$ in the proof of Lemma 7 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as quoted in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 3.2 (the replacement of Lemma 7 of Larsen's paper). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246m_mult",
+ "has_solution": true
+}

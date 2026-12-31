@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ade22803-5e3a-5200-b5c1-e7c3f76f9cfa",
+ "theorem_name": "LarsenShiftedCarmichael.p246t_gamlow",
+ "theorem_title": "Explicit lower bounds for the gamma function on the strip 1 <= Re s <= 3/2",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246t_gamlow :\n    (∀ x y : ℝ, 1 ≤ x → x ≤ 3 / 2 → 1 / 2 ≤ |y| →\n      Real.pi * (1 / 4 + y ^ 2) / Real.cosh (Real.pi * y) ≤\n        ‖Complex.Gamma ((x : ℂ) + (y : ℂ) * Complex.I)‖ ^ 2 * (9 / 4 + y ^ 2) ^ (3 / 2 - x) *\n          Real.exp (6 * (3 / 2 - x) / y ^ 2)) ∧\n    (∀ x y : ℝ, 5 / 4 ≤ x → x ≤ 3 / 2 → |y| ≤ 1 / 2 →\n      1 / 400 ≤ ‖Complex.Gamma ((x : ℂ) + (y : ℂ) * Complex.I)‖ ^ 2) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Explicit lower bounds for the gamma function on a strip. (a) For real $x,y$ with $1\\le x\\le\\frac32$ and $|y|\\ge\\frac12$,\n$$\\frac{\\pi\\,(\\frac14+y^2)}{\\cosh(\\pi y)}\\;\\le\\;|\\Gamma(x+iy)|^2\\,\\Bigl(\\tfrac94+y^2\\Bigr)^{3/2-x}\\exp\\Bigl(\\frac{6(3/2-x)}{y^2}\\Bigr).$$\n(b) For real $x,y$ with $\\frac54\\le x\\le\\frac32$ and $|y|\\le\\frac12$, $|\\Gamma(x+iy)|^2\\ge\\frac1{400}$.\n(The left side of (a) is $|\\Gamma(\\frac32+iy)|^2$ by the reflection formula; (a) follows from the mean value theorem for $u\\mapsto\\log|\\Gamma(u+iy)|^2$, whose derivative is $2\\,\\mathrm{Re}\\,\\psi(u+iy)$, and the explicit Stirling bound for the digamma function $\\psi$. Part (b) follows from $\\Gamma(z)\\Gamma(2-z)=(1-z)\\pi/\\sin(\\pi z)$.)",
+ "created_at": "2026-12-30T10:21:19.965755+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_stirmu`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

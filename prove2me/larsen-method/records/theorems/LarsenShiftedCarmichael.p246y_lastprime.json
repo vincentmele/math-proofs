@@ -1,0 +1,20 @@
+{
+ "theorem_id": "9f26b33e-be00-581a-88bc-f8e07f9613fc",
+ "theorem_name": "LarsenShiftedCarmichael.p246y_lastprime",
+ "theorem_title": "The last prime of Larsen's multiplier from the sieve lemma for split primes in shifted primes",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246y_lastprime (v : ℤ) (hv : Squarefree v) (hv1 : v ≠ 1) (W : ℕ) (hW : 0 < W)\n    (hWv : 8 * v ∣ (W : ℤ)) (c : ℕ) (hcW : Nat.Coprime c W) (hc4 : c % 4 = 3)\n    (hcc : Nat.Coprime ((c - 1) / 2) (W / 2)) (hj : jacobiSym v ((c - 1) / 2) = 1) (N : ℕ) :\n    ∃ p : ℕ, p.Prime ∧ N < p ∧ p ≡ c [MOD W] ∧\n      ∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ (p - 1) / 2 → jacobiSym v ℓ = 1 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $v\\ne1$ be a squarefree integer, $W\\ge1$ with $8v\\mid W$, and $c\\equiv3\\pmod 4$ with $(c,W)=1$, $\\left(\\frac{c-1}2,\\frac W2\\right)=1$ and $\\left(\\frac v{(c-1)/2}\\right)=1$. Then for every $N$ there is a prime $p>N$ with $p\\equiv c\\pmod W$ such that $\\left(\\frac v\\ell\\right)=1$ for every prime $\\ell\\mid\\frac{p-1}2$. This is the lower bound $\\gg x/(\\log x)^{3/2}$ of Lemma 9.5 (Iwaniec's half-dimensional sieve), whose count tends to infinity with $x$.",
+ "created_at": "2026-12-29T23:00:23.5952+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_6_square_multiplier`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

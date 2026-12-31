@@ -1,0 +1,21 @@
+{
+ "theorem_id": "2d2d9758-1660-5a94-bf90-90c3a6b14c59",
+ "theorem_name": "LarsenShiftedCarmichael.erdos_coprime_products",
+ "theorem_title": "Erdős's theorem, in the form used for Corollary 1.9(b): odd squarefree $Q$ prime to $\\varphi(Q)$ with $\\varphi(Q)/Q$ arbitrarily small",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem erdos_coprime_products (ε : ℝ) (hε : 0 < ε) :\n    ∃ Q : ℕ, Odd Q ∧ Squarefree Q ∧ Nat.Coprime Q (Nat.totient Q) ∧ (Nat.totient Q : ℝ) / Q < ε := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For every $\\varepsilon>0$ there is an odd squarefree positive integer $Q$ with $(Q,\\varphi(Q))=1$ and $$\\varphi(Q)/Q<\\varepsilon.$$ The source obtains it from Erdős's theorem that the primes $q_1=3<q_2<\\cdots$, each the least prime above the previous one with $q_i-1$ divisible by none of the earlier ones, satisfy $\\sum_i1/q_i=\\infty$ (at least $\\gg X/(\\log X\\log\\log X)$ of them lie in $(X,2X]$), with $Q=\\prod_{q_i<X}q_i$.\n\n**Formalization Note** Only the consequence used in the source is stated.",
+ "created_at": "2026-12-29T18:26:33.241985+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, proof of Corollary 1.9(b) (P. Erdős, as recorded in D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 54).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

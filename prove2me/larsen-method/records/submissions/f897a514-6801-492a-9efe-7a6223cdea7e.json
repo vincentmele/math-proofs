@@ -1,0 +1,15 @@
+{
+ "id": "f897a514-6801-492a-9efe-7a6223cdea7e",
+ "theorem_id": "6ee713cc-3b23-5f87-9f6c-5834c084801e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T00:42:52.469344+00:00",
+ "updated_at": "2026-12-31T13:20:38.622517+00:00",
+ "accepted_at": "2026-12-30T00:44:14.653942+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Under the hypotheses of `p246x_noncon`, with $D\\ge1$, $m\\le J$, $\\cos(1/(2\\lambda^2))^m\\le e^{-\\lambda^5}$ and $|G|\\binom Jm(1-1/D)^{J-m}\\le\\delta$, there is a family $\\mathfrak G$ of $J$-subsets of $P$ with $|\\mathfrak G|\\ge(1-\\delta)\\binom{|P|}J$ such that for every $P_0\\in\\mathfrak G$ and every character $\\chi$ of $G$ non-trivial on $G_2$, $\\prod_{p\\in P_0}|1+\\chi(a(p))|/2\\le e^{-\\lambda^5}$.\n\n**Idea.** This is Fact F12(a), the genericity statement in Larsen's proof of his Lemma 15: almost every $J$-subset of the pool contains, for every such $\\chi$, at least $m$ points where $\\chi$ is far from $1$. It is exactly the hypothesis (L15) (with $\\mathfrak G\\subseteq\\binom PJ$ and $|\\mathfrak G|\\ge(1-\\delta)\\binom{|P|}J$) of Lemma 4.9.\n\n**Steps.** (1) For $\\chi$ non-trivial on $G_2$ let $S_\\chi=\\{p:|1+\\chi(a(p))|/2\\le c\\}$, $c=\\cos(1/(2\\lambda^2))$; `p246x_noncon` gives $|S_\\chi|\\ge|P|/D$, so $|P\\setminus S_\\chi|/|P|\\le1-1/D$. (2) By `p246x_tail`, at most $\\binom Jm(1-1/D)^{J-m}\\binom{|P|}J$ of the $J$-subsets meet $S_\\chi$ in fewer than $m$ points. (3) The characters of $G$ inject into the additive characters of $G$ (written additively), of which there are $|G|$; so all but $\\delta\\binom{|P|}J$ of the $J$-subsets meet every $S_\\chi$ in at least $m$ points; let $\\mathfrak G$ be these. (4) Every factor $|1+\\chi(a(p))|/2$ lies in $[0,1]$ ($|\\chi(a(p))|=1$) and $0\\le c\\le1$, so for $P_0\\in\\mathfrak G$ the product is at most $c^{|P_0\\cap S_\\chi|}\\le c^m\\le e^{-\\lambda^5}$.\n\n**Credit.** The genericity statement in the proof of Lemma 15 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, pp. 44–46, in the form of Fact F12(a) and hypothesis (L15) of Lemma 4.9 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Imported: `LarsenShiftedCarmichael.p246x_noncon`, `LarsenShiftedCarmichael.p246x_tail`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246x_f12a",
+ "has_solution": true
+}

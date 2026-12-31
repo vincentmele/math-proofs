@@ -1,0 +1,20 @@
+{
+ "theorem_id": "ac64dc8a-3bba-584d-a306-ff53354945d5",
+ "theorem_name": "LarsenShiftedCarmichael.p246s_square_count",
+ "theorem_title": "Few shifted primes are divisible by the square of a large prime: $\\#\\{p\\le x:\\ \\ell^2\\mid(p-1)/2,\\ \\ell\\ge z\\}\\le x/z+1$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246s_square_count (x z : ℝ) (hx : 0 ≤ x) (hz : 1 ≤ z) :\n    ({p : ℕ | p.Prime ∧ (p : ℝ) ≤ x ∧ ∃ ℓ : ℕ, ℓ.Prime ∧ z ≤ (ℓ : ℝ) ∧ ℓ ^ 2 ∣ (p - 1) / 2}.ncard : ℝ) ≤\n      x / z + 1 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For real $x\\ge0$ and $z\\ge1$, the number of primes $p\\le x$ such that $\\ell^2\\mid(p-1)/2$ for some prime $\\ell\\ge z$ is at most $x/z+1$ (the $1$ is $p=2$, where $(p-1)/2=0$). The other $p$ give distinct $n=(p-1)/2\\le x/2$, and $\\sum_{\\ell\\ge z}\\frac{x/2}{\\ell^2}\\le x/z$.",
+ "created_at": "2026-12-29T23:12:47.419613+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_5_split`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

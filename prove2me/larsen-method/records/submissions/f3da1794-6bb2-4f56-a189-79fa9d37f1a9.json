@@ -1,0 +1,15 @@
+{
+ "id": "f3da1794-6bb2-4f56-a189-79fa9d37f1a9",
+ "theorem_id": "31177d60-77d5-5f43-85ab-519c3a9ba4ad",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:48:59.94714+00:00",
+ "updated_at": "2026-12-31T13:20:22.912426+00:00",
+ "accepted_at": "2026-12-31T02:50:19.487789+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Dirichlet's theorem for the class modulo $KR$, $R$ the product of the primes $\\ge5$ of $n$, that is $\\pi$ modulo $K$ and $s$ modulo $R$.\n\n**Steps.** (1) $K$ and $R$ are coprime (the primes of $K$ are at most $3$), and $s\\in\\{1,2\\}$ is prime to $R$. (2) The pair $(\\pi,s)$ is a unit of $\\mathbb Z/K\\times\\mathbb Z/R\\cong\\mathbb Z/KR$. (3) Dirichlet's theorem (Mathlib) gives a prime $p>N$ in that class. (4) Reducing modulo $K$ and modulo each $\\ell\\mid R$ gives $p\\bmod K=\\pi\\bmod K$ and $p\\bmod\\ell=s$ (as $s<5\\le\\ell$).\n\n**Credit.** The notion of $(a,b)$-compatibility follows D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056, whose compatibility notion and necessity argument are the template here, with $p-1$ and $1$ replaced by $p-a$ and $b$. The sieve method for primes $p$ whose $(p-a)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg. Dirichlet's theorem on primes in arithmetic progressions and the law of quadratic reciprocity of Gauss, in Jacobi's form, are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_dir",
+ "has_solution": true
+}

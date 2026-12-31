@@ -1,0 +1,15 @@
+{
+ "id": "19613a8f-6cf2-4d37-a1df-429831aba279",
+ "theorem_id": "770790ba-b26c-5d04-a27a-ec30091996f4",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T18:10:39.049152+00:00",
+ "updated_at": "2026-12-31T13:12:39.750799+00:00",
+ "accepted_at": "2026-12-30T18:12:01.372612+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For real $x\\ge0$ and $z\\ge1$,\n$$\\#\\{p\\le x\\text{ prime}:\\ \\ell^2\\mid\\tfrac{p+1}2\\text{ for some prime }\\ell\\ge z\\}\\le\\frac{x+1}z .$$\n\n**Steps.**\n1. Put $N=\\lfloor x\\rfloor$. For a prime $p\\le N$ and a prime $\\ell$ with $\\ell^2\\mid\\frac{p+1}2$, $\\ell\\le\\ell^2\\le\\frac{p+1}2\\le N$.\n2. For fixed $\\ell$, $p\\mapsto\\frac{p+1}2$ is injective on primes and maps the primes $p\\le N$ with $\\ell^2\\mid\\frac{p+1}2$ into the multiples of $\\ell^2$ in $[1,\\frac{N+1}2]$; there are at most $\\frac{x+1}{2\\ell^2}$ of them.\n3. Summing over the integers $\\ell\\ge z$, $\\sum_{\\ell\\ge\\lceil z\\rceil}\\ell^{-2}\\le2/\\lceil z\\rceil\\le2/z$ (Mathlib's `sum_Ioo_inv_sq_le`).\n\n**Credit.** This is a step in the proof of the form with $p+1$ in place of $p-1$ of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), proved by the same argument with the signs changed. The method is that of W. D. Banks and T. Freiberg (*Carmichael numbers and the sieve*, J. Number Theory 165 (2016), 15--29, Lemma 3.4 and its proof): H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1) at the level of distribution given by the Bombieri--Vinogradov theorem, the parity of the number of inert prime factors, and an upper bound sieve for the survivors with two large prime factors (here Lemma 4.3 of the same paper, the form for $dk-1$ of Lemma 3 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2). The lemma replaces the large-sieve step of Larsen's Lemma 18. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246j_square_count",
+ "has_solution": true
+}

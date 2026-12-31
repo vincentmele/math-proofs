@@ -1,0 +1,8 @@
+pairs=104, 1 <= m <= 500, K=3
+compatible classes 8369935; obstructions: a=-1 at 3: 212407, a=-1 at 4: 322191; a=1: 90376 (alpha 74138, beta 16238, gamma 0)
+P0 shape (j=1): empty 7761801, one prime 591294, two primes 16840
+FAILURES of Lemma 9.29 (C1, C2, class meets T_a mod 12, g0 = g P0, m0' = m'): 0; assertion failures (facts of the proof): 0
+reduced progressions failing C3: 0 (expected 0: C1, C2 and a class meeting T_a mod 12 imply C3)
+big/small compatibility disagreements: 0
+CONTROL mutated residues: 608134 of 608134 obstructed classes not repaired (must be all)
+CONTROL C3-violators (m <= 150): 50773 classes, 4315705 choices of P0, hits 0 (must be 0)

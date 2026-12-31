@@ -1,0 +1,15 @@
+{
+ "id": "dad768a6-ef0a-4ee2-af57-33afc573a3a2",
+ "theorem_id": "cacad798-b7ec-5bca-8994-7d77f265ec2a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:53:19.087155+00:00",
+ "updated_at": "2026-12-31T13:19:10.201486+00:00",
+ "accepted_at": "2026-12-30T19:54:44.06969+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** `thm_lc_from_route` with the multiplier property `lemma_lc_square_multiplier`.\n\n**Steps.** The hypothesis of `thm_lc_from_route` is exactly the statement of `lemma_lc_square_multiplier`.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_lc_compat",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "4029ed86-bc45-5ffb-bfd1-cdc1bdce0d11",
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_extend",
+ "theorem_title": "Adding one large prime to a Lucas–Carmichael compatible progression",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246a_lc_extend (m : ℕ) (hm : 0 < m) (r : ℤ) (hr : IsLCCompatible r m) (p : ℕ) (hp : p.Prime)\n    (hp5 : 5 ≤ p) (hpm : m + 1 < p)\n    (hpg : ∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ Int.gcd r m → ¬ ℓ ∣ p + 1)\n    (hpr : ((Nat.gcd m (p + 1) : ℕ) : ℤ) ∣ r + 1) :\n    ∃ r₁ : ℤ, r₁ ≡ r [ZMOD m] ∧ r₁ ≡ 0 [ZMOD p] ∧ IsLCCompatible r₁ (p * m) ∧\n      Int.gcd r₁ ((p * m : ℕ) : ℤ) = p * Int.gcd r m ∧\n      lambdaA (-1) (p * Int.gcd r m) = Nat.lcm (lambdaA (-1) (Int.gcd r m)) (p + 1) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Throughout, for an odd integer $g\\ge1$ write $\\lambda_+(g)=\\operatorname{lcm}\\{p+1:\\ p\\mid g\\text{ prime}\\}$, with $\\lambda_+(1)=2$ (in Lean, `lambdaA (-1) g`). For a progression $r \\bmod m$ put $g=\\gcd(r,m)$. It is *Lucas–Carmichael compatible* (`IsLCCompatible r m`) if (C1) $g$ is squarefree and $\\gcd(g,2\\lambda_+(g))=1$, (C2) $\\gcd(\\lambda_+(g),m)\\mid r+1$, and (C3) if $3\\mid g$ and $9\\mid m$ then $r\\equiv3\\pmod 9$. `LCClass r m t` says $t\\equiv r/g\\pmod{m/g}$ and $tg\\equiv-1\\pmod{\\lambda_+(g)}$. **Statement.** Let $r\\bmod m$ be Lucas–Carmichael compatible, $g=\\gcd(r,m)$, and let $p\\ge5$ be a prime with $p>m+1$, no prime factor of $g$ dividing $p+1$, and $\\gcd(m,p+1)\\mid r+1$. Then there is $r_1\\equiv r\\pmod m$, $r_1\\equiv0\\pmod p$ such that $r_1\\bmod pm$ is Lucas–Carmichael compatible, $\\gcd(r_1,pm)=p\\,g$ and $\\lambda_+(pg)=\\operatorname{lcm}(\\lambda_+(g),p+1)$.",
+ "created_at": "2026-12-30T19:10:32.863799+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelLC",
+ "source": "V. Mele, Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lc_reduction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

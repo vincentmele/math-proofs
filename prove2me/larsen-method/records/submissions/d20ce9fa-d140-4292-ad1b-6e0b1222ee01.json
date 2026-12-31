@@ -1,0 +1,15 @@
+{
+ "id": "d20ce9fa-d140-4292-ad1b-6e0b1222ee01",
+ "theorem_id": "4c9db894-9df7-5669-a626-4bdfb85a396d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:27:11.908179+00:00",
+ "updated_at": "2026-12-31T13:18:25.234498+00:00",
+ "accepted_at": "2026-12-30T05:29:14.097641+00:00",
+ "vote_count": 0,
+ "explanation": "## An Euler-product inequality\n\n**Statement.** Let $g:\\mathbb N\\to[0,\\infty)$ be multiplicative, with $g(1)=1$. Then for every $N$\n$$\\sum_{1\\le e\\le N}g(e)\\le\\prod_{\\substack{p\\le N\\\\p\\text{ prime}}}\\ \\sum_{k=0}^{N}g(p^k).$$\n\n**Idea.** Expand the product. It is a sum over exponent vectors $(k_p)_{p\\le N}$ of $\\prod_pg(p^{k_p})$.\n\n**Steps.**\n1. Every $e\\le N$ has all its prime factors at most $N$, and all its exponents at most $N$.\n2. The map $e\\mapsto(v_p(e))_{p\\le N}$ is injective, by unique factorisation.\n3. By multiplicativity, $g(e)=\\prod_pg(p^{v_p(e)})$.\n4. So the left side is a sub-sum of the expanded right side, whose terms are nonnegative.\n\n**Credit.** Euler's product formula, in its elementary finite form. It is a lemma in the proof of a non-concentration estimate for characters in V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246n_eu_product",
+ "has_solution": true
+}

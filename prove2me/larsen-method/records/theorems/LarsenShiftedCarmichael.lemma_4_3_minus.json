@@ -1,0 +1,21 @@
+{
+ "theorem_id": "5fc463cf-cd67-5744-9cd7-c458afec6993",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_4_3_minus",
+ "theorem_title": "Lemma 4.3: Larsen's Lemma 3 for the primes $dk-1$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_4_3_minus (ι : ℝ) (hι : 0 < ι) :\n    ∃ C : ℝ, ∀ (d : ℕ) (x : ℝ), 2 ≤ x →\n      ({k : ℕ | 1 ≤ k ∧ (k : ℝ) ≤ x ∧ (d * k - 1).Prime ∧ x ^ ι ≤ (k.minFac : ℝ)}.ncard : ℝ) ≤\n        C * (∏ p ∈ d.primeFactors.filter (fun p => 2 < p), (1 - 2 / (p : ℝ))⁻¹) * x /\n          Real.log x ^ 2 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Larsen's Lemma 3 (Fact F2) holds with \"$dk+1$ prime\" replaced by \"$dk-1$ prime\": for all $d$, $$\\#\\{k\\le x:\\ dk-1\\text{ prime},\\ P^-(k)\\ge x^\\iota\\}\\ll\\prod_{p\\mid d,\\,p>2}(1-2/p)^{-1}\\,\\frac x{\\log^2x}.$$\n\n**Formalization Note** The same form as the mission's `larsen_lemma_3`, uniform in $d$. The lemma's second sentence (two values $d\\ne d'$, with the dependence on $d,d'$ \"as in Larsen\") is not part of this item.",
+ "created_at": "2026-12-29T18:20:06.780788+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 4.3 (Section 4.2).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

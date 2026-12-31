@@ -1,0 +1,15 @@
+{
+ "id": "c97c4b0c-48a4-49a0-9781-364ee742c7c3",
+ "theorem_id": "6974597f-4894-5dda-84e7-e783ddcfe742",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T10:32:58.302499+00:00",
+ "updated_at": "2026-12-31T13:18:05.556496+00:00",
+ "accepted_at": "2026-12-30T10:34:14.526486+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $r_1+2r_2=n$, $0<\\sigma+m\\le\\frac32$, $\\cos^2(\\pi\\sigma/2)\\ge\\frac1{16}$, $\\sin^2(\\pi\\sigma)\\ge\\frac14$, $s=\\sigma+it$, $t\\ge1$. Then\n$$\\Bigl|n\\log2\\pi-n\\psi(s+m)+r_1\\frac\\pi2\\frac{\\sin(\\pi s/2)}{\\cos(\\pi s/2)}-r_2\\pi\\frac{\\cos\\pi s}{\\sin\\pi s}+n\\log\\frac t{2\\pi}\\Bigr|\\le\\frac{12n}t.$$\n\n**Idea.** Since $r_1+2r_2=n$, the quantity is\n$$-n\\Bigl(\\psi(w)-\\log t-\\frac{i\\pi}2\\Bigr)+r_1\\frac\\pi2\\Bigl(\\tan\\frac{\\pi s}2-i\\Bigr)-r_2\\pi\\bigl(\\cot\\pi s+i\\bigr),\\qquad w=s+m .$$\n\n**Steps.**\n1. *Digamma.* With $x=\\sigma+m$: $|\\psi(w)-\\log w+\\frac1{2w}|\\le3/t^2$ (explicit Stirling bound), $|\\frac1{2w}|\\le\\frac1{2t}$, and $\\log w=\\log|w|+i\\arg w$ with $0\\le\\log|w|-\\log t\\le x/t$ and $0\\le\\frac\\pi2-\\arg w=\\arccos(t/|w|)\\le\\frac\\pi2\\cdot\\frac x{|w|}$ (Jordan's inequality applied to $\\sin(\\arccos(t/|w|))=x/|w|$). Altogether $|\\psi(w)-\\log t-\\frac{i\\pi}2|\\le8/t$.\n2. *Trigonometric terms.* $\\tan z-i=-ie^{iz}/\\cos z$ and $\\cot z+i=e^{iz}/\\sin z$, with $|e^{iz}|=e^{-\\mathrm{Im}\\,z}$, $|\\cos(a+ib)|\\ge|\\cos a|\\cosh b$ and $|\\sin(a+ib)|\\ge|\\sin a|\\cosh b$. So $|\\tan\\frac{\\pi s}2-i|\\le8e^{-\\pi t}$ and $|\\cot\\pi s+i|\\le4e^{-\\pi t}$, and $\\pi e^{-\\pi t}\\le1/t$.\n3. *Sum.* $8n/t+4(r_1+r_2)/t\\le12n/t$.\n\n**Credit.** Stirling's formula for the digamma function, through the platform theorem `Zeta23.StirlingVert.digamma_stirling` of the Zeta23 Lean project (zeta-23-lean). It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_stirmu` (the phase $-n\\log(t/2\\pi)$ of the gamma factor of Hecke's functional equation, as in Landau's method for the ideal count: Landau; Sunley; E. S. Lee, arXiv:2203.00389v2), toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246t_kphase",
+ "has_solution": true
+}

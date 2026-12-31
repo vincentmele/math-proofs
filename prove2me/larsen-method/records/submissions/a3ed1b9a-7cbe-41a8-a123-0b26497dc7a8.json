@@ -1,0 +1,15 @@
+{
+ "id": "a3ed1b9a-7cbe-41a8-a123-0b26497dc7a8",
+ "theorem_id": "cc1db2f1-a162-5660-b961-9933599e5dd1",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T18:31:07.229302+00:00",
+ "updated_at": "2026-12-31T13:16:09.282488+00:00",
+ "accepted_at": "2026-12-30T18:32:19.017267+00:00",
+ "vote_count": 0,
+ "explanation": "Throughout, $a\\in\\{1,-1\\}$, $b$ is odd, $M_P=\\lambda_a(P)/2$ with $\\lambda_a(P)=\\operatorname{lcm}\\{r-a: r\\mid P \\text{ prime}\\}$ ($\\lambda_a(1)=2$), $E=\\{-s^2,-3s^2: s\\text{ odd}\\}$, and a *square multiplier* $P$ for $(a,b)$ is a positive odd squarefree integer with (i) $r\\nmid b$ and $r\\equiv a+2\\pmod4$ for every prime $r\\mid P$, (ii) $\\gcd(M_P,bP)=1$, (iii) $bP^{-1}$ a square in $\\mathbb Z/M_P\\mathbb Z$, (iv) $bP\\notin E$. (An admissible multiplier has (iii) replaced by odd multiplicative order.)\n\n**Theorem.** For $a\\in\\{1,-1\\}$, every odd $b$ and every $\\varepsilon>0$ there is $x_0$ such that for $x\\ge x_0$ the number of $(a,b)$-Carmichael numbers $n\\le x$ with $\\gcd(n,2b)=1$ exceeds $x^{1/108-\\varepsilon}$.\n\n**Proof.** If $b\\notin E$ then $P=1$ is a square multiplier: $M_1=1$, $\\mathbb Z/1$ is trivial and (iv) is $b\\notin E$. If $b\\in E$ the previous lemma gives a square multiplier. In both cases apply the theorem for square multipliers.\n\n**Credit.** This is Theorem 1.3 of the paper without the restriction to $b\\notin E$ or to $|b|\\le1000$. The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as adapted to $(\\pm1,b)$-Carmichael numbers in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189; the multiplier lemmas for the exceptional values of $b$ use the lemma of its Section 9 on primes $p$ in a residue class with $\\chi(\\ell)=1$ for every prime $\\ell\\mid(p\\mp1)/2$ (the special case $b=-1$ of the multiplier construction goes back to W. D. Banks and T. Freiberg, Lemma 3.4 of their paper on Lucas–Carmichael numbers), Dirichlet's theorem on primes in arithmetic progressions, and the Gauss–Jacobi law of quadratic reciprocity for the Jacobi symbol. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_every_odd_b",
+ "has_solution": true
+}

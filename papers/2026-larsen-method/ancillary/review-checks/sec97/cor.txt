@@ -1,0 +1,1 @@
+pairs=404 (odd |b| <= 201), m <= 144: pairs with every reduced class compatible = 99; disagreements with Cor. 1.18 = 0; control (wrong prediction) disagreements = 66

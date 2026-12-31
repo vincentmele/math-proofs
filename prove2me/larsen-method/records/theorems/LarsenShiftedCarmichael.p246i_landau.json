@@ -1,0 +1,20 @@
+{
+ "theorem_id": "7e1a23cd-7b6c-5301-8f45-3391a7fa0706",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_landau",
+ "theorem_title": "Landau's estimate for the n-th difference of the smoothed ideal count",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField in\ntheorem p246i_landau (K : Type) [Field K] [NumberField K] (n : ℕ) (hn : Module.finrank ℚ K = n)\n    (hn2 : 2 ≤ n) (x z : ℝ) (hx : 2 * Real.sqrt |(discr K : ℝ)| ≤ x)\n    (hz : z = |(discr K : ℝ)| ^ (1 / ((n : ℝ) + 1)) * x ^ (((n : ℝ) - 1) / ((n : ℝ) + 1))) :\n    |∑ l ∈ Finset.range (n + 1), (-1 : ℝ) ^ (n - l) * (n.choose l : ℝ) *\n          ∑ m ∈ Finset.Icc 1 ⌊x + (l : ℝ) * z⌋₊,\n            (Nat.card {I : Ideal (𝓞 K) // Ideal.absNorm I = m} : ℝ) * (x + (l : ℝ) * z - (m : ℝ)) ^ n /\n              (n.factorial : ℝ) -\n        dedekindZeta_residue K * x * z ^ n| ≤\n      ((n : ℝ) * dedekindZeta_residue K +\n          ((n : ℝ) + 1) ^ (28 * ((n : ℝ) + 1)) * Real.log |(discr K : ℝ)| ^ n) * z ^ (n + 1) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$ be a number field of degree $n\\ge 2$ with discriminant $\\Delta_K$, residue $\\kappa_K$ of $\\zeta_K$ at $s=1$, and let $\\tau_m$ be the number of integral ideals of norm $m$. Put $\\Omega(y)=\\frac1{n!}\\sum_{1\\le m\\le y}\\tau_m\\,(y-m)^n$ for $y\\ge 0$ and let $\\Xi_z\\Omega(x)=\\sum_{\\ell=0}^{n}(-1)^{n-\\ell}\\binom n\\ell\\,\\Omega(x+\\ell z)$. If $x\\ge 2|\\Delta_K|^{1/2}$ and $z=|\\Delta_K|^{1/(n+1)}x^{(n-1)/(n+1)}$, then\n$$\\bigl|\\Xi_z\\Omega(x)-\\kappa_K\\,x\\,z^n\\bigr|\\;\\le\\;\\Bigl(n\\,\\kappa_K+(n+1)^{28(n+1)}(\\log|\\Delta_K|)^n\\Bigr)\\,z^{n+1}.$$\n(Landau's estimate for the smoothed ideal count, in the explicit form of Sunley and Lee, with $\\kappa_K$ kept as a symbol.)",
+ "created_at": "2026-12-30T05:27:40.463173+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246n_hsl`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

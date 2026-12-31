@@ -1,0 +1,20 @@
+{
+ "theorem_id": "0c044bd0-f343-5211-80ee-e5ac06c88f18",
+ "theorem_name": "LarsenShiftedCarmichael.p246q_hsum",
+ "theorem_title": "A divisor-sum bound for the prime-pair constant $\\prod_{p\\mid m,\\,p>2}(1-2/p)^{-1}$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246q_hsum : ∃ C : ℝ, 0 < C ∧ ∀ M : ℕ, 1 ≤ M →\n    ∑ m ∈ Finset.Icc 1 M, (∏ p ∈ m.primeFactors.filter (fun p => 2 < p), (1 - 2 / (p : ℝ))⁻¹) / m ≤\n      C * (1 + Real.log M) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There is an absolute constant $C$ such that for all $M\\ge1$, $\\sum_{m\\le M}\\frac1m\\prod_{p\\mid m,\\,p>2}\\bigl(1-\\frac2p\\bigr)^{-1}\\le C(1+\\log M)$.",
+ "created_at": "2026-12-29T21:41:41.478931+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.erdos_coprime_products`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

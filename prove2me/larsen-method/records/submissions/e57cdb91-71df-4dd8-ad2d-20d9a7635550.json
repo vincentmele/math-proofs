@@ -1,0 +1,15 @@
+{
+ "id": "e57cdb91-71df-4dd8-ad2d-20d9a7635550",
+ "theorem_id": "7c8ffc61-b5ce-5cba-8c13-322f89113482",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:12:37.325709+00:00",
+ "updated_at": "2026-12-31T13:19:31.910004+00:00",
+ "accepted_at": "2026-12-30T05:13:21.625625+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $Q$ be a finite set of primes and $1\\le w\\le|Q|$. The number of divisors $d$ of $\\prod_{q\\in Q}q$ with exactly $w$ distinct prime factors is at least $(|Q|/w)^w$.\n\n**Idea.** These divisors are exactly the products of $w$-element subsets of $Q$, so there are $\\binom{|Q|}w$ of them, and $\\binom nw\\ge(n/w)^w$.\n\n**Steps.** (1) For a $w$-subset $S\\subseteq Q$, the number $\\prod_{q\\in S}q$ divides $\\prod_{q\\in Q}q$ and, by `Nat.primeFactors_prod` (the prime factors of a product of distinct primes are those primes), has prime-factor set $S$, hence exactly $w$ prime factors. (2) The same fact shows that $S\\mapsto\\prod_{q\\in S}q$ is injective, so the number of divisors in question is at least $\\binom{|Q|}w$. (3) For $1\\le w\\le n$ one has $n^w\\le w^w\\binom nw$: since $\\binom nw\\,w!=n(n-1)\\cdots(n-w+1)$ and $w!=w(w-1)\\cdots1$, it suffices to compare termwise, and $n(w-i)\\le w(n-i)$ for $0\\le i<w\\le n$. Dividing by $w^w$ gives $(n/w)^w\\le\\binom nw$ with $n=|Q|$.\n\n**Credit.** This counting step is part of Lemma 6.2 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (the lower bound for the number of admissible divisors of the product of the primes of $Q$), following the method of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_divcount",
+ "has_solution": true
+}

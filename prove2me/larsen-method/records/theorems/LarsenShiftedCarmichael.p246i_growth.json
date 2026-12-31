@@ -1,0 +1,20 @@
+{
+ "theorem_id": "93015652-6bc2-54ef-82ce-cf1b2386b6d3",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_growth",
+ "theorem_title": "Polynomial growth of (s-1) zeta_K in the strip -1/4 <= Re s <= 2",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246i_growth (K : Type) [Field K] [NumberField K] (n : ℕ) (hn : Module.finrank ℚ K = n)\n    (R : ℂ → ℂ) (hR : Differentiable ℂ R)\n    (hRz : ∀ s : ℂ, 1 < s.re → R s = (s - 1) * NumberField.dedekindZeta K s) :\n    ∃ C : ℝ, ∀ s : ℂ, (-1 / 4 : ℝ) ≤ s.re → s.re ≤ 2 → 1 ≤ |s.im| →\n      ‖R s‖ ≤ C * |s.im| ^ ((n : ℝ) + 3 / 4) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$ be a number field of degree $n$ and let $R$ be an entire function with $R(s)=(s-1)\\zeta_K(s)$ for $\\mathrm{Re}\\,s>1$. Then $R$ has polynomial growth in the strip $-\\tfrac14\\le\\mathrm{Re}\\,s\\le2$: there is a constant $C$ with $|R(s)|\\le C\\,|\\mathrm{Im}\\,s|^{\\,n+3/4}$ whenever $-\\tfrac14\\le\\mathrm{Re}\\,s\\le2$ and $|\\mathrm{Im}\\,s|\\ge1$.\n(By uniqueness $R$ is Hecke's continuation of $(s-1)\\zeta_K(s)$. The functional equation and Stirling's formula give $|R(-\\tfrac14+it)|\\ll|t|^{1+3n/4}$, and $|R(2+it)|\\ll|t|$; the Phragmén–Lindelöf principle interpolates, and $1+3n/4\\le n+3/4$ for $n\\ge1$.)",
+ "created_at": "2026-12-30T07:35:08.124884+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_kernel`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

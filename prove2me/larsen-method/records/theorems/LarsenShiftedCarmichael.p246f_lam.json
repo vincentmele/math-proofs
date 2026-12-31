@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3a7ca00d-83c8-5379-87ef-a234dc3b8bad",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_lam",
+ "theorem_title": "Bounds for the exponent lambda(L) of the moduli",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246f_lam (y ι ρ : ℝ) (hy : 16 ≤ y) (hι : 0 < ι) (hι' : ι ≤ 1 / 100) (hρ : 0 < ρ)\n    (Q₁ Q₂ : Finset ℕ) (hdisj : Disjoint Q₁ Q₂)\n    (hQ : ∀ q ∈ Q₁ ∪ Q₂, q.Prime ∧ (q : ℝ) ≤ y ∧ Odd ((q - 1) / 2) ∧ Squarefree ((q - 1) / 2) ∧\n      1 ≤ ((q - 1) / 2).primeFactors.card ∧ ∀ p ∈ ((q - 1) / 2).primeFactors, y ^ ((1 : ℝ) / 6 - ι) ≤ (p : ℝ))\n    (hcard : y ^ (1 / 6 - 2 * ι + ρ) / Real.log y ^ 21 ≤ (Q₁.card : ℝ))\n    (hcardU : (Q₁.card : ℝ) + Q₂.card ≤ y ^ (1 / 6 - 2 * ι + ρ) / Real.log y ^ 20)\n    (hU : (((Q₁ ∪ Q₂).biUnion fun q => ((q - 1) / 2).primeFactors).card : ℝ) ≤ 30 * y ^ (1 / 6 - 2 * ι))\n    (hmult : ∀ p : ℕ, p.Prime → (((Q₁ ∪ Q₂).filter fun q => p ∣ (q - 1) / 2).card : ℝ) ≤ y ^ ρ) :\n    ¬ 4 ∣ carLam (∏ q ∈ Q₁ ∪ Q₂, q) ∧ 2 ≤ carLam (∏ q ∈ Q₁ ∪ Q₂, q) ∧\n      y ^ (1 / 6 - 2 * ι) / (7 * Real.log y ^ 20) ≤ Real.log (carLam (∏ q ∈ Q₁ ∪ Q₂, q)) ∧\n      Real.log (carLam (∏ q ∈ Q₁ ∪ Q₂, q)) ≤ Real.log 2 + 30 * y ^ (1 / 6 - 2 * ι) * Real.log y ∧\n      Real.log ((∏ q ∈ Q₁ ∪ Q₂, q : ℕ) : ℝ) ≤ y ^ (1 / 6 - 2 * ι + ρ) ∧\n      ((Nat.totient (∏ q ∈ Q₁ ∪ Q₂, q)).primeFactors.card : ℝ) ≤ 31 * y ^ (1 / 6 - 2 * ι) ∧\n      ∀ r ∈ (Nat.totient (∏ q ∈ Q₁ ∪ Q₂, q)).primeFactors, r ≠ 2 → y ^ ((1 : ℝ) / 6 - ι) ≤ (r : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The exponent $\\lambda(L)$ of the moduli.** Let $y\\ge16$, $0<\\iota\\le\\frac1{100}$, $\\rho>0$, and let $Q_1,Q_2$ be disjoint finite sets of primes $q\\le y$ such that $(q-1)/2$ is odd, squarefree, with at least one prime factor, all its prime factors at least $y^{1/6-\\iota}$; assume $|Q_1|\\ge y^{1/6-2\\iota+\\rho}/\\log^{21}y$, $|Q_1|+|Q_2|\\le y^{1/6-2\\iota+\\rho}/\\log^{20}y$, that at most $30y^{1/6-2\\iota}$ primes divide $(q-1)/2$ for some $q\\in Q_1\\cup Q_2$, and that each prime divides $(q-1)/2$ for at most $y^{\\rho}$ of them. Let $L=\\prod_{q\\in Q_1\\cup Q_2}q$ and $\\lambda(L)$ the exponent of $(\\mathbb Z/L)^\\times$. Then $4\\nmid\\lambda(L)$, $\\lambda(L)\\ge2$, $y^{1/6-2\\iota}/(7\\log^{20}y)\\le\\log\\lambda(L)\\le\\log2+30y^{1/6-2\\iota}\\log y$, $\\log L\\le y^{1/6-2\\iota+\\rho}$, $\\varphi(L)$ has at most $31y^{1/6-2\\iota}$ prime factors, and every odd prime factor of $\\varphi(L)$ is at least $y^{1/6-\\iota}$.",
+ "created_at": "2026-12-30T04:58:27.64122+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_stage2`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "47f3e4c1-640d-4d8b-a80e-796aea59cbd0",
+ "theorem_id": "3e862f75-8083-550a-bd93-1721e1d87d0d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T22:26:18.004303+00:00",
+ "updated_at": "2026-12-31T13:13:44.608119+00:00",
+ "accepted_at": "2026-12-30T22:27:45.266092+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $M=M_P=\\lambda_a(P)/2\\ge1$ and let $a_0$ be an integer with $a_0^2\\equiv bP^{-1}\\pmod M$. If $u:=bP^{-1}$ does not have odd order modulo $M$, then $4\\mid\\ell_0:=\\operatorname{lcm}(2,\\operatorname{ord}_{4M}(a_0))$. (Orders are taken in the monoid $\\mathbb Z/n\\mathbb Z$, where a non-unit has order $0$.)\n\n**Idea.** If $a_0$ has odd order modulo $M$, so does $a_0^2=u$. So the order of $a_0$ modulo $M$ is even, hence twice the order of $u$, which is even too; so it is divisible by $4$, and it divides the order of $a_0$ modulo $4M$.\n\n**Steps.**\n1. Let $K=\\operatorname{ord}_{4M}(a_0)$. If $K=0$, then $\\ell_0=\\operatorname{lcm}(2,0)=0$ and $4\\mid0$.\n2. If $K>0$: the ring map $\\mathbb Z/4M\\to\\mathbb Z/M$ (`ZMod.castHom`) sends $a_0$ to $a_0$, so $o:=\\operatorname{ord}_M(a_0)$ divides $K$ (`orderOf_map_dvd`) and $o>0$.\n3. $\\operatorname{ord}_M(a_0^2)=o/\\gcd(o,2)$ (`orderOf_pow'`). If $o$ were odd this would be $o$, odd, against the hypothesis on $u=a_0^2$. So $o=2k$ and $\\operatorname{ord}_M(u)=k$, which is not odd, so $k$ is even and $4\\mid o$.\n4. $4\\mid o\\mid K\\mid\\operatorname{lcm}(2,K)$.\n\n**Credit.** This is Remark 9.14 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), on the roots $a_0$ of its Lemma 9.13 for a square multiplier $P$ (Definition 9.12) whose target $bP^{-1}$ is not of odd order, as for $(a,b,P)=(1,-1,11)$; such multipliers need Larsen's Proposition 1 in the case $4\\mid\\ell_0$ (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2). The Lean statement assumes only $a_0^2=bP^{-1}$ in $\\mathbb Z/M\\mathbb Z$, so it covers every such root. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.residue_sq_four",
+ "has_solution": true
+}

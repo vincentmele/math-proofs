@@ -1,0 +1,15 @@
+{
+ "id": "d2417e7e-5989-4f92-b80e-dd3d0dd5d331",
+ "theorem_id": "d264856e-2f84-5a74-90d2-5780e625c930",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:35:30.398023+00:00",
+ "updated_at": "2026-12-31T13:18:30.945941+00:00",
+ "accepted_at": "2026-12-30T02:37:31.969855+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** In the parametrization $w=\\lfloor y^{\\theta+\\iota\\rho}\\rfloor$, $t=y^w$, $x=t^{1/(\\delta-4\\iota)}$ of Section 2.1, for $y$ large: $1\\le w\\le y^{1/4}$, $x$ is large, $\\log x\\le y^\\gamma$ ($\\gamma>\\theta+\\iota\\rho$), $y\\le x^{\\iota/2}$, $t=x^{\\delta-4\\iota}$, $\\log x\\le2^w$, $2\\log\\log x\\le c\\log^2x$, $Cy^\\theta\\cdot2/y^{\\theta(1+\\iota)}\\le\\eta$ and $y^{\\theta(1+\\iota)}\\ge2$.\n\n**Idea.** $\\log x=w\\log y/(\\delta-4\\iota)$ with $y^{\\theta+\\iota\\rho}-1<w\\le y^{\\theta+\\iota\\rho}$.\n\n**Steps.** (1) $\\log y\\le y^\\kappa/\\kappa$ for $\\kappa=(\\gamma-\\theta-\\iota\\rho)/2$. (2) $\\log y<w/(\\theta+\\iota\\rho)$, so $\\log x\\le w^3\\le2^w$ for $w$ large ($3\\log w\\le6\\sqrt w\\le w\\log2$). (3) $y^{\\theta(1+\\iota)}=y^\\theta y^{\\theta\\iota}$.\n\n**Credit.** The bookkeeping of the parameters of Section 2.1 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (Larsen's parameters, D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 8, with $t=x^{\\delta-4\\iota}$). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_scale",
+ "has_solution": true
+}

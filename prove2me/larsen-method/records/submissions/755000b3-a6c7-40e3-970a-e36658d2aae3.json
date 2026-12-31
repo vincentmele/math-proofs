@@ -1,0 +1,15 @@
+{
+ "id": "755000b3-a6c7-40e3-970a-e36658d2aae3",
+ "theorem_id": "bcc1b727-90d5-573f-8706-ec9b933ca502",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:26:33.800975+00:00",
+ "updated_at": "2026-12-31T13:14:50.320507+00:00",
+ "accepted_at": "2026-12-30T19:29:03.616484+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Feed the reduced progression into the lemma on the class congruences.\n\n**Steps.** (1) Put $g_1=P_0g=\\gcd(r_1,P_0m)$, $\\mu=m/g$ and write $r_1=g_1\\rho_1$; then $\\gcd(\\rho_1,\\mu)=1$. (2) From $r_1\\equiv r\\pmod m$ and $r=g\\rho$ one gets $P_0\\rho_1\\equiv\\rho\\pmod\\mu$, by cancelling $g$. (3) Since $P_0\\equiv a_3\\pmod3$, $P_0\\equiv a_4\\pmod 4$ with $a_3\\in\\{1,2\\}$, $a_4\\in\\{1,3\\}$ (so $a_3^2\\equiv a_4^2\\equiv1$), the hypotheses on $a_3\\rho$ and $a_4\\rho$ give $\\rho_1\\equiv1$ modulo $3$ (resp. $4$) when $3\\mid\\mu$ (resp. $4\\mid\\mu$), and those on $a_3g$, $a_4g$ give $g_1\\equiv2\\pmod 3$, $g_1\\equiv3\\pmod 4$ when $3$ (resp. $4$) divides $\\lambda_+(g_1)$. (4) C2 of the reduced progression gives $\\gcd(\\mu,\\lambda_+(g_1))\\mid g_1\\rho_1+1$. (5) The lemma on the class congruences gives $t$.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246a_lc_final",
+ "has_solution": true
+}

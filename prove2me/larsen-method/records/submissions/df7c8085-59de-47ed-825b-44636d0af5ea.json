@@ -1,0 +1,15 @@
+{
+ "id": "df7c8085-59de-47ed-825b-44636d0af5ea",
+ "theorem_id": "326e213c-3390-5261-bd50-3cea01458146",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:18:04.93383+00:00",
+ "updated_at": "2026-12-31T13:19:25.568101+00:00",
+ "accepted_at": "2026-12-29T23:18:48.151707+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every $W\\ge1$ there is $C$ such that for all $a$ prime to $W$ and all real $t\\ge2$,\n$$\\Bigl|\\pi(t;W,a)-\\frac{\\mathrm{Li}(t)}{\\varphi(W)}\\Bigr|\\le\\frac{Ct}{\\log^2t},\\qquad \\mathrm{Li}(t)=\\int_2^t\\frac{ds}{\\log s}.$$\n\n**Idea.** For a fixed modulus this is one term of the Bombieri--Vinogradov sum.\n\n**Steps.**\n1. The platform theorem `ABCarmichael.bombieri_vinogradov` with $A=2$ gives $B,C_0$ with $\\sum_{q\\le t^{1/2}(\\log t)^{-B}}|\\pi(t;q,j_q)-\\mathrm{Li}(t)/\\varphi(q)|\\le C_0t/\\log^2t$ for any classes $j_q$ prime to $q$. Take $j_W=a$ and $j_q=1$ otherwise.\n2. Since $(\\log t)^B=o(t^{1/4})$, there is $T_0$ with $W\\le t^{1/2}(\\log t)^{-B}$ for $t\\ge T_0$; then the term $q=W$ is at most the sum.\n3. For $2\\le t<T_0$: $\\pi(t;W,a)\\le t+1\\le2t$ and $0\\le\\mathrm{Li}(t)\\le2t$, so the difference is at most $4t\\le4\\log^2T_0\\cdot t/\\log^2t$.\n\n**Imported.** `ABCarmichael.bombieri_vinogradov` (public, Proved).\n\n**Credit.** This is part of the proof of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). That lemma replaces the large-sieve step of Larsen's Lemma 18 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 50) by H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1), at the level of distribution given by the Bombieri--Vinogradov theorem, and removes the survivors with two large prime factors by the upper bound for prime pairs of H. Halberstam and H.-E. Richert (*Sieve Methods*, Theorem 3.12). The input is the Bombieri--Vinogradov theorem as proved on the platform. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246s_class_count",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7a6bb1d6-6a16-4d47-b468-dcf79534a7a1",
+ "theorem_id": "13b7a1e8-2cd6-5e22-8734-67f2fb1ce3c2",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:29:18.494095+00:00",
+ "updated_at": "2026-12-31T13:14:57.123734+00:00",
+ "accepted_at": "2026-12-30T02:33:34.599952+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $0<\\iota\\le\\frac1{100}$, $4\\iota<\\delta\\le\\frac15$, $\\delta'=\\delta-2\\iota-7\\iota^2$, $\\varepsilon'=\\iota(1+2\\iota)$. For $\\log x$ large, $1\\le d\\le x^{\\delta-4\\iota}$, $x^\\iota<p\\le x^{5\\iota/4}$ and $\\tilde x=x/(2p)$: $2pd\\le\\tilde x^{\\delta'}$, $\\tilde x^{\\delta'+2(1+\\iota)\\varepsilon'}\\le x^\\delta$, $x^\\iota<\\tilde x^{\\varepsilon'}$, and $\\log\\tilde x$ is large.\n\n**Idea.** All inequalities are linear in $\\log x$ once $\\iota\\log x<\\log p\\le\\frac54\\iota\\log x$ and $\\log d\\le(\\delta-4\\iota)\\log x$.\n\n**Steps.** (1) $\\log\\tilde x\\in[(1-\\frac54\\iota)\\log x-\\log2,\\ (1-\\iota)\\log x]$. (2) $\\delta'(1-\\frac54\\iota)-(\\delta-\\frac{11}4\\iota)\\ge\\iota/4$. (3) $\\delta'+2(1+\\iota)\\varepsilon'=\\delta-\\iota^2+4\\iota^3$ and $(\\delta-\\iota^2+4\\iota^3)(1-\\iota)\\le\\delta$. (4) $\\varepsilon'(1-\\frac54\\iota)-\\iota\\ge\\iota^2/2$.\n\n**Credit.** The parameter check of the application of Lemma 2 at $\\tilde d=2pd$, $\\tilde x=x/(2p)$ in the proof of Lemma 6.2 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (Larsen's Lemma 2, D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 10). The auxiliary prime runs over $(x^\\iota,x^{5\\iota/4}]$, and the parameters $\\delta',\\varepsilon'$ are chosen for that range. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_levels",
+ "has_solution": true
+}

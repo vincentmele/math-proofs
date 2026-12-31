@@ -1,0 +1,21 @@
+{
+ "theorem_id": "27048dc6-1afd-5c7c-abaf-c759720b9ee9",
+ "theorem_name": "LarsenShiftedCarmichael.seed_to_carmichael_sq",
+ "theorem_title": "The last step of Theorem 1.3 for square multipliers: seeds $N$ give $(a,b)$-Carmichael numbers $PN$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem seed_to_carmichael_sq (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : Odd b) (P : ℕ)\n    (hP : SquareMultiplier a b P) (a₀ : ℤ)\n    (ha₀ : (a₀ : ZMod (multModulus a P)) ^ 2 =\n      (b : ZMod (multModulus a P)) * ((P : ZMod (multModulus a P)))⁻¹)\n    (ha₀4 : a₀ ≡ a + 2 [ZMOD 4]) (ha₀g : Int.gcd (a₀ - a) (4 * multModulus a P : ℕ) = 2)\n    (q₀ : ℕ) (hq₀ : q₀ = 4 * multModulus a P)\n    (ℓ₀ : ℕ) (hℓ₀ : ℓ₀ = Nat.lcm 2 (orderOf (a₀ : ZMod q₀)))\n    (N : ℕ) (hN₁ : N ≠ 1) (hNsq : Squarefree N) (hNcop : Nat.Coprime N (2 * b.natAbs * P * q₀))\n    (hNω : N.primeFactors.card ≡ 2 [MOD ℓ₀])\n    (hNp : ∀ p ∈ N.primeFactors, (p : ℤ) ≡ a₀ [ZMOD q₀] ∧ ((p : ℤ) - a) ∣ ((P : ℤ) * N - b)) :\n    ABCarmichael.IsABCarmichael a b (P * N) ∧ Nat.Coprime (P * N) (2 * b).natAbs := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$, let $b$ be odd, let $P$ be a square multiplier for $(a,b)$ with $M=M_P$, and let $a_0$ be an integer with $a_0^2\\equiv bP^{-1}\\pmod M$, $a_0\\equiv a+2\\pmod 4$ and $(a_0-a,4M)=2$; put $q_0=4M$ and $\\ell_0=\\mathrm{lcm}(2,\\mathrm{ord}_{q_0}a_0)$. If $N\\ne1$ is squarefree and prime to $2bPq_0$, $\\omega(N)\\equiv2\\pmod{\\ell_0}$, and every prime $p\\mid N$ has $p\\equiv a_0\\pmod{q_0}$ and $p-a\\mid PN-b$, then $$n=PN$$ is an $(a,b)$-Carmichael number prime to $2b$.\n\n**Formalization Note** The statement of the mission's `seed_to_carmichael` with `SquareMultiplier` in place of `AdmissibleMultiplier`; $\\mathrm{ord}_{q_0}a_0$ is `orderOf (a₀ : ZMod q₀)` and $\\omega(N)$ is `N.primeFactors.card`.",
+ "created_at": "2026-12-30T17:57:11.133316+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelSq",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the last step of the proof of Theorem 1.3, for square multipliers, part of the strengthening of Theorem 1.3 and Corollary 1.4 to every odd $b$.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

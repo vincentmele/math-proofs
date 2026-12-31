@@ -1,0 +1,96 @@
+thm1 M=100 pmax=100000 small=600 kmax=3 dropFermat=false
+reduced classes (g=1): 3043
+  S0 (r odd order mod m, P=1): 777
+  not S0, predicted S1: 1793
+  not S0, single prime found (p<=pmax): 1793
+  predicted S1 but no single prime found: 0
+  single prime found but not predicted S1: 0
+  test A / test B disagreements: 0 (test B run 155465 times)
+  needing >=2 primes: 473; explicit P found (<=3 primes < 600): 402; none found: 71
+    10 mod 21: P=[23 59]
+    11 mod 15: P=[23 263 359]
+    11 mod 20: P=[7 19 67]
+    13 mod 15: P=[59 587]
+    13 mod 16: P=[3 47]
+    13 mod 20: P=[7 19]
+    13 mod 21: P=[23 59]
+    13 mod 24: P=[11 71]
+    17 mod 20: P=[3 359]
+    17 mod 24: none
+    17 mod 36: none
+    17 mod 48: none
+    17 mod 60: none
+    17 mod 72: none
+    17 mod 84: none
+    17 mod 96: none
+    19 mod 21: P=[23 59]
+    19 mod 24: none
+    19 mod 36: none
+    19 mod 48: none
+    19 mod 51: none
+    19 mod 60: none
+    19 mod 72: none
+    19 mod 84: none
+    19 mod 96: none
+    25 mod 51: none
+    29 mod 36: none
+    29 mod 48: none
+    29 mod 60: none
+    29 mod 72: none
+    29 mod 84: none
+    29 mod 96: none
+    31 mod 36: none
+    31 mod 48: none
+    31 mod 60: none
+    31 mod 72: none
+    31 mod 84: none
+    31 mod 96: none
+    4 mod 15: P=[23 383]
+    41 mod 48: none
+    41 mod 60: none
+    41 mod 72: none
+    41 mod 84: none
+    41 mod 96: none
+    43 mod 48: none
+    43 mod 60: none
+    43 mod 72: none
+    43 mod 84: none
+    43 mod 96: none
+    49 mod 96: none
+    5 mod 12: none
+    5 mod 16: P=[3 23]
+    5 mod 24: none
+    5 mod 36: none
+    5 mod 48: none
+    5 mod 72: none
+    5 mod 84: none
+    5 mod 8: P=[3 23]
+    5 mod 96: none
+    53 mod 60: none
+    53 mod 72: none
+    53 mod 84: none
+    53 mod 96: none
+    55 mod 72: none
+    55 mod 84: none
+    55 mod 96: none
+    65 mod 72: none
+    65 mod 84: none
+    65 mod 96: none
+    67 mod 72: none
+    67 mod 84: none
+    67 mod 96: none
+    7 mod 12: none
+    7 mod 15: P=[23 59]
+    7 mod 24: none
+    7 mod 36: none
+    7 mod 48: none
+    7 mod 60: none
+    7 mod 72: none
+    7 mod 96: none
+    77 mod 96: none
+    79 mod 84: none
+    79 mod 96: none
+    89 mod 96: none
+    9 mod 16: P=[7 223]
+    9 mod 20: P=[3 23]
+    91 mod 96: none

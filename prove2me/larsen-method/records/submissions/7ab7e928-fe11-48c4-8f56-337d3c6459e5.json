@@ -1,0 +1,15 @@
+{
+ "id": "7ab7e928-fe11-48c4-8f56-337d3c6459e5",
+ "theorem_id": "a3b26330-0d1a-50a3-8c7f-cf5c0965c817",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T19:03:45.395038+00:00",
+ "updated_at": "2026-12-31T13:15:00.909509+00:00",
+ "accepted_at": "2026-12-29T19:04:36.554553+00:00",
+ "vote_count": 0,
+ "explanation": "## Lemma 4.10: a double count of the zero-sum sets of intermediate size\n\n**Statement.** Let $U$ be a finite set, $J'\\in\\mathbb N$, $\\gamma\\in(0,\\tfrac14)$ with $(\\tfrac12+\\gamma)J'\\le|U|/2$, and let $\\mathcal Z$ be a\nfamily of subsets $T\\subseteq U$ with $(\\tfrac12-\\gamma)J'\\le|T|\\le(\\tfrac12+\\gamma)J'$. Let $M\\ge0$ and $\\delta$ be real, and suppose that at\nleast $(1-\\delta)\\binom{|U|}{J'}$ of the $J'$-subsets $P\\subseteq U$ contain at least $M$ members of $\\mathcal Z$. Then, with\n$s_0=\\lceil(\\tfrac12-\\gamma)J'\\rceil$,\n$$|\\mathcal Z|\\ \\ge\\ (1-\\delta)\\binom{|U|}{s_0}\\,\\frac{M}{2^{J'}} .$$\n\n**Idea.** Count the pairs $(T,P)$ with $T\\in\\mathcal Z$, $P$ a $J'$-subset of $U$ and $T\\subseteq P$ in two ways. By the hypothesis the\nnumber of pairs is at least $M(1-\\delta)\\binom{|U|}{J'}$. For a fixed $T$ with $|T|=s$, the number of $P$ is $\\binom{|U|-s}{J'-s}$, and\n$\\binom{|U|}{J'}\\binom{J'}{s}=\\binom{|U|}{s}\\binom{|U|-s}{J'-s}$ gives\n$\\binom{|U|-s}{J'-s}=\\binom{|U|}{J'}\\binom{J'}{s}/\\binom{|U|}{s}\\le\\binom{|U|}{J'}2^{J'}/\\binom{|U|}{s_0}$, because\n$\\binom{J'}{s}\\le2^{J'}$ and $\\binom{|U|}{s}\\ge\\binom{|U|}{s_0}$ for $s_0\\le s\\le|U|/2$. Comparing the two counts, and cancelling\n$\\binom{|U|}{J'}$, gives the bound (the case $\\delta\\ge1$ is trivial).\n\n**Steps in Lean.**\n1. `card_supersets`: the number of $J'$-subsets of $U$ containing $T\\subseteq U$ is $\\binom{|U|-|T|}{J'-|T|}$, by the bijection\n   $P\\mapsto P\\setminus T$, $R\\mapsto R\\cup T$.\n2. `choose_mono_half`: $\\binom nk$ is increasing for $2k\\le n$ (`Nat.choose_le_succ_of_lt_half_left`); `per_set`: the per-set inequality\n   from `Nat.choose_mul` and `Nat.choose_le_two_pow`.\n3. `double`: the double count (`Finset.sum_card_bipartiteAbove_eq_sum_card_bipartiteBelow`), the estimate of the sum over the good $P$\n   from below and the sum over $\\mathcal Z$ from above, and the cancellation of $\\binom{|U|}{J'}$.\n\n**Credit.** The lemma is Lemma 4.10 of V. Mele, \"Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every\ncompatible progression, and the exponent $1/108$\", preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. It replaces the counting step of D. Larsen,\n\"Carmichael numbers in all possible arithmetic progressions\", arXiv:2504.09056v2 (his count after Lemma 15), by a double count of the\nsubsets of an intermediate size; the framework of random subsets with a sum over characters is Larsen's, after W. R. Alford,\nA. Granville and C. Pomerance, \"There are infinitely many Carmichael numbers\", Ann. of Math. 139 (1994). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_4_10_double",
+ "has_solution": true
+}

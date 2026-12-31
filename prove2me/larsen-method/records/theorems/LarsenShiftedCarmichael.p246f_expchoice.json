@@ -1,0 +1,20 @@
+{
+ "theorem_id": "6285107a-9e97-5e27-83bb-74d6d24e78c4",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_expchoice",
+ "theorem_title": "The exponent of the construction tends to 1/108",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246f_expchoice (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 1000) :\n    (1 : ℝ) / 108 - ι ≤ (1 - 2 * ι) / (1 + 2 * ι) * (1 - ι) * ((1 / 18 - 3 * ι) * (1 - ι) * (1 / 5 - 5 * ι) / (6 / 5 - 5 * ι)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The exponent.** For $0<\\iota\\le\\frac1{1000}$,\n$$\\frac1{108}-\\iota\\ \\le\\ \\frac{1-2\\iota}{1+2\\iota}(1-\\iota)\\cdot\\frac{(\\frac1{18}-3\\iota)(1-\\iota)(\\frac15-5\\iota)}{\\frac65-5\\iota}.$$\n(The right side is the exponent of the construction with $\\delta=\\frac15-\\iota$, $\\rho=\\frac1{18}-3\\iota$, $\\gamma=\\iota$; it tends to $\\frac1{18}\\cdot\\frac16=\\frac1{108}$.)",
+ "created_at": "2026-12-30T04:42:27.067092+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_general`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

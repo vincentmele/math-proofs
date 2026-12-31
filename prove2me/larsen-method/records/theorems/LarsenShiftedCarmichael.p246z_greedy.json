@@ -1,0 +1,20 @@
+{
+ "theorem_id": "453d71ac-1ec3-547c-a1db-08a0ae6d2a0d",
+ "theorem_name": "LarsenShiftedCarmichael.p246z_greedy",
+ "theorem_title": "Greedy choice of pairwise disjoint J-subsets with prescribed classes",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246z_greedy {γ : Type} [DecidableEq γ] (C : Finset ℕ) (J : ℕ) (hJN : J ≤ C.card) (f : Finset ℕ → γ)\n    (θ : ℝ) (l : List γ) (A : Finset ℕ)\n    (hl : ∀ h ∈ l, θ ≤ (((C.powersetCard J).filter (fun T => f T = h)).card : ℝ))\n    (hθ : ((A.card + l.length * J : ℕ) : ℝ) * J * (C.card.choose J : ℝ) < θ * C.card) :\n    ∃ T : Fin l.length → Finset ℕ, (∀ i, T i ∈ C.powersetCard J ∧ f (T i) = l.get i) ∧\n      (∀ i i', i ≠ i' → Disjoint (T i) (T i')) ∧ (∀ i, Disjoint (T i) A) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $C$ be a finite set of natural numbers with $J\\le|C|=N$, let $f$ assign a class to each $J$-element subset of $C$, let $\\theta\\in\\mathbb R$, let $l=(h_1,\\dots,h_s)$ be a list of classes and $A$ a finite set, such that each $h_i$ is the class of at least $\\theta$ of the $J$-subsets, and\n$$(|A|+sJ)\\,J\\binom NJ<\\theta N .$$\nThen there are pairwise disjoint $J$-subsets $T_1,\\dots,T_s$ of $C$, each disjoint from $A$, with $f(T_i)=h_i$. (Choose them one by one: the $J$-subsets meeting a set $U$ number at most $|U|\\binom{N-1}{J-1}=|U|J\\binom NJ/N$.)",
+ "created_at": "2026-12-30T03:09:26.443671+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.prop_4_1_seeds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "288675ea-6457-4cb0-954c-480b9def9633",
+ "theorem_id": "90a4ab5a-c8ce-58ae-a4dc-625bff6efc3d",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:02:09.214833+00:00",
+ "updated_at": "2026-12-31T13:13:01.678159+00:00",
+ "accepted_at": "2026-12-30T05:03:37.78048+00:00",
+ "vote_count": 0,
+ "explanation": "## Ideals of prime-power norm: the local factor of the ideal count\n\n**Statement.** Let $K$ be a number field of degree $n$ and $\\ell$ a prime. There are integers $d_1,\\dots,d_g\\ge1$ with $\\sum_i d_i\\le n$ such that for every $k\\ge0$\n$$\\#\\{I\\subseteq\\mathcal O_K:\\ N(I)=\\ell^k\\}=\\#\\{(e_1,\\dots,e_g)\\in\\mathbb N^g:\\ e_1d_1+\\dots+e_gd_g=k\\}.$$\n\n**Idea.** Let $P_1,\\dots,P_g$ be the prime ideals dividing $\\ell\\mathcal O_K$, with $N(P_i)=\\ell^{d_i}$. By unique factorisation of ideals, $e\\mapsto\\prod_iP_i^{e_i}$ is a bijection from the exponent vectors with $\\sum_ie_id_i=k$ onto the ideals of norm $\\ell^k$.\n\n**Steps.**\n1. *The primes and their norms.* If a prime $Q$ divides an ideal $I$ with $N(I)=\\ell^k$, then $N(Q)$ divides $\\ell^k$. So $N(Q)=\\ell^j$ with $j\\ge1$, since $Q\\ne\\mathcal O_K$. As $N(Q)\\in Q$ and $Q$ is prime, $\\ell\\in Q$, so $Q\\mid\\ell\\mathcal O_K$ and $Q$ is one of the $P_i$. This applies in particular to the $P_i$ themselves (take $I=\\ell\\mathcal O_K$), and gives $N(P_i)=\\ell^{d_i}$ with $d_i\\ge1$.\n2. *Injective.* The multiset of prime factors of $\\prod_iP_i^{e_i}$ is $\\sum_ie_i\\{P_i\\}$, since the $P_i$ are prime and the units of the ideal monoid are trivial. It therefore determines $e$.\n3. *Surjective.* For $N(I)=\\ell^k$, step 1 shows that every prime factor of $I$ is some $P_i$. So $I=\\prod_iP_i^{e_i}$, where $e_i$ is the multiplicity of $P_i$. Comparing norms gives $\\ell^{\\sum e_id_i}=\\ell^k$.\n4. *The degree bound.* Apply step 3 to $\\ell\\mathcal O_K$, whose norm is $\\ell^{n}$. Every exponent $e_i$ is at least $1$, so $\\sum_id_i\\le\\sum_ie_id_i=n$.\n\n**Credit.** The factorisation of ideals into prime ideals in rings of integers is Dedekind's. The statement is the local factor $\\prod_i(1-T^{d_i})^{-1}$ of the Dedekind zeta function. This lemma is used in the proof of a lemma of V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246n_ideal_local",
+ "has_solution": true
+}

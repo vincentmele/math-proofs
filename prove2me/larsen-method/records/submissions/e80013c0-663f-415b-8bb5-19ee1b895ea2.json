@@ -1,0 +1,15 @@
+{
+ "id": "e80013c0-663f-415b-8bb5-19ee1b895ea2",
+ "theorem_id": "746c6c93-13bf-5b24-b539-a3249e61281e",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:33:01.565862+00:00",
+ "updated_at": "2026-12-31T13:19:50.06699+00:00",
+ "accepted_at": "2026-12-30T05:35:58.856151+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Fix $0<\\iota\\le\\frac1{1000}$ and $\\ell_0,n,H,l_0,B_0\\in\\mathbb N$, $c>0$, $X_0$. For every large $y$, with $w=\\lfloor y^{\\theta'}\\rfloor$, $t=y^w$, $x=t^{1/(\\frac15-5\\iota)}$: the conditions of the sizes in $y$ hold ($16\\le y\\le x$, $8\\le x$, $X_0\\le x$, $B_0<x$, $\\ell_0<y^{1/6-\\iota}$, $\\sqrt y\\le y/(2^6\\log^{10}y)$, $x+1<(\\sqrt y)^wx/\\log^3x$, $\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1\\le x^2$); for all $K_1,K_2\\ge cx/(\\log x\\log\\log x)$, $(K_1+K_2)e<K_1K_2$ with $e=\\frac{2x}{\\log^2x}+(1+2^{(2n+1)/\\iota})\\frac{\\ell_0x}{\\log x(\\log\\log x)^2}$; and for all naturals $\\lambda,L\\ge1,C$ with $y^\\theta/(7\\log^{20}y)\\le\\log\\lambda\\le\\log2+30y^\\theta\\log y$, $\\log L\\le y^{\\theta+\\rho}$ and $\\bigl((y^{\\theta+\\rho}/\\log^{21}y)/w\\bigr)^w\\le C\\log x\\log\\log x$: $\\lambda\\ge2$, $\\lambda\\ell_0(2+\\log L\\ell_0)\\le\\lambda^2$, $\\lceil\\lambda^{10}/2\\rceil+\\lambda^2\\le\\lambda^{10}$, $l_0\\le\\lambda$, $\\log L\\le\\lambda/(4\\ell_0)$, $\\lambda^{10}\\le C$, $x^{1/200}\\le C$, $H^2\\lambda^{40}<C$, $n\\le C$, $x\\le\\binom Cn$, and there is $j$ with $4j\\le\\lambda^{20}$, $M^4\\le(x^\\iota/2)^j$, $32(j\\log^3x(jT+1)^T)^j<M^2$ and $16(2j\\log^3x(jT+1)^T)^j<(C/\\lambda^{10})^{\\lceil\\lambda^{10}/2\\rceil}$, where $T=\\lfloor1/\\iota\\rfloor$ and $M=(\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1)^{\\lceil\\lambda^{10}/2\\rceil+\\lambda^2}$.\n\n**Idea.** This statement is the conjunction of three smaller ones, each valid for large $y$; take $y$ above all three thresholds.\n\n**Steps.** (1) The conditions that involve only $y$ (and the pair condition) are `LarsenShiftedCarmichael.p246f_sizes_y`. (2) The conditions on $\\lambda,L,C$ other than the choice of $j$ are `LarsenShiftedCarmichael.p246f_sizes_lam`; this also gives $x^{1/200}\\le C$. (3) The choice of $j$ is `LarsenShiftedCarmichael.p246f_sizes_j`, applied to the same $\\lambda$ and $C$ with the hypothesis $x^{1/200}\\le C$ obtained in (2). (4) Let $y_1,y_2,y_3$ be the three thresholds; for $y\\ge\\max(y_1,y_2,y_3)$ all conclusions hold at once.\n\n**Credit.** This collects the numerical conditions of §6 (e) and of the proof of Lemma 4.6 (conditions (S1)–(S4), (C1), (C2)) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, following D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Lemma 15, Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_sizes_cfg",
+ "has_solution": true
+}

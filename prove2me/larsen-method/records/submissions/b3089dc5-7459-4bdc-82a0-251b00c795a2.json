@@ -1,0 +1,15 @@
+{
+ "id": "b3089dc5-7459-4bdc-82a0-251b00c795a2",
+ "theorem_id": "36787dc1-f0f3-5cb1-80d6-c69d231015c6",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T22:39:03.277705+00:00",
+ "updated_at": "2026-12-31T13:16:53.471454+00:00",
+ "accepted_at": "2026-12-30T22:41:27.810404+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every $\\varepsilon>0$ there is an odd squarefree integer $Q$ with $\\gcd\\bigl(Q,\\prod_{p\\mid Q}(p+1)\\bigr)=1$ and $\\varphi(Q)/Q<\\varepsilon$.\n\n**Idea.** Call a finite set $S$ of primes $\\ge3$ *admissible* if $q\\nmid q'+1$ for all $q,q'\\in S$. For such $S$, $Q=\\prod_{q\\in S}q$ is odd, squarefree and prime to $\\prod_{q\\in S}(q+1)$ (a prime dividing both would be some $q\\in S$ dividing some $q'+1$), and $\\varphi(Q)/Q=\\prod(1-1/q)\\le\\exp(-\\sum1/q)$. So it suffices that $\\sum_{q\\in S}1/(q-1)$ is unbounded over admissible sets.\n\n**Steps.**\n1. By the child `p246q_plus_key`, for each $M>0$ there is $\\delta(M)>0$ such that every admissible $S$ with $\\sum_S1/(q-1)\\le M$ extends by a disjoint $T$ with $S\\cup T$ admissible and $\\sum_T1/(q-1)\\ge\\delta(M)$.\n2. Suppose $\\sum_S1/(q-1)<L$ for all admissible $S$. The set of these sums is non-empty ($S=\\emptyset$) and bounded; let $s$ be its supremum and $M=\\max(L,1)$. Choose $S$ with $\\sum_S>s-\\delta(M)$; then $S\\cup T$ is admissible with sum $>s$, a contradiction.\n3. Given $\\varepsilon$, take an admissible $S$ with $\\sum_S1/(q-1)\\ge2\\log(1/\\varepsilon)+1$ and $Q=\\prod_{q\\in S}q$. Then $Q$ is odd and squarefree with prime factors $S$, $\\gcd(Q,\\prod_{q\\in S}(q+1))=1$ by admissibility, $\\varphi(Q)=\\prod(q-1)$, and $\\varphi(Q)/Q\\le\\exp(-\\sum\\frac1q)\\le\\exp(-\\frac12\\sum\\frac1{q-1})\\le\\varepsilon e^{-1/2}<\\varepsilon$.\n\n**What the imported theorem says.** `p246q_plus_key` (a child of this theorem) is the extension step above. Its proof uses the platform theorems `ABCarmichael.bombieri_vinogradov` and `MathlibNt.SieveTheory.exists_actual_lowerRosser_jr_powerBudget`, and, through the mission's `lemma_4_3_minus`, `MertensTheorems.mertens_second` and `HughesCSP.Paper.pollack_brun_upper_corrected`, whose closures contain no formal proof of RH, GRH or ERH.\n\n**Credit.** This is the analogue, with $q+1$ in place of $q-1$, of the theorem of P. Erdős, *On a problem of G. Golomb*, J. Austral. Math. Soc. 2 (1961/62), 1--8 on the primes $q_i$, as recorded by D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 54, in the proof of his Theorem 2. It is the input of the Lucas–Carmichael analogue of Corollary 1.9 (b) of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.erdos_coprime_products_plus",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e63b3bc1-9938-4d64-bcf2-eb69365d29a1",
+ "theorem_id": "f8cd6538-27ad-56ab-af4e-994b2b03362a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T19:34:58.516393+00:00",
+ "updated_at": "2026-12-31T13:19:32.793663+00:00",
+ "accepted_at": "2026-12-30T19:36:52.898983+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** Choose the two units prime power by prime power and combine by the Chinese remainder theorem.\n\n**Steps.** Let $Q=\\operatorname{lcm}(q,4)$. (1) At $2$: $a_1\\equiv1$ and $a_2\\equiv a$ if $4\\mid q$, $a_2\\equiv1$ otherwise; $a$ is odd and $\\equiv1\\pmod4$ when $4\\mid q$ because $a\\equiv n\\equiv1\\pmod{12}$. (2) At $3\\mid q$: $a_1\\equiv1$, $a_2\\equiv a\\equiv1\\pmod3$, so neither is $\\equiv-1$. (3) At a prime $\\ell\\ge5$ of $q$: choose $a_1\\in\\{1,2,3\\}$ with $a_1\\not\\equiv-1,-a\\pmod\\ell$ (only two values are excluded) and $a_2\\equiv a a_1^{-1}$, which is then $\\not\\equiv-1$. (4) Then $a_1a_2\\equiv a\\pmod q$, both are $\\equiv1\\pmod 4$ and prime to $Q$.\n\n**Credit.** The notion of compatibility and the necessity argument are the $p+1$ analogues of those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, whose compatibility notion (p. 5) and necessity argument (p. 48) are the templates here, with $p-1$ replaced by $p+1$. The numbers are the Lucas–Carmichael numbers, the $p+1$ analogue of Korselt's criterion going back to É. Lucas; the sieve method for primes $p$ whose $(p+1)/2$ has only prime factors in a prescribed quadratic residue class is that of W. D. Banks and T. Freiberg (their paper on Lucas–Carmichael numbers). Dirichlet's theorem on primes in arithmetic progressions and the Gauss–Jacobi law of quadratic reciprocity are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_lc_residues",
+ "has_solution": true
+}

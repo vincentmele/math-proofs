@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3878362b-b2da-5885-9a54-eb7efe9f5410",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_euler_tau",
+ "theorem_title": "Multiplicative functions with local factors prod (1 - T^d_i)^(-1): sums of a(n)/n and of |mu * a|",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246n_euler_tau (s : ℕ) (hs : 1 ≤ s) (a : ℕ → ℝ) (ha1 : a 1 = 1)\n    (hamul : ∀ m n, m.Coprime n → a (m * n) = a m * a n)\n    (haloc : ∀ ℓ, ℓ.Prime → ∃ (g : ℕ) (d : Fin g → ℕ), (∀ i, 1 ≤ d i) ∧ ∑ i, d i ≤ s ∧\n      ∀ k, a (ℓ ^ k) = Nat.card {e : Fin g → ℕ // ∑ i, e i * d i = k}) :\n    (∀ n, 1 ≤ n → 0 ≤ a n) ∧\n      (∀ Y : ℝ, 1 ≤ Y → ∑ n ∈ Finset.Icc 1 ⌊Y⌋₊, a n / n ≤ (1 + Real.log Y) ^ s) ∧\n      (∀ Y : ℝ, 1 ≤ Y → ∑ n ∈ Finset.Icc 1 ⌊Y⌋₊,\n        |∑ x ∈ n.divisorsAntidiagonal, ((ArithmeticFunction.moebius x.1 : ℤ) : ℝ) * a x.2| ≤\n          Y * (1 + Real.log Y) ^ s) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $s\\ge1$ and let $a:\\mathbb N\\to\\mathbb R$ be multiplicative ($a(1)=1$, $a(mn)=a(m)a(n)$ for coprime $m,n$) such that for every prime $\\ell$ there are integers $d_1,\\dots,d_g\\ge1$ with $\\sum_i d_i\\le s$ and $a(\\ell^k)=\\#\\{e\\in\\mathbb N^g:\\sum_ie_id_i=k\\}$ for all $k$. Then $a(n)\\ge0$ for $n\\ge1$, and for every real $Y\\ge1$\n$$\\sum_{1\\le n\\le Y}\\frac{a(n)}n\\le(1+\\log Y)^s,\\qquad \\sum_{1\\le n\\le Y}\\Bigl|\\sum_{de=n}\\mu(d)\\,a(e)\\Bigr|\\le Y(1+\\log Y)^s .$$",
+ "created_at": "2026-12-30T04:49:48.856943+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

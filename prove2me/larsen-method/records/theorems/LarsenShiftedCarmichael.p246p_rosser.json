@@ -1,0 +1,20 @@
+{
+ "theorem_id": "daabeb1b-2f40-5973-a9c2-da55178bbbf5",
+ "theorem_name": "LarsenShiftedCarmichael.p246p_rosser",
+ "theorem_title": "The lower Rosser sieve as a lower bound for a sifted sum",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246p_rosser :\n    ∃ A : ℝ, 0 < A ∧ ∀ (S : BoundingSieve) (K : ℝ), 0 ≤ S.totalMass →\n      2 ≤ K → MathlibNt.SieveTheory.SwitchingPrinciple.HasDimensionOneLocalProductBound S K →\n      ∀ (D : ℕ) (z : ℝ), 2 ≤ D → 1 < z →\n      (∀ p ∈ S.prodPrimes.primeFactors, (p : ℝ) < z) →\n      2 ≤ Real.log D / Real.log z → (Real.log D / Real.log z) ^ 13 ≤ Real.log D →\n      Real.exp 1 ≤ Real.log D →\n      S.totalMass * AnalyticNumberTheory.Sieve.sieveProductPrimeFactors S *\n          (MathlibNt.SieveTheory.JurkatRichert1965ChenGammaOneQOne.jr1965f\n              (Real.log D / Real.log z) -\n            A * Real.exp (Real.sqrt K) * Real.log D ^ (-(1 / 3 : ℝ))) -\n        ∑ d ∈ S.prodPrimes.divisors.filter (fun d => d < D), |S.rem d| ≤ S.siftedSum := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Lower bound sieve of Rosser and Jurkat–Richert, as a bound for the sifted sum.** There is $A>0$ with the following property. Let $S$ be a bounding sieve (sifted set $\\mathcal A$ with weights, sifting product $P$, density $\\nu$ multiplicative, total mass $X\\ge0$, remainders $R_d=|\\mathcal A_d|-\\nu(d)X$), let $K\\ge2$ be such that $\\prod_{z_1\\le p<z_2,\\ p\\mid P}(1-\\nu(p))^{-1}\\le \\frac{\\log z_2}{\\log z_1}\\bigl(1+\\frac{K}{\\log z_1}\\bigr)$ for all $2\\le z_1\\le z_2$, and let $D\\ge2$ be an integer and $z>1$ a real number exceeding every prime factor of $P$, with $t=\\log D/\\log z\\ge2$, $t^{13}\\le\\log D$ and $e\\le\\log D$. Then\n$$X\\,V\\,\\bigl(f(t)-A\\,e^{\\sqrt K}(\\log D)^{-1/3}\\bigr)-\\sum_{d\\mid P,\\ d<D}|R_d|\\ \\le\\ S(\\mathcal A,P),$$\nwhere $V=\\prod_{p\\mid P}(1-\\nu(p))$, $f$ is the Jurkat–Richert lower sieve function and $S(\\mathcal A,P)$ is the weight of the elements of $\\mathcal A$ coprime to $P$.",
+ "created_at": "2026-12-29T18:22:45.524198+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_TPB_AnalyticNumberTheory_Sieve_LinearSieve\nimport Definitions.Def_TPB_MathlibNt_SieveTheory_LinearSieve_FiniteWeights\nimport Definitions.Def_TPB_MathlibNt_SieveTheory_LinearSieve_JurkatRichert_JurkatRicher_91a0617e2a42\nimport Definitions.Def_TPB_MathlibNt_SieveTheory_Switching_SuzukiPrimeSums",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246p_lower`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

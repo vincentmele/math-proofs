@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3377e8b2-394d-53c2-8439-5eabb62dcd06",
+ "theorem_name": "LarsenShiftedCarmichael.p246c_pair_data",
+ "theorem_title": "Elementary facts about a pair $p_2\\in P_2(n_2)$, $p_3\\in P_3(n_3)$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246c_pair_data (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : b ≠ 0) (T n₂ n₃ : ℕ)\n    (hn₂ : 2 ^ 100 < n₂) (hbn : (b.natAbs : ℝ) < (n₂ : ℝ) ^ ((1 : ℝ) / 100))\n    (hn₃ : (2 * n₂ : ℝ) < (n₃ : ℝ) ^ ((1 : ℝ) / 100)) (p₂ p₃ : ℕ)\n    (hp₂ : p₂ ∈ P2set a T n₂) (hp₃ : p₃ ∈ P3set a b T n₂ n₃) :\n    p₂.Prime ∧ p₃.Prime ∧ p₂ < p₃ ∧ 3 ≤ p₂ ∧ b.natAbs < p₂ ∧\n      (p₂ : ℤ) = 2 * (halfShift a p₂ : ℤ) + a ∧ (p₃ : ℤ) = 2 * (halfShift a p₃ : ℤ) + a ∧\n      Odd (halfShift a p₂) ∧ Odd (halfShift a p₃) ∧ halfShift a p₂ < p₃ ∧\n      (∀ ℓ ∈ (halfShift a p₂).primeFactors, b.natAbs < ℓ) ∧ (∀ ℓ ∈ (halfShift a p₃).primeFactors, p₂ < ℓ) ∧\n      Nat.Coprime (halfShift a p₂) p₂ ∧ Nat.Coprime (halfShift a p₃) p₃ := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a=\\pm1$, let $b\\ne0$ be an integer and $T\\ge0$. Let $n_2>2^{100}$ with $|b|<n_2^{1/100}$ and let $n_3$ satisfy $2n_2<n_3^{1/100}$. Let $p_2\\in P_2(n_2)$ and $p_3\\in P_3(n_3)$ (the sets of Appendix B). Put $q_i=\\frac{p_i-a}2$. Then $p_2,p_3$ are primes with $3\\le p_2<p_3$ and $|b|<p_2$; $p_i=2q_i+a$; $q_2,q_3$ are odd with $q_2<p_3$; every prime factor of $q_2$ exceeds $|b|$ and every prime factor of $q_3$ exceeds $p_2$ (since $q_2$ has prime factors at least $n_2^{1/100}>|b|$ and $q_3$ has prime factors at least $n_3^{1/100}>2n_2>p_2$); and $\\gcd(q_i,p_i)=1$ because $p_i=2q_i+a$ with $a=\\pm1$.",
+ "created_at": "2026-12-28T01:09:06.00156+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Carmichael numbers with (log x)^nu prime factors, under the generalised Riemann hypothesis and a hypothesis on powersmooth shifted primes, preprint, version of 26 December 2026: a lemma in the proof of `LarsenShiftedCarmichael.prop_5_5_core`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

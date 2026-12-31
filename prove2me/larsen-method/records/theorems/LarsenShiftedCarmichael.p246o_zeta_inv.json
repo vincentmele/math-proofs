@@ -1,0 +1,20 @@
+{
+ "theorem_id": "f3b0b1ff-4926-5139-b5d4-91e8244eb884",
+ "theorem_name": "LarsenShiftedCarmichael.p246o_zeta_inv",
+ "theorem_title": "A polynomial bound for 1/ζ in a de la Vallée Poussin zero-free region",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246o_zeta_inv :\n    ∃ c K : ℝ, 0 < c ∧ 0 < K ∧\n      ∀ s : ℂ, s ≠ 1 → 1 - c / Real.log (|s.im| + 2) ≤ s.re →\n        riemannZeta s ≠ 0 ∧ ‖(riemannZeta s)⁻¹‖ ≤ K * (|s.im| + 2) ^ (3 / 2 : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "There are constants $c>0$ and $K>0$ such that for every complex number $s\\ne1$ with\n$$\\operatorname{Re}s\\;\\ge\\;1-\\frac{c}{\\log(|\\operatorname{Im}s|+2)}$$\nwe have $\\zeta(s)\\ne0$ and\n$$\\bigl|\\zeta(s)^{-1}\\bigr|\\;\\le\\;K\\,(|\\operatorname{Im}s|+2)^{3/2}.$$\n(A polynomial bound for $1/\\zeta$ in a zero-free region of de la Vallée Poussin type; the point $s=1$ itself is excluded because Lean's value of $\\zeta(1)$ is a convention.)",
+ "created_at": "2026-12-30T04:44:12.692481+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246o_mobius_bound`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

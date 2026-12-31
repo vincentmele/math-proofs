@@ -1,0 +1,15 @@
+{
+ "id": "0e3718e9-f602-4d4c-a492-da731433d236",
+ "theorem_id": "342ddd0b-b518-5440-8498-b36702ca2e05",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T04:55:04.460703+00:00",
+ "updated_at": "2026-12-31T13:12:24.197337+00:00",
+ "accepted_at": "2026-12-30T04:56:32.79693+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There are $A>0$ and $c>0$ such that for all real $y\\ge2$\n$$\\Bigl|\\sum_{1\\le d\\le y}\\mu(d)\\Bigr|\\le A\\,y\\exp\\bigl(-c\\sqrt{\\log y}\\bigr).$$\n\n**Idea.** The Riesz mean $S(x)=\\sum_{n\\le x}\\mu(n)(x-n)=\\int_1^xM(t)\\,dt$ is bounded by `p246o_riesz_bound`: $|S(x)|\\le Bx^2e^{-b\\sqrt{\\log x}}$. A difference quotient of $S$ over a short interval recovers $M$, because $M$ changes by at most $1$ per integer.\n\n**Steps.**\n1. *Unsmoothing.* For $x,h\\ge0$, split $\\{1\\le n\\le x+h\\}$ into $n\\le x$ and $x<n\\le x+h$. This gives\n$$S(x+h)-S(x)=h\\,M(x)+\\sum_{x<n\\le x+h}\\mu(n)(x+h-n).$$\nThe last sum has at most $h+1$ terms, each of absolute value at most $h$. Hence $h|M(x)|\\le|S(x+h)|+|S(x)|+h(h+1)$.\n2. *Choice of $h$.* Put $u=\\sqrt{\\log x}$, $E=e^{-bu/2}\\le1$ and $h=xE\\le x$. Since $x+h\\le2x$ and $\\log(x+h)\\ge\\log x$, we get $|S(x+h)|\\le4Bx^2E^2$ and $|S(x)|\\le Bx^2E^2$. Dividing by $h$ gives $|M(x)|\\le5BxE+xE+1$.\n3. *The constant term.* $xE=e^{u^2-bu/2}\\ge e^{-b^2/16}$, so $1\\le e^{b^2/16}xE$. Therefore $|M(x)|\\le(5B+1+e^{b^2/16})\\,x\\,e^{-(b/2)\\sqrt{\\log x}}$, which is the claim with $c=b/2$.\n\n**Credit.** The bound $M(x)=O(x\\exp(-c\\sqrt{\\log x}))$ is classical. It comes from de la Vallée Poussin's zero-free region, and Landau proved it for the Möbius function. Here it is derived from the lemma `LarsenShiftedCarmichael.p246o_riesz_bound`, which rests on `p246o_zeta_inv`, `p246o_perron` and `p246o_rect` and, through them, on the platform theorems `SWPort.Davenport.zeta_zero_free_region` and `SWPort.Davenport.logDeriv_LFunction_region_bound` by dbenbenn. The result is a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`, from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246o_mobius_bound",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "58c9a04c-426b-4d0b-a00f-2952224433c2",
+ "theorem_id": "88259c82-af12-5eed-84f6-e62d9c70c91c",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T10:34:26.345738+00:00",
+ "updated_at": "2026-12-31T13:14:03.270746+00:00",
+ "accepted_at": "2026-12-30T10:37:09.894289+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $r_1+2r_2=n$, $\\sigma\\in\\mathbb R\\setminus\\mathbb Z$ with $\\sigma+m>0$, $s=\\sigma+it$, $\\gamma=\\Gamma_{\\mathbb R}^{r_1}\\Gamma_{\\mathbb C}^{r_2}$,\n$$f(t)=\\frac{\\gamma(1-s)}{\\gamma(s)\\prod_{j<k}(s+j)},\\quad L(t)=n\\log2\\pi-n\\psi(s+m)+r_1\\frac\\pi2\\frac{\\sin\\frac{\\pi s}2}{\\cos\\frac{\\pi s}2}-r_2\\pi\\frac{\\cos\\pi s}{\\sin\\pi s}+n\\sum_{j<m}\\frac1{s+j}-\\sum_{j<k}\\frac1{s+j}.$$\nThen $f'(t)=f(t)\\,iL(t)$ for all real $t$, and $t\\mapsto f(t)\\,iL(t)$ is continuous.\n\n**Steps.**\n1. By the reflection identity (`p246t_refl`, applicable since $s$ is never an integer), $f(t)=\\Phi(\\sigma+it)$ with\n$\\Phi(z)=e^{cz}Q(z)^n\\,\\Gamma(z+m)^{-n}(2\\cos\\frac{\\pi z}2)^{-r_1}(2\\sin\\pi z)^{-r_2}P(z)^{-1}$, $c=n\\log2\\pi$, $Q=\\prod_{j<m}(z+j)$, $P=\\prod_{j<k}(z+j)$.\n2. Each factor $u$ has $u'=u\\lambda$ with an explicit $\\lambda$: $c$ for the exponential; $\\sum1/(z+j)$ for the products; $\\psi(z+m)$ for $\\Gamma(z+m)$ (since $\\psi=\\Gamma'/\\Gamma$ and $\\mathrm{Re}(z+m)>0$); $-\\frac\\pi2\\tan\\frac{\\pi z}2$ and $\\pi\\cot\\pi z$ for the trigonometric factors. Products, powers and inverses add, multiply and negate these, so $\\Phi'=\\Phi\\cdot L$ on the line, and $\\frac d{dt}=i\\frac d{dz}$.\n3. Continuity: $\\Gamma$ is holomorphic on $\\mathrm{Re}\\,z>0$, so $\\Gamma'$ is continuous there and $\\psi=\\Gamma'/\\Gamma$ is continuous along $t\\mapsto s+m$; all other denominators are nonzero on the line.\n\n**Credit.** The logarithmic derivative of the gamma factor of Hecke's functional equation, as used in Landau's method (Landau; Sunley; E. S. Lee, arXiv:2203.00389v2); Euler's reflection formula and the digamma function from Mathlib. It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_stirmu`, toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246t_lineder",
+ "has_solution": true
+}

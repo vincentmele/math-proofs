@@ -1,0 +1,9 @@
+[0;31m  ***   Warning: new maximum stack size = 2000003072 (1907.352 Mbytes).[0m
+[0;31m  ***   Warning: increasing stack size to 16000000.[0m
+necessity: pairs (n, m) with n mod m incompatible, m <= 1000: 0
+classes 2<=m<=1000: C1 132871, C2 6830, C3 4043, reduced 304191, contains listed LC 27289, other compatible (need a witness) 25275
+incompatible classes containing a listed number: 0
+witnesses claimed: 25275; invalid: 0; odd order: 25275; square: 25275
+classes needing a witness and not covered by a claimed one: 0
+control (must fail): witnesses transplanted to an incompatible class of the same modulus, rejected: 17424 of 17424
+informative: witnesses shifted to r+1 (compatible, non-reduced) still odd-order witnesses: 8 of 478

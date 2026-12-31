@@ -1,0 +1,20 @@
+{
+ "theorem_id": "4b9a7b0b-0d50-5aad-9c52-13bb9c2dbc89",
+ "theorem_name": "LarsenShiftedCarmichael.p246j_sqmult_a",
+ "theorem_title": "A square multiplier for $(-1,-s^2)$: one prime, by Dirichlet's theorem",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246j_sqmult_a (s : ℤ) (hs : Odd s) : ∃ P : ℕ, P.Prime ∧ SquareMultiplier (-1) (-s ^ 2) P := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Throughout, $E=\\{-s^2,\\,-3s^2: s \\text{ odd}\\}$; for an integer $a\\in\\{1,-1\\}$, an odd integer $b$ and a positive odd squarefree integer $P$, let $\\lambda_a(P)=\\operatorname{lcm}\\{r-a: r\\mid P \\text{ prime}\\}$ (with $\\lambda_a(1)=2$) and $M_P=\\lambda_a(P)/2$. $P$ is a *square multiplier* for $(a,b)$ if: (i) every prime $r\\mid P$ satisfies $r\\nmid b$ and $r\\equiv a+2\\pmod 4$; (ii) $\\gcd(M_P,bP)=1$; (iii) $bP^{-1}$ is a square in $\\mathbb Z/M_P\\mathbb Z$; (iv) $bP\\notin E$. **Statement.** For every odd integer $s$ there is a prime $P$ that is a square multiplier for $(a,b)=(-1,-s^2)$. The idea: take a prime $P\\equiv1\\pmod{4|s|}$; then $M_P=(P+1)/2\\equiv1\\pmod{|s|}$ is odd and prime to $s$, $P\\equiv-1\\pmod{M_P}$, so $bP^{-1}\\equiv s^2$ modulo $M_P$.",
+ "created_at": "2026-12-30T18:14:35.549122+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelSq",
+ "source": "V. Mele, Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.square_multiplier_E`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

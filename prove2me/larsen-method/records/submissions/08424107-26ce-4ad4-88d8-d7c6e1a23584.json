@@ -1,0 +1,15 @@
+{
+ "id": "08424107-26ce-4ad4-88d8-d7c6e1a23584",
+ "theorem_id": "9480a400-ad98-58c6-8c4a-cadb20d1e256",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T18:38:41.937503+00:00",
+ "updated_at": "2026-12-31T13:12:11.180554+00:00",
+ "accepted_at": "2026-12-29T18:39:44.441001+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** There are $T_0,Y_0$ such that for $T\\ge T_0$, $a\\in\\{1,-1\\}$, $N\\ge1$, $c$ with $\\gcd(c,N)=\\gcd(c-a,N)=1$ and $y\\ge Y_0$ with all prime factors of $N$ in $[y^{1/100},y]$: for every $\\varepsilon>0$ and all large $n$, at least $n^{1-\\varepsilon}$ primes $p\\in[n,2n)$, $p\\equiv c\\ (N)$, have $(p-a)/2$ free of prime factors $\\equiv1\\pmod{2^T}$ and with least prime factor $\\ge n^{1/100}$.\n\n**Idea and steps.** By `p246p_lower` at least $c_1n/(\\varphi(N)\\log^2n)$ primes have $P^-((p-a)/2)\\ge n^{1/100}$; by `p246p_bad` at most $C_22^{-T}n/(N\\log^2n)\\le C_22^{-T}n/(\\varphi(N)\\log^2n)$ of them have a prime factor $\\equiv1\\pmod{2^T}$. Choose $T_0$ with $C_22^{-T_0}\\le c_1/2$; the rest number at least $(c_1/2)n/(\\varphi(N)\\log^2n)\\ge n^{1-\\varepsilon}$ for large $n$, since $\\log^2n=o(n^\\varepsilon)$. The constants $c_1,C_2$ do not depend on $N$, which is why $T_0$ is uniform.\n\n**Credit.** The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions* (arXiv:2504.09056v2, Lemma 18), as adapted in V. Mele, *Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, where this estimate enters the proof of the sieve counts of Proposition 5.5 (Larsen's Lemma 18 with the shift). Platform theorems used: `LarsenShiftedCarmichael.p246p_lower`, `LarsenShiftedCarmichael.p246p_bad`. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246p_heart",
+ "has_solution": true
+}

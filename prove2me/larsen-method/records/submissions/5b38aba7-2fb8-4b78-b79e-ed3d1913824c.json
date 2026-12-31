@@ -1,0 +1,15 @@
+{
+ "id": "5b38aba7-2fb8-4b78-b79e-ed3d1913824c",
+ "theorem_id": "2219dcdd-27f4-56a1-beea-41a1b9283923",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:15:57.517451+00:00",
+ "updated_at": "2026-12-31T13:14:07.14348+00:00",
+ "accepted_at": "2026-12-29T23:17:35.173666+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $v\\ne1$ be a squarefree integer and $W\\ge1$ with $8v\\mid W$. Then\n$$\\sum_{0\\le a<W,\\ (a,W)=1}\\Bigl(\\frac va\\Bigr)=0 .$$\n\n**Idea.** On odd $a$ the Jacobi symbol $(v/a)$ depends only on $a$ modulo $4|v|$, which divides $W$, and it is multiplicative in $a$; so it is a character of $(\\mathbb Z/W\\mathbb Z)^\\times$. It is not trivial, and the sum of a non-trivial character vanishes.\n\n**Steps.**\n1. An odd $g$ with $(v/g)=-1$. If $|v|$ has an odd prime factor $p$, write $v=pu$ with $p\\nmid u$, take a non-residue $n_0$ modulo $p$ and, by the Chinese remainder theorem, $g\\equiv1\\pmod{4|u|}$, $g\\equiv n_0\\pmod p$. Then $(u/g)=(u/1)=1$ by periodicity, and $(p/g)=(g/p)=(n_0/p)=-1$ by reciprocity ($g\\equiv1\\bmod4$). Otherwise $v\\in\\{-1,2,-2\\}$, and $g=3,3,5$ work.\n2. By Dirichlet's theorem there is a prime $p>W$ with $p\\equiv g\\pmod{4|v|}$; then $(v/p)=-1$ and $g':=p\\bmod W$ is a reduced residue with $(v/g')=-1$.\n3. $a\\mapsto ag'\\bmod W$ permutes the reduced residues below $W$ (its inverse is multiplication by an inverse of $g'$), and $(v/(ag'\\bmod W))=(v/a)(v/g')=-(v/a)$. So the sum equals its negative.\n\n**Credit.** This is part of the proof of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). That lemma replaces the large-sieve step of Larsen's Lemma 18 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 50) by H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1), at the level of distribution given by the Bombieri--Vinogradov theorem, and removes the survivors with two large prime factors by the upper bound for prime pairs of H. Halberstam and H.-E. Richert (*Sieve Methods*, Theorem 3.12). The construction of the non-residue class is the usual one for the Kronecker character of $\\mathbb Q(\\sqrt v)$; Mathlib supplies quadratic reciprocity for Jacobi symbols and Dirichlet's theorem. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246s_jacobi_sum",
+ "has_solution": true
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "770790ba-b26c-5d04-a27a-ec30091996f4",
+ "theorem_name": "LarsenShiftedCarmichael.p246j_square_count",
+ "theorem_title": "Few primes $p$ have $(p+1)/2$ divisible by the square of a large prime: $\\#\\{p\\le x:\\ \\ell^2\\mid(p+1)/2,\\ \\ell\\ge z\\}\\le (x+1)/z$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246j_square_count (x z : ℝ) (hx : 0 ≤ x) (hz : 1 ≤ z) :\n    ({p : ℕ | p.Prime ∧ (p : ℝ) ≤ x ∧ ∃ ℓ : ℕ, ℓ.Prime ∧ z ≤ (ℓ : ℝ) ∧ ℓ ^ 2 ∣ (p + 1) / 2}.ncard : ℝ) ≤\n      (x + 1) / z := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For real $x\\ge0$ and $z\\ge1$, the number of primes $p\\le x$ such that $\\ell^2\\mid(p+1)/2$ for some prime $\\ell\\ge z$ is at most $(x+1)/z$. The map $p\\mapsto(p+1)/2$ is injective on primes, with values $n\\le(x+1)/2$, and $\\sum_{\\ell\\ge z}\\frac{(x+1)/2}{\\ell^2}\\le(x+1)/z$.",
+ "created_at": "2026-12-30T18:04:13.364433+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_5_split_minus`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

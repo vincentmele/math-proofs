@@ -1,0 +1,21 @@
+{
+ "theorem_id": "af980b77-0f20-527d-8443-ab4016a13ee9",
+ "theorem_name": "LarsenShiftedCarmichael.prop_9_2_even_target",
+ "theorem_title": "Proposition 9.2: Larsen's Proposition 4 at the targets $w\\in\\{0,2\\}$, for every $\\ell_0$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem prop_9_2_even_target (ℓ₀ : ℕ) (hℓ₀ : 0 < ℓ₀) (w : ℕ) (hw : w = 0 ∨ w = 2) :\n    ∃ l₀ : ℕ, ∀ (Q₁ Q₂ P : Finset ℕ),\n      (∀ q ∈ Q₁ ∪ Q₂, q.Prime ∧ Odd ((q - 1) / 2) ∧ Nat.Coprime ((q - 1) / 2) ℓ₀) →\n      Disjoint Q₁ Q₂ → (∀ q₁ ∈ Q₁, ∀ q₂ ∈ Q₂, Nat.Coprime ((q₁ - 1) / 2) ((q₂ - 1) / 2)) →\n      l₀ ≤ carLam (∏ q ∈ Q₁ ∪ Q₂, q) →\n      Real.log ((∏ q ∈ Q₁ ∪ Q₂, q : ℕ) : ℝ) ≤ (carLam (∏ q ∈ Q₁ ∪ Q₂, q) : ℝ) / (4 * ℓ₀) →\n      P.card = carLam (∏ q ∈ Q₁ ∪ Q₂, q) ^ 10 → (∀ p ∈ P, p.Prime ∧ Nat.Coprime p (∏ q ∈ Q₁ ∪ Q₂, q)) →\n      (∀ χ : DirichletCharacter ℂ (∏ q ∈ Q₂, q), χ ≠ 1 → Odd (orderOf χ) →\n          (((P.filter fun p : ℕ => χ (p : ZMod (∏ q ∈ Q₂, q)) = 1).card : ℕ) : ℝ) ≤ (P.card : ℝ) / 2) →\n      ∀ sq : ℕ, IsSquare (sq : ZMod (∏ q ∈ Q₂, q)) → Nat.Coprime sq (∏ q ∈ Q₂, q) →\n        (2 : ℝ) ^ P.card / (2 * (ℓ₀ : ℝ) ^ 2 * (Nat.totient (∏ q ∈ Q₂, q) : ℝ) *\n            (P.card : ℝ) ^ (carLam (∏ q ∈ Q₁ ∪ Q₂, q) ^ 2)) ≤\n          (((P.powerset.filter fun S => S.card ≡ w [MOD ℓ₀] ∧ (∏ p ∈ S, p) ≡ 1 [MOD ∏ q ∈ Q₁, q] ∧\n              (∏ p ∈ S, p) ≡ sq [MOD ∏ q ∈ Q₂, q]).card : ℕ) : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $\\ell_0\\ge1$ and $w\\in\\{0,2\\}$. In the setting of Larsen's Proposition 4 (Fact F10), with $J=\\lambda(L)^{10}$ and Larsen's choice of the primes $p_1,\\dots,p_J$, for $y$ large and every quadratic residue $\\square$ modulo $L_2$ there are at least $$\\frac{2^J}{2\\ell_0^2\\,\\varphi(L_2)\\,J^{\\lambda(L)^2}}$$ divisors $\\Pi$ of $p_1\\cdots p_J$ with $\\Pi\\equiv1\\pmod{L_1}$, $\\Pi\\equiv\\square\\pmod{L_2}$ and $\\omega(\\Pi)\\equiv w\\pmod{\\ell_0}$; the same with the indices exchanged.\n\n**Formalization Note** An abstract form. $L_1,L_2$ are products of disjoint sets of primes $q$ with $(q-1)/2$ odd and prime to $\\ell_0$, and with $(q_1-1)/2$, $(q_2-1)/2$ coprime across the two sets; \"for $y$ large\" is replaced by $\\lambda(L)\\ge l_0(\\ell_0,w)$ and $\\log L\\le\\lambda(L)/(4\\ell_0)$, which hold in Larsen's setting ($\\log L\\le y\\log y$, $\\log\\lambda(L)\\ge y^\\theta(\\log y)^{-\\kappa-1}$); Larsen's choice of the primes is the hypothesis that for every non-trivial character of odd order modulo $L_2$ at most half of the primes lie in its kernel; the symmetric case is the same statement with the sets exchanged.",
+ "created_at": "2026-12-29T18:22:21.248816+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Proposition 9.2 (proof in Section 9.1).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

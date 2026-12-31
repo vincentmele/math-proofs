@@ -1,0 +1,1 @@
+selftest: jacobi mismatches vs math/big over 1001 x 500 pairs: 0; control (2/n) != 1 for 250 odd n <= 999 (must be > 0)

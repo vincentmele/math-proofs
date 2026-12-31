@@ -1,0 +1,15 @@
+{
+ "id": "39325e4c-28e9-4187-99af-624e683682cd",
+ "theorem_id": "2b0bec1b-9b40-507e-bf42-5dd5ec45d88a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:50:46.577962+00:00",
+ "updated_at": "2026-12-31T13:13:15.262627+00:00",
+ "accepted_at": "2026-12-29T17:51:34.427023+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $y,z>0$ with $y<2(z/2)^7$, $G$ a finite set of primes $p\\ge z/2$, $T_p$ ($p\\in G$) finite sets of positive integers, and $W$ a finite set of integers $q\\le y$ containing every $2pk+1$ with $p\\in G$, $k\\in T_p$. Then $\\sum_{p\\in G}|T_p|\\le6|W|$.\n\n**Idea.** Count pairs $(p,k)$ by their image $q=2pk+1$. The fibre over $q$ is determined by the prime $p$, which divides $m=(q-1)/2$; and $m\\le y/2<(z/2)^7$ has at most six prime divisors $\\ge z/2$.\n\n**Steps.**\n1. The pairs form the finset `G.sigma T` of cardinality $\\sum|T_p|$; the map $(p,k)\\mapsto2pk+1$ lands in $W$.\n2. In a fibre, $pk=m$ with $m>0$, so $k=m/p$ is determined by $p$: the projection to $p$ is injective on the fibre, with image in $\\{p\\in G:p\\mid m\\}$.\n3. If seven such primes divided $m$, their product (which divides $m$) would be $\\ge(z/2)^7>y/2\\ge m$, a contradiction. So each fibre has at most six elements, and `Finset.card_le_mul_card_image_of_maps_to` gives the bound.\n\n**Credit.** This is the remark \"each $q$ arises from at most six pairs\" in the proof of Lemma 7 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as quoted in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 3.2 (the replacement of Lemma 7 of Larsen's paper). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246m_fiber",
+ "has_solution": true
+}

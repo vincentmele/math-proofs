@@ -1,0 +1,15 @@
+{
+ "id": "00071239-3e6b-4c58-9d2f-e79c35b8598a",
+ "theorem_id": "cc6b57f3-018c-5c2f-b585-9182e2de5e1b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:22:40.512217+00:00",
+ "updated_at": "2026-12-31T13:02:01.59176+00:00",
+ "accepted_at": "2026-12-28T01:23:34.06548+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $m\\ge1$, $p_0>\\max(m,3)$ a prime with $p_0\\equiv r\\pmod m$, $q_0=\\operatorname{lcm}(4,m,p_0+1)$. If $N\\ne1$ is squarefree and prime to $2p_0q_0$, $\\omega(N)$ is even, and every prime $p\\mid N$ has\n$p\\equiv1\\pmod{q_0}$ and $p+1\\mid p_0N+1$, then $p_0N$ is a Lucas--Carmichael number (squarefree composite with $p+1\\mid n+1$ for all $p\\mid n$; in the bundle, `IsABCarmichael (-1) (-1)`) and $p_0N\\equiv r\\pmod m$.\n\n**Idea.** Every prime of $N$ is $\\equiv1\\pmod{q_0}$, so $N\\equiv1\\pmod{q_0}$. Then $p_0+1\\mid q_0\\mid N-1$ gives $p_0+1\\mid p_0N+1=p_0(N-1)+(p_0+1)$, and $m\\mid q_0\\mid N-1$ gives $p_0N\\equiv r\\pmod m$.\n\n**Steps.** As for the Carmichael case: $N\\equiv1^{\\omega(N)}=1$ in $\\mathbb Z/q_0$; $\\omega(N)\\ge2$ so $p_0N$ is composite; squarefree since $p_0\\nmid N$; the divisibilities for $p\\mid N$ are hypotheses and the one for $p_0$ is\n$p_0+1\\mid N-1$; the residue is as above. The statement was also checked on an explicit instance ($m=4$, $r=3$, $p_0=7$, $N$ a product of 16 primes) by a separate computation.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), the proof of Theorem 1.6 (b) (Section 5, the paragraph on reduced residue classes). The method, and every result of Larsen that the manuscript's Proposition 4.1 builds on, is D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; this step uses none of his results directly. The auxiliary prime $p_0\\equiv r\\pmod m$ is Larsen's device (his Section 9). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lucas_carmichael_class_step",
+ "has_solution": true
+}

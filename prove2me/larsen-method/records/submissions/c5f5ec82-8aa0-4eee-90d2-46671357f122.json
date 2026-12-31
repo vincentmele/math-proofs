@@ -1,0 +1,15 @@
+{
+ "id": "c5f5ec82-8aa0-4eee-90d2-46671357f122",
+ "theorem_id": "8f55d354-ba48-5580-a2ca-c103ee94085b",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T08:43:03.480212+00:00",
+ "updated_at": "2026-12-31T13:17:55.106459+00:00",
+ "accepted_at": "2026-12-30T08:44:03.617799+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $K$ have degree $n\\ge2$ and discriminant $\\Delta$, $\\nu=\\frac12-\\frac1{2n}$, $G(s)=\\gamma(1-s)/(\\gamma(s)s\\cdots(s+n))$ and $H(s)=\\gamma(1-s)/(\\gamma(s)s)$, and for $w,z>0$ let $\\Xi(s)=\\sum_{l=0}^n(-1)^{n-l}\\binom nl(w+lz)^{s+n}$. If $|\\int_{-T}^{T}e^{i\\lambda t}H(\\nu+it)\\,dt|\\le A$ for all real $\\lambda$ and $T$, then for every $T$\n$$\\Big|\\int_{-T}^{T}\\Xi(\\nu+it)|\\Delta|^{1/2-\\nu-it}G(\\nu+it)\\,dt\\Big|\\le A\\,z^n(w+nz)^\\nu|\\Delta|^{\\frac1{2n}}.$$\n\n**Idea.** Write the $n$-th difference of $u^{s+n}$ as $(s+1)\\cdots(s+n)$ times an $n$-fold average of $u^s$ over $[0,z]$. The polynomial cancels against $G$ and leaves $H$. Exchange the averages with the $t$-integral and apply the hypothesis to each inner integral.\n\n**Steps.**\n1. *Differences as averages.* Let $f_b(u)=u^b$ for $u\\ge w$. The fundamental theorem of calculus gives $\\Delta_zf_b(v)=\\int_0^zb\\,f_{b-1}(v+x)\\,dx$. Differences commute with averaging, so by induction\n   $$\\Delta_z^kf_b(u)=\\prod_{j<k}(b-j)\\,J_k(b-k,u),\\qquad J_0(a,u)=u^a,\\quad J_{k+1}(a,u)=\\int_0^zJ_k(a,u+x)\\,dx.$$\n2. *Cancellation.* With $b=s+n$, $\\Xi(s)=\\Delta_z^nf_{s+n}(w)=(s+1)\\cdots(s+n)J_n(s,w)$. On the line, $(s+1)\\cdots(s+n)G(s)=H(s)$.\n3. *Induction on the averages.* $|\\int_{-T}^{T}J_k(s,u)|\\Delta|^{1/2-s}H(s)\\,dt|\\le A z^k(u+kz)^\\nu|\\Delta|^{1/2-\\nu}$ for $u\\ge w$.\n   - For $k=0$: $u^{s}|\\Delta|^{1/2-s}=u^\\nu|\\Delta|^{1/2-\\nu}e^{it\\log(u/|\\Delta|)}$, so this is the hypothesis with $\\lambda=\\log(u/|\\Delta|)$.\n   - Step: the integrand is jointly continuous, so the $t$- and $x$-integrals can be exchanged. Then apply the case $k$ at $u+x$ and use $(u+x+kz)^\\nu\\le(u+(k+1)z)^\\nu$.\n4. *Conclusion.* Take $k=n$ and $u=w$, and use $\\frac12-\\nu=\\frac1{2n}$.\n\n**Credit.** This is the second kernel estimate in Landau's method for the ideal count (Landau, Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale; Sunley; E. S. Lee, *On the number of integral ideals in a number field*, J. Math. Anal. Appl. 517 (2023), arXiv:2203.00389v2, Lemma 3.4). It is a lemma in the proof of `LarsenShiftedCarmichael.p246i_knu`, toward `LarsenShiftedCarmichael.p246n_hsl` in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246i_nubound",
+ "has_solution": true
+}

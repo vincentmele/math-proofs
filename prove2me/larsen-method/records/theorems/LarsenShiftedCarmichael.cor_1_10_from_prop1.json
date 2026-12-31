@@ -1,0 +1,21 @@
+{
+ "theorem_id": "4813a395-fc7b-5374-809f-87890ac6212a",
+ "theorem_name": "LarsenShiftedCarmichael.cor_1_10_from_prop1",
+ "theorem_title": "Corollary 1.10 from Theorem 1.5 (the reduction)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem cor_1_10_from_prop1 (h15 : Prop1Holds (1 / 108)) :\n    (∀ (m : ℕ), 0 < m → ∀ (r : ℤ), (∃ n₁ : ℕ, ABCarmichael.IsABCarmichael 1 1 n₁ ∧ (n₁ : ℤ) ≡ r [ZMOD m]) →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) < (carmichaelCountAP r m x : ℝ)) ∧\n    (∀ (d n₁ : ℕ), 0 < d → ABCarmichael.IsABCarmichael 1 1 n₁ → d ∣ n₁ →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) < (carmichaelCountAP 0 d x : ℝ)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Assume Theorem 1.5 with the exponent $1/108$. Then for every progression $r\\bmod m$ ($m\\ge1$) that contains a Carmichael number and every $\\varepsilon>0$ there are more than $$x^{1/108-\\varepsilon}$$ Carmichael numbers $n\\le x$ with $n\\equiv r\\pmod m$, for every large $x$; in particular every positive divisor of a Carmichael number divides more than $x^{1/108-\\varepsilon}$ Carmichael numbers up to $x$, for every large $x$.\n\n**Formalization Note** The hypothesis `Prop1Holds (1/108)` (bundle V3) is the statement of the mission's `thm_1_5`, quantified over all its parameters. Two conjuncts: the first for every $m\\ge1$ and every integer $r$; the second, for a positive divisor $d$ of a Carmichael number, counts the Carmichael numbers $n\\le x$ with $n\\equiv0\\pmod d$.",
+ "created_at": "2026-12-29T18:28:50.981341+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Corollary 1.10, and its proof (Section 9.4).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

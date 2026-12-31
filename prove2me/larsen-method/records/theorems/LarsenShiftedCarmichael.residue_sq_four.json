@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3e862f75-8083-550a-bd93-1721e1d87d0d",
+ "theorem_name": "LarsenShiftedCarmichael.residue_sq_four",
+ "theorem_title": "Remark 9.14: if $bP^{-1}$ is a square modulo $M_P$ and does not have odd order, every root $a_0$ has $4\\mid\\ell_0$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem residue_sq_four (a b : ℤ) (P : ℕ) (hM : 0 < multModulus a P) (a₀ : ℤ)\n    (ha₀ : (a₀ : ZMod (multModulus a P)) ^ 2 =\n      (b : ZMod (multModulus a P)) * ((P : ZMod (multModulus a P)))⁻¹)\n    (hodd : ¬ Odd (orderOf ((b : ZMod (multModulus a P)) * ((P : ZMod (multModulus a P)))⁻¹))) :\n    4 ∣ Nat.lcm 2 (orderOf (a₀ : ZMod (4 * multModulus a P))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a,b\\in\\mathbb Z$, $P\\in\\mathbb N$, $M=M_P=\\lfloor\\lambda_a(P)/2\\rfloor$, and assume $M\\ge1$. Let $a_0$ be an integer with $a_0^2\\equiv bP^{-1}\\pmod M$. If $bP^{-1}$ does not have odd multiplicative order modulo $M$, then $4$ divides $$\\ell_0:=\\operatorname{lcm}\\bigl(2,\\operatorname{ord}_{4M}(a_0)\\bigr).$$ For a square multiplier $P$ (Definition 9.12) and the roots $a_0$ of Lemma 9.13 this is Remark 9.14: the order of $a_0$ modulo $M$ is even, so it equals $2\\operatorname{ord}_M(bP^{-1})$; this number is divisible by $4$ and divides $\\operatorname{ord}_{4M}(a_0)$.\n\n**Formalization Note** $M_P$ is `multModulus a P`; $bP^{-1}$ is computed in `ZMod M` with Mathlib's inverse there. The orders are `orderOf` in `ZMod M` and `ZMod (4 * M)`, which is $0$ for a non-unit: the hypothesis then also holds when $bP^{-1}$ is a non-unit, and the conclusion holds trivially when $a_0$ is a non-unit modulo $4M$ ($\\operatorname{lcm}(2,0)=0$); both cases are covered. The Lean form assumes nothing about $P$ or $a_0$ beyond $a_0^2=bP^{-1}$ in `ZMod M`, so it covers every root of Lemma 9.13.",
+ "created_at": "2026-12-30T22:21:42.409488+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: Remark 9.14 (Section 9.5, every odd $b$).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

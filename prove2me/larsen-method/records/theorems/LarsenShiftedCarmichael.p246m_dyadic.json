@@ -1,0 +1,20 @@
+{
+ "theorem_id": "6edd2dd7-5235-53fd-a63e-d1696d95a758",
+ "theorem_name": "LarsenShiftedCarmichael.p246m_dyadic",
+ "theorem_title": "Primes in a dyadic interval",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246m_dyadic :\n    ∃ c z₀ : ℝ, 0 < c ∧ ∀ z : ℝ, z₀ ≤ z →\n      c * z / Real.log z ≤ ({p : ℕ | p.Prime ∧ z / 2 ≤ (p : ℝ) ∧ (p : ℝ) ≤ z}.ncard : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Primes in a dyadic interval.** There are constants $c>0$ and $z_0$ such that for every real $z\\ge z_0$ the number of primes $p$ with $z/2\\le p\\le z$ is at least $c\\,z/\\log z$. (Deduced from the prime number theorem with a logarithmic power saving, in the form $|\\pi(w)-\\mathrm{li}(w)|\\ll w/\\log^2 w$ at $w=z$ and $w=z/2$, together with $\\mathrm{li}(z)-\\mathrm{li}(z/2)\\ge (z/2)/\\log z$.)",
+ "created_at": "2026-12-29T17:45:28.438769+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_3_2_moduli`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

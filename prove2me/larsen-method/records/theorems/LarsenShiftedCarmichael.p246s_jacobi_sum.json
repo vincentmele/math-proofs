@@ -1,0 +1,20 @@
+{
+ "theorem_id": "2219dcdd-27f4-56a1-beea-41a1b9283923",
+ "theorem_name": "LarsenShiftedCarmichael.p246s_jacobi_sum",
+ "theorem_title": "Half of the reduced classes modulo $W$ have $(v/a)=1$: $\\sum_{a<W,\\,(a,W)=1}(v/a)=0$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246s_jacobi_sum (v : ℤ) (hv : Squarefree v) (hv1 : v ≠ 1) (W : ℕ) (hW : 0 < W) (hWv : 8 * v ∣ (W : ℤ)) :\n    ∑ a ∈ (Finset.range W).filter (fun a => Nat.Coprime a W), jacobiSym v a = 0 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $v\\ne1$ be a squarefree integer and $W$ a positive integer divisible by $8v$. Then the Jacobi symbol $a\\mapsto(v/a)$, summed over the reduced residues $0\\le a<W$, is $0$. The symbol is a character modulo $W$ on odd $a$ (it depends on $a$ modulo $4|v|$), and it is not trivial: by reciprocity and the Chinese remainder theorem there is an odd $g$ with $(v/g)=-1$, and by Dirichlet's theorem a prime $p>W$, $p\\equiv g\\pmod{4|v|}$; multiplication by $p\\bmod W$ permutes the reduced residues and changes the sign of every term.",
+ "created_at": "2026-12-29T23:10:31.634747+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.lemma_9_5_split`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

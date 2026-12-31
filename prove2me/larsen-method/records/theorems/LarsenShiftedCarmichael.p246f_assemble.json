@@ -1,0 +1,20 @@
+{
+ "theorem_id": "8924baf0-98d1-54dd-a506-7830051c0072",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_assemble",
+ "theorem_title": "Seeds from the four pieces of the construction",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246f_assemble (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : b ≠ 0) (m q₀ : ℕ) (hm : 0 < m) (hq₀ : 0 < q₀)\n    (a₀ : ℤ) (ℓ₀ : ℕ) (hpar : a = -1 → Even ℓ₀)\n    (L₁ L₂ k₁ k₂ τ : ℕ) (hk₁ : Nat.Coprime k₁ L₁) (hk₂ : Nat.Coprime k₂ L₂)\n    (hτ₁ : (m : ℤ) * τ ≡ b [ZMOD ((k₁ * L₁ : ℕ) : ℤ)]) (hτ₂ : (m : ℤ) * τ ≡ b [ZMOD ((k₂ * L₂ : ℕ) : ℤ)])\n    (C₁ C₂ : Finset ℕ) (hC : Disjoint C₁ C₂)\n    (hC₁ : ∀ p ∈ C₁, p.Prime ∧ b.natAbs < p ∧ m < p ∧ q₀ < p ∧ 2 < p ∧ (p : ℤ) ≡ a₀ [ZMOD q₀] ∧\n      ∃ d : ℕ, d ∣ L₁ ∧ (p : ℤ) = d * k₁ + a)\n    (hC₂ : ∀ p ∈ C₂, p.Prime ∧ b.natAbs < p ∧ m < p ∧ q₀ < p ∧ 2 < p ∧ (p : ℤ) ≡ a₀ [ZMOD q₀] ∧\n      ∃ d : ℕ, d ∣ L₂ ∧ (p : ℤ) = d * k₂ + a)\n    (A₁ A₂ : Finset ℕ) (hA₁ : A₁ ⊆ C₁) (hA₂ : A₂ ⊆ C₂)\n    (hA₁L : (∏ p ∈ A₁, p) ≡ 1 [MOD L₁] ∧ (∏ p ∈ A₁, p) ≡ τ [MOD L₂] ∧ A₁.card ≡ 2 [MOD ℓ₀])\n    (hA₂L : (∏ p ∈ A₂, p) ≡ τ [MOD L₁] ∧ (∏ p ∈ A₂, p) ≡ 1 [MOD L₂] ∧ A₂.card ≡ 0 [MOD ℓ₀])\n    (Z₁ Z₂ : Finset (Finset ℕ))\n    (hZ₁ : ∀ T ∈ Z₁, T ⊆ C₁ \\ A₁ ∧ (∏ p ∈ T, p) ≡ 1 [MOD L₁ * L₂] ∧\n      (∏ p ∈ A₁, p) * (∏ p ∈ T, p) ≡ τ [MOD k₂] ∧ T.card ≡ 0 [MOD ℓ₀])\n    (hZ₂ : ∀ T ∈ Z₂, T ⊆ C₂ \\ A₂ ∧ (∏ p ∈ T, p) ≡ 1 [MOD L₁ * L₂] ∧\n      (∏ p ∈ A₂, p) * (∏ p ∈ T, p) ≡ τ [MOD k₁] ∧ T.card ≡ 0 [MOD ℓ₀])\n    (X : ℝ) (hX : ∀ T₁ ∈ Z₁, ∀ T₂ ∈ Z₂, ((∏ p ∈ A₁ ∪ A₂ ∪ T₁ ∪ T₂, p : ℕ) : ℝ) ≤ X) :\n    ((Z₁.card * Z₂.card : ℕ) : ℝ) ≤ (seedCount a b m q₀ a₀ ℓ₀ X : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Seeds from four pieces.** Let $a\\in\\{1,-1\\}$, $b\\ne0$, $m,q_0>0$, $a_0\\in\\mathbb Z$, $\\ell_0\\ge0$ with $\\ell_0$ even if $a=-1$. Let $L_1,L_2,k_1,k_2,\\tau$ be natural numbers with $(k_1,L_1)=(k_2,L_2)=1$ and $m\\tau\\equiv b$ modulo $k_1L_1$ and modulo $k_2L_2$. Let $C_1,C_2$ be disjoint finite sets of primes $p>\\max(|b|,m,q_0,2)$ with $p\\equiv a_0\\pmod{q_0}$, every $p\\in C_j$ of the form $p=dk_j+a$ with $d\\mid L_j$. Let $A_1\\subseteq C_1$, $A_2\\subseteq C_2$ with $\\prod A_1\\equiv1\\ (L_1)$, $\\prod A_1\\equiv\\tau\\ (L_2)$, $|A_1|\\equiv2\\ (\\ell_0)$, and $\\prod A_2\\equiv\\tau\\ (L_1)$, $\\prod A_2\\equiv1\\ (L_2)$, $|A_2|\\equiv0\\ (\\ell_0)$. Let $Z_1$ be a family of subsets $T\\subseteq C_1\\setminus A_1$ with $\\prod T\\equiv1\\ (L_1L_2)$, $\\prod A_1\\prod T\\equiv\\tau\\ (k_2)$, $|T|\\equiv0\\ (\\ell_0)$, and $Z_2$ likewise with $C_2,A_2,k_1$. If every product $\\prod(A_1\\cup A_2\\cup T_1\\cup T_2)$ with $T_i\\in Z_i$ is at most $X$, then $|Z_1|\\,|Z_2|$ is at most the number of seeds $N\\le X$ of Proposition 4.1 (`seedCount a b m q₀ a₀ ℓ₀ X`): squarefree $N\\le X$ prime to $2|b|mq_0$ with $\\omega(N)\\equiv2\\ (\\ell_0)$ and $p\\equiv a_0\\ (q_0)$, $p-a\\mid mN-b$ for every prime $p\\mid N$.",
+ "created_at": "2026-12-30T04:45:36.804718+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_at_scale`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

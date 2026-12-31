@@ -1,0 +1,20 @@
+{
+ "theorem_id": "acd4b078-9407-5b3b-a3f2-a2c1af94c1de",
+ "theorem_name": "LarsenShiftedCarmichael.p246d_choice",
+ "theorem_title": "Most J-subsets of a pool meet each of few sparse sets in at most J/2 points",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246d_choice {ι κ : Type} (C : Finset ι) (J : ℕ) (hJ : J ≤ C.card) (s : Finset κ) (K : κ → Finset ι)\n    (hK : ∀ k ∈ s, ((C ∩ K k).card : ℝ) ≤ (C.card : ℝ) / 4) :\n    (((C.powersetCard J).filter fun T => ∃ k ∈ s, (J : ℝ) / 2 < ((T ∩ K k).card : ℝ)).card : ℝ) ≤\n      (s.card : ℝ) * Real.exp (-(J : ℝ) / 16) * ((C.powersetCard J).card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $C$ be a finite set, $J\\le|C|$, let $s$ be a finite index set and for each $k\\in s$ let $K_k$ be a finite set with $|C\\cap K_k|\\le|C|/4$. Then the number of $J$-element subsets $T\\subseteq C$ with $|T\\cap K_k|>J/2$ for at least one $k\\in s$ is at most\n$$|s|\\,e^{-J/16}\\binom{|C|}{J}.$$\n(The choice of the $J$ primes in Larsen's Proposition 4: a random $J$-subset of the pool puts more than half of its elements in a fixed subgroup of odd index with probability at most $e^{-J/16}$; a union bound over the subgroups. The proof uses the Chernoff bound for the hypergeometric distribution, Lemma 4.1 of Liu, Xu, Yang and Zhou.)",
+ "created_at": "2026-12-30T01:42:41.378166+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246d_pool`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

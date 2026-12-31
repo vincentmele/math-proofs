@@ -1,0 +1,15 @@
+{
+ "id": "085adca1-e338-4976-83dc-c22231d3c657",
+ "theorem_id": "9f26b33e-be00-581a-88bc-f8e07f9613fc",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:04:59.200709+00:00",
+ "updated_at": "2026-12-31T13:12:12.877888+00:00",
+ "accepted_at": "2026-12-29T23:37:33.715694+00:00",
+ "vote_count": 0,
+ "explanation": "## The last prime from the sieve lemma\n\n**Statement.** Let $v\\ne1$ be a squarefree integer, $W\\ge1$ with $8v\\mid W$, and $c\\equiv3\\pmod4$ with $(c,W)=1$, $\\left(\\frac{c-1}2,\\frac W2\\right)=1$ and $\\left(\\frac v{(c-1)/2}\\right)=1$. For every $N$ there is a prime $p>N$ with $p\\equiv c\\pmod W$ such that $\\left(\\frac v\\ell\\right)=1$ for every prime $\\ell\\mid\\frac{p-1}2$.\n\n**Idea.** Lemma 9.5 (Iwaniec's half-dimensional sieve at the level of the Bombieri--Vinogradov theorem, with the parity congruence) says that the number of such primes $p\\le x$ is at least $\\eta_0\\,x/(\\log x)^{3/2}$ for $x\\ge x_0$. This lower bound tends to infinity, because $\\log x\\le4x^{1/4}$ gives\n$(\\log x)^{3/2}\\le8x^{3/8}$, so it is at least $\\frac{\\eta_0}8x^{5/8}$. If all the primes of the set were $\\le N$ there would be at most $N+1$ of them; choosing $x$ with $\\eta_0x/(\\log x)^{3/2}>N+1$ is a contradiction.\n\n**Steps in Lean.** `growth` (the elementary bound, with `Real.log_le_rpow_div`), and `lastprime`, from the theorem `LarsenShiftedCarmichael.lemma_9_5_split` of the same mission.\n\n**Credit.** This is a lemma in the proof of Lemma 9.6 of V. Mele, \"Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$\", preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, which corrects and follows Lemma 18 of D. Larsen, \"Carmichael numbers in all possible arithmetic progressions\", arXiv:2504.09056v2 (pp. 50--51). Lean proof written with Claude. The sieve bound is Lemma 9.5 of the same paper, which uses H. Iwaniec, \"The half dimensional sieve\", Acta Arith. 29 (1976), 69--95.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246y_lastprime",
+ "has_solution": true
+}

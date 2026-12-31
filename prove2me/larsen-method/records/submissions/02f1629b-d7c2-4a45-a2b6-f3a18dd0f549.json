@@ -1,0 +1,15 @@
+{
+ "id": "02f1629b-d7c2-4a45-a2b6-f3a18dd0f549",
+ "theorem_id": "4d439c5f-8680-510c-a2b4-f2a74456ad65",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T02:58:53.458614+00:00",
+ "updated_at": "2026-12-31T13:11:51.016726+00:00",
+ "accepted_at": "2026-12-30T03:04:04.764916+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** The cofactors $\\mathcal K_i^\\star$: see the statement. For $a=\\pm1$, $q_0,a_0$ as in Proposition 4.1 and either pair $(\\delta,\\rho)$ ($4\\iota<\\delta\\le\\frac15-\\iota$, $0<\\rho<\\theta$), given moduli $\\mathcal Q_1,\\mathcal Q_2$ with Properties 4 and 5, the equidistribution of $\\mathcal D_1$ modulo $L_2(p)$ (Lemma 7.7) and the conclusion of Proposition 6.1 for $\\mathcal D_1$, there are $d^\\star$ and $\\gg x/(\\log x\\log\\log x)$ cofactors $k\\in[x/\\log^3x,x]$ with all the properties of $\\mathcal K$, pools of size $\\ge|\\mathcal D_1|/(\\log x\\log\\log x)$, no proper subgroup of odd index of $(\\mathbb Z/L_2)^\\times$ containing an eighth of that many primes $dk+a$, and, for every set $C$ of at least half of the primes $|dk+a|$ of the pool, at most $|C|/4$ primes $p\\in C$ with $\\chi(p)=1$, for every character $\\chi\\ne1$ modulo $L_2$ of odd order.\n\n**Idea.** Lemma 6.2 and Fact K\\* in the parametrization of Section 2.1.\n\n**Steps.** (1) `LarsenShiftedCarmichael.p246u_scale` and `LarsenShiftedCarmichael.p246u_divisors` give the sizes: $d\\le t=x^{\\delta-4\\iota}$, $d\\le2\\varphi(d)$, $|\\mathcal D_1|\\ge2^w\\ge\\log x$, $\\prod_{p\\mid dd'}(1+6/p)\\le3$. (2) The odd primes $r\\mid\\varphi(L)$ divide some $q-1$, so $r\\le y\\le x^{\\iota/2}$, and by Properties 4 and 5 $\\sum1/(r-1)\\le2C_4y^{-\\theta\\iota}\\le\\eta_0$. (3) `LarsenShiftedCarmichael.p246u_s5`. (4) Discard the $k<x/\\log^3x$. (5) Every $k$ is prime to $L_2$ (its odd primes exceed $x^\\iota\\ge y$), and `LarsenShiftedCarmichael.p246u_kstar` with $\\alpha=\\theta(1+\\iota)$, $\\gamma=\\theta+\\iota\\rho+(\\theta-\\rho)\\iota/2<\\alpha$ and $c_0=\\frac18$. (6) For a character $\\chi\\ne1$ of odd order, `LarsenShiftedCarmichael.p246u_kernel` gives a proper subgroup $H$ of odd index with $\\chi(z)=1$ exactly on $H$; the map $d\\mapsto|dk+a|$ is injective on the pool and $dk+a>0$ there, so $\\#\\{p\\in C:\\chi(p)=1\\}<|\\mathcal D|/(8\\log x\\log\\log x)\\le|\\mathcal P_k|/8\\le|C|/4$.\n\n**Credit.** Section 5 and pp. 30–31 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, in the forms of Lemma 6.2 and Fact K\\* of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (Lemma 4.4 for both signs). The conclusion has $|\\mathcal K_i^\\star|\\gg x/(\\log x\\log\\log x)$ (see `p246u_s5`). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246u_cofactors",
+ "has_solution": true
+}

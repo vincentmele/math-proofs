@@ -1,0 +1,20 @@
+{
+ "theorem_id": "f778e736-3add-537e-97a3-2bf34f1d8918",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_zerosum",
+ "theorem_title": "Zero-sum pieces of the J-subsets of a pool",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246f_zerosum (L ℓ₀ : ℕ) (hL : 0 < L) (hℓ₀ : 0 < ℓ₀) (C : Finset ℕ) (hC : ∀ p ∈ C, Nat.Coprime p L)\n    (J : ℕ) (hlam : 2 ≤ carLam L)\n    (hnum : ((carLam L * ℓ₀ : ℕ) : ℝ) * (2 + Real.log ((L * ℓ₀ : ℕ) : ℝ)) ≤ (carLam L : ℝ) ^ 2)\n    (hJ : ⌈(J : ℝ) / 2⌉₊ + carLam L ^ 2 ≤ J) :\n    ∃ Bf : Finset ℕ → Finset ℕ, ∀ T ∈ C.powersetCard J, Bf T ⊆ T ∧ ⌈(J : ℝ) / 2⌉₊ ≤ (Bf T).card ∧\n      (Bf T).card < ⌈(J : ℝ) / 2⌉₊ + carLam L ^ 2 ∧ (∏ p ∈ Bf T, p) ≡ 1 [MOD L] ∧\n      (Bf T).card ≡ 0 [MOD ℓ₀] := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Zero-sum pieces.** Let $L,\\ell_0>0$, $\\lambda=\\lambda(L)\\ge2$ with $\\lambda\\ell_0(2+\\log(L\\ell_0))\\le\\lambda^2$, $C$ a finite set of integers prime to $L$, and $J$ with $\\lceil J/2\\rceil+\\lambda^2\\le J$. Then there is a choice, for every $J$-element subset $T\\subseteq C$, of $B_T\\subseteq T$ with $\\lceil J/2\\rceil\\le|B_T|<\\lceil J/2\\rceil+\\lambda^2$, $\\prod_{p\\in B_T}p\\equiv1\\pmod L$ and $|B_T|\\equiv0\\pmod{\\ell_0}$.",
+ "created_at": "2026-12-30T04:58:55.237228+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_stage2`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

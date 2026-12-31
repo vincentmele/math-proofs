@@ -1,0 +1,21 @@
+{
+ "theorem_id": "fa581554-6d32-5f23-a1e0-9349cdd5f9bb",
+ "theorem_name": "LarsenShiftedCarmichael.lemma_4_2_minus",
+ "theorem_title": "Lemma 4.2: Larsen's Lemma 2 for the primes $dk-1$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem lemma_4_2_minus (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 10) (δ : ℝ) (hδ : 0 < δ)\n    (ε : ℝ) (hε : 0 < ε) (hε' : ε ≤ 1 / 5) (C_r c_d : ℝ) (hc_d : 0 < c_d) :\n    ∃ c : ℝ, 0 < c ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ (d r : ℕ) (b : ℤ),\n      0 < d → Even d → (d : ℝ) ≤ x ^ δ → c_d * d ≤ (Nat.totient d : ℝ) →\n      1 ≤ r → (r : ℝ) ≤ C_r * Real.log x → Int.gcd (b * d - 1) r = 1 → Int.gcd b r = 1 →\n      (∑ q ∈ (Finset.Icc 1 ⌊x ^ (δ + 2 * (1 + ι) * ε)⌋₊).filter (fun q => d ∣ q),\n          apError (d * x) q) ≤ x / Real.log x ^ 5 →\n      c * x / ((Nat.totient r : ℝ) * Real.log x ^ 2) ≤\n        ({k : ℕ | 1 ≤ k ∧ (k : ℝ) ≤ x ∧ (k : ℤ) ≡ b [ZMOD r] ∧ (d * k - 1).Prime ∧\n          x ^ ε ≤ (k.minFac : ℝ)}.ncard : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Larsen's Lemma 2 (Fact F1) holds with \"$dk+1$ prime\" replaced by \"$dk-1$ prime\" and the hypothesis $(bd+1,r)=1$ by $(bd-1,r)=1$: let $\\delta,\\varepsilon>0$ be constants, $d\\le x^\\delta$ even with $\\varphi(d)\\gg d$ and $$\\sum_{q\\le x^{\\delta+2(1+\\iota)\\varepsilon},\\ d\\mid q}\\max_{(c,q)=1}\\Bigl|\\pi(dx;q,c)-\\frac{\\pi(dx)}{\\varphi(q)}\\Bigr|\\le\\frac x{\\log^5x},$$ and $b$, $r\\ll\\log x$ integers with $(bd-1,r)=(b,r)=1$; then $\\#\\{k\\le x:\\ k\\equiv b\\ (r),\\ dk-1\\text{ prime},\\ P^-(k)\\ge x^\\varepsilon\\}\\gg x/(\\varphi(r)\\log^2x)$.\n\n**Formalization Note** The same form as the mission's `larsen_lemma_2` ($0<\\iota\\le1/10$, $\\varepsilon\\le1/5$, the constants of $\\varphi(d)\\gg d$ and $r\\ll\\log x$ as parameters $c_d$, $C_r$), with $dk-1$ and $bd-1$.",
+ "created_at": "2026-12-29T18:19:44.116486+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189, Lemma 4.2 (proof in Section 4.2).",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

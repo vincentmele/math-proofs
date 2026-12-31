@@ -1,0 +1,28 @@
+== R1: the classes fed to the sieve satisfy the lemma's hypotheses ==
+   rows checked: B 501, C 501, D 501; failing: 0
+PASS  R1 every sieve input (v, W, c) meets the hypotheses and the last prime has the split property
+== R2: the parity identity for sigma = -1 ==
+   v = 3, W = 24: classes 2 (chi = -1: 1, chi = +1: 1); primes tested 4472; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (963 split-all primes)
+   v = 3, W = 120: classes 6 (chi = -1: 3, chi = +1: 3); primes tested 3363; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (963 split-all primes)
+   v = -1, W = 8: classes 2 (chi = -1: 1, chi = +1: 1); primes tested 8977; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (1222 split-all primes)
+   v = -1, W = 24: classes 2 (chi = -1: 1, chi = +1: 1); primes tested 4472; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (1222 split-all primes)
+   v = 2, W = 16: classes 4 (chi = -1: 2, chi = +1: 2); primes tested 8977; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (1039 split-all primes)
+   v = -3, W = 24: classes 2 (chi = -1: 0, chi = +1: 2); primes tested 4472; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (2199 split-all primes)
+   v = -33, W = 264: classes 18 (chi = -1: 9, chi = +1: 9); primes tested 4019; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (1162 split-all primes)
+   v = 5, W = 40: classes 6 (chi = -1: 2, chi = +1: 4); primes tested 6750; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (1250 split-all primes)
+   v = -7, W = 56: classes 10 (chi = -1: 6, chi = +1: 4); primes tested 7474; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (723 split-all primes)
+   v = -35, W = 280: classes 30 (chi = -1: 16, chi = +1: 14); primes tested 5615; identity failures 0; chi=-1 classes all empty: 1; chi=+1 classes all non-empty: 1 (1921 split-all primes)
+   classes with chi = -1, over all cases: 41
+PASS  R2a parity identity holds on every prime; chi = -1 classes empty (must-fail); chi = +1 classes non-empty (positive)
+   v = 3, W = 12, class 1: values of kronecker(3, (p+1)/2) seen: [-1, 1]
+PASS  R2b control: with 4v | W only, the parity is not constant on a class (so 8v | W is needed)
+== R3: the case-D parity formula at every admissible c1 ==
+   (s, p1) pairs: 247; classes tested: 224943; formula holds: 224943; reversed formula holds: 0; pairs with an admissible c1: 247
+PASS  R3a chi_F(n) = -(n/p1) at every admissible c1
+PASS  R3b must-fail: the reversed sign holds nowhere
+PASS  R3c every (s, p1) has a c1 with chi_F(n) = 1
+== R4: Remark 9.14 for every admissible a0 ==
+   multipliers: 2004; admissible roots a0 examined: 6009; not of odd order: 1026 (all roots with 4 | l0: 1026); odd order: 978 (some root with 4 !| l0: 978)
+PASS  R4a every admissible a0 of every square-not-odd-order multiplier has 4 | l0
+PASS  R4b control: every odd-order multiplier has an admissible a0 with l0 = 2 (mod 4)
+== summary: 8 passed, 0 failed ==

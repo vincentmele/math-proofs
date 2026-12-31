@@ -1,0 +1,20 @@
+{
+ "theorem_id": "6524b549-52e7-509c-85ac-0cfefc0a2d81",
+ "theorem_name": "LarsenShiftedCarmichael.p246r_atysum",
+ "theorem_title": "The expected number of atypical products in the random set of moduli",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246r_atysum (y : ℝ) (hy : 1 ≤ y) (Q₀ : Finset ℕ) (hQ : ∀ q ∈ Q₀, q.Prime ∧ (q : ℝ) ≤ y)\n    (m : ℕ) (π₃ r : ℝ) (hπ₃ : 0 ≤ π₃) (hm : 4 * m ≤ Q₀.card)\n    (hr : 16 * (m : ℝ) ^ 2 * y ^ 2 * π₃ ≤ r * (Q₀.card : ℝ) ^ 2) (hr0 : 0 ≤ r) (hr2 : r ≤ 1 / 2) :\n    ∑ T ∈ Q₀.powerset.filter (fun T => 1 ≤ T.card ∧ T.card ≤ m ∧\n        ∃ χ : DirichletCharacter ℂ (∏ q ∈ T, q), χ.IsPrimitive ∧\n          (Q₀.card.choose (2 * T.card) : ℝ) / 4 <\n            ‖∑ U ∈ Q₀.powersetCard (2 * T.card), χ ((∏ q ∈ U, q : ℕ) : ZMod (∏ q ∈ T, q))‖),\n      π₃ ^ T.card ≤ 480 * r := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**The expected number of atypical products.** Let $y\\ge1$, $\\mathcal Q_0$ a finite set of primes $\\le y$ with $N=|\\mathcal Q_0|$, $m\\in\\mathbb N$ with $4m\\le N$, and $\\pi_3\\ge0$, $0\\le r\\le\\frac12$ with $16m^2y^2\\pi_3\\le rN^2$. Let $\\mathfrak B$ be the family of $T\\subseteq\\mathcal Q_0$ with $1\\le|T|\\le m$ such that some primitive character $\\chi$ modulo $\\prod_{q\\in T}q$ has $\\bigl|\\sum_{U\\subseteq\\mathcal Q_0,\\ |U|=2|T|}\\chi(\\prod_{q\\in U}q)\\bigr|>\\frac14\\binom{N}{2|T|}$. Then\n$$\\sum_{T\\in\\mathfrak B}\\pi_3^{|T|}\\ \\le\\ 480\\,r .$$",
+ "created_at": "2026-12-30T00:52:14.105585+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246r_qrand`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

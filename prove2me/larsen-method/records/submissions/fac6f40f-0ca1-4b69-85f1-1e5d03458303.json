@@ -1,0 +1,15 @@
+{
+ "id": "fac6f40f-0ca1-4b69-85f1-1e5d03458303",
+ "theorem_id": "8646dead-a56f-54f8-82da-180b616c11a7",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T23:20:20.288794+00:00",
+ "updated_at": "2026-12-31T13:20:50.468561+00:00",
+ "accepted_at": "2026-12-29T23:21:27.109047+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $8v\\mid W$, $c\\equiv3\\pmod4$, $((c-1)/2,W/2)=1$ and $(v/\\frac{c-1}2)=1$. Let $p\\equiv c\\pmod W$ be prime, $n=(p-1)/2<z^3$, and suppose that every prime $\\ell\\mid n$ with $\\ell\\nmid W$ and $(v/\\ell)=-1$ is at least $z$. Then either every prime factor $\\ell$ of $n$ has $(v/\\ell)=1$; or $\\ell^2\\mid n$ for a prime $\\ell\\ge z$; or $n=s\\ell_1\\ell_2$ with primes $z\\le\\ell_1<\\ell_2$ and $s$ composed of primes $q\\nmid W$ with $(v/q)=1$.\n\n**Idea.** The parity congruence of the manuscript, $(-1)^{\\Omega_{\\mathcal I}(n)}=(v/n)=(v/\\frac{c-1}2)=1$.\n\n**Steps.**\n1. $n\\equiv\\frac{c-1}2\\pmod{W/2}$ and $4|v|$ divides $W/2$, so $n$ is odd, prime to $W$, and $(v/n)=(v/\\frac{c-1}2)=1$ by the periodicity of the Jacobi symbol. Every prime $\\ell\\mid n$ has $\\ell\\nmid W$, so $(v/\\ell)=\\pm1$.\n2. If some $\\ell_1\\mid n$ has $(v/\\ell_1)=-1$, then $\\ell_1\\ge z$ and $n=\\ell_1m$ with $(v/m)=-1$, so a prime $\\ell_2\\mid m$ has $(v/\\ell_2)=-1$, $\\ell_2\\ge z$. If $\\ell_2=\\ell_1$, $\\ell_1^2\\mid n$.\n3. Otherwise $n=\\ell_1\\ell_2s$ with $(v/s)=1$, and a prime $q\\mid s$ with $(v/q)=-1$ would give $n\\ge\\ell_1\\ell_2q\\ge z^3$. So every prime factor of $s$ has $(v/q)=1$; order $\\ell_1,\\ell_2$.\n\n**Credit.** This is part of the proof of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189). That lemma replaces the large-sieve step of Larsen's Lemma 18 (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, p. 50) by H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1), at the level of distribution given by the Bombieri--Vinogradov theorem, and removes the survivors with two large prime factors by the upper bound for prime pairs of H. Halberstam and H.-E. Richert (*Sieve Methods*, Theorem 3.12). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246s_parity",
+ "has_solution": true
+}

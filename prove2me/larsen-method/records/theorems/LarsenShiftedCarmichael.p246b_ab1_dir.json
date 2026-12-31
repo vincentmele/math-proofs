@@ -1,0 +1,20 @@
+{
+ "theorem_id": "31177d60-77d5-5f43-85ab-519c3a9ba4ad",
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_dir",
+ "theorem_title": "Primes in a progression with a fixed residue at the primes of a number (Dirichlet)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246b_ab1_dir (K π n s : ℕ) (hK : 0 < K) (hKp : ∀ ℓ : ℕ, ℓ.Prime → ℓ ∣ K → ℓ ≤ 3)\n    (hπ : Nat.Coprime π K) (hn : n ≠ 0) (hs : s = 1 ∨ s = 2) (N : ℕ) :\n    ∃ p : ℕ, p.Prime ∧ N < p ∧ p % K = π % K ∧\n      ∀ ℓ : ℕ, ℓ.Prime → 5 ≤ ℓ → ℓ ∣ n → p % ℓ = s := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Statement.** Let $K\\ge1$ be a natural number whose prime factors are all $\\le3$, let $\\pi$ be a natural number prime to $K$, let $n\\ne0$, let $s\\in\\{1,2\\}$, and let $N$ be a natural number. Then there is a prime $p>N$ with $p\\bmod K=\\pi\\bmod K$ and $p\\bmod\\ell=s$ for every prime $\\ell\\ge5$ dividing $n$.",
+ "created_at": "2026-12-31T02:34:08.581002+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.ab_reduction`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

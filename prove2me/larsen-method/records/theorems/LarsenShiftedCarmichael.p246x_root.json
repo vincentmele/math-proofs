@@ -1,0 +1,20 @@
+{
+ "theorem_id": "fea4eeca-84fb-57b5-86e3-126f1dc84592",
+ "theorem_name": "LarsenShiftedCarmichael.p246x_root",
+ "theorem_title": "Two facts on complex numbers of modulus one",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246x_root :\n    (∀ (ζ : ℂ) (N : ℕ), 0 < N → ζ ^ N = 1 → ζ ≠ 1 → ‖1 + ζ‖ / 2 ≤ Real.cos (Real.pi / N)) ∧\n    (∀ (ζ : ℂ) (β : ℝ), ‖ζ‖ = 1 → 0 ≤ β → β ≤ Real.pi / 2 → Real.cos β < ‖1 + ζ‖ / 2 →\n      ∃ φ : ℝ, |φ| < 2 * β ∧ ζ = Complex.exp (φ * Complex.I)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "(i) If $\\zeta\\in\\mathbb C$, $N\\ge1$, $\\zeta^N=1$ and $\\zeta\\ne1$, then $|1+\\zeta|/2\\le\\cos(\\pi/N)$.\n\n(ii) If $|\\zeta|=1$, $0\\le\\beta\\le\\pi/2$ and $|1+\\zeta|/2>\\cos\\beta$, then $\\zeta=e^{i\\varphi}$ for some real $\\varphi$ with $|\\varphi|<2\\beta$.\n\n(For $|\\zeta|=1$ with argument $\\varphi\\in(-\\pi,\\pi]$ one has $|1+\\zeta|/2=\\cos(\\varphi/2)$.)",
+ "created_at": "2026-12-30T00:32:06.395629+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246x_noncon`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

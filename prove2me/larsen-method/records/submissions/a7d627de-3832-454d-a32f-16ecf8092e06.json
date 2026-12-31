@@ -1,0 +1,15 @@
+{
+ "id": "a7d627de-3832-454d-a32f-16ecf8092e06",
+ "theorem_id": "17ca91ed-cc78-5587-850c-fa9bccc61dfd",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:58:08.274064+00:00",
+ "updated_at": "2026-12-31T13:16:14.420537+00:00",
+ "accepted_at": "2026-12-29T18:02:46.006487+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $0<\\beta<3/5$. There are $c_0>0$ and $y_0$ such that for every $y\\ge y_0$, with $z=y^{1/6}$, there is a set $G$ of at least $c_0z/\\log y$ primes $p\\in[z/2,z]$ such that, with $x_p=(y-1)/(2p)$ (so $2p\\,x_p=y-1$),\n$$\\sum_{\\substack{q\\le x_p^{\\beta}\\\\ 2p\\mid q}}\\ \\max_{(c,q)=1}\\Bigl|\\pi(y-1;q,c)-\\frac{\\pi(y-1)}{\\varphi(q)}\\Bigr|\\ \\le\\ \\frac{x_p}{(\\log x_p)^5}\\qquad(p\\in G).$$\n\n**Idea.** Sum the left-hand side over all primes $p\\in[z/2,z]$: each modulus $q$ is counted at most three times, and the total is $\\ll y/\\log^7y$ by Bombieri--Vinogradov. A prime $p$ for which the inequality fails contributes more than $x_p/\\log^5x_p\\gg y^{5/6}/\\log^5y$, so there are only $\\ll z/\\log^2y$ bad primes, against $\\gg z/\\log z$ primes in $[z/2,z]$.\n\n**Steps.**\n1. *Parameters.* Put $\\kappa=\\frac12(\\frac12-\\frac{5\\beta}6)>0$. For large $y$ and $p\\in[z/2,z]$ one has $z^5/4\\le x_p\\le z^5=y^{5/6}$ (using $y=z^6$), so $x_p^\\beta\\le Q:=y^{5\\beta/6}=y^{1/2-2\\kappa}$, and $Q\\le(y-1)^{1/2-\\kappa}$ and $Q<(z/2)^4$.\n2. *Monotonicity.* The sum over $q\\le x_p^\\beta$ with $2p\\mid q$ is at most the sum over $q\\le M=\\lfloor Q\\rfloor$ with $2p\\mid q$ (non-negative terms).\n3. *Multiplicity three.* By `p246m_mult`, summing over the primes $p\\in[z/2,z]$ gives at most $3\\sum_{q\\le M}\\mathrm{apError}(y-1,q)$, and by `p246m_bvap` (with $A=7$) this is at most $3C_2(y-1)/\\log^7(y-1)$.\n4. *Bad primes.* If $p$ is bad, its sum exceeds $x_p/\\log^5x_p\\ge(z^5/4)/\\log^5y$. Hence the number of bad primes is at most $1536\\,C_2\\,z/\\log^2y$ (using $\\log(y-1)\\ge\\frac12\\log y$ and $y/z^5=z$).\n5. *Count.* By `p246m_dyadic` there are at least $cz/\\log z\\ge cz/\\log y$ primes in $[z/2,z]$; for $\\log y\\ge3072\\,C_2/c$ at least half of them are good, giving $c_0=c/2$.\n\n**What the imported theorems say.** `p246m_bvap`: for every $A$ and $\\kappa>0$, $\\sum_{q\\le Q}\\max_c|\\pi(Y;q,c)-\\pi(Y)/\\varphi(q)|\\le CY/\\log^AY$ for $Q\\le Y^{1/2-\\kappa}$; `p246m_dyadic`: at least $cz/\\log z$ primes in $[z/2,z]$; `p246m_mult`: the averaging over $p$ with multiplicity three.\n\n**Credit.** This is the \"good $p$\" argument in the proof of Lemma 7 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as quoted in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), Lemma 3.2. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246m_goodp",
+ "has_solution": true
+}

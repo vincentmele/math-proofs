@@ -1,0 +1,20 @@
+{
+ "theorem_id": "07e77c91-5dc5-57b6-9779-cd768f4a875a",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_gint",
+ "theorem_title": "The gamma-factor kernel of the functional equation is integrable on Re s = -1/4",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField.InfinitePlace in\ntheorem p246i_gint (K : Type) [Field K] [NumberField K] (n : ℕ) (hn : Module.finrank ℚ K = n) :\n    MeasureTheory.Integrable (fun t : ℝ =>\n      (Complex.Gammaℝ (1 - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrRealPlaces K *\n          Complex.Gammaℂ (1 - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrComplexPlaces K) /\n        ((Complex.Gammaℝ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrRealPlaces K *\n            Complex.Gammaℂ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrComplexPlaces K) *\n          ∏ j ∈ Finset.range (n + 1), (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I + (j : ℂ)))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$ be a number field of degree $n$ with $r_1$ real and $r_2$ complex places, and put $\\gamma(s)=\\Gamma_{\\mathbb R}(s)^{r_1}\\Gamma_{\\mathbb C}(s)^{r_2}$ (Mathlib's archimedean Gamma factors). Then on the line $s=-\\tfrac14+it$ the function\n$$t\\mapsto\\frac{\\gamma(1-s)}{\\gamma(s)\\,s(s+1)\\cdots(s+n)}$$\nis Lebesgue integrable on $\\mathbb R$.\n(By Stirling's formula $|\\gamma(1-s)/\\gamma(s)|\\asymp|t|^{3n/4}$ on this line, while the product has size $|t|^{n+1}$; the integrand is $O(|t|^{-1-n/4})$.)",
+ "created_at": "2026-12-30T07:35:27.954874+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_kernel`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

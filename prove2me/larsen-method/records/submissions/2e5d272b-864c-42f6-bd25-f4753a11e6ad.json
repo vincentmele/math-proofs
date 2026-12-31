@@ -1,0 +1,15 @@
+{
+ "id": "2e5d272b-864c-42f6-bd25-f4753a11e6ad",
+ "theorem_id": "84011384-6c4f-5f22-852c-4b55b4e9b014",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T17:52:48.353544+00:00",
+ "updated_at": "2026-12-31T13:13:05.751763+00:00",
+ "accepted_at": "2026-12-29T17:53:31.89269+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $d,r,e\\ge1$ with $\\gcd(r,e)=1$, $b\\in\\mathbb Z$ and $\\gcd(bd+1,r)=1$. There is an integer $c$ with $0\\le c<dre$, $\\gcd(c,dre)=1$, such that for every integer $p\\ge0$:\n$$p\\equiv c\\pmod{dre}\\iff p\\equiv bd+1\\pmod{dr}\\ \\text{and}\\ p\\equiv1\\pmod{de}.$$\n\n**Idea.** The Chinese remainder theorem for the two moduli $dr$ and $de$, whose gcd is $d$; the two congruences are compatible because $bd+1\\equiv1\\pmod d$.\n\n**Steps.**\n1. Let $a_0$ be the least non-negative residue of $bd+1$ modulo $dr$. Then $a_0\\equiv1\\pmod{\\gcd(dr,de)}$, since $\\gcd(dr,de)=d\\gcd(r,e)=d$.\n2. `Nat.chineseRemainder'` gives $c<\\mathrm{lcm}(dr,de)=dre$ with $c\\equiv a_0\\pmod{dr}$ and $c\\equiv1\\pmod{de}$.\n3. A number is congruent to $c$ modulo $dre=\\mathrm{lcm}(dr,de)$ if and only if it is congruent modulo both $dr$ and $de$.\n4. Coprimality: $\\gcd(c,de)=\\gcd(1,de)=1$; and $\\gcd(c,dr)=\\gcd(a_0,dr)=1$ because $bd+1$ is coprime to $d$ (as $1\\cdot(bd+1)+(-b)\\cdot d=1$) and to $r$; finally $dre$ divides $dr\\cdot de$.\n\n**Credit.** Elementary (Chinese remainder theorem for non-coprime moduli); the statement is used in the proof of Lemma 2 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as formalised in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189) (primes $p=dk+1$ with $k\\equiv b\\pmod r$ and $e\\mid k$). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246g_l2_class_exists",
+ "has_solution": true
+}

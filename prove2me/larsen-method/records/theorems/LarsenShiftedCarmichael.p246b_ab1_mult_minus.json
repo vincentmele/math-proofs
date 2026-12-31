@@ -1,0 +1,20 @@
+{
+ "theorem_id": "7e25c9be-c2a7-550d-91e6-554d69bc563b",
+ "theorem_name": "LarsenShiftedCarmichael.p246b_ab1_mult_minus",
+ "theorem_title": "The Lucas-Carmichael multiplier (a = -1) with the target sign ε g P",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246b_ab1_mult_minus (q : ℕ) (hq : 0 < q) (A : ℤ) (hA : Int.gcd A q = 1)\n    (h12 : ∃ n : ℤ, n ≡ A [ZMOD q] ∧ n ≡ 1 [ZMOD 12]) (g : ℕ) (hg : 0 < g) (hgodd : Odd g)\n    (hgsq : Squarefree g) (ε : ℤ) (hε : ε = 1 ∨ ε = -1) :\n    ∃ P : ℕ, Squarefree P ∧ Odd P ∧ 2 ≤ P.primeFactors.card ∧\n      (∀ p ∈ P.primeFactors, p % 4 = 1 ∧ ¬ p ∣ g) ∧\n      Odd (lambdaA (-1) P / 2) ∧ Nat.Coprime (lambdaA (-1) P / 2) q ∧\n      Nat.Coprime (lambdaA (-1) P / 2) (g * P) ∧\n      (A : ZMod q)⁻¹ * (P : ZMod q) = 1 ∧\n      IsSquare (((ε * ((g * P : ℕ) : ℤ) : ℤ)) : ZMod (lambdaA (-1) P / 2)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "For $a\\in\\{1,-1\\}$ and $g\\ge1$, $\\lambda_a(g)$ (`lambdaA a g`) is $\\operatorname{lcm}\\{|p-a|: p\\mid g \\text{ prime}\\}$ for $g>1$, and $\\lambda_a(1)=2$. **Statement.** Let $q\\ge1$, let $A$ be an integer prime to $q$ whose class modulo $q$ contains an integer $\\equiv1\\pmod{12}$, let $g\\ge1$ be odd and squarefree, and let $\\varepsilon\\in\\{1,-1\\}$. Then there is a squarefree odd $P$ with at least two prime factors, all $\\equiv1\\pmod4$ and none dividing $g$, such that $M=\\lambda_{-1}(P)/2$ (division of natural numbers) is odd and prime to $q$ and to $gP$, $A^{-1}P=1$ in $\\mathbb Z/q\\mathbb Z$, and $\\varepsilon gP$ is a square in $\\mathbb Z/M\\mathbb Z$.",
+ "created_at": "2026-12-31T02:34:43.196876+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.ab_square_multiplier`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

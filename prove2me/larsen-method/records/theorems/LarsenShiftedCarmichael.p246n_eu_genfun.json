@@ -1,0 +1,20 @@
+{
+ "theorem_id": "3b15dd37-24d5-55aa-bb38-15c89e48242a",
+ "theorem_name": "LarsenShiftedCarmichael.p246n_eu_genfun",
+ "theorem_title": "Generating function of the solutions of e_1 d_1 + ... + e_g d_g = k: the product of (1 - T^d_i)^(-1)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246n_eu_genfun (g : ℕ) (d : Fin g → ℕ) (hd : ∀ i, 1 ≤ d i) :\n    PowerSeries.mk (fun k => (Nat.card {e : Fin g → ℕ // ∑ i, e i * d i = k} : ℝ)) *\n      ∏ i, (1 - PowerSeries.X ^ d i) = 1 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $d_1,\\dots,d_g\\ge1$ be integers and let $c_k=\\#\\{(e_1,\\dots,e_g)\\in\\mathbb N^g:\\ e_1d_1+\\dots+e_gd_g=k\\}$. Then, as formal power series over $\\mathbb R$,\n$$\\Bigl(\\sum_{k\\ge0}c_kT^k\\Bigr)\\cdot\\prod_{i=1}^{g}\\bigl(1-T^{d_i}\\bigr)=1 .$$",
+ "created_at": "2026-12-30T05:24:05.802583+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_ncsmall`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

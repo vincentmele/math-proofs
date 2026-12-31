@@ -1,0 +1,15 @@
+{
+ "id": "6b3f86f0-e40c-4efd-ba6f-982af71cbb15",
+ "theorem_id": "2944e65f-7bf7-5984-a6de-282e0207ed05",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T01:45:33.444401+00:00",
+ "updated_at": "2026-12-31T13:14:35.202161+00:00",
+ "accepted_at": "2026-12-30T01:46:29.206361+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For a finite set $T$ with $J$ elements and $\\gamma\\ge0$, the number of subsets $S\\subseteq T$ with $|S|<(\\tfrac12-\\gamma)J$ is at most $2^Je^{-2\\gamma^2J}$.\n\n**Idea.** The Chernoff method for the size of a uniformly random subset, in counting form.\n\n**Steps.** (1) Put $m=(\\tfrac12-\\gamma)J$ and $t=4\\gamma\\ge0$. If $|S|<m$ then $e^{t(m-|S|)}\\ge1$, so the number of such $S$ is at most $\\sum_{S\\subseteq T}e^{tm-t|S|}$. (2) By the binomial theorem $\\sum_{S\\subseteq T}e^{-t|S|}=(1+e^{-t})^J$, so the sum is $\\big(e^{t(1/2-\\gamma)}(1+e^{-t})\\big)^J$. (3) $e^{t(1/2-\\gamma)}(1+e^{-t})=2e^{-t\\gamma}\\cosh(t/2)\\le2e^{-t\\gamma+t^2/8}=2e^{-2\\gamma^2}$, by $\\cosh x\\le e^{x^2/2}$ and $t=4\\gamma$.\n\n**Credit.** The bound is Hoeffding's (Chernoff's) inequality; it is used to show that among the divisors of a product of $J$ primes with prescribed residues some have at least $(\\tfrac12-o(1))J$ prime factors, in the proof of Proposition 4 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as reorganised in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246d_hoeff",
+ "has_solution": true
+}

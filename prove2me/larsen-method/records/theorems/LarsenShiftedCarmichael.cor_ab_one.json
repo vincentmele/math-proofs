@@ -1,0 +1,21 @@
+{
+ "theorem_id": "74df3359-5db8-5cd3-b55f-082031056272",
+ "theorem_name": "LarsenShiftedCarmichael.cor_ab_one",
+ "theorem_title": "Corollary: a progression with one $(a,b)$-Carmichael number prime to $b$, or a divisor of one, gives more than $x^{1/108-\\varepsilon}$ of them up to $x$",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem cor_ab_one (a b : ℤ) (ha : a = 1 ∨ a = -1) (hb : Odd b) :\n    (∀ (m : ℕ), 0 < m → ∀ (r : ℤ),\n      (∃ n₁ : ℕ, ABCarmichael.IsABCarmichael a b n₁ ∧ Int.gcd n₁ b = 1 ∧ (n₁ : ℤ) ≡ r [ZMOD m]) →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) < (abCountAP a b r m x : ℝ)) ∧\n    (∀ (d n₁ : ℕ), 0 < d → ABCarmichael.IsABCarmichael a b n₁ → Int.gcd n₁ b = 1 → d ∣ n₁ →\n      ∀ ε : ℝ, 0 < ε → ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x →\n        x ^ ((1 : ℝ) / 108 - ε) < (abCountAP a b 0 d x : ℝ)) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$ and an odd integer $b$. (a) For every progression $r\\bmod m$ ($m\\ge1$) that contains an $(a,b)$-Carmichael number prime to $b$, and every $\\varepsilon>0$, $$\\#\\{n\\le x:\\ n\\text{ an }(a,b)\\text{-Carmichael number},\\ \\gcd(n,2b)=1,\\ n\\equiv r\\ (\\mathrm{mod}\\ m)\\}>x^{1/108-\\varepsilon}$$ for every large $x$. (b) Every positive divisor $d$ of an $(a,b)$-Carmichael number prime to $b$ divides more than $x^{1/108-\\varepsilon}$ $(a,b)$-Carmichael numbers $n\\le x$ prime to $2b$, for every large $x$.\n\n**Formalization Note** The counts are `abCountAP a b r m x` and `abCountAP a b 0 d x` of the bundle `Def_LarsenShiftedCarmichaelAB`.",
+ "created_at": "2026-12-31T02:16:07.364799+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory",
+  "primes-in-progressions"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelAB",
+ "source": "V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026 (not refereed), https://doi.org/10.5281/zenodo.25760189: the corollary on one $(a,b)$-Carmichael number in a progression, part of the extension of Theorems 1.3, 1.6 and 1.8 to every progression that the local conditions allow, for $a=\\pm1$ and every odd $b$.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

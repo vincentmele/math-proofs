@@ -1,0 +1,161 @@
+== A. The exponent chain (Section 8; Remark 10.1 for 1/96, 1/90) ==
+   Larsen: 1/168   route (1): 1/144   routes (1)+(2): 1/108
+PASS    A1 Larsen's constraints give 1/168
+PASS    A2 route (1) gives 1/144
+PASS    A3 routes (1)+(2) give 1/108
+PASS    A4 delta=1/5 is the fixed point of delta=(1+delta)/6
+   remark routes: (1)+(2)+(2'): 1/96   (1)+(2)+(2')+(3): 1/90
+PASS    A5 (2') gives rho = 1/16 and exponent 1/96
+PASS    A6 (3) gives lambda = 8/45 and exponent 1/90
+control fails as required: A-c1 exponent rho*delta reproduces Larsen's 1/168
+control fails as required: A-c2 rho = theta/2 = 1/12 is admissible at l = 2
+PASS    A7 (1+1/delta)^(-1) = delta/(1+delta) at delta = 1/6, 1/5
+== B. Lemma 3.1 (targets carried by Larsen's moduli): the zero set E and the proportions ==
+   family size (q <= 10^6): 7231
+   odd b tested: 1002; zero set size: 25; least proportion 0.3335638224311990043 at b = 5
+PASS    B1 odd order agrees with the Legendre symbol (0 disagreements)
+PASS    B2 zero set = E = {-s^2, -3s^2} on [-1001,1001]
+PASS    B3 E on [-1001,1001] has 16 values -s^2 and 9 values -3s^2
+PASS    B4 least proportion is at b = 5 and lies in (0.32, 0.35)
+control fails as required: B-c1 zero set = {-s^2} only
+   pairs (t, q) tested: 400744; disagreements with t': 0; with the radical: 17224
+PASS    B5 the case-4 formula with the squarefree part (0 disagreements)
+control fails as required: B-c2 the formula with the radical of |t| in place of t'
+== C. Lemma 3.1(d) and Lemma 3.2 (Larsen's Lemma 7 with the class c mod 4K) ==
+   odd t not in E tested: 977; without a class: 0; primes q <= 10^5 in the classes mod 4K: 58706; with (t/q) != 1: 0
+PASS    C1 a class c exists for every odd t not in E, |t| <= 1001
+PASS    C2 every prime q = c (mod 4K), K = lcm(3, rad t), has (t/q) = 1
+control fails as required: C-c1 a class c exists for some t in E
+== D. Definition 1.2 and Proposition 5.2: admissible multipliers for b in E, |b| <= 1000, a = +-1 ==
+   b in E with |b| <= 1000: 25 values
+   (a,b) = (1,-1):  P = 161 = [7, 23], M = 33
+   (a,b) = (1,-3):  P = 517 = [11, 47], M = 115
+   (a,b) = (1,-9):  P = 11 = [11], M = 5
+   (a,b) = (1,-25):  P = 83 = [83], M = 41
+   (a,b) = (1,-27):  P = 3013 = [23, 131], M = 715
+   (a,b) = (1,-49):  P = 11 = [11], M = 5
+   (a,b) = (1,-75):  P = 6049 = [23, 263], M = 1441
+   (a,b) = (-1,-1):  P = 5 = [5], M = 3
+   (a,b) = (-1,-3):  P = 241 = [241], M = 121
+   (a,b) = (-1,-9):  P = 13 = [13], M = 7
+   (a,b) = (-1,-25):  P = 13 = [13], M = 7
+   (a,b) = (-1,-27):  P = 241 = [241], M = 121
+   (a,b) = (-1,-49):  P = 5 = [5], M = 3
+   (a,b) = (-1,-75):  P = 73 = [73], M = 37
+   found for 50 of 50 pairs; largest P: 6049
+PASS    D1 an admissible P exists for every (a,b), a = +-1, b in E, |b| <= 1000
+   (1,-1): P = 161 = [7, 23];  (-1,-1): P = 5
+PASS    D2 (1,-1) and (-1,-1) have admissible multipliers
+PASS    D3 no single prime is admissible for (1,-1) (b/r = -1 mod (r-1)/2)
+control fails as required: D-c1 P = 3 is admissible for some (a,b), b in E
+control fails as required: D-c2 P = 1 is admissible for some b in E
+   products of two primes <= 290 that are squares-but-not-odd-order targets for (-1,-9): 2
+control fails as required: D-c3 'b/P is a square mod M' is equivalent to 'b/P has odd order mod M' on these P
+== E. Lemma 5.1: the residue a0 for every multiplier of D ==
+   multipliers tested: 50; failures: 0
+PASS    E1 (a0 - a, q0) = 2, l0 = 2 mod 4, a0^2 = b/P mod M, and P * a0^omega = b mod M
+   multipliers where the plain root c fails (a0 - a, q0) = 2: 15
+control fails as required: D/E-c4 the plain square root always satisfies (a0 - a, q0) = 2
+== F. Section 5.2 (Larsen's Lemma 18 with the shift, three-prime form): residues of P/b ==
+   triples tested: 399; residue failures: 0
+PASS    F1 residues of P/b mod N1, N2, N3 as in the paragraph after Proposition 5.5, both signs of a
+control fails as required: F-c1 the literal substitution p2 = -1 mod (p1+1)/2 keeps N1 and N2 coprime
+== G. Larsen's w0 (Section 2.5): 4 w0 = 2 mod l0, odd additive order; even when l0 = 2 mod 4 ==
+PASS    G1 4w0 = 2 mod l0 and w0 has odd additive order, all l0 <= 2000, 4 not dividing l0
+PASS    G2 w0 is even whenever l0 = 2 mod 4 (so every piece has an even number of primes)
+control fails as required: G-c1 w0 is even for every odd l0 as well
+== H. Lemmas 7.1, 7.2, 7.3 and the binomial inequality of Remark 10.1 ==
+PASS    H1 Lemma 7.2 (Jordan): |(1-e)+e e(u)| <= exp(-8e(1-e)||u||^2) on a 201x401 grid
+control fails as required: H-c1 the same with 8.5 in place of 8
+PASS    H2 Lemma 7.1 (k-subsets): 300 random cases, exact expectation
+control fails as required: H-c2 the same with 2 pi^2/4 in place of 2 pi^2
+PASS    H3 C(n-j,w-j)/C(n,w) <= (w/n)^j for all 0<=j<=w<=n<=80
+control fails as required: H-c3 the same with a factor 2 on the left
+PASS    H4 Lemma 7.3: an admissible scale exists in all 3000 random cases
+control fails as required: H-c4 the same with V/2 in place of V/(16 J^2)
+== I. Small (1,-1)- and (-1,-1)-numbers prime to 2b, as a sanity check of the definitions ==
+   (1,-1)-numbers below 2000, odd: [15, 35, 255, 455, 1295]
+PASS    I1 15 and 35 are (1,-1)-numbers (OEIS A208728 begins 15, 35, ...)
+control fails as required: I-c1 21 is a (1,-1)-number
+== J. Theorem 1.6 (every reduced class): the device algebra, all reduced classes r mod m, 2 <= m <= 30 ==
+   reduced classes: 277; failures (a): 0; failures (b): 0
+   Larsen's modulus does not force p0-1 | n-1 in 43 classes (explicit failing product found in 43; the class 1 mod 8 with p0 = 17 among them: 1)
+PASS    J1 277 reduced classes with 2 <= m <= 30
+PASS    J2 device (a): PP = 1 mod q0, n = r mod m, p0-1 | n-1 for even products of real primes = -1 mod q0
+PASS    J3 device (b): PP = 1 mod q0, n = r mod m, p0+1 | n+1 for even products of real primes = 1 mod q0
+PASS    J4 Larsen's modulus (p0-1)/2 fails to force p0-1 | n-1 in exactly 43 classes, each with an explicit failing product, among them 1 mod 8 (p0 = 17)
+control fails as required: J-c1 some odd product of primes = -1 mod q0 also satisfies both conditions
+control fails as required: J-c2 q0 = lcm(4,m) without p0+1 keeps p0+1 | n+1 in every class
+control fails as required: J-c3 Larsen's modulus forces p0-1 | n-1 for every product of two primes in the class 1 mod 8 (p0 = 17)
+== K. Larsen's Lemma 18 with g = 1 for the same 277 classes (Section 5.3) ==
+   P = 1: 89; single prime: 159; two or three primes < 600: 23; none: 6 [[5, 12], [7, 12], [5, 24], [7, 24], [17, 24], [19, 24]]
+PASS    K1 89 + 159 + 23 + 6 = 277
+PASS    K2 the classes with no P are 5, 7 mod 12 and 5, 7, 17, 19 mod 24
+PASS    K3 the single-prime rule (with its Fermat-prime clause) is exact
+control fails as required: K-c1 the rule without the Fermat-prime clause is exact as well
+== L. Section 5.3: the device for (a,b) = (1,5) in the class 23 mod 30 with p0 = 23 ==
+   23 admissible for (1,5): 1; target of odd order: 1; a0 = 59 mod 660, l0 = 10; products: 15, failures: 0
+PASS    L1 p0 = 23 is an admissible multiplier for (1,5), the target has odd order, gcd(a0-1, 660) = 2, l0 = 2 mod 4
+PASS    L2 n = 23*PP = 23 (mod 30) and 22 | n - 5 for products of two primes = a0 (mod 660)
+control fails as required: L-c1 p0 = 23 is an admissible multiplier for (1,7)
+== M. Section 9: Lemma 9.4 (residues), Lemma 9.6 (Lemma 18+), the composition of Theorem 1.8, Lemma 9.9 (witnesses), the hypotheses of Lemma 9.5 ==
+   reduced classes a mod q, 2 <= q <= 120, with integers = 1 or 11 (mod 12): 4283; without k in {2,3}: 0; with k = 2: 3508; excluded classes (12 | q, a = 5, 7 mod 12): 102
+PASS    M1 Lemma 9.4: k in {2,3} exists for every such class
+control fails as required: M1-c1 the excluded classes 5, 7 mod 12 (12 | q) have such residues for some k in {2,3,4}
+   (a,q,g) = [1, 4, 1]: P = [1019, 1091], lambda(P)/2 = 277405, gP square: 1, gP of odd order: 0
+   (a,q,g) = [13, 20, 3]: P = [1187, 1319], lambda(P)/2 = 390787, gP square: 1, gP of odd order: 1
+   (a,q,g) = [11, 20, 15]: P = [1103, 1163, 5639], lambda(P)/2 = 902449289, gP square: 1, gP of odd order: 0
+   (a,q,g) = [67, 110, 33]: P = [1103, 167039], lambda(P)/2 = 46018969, gP square: 1, gP of odd order: 1
+   (a,q,g) = [117, 140, 5]: P = [1823, 3119], lambda(P)/2 = 1420249, gP square: 1, gP of odd order: 1
+   (a,q,g) = [177, 220, 33]: P = [1103, 167039], lambda(P)/2 = 46018969, gP square: 1, gP of odd order: 1
+   (a,q,g) = [1, 24, 1]: P = [1019, 1091], lambda(P)/2 = 277405, gP square: 1, gP of odd order: 0
+   (a,q,g) = [23, 24, 35]: P = [1187, 1259, 1559], lambda(P)/2 = 290564663, gP square: 1, gP of odd order: 0
+   (a,q,g) = [7, 15, 11]: P = [1103, 4799], lambda(P)/2 = 1321849, gP square: 1, gP of odd order: 0
+   (a,q,g) = [1, 12, 7]: P = [1019, 1223], lambda(P)/2 = 310999, gP square: 1, gP of odd order: 1
+   (a,q,g) = [11, 36, 1]: P = [1019, 1091, 12119], lambda(P)/2 = 1680796895, gP square: 1, gP of odd order: 0
+   (a,q,g) = [5, 8, 3]: P = [1019, 1439], lambda(P)/2 = 365971, gP square: 1, gP of odd order: 1
+PASS    M2 Lemma 9.6: P found and every conclusion re-checked from the definitions, in every case
+   cases where gP even has odd order (the printed Lemma 18's conclusion): 6 of 12
+PASS    M2b in some case gP is a square but not of odd order (Lemma 18+ is weaker than the printed Lemma 18)
+control fails as required: M2-c1 without the split condition the first admissible last prime still makes gP a square, in every case
+control fails as required: M2-c2 a last prime with chi((p-1)/2) = -1 has every prime factor of (p-1)/2 split (implementation check)
+   39 mod 60: representative 39, a = 13 mod 20, P = [1187, 1319], a0 = 2952639 mod 7815740, l0 = 24346
+   0 mod 15: representative 15, a = 11 mod 20, P = [1103, 1163, 5639], a0 = 9859923999 mod 18048985780, l0 = 4852596
+   0 mod 33: representative 33, a = 67 mod 110, P = [1103, 167039], a0 = 9207047519 mod 10124173180, l0 = 35742
+   25 mod 35: representative 60, a = 117 mod 140, P = [1823, 3119], a0 = 15872639 mod 198834860, l0 = 708890
+   33 mod 132: representative 33, a = 177 mod 220, P = [1103, 167039], a0 = 9207047519 mod 10124173180, l0 = 35742
+   0 mod 561: representative 561, a = 1 mod 14960, P = [104723, 1201787], a0 = 87579908446799 mod 470691841260080, l0 = 7865676280
+   21 mod 45: representative 21, a = 7 mod 90, P = [1103, 2579], a0 = 85557959 mod 127843020, l0 = 5796
+   0 mod 161: representative 161, a = 9017 mod 10626, P = [106319, 212579, 749711], a0 = 25915301624119898759 mod 45011992621451315460, l0 = 58812
+   classes: 8; with 4 | l0: 4; representatives that make Larsen's a mod q non-reduced: 5
+PASS    M3 Theorem 1.8 bookkeeping: a0^2 = a' (mod q'), a0 = 3 (mod 4), gcd(a0-1,q0) = 2, and n = gP*PP = r (mod m), lambda(gP) | n-1 for products of two primes = a0 (mod q0)
+PASS    M3b some class needs 4 | l0 (Theorem 1.7 beyond Larsen's 4 not dividing l0)
+PASS    M3c some listed representative makes Larsen's a mod q non-reduced (25 mod 35; 0 mod 15, 33, 561)
+control fails as required: M3-c1 products of three primes = a0 (mod q0) also give n = r (mod m) and lambda(gP) | n-1, in some class
+   Carmichael numbers below 10^6: 43; odd-order witnesses of their own classes mod 480: 43
+PASS    M4 every Carmichael number below 10^6 (43) is an odd-order witness of its class mod 480 ((i) => (ii) of Corollary 1.10)
+   39 mod 60: M = 8319 witness: 1; t = 10041 mod 13340 (order 77); a0 = 12679 mod 13340, l0 = 154; failures: 0
+PASS    M4b 8319 is an odd-order witness of 39 mod 60; gcd(a0-1, q0) = 2, 4 does not divide l0, and n = M*PP = 39 (mod 60), lambda(M) | n-1 for products of two primes = a0 (mod q0)
+control fails as required: M4-c1 M = g = 3 is an odd-order witness of 39 mod 60
+control fails as required: M4-c2 15 (not a Carmichael number) is an odd-order witness of 15 mod 480
+control fails as required: M4-c3 the base-2 pseudoprime 341 is an odd-order witness of 341 mod 480
+PASS    M4c 561 is a witness of 561 mod 480 in both forms; 33 is not a square witness of 33 mod 480 (3 is not a square mod 5)
+   v in [-1, -3, 2, 3, 5, 6, 7, 10, -10, 15, 21, 30, 35, -6]: chi_F(n) != (v/n) for odd n <= 2001: 0; admissible classes mod 8|v|: 116; primes p < 10^5 where chi_F((p-1)/2) != chi_F((c-1)/2): 0; classes mod 4|v| with both values: 49
+PASS    M5 chi_F(n) = (v/n) for odd n, and with 8v | W the value chi_F((p-1)/2) is constant on each admissible class (the parity congruence of Lemma 9.5)
+control fails as required: M5-c1 with 4|v| in place of 8|v| (v even or v = 3 mod 4) the value is constant on every admissible class as well
+PASS    M5b (v,W,c) = (2,48,3) meets every hypothesis but (c,W) = 1, and no prime 5 <= p < 10^5 is = 3 (mod 48); for v = 3, W = 12, c = 11: chi_F((p-1)/2) = -1 for p = 11 and +1 for p = 23 (mod 24); for v = 2, W = 8, c = 3 (d_F | W, 8 | W): +1 for p = 3 and -1 for p = 11 (mod 16)
+== N. Section 9.3: the residues mod 12 of Larsen's class (the gap at [L, p. 50]) and Lemma 9.7 ==
+   compatible progressions, 2 <= m <= 1000: 364474; failing the step of [L, p. 50] after Lemmas 16-17: 2129 (case A: 500, case B: 1629, other: 0); repaired by Lemma 9.7: 2129, not repaired: 0
+PASS    N1 10 mod 15, 21 mod 28 and 77 mod 308 are compatible, meet the conclusions of Lemmas 16 and 17, and fail the step of [L, p. 50]
+PASS    N2 every failing progression is in case (A) or (B) of Lemma 9.7, and the prime of Lemma 9.7 gives a compatible progression whose Larsen class (after the choice of representative) is reduced and contains 1 or 11 mod 12
+control fails as required: N-c1 a prime p = 11 (mod 12) in place of 7 or 5 repairs some failing progression
+== O. Section 4.6: the double count of Lemma 4.10 (exact identity on small cases) ==
+   n = 14, J' = 7, I = [2,5], Z/7: LHS = 51246, sum C(n-|T|,J'-|T|) = 51246, C(n,J') sum C(J',|T|)/C(n,|T|) = 51246, without C(J',|T|): 1818, |Z_I| = 475
+   n = 16, J' = 8, I = [3,5], Z/9: LHS = 234795, sum C(n-|T|,J'-|T|) = 234795, C(n,J') sum C(J',|T|)/C(n,|T|) = 234795, without C(J',|T|): 27060/7, |Z_I| = 747
+   n = 15, J' = 6, I = [2,4], Z/6: LHS = 39490, sum C(n-|T|,J'-|T|) = 39490, C(n,J') sum C(J',|T|)/C(n,|T|) = 39490, without C(J',|T|): 7073/3, |Z_I| = 313
+PASS    O1 Lemma 4.10's identity holds exactly in all 3 cases
+PASS    O2 the upper estimate |Z_I| >= C(n,s0) LHS / (C(n,J') 2^J') holds in all 3 cases
+control fails as required: O-c1 the identity without the factor C(J',|T|) holds in some case
+
+passes: 50   failures: 0   controls: 31   controls that held (defects): 0
+ALL CHECKS PASS; ALL CONTROLS FAIL AS REQUIRED

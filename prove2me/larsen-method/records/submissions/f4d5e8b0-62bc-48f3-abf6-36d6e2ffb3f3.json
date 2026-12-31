@@ -1,0 +1,15 @@
+{
+ "id": "f4d5e8b0-62bc-48f3-abf6-36d6e2ffb3f3",
+ "theorem_id": "4546de97-1afa-5bb9-87d1-d4f0094290d6",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T18:14:48.586674+00:00",
+ "updated_at": "2026-12-31T13:20:24.433675+00:00",
+ "accepted_at": "2026-12-30T18:16:36.494811+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Let $v\\ne1$ be squarefree and $8v\\mid W$. There is $c_1>0$ such that for every $0<\\eta\\le\\frac16$ there is $x_0$ with: for every $c$ prime to $W$ and every $x\\ge x_0$, the number of primes $p\\le x$, $p\\equiv c\\pmod W$, such that $\\frac{p+1}2$ has no prime factor $\\ell<x^{1/2-\\eta}$ with $\\ell\\nmid W$ and $(v/\\ell)=-1$, is at least $c_1\\sqrt\\eta\\,x/(\\log x)^{3/2}$.\n\n**Idea.** Iwaniec's lower bound sieve of dimension $\\frac12$, applied to the sieve problem of `p246j_sieve` with $z=x^{1/2-\\eta}$ and level $D=\\lfloor x^{1/2-\\eta/2}\\rfloor$.\n\n**Steps.**\n1. `p246j_sieve` gives $S$ with $X=\\mathrm{Li}(x)/\\varphi(W)\\ge x/(2\\varphi(W)\\log x)$ and remainders $|R_d|=|\\pi(x;dW,j_{dW})-\\mathrm{Li}(x)/\\varphi(dW)|$.\n2. The local density condition $(\\Omega_2)$ with $\\kappa=\\frac12$ for the inert primes is `p246s_inert_omega`; at $z_1=2$ it also gives $V(z)\\ge c\\,(\\log x)^{-1/2}$.\n3. The mission's Proved `p246h_sieve_lower_half` gives $S(\\mathcal A,z)\\ge XV(z)(\\lambda_0(t)-C_h(\\log z)^{-\\gamma})-\\sum_{d\\mid P,\\,d<D}|R_d|$ with $t=\\log D/\\log z\\in[1+\\eta/2,\\frac54]$, and $\\lambda_0(t)\\ge\\frac45\\sqrt\\eta$.\n4. Every $dW$ with $d<D$ is at most $x^{1/2}(\\log x)^{-B}$ for large $x$, so the remainder sum is at most the Bombieri--Vinogradov sum $C_Bx/\\log^2x$ (`ABCarmichael.bombieri_vinogradov`, $A=2$), which is absorbed for large $x$.\n\n**Imported.** `p246j_sieve`, `p246s_inert_omega` (Proved), the mission's Proved `p246h_sieve_lower_half`, and `ABCarmichael.bombieri_vinogradov` (public, Proved).\n\n**Credit.** This is a step in the proof of the form with $p+1$ in place of $p-1$ of Lemma 9.5 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), proved by the same argument with the signs changed. The method is that of W. D. Banks and T. Freiberg (*Carmichael numbers and the sieve*, J. Number Theory 165 (2016), 15--29, Lemma 3.4 and its proof): H. Iwaniec's half-dimensional sieve (*The half dimensional sieve*, Acta Arith. 29 (1976), 69--95, Theorem 1) at the level of distribution given by the Bombieri--Vinogradov theorem, the parity of the number of inert prime factors, and an upper bound sieve for the survivors with two large prime factors (here Lemma 4.3 of the same paper, the form for $dk-1$ of Lemma 3 of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2). The lemma replaces the large-sieve step of Larsen's Lemma 18. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246j_sifted_lower",
+ "has_solution": true
+}

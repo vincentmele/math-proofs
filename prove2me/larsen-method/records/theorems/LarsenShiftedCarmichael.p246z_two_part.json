@@ -1,0 +1,20 @@
+{
+ "theorem_id": "62388fbe-c644-56fd-9db8-a8884e8c4038",
+ "theorem_name": "LarsenShiftedCarmichael.p246z_two_part",
+ "theorem_title": "The 2-part of Euler's function of a modulus whose prime factors p have 2^T not dividing p-1",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246z_two_part (k T : ℕ) (hk4 : k % 4 = 2)\n    (hT : ∀ p : ℕ, p.Prime → p ∣ k / 2 → ¬ 2 ^ T ∣ p - 1) :\n    padicValNat 2 (Nat.totient k) ≤ (T - 1) * (k / 2).primeFactors.card := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $k\\equiv2\\pmod 4$ and $T\\ge0$ be such that no prime $p\\mid k/2$ has $2^T\\mid p-1$. Then the $2$-adic valuation of Euler's function satisfies\n$$v_2(\\varphi(k))\\le (T-1)\\,\\omega(k/2),$$\nwhere $\\omega$ counts distinct prime factors. (So $2^{v_2(\\varphi(k))}\\le 2^{(T-1)\\omega(k/2)}$, the bound on the $2$-part of $(\\mathbb Z/k\\mathbb Z)^\\times$ used for moduli all of whose prime factors $\\ell$ have $2^T\\nmid \\ell-1$.)",
+ "created_at": "2026-12-30T03:25:59.23248+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.prop_4_1_seeds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

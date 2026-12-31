@@ -1,0 +1,20 @@
+{
+ "theorem_id": "625b98f4-a06e-579d-9982-107d2185baa4",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_kmu",
+ "theorem_title": "Landau's bound for K(w) from the oscillatory bound on Re s = -1/2 - 1/(2n)",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField NumberField.InfinitePlace in\ntheorem p246i_kmu (K : Type) [Field K] [NumberField K] (n : ℕ) (hn : Module.finrank ℚ K = n)\n    (hn2 : 2 ≤ n) (A : ℝ)\n    (hA : ∀ lam T : ℝ, ‖∫ t in (-T)..T, Complex.exp ((lam : ℂ) * (t : ℂ) * Complex.I) *\n        ((Complex.Gammaℝ (1 - (((-1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrRealPlaces K *\n            Complex.Gammaℂ (1 - (((-1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrComplexPlaces K) /\n          ((Complex.Gammaℝ (((-1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrRealPlaces K *\n              Complex.Gammaℂ (((-1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrComplexPlaces K) *\n            ∏ j ∈ Finset.range (n + 1), ((((-1 / 2 - 1 / (2 * (n : ℝ)) : ℝ) : ℂ) + (t : ℂ) * Complex.I) + (j : ℂ))))‖ ≤ A)\n    (Kc : ℝ → ℂ)\n    (hKc : ∀ w : ℝ, Kc w = ((1 / (2 * Real.pi) : ℝ) : ℂ) * ∫ t : ℝ,\n      (w : ℂ) ^ ((((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) + (n : ℂ)) *\n        ((|(discr K : ℝ)| : ℝ) : ℂ) ^ ((1 / 2 : ℂ) - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) *\n        ((Complex.Gammaℝ (1 - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrRealPlaces K *\n            Complex.Gammaℂ (1 - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrComplexPlaces K) /\n          ((Complex.Gammaℝ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrRealPlaces K *\n              Complex.Gammaℂ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrComplexPlaces K) *\n            ∏ j ∈ Finset.range (n + 1), ((((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) + (j : ℂ))))) :\n    ∀ w : ℝ, 0 < w → ‖Kc w‖ ≤ A / (2 * Real.pi) * |(discr K : ℝ)| ^ (1 + 1 / (2 * (n : ℝ))) *\n      w ^ ((n : ℝ) - 1 / 2 - 1 / (2 * (n : ℝ))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$ be a number field of degree $n\\ge2$ with discriminant $\\Delta$, let $\\gamma$, $\\mu=-\\frac12-\\frac1{2n}$ and $G(s)=\\gamma(1-s)/(\\gamma(s)s(s+1)\\cdots(s+n))$ be as usual, and let\n$$K(w)=\\frac1{2\\pi}\\int_{-\\infty}^{\\infty}w^{s+n}|\\Delta|^{1/2-s}G(s)\\,dt,\\qquad s=-\\tfrac14+it .$$\nIf $A$ bounds $|\\int_{-T}^{T}e^{i\\lambda t}G(\\mu+it)\\,dt|$ for all real $\\lambda,T$, then for every $w>0$\n$$|K(w)|\\le\\frac{A}{2\\pi}\\,|\\Delta|^{1+\\frac1{2n}}\\,w^{\\,n-\\frac12-\\frac1{2n}} .$$\n(Move the line of integration to $\\mathrm{Re}\\,s=\\mu$: no pole lies in between and the horizontal integrals tend to $0$, so $K(w)=\\lim_T\\frac1{2\\pi}w^{\\mu+n}|\\Delta|^{1/2-\\mu}\\int_{-T}^{T}e^{it\\log(w/|\\Delta|)}G(\\mu+it)\\,dt$.)",
+ "created_at": "2026-12-30T08:07:48.370371+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_kbound`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

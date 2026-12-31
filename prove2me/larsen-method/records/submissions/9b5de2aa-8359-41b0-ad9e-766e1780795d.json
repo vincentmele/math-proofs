@@ -1,0 +1,15 @@
+{
+ "id": "9b5de2aa-8359-41b0-ad9e-766e1780795d",
+ "theorem_id": "81e4e724-4e55-59af-b67c-4cb7808f67ee",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T05:45:44.630578+00:00",
+ "updated_at": "2026-12-31T13:15:56.589919+00:00",
+ "accepted_at": "2026-12-30T11:02:15.907552+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** With $a,b,m,q_0,a_0,\\ell_0$ as in Proposition 4.1 ($\\ell_0$ only required to be even when $a=-1$), $0<\\iota\\le\\frac1{1000}$, $E(\\iota)=\\frac{1-2\\iota}{1+2\\iota}(1-\\iota)\\frac{(\\frac1{18}-3\\iota)(1-\\iota)(\\frac15-5\\iota)}{\\frac65-5\\iota}$ and $\\eta>0$: there is $X_1$ such that for all $X\\ge X_1$\n$$X^{E(\\iota)-\\eta}<\\mathrm{seedCount}(X),$$\nthe number of squarefree $N\\le X$ prime to $2|b|mq_0$ with $\\omega(N)\\equiv2\\ (\\ell_0)$ and $p\\equiv a_0\\ (q_0)$, $p-a\\mid mN-b$ for all primes $p\\mid N$.\n\n**Idea.** The count is known at a sparse set of scales $s$ (`LarsenShiftedCarmichael.p246f_at_scale`); the scales are dense on a logarithmic scale and the count is monotone, so the bound passes to every large $X$.\n\n**Steps.** (1) `LarsenShiftedCarmichael.p246f_at_scale` gives $H,y_1,J(y),P(y),N(y)$ with the stated size bounds, and for each $\\varepsilon>0$ a $y_2$ such that $s^{E(\\iota)-\\varepsilon}<\\mathrm{seedCount}(s)$ for all scales $s=P(y)^{2HJ(y)+(1+2\\iota)J'}$ with $y\\ge\\max(y_1,y_2)$, $J(y)^2\\le J'\\le N(y)^\\iota$. (2) `LarsenShiftedCarmichael.p246f_dense` with $\\theta=\\frac16-2\\iota$, $\\theta'=\\theta+\\iota(\\frac1{18}-3\\iota)$ shows that these scales are dense: for every $\\eta'>0$ and large $X$ some scale $s$ has $1<s\\le X$ and $\\log X\\le(1+\\eta')\\log s$. (3) The seed count is monotone in $X$ (the set grows with $X$ and lies in $\\{N\\le\\lfloor X\\rfloor\\}$, so it is finite). (4) Large scales have large $y$: if $y<y_2$ then, with $Y=\\max(y_1,y_2)$, $\\log P\\le7Y^{\\theta'}\\log Y$, $J\\le e^{400Y^\\theta\\log Y}$ and $J'\\le N^\\iota\\le e^{\\iota Y}$ bound $s$ by an explicit constant, so every scale above that constant has $y\\ge y_2$ and satisfies the bound of (1). (5) `LarsenShiftedCarmichael.lemma_4_11_scales` with $c=E(\\iota)>0$ (the set of scales, density, monotonicity and the bound on large scales) gives $X^{E(\\iota)-\\eta}<\\mathrm{seedCount}(X)$ for all large $X$.\n\n**Credit.** This is the passage from the scales to all large $x$ in Proposition 4.1 and §4.5 \"the assembly\" of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189, using Lemma 4.11 (Lemmas 4.9–4.11); the method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (Propositions 1 and 4, Lemma 15, Section 7), with the targets $(2,0,0,0)$ and the target $0$ in Lemma 15 following the mechanism of D. Larsen and T. Wright. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246f_count",
+ "has_solution": true
+}

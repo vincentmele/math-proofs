@@ -1,0 +1,14 @@
+LC numbers read: 4216, largest 99985940351
+necessity check: 4216 LC numbers x 999 moduli = 4211784 pairs; LC-incompatible pairs: 0
+control (must fail): pairs in Carmichael-incompatible classes: 135028; e.g. [n=399 in 0 mod 21 (Carmichael cond 1) n=399 in 21 mod 42 (Carmichael cond 1) n=399 in 0 mod 57 (Carmichael cond 1) n=399 in 21 mod 63 (Carmichael cond 1) n=399 in 63 mod 84 (Carmichael cond 1)]
+progressions r mod m, 0 <= r < m, 2 <= m <= 1000: 500499
+  incompatible(C1)                         132871
+  incompatible(C2)                         6830
+  incompatible(C3)                         4043
+  reduced                                  304191
+  contains LC<=N                           27289
+  odd-order witness                        25275
+  square witness only                      0
+  none found                               0
+  INCOMPATIBLE WITH LC (must be 0)         0
+  INCOMPATIBLE WITH WITNESS (must be 0)    0

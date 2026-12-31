@@ -1,0 +1,15 @@
+{
+ "id": "e90c7a6b-48c8-45af-bd31-1304c38cbe0d",
+ "theorem_id": "1970e3f9-8742-5d30-9b6c-fdbcfa577e5a",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-31T02:38:03.913702+00:00",
+ "updated_at": "2026-12-31T13:19:55.942381+00:00",
+ "accepted_at": "2026-12-31T02:40:32.663755+00:00",
+ "vote_count": 0,
+ "explanation": "**Idea.** At $(a,b)=(1,1)$, $(a,b)$-compatibility is Larsen's compatibility.\n\n**Steps.** For $g$ squarefree, $\\varphi(g)=\\prod(p-1)$ and $\\lambda(g)=\\operatorname{lcm}(p-1)\\mid\\varphi(g)$, with the same prime factors, so $(g,2\\varphi(g))=1$ iff $g$ is odd, squarefree and prime to $\\lambda_1(g)$ (Mathlib's Carmichael function). C2 agrees ($\\lambda(1)=1$, $\\lambda_1(1)=2$, and $r$ is odd when $m$ is even and $g=1$). For C3: under $4\\mid m$, $r\\not\\equiv1\\pmod 4$ and C2 every prime of $g$ is $\\equiv3\\pmod4$, and under $3\\mid m$, $r\\not\\equiv1\\pmod3$ every prime of $g$ other than $3$ is $\\equiv2\\pmod 3$; so the primes are $\\equiv11\\pmod{12}$, and Larsen's exclusion of $r/g\\equiv5,7\\pmod{12}$ when $36\\mid m$, $r\\equiv3\\pmod{12}$ is exactly $r/g\\equiv\\pm1\\pmod{12}$ in the remaining cases.\n\n**Credit.** The notion of compatibility, the witness idea and the necessity argument are those of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2 (compatibility on p. 5, necessity on p. 48), here for $(a,b)$-Carmichael numbers with $a=\\pm1$ and $b$ odd, where $p-a\\mid n-b$ for every prime $p\\mid n$. For $a=-1$ these are the numbers that go back to É. Lucas (Lucas–Carmichael numbers); for $a=1$, Carmichael's numbers. Dirichlet's theorem on primes in arithmetic progressions and the Chinese remainder theorem are used as stated in Mathlib. The statement and the proof strategy are those of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.ab_compat_one_one",
+ "has_solution": true
+}

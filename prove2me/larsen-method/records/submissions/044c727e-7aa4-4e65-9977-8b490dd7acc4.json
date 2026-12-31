@@ -1,0 +1,15 @@
+{
+ "id": "044c727e-7aa4-4e65-9977-8b490dd7acc4",
+ "theorem_id": "880aa8d2-baca-5a93-8e9e-3b87ceb256f8",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-29T18:46:37.539289+00:00",
+ "updated_at": "2026-12-31T13:11:52.642553+00:00",
+ "accepted_at": "2026-12-29T18:47:59.925252+00:00",
+ "vote_count": 0,
+ "explanation": "## Lemma 9.4: two or three units with a prescribed product, congruent to $3$ modulo $4$ and not to $1$ at odd primes\n\n**Statement.** Let $q\\ge1$ and let $a\\bmod q$ be a reduced class containing an integer $\\equiv1$ or $11 \\pmod{12}$. Put $Q=\\operatorname{lcm}(q,4)$.\nThere are $k\\in\\{2,3\\}$ and integers $a_1,\\dots,a_k$ with $(a_i,Q)=1$, $a_i\\equiv3\\pmod4$, $a_i\\not\\equiv1$ modulo every odd prime $\\ell\\mid q$,\nand $a_1\\cdots a_k\\equiv a\\pmod q$.\n\n**Idea.** This is the construction on page 51 of Larsen's paper, with the condition modulo $4$ added. First the parity of $k$:\nthe condition forces $a_i\\equiv2\\pmod3$ when $3\\mid q$ and $a_i\\equiv3\\pmod4$ when $4\\mid q$, so the product is $(-1)^k$ modulo $3$ and modulo $4$.\nSo $k$ must be even exactly when $a\\equiv1$ modulo $3$ (if $3\\mid q$) and modulo $4$ (if $4\\mid q$); if $12\\mid q$ the hypothesis on $a$ makes\nthese two requirements agree. Then one chooses the residues of the $a_i$ prime by prime and combines them by the Chinese remainder theorem:\n- at $2$ with $4\\mid q$ and at $3$: $(-1,-a)$ for $k=2$ and $(-1,-1,a)$ for $k=3$;\n- at $2$ with $4\\nmid q$: all $a_i=3$, and the product is odd, which is all that $a$ asks modulo $2^{v_2(q)}\\le2$;\n- at a prime $\\ell\\ge5$: choose $x\\in\\{2,3\\}$ with $x\\not\\equiv a$, and $y\\equiv ax^{-1}\\pmod{\\ell^e}$ (then $x,y\\not\\equiv0,1$); for $k=3$ take\n  the extra factor $2$ and apply the same to $a/2$.\n\n**Steps in Lean.**\n1. `loc5`, `loc2`, `loc3`: the local vectors, for $k=2$ and $k=3$, with the parity of $k$ read off from $a\\bmod 3$ and $a\\bmod 4$ by `omega`.\n2. `crt_int`: the Chinese remainder theorem over the primes of $Q$ with prime-power moduli (`Nat.chineseRemainderOfFinset`).\n3. `assemble`: from local solutions at all primes $\\ell\\mid Q$ to the $a_i$. The product congruence modulo $q$ is checked on every\n   prime power $p^j\\mid q$ (`Nat.dvd_iff_prime_pow_dvd_dvd`).\n\n**Credit.** The statement is Lemma 9.4 of V. Mele, \"Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every\ncompatible progression, and the exponent $1/108$\", preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189. The construction of the $a_i$ is D. Larsen's\n(arXiv:2504.09056v2, p. 51); the paper adds the congruence modulo $4$. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.lemma_9_4_residues",
+ "has_solution": true
+}

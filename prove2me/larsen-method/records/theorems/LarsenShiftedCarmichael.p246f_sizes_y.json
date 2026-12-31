@@ -1,0 +1,20 @@
+{
+ "theorem_id": "d650bb76-ff03-569e-8fea-8df0982fa654",
+ "theorem_name": "LarsenShiftedCarmichael.p246f_sizes_y",
+ "theorem_title": "Numerical conditions of the configuration that involve only y",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246f_sizes_y (ι : ℝ) (hι : 0 < ι) (hι' : ι ≤ 1 / 1000) (ℓ₀ n B₀ : ℕ) (c X₀ : ℝ)\n    (hc : 0 < c) :\n    ∃ y₀ : ℝ, ∀ y : ℝ, y₀ ≤ y → ∀ (w : ℕ) (t x : ℝ),\n      w = ⌊y ^ (1 / 6 - 2 * ι + ι * (1 / 18 - 3 * ι))⌋₊ → t = y ^ w → x = t ^ (1 / (1 / 5 - 5 * ι)) →\n      16 ≤ y ∧ y ≤ x ∧ 8 ≤ x ∧ X₀ ≤ x ∧ (B₀ : ℝ) < x ∧ (ℓ₀ : ℝ) < y ^ ((1 : ℝ) / 6 - ι) ∧\n      Real.sqrt y ≤ y / (2 ^ 6 * Real.log y ^ 10) ∧\n      x + 1 < Real.sqrt y ^ w * (x / Real.log x ^ 3) ∧\n      (((⌊y⌋₊ ^ w * ⌊x⌋₊ + 1 : ℕ) : ℝ) ≤ x ^ (2 : ℝ)) ∧\n      (∀ K₁c K₂c : ℝ, c * x / (Real.log x * Real.log (Real.log x)) ≤ K₁c →\n        c * x / (Real.log x * Real.log (Real.log x)) ≤ K₂c →\n        K₁c * (2 * x / Real.log x ^ 2 + (1 + 2 ^ ((2 * n + 1 : ℝ) / ι)) * ℓ₀ * x /\n            (Real.log x * Real.log (Real.log x) ^ 2)) +\n          K₂c * (2 * x / Real.log x ^ 2 + (1 + 2 ^ ((2 * n + 1 : ℝ) / ι)) * ℓ₀ * x /\n            (Real.log x * Real.log (Real.log x) ^ 2)) < K₁c * K₂c) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Numerical conditions of the configuration that involve only $y$.** Fix $0<\\iota\\le\\frac1{1000}$, $\\ell_0,n,B_0\\in\\mathbb N$, $c>0$ and $X_0$. For every large $y$, with $w=\\lfloor y^{\\theta'}\\rfloor$, $t=y^w$, $x=t^{1/(1/5-5\\iota)}$: $16\\le y\\le x$, $8\\le x$, $X_0\\le x$, $B_0<x$, $\\ell_0<y^{1/6-\\iota}$, $\\sqrt y\\le y/(2^6\\log^{10}y)$, $x+1<(\\sqrt y)^wx/\\log^3x$, $\\lfloor y\\rfloor^w\\lfloor x\\rfloor+1\\le x^2$, and for all $K_1,K_2\\ge cx/(\\log x\\log\\log x)$: $(K_1+K_2)e<K_1K_2$ with $e=2x/\\log^2x+(1+2^{(2n+1)/\\iota})\\ell_0x/(\\log x(\\log\\log x)^2)$.",
+ "created_at": "2026-12-30T05:02:31.068174+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael\nimport Definitions.Def_LarsenShiftedCarmichaelV3",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246f_sizes_cfg`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

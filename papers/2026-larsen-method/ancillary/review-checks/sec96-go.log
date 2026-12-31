@@ -1,0 +1,15 @@
+R1 Lemma 9.23, 2<=m<=5000: compatible classes 8914511; F3 982251, F4 683410, both 80096; |P0| = 1 prime in 1505469, 2 primes in 80096; max p4 932711541763
+R1 sub-claim failures: 0; conclusion failures: 0
+R1 control c1 (must be > 0): obstructed classes without Lemma 9.23: 1585565
+R1 control c2 (must be all): classes failing only C3: 99864; with F3 and 3|g: 99864; where a prime 5 = 2 mod 3 breaks C1: 99864
+R1 control c3 (must be > 0): F3 classes where p3 = -1 mod 9 leaves no class a': 225424 of 982251
+R1 control c4 (must be > 0): F4 classes where p4 = 7 mod 8 leaves no class or a' = 3 mod 4: 190767 of 683410
+R2 Lemma 9.21, q<=1000: hypothesis classes 243881, construction failures 0; control q<=60: classes without hypothesis 223, with no pair (must be all) 223
+R3 necessity: 8427784 pairs (n, m), 2<=m<=2000: incompatible 0
+R3 Cor. 9.20: 1260584 pairs (n, m), 2<=m<=300: n not an odd-order witness (t=1) for n mod m: 0
+R3 control (must reject all): sign flipped, accepted 0 of 1260584
+R3 LC numbers mod 12: 1:2 3:24 5:95 7:57 11:4038; divisible by 3: 24, of which = 3 mod 9: 24
+
+real	0m7.398s
+user	0m7.366s
+sys	0m0.033s

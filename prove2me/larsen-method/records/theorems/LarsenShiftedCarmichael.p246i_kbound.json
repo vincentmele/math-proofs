@@ -1,0 +1,20 @@
+{
+ "theorem_id": "5334df60-dc61-5e68-bd57-954c7a890917",
+ "theorem_name": "LarsenShiftedCarmichael.p246i_kbound",
+ "theorem_title": "Landau's bounds for the kernel K(w) and for its n-th difference",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen NumberField NumberField.InfinitePlace in\ntheorem p246i_kbound (K : Type) [Field K] [NumberField K] (n : ℕ) (hn : Module.finrank ℚ K = n)\n    (hn2 : 2 ≤ n) (Kc : ℝ → ℂ)\n    (hKc : ∀ w : ℝ, Kc w = ((1 / (2 * Real.pi) : ℝ) : ℂ) * ∫ t : ℝ,\n      (w : ℂ) ^ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I + (n : ℂ)) *\n        ((|(discr K : ℝ)| : ℝ) : ℂ) ^ ((1 / 2 : ℂ) - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) *\n        ((Complex.Gammaℝ (1 - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrRealPlaces K *\n            Complex.Gammaℂ (1 - (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I)) ^ nrComplexPlaces K) /\n          ((Complex.Gammaℝ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrRealPlaces K *\n              Complex.Gammaℂ (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I) ^ nrComplexPlaces K) *\n            ∏ j ∈ Finset.range (n + 1), (((-1 / 4 : ℝ) : ℂ) + (t : ℂ) * Complex.I + (j : ℂ))))) :\n    (∀ w : ℝ, 0 < w → |(Kc w).re| ≤ ((n : ℝ) + 1) ^ (16 * ((n : ℝ) + 1)) *\n        |(discr K : ℝ)| ^ (1 + 1 / (2 * (n : ℝ))) * w ^ ((n : ℝ) - 1 / 2 - 1 / (2 * (n : ℝ)))) ∧\n    (∀ w z : ℝ, 0 < z → z ≤ w →\n      |∑ l ∈ Finset.range (n + 1), (-1 : ℝ) ^ (n - l) * (n.choose l : ℝ) * (Kc (w + (l : ℝ) * z)).re| ≤\n        ((n : ℝ) + 1) ^ (16 * ((n : ℝ) + 1)) * z ^ n * |(discr K : ℝ)| ^ (1 / (2 * (n : ℝ))) *\n          w ^ (1 / 2 - 1 / (2 * (n : ℝ)))) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $K$ be a number field of degree $n\\ge2$ with discriminant $\\Delta$, $r_1$ real and $r_2$ complex places, $\\gamma(s)=\\Gamma_{\\mathbb R}(s)^{r_1}\\Gamma_{\\mathbb C}(s)^{r_2}$, and for $w>0$ let\n$$K(w)=\\frac1{2\\pi}\\int_{-\\infty}^{\\infty}w^{s+n}\\,|\\Delta|^{1/2-s}\\,\\frac{\\gamma(1-s)}{\\gamma(s)\\,s(s+1)\\cdots(s+n)}\\,dt,\\qquad s=-\\tfrac14+it$$\n(Landau's kernel). Put $A=(n+1)^{16(n+1)}$. Then for $w>0$\n$$|\\mathrm{Re}\\,K(w)|\\le A\\,|\\Delta|^{1+\\frac1{2n}}\\,w^{\\,n-\\frac12-\\frac1{2n}},$$\nand for $0<z\\le w$\n$$\\Big|\\sum_{l=0}^{n}(-1)^{n-l}\\binom nl\\,\\mathrm{Re}\\,K(w+lz)\\Big|\\le A\\,z^n\\,|\\Delta|^{\\frac1{2n}}\\,w^{\\frac12-\\frac1{2n}}.$$\n(Landau's kernel estimates, as in Lee's Theorem 3.2 and Lemma 3.4: move the line to $\\mathrm{Re}\\,s=-\\frac12-\\frac1{2n}$, respectively, after writing the $n$-th difference as an iterated integral of $K^{(n)}$, to $\\mathrm{Re}\\,s=\\frac12-\\frac1{2n}$, and bound the resulting oscillatory integrals uniformly with Stirling's formula and Landau's lemma on $\\int u^{-1/2}e^{-iu(\\log u-\\mu)}du$.)",
+ "created_at": "2026-12-30T07:35:57.073642+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246i_kernel`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

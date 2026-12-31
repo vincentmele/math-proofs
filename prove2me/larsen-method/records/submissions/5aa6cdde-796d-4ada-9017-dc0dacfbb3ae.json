@@ -1,0 +1,15 @@
+{
+ "id": "5aa6cdde-796d-4ada-9017-dc0dacfbb3ae",
+ "theorem_id": "eee06e2a-54d0-5a3f-8b8e-a3b8770351d4",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T01:01:50.120014+00:00",
+ "updated_at": "2026-12-31T13:14:05.300033+00:00",
+ "accepted_at": "2026-12-30T01:03:44.429965+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** For every finite set $s$ and every $m\\in\\mathbb N$,\n\n$$\\#\\{T\\subseteq s:\\ |T|\\le m\\}\\ \\le\\ (|s|+1)^m .$$\n\n**Idea.** Count the subsets by their size and compare each binomial coefficient with the matching term of the binomial expansion of $(|s|+1)^m$.\n\n**Steps.**\n\n1. Grouping the subsets by their size $j\\in\\{0,\\dots,m\\}$, the left side equals $\\sum_{j=0}^{m}\\binom nj$ with $n=|s|$.\n2. For $j\\le m$ we have $\\binom nj\\le n^j$ and $1\\le\\binom mj$, so $\\binom nj\\le\\binom mj\\,n^j$.\n3. By the binomial theorem, $\\sum_{j=0}^{m}\\binom mj\\,n^j=(n+1)^m$.\n\n**Credit.** An elementary count. It bounds the number of index sets $T$ in the union bounds of the random construction of the moduli (D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, the union bound, p. 23), and it is a lemma in the proof of Proposition 7.6 of V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189 (Section 7). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.p246r_count",
+ "has_solution": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "99d177ef-c5ab-4e72-9156-979f624189b5",
+ "theorem_id": "5873dcc0-49e8-566c-a1ed-4fc594d20497",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-30T18:29:34.665048+00:00",
+ "updated_at": "2026-12-31T13:15:54.699255+00:00",
+ "accepted_at": "2026-12-30T18:30:46.132485+00:00",
+ "vote_count": 0,
+ "explanation": "Throughout, $a\\in\\{1,-1\\}$, $b$ is odd, $M_P=\\lambda_a(P)/2$ with $\\lambda_a(P)=\\operatorname{lcm}\\{r-a: r\\mid P \\text{ prime}\\}$ ($\\lambda_a(1)=2$), $E=\\{-s^2,-3s^2: s\\text{ odd}\\}$, and a *square multiplier* $P$ for $(a,b)$ is a positive odd squarefree integer with (i) $r\\nmid b$ and $r\\equiv a+2\\pmod4$ for every prime $r\\mid P$, (ii) $\\gcd(M_P,bP)=1$, (iii) $bP^{-1}$ a square in $\\mathbb Z/M_P\\mathbb Z$, (iv) $bP\\notin E$. (An admissible multiplier has (iii) replaced by odd multiplicative order.)\n\n**Every exceptional value has a square multiplier.** For $a\\in\\{1,-1\\}$ and every $b\\in E$ there is a square multiplier $P$ for $(a,b)$.\n\n**Proof.** Write $b=-s^2$ or $b=-3s^2$ with $s$ odd; the four cases are four lemmas. $(a,b)=(-1,-s^2)$: a prime $P\\equiv1\\pmod{4|s|}$ (Dirichlet). $(1,-s^2)$: a prime $P\\equiv4|s|-1\\pmod{8|s|}$ all of whose prime divisors of $(P-1)/2$ are $1\\bmod4$. $(-1,-3s^2)$: a prime $P\\equiv1\\pmod{24|s|}$ with $(3/\\ell)=1$ for every prime $\\ell\\mid(P+1)/2$. $(1,-3s^2)$: $P=p_1p_2$, a product of two primes (no single prime works).\n\n**Credit.** These are the multipliers for the exceptional set $E$ that Table 1 of the paper provides for $|b|\\le1000$, here for all $b\\in E$. The method is that of D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2, as adapted to $(\\pm1,b)$-Carmichael numbers in V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$*, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189; the multiplier lemmas for the exceptional values of $b$ use the lemma of its Section 9 on primes $p$ in a residue class with $\\chi(\\ell)=1$ for every prime $\\ell\\mid(p\\mp1)/2$ (the special case $b=-1$ of the multiplier construction goes back to W. D. Banks and T. Freiberg, Lemma 3.4 of their paper on Lucas–Carmichael numbers), Dirichlet's theorem on primes in arithmetic progressions, and the Gauss–Jacobi law of quadratic reciprocity for the Jacobi symbol. Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.square_multiplier_E",
+ "has_solution": true
+}

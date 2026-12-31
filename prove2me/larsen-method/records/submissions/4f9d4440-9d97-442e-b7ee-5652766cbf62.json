@@ -1,0 +1,15 @@
+{
+ "id": "4f9d4440-9d97-442e-b7ee-5652766cbf62",
+ "theorem_id": "bacde737-6d8e-56c6-8523-2419e47e73f4",
+ "username": "vincentmele",
+ "status": "ACCEPTED",
+ "error_message": "",
+ "created_at": "2026-12-28T01:36:03.871758+00:00",
+ "updated_at": "2026-12-31T13:02:20.369263+00:00",
+ "accepted_at": "2026-12-28T01:36:58.644781+00:00",
+ "vote_count": 0,
+ "explanation": "**Statement.** Assume `SeedProperty (1/108)`. For $m\\ge1$ and $r$ coprime to $m$, and every $\\varepsilon>0$, for all large $x$ there are more than $x^{1/108-\\varepsilon}$ Carmichael numbers $n\\le x$ with $n\\equiv r\\pmod m$.\n\n**Idea.** By Dirichlet's theorem choose a prime $p_0>\\max(m,3)$ with $p_0\\equiv r\\pmod m$ (`Nat.forall_exists_prime_gt_and_eq_mod`). Apply Proposition 4.1 (`SeedProperty (1/108)`)\nwith the multiplier $p_0$ in place of $m$ and $\\ell_0=2$, take $N\\ne1$ among the seeds, and apply the step to $N$; then $p_0N\\le x$ when $N\\le x/p_0$, and the counting lemma `p246b_transfer` gives the power count.\n\n**Steps.** (1) $p_0$ as above; $q_0=\\operatorname{lcm}(4,m,p_0-1)$, $a_0=q_0-1$, $a=b=1$, $\\ell_0=2$. (2) The hypotheses of Proposition 4.1: $p_0$ odd, squarefree, $1\\cdot p_0\\notin E$ (positive); $q_0$ even; $\\gcd(q_0-1,q_0)=1$; $\\gcd(q_0-2,q_0)=2$ since $q_0$ is even; $4\\nmid2$.\n(3) A seed is squarefree, $\\le x/p_0$, prime to $2p_0q_0$, with $\\omega$ even, and $p\\equiv-1\\pmod{q_0}$, $p-1\\mid p_0N-1$; for $N\\ne1$, `carmichael_class_step` gives that $p_0N$ is a Carmichael number $\\equiv r\\pmod m$. (4) `p246b_transfer`.\nNo GRH, and no counting theorem for classes, is used.\n\n**Credit.** The statement and its proof are from V. Mele, *Larsen's method for $(\\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent $1/108$* (preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189), the proof of Theorem 1.6 (a) assuming Proposition 4.1 (Section 5). The method, and every result of Larsen that the manuscript's Proposition 4.1 builds on, is D. Larsen, *Carmichael numbers in all possible arithmetic progressions*, arXiv:2504.09056v2; this step uses none of his results directly. Dirichlet's theorem on primes in arithmetic progressions is Mathlib's (`Nat.forall_exists_prime_gt_and_eq_mod`). Lean proof written with Claude.\n",
+ "deprecated_at": null,
+ "theorem_name": "LarsenShiftedCarmichael.thm_1_6_a_from_prop_4_1",
+ "has_solution": true
+}

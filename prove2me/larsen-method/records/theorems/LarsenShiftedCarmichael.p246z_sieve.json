@@ -1,0 +1,20 @@
+{
+ "theorem_id": "b77a2762-90b7-55b4-b4e7-dd2177712028",
+ "theorem_name": "LarsenShiftedCarmichael.p246z_sieve",
+ "theorem_title": "Few moduli k have a divisor q on which a weighted family of Jacobi symbols is almost always 1",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246z_sieve (x z : ℝ) (t j J : ℕ) (hx : 8 ≤ x) (hz : 1 ≤ z) (hj : 1 ≤ j) (hjJ : 4 * j ≤ J ^ 2)\n    (𝔅 : Finset ℕ) (h𝔅 : ∀ B ∈ 𝔅, Odd B ∧ Squarefree B) (M : ℕ) (hM : ∀ B ∈ 𝔅, B ≤ M)\n    (w : ℕ → ℝ) (hw : ∀ B ∈ 𝔅, 0 ≤ w B) (hW : 0 < ∑ B ∈ 𝔅, w B) (R : ℝ)\n    (hR : R * ∑ B ∈ 𝔅, w B ^ 2 ≤ (∑ B ∈ 𝔅, w B) ^ 2) (𝒬 : Finset ℕ)\n    (h𝒬 : ∀ q ∈ 𝒬, Odd q ∧ z < q ∧ (q : ℝ) ≤ x ∧ ArithmeticFunction.cardFactors q ≤ t ∧\n      ∑ B ∈ 𝔅.filter (fun B : ℕ => jacobiSym (B : ℤ) q ≠ 1), w B ≤ (1 / (J : ℝ) ^ 2) * ∑ B ∈ 𝔅, w B)\n    (hM4 : (M : ℝ) ^ 4 ≤ (z / 2) ^ j)\n    (hM2 : 32 * ((j : ℝ) * Real.log x ^ 3 * ((j * t + 1 : ℕ) : ℝ) ^ t) ^ j < (M : ℝ) ^ 2)\n    (hRj : 16 * (2 * (j : ℝ) * Real.log x ^ 3 * ((j * t + 1 : ℕ) : ℝ) ^ t) ^ j < R) :\n    (((Finset.Icc 1 ⌊x⌋₊).filter (fun k : ℕ => k % 4 = 2 ∧ ∃ q ∈ 𝒬, q ∣ k)).card : ℝ) ≤ x / Real.log x ^ 2 := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $x\\ge 8$, $z\\ge1$ and $t,j,J\\in\\mathbb N$ with $j\\ge1$ and $4j\\le J^2$. Let $\\mathfrak B$ be a finite set of odd squarefree integers, all at most $M$, with weights $w_B\\ge0$ of positive total $W=\\sum w_B$ and effective size $R$: $R\\sum_Bw_B^2\\le W^2$. Let $\\mathcal Q$ be a set of odd integers $q$ with $z<q\\le x$ and $\\Omega(q)\\le t$ such that, for every $q\\in\\mathcal Q$, the elements $B$ with Jacobi symbol $(B/q)\\ne1$ have total weight at most $W/J^2$. Assume\n$$M^4\\le (z/2)^j,\\qquad 32\\bigl(j\\log^3x\\,(jt+1)^t\\bigr)^j<M^2,\\qquad 16\\bigl(2j\\log^3x\\,(jt+1)^t\\bigr)^j<R .$$\nThen the number of $k\\le x$ with $k\\equiv2\\pmod 4$ that are divisible by some $q\\in\\mathcal Q$ is at most $x/\\log^2x$.\n(Count $k$ by $\\sum_q x/(2q)$; pigeonhole over the dyadic ranges $[2^i,2^{i+1})$ gives a range with at least $2^i/\\log^3x$ elements of $\\mathcal Q$; compare with the amplification bound for $j$-fold products.)",
+ "created_at": "2026-12-30T03:12:05.775887+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.prop_4_1_seeds`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

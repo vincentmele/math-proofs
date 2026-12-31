@@ -1,0 +1,20 @@
+{
+ "theorem_id": "e06d67ff-d2b9-51a9-b0aa-35cf17ecaddb",
+ "theorem_name": "LarsenShiftedCarmichael.p246u_lower",
+ "theorem_title": "Many k with dk + a prime, k/2 rough and composite, in a residue class",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\nopen Classical in\ntheorem p246u_lower (a : ℤ) (ha : a = 1 ∨ a = -1) (q₀ : ℕ) (hq₀ : 0 < q₀) (hq₀e : Even q₀) (a₀ : ℤ)\n    (ha₀ : Int.gcd a₀ q₀ = 1) (ha₀' : Int.gcd (a₀ - a) q₀ = 2) (ι δ : ℝ) (hι : 0 < ι)\n    (hι' : ι ≤ 1 / 100) (hδ : 4 * ι < δ) (hδ' : δ ≤ 1 / 5) :\n    ∃ c : ℝ, 0 < c ∧ ∃ x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → ∀ d dstar : ℕ, Odd d →\n      (d : ℝ) ≤ x ^ (δ - 4 * ι) → d ≤ 2 * Nat.totient d → Nat.Coprime d q₀ → d ≡ dstar [MOD q₀] →\n      ∑ q ∈ (Finset.Icc 1 ⌊x ^ δ⌋₊).filter (fun q => 2 * d ∣ q), apError ((d : ℝ) * x) q <\n        x / Real.log x ^ 10 →\n      c * x / Real.log x ^ 2 ≤\n        (((Finset.Icc 1 ⌊x⌋₊).filter fun k => Even k ∧ x ^ ι < ((k / 2).minFac : ℝ) ∧\n          ¬ (k / 2).Prime ∧ ((dstar * k : ℕ) : ℤ) ≡ a₀ - a [ZMOD q₀] ∧\n          (((d * k : ℕ) : ℤ) + a).natAbs.Prime).card : ℝ) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "Let $a\\in\\{1,-1\\}$, let $q_0>0$ be even, let $a_0$ be an integer with $(a_0,q_0)=1$ and $(a_0-a,q_0)=2$, and let $0<\\iota\\le\\frac1{100}$, $4\\iota<\\delta\\le\\frac15$. There are $c>0$ and $x_0$ such that for all $x\\ge x_0$ and all integers $d,d^\\star$ with $d$ odd, $d\\le x^{\\delta-4\\iota}$, $d\\le2\\varphi(d)$, $(d,q_0)=1$, $d\\equiv d^\\star\\ (\\mathrm{mod}\\ q_0)$ and\n$$\\sum_{\\substack{q\\le x^{\\delta}\\\\ 2d\\mid q}}\\ \\max_{(c,q)=1}\\Bigl|\\pi(dx;q,c)-\\frac{\\pi(dx)}{\\varphi(q)}\\Bigr|<\\frac{x}{\\log^{10}x},$$\nthe number of $k\\le x$ such that $k$ is even, every prime factor of $k/2$ exceeds $x^{\\iota}$, $k/2$ is not prime, $d^\\star k\\equiv a_0-a\\ (\\mathrm{mod}\\ q_0)$ and $|dk+a|$ is prime, is at least $c\\,x/\\log^2x$.",
+ "created_at": "2026-12-30T02:15:36.470493+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib\nimport Definitions.Def_ABCarmichael\nimport Definitions.Def_LarsenShiftedCarmichael",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246u_s5`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,20 @@
+{
+ "theorem_id": "1fbb4109-3a70-5461-93a3-a3f29e978e97",
+ "theorem_name": "LarsenShiftedCarmichael.p246p_wprod",
+ "theorem_title": "Mertens bounds for the sieve products",
+ "status": "Proved",
+ "formal_statement": "namespace LarsenShiftedCarmichael\n\ntheorem p246p_wprod :\n    ∃ C : ℝ, 0 < C ∧\n      (∀ (z : ℝ) (E : Finset ℕ), 3 ≤ z →\n        ∏ p ∈ (Finset.range ⌈z⌉₊).filter (fun p : ℕ => p.Prime ∧ (p : ℝ) < z ∧ p ∉ E),\n            (1 - 2 / (p : ℝ)) ≤\n          C * Real.exp (2 * ∑ p ∈ E.filter Nat.Prime, (1 : ℝ) / p) / Real.log z ^ 2) ∧\n      (∃ Y₁ : ℝ, ∀ y : ℝ, Y₁ ≤ y →\n        ∑ p ∈ (Finset.range (⌊y⌋₊ + 1)).filter\n            (fun p : ℕ => p.Prime ∧ y ^ ((1 : ℝ) / 100) ≤ (p : ℝ)), (1 : ℝ) / p ≤ 7) := by\n  sorry\n\nend LarsenShiftedCarmichael",
+ "natural_language_statement": "**Two consequences of Mertens' theorem.** There is $C>0$ such that (i) for every real $z\\ge3$ and every finite set $E$ of natural numbers,\n$$\\prod_{p<z,\\ p\\notin E}\\Bigl(1-\\frac2p\\Bigr)\\le\\frac{C}{\\log^2 z}\\exp\\Bigl(2\\sum_{p\\in E}\\frac1p\\Bigr)$$\n(products and sums over primes), and (ii) there is $Y_1$ with $\\sum_{y^{1/100}\\le p\\le y}1/p\\le7$ for every $y\\ge Y_1$.",
+ "created_at": "2026-12-29T18:24:49.235814+00:00",
+ "vote_count": 0,
+ "tags": [
+  "carmichael-numbers",
+  "number-theory"
+ ],
+ "preamble": "import Mathlib",
+ "source": "V. Mele, Larsen's method for (±1, b)-Carmichael numbers, Carmichael numbers in every compatible progression, and the exponent 1/108, preprint, version of 31 December 2026, https://doi.org/10.5281/zenodo.25760189: a lemma in the proof of `LarsenShiftedCarmichael.p246p_bad`.",
+ "deprecated_at": null,
+ "deprecated_by": null,
+ "visibility": "private",
+ "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}
