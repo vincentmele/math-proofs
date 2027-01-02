@@ -1,0 +1,4 @@
+KILL bases [33 45 65 99 117] m<=1000: 974 failing classes, 29220 (class, t) pairs, 0 disagreements with 't0 | t'
+t0 values: map[2:866 3:56 5:3 6:16 13:9 15:24]
+CONTROL t0 -> its P_miss part only: 14506 disagreements; t0 -> its S- part only: 616 disagreements (each must be > 0 when classes of both types occur)
+KILL PASSED

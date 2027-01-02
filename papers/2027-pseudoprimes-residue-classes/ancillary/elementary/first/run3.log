@@ -1,0 +1,81 @@
+Fri Jan  1 02:34:11 AM UTC 2027
+command: ./rt272 (go1.27.3)
+== Part A: Lemma C, the table, the negative claims (cyclotomic values mod 12, 15)
+[PASS] A0 Jacobi vs square tables: 13885 (a,p) pairs, p < 400 prime, plus a-3p; 0 mismatches
+[PASS] A0' Jacobi multiplicative in n: 18239 pairs (a in [-30,30], odd n < 600); 0 mismatches
+[PASS] A1 Lemma C (prime k in [5,97], b in [-600,600]): 27623 pairs, 0 mismatches
+[PASS] A1' Phi_k(b) mod 12 depends only on (b mod 12, k mod 12): 48 classes seen, 0 inconsistencies
+[CONTROL FAILS AS IT MUST] A1c Lemma C's rule at k = 2: 300 violations; b = 3 mod 4 gives Phi_2(b) = 0 mod 4, not 1
+    b= 0 mod 12 good=false chi12=-1 at []
+    b= 1 mod 12 good=true chi12=-1 at [k=5:5 k=7:7]
+    b= 2 mod 12 good=true chi12=-1 at [k=1:7 k=5:7 k=7:7 k=11:7]
+    b= 3 mod 12 good=false chi12=-1 at []
+    b= 4 mod 12 good=true chi12=-1 at [k=5:5 k=11:5]
+    b= 5 mod 12 good=true chi12=-1 at [k=7:7 k=11:7]
+    b= 6 mod 12 good=true chi12=-1 at [k=1:7 k=5:7 k=7:7 k=11:7]
+    b= 7 mod 12 good=true chi12=-1 at [k=5:5 k=11:5]
+    b= 8 mod 12 good=false chi12=-1 at []
+    b= 9 mod 12 good=true chi12=-1 at [k=7:7 k=11:7]
+    b=10 mod 12 good=true chi12=-1 at [k=1:7 k=7:7]
+    b=11 mod 12 good=false chi12=-1 at []
+[PASS] A2 table of section 2.2 and 'good iff b mod 12 not in {0,3,8,11}': 12 classes of b x 4 classes of k; 0 disagreements
+[CONTROL FAILS AS IT MUST] A2c wrong table (k = 1 mod 4 for b = 1 mod 4, b != 1 mod 3): 4 violations; those k give Phi_k(b) = 1 mod 12
+[PASS] A3 Phi_d(b) = 1 mod 12 for b mod 12 in {0,3,8,11}, odd d in [3,199]: 39699 pairs (b in [-600,600]); 0 exceptions
+[PASS] A3x modular Horner vs exact big-integer values: 8820 (b,d,m) triples, |b|<=24, d<=60, m in {12,15,60}; 0 mismatches
+[CONTROL FAILS AS IT MUST] A3c1 same claim for good b: 14600 violations; odd d <= 61
+[CONTROL FAILS AS IT MUST] A3c2 same claim for bad b and d = 2 * odd: 2900 violations; d in {6,10,...,62}
+[PASS] A4 Phi_d(b) = 1 mod 15 for 5|b, b != 1 mod 3, odd d in [3,199]: 15939 pairs; 0 exceptions
+[CONTROL FAILS AS IT MUST] A4c1 same claim with 5|b, b = 1 mod 3: 1040 violations; 
+[CONTROL FAILS AS IT MUST] A4c2 same claim with 5 not dividing b: 7520 violations; e.g. Phi_5(7) mod 15 = 11
+    (info) classes mod 60 of Phi_k(b), 5|b, b != 1 mod 3, prime k in [5,61]: [1 31]
+[PASS] A5 Phi_2d(x) = Phi_d(-x) (odd d in [3,199]) and Phi_n(x) = Phi_{n/2}(x^2) (4 | n <= 400): 199 identities; 0 failures
+[CONTROL FAILS AS IT MUST] A5c Phi_2d(x) = Phi_d(-x) for d = 1 and even d: 21 violations; 
+[PASS] A6 -(square) mod 12 lies in {0,3,8,11}: -(x^2) mod 12 takes 4 values
+[PASS] A7 Lemma Z+ (p = 1 mod sk, b != +-1 mod p) and Euclid step (chi12(V) = -1 gives p = 5,7 mod 12): 265 values V = Phi_sk(b) < 10^12 (b in [2,60], prime k in [5,41], s in {1,2}, k not dividing b-+1), 512 prime factors; 122 with chi12(V) = -1; 0 failures
+[CONTROL FAILS AS IT MUST] A7c Lemma Z+ without k not dividing b-1: 4 violations; b in {11,31,8,27}: k | Phi_k(b) and b = 1 mod k
+== Part B: coverage counts, a in [2, 100000]
+    denominator: 99999 bases
+[PASS] B1 odd classes: not reached (no root b with 12 not dividing b) = 8,300: 8300; first [12 24 48 60 72 84 96 108 120 132 144 156]
+[PASS] B1' enumeration of roots agrees with the primitive-root criterion b0 != 0 mod 12: 0 mismatches
+[PASS] B2 sqf(a) = 3: 182 bases; sqf(a) in {5,15}: 222: 182 and 222
+[PASS] B3 (R1)-bad among sqf(a) not in {3,5,15} = 32,957: 32957; first [11 23 24 35 39 44 47 51 56 59 63 68 71 72 83 84]
+[PASS] B4 (R1)-good implies odd-covered: 0 counterexamples
+[PASS] B5 positive control: B up to 200 equals 269's list of 28: 28 elements: [2 4 8 9 16 17 25 32 36 41 49 64 68 73 81 89 97 98 100 113 121 128 137 144 164 169 193 196]
+    (control) B without the Jacobi clause, up to 200: 34 elements (note: 34)
+[CONTROL FAILS AS IT MUST] B5c dropping the Jacobi clause changes the list
+[PASS] B6 |B cap [2,10^5]| = 4,115; (R1)-good in B = 3,477; not reached 638: 4115, 3477, 638; first not reached [68 144 164 272 356 392 452 548 576 656 932 1028 1088 1124 1412 1424]
+    (extra) perfect cubes, for which 269's Lemma 7.9 with l = 3 is Dirichlet-only: among the odd-not-reached 2 [1728 13824]; among the (R1)-bad 6 (first [1331 12167 13824 42875 59319 85184]); among B not reached 0 []
+[PASS] B7 hand examples: 11 (R1)-bad, 12 and 144 odd-not-reached, 2 covered: 
+[CONTROL FAILS AS IT MUST] B8 (R1)-good with 11 dropped from the bad set: 8333 violations; bases (R1)-bad that the wrong predicate calls good
+== Part C: the two forcing classes (residue conditions)
+[PASS] C1 a = 11, 14 mod 24: g=2, g_a=2, l=1, h=1, (i), (ii), (iii) with k=14, (iii*): g=2 g_a=2 l=1 h=1 (i)=true (ii)=true (iii)=true (iii*)=true
+[PASS] C2 n = 14 mod 24: n-1 odd, n-1 = 1 mod 3, 3 not | n, n/2 = 7 mod 12, N' = 5 or 7 mod 12: 36 residues of n mod 864; 0 failures
+[CONTROL FAILS AS IT MUST] C2c class 2 mod 24 does not force (n/2 = 1 mod 12): 36 violations; 
+[PASS] C3 refinement of 14 mod 24 by F=[5] (r=62 mod 120): g=2 (i)=true beta=151 (11/beta)=1, (beta/11)=-1
+[PASS] C3 refinement of 14 mod 24 by F=[5 7] (r=422 mod 840): g=2 (i)=true beta=211 (11/beta)=1, (beta/11)=-1
+[PASS] C3 refinement of 14 mod 24 by F=[5 7 13] (r=5462 mod 10920): g=2 (i)=true beta=8191 (11/beta)=1, (beta/11)=-1
+[PASS] C3 refinement of 14 mod 24 by F=[7 17 19 23] (r=624038 mod 1248072): g=2 (i)=true beta=936055 (11/beta)=1, (beta/11)=-1
+[CONTROL FAILS AS IT MUST] C3'c F={5,11} with r = 2 mod 11: (iii*) fails: 1 violations; r=662 mod 1320, g=2
+[PASS] C3' F={5,11} with r = 4 mod 11 instead: g=2, (iii*) holds, n-1 = 3 mod 11: r=422 mod 1320 beta=211 n-1 mod 11=3
+[CONTROL FAILS AS IT MUST] C3c 30 mod 72 for a = 11 violates (i): 1 violations; g=6 l=2 h=2
+[PASS] C4 a = 12, 15 mod 36: g=3, g_a=1, l=1, h=1, (i), (ii), g/g_a = 3 | 12: g=3 g_a=1 l=1 h=1
+[PASS] C5 n = 15 mod 36: n = 3 mod 4, n-1 = 14 mod 36 (v2 = 1, 3 not | n-1), n/3 = 5 mod 12: 48 residues; 0 failures
+[PASS] C7 refinement of 15 mod 36 (a=12) by F=[5]: r=87 mod 180 g=3
+[PASS] C7 refinement of 15 mod 36 (a=12) by F=[5 7]: r=807 mod 1260 g=3
+[PASS] C7 refinement of 15 mod 36 (a=12) by F=[5 7 11 13]: r=65067 mod 180180 g=3
+[PASS] C6 (12/p) = -1 for every prime p = 5 mod 12 below 20000: 570 primes; 0 exceptions
+    (info) (12/p) = -1 also for the 569 primes p = 7 mod 12 below 20000 (0 exceptions): consistent, v2(p-1) = 1
+[CONTROL FAILS AS IT MUST] C6c the claim (12/p) = -1 for p = 1, 11 mod 12: 1121 violations; 1121 primes p = 1, 11 mod 12
+== Part D: ker chi_a / H modulo 60 for sqf(a) = 5 and 15
+[PASS] D1 sqf(a)=5: |ker chi_a|=8, H=[1 59] subgroup=true, quotient Klein four: note: Klein four
+[PASS] D2 psi = (./3)chi_{5,4} trivial on H; psi(19) = psi(11) = -1 (T7 = 19, T11 = 11 mod 60): psi exponents (i^e): 19 -> 2, 11 -> 2, 29 -> 0
+[PASS] D3 sqf 5: T7 = {19}, T11 = {11} mod 60: [19] [11]
+[PASS] D4 psi(u) = 1 for every unit u = 1 mod 15: so psi is trivial on every Phi_d(b) of A4
+    (info) u = 31: chi_a=1 (R1)=false (R2)=false, i.e. the coset of T7*T11 = 209 = 29 mod 60: (R1)=false (R2)=false
+[PASS] D1 sqf(a)=15: |ker chi_a|=8, H=[1 59] subgroup=true, quotient cyclic of order 4: note: cyclic of order 4
+[PASS] D5 sqf 15: the units = 1 mod 15 in ker chi_a: [1]
+== Part E: the worked example (a = 2, class 15 mod 36)
+[PASS] E1 8191, 8219 prime; = 7, 11 mod 12; D = 5 mod 12; 8219 least prime = 11 mod 12 above 8191: least = 8219
+[PASS] E2 h* = gcd(l*,36) = 2 and gcd(l*, g*) = 1 for every divisor structure of l_2(8219) | 8218: 8218 = 2^1*587^1*7^1; (2/8219) = -1 so l_2(8219) is even; gcd(8218,36)=2; gcd(106834, g*)=1
+    (not computed) l_2(8219) itself: not needed for h* or gcd(l*, g*); l_2(8191) = 13 because 8191 = 2^13 - 1, 13 prime, 2 != 1 mod 8191
+== total failures (checks failed or controls that did not fail): 0

@@ -1,0 +1,24 @@
+one: a=45, 72 mod 180: (i) true, (ii) true, (iii) true (witness 72), (iii*) false (cert {u:0 beta:0})
+  criterion: (iii) true, (iii*) false, type B, t_min 6; s=5 f=5 S_-=[2 3]
+  killing t <= 36 (direct): 6 12 18 24 30 36
+one: a=3, 26 mod 104: (i) true, (ii) true, (iii) true (witness 26), (iii*) false (cert {u:0 beta:0})
+  criterion: (iii) true, (iii*) false, type A, t_min 3; s=3 f=12 S_-=[]
+  killing t <= 36 (direct): 3 6 9 12 15 18 21 24 27 30 33 36
+one: a=33, 74 mod 814: (i) true, (ii) true, (iii) true (witness 74), (iii*) false (cert {u:0 beta:0})
+  criterion: (iii) true, (iii*) false, type A, t_min 3; s=33 f=33 S_-=[]
+  killing t <= 36 (direct): 3 6 9 12 15 18 21 24 27 30 33 36
+one: a=117, 8 mod 52: (i) true, (ii) true, (iii) true (witness 8), (iii*) false (cert {u:0 beta:0})
+  criterion: (iii) true, (iii*) false, type B, t_min 2; s=13 f=13 S_-=[2]
+  killing t <= 36 (direct): 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36
+one: a=18, 54 mod 144: (i) true, (ii) true, (iii) true (witness 54), (iii*) false (cert {u:0 beta:0})
+  criterion: (iii) true, (iii*) false, type B, t_min 3; s=2 f=8 S_-=[3]
+  killing t <= 36 (direct): 3 6 9 12 15 18 21 24 27 30 33 36
+one: a=6, 38 mod 304: (i) true, (ii) true, (iii) true (witness 38), (iii*) false (cert {u:0 beta:0})
+  criterion: (iii) true, (iii*) false, type A, t_min 3; s=6 f=24 S_-=[]
+  killing t <= 36 (direct): 3 6 9 12 15 18 21 24 27 30 33 36
+one: a=11, 794 mod 3176: (i) true, (ii) true, (iii) true (witness 794), (iii*) false (cert {u:0 beta:0})
+  criterion: (iii) true, (iii*) false, type A, t_min 11; s=11 f=44 S_-=[]
+  killing t <= 36 (direct): 11 22 33
+one: a=27, 218 mod 872: (i) true, (ii) true, (iii) true (witness 218), (iii*) false (cert {u:0 beta:0})
+  criterion: (iii) true, (iii*) false, type A, t_min 3; s=3 f=12 S_-=[]
+  killing t <= 36 (direct): 3 6 9 12 15 18 21 24 27 30 33 36

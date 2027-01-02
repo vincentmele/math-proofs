@@ -1,0 +1,95 @@
+[self] ord (bases 2, 3) and jacobi vs slow versions, odd n <= 3000: 0 mismatches
+[C1] Theorem 6.1, Step 1, class 15 mod 36, a = 2, with p0 = 223 and p0' = 227
+  data: g=3 g_a=3 l=l_a(g_a)=2 h=2 q=12 alpha=5 (mod q), alpha mod 12 = 5
+  (i): h | r-1                                                               ok
+  conditions for alpha agree modulo gcd(m/g, l)                              ok
+  d = gcd(q,12) = 12 and alpha = 5 (mod 12) (both p0 and p0' needed)         ok
+  S=[] W=lcm(36a, prod S)=72
+  Lemma 5.9 hypothesis: 4 a ell^2 | W (ell = 3)                              ok
+  p0 is prime                                                                ok
+  c := p0 mod W is a unit mod W                                              ok
+  c = 7 (mod 36)                                                             ok
+  c = 2 modulo every l' in S                                                 ok
+  Lemma 5.9: c = 1 (mod 3), c != 1 (mod 9)                                   ok
+  p0 > m g l                                                                 ok
+  l_a(p0) = 37 (slow order: 37); a^((p0-1)/3) mod p0 = 1
+  ord agrees with slow order                                                 ok
+  3 does not divide l_a(p0)                                                  ok
+  p0 does not divide a                                                       ok
+  p0 = 7 (mod 12)                                                            ok
+  v_2(p0-1) = 1                                                              ok
+  gcd(l_a(p0), m g) | 2                                                      ok
+  p0' is prime                                                               ok
+  p0' = 11 (mod 12)                                                          ok
+  p0' > p0                                                                   ok
+  p0' does not divide a                                                      ok
+  p0' != 1 (mod p0)                                                          ok
+  p0' != 1 modulo every l' in S                                              ok
+  l_a(p0') = 226 (slow order: 226)
+  ord agrees with slow order (p0')                                           ok
+  gcd(l_a(p0'), m g p0) | 2                                                  ok
+  D = p0 p0' = alpha (mod 12)                                                ok
+  r* exists                                                                  ok
+  D=50621 r*=151863 (mod 1822356) g*=151863 m*/g*=12 l*=l_a(g*_a)=8362 (lcm(l, l_a(D)) = 8362) h*=2 gcd(l*,m)=2
+  g* = g D, odd and squarefree                                               ok
+  m*/g* = m/g                                                                ok
+  l* = lcm(l, l_a(D)) and gcd(l*, g*) = 1                                    ok
+  h* = gcd(l*, m) divides lcm(h,2) and r*-1                                  ok
+  alpha* exists                                                              ok
+  gcd(q*, 12) = 12                                                           ok
+  alpha* = alpha D^-1 (mod q) and alpha* = 1 (mod 12)                        ok
+  q*=50172 alpha*=40705 (mod q*), alpha* mod 12 = 1
+  Korselt incompatibility: 3 | p0 - 1                                        ok
+[C1] conditions failing for (223, 227): 0
+[C1] control, the old pair (31, 23): 3 conditions fail (must be > 0)
+[B1] primes of even exponent in G outside 48, q, 8 sqf(G) (old W of Lemma 5.8) and inside the repaired W
+  a=3 G=242 (Thm 7.1): l_a(G_a)=5 q=60 sqf(G)=2 rad(G)=22
+  p=11, v_p(G)=2: p does not divide lcm(48,q,8 sqf(G)) = 240                 ok
+  p=11 divides the repaired lcm(48,q,8 sqf(G),rad(G)) = 2640                 ok
+  a=2 G=24654242 (Thm 7.1): l_a(G_a)=1755 q=14040 sqf(G)=2 rad(G)=7022
+  p=3511, v_p(G)=2: p does not divide lcm(48,q,8 sqf(G)) = 28080             ok
+  p=3511 divides the repaired lcm(48,q,8 sqf(G),rad(G)) = 98588880           ok
+  a=2 G=1194649 (Thm 6.3): l_a(G_a)=364 q=364 sqf(G)=1 rad(G)=1093
+  p=1093, v_p(G)=2: p does not divide lcm(48,q,8 sqf(G)) = 4368              ok
+  p=1093 divides the repaired lcm(48,q,8 sqf(G),rad(G)) = 4774224            ok
+  0 mod 242, a=3: beta = 13 = 242^-1 (mod 5) and (3/13) = 1                  ok
+[RZ] the 32 even pseudoprimes listed by Rotkiewicz-Ziemak as products of primes
+  Maciag's second 2*233*1103*2089*178481 = 2(2^23-1)(2^29-1)/47 = 191642514132382 ok
+   1 [2 73 1103]                                      n=161038                             primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 393
+   2 [2 23 31 151]                                    n=215326                             primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 333
+   3 [2 23 31 1801]                                   n=2568226                            primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 363
+   4 [2 23 31 100801]                                 n=143742226                          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 363
+   5 [2 73 1103 2089]                                 n=336408382                          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 363
+   6 [2 233 1103 2089 178481]                         n=191642514132382                    primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 406
+   7 [2 178481 154565233]                             n=55173914702146                     primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 366
+   8 [2 1087 164511353]                               n=357647681422                       primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 366
+   9 [2 311 79903]                                    n=49699666                           primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 351
+  10 [2 1319 288313]                                  n=760569694                          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 406
+  11 [2 4721 459463]                                  n=4338249646                         primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 333
+  12 [2 7 359 601]                                    n=3020626                            primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 376
+  13 [2 23 271 631]                                   n=7866046                            primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 337
+  14 [2 31 233 631]                                   n=9115426                            primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 357
+  15 [2 127 199 3191]                                 n=161292286                          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 333
+  16 [2 127 599 1289]                                 n=196116194                          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 251
+  17 [2 73 631 3191]                                  n=293974066                          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 333
+  18 [2 7 191 153649]                                 n=410857426                          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 345
+  19 [2 47 311 68449]                                 n=2001038066                         primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 250
+  20 [2 7 79 7555991]                                 n=8356926046                         primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 336
+  21 [2 151 383 201961]                               n=23360021026                        primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 399
+  22 [2 73 271 2940521]                               n=116344653886                       primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 340
+  23 [2 89 337 11492353]                              n=689380287058                       primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 366
+  24 [2 23 31 151 991]                                n=213388066                          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 333
+  25 [2 73 631 991 3191]                              n=291328299406                       primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 335
+  26 [2 233 1103 2089 12007 178481]                   n=2301051667187510674                primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 390
+  27 [2 233 1103 2089 178481 458897]                  n=87944174807807702654               primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 251
+  28 [2 233 1103 2089 178481 88039999]                n=16872206752572397147618            primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 436
+  29 [2 233 1103 2089 12007 178481 458897]            n=1055945706917347085766578          primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 305
+  30 [2 233 1103 2089 12007 178481 88039999]          n=202584586478136772551449326        primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 391
+  31 [2 233 1103 2089 178481 458897 88039999]         n=7742605062135215333850457346       primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 250
+  32 [2 233 1103 2089 12007 178481 458897 88039999]   n=92965458981057530513542441353422   primes=true psp=true bad classes m<=1000: 0 | n+2: psp=false, bad classes 282
+[RZ] 32 numbers; factors all prime: 32; base-2 pseudoprimes: 32; in classes satisfying (i)-(iii) for every m<=1000: 32
+[RZ] control n+2: not base-2 pseudoprimes: 32 of 32; with some class m<=1000 failing (i)-(iii): 32 of 32
+  control class 0 mod 6: (i)=false (ii)=true (iii)=true (expected to fail (i))
+  control class 4 mod 8: (i)=true (ii)=false (iii)=true (expected to fail (ii))
+  control class 6 mod 16: (i)=true (ii)=true (iii)=false (expected to fail (iii))
+[summary] failures: 0

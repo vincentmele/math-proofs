@@ -1,0 +1,1001 @@
+a=2 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=3 type A: 26 mod 104 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 104 has (iii*): true; general form fails too: true
+a=4 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=5 type B: 8 mod 20 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 20 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=6 type A: 38 mod 304 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=7 type A: 174 mod 232 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=174); control chi=+1 class 58 mod 232 has (iii*): true; general form fails too: true
+a=8 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=9 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=10 type A: 62 mod 496 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 496 has (iii*): true; general form fails too: true
+a=11 type A: 794 mod 3176 (q=397, l_a(q)=99, p=11); failing verified: true (witness k=794); control chi=+1 class 2382 mod 3176 has (iii*): true; general form fails too: true
+a=12 type A: 74 mod 296 (q=37, l_a(q)=9, p=3); failing verified: true (witness k=74); control chi=+1 class 222 mod 296 has (iii*): true; general form fails too: true
+a=13 type B: 8 mod 52 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 52 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=14 type A: 430 mod 688 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=430); control chi=+1 class 86 mod 688 has (iii*): true; general form fails too: true
+a=15 type A: 22 mod 264 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 264 has (iii*): true; general form fails too: true
+a=16 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=17 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=18 type B: 54 mod 144 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 144 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=19 type A: 458 mod 1832 (q=229, l_a(q)=57, p=19); failing verified: true (witness k=458); control chi=+1 class 1374 mod 1832 has (iii*): true; general form fails too: true
+a=20 type B: 8 mod 20 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 20 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=21 type B: 8 mod 84 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 84 has (iii*): true; general type-A class also failing: true
+a=22 type A: 134 mod 1072 (q=67, l_a(q)=11, p=11); failing verified: true (witness k=134); control chi=+1 class 670 mod 1072 has (iii*): true; general form fails too: true
+a=23 type A: 1662 mod 2216 (q=277, l_a(q)=69, p=23); failing verified: true (witness k=3878); control chi=+1 class 554 mod 2216 has (iii*): true; general form fails too: true
+a=24 type A: 38 mod 304 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=25 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=26 type A: 158 mod 1264 (q=79, l_a(q)=39, p=13); failing verified: true (witness k=158); control chi=+1 class 474 mod 1264 has (iii*): true; general form fails too: true
+a=27 type A: 218 mod 872 (q=109, l_a(q)=9, p=3); failing verified: true (witness k=218); control chi=+1 class 654 mod 872 has (iii*): true; general form fails too: true
+a=28 type A: 678 mod 904 (q=113, l_a(q)=7, p=7); failing verified: true (witness k=678); control chi=+1 class 226 mod 904 has (iii*): true; general form fails too: true
+a=29 type B: 8 mod 116 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 116 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=30 type A: 14 mod 560 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 560 has (iii*): true; general form fails too: true
+a=31 type A: 6702 mod 8936 (q=1117, l_a(q)=279, p=31); failing verified: true (witness k=6702); control chi=+1 class 2234 mod 8936 has (iii*): true; general form fails too: true
+a=32 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=33 type A: 74 mod 814 (q=37, l_a(q)=9, p=3); failing verified: true (witness k=74); control chi=+1 class 148 mod 814 has (iii*): true; general form fails too: true
+a=34 type A: 618 mod 1648 (q=103, l_a(q)=17, p=17); failing verified: true (witness k=618); control chi=+1 class 206 mod 1648 has (iii*): true; general form fails too: true
+a=35 type A: 946 mod 1720 (q=43, l_a(q)=7, p=7); failing verified: true (witness k=2666); control chi=+1 class 86 mod 1720 has (iii*): true; general form fails too: true
+a=36 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=37 type B: 8 mod 148 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 148 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=38 type A: 838 mod 6704 (q=419, l_a(q)=209, p=19); failing verified: true (witness k=838); control chi=+1 class 4190 mod 6704 has (iii*): true; general form fails too: true
+a=39 type A: 14 mod 728 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 728 has (iii*): true; general form fails too: true
+a=40 type A: 62 mod 496 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 496 has (iii*): true; general form fails too: true
+a=41 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=42 type A: 26 mod 1456 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 286 mod 1456 has (iii*): true; general form fails too: true
+a=43 type A: 346 mod 1384 (q=173, l_a(q)=43, p=43); failing verified: true (witness k=346); control chi=+1 class 1038 mod 1384 has (iii*): true; general form fails too: true
+a=44 type A: 4666 mod 18664 (q=2333, l_a(q)=583, p=11); failing verified: true (witness k=4666); control chi=+1 class 13998 mod 18664 has (iii*): true; general form fails too: true
+a=45 type B: 8 mod 60 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 60 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=46 type A: 1390 mod 2224 (q=139, l_a(q)=69, p=23); failing verified: true (witness k=1390); control chi=+1 class 278 mod 2224 has (iii*): true; general form fails too: true
+a=47 type A: 5646 mod 7528 (q=941, l_a(q)=235, p=47); failing verified: true (witness k=20702); control chi=+1 class 1882 mod 7528 has (iii*): true; general form fails too: true
+a=48 type A: 26 mod 104 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 104 has (iii*): true; general form fails too: true
+a=49 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=50 type B: 150 mod 400 (p=5 in S_-); failing verified: true (witness k=1750); control chi=+1 class 50 mod 400 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=51 type A: 14 mod 952 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 70 mod 952 has (iii*): true; general form fails too: true
+a=52 type B: 8 mod 52 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 52 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=53 type B: 8 mod 212 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 212 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=54 type A: 38 mod 304 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=55 type A: 46 mod 920 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 506 mod 920 has (iii*): true; general form fails too: true
+a=56 type A: 430 mod 688 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=430); control chi=+1 class 86 mod 688 has (iii*): true; general form fails too: true
+a=57 type A: 86 mod 1634 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 172 mod 1634 has (iii*): true; general form fails too: true
+a=58 type A: 2206 mod 17648 (q=1103, l_a(q)=551, p=29); failing verified: true (witness k=2206); control chi=+1 class 6618 mod 17648 has (iii*): true; general form fails too: true
+a=59 type A: 1418 mod 5672 (q=709, l_a(q)=59, p=59); failing verified: true (witness k=1418); control chi=+1 class 4254 mod 5672 has (iii*): true; general form fails too: true
+a=60 type A: 22 mod 264 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 264 has (iii*): true; general form fails too: true
+a=61 type B: 8 mod 244 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 244 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=62 type A: 6830 mod 10928 (q=683, l_a(q)=341, p=31); failing verified: true (witness k=17758); control chi=+1 class 1366 mod 10928 has (iii*): true; general form fails too: true
+a=63 type A: 1182 mod 1576 (q=197, l_a(q)=49, p=7); failing verified: true (witness k=7486); control chi=+1 class 394 mod 1576 has (iii*): true; general form fails too: true
+a=64 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=65 type A: 158 mod 790 (q=79, l_a(q)=13, p=13); failing verified: true (witness k=158); control chi=+1 class 316 mod 790 has (iii*): true; general form fails too: true
+a=66 type A: 38 mod 3344 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 3344 has (iii*): true; general form fails too: true
+a=67 type A: 538 mod 2152 (q=269, l_a(q)=67, p=67); failing verified: true (witness k=538); control chi=+1 class 1614 mod 2152 has (iii*): true; general form fails too: true
+a=68 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=69 type B: 8 mod 276 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 276 has (iii*): true; general type-A class also failing: true
+a=70 type A: 22 mod 1232 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 1232 has (iii*): true; general form fails too: true
+a=71 type A: 15342 mod 20456 (q=2557, l_a(q)=639, p=71); failing verified: true (witness k=35798); control chi=+1 class 5114 mod 20456 has (iii*): true; general form fails too: true
+a=72 type B: 54 mod 144 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 144 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=73 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=74 type A: 446 mod 3568 (q=223, l_a(q)=111, p=37); failing verified: true (witness k=446); control chi=+1 class 1338 mod 3568 has (iii*): true; general form fails too: true
+a=75 type B: 250 mod 600 (p=5 in S_-); failing verified: true (witness k=250); control chi=+1 class 50 mod 600 has (iii*): true; general type-A class also failing: true
+a=76 type A: 914 mod 3656 (q=457, l_a(q)=57, p=19); failing verified: true (witness k=914); control chi=+1 class 2742 mod 3656 has (iii*): true; general form fails too: true
+a=77 type B: 8 mod 308 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 308 has (iii*): true; general type-A class also failing: true
+a=78 type A: 218 mod 22672 (q=109, l_a(q)=27, p=3); failing verified: true (witness k=218); control chi=+1 class 2398 mod 22672 has (iii*): true; general form fails too: true
+a=79 type A: 1902 mod 2536 (q=317, l_a(q)=79, p=79); failing verified: true (witness k=1902); control chi=+1 class 634 mod 2536 has (iii*): true; general form fails too: true
+a=80 type B: 32 mod 80 (p=2 in S_-); failing verified: true (witness k=32); control chi=+1 class 16 mod 80 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=81 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=82 type A: 7386 mod 19696 (q=1231, l_a(q)=205, p=41); failing verified: true (witness k=7386); control chi=+1 class 2462 mod 19696 has (iii*): true; general form fails too: true
+a=83 type A: 5314 mod 21256 (q=2657, l_a(q)=83, p=83); failing verified: true (witness k=5314); control chi=+1 class 15942 mod 21256 has (iii*): true; general form fails too: true
+a=84 type B: 8 mod 84 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 84 has (iii*): true; general type-A class also failing: true
+a=85 type B: 8 mod 340 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 340 has (iii*): true; general type-A class also failing: true
+a=86 type A: 1894 mod 15152 (q=947, l_a(q)=473, p=43); failing verified: true (witness k=1894); control chi=+1 class 9470 mod 15152 has (iii*): true; general form fails too: true
+a=87 type A: 118 mod 1416 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 590 mod 1416 has (iii*): true; general form fails too: true
+a=88 type A: 134 mod 1072 (q=67, l_a(q)=33, p=11); failing verified: true (witness k=134); control chi=+1 class 670 mod 1072 has (iii*): true; general form fails too: true
+a=89 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=90 type A: 62 mod 496 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 496 has (iii*): true; general form fails too: true
+a=91 type A: 262 mod 7336 (q=131, l_a(q)=65, p=13); failing verified: true (witness k=262); control chi=+1 class 1310 mod 7336 has (iii*): true; general form fails too: true
+a=92 type A: 6078 mod 8104 (q=1013, l_a(q)=23, p=23); failing verified: true (witness k=14182); control chi=+1 class 2026 mod 8104 has (iii*): true; general form fails too: true
+a=93 type B: 8 mod 372 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 372 has (iii*): true; general type-A class also failing: true
+a=94 type A: 2830 mod 4528 (q=283, l_a(q)=141, p=47); failing verified: true (witness k=2830); control chi=+1 class 566 mod 4528 has (iii*): true; general form fails too: true
+a=95 type A: 62 mod 4712 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 434 mod 4712 has (iii*): true; general form fails too: true
+a=96 type A: 86 mod 688 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 430 mod 688 has (iii*): true; general form fails too: true
+a=97 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=98 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=99 type B: 54 mod 792 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 792 has (iii*): true; general type-A class also failing: true
+a=100 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=101 type B: 8 mod 404 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 404 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=102 type A: 14 mod 1904 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 1904 has (iii*): true; general form fails too: true
+a=103 type A: 7422 mod 9896 (q=1237, l_a(q)=103, p=103); failing verified: true (witness k=7422); control chi=+1 class 2474 mod 9896 has (iii*): true; general form fails too: true
+a=104 type A: 158 mod 1264 (q=79, l_a(q)=39, p=13); failing verified: true (witness k=158); control chi=+1 class 474 mod 1264 has (iii*): true; general form fails too: true
+a=105 type A: 146 mod 5110 (q=73, l_a(q)=9, p=3); failing verified: true (witness k=146); control chi=+1 class 292 mod 5110 has (iii*): true; general form fails too: true
+a=106 type A: 1486 mod 11888 (q=743, l_a(q)=371, p=53); failing verified: true (witness k=1486); control chi=+1 class 4458 mod 11888 has (iii*): true; general form fails too: true
+a=107 type A: 7706 mod 30824 (q=3853, l_a(q)=963, p=107); failing verified: true (witness k=7706); control chi=+1 class 23118 mod 30824 has (iii*): true; general form fails too: true
+a=108 type A: 74 mod 296 (q=37, l_a(q)=9, p=3); failing verified: true (witness k=74); control chi=+1 class 222 mod 296 has (iii*): true; general form fails too: true
+a=109 type B: 8 mod 436 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 436 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=110 type A: 46 mod 1840 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 138 mod 1840 has (iii*): true; general form fails too: true
+a=111 type A: 38 mod 5624 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 5624 has (iii*): true; general form fails too: true
+a=112 type A: 174 mod 232 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=174); control chi=+1 class 58 mod 232 has (iii*): true; general form fails too: true
+a=113 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=114 type A: 14 mod 2128 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 70 mod 2128 has (iii*): true; general form fails too: true
+a=115 type A: 1034 mod 1880 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=1034); control chi=+1 class 94 mod 1880 has (iii*): true; general form fails too: true
+a=116 type B: 8 mod 116 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 116 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=117 type B: 8 mod 156 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 156 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=118 type A: 1654 mod 13232 (q=827, l_a(q)=413, p=59); failing verified: true (witness k=1654); control chi=+1 class 8270 mod 13232 has (iii*): true; general form fails too: true
+a=119 type A: 1030 mod 5768 (q=103, l_a(q)=51, p=17); failing verified: true (witness k=1030); control chi=+1 class 206 mod 5768 has (iii*): true; general form fails too: true
+a=120 type A: 26 mod 1040 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 1040 has (iii*): true; general form fails too: true
+a=121 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=122 type A: 734 mod 5872 (q=367, l_a(q)=61, p=61); failing verified: true (witness k=734); control chi=+1 class 2202 mod 5872 has (iii*): true; general form fails too: true
+a=123 type A: 14 mod 2296 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 182 mod 2296 has (iii*): true; general form fails too: true
+a=124 type A: 2238 mod 2984 (q=373, l_a(q)=93, p=31); failing verified: true (witness k=2238); control chi=+1 class 746 mod 2984 has (iii*): true; general form fails too: true
+a=125 type B: 8 mod 20 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 20 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=126 type B: 54 mod 1008 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 1008 has (iii*): true; general type-A class also failing: true
+a=127 type A: 3054 mod 4072 (q=509, l_a(q)=127, p=127); failing verified: true (witness k=3054); control chi=+1 class 1018 mod 4072 has (iii*): true; general form fails too: true
+a=128 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=129 type A: 62 mod 2666 (q=31, l_a(q)=3, p=3); failing verified: true (witness k=62); control chi=+1 class 124 mod 2666 has (iii*): true; general form fails too: true
+a=130 type A: 22 mod 2288 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 2288 has (iii*): true; general form fails too: true
+a=131 type A: 2098 mod 8392 (q=1049, l_a(q)=131, p=131); failing verified: true (witness k=2098); control chi=+1 class 6294 mod 8392 has (iii*): true; general form fails too: true
+a=132 type A: 194 mod 2134 (q=97, l_a(q)=3, p=3); failing verified: true (witness k=194); control chi=+1 class 388 mod 2134 has (iii*): true; general form fails too: true
+a=133 type B: 8 mod 532 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 532 has (iii*): true; general type-A class also failing: true
+a=134 type A: 4022 mod 32176 (q=2011, l_a(q)=201, p=67); failing verified: true (witness k=4022); control chi=+1 class 20110 mod 32176 has (iii*): true; general form fails too: true
+a=135 type A: 22 mod 264 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 264 has (iii*): true; general form fails too: true
+a=136 type A: 618 mod 1648 (q=103, l_a(q)=51, p=17); failing verified: true (witness k=618); control chi=+1 class 206 mod 1648 has (iii*): true; general form fails too: true
+a=137 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=138 type A: 38 mod 6992 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 6992 has (iii*): true; general form fails too: true
+a=139 type A: 1114 mod 4456 (q=557, l_a(q)=139, p=139); failing verified: true (witness k=1114); control chi=+1 class 3342 mod 4456 has (iii*): true; general form fails too: true
+a=140 type A: 638 mod 1160 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=1798); control chi=+1 class 58 mod 1160 has (iii*): true; general form fails too: true
+a=141 type B: 8 mod 564 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 564 has (iii*): true; general type-A class also failing: true
+a=142 type A: 5690 mod 9104 (q=569, l_a(q)=71, p=71); failing verified: true (witness k=14794); control chi=+1 class 1138 mod 9104 has (iii*): true; general form fails too: true
+a=143 type A: 158 mod 6952 (q=79, l_a(q)=13, p=13); failing verified: true (witness k=158); control chi=+1 class 474 mod 6952 has (iii*): true; general form fails too: true
+a=144 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=145 type A: 118 mod 590 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 236 mod 590 has (iii*): true; general form fails too: true
+a=146 type A: 2634 mod 7024 (q=439, l_a(q)=73, p=73); failing verified: true (witness k=9658); control chi=+1 class 878 mod 7024 has (iii*): true; general form fails too: true
+a=147 type B: 490 mod 1176 (p=7 in S_-); failing verified: true (witness k=7546); control chi=+1 class 98 mod 1176 has (iii*): true; general type-A class also failing: true
+a=148 type B: 8 mod 148 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 148 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=149 type B: 8 mod 596 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 596 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=150 type A: 38 mod 304 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=151 type A: 14502 mod 19336 (q=2417, l_a(q)=151, p=151); failing verified: true (witness k=14502); control chi=+1 class 4834 mod 19336 has (iii*): true; general form fails too: true
+a=152 type A: 1142 mod 9136 (q=571, l_a(q)=285, p=19); failing verified: true (witness k=1142); control chi=+1 class 5710 mod 9136 has (iii*): true; general form fails too: true
+a=153 type B: 54 mod 612 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 612 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=154 type A: 46 mod 2576 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 506 mod 2576 has (iii*): true; general form fails too: true
+a=155 type A: 202 mod 25048 (q=101, l_a(q)=25, p=5); failing verified: true (witness k=202); control chi=+1 class 1414 mod 25048 has (iii*): true; general form fails too: true
+a=156 type A: 14 mod 728 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 728 has (iii*): true; general form fails too: true
+a=157 type B: 8 mod 628 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 628 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=158 type A: 23710 mod 37936 (q=2371, l_a(q)=395, p=79); failing verified: true (witness k=137518); control chi=+1 class 4742 mod 37936 has (iii*): true; general form fails too: true
+a=159 type A: 214 mod 2568 (q=107, l_a(q)=53, p=53); failing verified: true (witness k=214); control chi=+1 class 1070 mod 2568 has (iii*): true; general form fails too: true
+a=160 type A: 82 mod 656 (q=41, l_a(q)=5, p=5); failing verified: true (witness k=82); control chi=+1 class 246 mod 656 has (iii*): true; general form fails too: true
+a=161 type A: 290 mod 1334 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=290); control chi=+1 class 58 mod 1334 has (iii*): true; general form fails too: true
+a=162 type B: 486 mod 1296 (p=3 in S_-); failing verified: true (witness k=486); control chi=+1 class 162 mod 1296 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=163 type A: 1306 mod 5224 (q=653, l_a(q)=163, p=163); failing verified: true (witness k=1306); control chi=+1 class 3918 mod 5224 has (iii*): true; general form fails too: true
+a=164 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=165 type B: 8 mod 660 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 660 has (iii*): true; general type-A class also failing: true
+a=166 type A: 998 mod 7984 (q=499, l_a(q)=83, p=83); failing verified: true (witness k=998); control chi=+1 class 4990 mod 7984 has (iii*): true; general form fails too: true
+a=167 type A: 44094 mod 58792 (q=7349, l_a(q)=1837, p=167); failing verified: true (witness k=220470); control chi=+1 class 14698 mod 58792 has (iii*): true; general form fails too: true
+a=168 type A: 754 mod 1392 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=754); control chi=+1 class 58 mod 1392 has (iii*): true; general form fails too: true
+a=169 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=170 type A: 22 mod 2992 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 154 mod 2992 has (iii*): true; general form fails too: true
+a=171 type A: 458 mod 1832 (q=229, l_a(q)=57, p=19); failing verified: true (witness k=458); control chi=+1 class 1374 mod 1832 has (iii*): true; general form fails too: true
+a=172 type A: 3442 mod 13768 (q=1721, l_a(q)=215, p=43); failing verified: true (witness k=3442); control chi=+1 class 10326 mod 13768 has (iii*): true; general form fails too: true
+a=173 type B: 8 mod 692 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 692 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=174 type A: 62 mod 14384 (q=31, l_a(q)=15, p=3); failing verified: true (witness k=62); control chi=+1 class 186 mod 14384 has (iii*): true; general form fails too: true
+a=175 type B: 250 mod 1400 (p=5 in S_-); failing verified: true (witness k=250); control chi=+1 class 50 mod 1400 has (iii*): true; general type-A class also failing: true
+a=176 type A: 794 mod 3176 (q=397, l_a(q)=99, p=11); failing verified: true (witness k=794); control chi=+1 class 2382 mod 3176 has (iii*): true; general form fails too: true
+a=177 type A: 14 mod 826 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 826 has (iii*): true; general form fails too: true
+a=178 type A: 16026 mod 42736 (q=2671, l_a(q)=1335, p=89); failing verified: true (witness k=16026); control chi=+1 class 5342 mod 42736 has (iii*): true; general form fails too: true
+a=179 type A: 7162 mod 28648 (q=3581, l_a(q)=895, p=179); failing verified: true (witness k=7162); control chi=+1 class 21486 mod 28648 has (iii*): true; general form fails too: true
+a=180 type B: 8 mod 60 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 60 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=181 type B: 8 mod 724 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 724 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=182 type A: 946 mod 8944 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=9890); control chi=+1 class 86 mod 8944 has (iii*): true; general form fails too: true
+a=183 type A: 62 mod 15128 (q=31, l_a(q)=15, p=3); failing verified: true (witness k=62); control chi=+1 class 186 mod 15128 has (iii*): true; general form fails too: true
+a=184 type A: 1390 mod 2224 (q=139, l_a(q)=23, p=23); failing verified: true (witness k=1390); control chi=+1 class 278 mod 2224 has (iii*): true; general form fails too: true
+a=185 type A: 22 mod 814 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 44 mod 814 has (iii*): true; general form fails too: true
+a=186 type A: 14 mod 3472 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 70 mod 3472 has (iii*): true; general form fails too: true
+a=187 type A: 46 mod 3128 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 230 mod 3128 has (iii*): true; general form fails too: true
+a=188 type A: 6774 mod 9032 (q=1129, l_a(q)=141, p=47); failing verified: true (witness k=24838); control chi=+1 class 2258 mod 9032 has (iii*): true; general form fails too: true
+a=189 type B: 8 mod 84 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 84 has (iii*): true; general type-A class also failing: true
+a=190 type A: 22 mod 3344 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 3344 has (iii*): true; general form fails too: true
+a=191 type A: 22926 mod 30568 (q=3821, l_a(q)=955, p=191); failing verified: true (witness k=53494); control chi=+1 class 7642 mod 30568 has (iii*): true; general form fails too: true
+a=192 type A: 74 mod 296 (q=37, l_a(q)=9, p=3); failing verified: true (witness k=74); control chi=+1 class 222 mod 296 has (iii*): true; general form fails too: true
+a=193 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=194 type A: 9318 mod 24848 (q=1553, l_a(q)=97, p=97); failing verified: true (witness k=59014); control chi=+1 class 3106 mod 24848 has (iii*): true; general form fails too: true
+a=195 type A: 310 mod 9672 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=9982); control chi=+1 class 682 mod 9672 has (iii*): true; general form fails too: true
+a=196 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=197 type B: 8 mod 788 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 788 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=198 type A: 134 mod 1072 (q=67, l_a(q)=11, p=11); failing verified: true (witness k=134); control chi=+1 class 670 mod 1072 has (iii*): true; general form fails too: true
+a=199 type A: 4782 mod 6376 (q=797, l_a(q)=199, p=199); failing verified: true (witness k=4782); control chi=+1 class 1594 mod 6376 has (iii*): true; general form fails too: true
+a=200 type B: 150 mod 400 (p=5 in S_-); failing verified: true (witness k=1750); control chi=+1 class 50 mod 400 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=201 type A: 38 mod 2546 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 76 mod 2546 has (iii*): true; general form fails too: true
+a=202 type A: 1214 mod 9712 (q=607, l_a(q)=303, p=101); failing verified: true (witness k=1214); control chi=+1 class 3642 mod 9712 has (iii*): true; general form fails too: true
+a=203 type A: 118 mod 3304 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 590 mod 3304 has (iii*): true; general form fails too: true
+a=204 type A: 26 mod 1768 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 130 mod 1768 has (iii*): true; general form fails too: true
+a=205 type B: 8 mod 820 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 820 has (iii*): true; general type-A class also failing: true
+a=206 type A: 6190 mod 9904 (q=619, l_a(q)=103, p=103); failing verified: true (witness k=6190); control chi=+1 class 1238 mod 9904 has (iii*): true; general form fails too: true
+a=207 type B: 54 mod 1656 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 1656 has (iii*): true; general type-A class also failing: true
+a=208 type B: 32 mod 208 (p=2 in S_-); failing verified: true (witness k=32); control chi=+1 class 16 mod 208 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=209 type A: 46 mod 874 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 92 mod 874 has (iii*): true; general form fails too: true
+a=210 type A: 406 mod 6960 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=21286); control chi=+1 class 58 mod 6960 has (iii*): true; general form fails too: true
+a=211 type A: 30386 mod 121544 (q=15193, l_a(q)=1899, p=211); failing verified: true (witness k=30386); control chi=+1 class 91158 mod 121544 has (iii*): true; general form fails too: true
+a=212 type B: 8 mod 212 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 212 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=213 type B: 8 mod 852 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 852 has (iii*): true; general type-A class also failing: true
+a=214 type A: 1286 mod 10288 (q=643, l_a(q)=107, p=107); failing verified: true (witness k=1286); control chi=+1 class 6430 mod 10288 has (iii*): true; general form fails too: true
+a=215 type A: 82 mod 14104 (q=41, l_a(q)=5, p=5); failing verified: true (witness k=82); control chi=+1 class 410 mod 14104 has (iii*): true; general form fails too: true
+a=216 type A: 38 mod 304 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=217 type A: 426 mod 4402 (q=71, l_a(q)=35, p=7); failing verified: true (witness k=426); control chi=+1 class 142 mod 4402 has (iii*): true; general form fails too: true
+a=218 type A: 4798 mod 38384 (q=2399, l_a(q)=1199, p=109); failing verified: true (witness k=4798); control chi=+1 class 14394 mod 38384 has (iii*): true; general form fails too: true
+a=219 type A: 14 mod 4088 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 4088 has (iii*): true; general form fails too: true
+a=220 type A: 46 mod 920 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 506 mod 920 has (iii*): true; general form fails too: true
+a=221 type B: 8 mod 884 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 884 has (iii*): true; general type-A class also failing: true
+a=222 type A: 62 mod 18352 (q=31, l_a(q)=3, p=3); failing verified: true (witness k=62); control chi=+1 class 434 mod 18352 has (iii*): true; general form fails too: true
+a=223 type A: 16062 mod 21416 (q=2677, l_a(q)=669, p=223); failing verified: true (witness k=16062); control chi=+1 class 5354 mod 21416 has (iii*): true; general form fails too: true
+a=224 type A: 430 mod 688 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=430); control chi=+1 class 86 mod 688 has (iii*): true; general form fails too: true
+a=225 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=226 type A: 9498 mod 25328 (q=1583, l_a(q)=113, p=113); failing verified: true (witness k=9498); control chi=+1 class 3166 mod 25328 has (iii*): true; general form fails too: true
+a=227 type A: 49034 mod 196136 (q=24517, l_a(q)=2043, p=227); failing verified: true (witness k=49034); control chi=+1 class 147102 mod 196136 has (iii*): true; general form fails too: true
+a=228 type A: 14 mod 266 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 266 has (iii*): true; general form fails too: true
+a=229 type B: 8 mod 916 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 916 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=230 type A: 282 mod 3760 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=4042); control chi=+1 class 94 mod 3760 has (iii*): true; general form fails too: true
+a=231 type A: 430 mod 11352 (q=43, l_a(q)=7, p=7); failing verified: true (witness k=430); control chi=+1 class 86 mod 11352 has (iii*): true; general form fails too: true
+a=232 type A: 2206 mod 17648 (q=1103, l_a(q)=551, p=29); failing verified: true (witness k=2206); control chi=+1 class 6618 mod 17648 has (iii*): true; general form fails too: true
+a=233 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=234 type B: 54 mod 1872 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 1872 has (iii*): true; general type-A class also failing: true
+a=235 type A: 22 mod 4136 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 4136 has (iii*): true; general form fails too: true
+a=236 type A: 2362 mod 9448 (q=1181, l_a(q)=295, p=59); failing verified: true (witness k=2362); control chi=+1 class 7086 mod 9448 has (iii*): true; general form fails too: true
+a=237 type B: 8 mod 948 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 948 has (iii*): true; general type-A class also failing: true
+a=238 type A: 618 mod 11536 (q=103, l_a(q)=51, p=17); failing verified: true (witness k=618); control chi=+1 class 206 mod 11536 has (iii*): true; general form fails too: true
+a=239 type A: 97518 mod 130024 (q=16253, l_a(q)=4063, p=239); failing verified: true (witness k=227542); control chi=+1 class 32506 mod 130024 has (iii*): true; general form fails too: true
+a=240 type A: 22 mod 264 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 264 has (iii*): true; general form fails too: true
+a=241 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=242 type B: 726 mod 1936 (p=11 in S_-); failing verified: true (witness k=2662); control chi=+1 class 242 mod 1936 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=243 type A: 26 mod 104 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 104 has (iii*): true; general form fails too: true
+a=244 type B: 8 mod 244 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 244 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=245 type B: 8 mod 140 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 140 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=246 type A: 86 mod 28208 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 258 mod 28208 has (iii*): true; general form fails too: true
+a=247 type A: 158 mod 12008 (q=79, l_a(q)=13, p=13); failing verified: true (witness k=158); control chi=+1 class 1106 mod 12008 has (iii*): true; general form fails too: true
+a=248 type A: 6830 mod 10928 (q=683, l_a(q)=341, p=31); failing verified: true (witness k=17758); control chi=+1 class 1366 mod 10928 has (iii*): true; general form fails too: true
+a=249 type A: 14 mod 1162 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 1162 has (iii*): true; general form fails too: true
+a=250 type A: 62 mod 496 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 496 has (iii*): true; general form fails too: true
+a=251 type A: 10042 mod 40168 (q=5021, l_a(q)=1255, p=251); failing verified: true (witness k=10042); control chi=+1 class 30126 mod 40168 has (iii*): true; general form fails too: true
+a=252 type A: 174 mod 232 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=1102); control chi=+1 class 58 mod 232 has (iii*): true; general form fails too: true
+a=253 type B: 8 mod 1012 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1012 has (iii*): true; general type-A class also failing: true
+a=254 type A: 50810 mod 81296 (q=5081, l_a(q)=635, p=127); failing verified: true (witness k=50810); control chi=+1 class 10162 mod 81296 has (iii*): true; general form fails too: true
+a=255 type A: 310 mod 12648 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=12958); control chi=+1 class 682 mod 12648 has (iii*): true; general form fails too: true
+a=256 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=257 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=258 type A: 38 mod 13072 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 266 mod 13072 has (iii*): true; general form fails too: true
+a=259 type A: 446 mod 12488 (q=223, l_a(q)=111, p=37); failing verified: true (witness k=446); control chi=+1 class 2230 mod 12488 has (iii*): true; general form fails too: true
+a=260 type A: 122 mod 1586 (q=61, l_a(q)=15, p=5); failing verified: true (witness k=122); control chi=+1 class 244 mod 1586 has (iii*): true; general form fails too: true
+a=261 type B: 8 mod 348 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 348 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=262 type A: 1574 mod 12592 (q=787, l_a(q)=131, p=131); failing verified: true (witness k=1574); control chi=+1 class 7870 mod 12592 has (iii*): true; general form fails too: true
+a=263 type A: 31566 mod 42088 (q=5261, l_a(q)=1315, p=263); failing verified: true (witness k=73654); control chi=+1 class 10522 mod 42088 has (iii*): true; general form fails too: true
+a=264 type A: 38 mod 3344 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 3344 has (iii*): true; general form fails too: true
+a=265 type A: 262 mod 13886 (q=131, l_a(q)=65, p=5); failing verified: true (witness k=262); control chi=+1 class 524 mod 13886 has (iii*): true; general form fails too: true
+a=266 type A: 382 mod 21392 (q=191, l_a(q)=95, p=19); failing verified: true (witness k=382); control chi=+1 class 4202 mod 21392 has (iii*): true; general form fails too: true
+a=267 type A: 62 mod 22072 (q=31, l_a(q)=15, p=3); failing verified: true (witness k=62); control chi=+1 class 682 mod 22072 has (iii*): true; general form fails too: true
+a=268 type A: 3754 mod 15016 (q=1877, l_a(q)=469, p=67); failing verified: true (witness k=3754); control chi=+1 class 11262 mod 15016 has (iii*): true; general form fails too: true
+a=269 type B: 8 mod 1076 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1076 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=270 type A: 14 mod 560 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 560 has (iii*): true; general form fails too: true
+a=271 type A: 19518 mod 26024 (q=3253, l_a(q)=813, p=271); failing verified: true (witness k=19518); control chi=+1 class 6506 mod 26024 has (iii*): true; general form fails too: true
+a=272 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=273 type A: 1204 mod 3354 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=11266); control chi=+1 class 172 mod 3354 has (iii*): true; general form fails too: true
+a=274 type A: 4938 mod 13168 (q=823, l_a(q)=411, p=137); failing verified: true (witness k=4938); control chi=+1 class 1646 mod 13168 has (iii*): true; general form fails too: true
+a=275 type A: 178 mod 712 (q=89, l_a(q)=11, p=11); failing verified: true (witness k=178); control chi=+1 class 534 mod 712 has (iii*): true; general form fails too: true
+a=276 type B: 8 mod 276 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 276 has (iii*): true; general type-A class also failing: true
+a=277 type B: 8 mod 1108 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1108 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=278 type A: 15014 mod 120112 (q=7507, l_a(q)=139, p=139); failing verified: true (witness k=15014); control chi=+1 class 75070 mod 120112 has (iii*): true; general form fails too: true
+a=279 type A: 6702 mod 8936 (q=1117, l_a(q)=279, p=31); failing verified: true (witness k=24574); control chi=+1 class 2234 mod 8936 has (iii*): true; general form fails too: true
+a=280 type A: 22 mod 1232 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 1232 has (iii*): true; general form fails too: true
+a=281 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=282 type A: 14 mod 5264 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 5264 has (iii*): true; general form fails too: true
+a=283 type A: 29434 mod 117736 (q=14717, l_a(q)=283, p=283); failing verified: true (witness k=29434); control chi=+1 class 88302 mod 117736 has (iii*): true; general form fails too: true
+a=284 type A: 5118 mod 6824 (q=853, l_a(q)=71, p=71); failing verified: true (witness k=11942); control chi=+1 class 1706 mod 6824 has (iii*): true; general form fails too: true
+a=285 type B: 8 mod 1140 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1140 has (iii*): true; general type-A class also failing: true
+a=286 type A: 158 mod 13904 (q=79, l_a(q)=39, p=13); failing verified: true (witness k=158); control chi=+1 class 790 mod 13904 has (iii*): true; general form fails too: true
+a=287 type A: 830 mod 4648 (q=83, l_a(q)=41, p=41); failing verified: true (witness k=14774); control chi=+1 class 166 mod 4648 has (iii*): true; general form fails too: true
+a=288 type B: 54 mod 144 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 144 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=289 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=290 type A: 22 mod 5104 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 5104 has (iii*): true; general form fails too: true
+a=291 type A: 14 mod 5432 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 5432 has (iii*): true; general form fails too: true
+a=292 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=293 type B: 8 mod 1172 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1172 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=294 type B: 686 mod 2352 (p=7 in S_-); failing verified: true (witness k=686); control chi=+1 class 98 mod 2352 has (iii*): true; general type-A class also failing: true
+a=295 type A: 22 mod 5192 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 5192 has (iii*): true; general form fails too: true
+a=296 type A: 446 mod 3568 (q=223, l_a(q)=111, p=37); failing verified: true (witness k=446); control chi=+1 class 1338 mod 3568 has (iii*): true; general form fails too: true
+a=297 type A: 62 mod 682 (q=31, l_a(q)=15, p=3); failing verified: true (witness k=62); control chi=+1 class 124 mod 682 has (iii*): true; general form fails too: true
+a=298 type A: 4174 mod 33392 (q=2087, l_a(q)=1043, p=149); failing verified: true (witness k=4174); control chi=+1 class 12522 mod 33392 has (iii*): true; general form fails too: true
+a=299 type A: 282 mod 4888 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=10058); control chi=+1 class 94 mod 4888 has (iii*): true; general form fails too: true
+a=300 type B: 250 mod 600 (p=5 in S_-); failing verified: true (witness k=250); control chi=+1 class 50 mod 600 has (iii*): true; general type-A class also failing: true
+a=301 type B: 8 mod 1204 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1204 has (iii*): true; general type-A class also failing: true
+a=302 type A: 9070 mod 14512 (q=907, l_a(q)=453, p=151); failing verified: true (witness k=23582); control chi=+1 class 1814 mod 14512 has (iii*): true; general form fails too: true
+a=303 type A: 14 mod 5656 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 266 mod 5656 has (iii*): true; general form fails too: true
+a=304 type A: 458 mod 1832 (q=229, l_a(q)=57, p=19); failing verified: true (witness k=458); control chi=+1 class 1374 mod 1832 has (iii*): true; general form fails too: true
+a=305 type A: 82 mod 5002 (q=41, l_a(q)=5, p=5); failing verified: true (witness k=82); control chi=+1 class 164 mod 5002 has (iii*): true; general form fails too: true
+a=306 type A: 618 mod 1648 (q=103, l_a(q)=17, p=17); failing verified: true (witness k=2266); control chi=+1 class 206 mod 1648 has (iii*): true; general form fails too: true
+a=307 type A: 2458 mod 9832 (q=1229, l_a(q)=307, p=307); failing verified: true (witness k=2458); control chi=+1 class 7374 mod 9832 has (iii*): true; general form fails too: true
+a=308 type B: 8 mod 308 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 308 has (iii*): true; general type-A class also failing: true
+a=309 type B: 8 mod 1236 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1236 has (iii*): true; general type-A class also failing: true
+a=310 type A: 262 mod 64976 (q=131, l_a(q)=65, p=5); failing verified: true (witness k=262); control chi=+1 class 786 mod 64976 has (iii*): true; general form fails too: true
+a=311 type A: 22398 mod 29864 (q=3733, l_a(q)=933, p=311); failing verified: true (witness k=82126); control chi=+1 class 7466 mod 29864 has (iii*): true; general form fails too: true
+a=312 type A: 14 mod 1456 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 154 mod 1456 has (iii*): true; general form fails too: true
+a=313 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=314 type A: 29518 mod 236144 (q=14759, l_a(q)=7379, p=157); failing verified: true (witness k=29518); control chi=+1 class 88554 mod 236144 has (iii*): true; general form fails too: true
+a=315 type B: 54 mod 2520 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 2520 has (iii*): true; general type-A class also failing: true
+a=316 type A: 34134 mod 45512 (q=5689, l_a(q)=711, p=79); failing verified: true (witness k=34134); control chi=+1 class 11378 mod 45512 has (iii*): true; general form fails too: true
+a=317 type B: 8 mod 1268 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1268 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=318 type A: 86 mod 36464 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 258 mod 36464 has (iii*): true; general form fails too: true
+a=319 type A: 1046 mod 46024 (q=523, l_a(q)=261, p=29); failing verified: true (witness k=1046); control chi=+1 class 3138 mod 46024 has (iii*): true; general form fails too: true
+a=320 type B: 128 mod 320 (p=2 in S_-); failing verified: true (witness k=128); control chi=+1 class 64 mod 320 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=321 type A: 26 mod 2782 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 52 mod 2782 has (iii*): true; general form fails too: true
+a=322 type A: 3058 mod 15568 (q=139, l_a(q)=23, p=23); failing verified: true (witness k=3058); control chi=+1 class 278 mod 15568 has (iii*): true; general form fails too: true
+a=323 type A: 1442 mod 15656 (q=103, l_a(q)=17, p=17); failing verified: true (witness k=1442); control chi=+1 class 206 mod 15656 has (iii*): true; general form fails too: true
+a=324 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=325 type B: 8 mod 260 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 260 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=326 type A: 13042 mod 104336 (q=6521, l_a(q)=815, p=163); failing verified: true (witness k=13042); control chi=+1 class 65210 mod 104336 has (iii*): true; general form fails too: true
+a=327 type A: 38 mod 16568 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 16568 has (iii*): true; general form fails too: true
+a=328 type A: 7386 mod 19696 (q=1231, l_a(q)=615, p=41); failing verified: true (witness k=7386); control chi=+1 class 2462 mod 19696 has (iii*): true; general form fails too: true
+a=329 type A: 710 mod 6674 (q=71, l_a(q)=7, p=7); failing verified: true (witness k=710); control chi=+1 class 142 mod 6674 has (iii*): true; general form fails too: true
+a=330 type A: 46 mod 5520 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 322 mod 5520 has (iii*): true; general form fails too: true
+a=331 type A: 26482 mod 105928 (q=13241, l_a(q)=1655, p=331); failing verified: true (witness k=26482); control chi=+1 class 79446 mod 105928 has (iii*): true; general form fails too: true
+a=332 type A: 1994 mod 7976 (q=997, l_a(q)=83, p=83); failing verified: true (witness k=1994); control chi=+1 class 5982 mod 7976 has (iii*): true; general form fails too: true
+a=333 type B: 8 mod 444 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 444 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=334 type A: 23390 mod 37424 (q=2339, l_a(q)=1169, p=167); failing verified: true (witness k=23390); control chi=+1 class 4678 mod 37424 has (iii*): true; general form fails too: true
+a=335 type A: 22 mod 5896 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 5896 has (iii*): true; general form fails too: true
+a=336 type B: 32 mod 336 (p=2 in S_-); failing verified: true (witness k=32); control chi=+1 class 16 mod 336 has (iii*): true; general type-A class also failing: true
+a=337 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=338 type B: 1014 mod 2704 (p=13 in S_-); failing verified: true (witness k=30758); control chi=+1 class 338 mod 2704 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=339 type A: 38 mod 17176 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 17176 has (iii*): true; general form fails too: true
+a=340 type B: 8 mod 340 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 340 has (iii*): true; general type-A class also failing: true
+a=341 type B: 8 mod 1364 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1364 has (iii*): true; general type-A class also failing: true
+a=342 type B: 54 mod 2736 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 2736 has (iii*): true; general type-A class also failing: true
+a=343 type A: 174 mod 232 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=174); control chi=+1 class 58 mod 232 has (iii*): true; general form fails too: true
+a=344 type A: 1894 mod 15152 (q=947, l_a(q)=473, p=43); failing verified: true (witness k=1894); control chi=+1 class 9470 mod 15152 has (iii*): true; general form fails too: true
+a=345 type A: 22 mod 1518 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 44 mod 1518 has (iii*): true; general form fails too: true
+a=346 type A: 2078 mod 16624 (q=1039, l_a(q)=519, p=173); failing verified: true (witness k=2078); control chi=+1 class 6234 mod 16624 has (iii*): true; general form fails too: true
+a=347 type A: 30538 mod 122152 (q=15269, l_a(q)=3817, p=347); failing verified: true (witness k=30538); control chi=+1 class 91614 mod 122152 has (iii*): true; general form fails too: true
+a=348 type A: 118 mod 1416 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 590 mod 1416 has (iii*): true; general form fails too: true
+a=349 type B: 8 mod 1396 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1396 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=350 type A: 2110 mod 3376 (q=211, l_a(q)=105, p=7); failing verified: true (witness k=5486); control chi=+1 class 422 mod 3376 has (iii*): true; general form fails too: true
+a=351 type A: 38 mod 1976 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 1976 has (iii*): true; general form fails too: true
+a=352 type A: 134 mod 1072 (q=67, l_a(q)=33, p=11); failing verified: true (witness k=134); control chi=+1 class 670 mod 1072 has (iii*): true; general form fails too: true
+a=353 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=354 type A: 14 mod 6608 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 6608 has (iii*): true; general form fails too: true
+a=355 type A: 22 mod 6248 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 6248 has (iii*): true; general form fails too: true
+a=356 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=357 type B: 8 mod 1428 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1428 has (iii*): true; general type-A class also failing: true
+a=358 type A: 13606 mod 108848 (q=6803, l_a(q)=3401, p=179); failing verified: true (witness k=13606); control chi=+1 class 68030 mod 108848 has (iii*): true; general form fails too: true
+a=359 type A: 94782 mod 126376 (q=15797, l_a(q)=3949, p=359); failing verified: true (witness k=221158); control chi=+1 class 31594 mod 126376 has (iii*): true; general form fails too: true
+a=360 type A: 62 mod 496 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 496 has (iii*): true; general form fails too: true
+a=361 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=362 type A: 2174 mod 17392 (q=1087, l_a(q)=543, p=181); failing verified: true (witness k=2174); control chi=+1 class 6522 mod 17392 has (iii*): true; general form fails too: true
+a=363 type A: 458 mod 1832 (q=229, l_a(q)=3, p=3); failing verified: true (witness k=458); control chi=+1 class 1374 mod 1832 has (iii*): true; general form fails too: true
+a=364 type A: 106 mod 2968 (q=53, l_a(q)=13, p=13); failing verified: true (witness k=106); control chi=+1 class 530 mod 2968 has (iii*): true; general form fails too: true
+a=365 type B: 8 mod 1460 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1460 has (iii*): true; general type-A class also failing: true
+a=366 type A: 14 mod 6832 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 70 mod 6832 has (iii*): true; general form fails too: true
+a=367 type A: 167358 mod 223144 (q=27893, l_a(q)=6973, p=367); failing verified: true (witness k=167358); control chi=+1 class 55786 mod 223144 has (iii*): true; general form fails too: true
+a=368 type A: 1662 mod 2216 (q=277, l_a(q)=69, p=23); failing verified: true (witness k=3878); control chi=+1 class 554 mod 2216 has (iii*): true; general form fails too: true
+a=369 type B: 54 mod 1476 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 1476 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=370 type A: 142 mod 42032 (q=71, l_a(q)=35, p=5); failing verified: true (witness k=142); control chi=+1 class 426 mod 42032 has (iii*): true; general form fails too: true
+a=371 type A: 290 mod 12296 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=290); control chi=+1 class 58 mod 12296 has (iii*): true; general form fails too: true
+a=372 type B: 8 mod 372 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 372 has (iii*): true; general type-A class also failing: true
+a=373 type B: 8 mod 1492 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1492 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=374 type A: 46 mod 6256 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 138 mod 6256 has (iii*): true; general form fails too: true
+a=375 type A: 14 mod 280 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 154 mod 280 has (iii*): true; general form fails too: true
+a=376 type A: 2830 mod 4528 (q=283, l_a(q)=141, p=47); failing verified: true (witness k=2830); control chi=+1 class 566 mod 4528 has (iii*): true; general form fails too: true
+a=377 type A: 1046 mod 13598 (q=523, l_a(q)=261, p=29); failing verified: true (witness k=1046); control chi=+1 class 2092 mod 13598 has (iii*): true; general form fails too: true
+a=378 type A: 38 mod 2128 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 418 mod 2128 has (iii*): true; general form fails too: true
+a=379 type A: 21226 mod 84904 (q=10613, l_a(q)=2653, p=379); failing verified: true (witness k=21226); control chi=+1 class 63678 mod 84904 has (iii*): true; general form fails too: true
+a=380 type A: 62 mod 4712 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 434 mod 4712 has (iii*): true; general form fails too: true
+a=381 type B: 8 mod 1524 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1524 has (iii*): true; general type-A class also failing: true
+a=382 type A: 164270 mod 262832 (q=16427, l_a(q)=8213, p=191); failing verified: true (witness k=689934); control chi=+1 class 32854 mod 262832 has (iii*): true; general form fails too: true
+a=383 type A: 82734 mod 110312 (q=13789, l_a(q)=1149, p=383); failing verified: true (witness k=303358); control chi=+1 class 27578 mod 110312 has (iii*): true; general form fails too: true
+a=384 type A: 38 mod 304 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=385 type A: 258 mod 4730 (q=43, l_a(q)=7, p=7); failing verified: true (witness k=258); control chi=+1 class 86 mod 4730 has (iii*): true; general form fails too: true
+a=386 type A: 34746 mod 92656 (q=5791, l_a(q)=2895, p=193); failing verified: true (witness k=127402); control chi=+1 class 11582 mod 92656 has (iii*): true; general form fails too: true
+a=387 type A: 3098 mod 12392 (q=1549, l_a(q)=387, p=43); failing verified: true (witness k=3098); control chi=+1 class 9294 mod 12392 has (iii*): true; general form fails too: true
+a=388 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=389 type B: 8 mod 1556 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1556 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=390 type A: 22 mod 6864 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 6864 has (iii*): true; general form fails too: true
+a=391 type A: 1390 mod 18904 (q=139, l_a(q)=69, p=23); failing verified: true (witness k=1390); control chi=+1 class 278 mod 18904 has (iii*): true; general form fails too: true
+a=392 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=393 type A: 26 mod 3406 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 52 mod 3406 has (iii*): true; general form fails too: true
+a=394 type A: 14974 mod 119792 (q=7487, l_a(q)=3743, p=197); failing verified: true (witness k=14974); control chi=+1 class 44922 mod 119792 has (iii*): true; general form fails too: true
+a=395 type A: 142 mod 44872 (q=71, l_a(q)=35, p=5); failing verified: true (witness k=142); control chi=+1 class 1562 mod 44872 has (iii*): true; general form fails too: true
+a=396 type B: 54 mod 792 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 792 has (iii*): true; general type-A class also failing: true
+a=397 type B: 8 mod 1588 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1588 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=398 type A: 139310 mod 222896 (q=13931, l_a(q)=1393, p=199); failing verified: true (witness k=585102); control chi=+1 class 27862 mod 222896 has (iii*): true; general form fails too: true
+a=399 type A: 26 mod 13832 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 13832 has (iii*): true; general form fails too: true
+a=400 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=401 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=402 type A: 86 mod 46096 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 602 mod 46096 has (iii*): true; general form fails too: true
+a=403 type A: 158 mod 19592 (q=79, l_a(q)=13, p=13); failing verified: true (witness k=158); control chi=+1 class 1106 mod 19592 has (iii*): true; general form fails too: true
+a=404 type B: 8 mod 404 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 404 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=405 type B: 8 mod 60 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 60 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=406 type A: 762 mod 58928 (q=127, l_a(q)=21, p=7); failing verified: true (witness k=762); control chi=+1 class 254 mod 58928 has (iii*): true; general form fails too: true
+a=407 type A: 46 mod 6808 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 138 mod 6808 has (iii*): true; general form fails too: true
+a=408 type A: 14 mod 1904 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 1904 has (iii*): true; general form fails too: true
+a=409 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=410 type A: 1162 mod 6640 (q=83, l_a(q)=41, p=41); failing verified: true (witness k=1162); control chi=+1 class 166 mod 6640 has (iii*): true; general form fails too: true
+a=411 type A: 86 mod 47128 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 430 mod 47128 has (iii*): true; general form fails too: true
+a=412 type A: 84054 mod 112072 (q=14009, l_a(q)=1751, p=103); failing verified: true (witness k=84054); control chi=+1 class 28018 mod 112072 has (iii*): true; general form fails too: true
+a=413 type B: 8 mod 1652 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1652 has (iii*): true; general type-A class also failing: true
+a=414 type A: 1390 mod 2224 (q=139, l_a(q)=69, p=23); failing verified: true (witness k=1390); control chi=+1 class 278 mod 2224 has (iii*): true; general form fails too: true
+a=415 type A: 334 mod 6680 (q=167, l_a(q)=83, p=83); failing verified: true (witness k=334); control chi=+1 class 3674 mod 6680 has (iii*): true; general form fails too: true
+a=416 type A: 158 mod 1264 (q=79, l_a(q)=13, p=13); failing verified: true (witness k=158); control chi=+1 class 474 mod 1264 has (iii*): true; general form fails too: true
+a=417 type A: 14 mod 1946 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 1946 has (iii*): true; general form fails too: true
+a=418 type A: 46 mod 6992 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 230 mod 6992 has (iii*): true; general form fails too: true
+a=419 type A: 87154 mod 348616 (q=43577, l_a(q)=5447, p=419); failing verified: true (witness k=87154); control chi=+1 class 261462 mod 348616 has (iii*): true; general form fails too: true
+a=420 type A: 82 mod 1722 (q=41, l_a(q)=5, p=5); failing verified: true (witness k=82); control chi=+1 class 164 mod 1722 has (iii*): true; general form fails too: true
+a=421 type B: 8 mod 1684 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1684 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=422 type A: 9286 mod 74288 (q=4643, l_a(q)=2321, p=211); failing verified: true (witness k=9286); control chi=+1 class 46430 mod 74288 has (iii*): true; general form fails too: true
+a=423 type B: 54 mod 3384 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 3384 has (iii*): true; general type-A class also failing: true
+a=424 type A: 1486 mod 11888 (q=743, l_a(q)=371, p=53); failing verified: true (witness k=1486); control chi=+1 class 4458 mod 11888 has (iii*): true; general form fails too: true
+a=425 type B: 150 mod 1700 (p=5 in S_-); failing verified: true (witness k=5250); control chi=+1 class 50 mod 1700 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=426 type A: 158 mod 89744 (q=79, l_a(q)=39, p=3); failing verified: true (witness k=158); control chi=+1 class 474 mod 89744 has (iii*): true; general form fails too: true
+a=427 type A: 734 mod 20552 (q=367, l_a(q)=183, p=61); failing verified: true (witness k=734); control chi=+1 class 3670 mod 20552 has (iii*): true; general form fails too: true
+a=428 type A: 4282 mod 17128 (q=2141, l_a(q)=535, p=107); failing verified: true (witness k=4282); control chi=+1 class 12846 mod 17128 has (iii*): true; general form fails too: true
+a=429 type B: 8 mod 1716 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1716 has (iii*): true; general type-A class also failing: true
+a=430 type A: 346 mod 13840 (q=173, l_a(q)=43, p=43); failing verified: true (witness k=346); control chi=+1 class 1038 mod 13840 has (iii*): true; general form fails too: true
+a=431 type A: 341358 mod 455144 (q=56893, l_a(q)=4741, p=431); failing verified: true (witness k=796502); control chi=+1 class 113786 mod 455144 has (iii*): true; general form fails too: true
+a=432 type A: 26 mod 104 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 104 has (iii*): true; general form fails too: true
+a=433 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=434 type A: 430 mod 21328 (q=43, l_a(q)=7, p=7); failing verified: true (witness k=430); control chi=+1 class 86 mod 21328 has (iii*): true; general form fails too: true
+a=435 type A: 118 mod 7080 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 1534 mod 7080 has (iii*): true; general form fails too: true
+a=436 type B: 8 mod 436 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 436 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=437 type B: 8 mod 1748 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1748 has (iii*): true; general type-A class also failing: true
+a=438 type A: 14 mod 8176 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 154 mod 8176 has (iii*): true; general form fails too: true
+a=439 type A: 326622 mod 435496 (q=54437, l_a(q)=13609, p=439); failing verified: true (witness k=326622); control chi=+1 class 108874 mod 435496 has (iii*): true; general form fails too: true
+a=440 type A: 46 mod 1840 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 138 mod 1840 has (iii*): true; general form fails too: true
+a=441 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=442 type A: 618 mod 21424 (q=103, l_a(q)=17, p=17); failing verified: true (witness k=618); control chi=+1 class 206 mod 21424 has (iii*): true; general form fails too: true
+a=443 type A: 116954 mod 467816 (q=58477, l_a(q)=14619, p=443); failing verified: true (witness k=116954); control chi=+1 class 350862 mod 467816 has (iii*): true; general form fails too: true
+a=444 type A: 38 mod 5624 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 5624 has (iii*): true; general form fails too: true
+a=445 type B: 8 mod 1780 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1780 has (iii*): true; general type-A class also failing: true
+a=446 type A: 66910 mod 107056 (q=6691, l_a(q)=3345, p=223); failing verified: true (witness k=66910); control chi=+1 class 13382 mod 107056 has (iii*): true; general form fails too: true
+a=447 type A: 86 mod 51256 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 602 mod 51256 has (iii*): true; general form fails too: true
+a=448 type A: 678 mod 904 (q=113, l_a(q)=7, p=7); failing verified: true (witness k=678); control chi=+1 class 226 mod 904 has (iii*): true; general form fails too: true
+a=449 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=450 type B: 54 mod 720 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 720 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=451 type A: 498 mod 7304 (q=83, l_a(q)=41, p=41); failing verified: true (witness k=498); control chi=+1 class 166 mod 7304 has (iii*): true; general form fails too: true
+a=452 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=453 type B: 8 mod 1812 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1812 has (iii*): true; general type-A class also failing: true
+a=454 type A: 17254 mod 138032 (q=8627, l_a(q)=4313, p=227); failing verified: true (witness k=17254); control chi=+1 class 86270 mod 138032 has (iii*): true; general form fails too: true
+a=455 type A: 22 mod 8008 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 374 mod 8008 has (iii*): true; general form fails too: true
+a=456 type A: 74 mod 11248 (q=37, l_a(q)=9, p=3); failing verified: true (witness k=74); control chi=+1 class 370 mod 11248 has (iii*): true; general form fails too: true
+a=457 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=458 type A: 10078 mod 80624 (q=5039, l_a(q)=2519, p=229); failing verified: true (witness k=10078); control chi=+1 class 30234 mod 80624 has (iii*): true; general form fails too: true
+a=459 type A: 14 mod 952 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 70 mod 952 has (iii*): true; general form fails too: true
+a=460 type A: 1034 mod 1880 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=1034); control chi=+1 class 94 mod 1880 has (iii*): true; general form fails too: true
+a=461 type B: 8 mod 1844 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1844 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=462 type A: 46 mod 7728 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 230 mod 7728 has (iii*): true; general form fails too: true
+a=463 type A: 33342 mod 44456 (q=5557, l_a(q)=463, p=463); failing verified: true (witness k=33342); control chi=+1 class 11114 mod 44456 has (iii*): true; general form fails too: true
+a=464 type B: 32 mod 464 (p=2 in S_-); failing verified: true (witness k=32); control chi=+1 class 16 mod 464 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=465 type A: 22 mod 2046 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 44 mod 2046 has (iii*): true; general form fails too: true
+a=466 type A: 8394 mod 22384 (q=1399, l_a(q)=233, p=233); failing verified: true (witness k=8394); control chi=+1 class 2798 mod 22384 has (iii*): true; general form fails too: true
+a=467 type A: 41098 mod 164392 (q=20549, l_a(q)=5137, p=467); failing verified: true (witness k=41098); control chi=+1 class 123294 mod 164392 has (iii*): true; general form fails too: true
+a=468 type B: 8 mod 156 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 156 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=469 type B: 8 mod 1876 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1876 has (iii*): true; general type-A class also failing: true
+a=470 type A: 262 mod 98512 (q=131, l_a(q)=65, p=5); failing verified: true (witness k=262); control chi=+1 class 1834 mod 98512 has (iii*): true; general form fails too: true
+a=471 type A: 14 mod 8792 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 8792 has (iii*): true; general form fails too: true
+a=472 type A: 1654 mod 13232 (q=827, l_a(q)=413, p=59); failing verified: true (witness k=1654); control chi=+1 class 8270 mod 13232 has (iii*): true; general form fails too: true
+a=473 type A: 46 mod 1978 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 92 mod 1978 has (iii*): true; general form fails too: true
+a=474 type A: 62 mod 39184 (q=31, l_a(q)=15, p=3); failing verified: true (witness k=62); control chi=+1 class 310 mod 39184 has (iii*): true; general form fails too: true
+a=475 type A: 458 mod 1832 (q=229, l_a(q)=19, p=19); failing verified: true (witness k=458); control chi=+1 class 1374 mod 1832 has (iii*): true; general form fails too: true
+a=476 type A: 1030 mod 5768 (q=103, l_a(q)=17, p=17); failing verified: true (witness k=1030); control chi=+1 class 206 mod 5768 has (iii*): true; general form fails too: true
+a=477 type B: 8 mod 636 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 636 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=478 type A: 33470 mod 53552 (q=3347, l_a(q)=239, p=239); failing verified: true (witness k=87022); control chi=+1 class 6694 mod 53552 has (iii*): true; general form fails too: true
+a=479 type A: 22998 mod 30664 (q=3833, l_a(q)=479, p=479); failing verified: true (witness k=145654); control chi=+1 class 7666 mod 30664 has (iii*): true; general form fails too: true
+a=480 type A: 14 mod 560 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 560 has (iii*): true; general form fails too: true
+a=481 type A: 886 mod 32782 (q=443, l_a(q)=13, p=13); failing verified: true (witness k=886); control chi=+1 class 1772 mod 32782 has (iii*): true; general form fails too: true
+a=482 type A: 8682 mod 23152 (q=1447, l_a(q)=723, p=241); failing verified: true (witness k=31834); control chi=+1 class 2894 mod 23152 has (iii*): true; general form fails too: true
+a=483 type A: 946 mod 23736 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=48418); control chi=+1 class 430 mod 23736 has (iii*): true; general form fails too: true
+a=484 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=485 type B: 8 mod 1940 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1940 has (iii*): true; general type-A class also failing: true
+a=486 type A: 38 mod 304 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=487 type A: 11694 mod 15592 (q=1949, l_a(q)=487, p=487); failing verified: true (witness k=11694); control chi=+1 class 3898 mod 15592 has (iii*): true; general form fails too: true
+a=488 type A: 734 mod 5872 (q=367, l_a(q)=183, p=61); failing verified: true (witness k=734); control chi=+1 class 2202 mod 5872 has (iii*): true; general form fails too: true
+a=489 type A: 302 mod 49226 (q=151, l_a(q)=75, p=3); failing verified: true (witness k=302); control chi=+1 class 604 mod 49226 has (iii*): true; general form fails too: true
+a=490 type B: 686 mod 3920 (p=7 in S_-); failing verified: true (witness k=686); control chi=+1 class 98 mod 3920 has (iii*): true; general type-A class also failing: true
+a=491 type A: 117842 mod 471368 (q=58921, l_a(q)=491, p=491); failing verified: true (witness k=117842); control chi=+1 class 353526 mod 471368 has (iii*): true; general form fails too: true
+a=492 type A: 830 mod 1992 (q=83, l_a(q)=41, p=41); failing verified: true (witness k=2822); control chi=+1 class 166 mod 1992 has (iii*): true; general form fails too: true
+a=493 type B: 8 mod 1972 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1972 has (iii*): true; general type-A class also failing: true
+a=494 type A: 158 mod 24016 (q=79, l_a(q)=39, p=13); failing verified: true (witness k=158); control chi=+1 class 474 mod 24016 has (iii*): true; general form fails too: true
+a=495 type A: 46 mod 920 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 506 mod 920 has (iii*): true; general form fails too: true
+a=496 type A: 6702 mod 8936 (q=1117, l_a(q)=279, p=31); failing verified: true (witness k=6702); control chi=+1 class 2234 mod 8936 has (iii*): true; general form fails too: true
+a=497 type A: 602 mod 6106 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=37238); control chi=+1 class 86 mod 6106 has (iii*): true; general form fails too: true
+a=498 type A: 38 mod 25232 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 25232 has (iii*): true; general form fails too: true
+a=499 type A: 3994 mod 15976 (q=1997, l_a(q)=499, p=499); failing verified: true (witness k=3994); control chi=+1 class 11982 mod 15976 has (iii*): true; general form fails too: true
+a=500 type B: 8 mod 20 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 20 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=501 type B: 8 mod 2004 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2004 has (iii*): true; general type-A class also failing: true
+a=502 type A: 19078 mod 152624 (q=9539, l_a(q)=4769, p=251); failing verified: true (witness k=19078); control chi=+1 class 95390 mod 152624 has (iii*): true; general form fails too: true
+a=503 type A: 181086 mod 241448 (q=30181, l_a(q)=1509, p=503); failing verified: true (witness k=905430); control chi=+1 class 60362 mod 241448 has (iii*): true; general form fails too: true
+a=504 type B: 54 mod 1008 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 1008 has (iii*): true; general type-A class also failing: true
+a=505 type A: 62 mod 6262 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 124 mod 6262 has (iii*): true; general form fails too: true
+a=506 type A: 282 mod 8272 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=8554); control chi=+1 class 94 mod 8272 has (iii*): true; general form fails too: true
+a=507 type A: 74 mod 296 (q=37, l_a(q)=3, p=3); failing verified: true (witness k=74); control chi=+1 class 222 mod 296 has (iii*): true; general form fails too: true
+a=508 type A: 21342 mod 28456 (q=3557, l_a(q)=889, p=127); failing verified: true (witness k=21342); control chi=+1 class 7114 mod 28456 has (iii*): true; general form fails too: true
+a=509 type B: 8 mod 2036 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2036 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=510 type A: 22 mod 8976 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 8976 has (iii*): true; general form fails too: true
+a=511 type A: 4390 mod 24584 (q=439, l_a(q)=73, p=73); failing verified: true (witness k=4390); control chi=+1 class 878 mod 24584 has (iii*): true; general form fails too: true
+a=512 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=513 type A: 14 mod 266 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 266 has (iii*): true; general form fails too: true
+a=514 type A: 9258 mod 24688 (q=1543, l_a(q)=257, p=257); failing verified: true (witness k=9258); control chi=+1 class 3086 mod 24688 has (iii*): true; general form fails too: true
+a=515 type A: 22 mod 9064 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 9064 has (iii*): true; general form fails too: true
+a=516 type A: 26 mod 1118 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 52 mod 1118 has (iii*): true; general form fails too: true
+a=517 type B: 8 mod 2068 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2068 has (iii*): true; general type-A class also failing: true
+a=518 type A: 406 mod 17168 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=51910); control chi=+1 class 58 mod 17168 has (iii*): true; general form fails too: true
+a=519 type A: 38 mod 26296 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 26296 has (iii*): true; general form fails too: true
+a=520 type A: 22 mod 2288 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 2288 has (iii*): true; general form fails too: true
+a=521 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=522 type A: 2206 mod 17648 (q=1103, l_a(q)=551, p=29); failing verified: true (witness k=2206); control chi=+1 class 6618 mod 17648 has (iii*): true; general form fails too: true
+a=523 type A: 54394 mod 217576 (q=27197, l_a(q)=6799, p=523); failing verified: true (witness k=54394); control chi=+1 class 163182 mod 217576 has (iii*): true; general form fails too: true
+a=524 type A: 2098 mod 8392 (q=1049, l_a(q)=131, p=131); failing verified: true (witness k=2098); control chi=+1 class 6294 mod 8392 has (iii*): true; general form fails too: true
+a=525 type B: 8 mod 420 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 420 has (iii*): true; general type-A class also failing: true
+a=526 type A: 15790 mod 25264 (q=1579, l_a(q)=789, p=263); failing verified: true (witness k=15790); control chi=+1 class 3158 mod 25264 has (iii*): true; general form fails too: true
+a=527 type A: 3730 mod 50728 (q=373, l_a(q)=31, p=31); failing verified: true (witness k=54458); control chi=+1 class 746 mod 50728 has (iii*): true; general form fails too: true
+a=528 type A: 134 mod 402 (q=67, l_a(q)=11, p=11); failing verified: true (witness k=134); control chi=+1 class 268 mod 402 has (iii*): true; general form fails too: true
+a=529 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=530 type A: 214 mod 8560 (q=107, l_a(q)=53, p=53); failing verified: true (witness k=214); control chi=+1 class 1498 mod 8560 has (iii*): true; general form fails too: true
+a=531 type B: 54 mod 4248 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 4248 has (iii*): true; general type-A class also failing: true
+a=532 type B: 8 mod 532 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 532 has (iii*): true; general type-A class also failing: true
+a=533 type B: 8 mod 2132 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2132 has (iii*): true; general type-A class also failing: true
+a=534 type A: 14 mod 9968 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 9968 has (iii*): true; general form fails too: true
+a=535 type A: 62 mod 26536 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 26536 has (iii*): true; general form fails too: true
+a=536 type A: 4022 mod 32176 (q=2011, l_a(q)=201, p=67); failing verified: true (witness k=4022); control chi=+1 class 20110 mod 32176 has (iii*): true; general form fails too: true
+a=537 type A: 38 mod 6802 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 76 mod 6802 has (iii*): true; general form fails too: true
+a=538 type A: 4306 mod 34448 (q=2153, l_a(q)=269, p=269); failing verified: true (witness k=4306); control chi=+1 class 12918 mod 34448 has (iii*): true; general form fails too: true
+a=539 type A: 2026 mod 8104 (q=1013, l_a(q)=253, p=11); failing verified: true (witness k=2026); control chi=+1 class 6078 mod 8104 has (iii*): true; general form fails too: true
+a=540 type A: 142 mod 1704 (q=71, l_a(q)=35, p=5); failing verified: true (witness k=142); control chi=+1 class 710 mod 1704 has (iii*): true; general form fails too: true
+a=541 type B: 8 mod 2164 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2164 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=542 type A: 16270 mod 26032 (q=1627, l_a(q)=813, p=271); failing verified: true (witness k=42302); control chi=+1 class 3254 mod 26032 has (iii*): true; general form fails too: true
+a=543 type A: 14 mod 10136 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 10136 has (iii*): true; general form fails too: true
+a=544 type A: 618 mod 1648 (q=103, l_a(q)=51, p=17); failing verified: true (witness k=618); control chi=+1 class 206 mod 1648 has (iii*): true; general form fails too: true
+a=545 type A: 62 mod 6758 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 124 mod 6758 has (iii*): true; general form fails too: true
+a=546 type A: 106 mod 17808 (q=53, l_a(q)=13, p=13); failing verified: true (witness k=106); control chi=+1 class 530 mod 17808 has (iii*): true; general form fails too: true
+a=547 type A: 17506 mod 70024 (q=8753, l_a(q)=547, p=547); failing verified: true (witness k=17506); control chi=+1 class 52518 mod 70024 has (iii*): true; general form fails too: true
+a=548 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=549 type B: 8 mod 732 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 732 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=550 type B: 250 mod 4400 (p=5 in S_-); failing verified: true (witness k=250); control chi=+1 class 50 mod 4400 has (iii*): true; general type-A class also failing: true
+a=551 type A: 118 mod 8968 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 826 mod 8968 has (iii*): true; general form fails too: true
+a=552 type A: 62 mod 11408 (q=31, l_a(q)=3, p=3); failing verified: true (witness k=62); control chi=+1 class 186 mod 11408 has (iii*): true; general form fails too: true
+a=553 type A: 3282 mod 86426 (q=547, l_a(q)=273, p=7); failing verified: true (witness k=3282); control chi=+1 class 1094 mod 86426 has (iii*): true; general form fails too: true
+a=554 type A: 3326 mod 26608 (q=1663, l_a(q)=831, p=277); failing verified: true (witness k=3326); control chi=+1 class 9978 mod 26608 has (iii*): true; general form fails too: true
+a=555 type A: 22 mod 9768 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 154 mod 9768 has (iii*): true; general form fails too: true
+a=556 type A: 23354 mod 93416 (q=11677, l_a(q)=2919, p=139); failing verified: true (witness k=23354); control chi=+1 class 70062 mod 93416 has (iii*): true; general form fails too: true
+a=557 type B: 8 mod 2228 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2228 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=558 type B: 54 mod 4464 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 4464 has (iii*): true; general type-A class also failing: true
+a=559 type A: 862 mod 44824 (q=431, l_a(q)=43, p=43); failing verified: true (witness k=862); control chi=+1 class 2586 mod 44824 has (iii*): true; general form fails too: true
+a=560 type A: 62 mod 1736 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 310 mod 1736 has (iii*): true; general form fails too: true
+a=561 type A: 46 mod 2346 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 92 mod 2346 has (iii*): true; general form fails too: true
+a=562 type A: 50586 mod 134896 (q=8431, l_a(q)=281, p=281); failing verified: true (witness k=50586); control chi=+1 class 16862 mod 134896 has (iii*): true; general form fails too: true
+a=563 type A: 40538 mod 162152 (q=20269, l_a(q)=5067, p=563); failing verified: true (witness k=40538); control chi=+1 class 121614 mod 162152 has (iii*): true; general form fails too: true
+a=564 type B: 8 mod 564 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 564 has (iii*): true; general type-A class also failing: true
+a=565 type B: 8 mod 2260 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2260 has (iii*): true; general type-A class also failing: true
+a=566 type A: 3398 mod 27184 (q=1699, l_a(q)=849, p=283); failing verified: true (witness k=3398); control chi=+1 class 16990 mod 27184 has (iii*): true; general form fails too: true
+a=567 type A: 174 mod 232 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=1102); control chi=+1 class 58 mod 232 has (iii*): true; general form fails too: true
+a=568 type A: 21310 mod 34096 (q=2131, l_a(q)=71, p=71); failing verified: true (witness k=55406); control chi=+1 class 4262 mod 34096 has (iii*): true; general form fails too: true
+a=569 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=570 type A: 22 mod 10032 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 374 mod 10032 has (iii*): true; general form fails too: true
+a=571 type A: 68522 mod 274088 (q=34261, l_a(q)=8565, p=571); failing verified: true (witness k=68522); control chi=+1 class 205566 mod 274088 has (iii*): true; general form fails too: true
+a=572 type A: 106 mod 4664 (q=53, l_a(q)=13, p=13); failing verified: true (witness k=106); control chi=+1 class 318 mod 4664 has (iii*): true; general form fails too: true
+a=573 type B: 8 mod 2292 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2292 has (iii*): true; general type-A class also failing: true
+a=574 type A: 174 mod 19024 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=174); control chi=+1 class 58 mod 19024 has (iii*): true; general form fails too: true
+a=575 type B: 150 mod 4600 (p=5 in S_-); failing verified: true (witness k=4750); control chi=+1 class 50 mod 4600 has (iii*): true; general type-A class also failing: true
+a=576 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=577 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=578 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=579 type A: 38 mod 29336 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 29336 has (iii*): true; general form fails too: true
+a=580 type A: 118 mod 590 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 236 mod 590 has (iii*): true; general form fails too: true
+a=581 type B: 8 mod 2324 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2324 has (iii*): true; general type-A class also failing: true
+a=582 type A: 86 mod 66736 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 1462 mod 66736 has (iii*): true; general form fails too: true
+a=583 type A: 214 mod 9416 (q=107, l_a(q)=53, p=53); failing verified: true (witness k=214); control chi=+1 class 642 mod 9416 has (iii*): true; general form fails too: true
+a=584 type A: 2634 mod 7024 (q=439, l_a(q)=73, p=73); failing verified: true (witness k=9658); control chi=+1 class 878 mod 7024 has (iii*): true; general form fails too: true
+a=585 type B: 54 mod 2340 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 2340 has (iii*): true; general type-A class also failing: true
+a=586 type A: 3518 mod 28144 (q=1759, l_a(q)=293, p=293); failing verified: true (witness k=3518); control chi=+1 class 10554 mod 28144 has (iii*): true; general form fails too: true
+a=587 type A: 70442 mod 281768 (q=35221, l_a(q)=8805, p=587); failing verified: true (witness k=70442); control chi=+1 class 211326 mod 281768 has (iii*): true; general form fails too: true
+a=588 type B: 490 mod 1176 (p=7 in S_-); failing verified: true (witness k=7546); control chi=+1 class 98 mod 1176 has (iii*): true; general type-A class also failing: true
+a=589 type B: 8 mod 2356 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2356 has (iii*): true; general type-A class also failing: true
+a=590 type A: 82 mod 38704 (q=41, l_a(q)=5, p=5); failing verified: true (witness k=82); control chi=+1 class 410 mod 38704 has (iii*): true; general form fails too: true
+a=591 type A: 122 mod 96136 (q=61, l_a(q)=15, p=3); failing verified: true (witness k=122); control chi=+1 class 610 mod 96136 has (iii*): true; general form fails too: true
+a=592 type B: 32 mod 592 (p=2 in S_-); failing verified: true (witness k=32); control chi=+1 class 16 mod 592 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=593 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=594 type A: 26 mod 2288 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 2288 has (iii*): true; general form fails too: true
+a=595 type A: 426 mod 48280 (q=71, l_a(q)=35, p=7); failing verified: true (witness k=426); control chi=+1 class 6106 mod 48280 has (iii*): true; general form fails too: true
+a=596 type B: 8 mod 596 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 596 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=597 type B: 8 mod 2388 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2388 has (iii*): true; general type-A class also failing: true
+a=598 type A: 1034 mod 9776 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=1034); control chi=+1 class 94 mod 9776 has (iii*): true; general form fails too: true
+a=599 type A: 71886 mod 95848 (q=11981, l_a(q)=2995, p=599); failing verified: true (witness k=167734); control chi=+1 class 23962 mod 95848 has (iii*): true; general form fails too: true
+a=600 type A: 38 mod 304 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=601 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=602 type A: 346 mod 19376 (q=173, l_a(q)=43, p=43); failing verified: true (witness k=346); control chi=+1 class 3806 mod 19376 has (iii*): true; general form fails too: true
+a=603 type A: 3754 mod 15016 (q=1877, l_a(q)=469, p=67); failing verified: true (witness k=3754); control chi=+1 class 11262 mod 15016 has (iii*): true; general form fails too: true
+a=604 type A: 47118 mod 62824 (q=7853, l_a(q)=1963, p=151); failing verified: true (witness k=47118); control chi=+1 class 15706 mod 62824 has (iii*): true; general form fails too: true
+a=605 type B: 8 mod 220 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 220 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=606 type A: 14 mod 11312 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 11312 has (iii*): true; general form fails too: true
+a=607 type A: 276798 mod 369064 (q=46133, l_a(q)=11533, p=607); failing verified: true (witness k=276798); control chi=+1 class 92266 mod 369064 has (iii*): true; general form fails too: true
+a=608 type A: 838 mod 6704 (q=419, l_a(q)=209, p=19); failing verified: true (witness k=838); control chi=+1 class 4190 mod 6704 has (iii*): true; general form fails too: true
+a=609 type A: 118 mod 2478 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 236 mod 2478 has (iii*): true; general form fails too: true
+a=610 type A: 22 mod 10736 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 10736 has (iii*): true; general form fails too: true
+a=611 type A: 106 mod 19928 (q=53, l_a(q)=13, p=13); failing verified: true (witness k=106); control chi=+1 class 318 mod 19928 has (iii*): true; general form fails too: true
+a=612 type B: 54 mod 612 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 612 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=613 type B: 8 mod 2452 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2452 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=614 type A: 24562 mod 196496 (q=12281, l_a(q)=1535, p=307); failing verified: true (witness k=24562); control chi=+1 class 122810 mod 196496 has (iii*): true; general form fails too: true
+a=615 type A: 38 mod 31160 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 31160 has (iii*): true; general form fails too: true
+a=616 type A: 46 mod 2576 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 506 mod 2576 has (iii*): true; general form fails too: true
+a=617 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=618 type A: 14 mod 11536 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 182 mod 11536 has (iii*): true; general form fails too: true
+a=619 type A: 4954 mod 19816 (q=2477, l_a(q)=619, p=619); failing verified: true (witness k=4954); control chi=+1 class 14862 mod 19816 has (iii*): true; general form fails too: true
+a=620 type A: 22 mod 2728 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 154 mod 2728 has (iii*): true; general form fails too: true
+a=621 type B: 8 mod 276 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 276 has (iii*): true; general type-A class also failing: true
+a=622 type A: 18670 mod 29872 (q=1867, l_a(q)=311, p=311); failing verified: true (witness k=108286); control chi=+1 class 3734 mod 29872 has (iii*): true; general form fails too: true
+a=623 type A: 946 mod 30616 (q=43, l_a(q)=7, p=7); failing verified: true (witness k=31562); control chi=+1 class 86 mod 30616 has (iii*): true; general form fails too: true
+a=624 type A: 38 mod 1976 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 1976 has (iii*): true; general form fails too: true
+a=625 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=626 type A: 11274 mod 30064 (q=1879, l_a(q)=313, p=313); failing verified: true (witness k=161594); control chi=+1 class 3758 mod 30064 has (iii*): true; general form fails too: true
+a=627 type A: 46 mod 10488 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 230 mod 10488 has (iii*): true; general form fails too: true
+a=628 type B: 8 mod 628 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 628 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=629 type B: 8 mod 2516 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2516 has (iii*): true; general type-A class also failing: true
+a=630 type A: 22 mod 1232 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 1232 has (iii*): true; general form fails too: true
+a=631 type A: 45438 mod 60584 (q=7573, l_a(q)=1893, p=631); failing verified: true (witness k=45438); control chi=+1 class 15146 mod 60584 has (iii*): true; general form fails too: true
+a=632 type A: 23710 mod 37936 (q=2371, l_a(q)=1185, p=79); failing verified: true (witness k=137518); control chi=+1 class 4742 mod 37936 has (iii*): true; general form fails too: true
+a=633 type A: 26 mod 5486 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 52 mod 5486 has (iii*): true; general form fails too: true
+a=634 type A: 19022 mod 152176 (q=9511, l_a(q)=4755, p=317); failing verified: true (witness k=19022); control chi=+1 class 57066 mod 152176 has (iii*): true; general form fails too: true
+a=635 type A: 122 mod 61976 (q=61, l_a(q)=15, p=5); failing verified: true (witness k=122); control chi=+1 class 610 mod 61976 has (iii*): true; general form fails too: true
+a=636 type A: 38 mod 8056 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 8056 has (iii*): true; general form fails too: true
+a=637 type B: 8 mod 364 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 364 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=638 type A: 118 mod 10384 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 590 mod 10384 has (iii*): true; general form fails too: true
+a=639 type B: 54 mod 5112 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 5112 has (iii*): true; general type-A class also failing: true
+a=640 type A: 62 mod 496 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 496 has (iii*): true; general form fails too: true
+a=641 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=642 type A: 86 mod 73616 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 258 mod 73616 has (iii*): true; general form fails too: true
+a=643 type A: 15434 mod 61736 (q=7717, l_a(q)=1929, p=643); failing verified: true (witness k=15434); control chi=+1 class 46302 mod 61736 has (iii*): true; general form fails too: true
+a=644 type A: 1662 mod 3878 (q=277, l_a(q)=69, p=23); failing verified: true (witness k=9418); control chi=+1 class 554 mod 3878 has (iii*): true; general form fails too: true
+a=645 type B: 8 mod 2580 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2580 has (iii*): true; general type-A class also failing: true
+a=646 type A: 618 mod 31312 (q=103, l_a(q)=51, p=17); failing verified: true (witness k=618); control chi=+1 class 206 mod 31312 has (iii*): true; general form fails too: true
+a=647 type A: 77646 mod 103528 (q=12941, l_a(q)=3235, p=647); failing verified: true (witness k=284702); control chi=+1 class 25882 mod 103528 has (iii*): true; general form fails too: true
+a=648 type B: 486 mod 1296 (p=3 in S_-); failing verified: true (witness k=486); control chi=+1 class 162 mod 1296 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=649 type A: 398 mod 23482 (q=199, l_a(q)=33, p=11); failing verified: true (witness k=398); control chi=+1 class 796 mod 23482 has (iii*): true; general form fails too: true
+a=650 type A: 158 mod 1264 (q=79, l_a(q)=13, p=13); failing verified: true (witness k=158); control chi=+1 class 474 mod 1264 has (iii*): true; general form fails too: true
+a=651 type A: 38 mod 32984 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 32984 has (iii*): true; general form fails too: true
+a=652 type A: 19562 mod 78248 (q=9781, l_a(q)=2445, p=163); failing verified: true (witness k=19562); control chi=+1 class 58686 mod 78248 has (iii*): true; general form fails too: true
+a=653 type B: 8 mod 2612 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2612 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=654 type A: 86 mod 74992 (q=43, l_a(q)=21, p=3); failing verified: true (witness k=86); control chi=+1 class 430 mod 74992 has (iii*): true; general form fails too: true
+a=655 type A: 526 mod 10520 (q=263, l_a(q)=131, p=131); failing verified: true (witness k=526); control chi=+1 class 5786 mod 10520 has (iii*): true; general form fails too: true
+a=656 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=657 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=658 type A: 174 mod 21808 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=174); control chi=+1 class 58 mod 21808 has (iii*): true; general form fails too: true
+a=659 type A: 405946 mod 1623784 (q=202973, l_a(q)=659, p=659); failing verified: true (witness k=405946); control chi=+1 class 1217838 mod 1623784 has (iii*): true; general form fails too: true
+a=660 type B: 8 mod 660 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 660 has (iii*): true; general type-A class also failing: true
+a=661 type B: 8 mod 2644 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2644 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=662 type A: 3974 mod 31792 (q=1987, l_a(q)=993, p=331); failing verified: true (witness k=3974); control chi=+1 class 19870 mod 31792 has (iii*): true; general form fails too: true
+a=663 type A: 790 mod 32232 (q=79, l_a(q)=39, p=13); failing verified: true (witness k=33022); control chi=+1 class 1738 mod 32232 has (iii*): true; general form fails too: true
+a=664 type A: 998 mod 7984 (q=499, l_a(q)=83, p=83); failing verified: true (witness k=998); control chi=+1 class 4990 mod 7984 has (iii*): true; general form fails too: true
+a=665 type A: 22 mod 2926 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 44 mod 2926 has (iii*): true; general form fails too: true
+a=666 type B: 54 mod 5328 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 5328 has (iii*): true; general type-A class also failing: true
+a=667 type A: 658 mod 10904 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=658); control chi=+1 class 94 mod 10904 has (iii*): true; general form fails too: true
+a=668 type A: 188382 mod 251176 (q=31397, l_a(q)=7849, p=167); failing verified: true (witness k=941910); control chi=+1 class 62794 mod 251176 has (iii*): true; general form fails too: true
+a=669 type B: 8 mod 2676 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2676 has (iii*): true; general type-A class also failing: true
+a=670 type A: 62 mod 33232 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 33232 has (iii*): true; general form fails too: true
+a=671 type A: 46 mod 11224 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 138 mod 11224 has (iii*): true; general form fails too: true
+a=672 type A: 26 mod 1456 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 286 mod 1456 has (iii*): true; general form fails too: true
+a=673 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=674 type A: 48534 mod 129424 (q=8089, l_a(q)=1011, p=337); failing verified: true (witness k=177958); control chi=+1 class 16178 mod 129424 has (iii*): true; general form fails too: true
+a=675 type B: 250 mod 600 (p=5 in S_-); failing verified: true (witness k=250); control chi=+1 class 50 mod 600 has (iii*): true; general type-A class also failing: true
+a=676 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=677 type B: 8 mod 2708 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2708 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=678 type A: 74 mod 66896 (q=37, l_a(q)=9, p=3); failing verified: true (witness k=74); control chi=+1 class 222 mod 66896 has (iii*): true; general form fails too: true
+a=679 type A: 426 mod 55096 (q=71, l_a(q)=35, p=7); failing verified: true (witness k=426); control chi=+1 class 142 mod 55096 has (iii*): true; general form fails too: true
+a=680 type A: 22 mod 2992 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 154 mod 2992 has (iii*): true; general form fails too: true
+a=681 type A: 14 mod 3178 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 3178 has (iii*): true; general form fails too: true
+a=682 type A: 1866 mod 54736 (q=311, l_a(q)=155, p=31); failing verified: true (witness k=1866); control chi=+1 class 622 mod 54736 has (iii*): true; general form fails too: true
+a=683 type A: 158458 mod 633832 (q=79229, l_a(q)=19807, p=683); failing verified: true (witness k=158458); control chi=+1 class 475374 mod 633832 has (iii*): true; general form fails too: true
+a=684 type A: 3194 mod 12776 (q=1597, l_a(q)=399, p=19); failing verified: true (witness k=3194); control chi=+1 class 9582 mod 12776 has (iii*): true; general form fails too: true
+a=685 type B: 8 mod 2740 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2740 has (iii*): true; general type-A class also failing: true
+a=686 type A: 430 mod 688 (q=43, l_a(q)=7, p=7); failing verified: true (witness k=430); control chi=+1 class 86 mod 688 has (iii*): true; general form fails too: true
+a=687 type A: 62 mod 56792 (q=31, l_a(q)=3, p=3); failing verified: true (witness k=62); control chi=+1 class 186 mod 56792 has (iii*): true; general form fails too: true
+a=688 type A: 346 mod 1384 (q=173, l_a(q)=43, p=43); failing verified: true (witness k=346); control chi=+1 class 1038 mod 1384 has (iii*): true; general form fails too: true
+a=689 type A: 214 mod 2782 (q=107, l_a(q)=53, p=53); failing verified: true (witness k=214); control chi=+1 class 428 mod 2782 has (iii*): true; general form fails too: true
+a=690 type A: 658 mod 11280 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=658); control chi=+1 class 94 mod 11280 has (iii*): true; general form fails too: true
+a=691 type A: 49754 mod 199016 (q=24877, l_a(q)=2073, p=691); failing verified: true (witness k=49754); control chi=+1 class 149262 mod 199016 has (iii*): true; general form fails too: true
+a=692 type B: 8 mod 692 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 692 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=693 type B: 8 mod 924 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 924 has (iii*): true; general type-A class also failing: true
+a=694 type A: 4166 mod 33328 (q=2083, l_a(q)=1041, p=347); failing verified: true (witness k=4166); control chi=+1 class 20830 mod 33328 has (iii*): true; general form fails too: true
+a=695 type A: 302 mod 167912 (q=151, l_a(q)=25, p=5); failing verified: true (witness k=302); control chi=+1 class 2114 mod 167912 has (iii*): true; general form fails too: true
+a=696 type A: 62 mod 14384 (q=31, l_a(q)=15, p=3); failing verified: true (witness k=62); control chi=+1 class 186 mod 14384 has (iii*): true; general form fails too: true
+a=697 type A: 498 mod 2822 (q=83, l_a(q)=41, p=41); failing verified: true (witness k=498); control chi=+1 class 166 mod 2822 has (iii*): true; general form fails too: true
+a=698 type A: 82366 mod 658928 (q=41183, l_a(q)=20591, p=349); failing verified: true (witness k=82366); control chi=+1 class 247098 mod 658928 has (iii*): true; general form fails too: true
+a=699 type A: 74 mod 68968 (q=37, l_a(q)=9, p=3); failing verified: true (witness k=74); control chi=+1 class 370 mod 68968 has (iii*): true; general form fails too: true
+a=700 type B: 250 mod 1400 (p=5 in S_-); failing verified: true (witness k=250); control chi=+1 class 50 mod 1400 has (iii*): true; general type-A class also failing: true
+a=701 type B: 8 mod 2804 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2804 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=702 type A: 14 mod 1456 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 154 mod 1456 has (iii*): true; general form fails too: true
+a=703 type A: 298 mod 22648 (q=149, l_a(q)=37, p=37); failing verified: true (witness k=298); control chi=+1 class 2086 mod 22648 has (iii*): true; general form fails too: true
+a=704 type A: 4666 mod 18664 (q=2333, l_a(q)=583, p=11); failing verified: true (witness k=4666); control chi=+1 class 13998 mod 18664 has (iii*): true; general form fails too: true
+a=705 type A: 26 mod 6110 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 52 mod 6110 has (iii*): true; general form fails too: true
+a=706 type A: 29658 mod 79088 (q=4943, l_a(q)=2471, p=353); failing verified: true (witness k=29658); control chi=+1 class 9886 mod 79088 has (iii*): true; general form fails too: true
+a=707 type A: 4826 mod 102616 (q=127, l_a(q)=63, p=7); failing verified: true (witness k=4826); control chi=+1 class 254 mod 102616 has (iii*): true; general form fails too: true
+a=708 type A: 38 mod 2242 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 76 mod 2242 has (iii*): true; general form fails too: true
+a=709 type B: 8 mod 2836 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2836 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=710 type A: 62 mod 35216 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 310 mod 35216 has (iii*): true; general form fails too: true
+a=711 type A: 62574 mod 83432 (q=10429, l_a(q)=2607, p=79); failing verified: true (witness k=146006); control chi=+1 class 20858 mod 83432 has (iii*): true; general form fails too: true
+a=712 type A: 12822 mod 34192 (q=2137, l_a(q)=267, p=89); failing verified: true (witness k=12822); control chi=+1 class 4274 mod 34192 has (iii*): true; general form fails too: true
+a=713 type A: 282 mod 2914 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=6110); control chi=+1 class 94 mod 2914 has (iii*): true; general form fails too: true
+a=714 type A: 38 mod 36176 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 36176 has (iii*): true; general form fails too: true
+a=715 type A: 46 mod 11960 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 322 mod 11960 has (iii*): true; general form fails too: true
+a=716 type A: 15754 mod 63016 (q=7877, l_a(q)=1969, p=179); failing verified: true (witness k=15754); control chi=+1 class 47262 mod 63016 has (iii*): true; general form fails too: true
+a=717 type B: 8 mod 2868 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2868 has (iii*): true; general type-A class also failing: true
+a=718 type A: 107710 mod 172336 (q=10771, l_a(q)=1077, p=359); failing verified: true (witness k=280046); control chi=+1 class 21542 mod 172336 has (iii*): true; general form fails too: true
+a=719 type A: 362382 mod 483176 (q=60397, l_a(q)=5033, p=719); failing verified: true (witness k=1328734); control chi=+1 class 120794 mod 483176 has (iii*): true; general form fails too: true
+a=720 type B: 32 mod 240 (p=2 in S_-); failing verified: true (witness k=32); control chi=+1 class 16 mod 240 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=721 type A: 174 mod 5974 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=174); control chi=+1 class 58 mod 5974 has (iii*): true; general form fails too: true
+a=722 type B: 2166 mod 5776 (p=19 in S_-); failing verified: true (witness k=13718); control chi=+1 class 722 mod 5776 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=723 type A: 14 mod 13496 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 13496 has (iii*): true; general form fails too: true
+a=724 type B: 8 mod 724 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 724 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=725 type B: 8 mod 580 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 580 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=726 type B: 1694 mod 5808 (p=11 in S_-); failing verified: true (witness k=13310); control chi=+1 class 242 mod 5808 has (iii*): true; general type-A class also failing: true
+a=727 type A: 17454 mod 23272 (q=2909, l_a(q)=727, p=727); failing verified: true (witness k=17454); control chi=+1 class 5818 mod 23272 has (iii*): true; general form fails too: true
+a=728 type A: 946 mod 8944 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=9890); control chi=+1 class 86 mod 8944 has (iii*): true; general form fails too: true
+a=729 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=730 type A: 22 mod 12848 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 12848 has (iii*): true; general form fails too: true
+a=731 type A: 862 mod 58616 (q=431, l_a(q)=215, p=43); failing verified: true (witness k=862); control chi=+1 class 4310 mod 58616 has (iii*): true; general form fails too: true
+a=732 type A: 14 mod 3416 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 3416 has (iii*): true; general form fails too: true
+a=733 type B: 8 mod 2932 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2932 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=734 type A: 22030 mod 35248 (q=2203, l_a(q)=367, p=367); failing verified: true (witness k=22030); control chi=+1 class 4406 mod 35248 has (iii*): true; general form fails too: true
+a=735 type A: 22 mod 264 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 264 has (iii*): true; general form fails too: true
+a=736 type A: 1390 mod 2224 (q=139, l_a(q)=69, p=23); failing verified: true (witness k=1390); control chi=+1 class 278 mod 2224 has (iii*): true; general form fails too: true
+a=737 type A: 398 mod 26666 (q=199, l_a(q)=33, p=11); failing verified: true (witness k=398); control chi=+1 class 796 mod 26666 has (iii*): true; general form fails too: true
+a=738 type A: 7386 mod 19696 (q=1231, l_a(q)=123, p=41); failing verified: true (witness k=27082); control chi=+1 class 2462 mod 19696 has (iii*): true; general form fails too: true
+a=739 type A: 5914 mod 23656 (q=2957, l_a(q)=739, p=739); failing verified: true (witness k=5914); control chi=+1 class 17742 mod 23656 has (iii*): true; general form fails too: true
+a=740 type A: 22 mod 814 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 44 mod 814 has (iii*): true; general form fails too: true
+a=741 type B: 8 mod 2964 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2964 has (iii*): true; general type-A class also failing: true
+a=742 type A: 214 mod 11984 (q=107, l_a(q)=53, p=53); failing verified: true (witness k=214); control chi=+1 class 642 mod 11984 has (iii*): true; general form fails too: true
+a=743 type A: 624126 mod 832168 (q=104021, l_a(q)=3715, p=743); failing verified: true (witness k=1456294); control chi=+1 class 208042 mod 832168 has (iii*): true; general form fails too: true
+a=744 type A: 14 mod 3472 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 70 mod 3472 has (iii*): true; general form fails too: true
+a=745 type A: 382 mod 56918 (q=191, l_a(q)=95, p=5); failing verified: true (witness k=382); control chi=+1 class 764 mod 56918 has (iii*): true; general form fails too: true
+a=746 type A: 4478 mod 35824 (q=2239, l_a(q)=1119, p=373); failing verified: true (witness k=4478); control chi=+1 class 13434 mod 35824 has (iii*): true; general form fails too: true
+a=747 type B: 54 mod 5976 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 5976 has (iii*): true; general type-A class also failing: true
+a=748 type A: 46 mod 3128 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 230 mod 3128 has (iii*): true; general form fails too: true
+a=749 type B: 8 mod 2996 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 2996 has (iii*): true; general type-A class also failing: true
+a=750 type A: 26 mod 1040 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 1040 has (iii*): true; general form fails too: true
+a=751 type A: 54078 mod 72104 (q=9013, l_a(q)=2253, p=751); failing verified: true (witness k=54078); control chi=+1 class 18026 mod 72104 has (iii*): true; general form fails too: true
+a=752 type A: 5646 mod 7528 (q=941, l_a(q)=47, p=47); failing verified: true (witness k=20702); control chi=+1 class 1882 mod 7528 has (iii*): true; general form fails too: true
+a=753 type A: 14 mod 3514 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 3514 has (iii*): true; general form fails too: true
+a=754 type A: 118 mod 12272 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 354 mod 12272 has (iii*): true; general form fails too: true
+a=755 type A: 262 mod 158248 (q=131, l_a(q)=65, p=5); failing verified: true (witness k=262); control chi=+1 class 2882 mod 158248 has (iii*): true; general form fails too: true
+a=756 type B: 8 mod 84 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 84 has (iii*): true; general type-A class also failing: true
+a=757 type B: 8 mod 3028 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3028 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=758 type A: 107638 mod 861104 (q=53819, l_a(q)=26909, p=379); failing verified: true (witness k=107638); control chi=+1 class 538190 mod 861104 has (iii*): true; general form fails too: true
+a=759 type A: 470 mod 12408 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=470); control chi=+1 class 94 mod 12408 has (iii*): true; general form fails too: true
+a=760 type A: 62 mod 9424 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 9424 has (iii*): true; general form fails too: true
+a=761 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=762 type A: 62 mod 62992 (q=31, l_a(q)=15, p=3); failing verified: true (witness k=62); control chi=+1 class 434 mod 62992 has (iii*): true; general form fails too: true
+a=763 type A: 1182 mod 171784 (q=197, l_a(q)=49, p=7); failing verified: true (witness k=1182); control chi=+1 class 394 mod 171784 has (iii*): true; general form fails too: true
+a=764 type A: 13758 mod 18344 (q=2293, l_a(q)=573, p=191); failing verified: true (witness k=32102); control chi=+1 class 4586 mod 18344 has (iii*): true; general form fails too: true
+a=765 type B: 8 mod 1020 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1020 has (iii*): true; general type-A class also failing: true
+a=766 type A: 114910 mod 183856 (q=11491, l_a(q)=5745, p=383); failing verified: true (witness k=114910); control chi=+1 class 22982 mod 183856 has (iii*): true; general form fails too: true
+a=767 type A: 262 mod 61832 (q=131, l_a(q)=13, p=13); failing verified: true (witness k=262); control chi=+1 class 786 mod 61832 has (iii*): true; general form fails too: true
+a=768 type A: 218 mod 872 (q=109, l_a(q)=27, p=3); failing verified: true (witness k=218); control chi=+1 class 654 mod 872 has (iii*): true; general form fails too: true
+a=769 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=770 type A: 754 mod 25520 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=754); control chi=+1 class 58 mod 25520 has (iii*): true; general form fails too: true
+a=771 type A: 38 mod 39064 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 39064 has (iii*): true; general form fails too: true
+a=772 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=773 type B: 8 mod 3092 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3092 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=774 type B: 54 mod 6192 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 6192 has (iii*): true; general type-A class also failing: true
+a=775 type A: 2238 mod 2984 (q=373, l_a(q)=93, p=31); failing verified: true (witness k=2238); control chi=+1 class 746 mod 2984 has (iii*): true; general form fails too: true
+a=776 type A: 9318 mod 24848 (q=1553, l_a(q)=97, p=97); failing verified: true (witness k=59014); control chi=+1 class 3106 mod 24848 has (iii*): true; general form fails too: true
+a=777 type A: 638 mod 6438 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=39266); control chi=+1 class 58 mod 6438 has (iii*): true; general form fails too: true
+a=778 type A: 18674 mod 149392 (q=9337, l_a(q)=389, p=389); failing verified: true (witness k=18674); control chi=+1 class 56022 mod 149392 has (iii*): true; general form fails too: true
+a=779 type A: 382 mod 62648 (q=191, l_a(q)=95, p=19); failing verified: true (witness k=382); control chi=+1 class 4966 mod 62648 has (iii*): true; general form fails too: true
+a=780 type A: 62 mod 16120 (q=31, l_a(q)=3, p=3); failing verified: true (witness k=62); control chi=+1 class 434 mod 16120 has (iii*): true; general form fails too: true
+a=781 type B: 8 mod 3124 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3124 has (iii*): true; general type-A class also failing: true
+a=782 type A: 2266 mod 37904 (q=103, l_a(q)=17, p=17); failing verified: true (witness k=2266); control chi=+1 class 206 mod 37904 has (iii*): true; general form fails too: true
+a=783 type A: 118 mod 1416 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 590 mod 1416 has (iii*): true; general form fails too: true
+a=784 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=785 type A: 22 mod 3454 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 44 mod 3454 has (iii*): true; general form fails too: true
+a=786 type A: 14 mod 14672 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 14672 has (iii*): true; general form fails too: true
+a=787 type A: 44074 mod 176296 (q=22037, l_a(q)=5509, p=787); failing verified: true (witness k=44074); control chi=+1 class 132222 mod 176296 has (iii*): true; general form fails too: true
+a=788 type B: 8 mod 788 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 788 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=789 type B: 8 mod 3156 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3156 has (iii*): true; general type-A class also failing: true
+a=790 type A: 22 mod 13904 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 13904 has (iii*): true; general form fails too: true
+a=791 type A: 2270 mod 12712 (q=227, l_a(q)=113, p=113); failing verified: true (witness k=2270); control chi=+1 class 454 mod 12712 has (iii*): true; general form fails too: true
+a=792 type A: 134 mod 1072 (q=67, l_a(q)=33, p=11); failing verified: true (witness k=134); control chi=+1 class 670 mod 1072 has (iii*): true; general form fails too: true
+a=793 type A: 734 mod 9542 (q=367, l_a(q)=61, p=61); failing verified: true (witness k=734); control chi=+1 class 1468 mod 9542 has (iii*): true; general form fails too: true
+a=794 type A: 4766 mod 38128 (q=2383, l_a(q)=397, p=397); failing verified: true (witness k=4766); control chi=+1 class 14298 mod 38128 has (iii*): true; general form fails too: true
+a=795 type A: 22 mod 13992 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 154 mod 13992 has (iii*): true; general form fails too: true
+a=796 type A: 14334 mod 19112 (q=2389, l_a(q)=199, p=199); failing verified: true (witness k=14334); control chi=+1 class 4778 mod 19112 has (iii*): true; general form fails too: true
+a=797 type B: 8 mod 3188 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3188 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=798 type A: 946 mod 39216 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=40162); control chi=+1 class 430 mod 39216 has (iii*): true; general form fails too: true
+a=799 type A: 2830 mod 38488 (q=283, l_a(q)=141, p=47); failing verified: true (witness k=2830); control chi=+1 class 566 mod 38488 has (iii*): true; general form fails too: true
+a=800 type B: 150 mod 400 (p=5 in S_-); failing verified: true (witness k=1750); control chi=+1 class 50 mod 400 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=801 type B: 54 mod 3204 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 3204 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=802 type A: 19254 mod 51344 (q=3209, l_a(q)=401, p=401); failing verified: true (witness k=19254); control chi=+1 class 6418 mod 51344 has (iii*): true; general form fails too: true
+a=803 type A: 178 mod 51976 (q=89, l_a(q)=11, p=11); failing verified: true (witness k=178); control chi=+1 class 534 mod 51976 has (iii*): true; general form fails too: true
+a=804 type A: 38 mod 2546 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 76 mod 2546 has (iii*): true; general form fails too: true
+a=805 type B: 8 mod 3220 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3220 has (iii*): true; general type-A class also failing: true
+a=806 type A: 158 mod 39184 (q=79, l_a(q)=39, p=13); failing verified: true (witness k=158); control chi=+1 class 474 mod 39184 has (iii*): true; general form fails too: true
+a=807 type A: 14 mod 15064 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 154 mod 15064 has (iii*): true; general form fails too: true
+a=808 type A: 1214 mod 9712 (q=607, l_a(q)=101, p=101); failing verified: true (witness k=1214); control chi=+1 class 3642 mod 9712 has (iii*): true; general form fails too: true
+a=809 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=810 type A: 62 mod 496 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 496 has (iii*): true; general form fails too: true
+a=811 type A: 45418 mod 181672 (q=22709, l_a(q)=5677, p=811); failing verified: true (witness k=45418); control chi=+1 class 136254 mod 181672 has (iii*): true; general form fails too: true
+a=812 type A: 118 mod 3304 (q=59, l_a(q)=29, p=29); failing verified: true (witness k=118); control chi=+1 class 590 mod 3304 has (iii*): true; general form fails too: true
+a=813 type B: 8 mod 3252 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3252 has (iii*): true; general type-A class also failing: true
+a=814 type A: 46 mod 13616 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 322 mod 13616 has (iii*): true; general form fails too: true
+a=815 type A: 62 mod 40424 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 310 mod 40424 has (iii*): true; general form fails too: true
+a=816 type A: 14 mod 952 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 70 mod 952 has (iii*): true; general form fails too: true
+a=817 type A: 458 mod 19694 (q=229, l_a(q)=57, p=19); failing verified: true (witness k=458); control chi=+1 class 916 mod 19694 has (iii*): true; general form fails too: true
+a=818 type A: 53994 mod 143984 (q=8999, l_a(q)=4499, p=409); failing verified: true (witness k=197978); control chi=+1 class 17998 mod 143984 has (iii*): true; general form fails too: true
+a=819 type A: 106 mod 2968 (q=53, l_a(q)=13, p=13); failing verified: true (witness k=106); control chi=+1 class 530 mod 2968 has (iii*): true; general form fails too: true
+a=820 type B: 8 mod 820 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 820 has (iii*): true; general type-A class also failing: true
+a=821 type B: 8 mod 3284 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3284 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=822 type A: 26 mod 28496 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 28496 has (iii*): true; general form fails too: true
+a=823 type A: 118518 mod 158024 (q=19753, l_a(q)=2469, p=823); failing verified: true (witness k=118518); control chi=+1 class 39506 mod 158024 has (iii*): true; general form fails too: true
+a=824 type A: 6190 mod 9904 (q=619, l_a(q)=309, p=103); failing verified: true (witness k=6190); control chi=+1 class 1238 mod 9904 has (iii*): true; general form fails too: true
+a=825 type B: 250 mod 3300 (p=5 in S_-); failing verified: true (witness k=250); control chi=+1 class 50 mod 3300 has (iii*): true; general type-A class also failing: true
+a=826 type A: 258 mod 40592 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=258); control chi=+1 class 86 mod 40592 has (iii*): true; general form fails too: true
+a=827 type A: 112474 mod 449896 (q=56237, l_a(q)=14059, p=827); failing verified: true (witness k=112474); control chi=+1 class 337422 mod 449896 has (iii*): true; general form fails too: true
+a=828 type B: 54 mod 1656 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 1656 has (iii*): true; general type-A class also failing: true
+a=829 type B: 8 mod 3316 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3316 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=830 type A: 22 mod 14608 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 154 mod 14608 has (iii*): true; general form fails too: true
+a=831 type A: 62 mod 68696 (q=31, l_a(q)=3, p=3); failing verified: true (witness k=62); control chi=+1 class 186 mod 68696 has (iii*): true; general form fails too: true
+a=832 type B: 128 mod 832 (p=2 in S_-); failing verified: true (witness k=128); control chi=+1 class 64 mod 832 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=833 type B: 294 mod 3332 (p=7 in S_-); failing verified: true (witness k=10290); control chi=+1 class 98 mod 3332 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=834 type A: 38 mod 42256 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 42256 has (iii*): true; general form fails too: true
+a=835 type A: 122 mod 81496 (q=61, l_a(q)=15, p=5); failing verified: true (witness k=122); control chi=+1 class 366 mod 81496 has (iii*): true; general form fails too: true
+a=836 type A: 46 mod 874 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 92 mod 874 has (iii*): true; general form fails too: true
+a=837 type B: 8 mod 372 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 372 has (iii*): true; general type-A class also failing: true
+a=838 type A: 11734 mod 93872 (q=5867, l_a(q)=2933, p=419); failing verified: true (witness k=11734); control chi=+1 class 58670 mod 93872 has (iii*): true; general form fails too: true
+a=839 type A: 60414 mod 80552 (q=10069, l_a(q)=2517, p=839); failing verified: true (witness k=221518); control chi=+1 class 20138 mod 80552 has (iii*): true; general form fails too: true
+a=840 type A: 22 mod 3696 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 3696 has (iii*): true; general form fails too: true
+a=841 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=842 type A: 65678 mod 525424 (q=32839, l_a(q)=16419, p=421); failing verified: true (witness k=65678); control chi=+1 class 197034 mod 525424 has (iii*): true; general form fails too: true
+a=843 type A: 38 mod 42712 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 266 mod 42712 has (iii*): true; general form fails too: true
+a=844 type A: 21946 mod 87784 (q=10973, l_a(q)=2743, p=211); failing verified: true (witness k=21946); control chi=+1 class 65838 mod 87784 has (iii*): true; general form fails too: true
+a=845 type B: 8 mod 260 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 260 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=846 type A: 2830 mod 4528 (q=283, l_a(q)=141, p=47); failing verified: true (witness k=2830); control chi=+1 class 566 mod 4528 has (iii*): true; general form fails too: true
+a=847 type B: 1210 mod 6776 (p=11 in S_-); failing verified: true (witness k=7986); control chi=+1 class 242 mod 6776 has (iii*): true; general type-A class also failing: true
+a=848 type B: 32 mod 848 (p=2 in S_-); failing verified: true (witness k=32); control chi=+1 class 16 mod 848 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=849 type A: 14 mod 3962 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 3962 has (iii*): true; general form fails too: true
+a=850 type A: 618 mod 1648 (q=103, l_a(q)=51, p=17); failing verified: true (witness k=618); control chi=+1 class 206 mod 1648 has (iii*): true; general form fails too: true
+a=851 type A: 1186 mod 109112 (q=593, l_a(q)=37, p=37); failing verified: true (witness k=1186); control chi=+1 class 3558 mod 109112 has (iii*): true; general form fails too: true
+a=852 type B: 8 mod 852 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 852 has (iii*): true; general type-A class also failing: true
+a=853 type B: 8 mod 3412 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3412 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=854 type A: 734 mod 41104 (q=367, l_a(q)=61, p=61); failing verified: true (witness k=734); control chi=+1 class 2202 mod 41104 has (iii*): true; general form fails too: true
+a=855 type B: 54 mod 6840 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 6840 has (iii*): true; general type-A class also failing: true
+a=856 type A: 1286 mod 10288 (q=643, l_a(q)=107, p=107); failing verified: true (witness k=1286); control chi=+1 class 6430 mod 10288 has (iii*): true; general form fails too: true
+a=857 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=858 type A: 14 mod 16016 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 16016 has (iii*): true; general form fails too: true
+a=859 type A: 68722 mod 274888 (q=34361, l_a(q)=4295, p=859); failing verified: true (witness k=68722); control chi=+1 class 206166 mod 274888 has (iii*): true; general form fails too: true
+a=860 type A: 142 mod 24424 (q=71, l_a(q)=35, p=5); failing verified: true (witness k=142); control chi=+1 class 710 mod 24424 has (iii*): true; general form fails too: true
+a=861 type B: 8 mod 3444 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3444 has (iii*): true; general type-A class also failing: true
+a=862 type A: 267230 mod 427568 (q=26723, l_a(q)=13361, p=431); failing verified: true (witness k=694798); control chi=+1 class 53446 mod 427568 has (iii*): true; general form fails too: true
+a=863 type A: 62142 mod 82856 (q=10357, l_a(q)=2589, p=863); failing verified: true (witness k=144998); control chi=+1 class 20714 mod 82856 has (iii*): true; general form fails too: true
+a=864 type A: 38 mod 304 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 190 mod 304 has (iii*): true; general form fails too: true
+a=865 type A: 62 mod 10726 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 124 mod 10726 has (iii*): true; general form fails too: true
+a=866 type A: 119514 mod 318704 (q=19919, l_a(q)=9959, p=433); failing verified: true (witness k=756922); control chi=+1 class 39838 mod 318704 has (iii*): true; general form fails too: true
+a=867 type B: 2890 mod 6936 (p=17 in S_-); failing verified: true (witness k=9826); control chi=+1 class 578 mod 6936 has (iii*): true; general type-A class also failing: true
+a=868 type A: 426 mod 4402 (q=71, l_a(q)=35, p=7); failing verified: true (witness k=426); control chi=+1 class 142 mod 4402 has (iii*): true; general form fails too: true
+a=869 type B: 8 mod 3476 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3476 has (iii*): true; general type-A class also failing: true
+a=870 type A: 14 mod 16240 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 154 mod 16240 has (iii*): true; general form fails too: true
+a=871 type A: 158 mod 42344 (q=79, l_a(q)=39, p=13); failing verified: true (witness k=158); control chi=+1 class 790 mod 42344 has (iii*): true; general form fails too: true
+a=872 type A: 4798 mod 38384 (q=2399, l_a(q)=1199, p=109); failing verified: true (witness k=4798); control chi=+1 class 14394 mod 38384 has (iii*): true; general form fails too: true
+a=873 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=874 type A: 470 mod 14288 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=470); control chi=+1 class 94 mod 14288 has (iii*): true; general form fails too: true
+a=875 type A: 946 mod 1720 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=2666); control chi=+1 class 86 mod 1720 has (iii*): true; general form fails too: true
+a=876 type A: 122 mod 35624 (q=61, l_a(q)=15, p=3); failing verified: true (witness k=122); control chi=+1 class 366 mod 35624 has (iii*): true; general form fails too: true
+a=877 type B: 8 mod 3508 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3508 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=878 type A: 131710 mod 210736 (q=13171, l_a(q)=6585, p=439); failing verified: true (witness k=553182); control chi=+1 class 26342 mod 210736 has (iii*): true; general form fails too: true
+a=879 type A: 14 mod 16408 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 70 mod 16408 has (iii*): true; general form fails too: true
+a=880 type A: 46 mod 920 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 506 mod 920 has (iii*): true; general form fails too: true
+a=881 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=882 type B: 54 mod 1008 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 1008 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=883 type A: 7066 mod 28264 (q=3533, l_a(q)=883, p=883); failing verified: true (witness k=7066); control chi=+1 class 21198 mod 28264 has (iii*): true; general form fails too: true
+a=884 type B: 8 mod 884 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 884 has (iii*): true; general type-A class also failing: true
+a=885 type B: 8 mod 3540 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3540 has (iii*): true; general type-A class also failing: true
+a=886 type A: 5318 mod 42544 (q=2659, l_a(q)=1329, p=443); failing verified: true (witness k=5318); control chi=+1 class 26590 mod 42544 has (iii*): true; general form fails too: true
+a=887 type A: 255462 mod 340616 (q=42577, l_a(q)=887, p=887); failing verified: true (witness k=1277310); control chi=+1 class 85154 mod 340616 has (iii*): true; general form fails too: true
+a=888 type A: 62 mod 18352 (q=31, l_a(q)=15, p=3); failing verified: true (witness k=62); control chi=+1 class 434 mod 18352 has (iii*): true; general form fails too: true
+a=889 type A: 426 mod 18034 (q=71, l_a(q)=7, p=7); failing verified: true (witness k=426); control chi=+1 class 142 mod 18034 has (iii*): true; general form fails too: true
+a=890 type A: 142 mod 101104 (q=71, l_a(q)=35, p=5); failing verified: true (witness k=142); control chi=+1 class 710 mod 101104 has (iii*): true; general form fails too: true
+a=891 type B: 486 mod 7128 (p=3 in S_-); failing verified: true (witness k=486); control chi=+1 class 162 mod 7128 has (iii*): true; general type-A class also failing: true
+a=892 type A: 176622 mod 235496 (q=29437, l_a(q)=7359, p=223); failing verified: true (witness k=176622); control chi=+1 class 58874 mod 235496 has (iii*): true; general form fails too: true
+a=893 type B: 8 mod 3572 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3572 has (iii*): true; general type-A class also failing: true
+a=894 type A: 134 mod 159728 (q=67, l_a(q)=33, p=3); failing verified: true (witness k=134); control chi=+1 class 402 mod 159728 has (iii*): true; general form fails too: true
+a=895 type A: 22 mod 15752 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 15752 has (iii*): true; general form fails too: true
+a=896 type A: 2110 mod 3376 (q=211, l_a(q)=105, p=7); failing verified: true (witness k=2110); control chi=+1 class 422 mod 3376 has (iii*): true; general form fails too: true
+a=897 type A: 658 mod 3666 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=658); control chi=+1 class 94 mod 3666 has (iii*): true; general form fails too: true
+a=898 type A: 21558 mod 57488 (q=3593, l_a(q)=449, p=449); failing verified: true (witness k=21558); control chi=+1 class 7186 mod 57488 has (iii*): true; general form fails too: true
+a=899 type A: 4354 mod 72152 (q=311, l_a(q)=155, p=31); failing verified: true (witness k=76506); control chi=+1 class 622 mod 72152 has (iii*): true; general form fails too: true
+a=900 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=901 type B: 8 mod 3604 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3604 has (iii*): true; general type-A class also failing: true
+a=902 type A: 794 mod 260432 (q=397, l_a(q)=33, p=11); failing verified: true (witness k=794); control chi=+1 class 2382 mod 260432 has (iii*): true; general form fails too: true
+a=903 type A: 7174 mod 217752 (q=211, l_a(q)=105, p=7); failing verified: true (witness k=7174); control chi=+1 class 2110 mod 217752 has (iii*): true; general form fails too: true
+a=904 type A: 9498 mod 25328 (q=1583, l_a(q)=791, p=113); failing verified: true (witness k=9498); control chi=+1 class 3166 mod 25328 has (iii*): true; general form fails too: true
+a=905 type A: 22 mod 3982 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 44 mod 3982 has (iii*): true; general form fails too: true
+a=906 type A: 26 mod 31408 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 130 mod 31408 has (iii*): true; general form fails too: true
+a=907 type A: 65306 mod 261224 (q=32653, l_a(q)=8163, p=907); failing verified: true (witness k=65306); control chi=+1 class 195918 mod 261224 has (iii*): true; general form fails too: true
+a=908 type A: 38138 mod 152552 (q=19069, l_a(q)=4767, p=227); failing verified: true (witness k=38138); control chi=+1 class 114414 mod 152552 has (iii*): true; general form fails too: true
+a=909 type B: 8 mod 1212 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1212 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=910 type A: 426 mod 73840 (q=71, l_a(q)=35, p=7); failing verified: true (witness k=426); control chi=+1 class 3266 mod 73840 has (iii*): true; general form fails too: true
+a=911 type A: 196782 mod 262376 (q=32797, l_a(q)=8199, p=911); failing verified: true (witness k=459158); control chi=+1 class 65594 mod 262376 has (iii*): true; general form fails too: true
+a=912 type A: 14 mod 266 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 266 has (iii*): true; general form fails too: true
+a=913 type A: 46 mod 3818 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 92 mod 3818 has (iii*): true; general form fails too: true
+a=914 type A: 82266 mod 219376 (q=13711, l_a(q)=457, p=457); failing verified: true (witness k=301642); control chi=+1 class 27422 mod 219376 has (iii*): true; general form fails too: true
+a=915 type A: 62 mod 45384 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 310 mod 45384 has (iii*): true; general form fails too: true
+a=916 type B: 8 mod 916 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 916 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=917 type B: 8 mod 3668 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3668 has (iii*): true; general type-A class also failing: true
+a=918 type A: 38 mod 5168 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 5168 has (iii*): true; general form fails too: true
+a=919 type A: 22062 mod 29416 (q=3677, l_a(q)=919, p=919); failing verified: true (witness k=22062); control chi=+1 class 7354 mod 29416 has (iii*): true; general form fails too: true
+a=920 type A: 282 mod 3760 (q=47, l_a(q)=23, p=23); failing verified: true (witness k=4042); control chi=+1 class 94 mod 3760 has (iii*): true; general form fails too: true
+a=921 type A: 14 mod 4298 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 4298 has (iii*): true; general form fails too: true
+a=922 type A: 5534 mod 44272 (q=2767, l_a(q)=1383, p=461); failing verified: true (witness k=5534); control chi=+1 class 16602 mod 44272 has (iii*): true; general form fails too: true
+a=923 type A: 3414 mod 59176 (q=569, l_a(q)=71, p=71); failing verified: true (witness k=62590); control chi=+1 class 1138 mod 59176 has (iii*): true; general form fails too: true
+a=924 type A: 46 mod 3864 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 598 mod 3864 has (iii*): true; general form fails too: true
+a=925 type B: 8 mod 740 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 740 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=926 type A: 324110 mod 518576 (q=32411, l_a(q)=16205, p=463); failing verified: true (witness k=324110); control chi=+1 class 64822 mod 518576 has (iii*): true; general form fails too: true
+a=927 type A: 7422 mod 9896 (q=1237, l_a(q)=309, p=103); failing verified: true (witness k=27214); control chi=+1 class 2474 mod 9896 has (iii*): true; general form fails too: true
+a=928 type A: 2206 mod 17648 (q=1103, l_a(q)=551, p=29); failing verified: true (witness k=2206); control chi=+1 class 6618 mod 17648 has (iii*): true; general form fails too: true
+a=929 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=930 type A: 610 mod 90768 (q=61, l_a(q)=15, p=5); failing verified: true (witness k=91378); control chi=+1 class 1342 mod 90768 has (iii*): true; general form fails too: true
+a=931 type B: 686 mod 7448 (p=7 in S_-); failing verified: true (witness k=686); control chi=+1 class 98 mod 7448 has (iii*): true; general type-A class also failing: true
+a=932 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=933 type B: 8 mod 3732 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3732 has (iii*): true; general type-A class also failing: true
+a=934 type A: 5606 mod 44848 (q=2803, l_a(q)=467, p=467); failing verified: true (witness k=5606); control chi=+1 class 28030 mod 44848 has (iii*): true; general form fails too: true
+a=935 type A: 134 mod 45560 (q=67, l_a(q)=11, p=11); failing verified: true (witness k=134); control chi=+1 class 402 mod 45560 has (iii*): true; general form fails too: true
+a=936 type B: 54 mod 1872 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 1872 has (iii*): true; general type-A class also failing: true
+a=937 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=938 type A: 602 mod 46096 (q=43, l_a(q)=7, p=7); failing verified: true (witness k=138890); control chi=+1 class 86 mod 46096 has (iii*): true; general form fails too: true
+a=939 type A: 26 mod 32552 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 78 mod 32552 has (iii*): true; general form fails too: true
+a=940 type A: 22 mod 4136 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 66 mod 4136 has (iii*): true; general form fails too: true
+a=941 type B: 8 mod 3764 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3764 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=942 type A: 14 mod 17584 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 182 mod 17584 has (iii*): true; general form fails too: true
+a=943 type A: 498 mod 15272 (q=83, l_a(q)=41, p=41); failing verified: true (witness k=498); control chi=+1 class 166 mod 15272 has (iii*): true; general form fails too: true
+a=944 type A: 1418 mod 5672 (q=709, l_a(q)=177, p=59); failing verified: true (witness k=1418); control chi=+1 class 4254 mod 5672 has (iii*): true; general form fails too: true
+a=945 type A: 26 mod 910 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 52 mod 910 has (iii*): true; general form fails too: true
+a=946 type A: 46 mod 15824 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 322 mod 15824 has (iii*): true; general form fails too: true
+a=947 type A: 15154 mod 60616 (q=7577, l_a(q)=947, p=947); failing verified: true (witness k=15154); control chi=+1 class 45462 mod 60616 has (iii*): true; general form fails too: true
+a=948 type B: 8 mod 948 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 948 has (iii*): true; general type-A class also failing: true
+a=949 type B: 8 mod 3796 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3796 has (iii*): true; general type-A class also failing: true
+a=950 type B: 150 mod 7600 (p=5 in S_-); failing verified: true (witness k=7750); control chi=+1 class 50 mod 7600 has (iii*): true; general type-A class also failing: true
+a=951 type A: 74 mod 93832 (q=37, l_a(q)=3, p=3); failing verified: true (witness k=74); control chi=+1 class 370 mod 93832 has (iii*): true; general form fails too: true
+a=952 type A: 174 mod 7888 (q=29, l_a(q)=7, p=7); failing verified: true (witness k=174); control chi=+1 class 58 mod 7888 has (iii*): true; general form fails too: true
+a=953 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=954 type A: 1486 mod 11888 (q=743, l_a(q)=371, p=53); failing verified: true (witness k=1486); control chi=+1 class 4458 mod 11888 has (iii*): true; general form fails too: true
+a=955 type A: 8426 mod 15320 (q=383, l_a(q)=191, p=191); failing verified: true (witness k=8426); control chi=+1 class 766 mod 15320 has (iii*): true; general form fails too: true
+a=956 type A: 86046 mod 114728 (q=14341, l_a(q)=3585, p=239); failing verified: true (witness k=200774); control chi=+1 class 28682 mod 114728 has (iii*): true; general form fails too: true
+a=957 type B: 8 mod 3828 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3828 has (iii*): true; general type-A class also failing: true
+a=958 type A: 114970 mod 183952 (q=11497, l_a(q)=1437, p=479); failing verified: true (witness k=298922); control chi=+1 class 22994 mod 183952 has (iii*): true; general form fails too: true
+a=959 type A: 430 mod 47128 (q=43, l_a(q)=21, p=7); failing verified: true (witness k=430); control chi=+1 class 86 mod 47128 has (iii*): true; general form fails too: true
+a=960 type A: 22 mod 264 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 110 mod 264 has (iii*): true; general form fails too: true
+a=961 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=962 type A: 262 mod 77552 (q=131, l_a(q)=13, p=13); failing verified: true (witness k=262); control chi=+1 class 786 mod 77552 has (iii*): true; general form fails too: true
+a=963 type B: 54 mod 7704 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 7704 has (iii*): true; general type-A class also failing: true
+a=964 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=965 type B: 8 mod 3860 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3860 has (iii*): true; general type-A class also failing: true
+a=966 type A: 38 mod 48944 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 48944 has (iii*): true; general form fails too: true
+a=967 type A: 92838 mod 123784 (q=15473, l_a(q)=967, p=967); failing verified: true (witness k=92838); control chi=+1 class 30946 mod 123784 has (iii*): true; general form fails too: true
+a=968 type B: 726 mod 1936 (p=11 in S_-); failing verified: true (witness k=2662); control chi=+1 class 242 mod 1936 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=969 type A: 458 mod 23358 (q=229, l_a(q)=19, p=19); failing verified: true (witness k=458); control chi=+1 class 916 mod 23358 has (iii*): true; general form fails too: true
+a=970 type A: 62 mod 48112 (q=31, l_a(q)=15, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 48112 has (iii*): true; general form fails too: true
+a=971 type A: 38842 mod 155368 (q=19421, l_a(q)=4855, p=971); failing verified: true (witness k=38842); control chi=+1 class 116526 mod 155368 has (iii*): true; general form fails too: true
+a=972 type A: 74 mod 296 (q=37, l_a(q)=3, p=3); failing verified: true (witness k=74); control chi=+1 class 222 mod 296 has (iii*): true; general form fails too: true
+a=973 type B: 8 mod 3892 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3892 has (iii*): true; general type-A class also failing: true
+a=974 type A: 379870 mod 607792 (q=37987, l_a(q)=6331, p=487); failing verified: true (witness k=379870); control chi=+1 class 75974 mod 607792 has (iii*): true; general form fails too: true
+a=975 type A: 14 mod 728 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 728 has (iii*): true; general form fails too: true
+a=976 type B: 32 mod 976 (p=2 in S_-); failing verified: true (witness k=32); control chi=+1 class 16 mod 976 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=977 PW-true: S_- empty: true; no type-A prime q <= 20000: true
+a=978 type A: 26 mod 33904 (q=13, l_a(q)=3, p=3); failing verified: true (witness k=26); control chi=+1 class 182 mod 33904 has (iii*): true; general form fails too: true
+a=979 type A: 46 mod 16376 (q=23, l_a(q)=11, p=11); failing verified: true (witness k=46); control chi=+1 class 506 mod 16376 has (iii*): true; general form fails too: true
+a=980 type B: 8 mod 140 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 140 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=981 type B: 8 mod 1308 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 1308 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=982 type A: 7858 mod 62864 (q=3929, l_a(q)=491, p=491); failing verified: true (witness k=7858); control chi=+1 class 39290 mod 62864 has (iii*): true; general form fails too: true
+a=983 type A: 117966 mod 157288 (q=19661, l_a(q)=983, p=983); failing verified: true (witness k=432542); control chi=+1 class 39322 mod 157288 has (iii*): true; general form fails too: true
+a=984 type A: 14 mod 4592 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 42 mod 4592 has (iii*): true; general form fails too: true
+a=985 type A: 122 mod 24034 (q=61, l_a(q)=5, p=5); failing verified: true (witness k=122); control chi=+1 class 244 mod 24034 has (iii*): true; general form fails too: true
+a=986 type A: 1030 mod 47792 (q=103, l_a(q)=51, p=17); failing verified: true (witness k=1030); control chi=+1 class 206 mod 47792 has (iii*): true; general form fails too: true
+a=987 type A: 602 mod 48504 (q=43, l_a(q)=7, p=7); failing verified: true (witness k=146114); control chi=+1 class 86 mod 48504 has (iii*): true; general form fails too: true
+a=988 type A: 158 mod 12008 (q=79, l_a(q)=39, p=13); failing verified: true (witness k=158); control chi=+1 class 1106 mod 12008 has (iii*): true; general form fails too: true
+a=989 type B: 8 mod 3956 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3956 has (iii*): true; general type-A class also failing: true
+a=990 type B: 54 mod 7920 (p=3 in S_-); failing verified: true (witness k=54); control chi=+1 class 18 mod 7920 has (iii*): true; general type-A class also failing: true
+a=991 type A: 166494 mod 221992 (q=27749, l_a(q)=6937, p=991); failing verified: true (witness k=166494); control chi=+1 class 55498 mod 221992 has (iii*): true; general form fails too: true
+a=992 type A: 6830 mod 10928 (q=683, l_a(q)=341, p=31); failing verified: true (witness k=17758); control chi=+1 class 1366 mod 10928 has (iii*): true; general form fails too: true
+a=993 type A: 38 mod 12578 (q=19, l_a(q)=9, p=3); failing verified: true (witness k=38); control chi=+1 class 76 mod 12578 has (iii*): true; general form fails too: true
+a=994 type A: 2526 mod 478256 (q=421, l_a(q)=7, p=7); failing verified: true (witness k=2526); control chi=+1 class 842 mod 478256 has (iii*): true; general form fails too: true
+a=995 type A: 22 mod 17512 (q=11, l_a(q)=5, p=5); failing verified: true (witness k=22); control chi=+1 class 154 mod 17512 has (iii*): true; general form fails too: true
+a=996 type A: 14 mod 1162 (q=7, l_a(q)=3, p=3); failing verified: true (witness k=14); control chi=+1 class 28 mod 1162 has (iii*): true; general form fails too: true
+a=997 type B: 8 mod 3988 (p=2 in S_-); failing verified: true (witness k=8); control chi=+1 class 4 mod 3988 has (iii*): true; general type-A class also failing: n/a (T2 holds)
+a=998 type A: 21958 mod 175664 (q=10979, l_a(q)=5489, p=499); failing verified: true (witness k=21958); control chi=+1 class 109790 mod 175664 has (iii*): true; general form fails too: true
+a=999 type A: 38 mod 5624 (q=19, l_a(q)=3, p=3); failing verified: true (witness k=38); control chi=+1 class 114 mod 5624 has (iii*): true; general form fails too: true
+a=1000 type A: 62 mod 496 (q=31, l_a(q)=5, p=5); failing verified: true (witness k=62); control chi=+1 class 186 mod 496 has (iii*): true; general form fails too: true
+families: bases 2..1000: 89 predicted PW-true (no construction applies: all), 910 predicted PW-false, of which 910 with a failing class verified directly and its control, 0 not
+ALL CHECKS PASSED

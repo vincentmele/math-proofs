@@ -1,0 +1,41 @@
+== PW conditions at the Lean instances (published (1.1) p.54, Jacobi p.55) ==
+a=3 r=26 m=104: g=26 g_a=26 ell=3 h=1  H=true G=true J=true (k=26)  iii*=false
+a=5 r=8 m=20: g=4 g_a=4 ell=1 h=1  H=true G=true J=true (k=8)  iii*=false
+a=5 r=12 m=20: g=4 g_a=4 ell=1 h=1  H=true G=true J=true (k=32)  iii*=false
+a=13 r=8 m=52: g=4 g_a=4 ell=1 h=1  H=true G=true J=true (k=8)  iii*=false
+a=3 r=26 m=52: g=26 g_a=26 ell=3 h=1  H=true G=true J=true (k=26)  iii*=true
+a=2 r=15 m=20: g=5 g_a=5 ell=4 h=4  H=false G=true J=true (k=0)  iii*=true
+a=2 r=0 m=4: g=4 g_a=1 ell=1 h=1  H=true G=false J=true (k=4)  iii*=false
+a=2 r=6 m=16: g=2 g_a=1 ell=1 h=1  H=true G=true J=false (k=0)  iii*=false
+a=2 r=0 m=10: g=10 g_a=5 ell=4 h=2  H=false G=true J=true (k=30)  iii*=false
+a=2 r=0 m=6: g=6 g_a=3 ell=2 h=2  H=false G=true J=true (k=18)  iii*=false
+a=2 r=6 m=12: g=6 g_a=3 ell=2 h=2  H=false G=true J=true (k=18)  iii*=false
+a=2 r=0 m=2: g=2 g_a=1 ell=1 h=1  H=true G=true J=true (k=2)  iii*=true
+a=7 r=3 m=10: g=1 g_a=1 ell=1 h=1  H=true G=true J=true (k=0)  iii*=true
+== (iii*) detail for the four classes and two census classes (must be false) ==
+a=3 26 mod 104: iii*=false [u=1:no-beta u=3:G3]
+a=5 8 mod 20: iii*=false [u=1:no-beta]
+a=5 12 mod 20: iii*=false [u=1:no-beta]
+a=13 8 mod 52: iii*=false [u=1:no-beta]
+a=3 26 mod 208: iii*=false [u=1:no-beta u=3:G3]
+a=3 130 mod 208: iii*=false [u=1:no-beta u=3:G3]
+== named integers ==
+a=3 n=286: a^n=a (PW def): true   a^(n-1)=1: true   gcd=1
+a=2 n=161038: a^n=a (PW def): true   a^(n-1)=1: false   gcd=2
+a=2 n=341: a^n=a (PW def): true   a^(n-1)=1: true   gcd=1
+a=5 n=4: a^n=a (PW def): true   a^(n-1)=1: true   gcd=1
+a=3 n=6: a^n=a (PW def): true   a^(n-1)=1: false   gcd=3
+a=5 n=124: a^n=a (PW def): true   a^(n-1)=1: true   gcd=1
+a=5 n=5662: a^n=a (PW def): true   a^(n-1)=1: true   gcd=1
+a=13 n=4: a^n=a (PW def): true   a^(n-1)=1: true   gcd=1
+a=3 n=130: a^n=a (PW def): false   a^(n-1)=1: false   gcd=1
+a=2 n=161039: a^n=a (PW def): false   a^(n-1)=1: true   gcd=1
+286 mod 52 = 26, 286 mod 104 = 78, 286 mod 4 = 2; 10 mod 4 = 2, (3/5) = -1
+== Lemma N consistency on named pseudoprimes: every even m <= 400 with gcd(n mod m, m) even ==
+a=3 n=286: 200 classes, 0 violations (must be 0)
+a=3 n=6: 200 classes, 0 violations (must be 0)
+a=5 n=4: 200 classes, 0 violations (must be 0)
+a=5 n=124: 200 classes, 0 violations (must be 0)
+a=5 n=5662: 200 classes, 0 violations (must be 0)
+a=13 n=4: 200 classes, 0 violations (must be 0)
+a=2 n=161038: 200 classes, 0 violations (must be 0)

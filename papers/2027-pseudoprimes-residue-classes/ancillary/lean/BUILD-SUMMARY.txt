@@ -1,0 +1,46 @@
+# The build of this folder (lake build, then bash check.sh), 2 January 2027
+# In a scratch clone of the public repository (main at 70b1c69, the tree before this paper was added) with this
+# folder added; Mathlib 0df444a and its packages from a local copy of the same build (in place of
+# `lake exe cache get`). Stock Lean v4.33.1, under a memory cap of 12 GB, 6 cores, LEAN_NUM_THREADS=6.
+# modules of this package compiled over the runs: 1206 distinct
+# run1 was stopped: its lakefile lacked the library P2MRelease of lean/vendor/ (the modules that import it failed
+# with 'unknown module prefix'); run2, with the library added, built everything, and its check.sh failed on two
+# faults of check.sh itself (the sorry warnings were counted with the wrong quotation marks; the original
+# exist/PWExist2a.lean needs the derived PWExistR1 of build/, then added); run3 compiled all the paper's modules
+# again (they were removed from .lake/ first); run4 is the build of the folder as shipped: after the last internal
+# labels in comments were replaced, Lake recompiled, incrementally, the modules whose text changed and those that
+# import them, and check.sh ran again.
+run run1:
+  start 2027-01-02 01:28:58 UTC; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); Lake version 5.0.0-src+819816b (Lean version 4.33.1); nproc 6; LEAN_NUM_THREADS=6
+  lake build: exit 143, 634 s, 378 build lines; ✔ [9585/9655] Built Definitions.Def_TPB_Submission_BombieriVinogradov_Assembly_VaughanMeanValue_Vaug_0e80bf1a3059 (3.5s)
+  memory.peak of the cgroup: 10059 MiB
+  end 2027-01-02 01:39:32 UTC
+  modules compiled in this run: 378; failed: 152
+    lean/vendor/ (the closure of paper 242's mission): 373
+    the paper's files (PW*, Head_*, the checks, the two definition files): 5
+run run2:
+  start 2027-01-02 01:39:52 UTC; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); Lake version 5.0.0-src+819816b (Lean version 4.33.1); nproc 6; LEAN_NUM_THREADS=6
+  lake build: exit 0, 1533 s, 895 build lines; Build completed successfully (9916 jobs).
+  check.sh: exit 1, 124 s; SOME LEAN CHECKS FAILED
+  memory.peak of the cgroup: 10024 MiB
+  end 2027-01-02 02:07:29 UTC
+  modules compiled in this run: 833; failed: 0
+    every-base/vendor-cheb/ (the platform theorem on Frobenius elements and its closure): 40
+    lean/vendor/ (the closure of paper 242's mission): 728
+    the paper's files (PW*, Head_*, the checks, the two definition files): 65
+run run3:
+  start 2027-01-02 02:09:48 UTC; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); Lake version 5.0.0-src+819816b (Lean version 4.33.1); nproc 6; LEAN_NUM_THREADS=6
+  lake build: exit 0, 253 s, 248 build lines; Build completed successfully (9916 jobs).
+  check.sh: exit 0, 140 s; ALL LEAN CHECKS PASSED
+  memory.peak of the cgroup: 9953 MiB
+  end 2027-01-02 02:16:21 UTC
+  modules compiled in this run: 65; failed: 0
+    the paper's files (PW*, Head_*, the checks, the two definition files): 65
+run run4:
+  start 2027-01-02 02:25:39 UTC; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release); Lake version 5.0.0-src+819816b (Lean version 4.33.1); nproc 6; LEAN_NUM_THREADS=6
+  lake build: exit 0, 142 s, 244 build lines; Build completed successfully (9916 jobs).
+  check.sh: exit 0, 143 s; ALL LEAN CHECKS PASSED
+  memory.peak of the cgroup: 9873 MiB
+  end 2027-01-02 02:30:24 UTC
+  modules compiled in this run: 51; failed: 0
+    the paper's files (PW*, Head_*, the checks, the two definition files): 51

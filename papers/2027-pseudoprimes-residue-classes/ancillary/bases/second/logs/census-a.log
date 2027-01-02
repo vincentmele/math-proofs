@@ -1,0 +1,206 @@
+a=2 pred=true classes=320400 (i)-(iii)=190674 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=3 pred=false classes=320400 (i)-(iii)=215072 failing=70 disIII=0 disIIIs=0 ctrlNoRoom=0 least 26 mod 104
+a=4 pred=true classes=320400 (i)-(iii)=278836 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=5 pred=false classes=320400 (i)-(iii)=248854 failing=3294 disIII=0 disIIIs=0 ctrlNoRoom=2824 least 8 mod 20
+a=6 pred=false classes=320400 (i)-(iii)=223806 failing=32 disIII=0 disIIIs=0 ctrlNoRoom=0 least 38 mod 304
+a=7 pred=false classes=320400 (i)-(iii)=219725 failing=20 disIII=0 disIIIs=0 ctrlNoRoom=0 least 174 mod 232
+a=8 pred=true classes=320400 (i)-(iii)=250916 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=9 pred=true classes=320400 (i)-(iii)=297491 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=10 pred=false classes=320400 (i)-(iii)=226541 failing=16 disIII=0 disIIIs=0 ctrlNoRoom=0 least 62 mod 496
+a=11 pred=false classes=320400 (i)-(iii)=207142 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=12 pred=false classes=320400 (i)-(iii)=267992 failing=19 disIII=0 disIIIs=0 ctrlNoRoom=0 least 74 mod 296
+a=13 pred=false classes=320400 (i)-(iii)=269728 failing=1274 disIII=0 disIIIs=0 ctrlNoRoom=1230 least 8 mod 52
+a=14 pred=false classes=320400 (i)-(iii)=200697 failing=6 disIII=0 disIIIs=0 ctrlNoRoom=0 least 430 mod 688
+a=15 pred=false classes=320400 (i)-(iii)=230847 failing=43 disIII=0 disIIIs=0 ctrlNoRoom=0 least 22 mod 264
+a=16 pred=true classes=320400 (i)-(iii)=310590 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=17 pred=true classes=320400 (i)-(iii)=253320 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=18 pred=false classes=320400 (i)-(iii)=221572 failing=232 disIII=0 disIIIs=0 ctrlNoRoom=86 least 42 mod 112
+a=19 pred=false classes=320400 (i)-(iii)=218828 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=20 pred=false classes=320400 (i)-(iii)=249205 failing=3339 disIII=0 disIIIs=0 ctrlNoRoom=2828 least 8 mod 20
+a=21 pred=false classes=320400 (i)-(iii)=286097 failing=654 disIII=0 disIIIs=0 ctrlNoRoom=641 least 8 mod 84
+a=22 pred=false classes=320400 (i)-(iii)=223036 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=0 least 134 mod 1072
+a=23 pred=false classes=320400 (i)-(iii)=200475 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=24 pred=false classes=320400 (i)-(iii)=282966 failing=38 disIII=0 disIIIs=0 ctrlNoRoom=0 least 38 mod 304
+a=25 pred=true classes=320400 (i)-(iii)=305314 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=26 pred=false classes=320400 (i)-(iii)=206136 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=0 least 158 mod 1264
+a=27 pred=false classes=320400 (i)-(iii)=217954 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=0 least 218 mod 872
+a=28 pred=false classes=320400 (i)-(iii)=277659 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=0 least 678 mod 904
+a=29 pred=false classes=320400 (i)-(iii)=249463 failing=619 disIII=0 disIIIs=0 ctrlNoRoom=602 least 8 mod 116
+a=30 pred=false classes=320400 (i)-(iii)=229299 failing=32 disIII=0 disIIIs=0 ctrlNoRoom=0 least 14 mod 560
+a=31 pred=false classes=320400 (i)-(iii)=226795 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=32 pred=true classes=320400 (i)-(iii)=254063 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=33 pred=false classes=320400 (i)-(iii)=288066 failing=5 disIII=0 disIIIs=0 ctrlNoRoom=0 least 74 mod 814
+a=34 pred=false classes=320400 (i)-(iii)=218855 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=35 pred=false classes=320400 (i)-(iii)=209500 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=36 pred=true classes=320400 (i)-(iii)=294776 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=37 pred=false classes=320400 (i)-(iii)=279373 failing=436 disIII=0 disIIIs=0 ctrlNoRoom=432 least 8 mod 148
+a=38 pred=false classes=320400 (i)-(iii)=196819 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=39 pred=false classes=320400 (i)-(iii)=222108 failing=36 disIII=0 disIIIs=0 ctrlNoRoom=0 least 14 mod 728
+a=40 pred=false classes=320400 (i)-(iii)=295493 failing=12 disIII=0 disIIIs=0 ctrlNoRoom=0 least 62 mod 496
+a=41 pred=true classes=320400 (i)-(iii)=263930 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=42 pred=false classes=320400 (i)-(iii)=224088 failing=12 disIII=0 disIIIs=0 ctrlNoRoom=0 least 26 mod 1456
+a=43 pred=false classes=320400 (i)-(iii)=221043 failing=1 disIII=0 disIIIs=0 ctrlNoRoom=0 least 346 mod 1384
+a=44 pred=false classes=320400 (i)-(iii)=249149 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=45 pred=false classes=320400 (i)-(iii)=286186 failing=924 disIII=0 disIIIs=0 ctrlNoRoom=848 least 8 mod 60
+a=46 pred=false classes=320400 (i)-(iii)=231500 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=47 pred=false classes=320400 (i)-(iii)=197296 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=48 pred=false classes=320400 (i)-(iii)=285669 failing=91 disIII=0 disIIIs=0 ctrlNoRoom=0 least 26 mod 104
+a=49 pred=true classes=320400 (i)-(iii)=298246 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=50 pred=false classes=320400 (i)-(iii)=206312 failing=28 disIII=0 disIIIs=0 ctrlNoRoom=18 least 150 mod 400
+a=51 pred=false classes=320400 (i)-(iii)=230183 failing=16 disIII=0 disIIIs=0 ctrlNoRoom=0 least 14 mod 952
+a=52 pred=false classes=320400 (i)-(iii)=270874 failing=1265 disIII=0 disIIIs=0 ctrlNoRoom=1242 least 8 mod 52
+a=53 pred=false classes=320400 (i)-(iii)=251176 failing=369 disIII=0 disIIIs=0 ctrlNoRoom=364 least 8 mod 212
+a=54 pred=false classes=320400 (i)-(iii)=218134 failing=24 disIII=0 disIIIs=0 ctrlNoRoom=0 least 38 mod 304
+a=55 pred=false classes=320400 (i)-(iii)=231592 failing=4 disIII=0 disIIIs=0 ctrlNoRoom=0 least 46 mod 920
+a=56 pred=false classes=320400 (i)-(iii)=272784 failing=8 disIII=0 disIIIs=0 ctrlNoRoom=0 least 430 mod 688
+a=57 pred=false classes=320400 (i)-(iii)=289249 failing=1 disIII=0 disIIIs=0 ctrlNoRoom=0 least 458 mod 1374
+a=58 pred=false classes=320400 (i)-(iii)=222571 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=59 pred=false classes=320400 (i)-(iii)=197079 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=60 pred=false classes=320400 (i)-(iii)=287182 failing=120 disIII=0 disIIIs=0 ctrlNoRoom=0 least 22 mod 264
+a=61 pred=false classes=320400 (i)-(iii)=282851 failing=271 disIII=0 disIIIs=0 ctrlNoRoom=270 least 8 mod 244
+a=62 pred=false classes=320400 (i)-(iii)=195738 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=63 pred=false classes=320400 (i)-(iii)=222055 failing=1 disIII=0 disIIIs=0 ctrlNoRoom=0 least 1182 mod 1576
+a=64 pred=true classes=320400 (i)-(iii)=302073 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=65 pred=false classes=320400 (i)-(iii)=275565 failing=6 disIII=0 disIIIs=0 ctrlNoRoom=0 least 158 mod 790
+a=66 pred=false classes=320400 (i)-(iii)=228938 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=67 pred=false classes=320400 (i)-(iii)=221927 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=68 pred=true classes=320400 (i)-(iii)=239690 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=69 pred=false classes=320400 (i)-(iii)=273897 failing=201 disIII=0 disIIIs=0 ctrlNoRoom=198 least 8 mod 276
+a=70 pred=false classes=320400 (i)-(iii)=231961 failing=12 disIII=0 disIIIs=0 ctrlNoRoom=0 least 22 mod 1232
+a=71 pred=false classes=320400 (i)-(iii)=208856 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=72 pred=false classes=320400 (i)-(iii)=289645 failing=298 disIII=0 disIIIs=0 ctrlNoRoom=114 least 42 mod 112
+a=73 pred=true classes=320400 (i)-(iii)=286747 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=74 pred=false classes=320400 (i)-(iii)=200335 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=75 pred=false classes=320400 (i)-(iii)=227046 failing=45 disIII=0 disIIIs=0 ctrlNoRoom=6 least 110 mod 264
+a=76 pred=false classes=320400 (i)-(iii)=281909 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=77 pred=false classes=320400 (i)-(iii)=251471 failing=225 disIII=0 disIIIs=0 ctrlNoRoom=213 least 8 mod 308
+a=78 pred=false classes=320400 (i)-(iii)=224982 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=79 pred=false classes=320400 (i)-(iii)=221422 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=80 pred=false classes=320400 (i)-(iii)=264406 failing=724 disIII=0 disIIIs=0 ctrlNoRoom=180 least 22 mod 44
+a=81 pred=true classes=320400 (i)-(iii)=314034 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=82 pred=false classes=320400 (i)-(iii)=221788 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=83 pred=false classes=320400 (i)-(iii)=195877 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=84 pred=false classes=320400 (i)-(iii)=275210 failing=630 disIII=0 disIIIs=0 ctrlNoRoom=614 least 8 mod 84
+a=85 pred=false classes=320400 (i)-(iii)=289001 failing=128 disIII=0 disIIIs=0 ctrlNoRoom=128 least 8 mod 340
+a=86 pred=false classes=320400 (i)-(iii)=208595 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=87 pred=false classes=320400 (i)-(iii)=218841 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=0 least 118 mod 1416
+a=88 pred=false classes=320400 (i)-(iii)=290451 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=0 least 134 mod 1072
+a=89 pred=true classes=320400 (i)-(iii)=257001 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=90 pred=false classes=320400 (i)-(iii)=226391 failing=10 disIII=0 disIIIs=0 ctrlNoRoom=0 least 62 mod 496
+a=91 pred=false classes=320400 (i)-(iii)=235113 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=92 pred=false classes=320400 (i)-(iii)=252321 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=93 pred=false classes=320400 (i)-(iii)=277935 failing=181 disIII=0 disIIIs=0 ctrlNoRoom=165 least 8 mod 372
+a=94 pred=false classes=320400 (i)-(iii)=218174 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=95 pred=false classes=320400 (i)-(iii)=207582 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=96 pred=false classes=320400 (i)-(iii)=298451 failing=10 disIII=0 disIIIs=0 ctrlNoRoom=0 least 86 mod 688
+a=97 pred=true classes=320400 (i)-(iii)=289547 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=98 pred=true classes=320400 (i)-(iii)=191325 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=99 pred=false classes=320400 (i)-(iii)=225431 failing=30 disIII=0 disIIIs=0 ctrlNoRoom=30 least 54 mod 792
+a=100 pred=true classes=320400 (i)-(iii)=295590 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=101 pred=false classes=320400 (i)-(iii)=255016 failing=150 disIII=0 disIIIs=0 ctrlNoRoom=150 least 8 mod 404
+a=102 pred=false classes=320400 (i)-(iii)=223197 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=103 pred=false classes=320400 (i)-(iii)=219323 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=104 pred=false classes=320400 (i)-(iii)=259692 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=0 least 158 mod 1264
+a=105 pred=false classes=320400 (i)-(iii)=303328 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=106 pred=false classes=320400 (i)-(iii)=230378 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=107 pred=false classes=320400 (i)-(iii)=200076 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=108 pred=false classes=320400 (i)-(iii)=271019 failing=19 disIII=0 disIIIs=0 ctrlNoRoom=0 least 74 mod 296
+a=109 pred=false classes=320400 (i)-(iii)=278271 failing=216 disIII=0 disIIIs=0 ctrlNoRoom=216 least 8 mod 436
+a=110 pred=false classes=320400 (i)-(iii)=205142 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=111 pred=false classes=320400 (i)-(iii)=228187 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=112 pred=false classes=320400 (i)-(iii)=291891 failing=27 disIII=0 disIIIs=0 ctrlNoRoom=0 least 174 mod 232
+a=113 pred=true classes=320400 (i)-(iii)=266296 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=114 pred=false classes=320400 (i)-(iii)=222136 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=115 pred=false classes=320400 (i)-(iii)=227760 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=116 pred=false classes=320400 (i)-(iii)=257685 failing=621 disIII=0 disIIIs=0 ctrlNoRoom=602 least 8 mod 116
+a=117 pred=false classes=320400 (i)-(iii)=272955 failing=1274 disIII=0 disIIIs=0 ctrlNoRoom=1254 least 8 mod 52
+a=118 pred=false classes=320400 (i)-(iii)=221323 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=119 pred=false classes=320400 (i)-(iii)=202167 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=120 pred=false classes=320400 (i)-(iii)=304460 failing=16 disIII=0 disIIIs=0 ctrlNoRoom=0 least 26 mod 1040
+a=121 pred=true classes=320400 (i)-(iii)=305131 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=122 pred=false classes=320400 (i)-(iii)=196740 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=123 pred=false classes=320400 (i)-(iii)=221353 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=124 pred=false classes=320400 (i)-(iii)=272813 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=125 pred=false classes=320400 (i)-(iii)=249324 failing=3300 disIII=0 disIIIs=0 ctrlNoRoom=2830 least 8 mod 20
+a=126 pred=false classes=320400 (i)-(iii)=235502 failing=30 disIII=0 disIIIs=0 ctrlNoRoom=12 least 430 mod 688
+a=127 pred=false classes=320400 (i)-(iii)=223847 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=128 pred=true classes=320400 (i)-(iii)=254343 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=129 pred=false classes=320400 (i)-(iii)=288240 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=130 pred=false classes=320400 (i)-(iii)=232489 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=131 pred=false classes=320400 (i)-(iii)=205011 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=132 pred=false classes=320400 (i)-(iii)=270530 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=133 pred=false classes=320400 (i)-(iii)=281103 failing=216 disIII=0 disIIIs=0 ctrlNoRoom=216 least 8 mod 532
+a=134 pred=false classes=320400 (i)-(iii)=199703 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=135 pred=false classes=320400 (i)-(iii)=232579 failing=93 disIII=0 disIIIs=0 ctrlNoRoom=0 least 22 mod 264
+a=136 pred=false classes=320400 (i)-(iii)=302219 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=137 pred=true classes=320400 (i)-(iii)=263234 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=138 pred=false classes=320400 (i)-(iii)=217561 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=139 pred=false classes=320400 (i)-(iii)=218653 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=140 pred=false classes=320400 (i)-(iii)=259882 failing=4 disIII=0 disIIIs=0 ctrlNoRoom=0 least 638 mod 1160
+a=141 pred=false classes=320400 (i)-(iii)=290108 failing=46 disIII=0 disIIIs=0 ctrlNoRoom=46 least 8 mod 564
+a=142 pred=false classes=320400 (i)-(iii)=221148 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=143 pred=false classes=320400 (i)-(iii)=198004 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=144 pred=true classes=320400 (i)-(iii)=301728 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=145 pred=false classes=320400 (i)-(iii)=302395 failing=6 disIII=0 disIIIs=0 ctrlNoRoom=0 least 118 mod 590
+a=146 pred=false classes=320400 (i)-(iii)=205823 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=147 pred=false classes=320400 (i)-(iii)=222632 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=2 least 490 mod 1176
+a=148 pred=false classes=320400 (i)-(iii)=277640 failing=415 disIII=0 disIIIs=0 ctrlNoRoom=414 least 8 mod 148
+a=149 pred=false classes=320400 (i)-(iii)=248783 failing=74 disIII=0 disIIIs=0 ctrlNoRoom=74 least 8 mod 596
+a=150 pred=false classes=320400 (i)-(iii)=224282 failing=28 disIII=0 disIIIs=0 ctrlNoRoom=0 least 38 mod 304
+a=151 pred=false classes=320400 (i)-(iii)=229434 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=152 pred=false classes=320400 (i)-(iii)=259840 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=153 pred=false classes=320400 (i)-(iii)=287676 failing=96 disIII=0 disIIIs=0 ctrlNoRoom=88 least 54 mod 306
+a=154 pred=false classes=320400 (i)-(iii)=226365 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=155 pred=false classes=320400 (i)-(iii)=208969 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=156 pred=false classes=320400 (i)-(iii)=288728 failing=48 disIII=0 disIIIs=0 ctrlNoRoom=0 least 14 mod 728
+a=157 pred=false classes=320400 (i)-(iii)=274953 failing=78 disIII=0 disIIIs=0 ctrlNoRoom=78 least 8 mod 628
+a=158 pred=false classes=320400 (i)-(iii)=200458 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=159 pred=false classes=320400 (i)-(iii)=219912 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=160 pred=false classes=320400 (i)-(iii)=298612 failing=10 disIII=0 disIIIs=0 ctrlNoRoom=0 least 82 mod 656
+a=161 pred=false classes=320400 (i)-(iii)=276502 failing=11 disIII=0 disIIIs=0 ctrlNoRoom=0 least 290 mod 1334
+a=162 pred=false classes=320400 (i)-(iii)=221951 failing=12 disIII=0 disIIIs=0 ctrlNoRoom=2 least 186 mod 496
+a=163 pred=false classes=320400 (i)-(iii)=225183 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=164 pred=true classes=320400 (i)-(iii)=241777 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=165 pred=false classes=320400 (i)-(iii)=290954 failing=98 disIII=0 disIIIs=0 ctrlNoRoom=69 least 8 mod 660
+a=166 pred=false classes=320400 (i)-(iii)=227055 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=167 pred=false classes=320400 (i)-(iii)=195286 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=168 pred=false classes=320400 (i)-(iii)=292777 failing=4 disIII=0 disIIIs=0 ctrlNoRoom=0 least 754 mod 1392
+a=169 pred=true classes=320400 (i)-(iii)=296216 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=170 pred=false classes=320400 (i)-(iii)=210258 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=171 pred=false classes=320400 (i)-(iii)=228448 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=172 pred=false classes=320400 (i)-(iii)=279732 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=173 pred=false classes=320400 (i)-(iii)=244129 failing=87 disIII=0 disIIIs=0 ctrlNoRoom=86 least 8 mod 692
+a=174 pred=false classes=320400 (i)-(iii)=219036 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=175 pred=false classes=320400 (i)-(iii)=230936 failing=6 disIII=0 disIIIs=0 ctrlNoRoom=6 least 250 mod 1400
+a=176 pred=false classes=320400 (i)-(iii)=276317 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=177 pred=false classes=320400 (i)-(iii)=295420 failing=29 disIII=0 disIIIs=0 ctrlNoRoom=0 least 14 mod 826
+a=178 pred=false classes=320400 (i)-(iii)=218151 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=179 pred=false classes=320400 (i)-(iii)=200075 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=180 pred=false classes=320400 (i)-(iii)=285780 failing=1047 disIII=0 disIIIs=0 ctrlNoRoom=862 least 8 mod 60
+a=181 pred=false classes=320400 (i)-(iii)=286815 failing=90 disIII=0 disIIIs=0 ctrlNoRoom=90 least 8 mod 724
+a=182 pred=false classes=320400 (i)-(iii)=200871 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=183 pred=false classes=320400 (i)-(iii)=222680 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=184 pred=false classes=320400 (i)-(iii)=288853 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=185 pred=false classes=320400 (i)-(iii)=269483 failing=20 disIII=0 disIIIs=0 ctrlNoRoom=0 least 22 mod 814
+a=186 pred=false classes=320400 (i)-(iii)=229570 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=187 pred=false classes=320400 (i)-(iii)=220081 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=188 pred=false classes=320400 (i)-(iii)=247391 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=189 pred=false classes=320400 (i)-(iii)=278381 failing=644 disIII=0 disIIIs=0 ctrlNoRoom=612 least 8 mod 84
+a=190 pred=false classes=320400 (i)-(iii)=235693 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=191 pred=false classes=320400 (i)-(iii)=209520 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=192 pred=false classes=320400 (i)-(iii)=285595 failing=16 disIII=0 disIIIs=0 ctrlNoRoom=0 least 74 mod 296
+a=193 pred=true classes=320400 (i)-(iii)=293329 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=194 pred=false classes=320400 (i)-(iii)=195931 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=195 pred=false classes=320400 (i)-(iii)=227508 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=196 pred=true classes=320400 (i)-(iii)=293066 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=197 pred=false classes=320400 (i)-(iii)=250024 failing=98 disIII=0 disIIIs=0 ctrlNoRoom=98 least 8 mod 788
+a=198 pred=false classes=320400 (i)-(iii)=224698 failing=2 disIII=0 disIIIs=0 ctrlNoRoom=0 least 134 mod 1072
+a=199 pred=false classes=320400 (i)-(iii)=221281 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=200 pred=false classes=320400 (i)-(iii)=269984 failing=38 disIII=0 disIIIs=0 ctrlNoRoom=26 least 150 mod 400
+TOTAL bases=199 (predicted PW-true 28) M=1600: even classes 63759600, with (i),(ii) 49437358, (i)-(iii) 49165284, failing 24797
+TOTAL disagreements criterion vs direct: (iii) 0, (iii*) 0; Lemma 4.3 violations 0
+TOTAL witnesses: (iii) literal 216438 checked, 0 bad; (iii*) literal 768708 checked, 0 bad; bounded search (m<=120, j<1024): 281334 classes, 0 contradictions
+TOTAL predicted PW-true bases with a failing class: 0 (must be 0)
+CONTROL criterion without room condition: 20866 disagreements (must be > 0 if some S- prime has no room)
+CONTROL thm2 with 1 mod 4 in place of 1 mod 8: 20 predicted-true bases with failing classes (must be > 0)
+CENSUS PASSED

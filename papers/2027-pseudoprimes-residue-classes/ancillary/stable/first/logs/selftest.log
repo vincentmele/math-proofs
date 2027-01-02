@@ -1,0 +1,21 @@
+selftest mulmod: 200000 random triples (129918 with product > 2^64) agree with math/big
+selftest jacobi: 200000 random pairs agree with math/big
+selftest ord: 24981 pairs (a in the base list, n <= 3000) agree with the naive order
+selftest crt: 100000 random compatible systems solved
+selftest Lemma 2.2, a=2: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 10000 mismatches
+selftest Lemma 2.2, a=3: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 6666 mismatches
+selftest Lemma 2.2, a=5: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 0 mismatches
+selftest Lemma 2.2, a=6: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 6665 mismatches
+selftest Lemma 2.2, a=7: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 8569 mismatches
+selftest Lemma 2.2, a=10: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 8000 mismatches
+selftest Lemma 2.2, a=11: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 9090 mismatches
+selftest Lemma 2.2, a=13: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 0 mismatches
+selftest Lemma 2.2, a=15: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 5330 mismatches
+selftest Lemma 2.2, a=18: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 6661 mismatches
+selftest Lemma 2.2, a=21: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 0 mismatches
+selftest Lemma 2.2, a=29: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 0 mismatches
+selftest Lemma 2.2, a=45: (a/n) = (a/(n mod 4a)) for all odd n <= 40000 prime to a; control mod 2a: 0 mismatches
+selftest Lemma 2.3(a): 9591 (a, p) with ell_a(p) odd, all with (a/p) = 1
+
+failures: 0 (0.3s)
+ALL CHECKS PASSED

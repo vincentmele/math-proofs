@@ -1,0 +1,202 @@
+killfam: the class of the families part for each base, all t <= max(30, 2 t_min)
+  a=2 PW-true: no class
+  a=3 26 mod 104 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=4 PW-true: no class
+  a=5 8 mod 20 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=6 38 mod 304 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=7 174 mod 232 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=8 PW-true: no class
+  a=9 PW-true: no class
+  a=10 62 mod 496 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=11 794 mod 3176 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=12 74 mod 296 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=13 8 mod 52 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=14 430 mod 688 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=15 22 mod 264 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=16 PW-true: no class
+  a=17 PW-true: no class
+  a=18 54 mod 144 (type B): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=19 458 mod 1832 (type A): t_min formula 19, least killing t 19, 38 levels t <= 38, killing <=> t_min | t: true; M0flat/m = 19
+  a=20 8 mod 20 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=21 8 mod 84 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=22 134 mod 1072 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=23 1662 mod 2216 (type A): t_min formula 23, least killing t 23, 46 levels t <= 46, killing <=> t_min | t: true; M0flat/m = 23
+  a=24 38 mod 304 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=25 PW-true: no class
+  a=26 158 mod 1264 (type A): t_min formula 13, least killing t 13, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 13
+  a=27 218 mod 872 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=28 678 mod 904 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=29 8 mod 116 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=30 14 mod 560 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=31 6702 mod 8936 (type A): t_min formula 31, least killing t 31, 62 levels t <= 62, killing <=> t_min | t: true; M0flat/m = 31
+  a=32 PW-true: no class
+  a=33 74 mod 814 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 96
+  a=34 618 mod 1648 (type A): t_min formula 17, least killing t 17, 34 levels t <= 34, killing <=> t_min | t: true; M0flat/m = 17
+  a=35 946 mod 1720 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=36 PW-true: no class
+  a=37 8 mod 148 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=38 838 mod 6704 (type A): t_min formula 19, least killing t 19, 38 levels t <= 38, killing <=> t_min | t: true; M0flat/m = 19
+  a=39 14 mod 728 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=40 62 mod 496 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=41 PW-true: no class
+  a=42 26 mod 1456 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=43 346 mod 1384 (type A): t_min formula 43, least killing t 43, 86 levels t <= 86, killing <=> t_min | t: true; M0flat/m = 43
+  a=44 4666 mod 18664 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=45 8 mod 60 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=46 1390 mod 2224 (type A): t_min formula 23, least killing t 23, 46 levels t <= 46, killing <=> t_min | t: true; M0flat/m = 23
+  a=47 5646 mod 7528 (type A): t_min formula 47, least killing t 47, 94 levels t <= 94, killing <=> t_min | t: true; M0flat/m = 47
+  a=48 26 mod 104 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=49 PW-true: no class
+  a=50 150 mod 400 (type B): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=51 14 mod 952 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=52 8 mod 52 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=53 8 mod 212 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=54 38 mod 304 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=55 46 mod 920 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=56 430 mod 688 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=57 86 mod 1634 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 24
+  a=58 2206 mod 17648 (type A): t_min formula 29, least killing t 29, 58 levels t <= 58, killing <=> t_min | t: true; M0flat/m = 29
+  a=59 1418 mod 5672 (type A): t_min formula 59, least killing t 59, 118 levels t <= 118, killing <=> t_min | t: true; M0flat/m = 59
+  a=60 22 mod 264 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=61 8 mod 244 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=62 6830 mod 10928 (type A): t_min formula 31, least killing t 31, 62 levels t <= 62, killing <=> t_min | t: true; M0flat/m = 31
+  a=63 1182 mod 1576 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 189
+  a=64 PW-true: no class
+  a=65 158 mod 790 (type A): t_min formula 13, least killing t 13, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 832
+  a=66 38 mod 3344 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=67 538 mod 2152 (type A): t_min formula 67, least killing t 67, 134 levels t <= 134, killing <=> t_min | t: true; M0flat/m = 67
+  a=68 PW-true: no class
+  a=69 8 mod 276 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=70 22 mod 1232 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=71 15342 mod 20456 (type A): t_min formula 71, least killing t 71, 142 levels t <= 142, killing <=> t_min | t: true; M0flat/m = 71
+  a=72 54 mod 144 (type B): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=73 PW-true: no class
+  a=74 446 mod 3568 (type A): t_min formula 37, least killing t 37, 74 levels t <= 74, killing <=> t_min | t: true; M0flat/m = 37
+  a=75 250 mod 600 (type B): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=76 914 mod 3656 (type A): t_min formula 19, least killing t 19, 38 levels t <= 38, killing <=> t_min | t: true; M0flat/m = 19
+  a=77 8 mod 308 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=78 218 mod 22672 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=79 1902 mod 2536 (type A): t_min formula 79, least killing t 79, 158 levels t <= 158, killing <=> t_min | t: true; M0flat/m = 79
+  a=80 32 mod 80 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=81 PW-true: no class
+  a=82 7386 mod 19696 (type A): t_min formula 41, least killing t 41, 82 levels t <= 82, killing <=> t_min | t: true; M0flat/m = 41
+  a=83 5314 mod 21256 (type A): t_min formula 83, least killing t 83, 166 levels t <= 166, killing <=> t_min | t: true; M0flat/m = 83
+  a=84 8 mod 84 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=85 8 mod 340 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=86 1894 mod 15152 (type A): t_min formula 43, least killing t 43, 86 levels t <= 86, killing <=> t_min | t: true; M0flat/m = 43
+  a=87 118 mod 1416 (type A): t_min formula 29, least killing t 29, 58 levels t <= 58, killing <=> t_min | t: true; M0flat/m = 29
+  a=88 134 mod 1072 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=89 PW-true: no class
+  a=90 62 mod 496 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 15
+  a=91 262 mod 7336 (type A): t_min formula 13, least killing t 13, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 13
+  a=92 6078 mod 8104 (type A): t_min formula 23, least killing t 23, 46 levels t <= 46, killing <=> t_min | t: true; M0flat/m = 23
+  a=93 8 mod 372 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=94 2830 mod 4528 (type A): t_min formula 47, least killing t 47, 94 levels t <= 94, killing <=> t_min | t: true; M0flat/m = 47
+  a=95 62 mod 4712 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=96 86 mod 688 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=97 PW-true: no class
+  a=98 PW-true: no class
+  a=99 54 mod 792 (type B): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=100 PW-true: no class
+  a=101 8 mod 404 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=102 14 mod 1904 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=103 7422 mod 9896 (type A): t_min formula 103, least killing t 103, 206 levels t <= 206, killing <=> t_min | t: true; M0flat/m = 103
+  a=104 158 mod 1264 (type A): t_min formula 13, least killing t 13, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 13
+  a=105 146 mod 5110 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 24
+  a=106 1486 mod 11888 (type A): t_min formula 53, least killing t 53, 106 levels t <= 106, killing <=> t_min | t: true; M0flat/m = 53
+  a=107 7706 mod 30824 (type A): t_min formula 107, least killing t 107, 214 levels t <= 214, killing <=> t_min | t: true; M0flat/m = 107
+  a=108 74 mod 296 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=109 8 mod 436 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=110 46 mod 1840 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=111 38 mod 5624 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=112 174 mod 232 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=113 PW-true: no class
+  a=114 14 mod 2128 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=115 1034 mod 1880 (type A): t_min formula 23, least killing t 23, 46 levels t <= 46, killing <=> t_min | t: true; M0flat/m = 23
+  a=116 8 mod 116 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=117 8 mod 156 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=118 1654 mod 13232 (type A): t_min formula 59, least killing t 59, 118 levels t <= 118, killing <=> t_min | t: true; M0flat/m = 59
+  a=119 1030 mod 5768 (type A): t_min formula 17, least killing t 17, 34 levels t <= 34, killing <=> t_min | t: true; M0flat/m = 17
+  a=120 26 mod 1040 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=121 PW-true: no class
+  a=122 734 mod 5872 (type A): t_min formula 61, least killing t 61, 122 levels t <= 122, killing <=> t_min | t: true; M0flat/m = 61
+  a=123 14 mod 2296 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=124 2238 mod 2984 (type A): t_min formula 31, least killing t 31, 62 levels t <= 62, killing <=> t_min | t: true; M0flat/m = 31
+  a=125 8 mod 20 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=126 54 mod 1008 (type B): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=127 3054 mod 4072 (type A): t_min formula 127, least killing t 127, 254 levels t <= 254, killing <=> t_min | t: true; M0flat/m = 127
+  a=128 PW-true: no class
+  a=129 62 mod 2666 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 384
+  a=130 22 mod 2288 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=131 2098 mod 8392 (type A): t_min formula 131, least killing t 131, 262 levels t <= 262, killing <=> t_min | t: true; M0flat/m = 131
+  a=132 194 mod 2134 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 12
+  a=133 8 mod 532 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=134 4022 mod 32176 (type A): t_min formula 67, least killing t 67, 134 levels t <= 134, killing <=> t_min | t: true; M0flat/m = 67
+  a=135 22 mod 264 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=136 618 mod 1648 (type A): t_min formula 17, least killing t 17, 34 levels t <= 34, killing <=> t_min | t: true; M0flat/m = 17
+  a=137 PW-true: no class
+  a=138 38 mod 6992 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=139 1114 mod 4456 (type A): t_min formula 139, least killing t 139, 278 levels t <= 278, killing <=> t_min | t: true; M0flat/m = 139
+  a=140 638 mod 1160 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=141 8 mod 564 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=142 5690 mod 9104 (type A): t_min formula 71, least killing t 71, 142 levels t <= 142, killing <=> t_min | t: true; M0flat/m = 71
+  a=143 158 mod 6952 (type A): t_min formula 13, least killing t 13, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 13
+  a=144 PW-true: no class
+  a=145 118 mod 590 (type A): t_min formula 29, least killing t 29, 58 levels t <= 58, killing <=> t_min | t: true; M0flat/m = 464
+  a=146 2634 mod 7024 (type A): t_min formula 73, least killing t 73, 146 levels t <= 146, killing <=> t_min | t: true; M0flat/m = 73
+  a=147 490 mod 1176 (type B): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=148 8 mod 148 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=149 8 mod 596 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=150 38 mod 304 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 375
+  a=151 14502 mod 19336 (type A): t_min formula 151, least killing t 151, 302 levels t <= 302, killing <=> t_min | t: true; M0flat/m = 151
+  a=152 1142 mod 9136 (type A): t_min formula 19, least killing t 19, 38 levels t <= 38, killing <=> t_min | t: true; M0flat/m = 19
+  a=153 54 mod 612 (type B): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=154 46 mod 2576 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=155 202 mod 25048 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=156 14 mod 728 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=157 8 mod 628 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=158 23710 mod 37936 (type A): t_min formula 79, least killing t 79, 158 levels t <= 158, killing <=> t_min | t: true; M0flat/m = 79
+  a=159 214 mod 2568 (type A): t_min formula 53, least killing t 53, 106 levels t <= 106, killing <=> t_min | t: true; M0flat/m = 53
+  a=160 82 mod 656 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=161 290 mod 1334 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 224
+  a=162 486 mod 1296 (type B): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=163 1306 mod 5224 (type A): t_min formula 163, least killing t 163, 326 levels t <= 326, killing <=> t_min | t: true; M0flat/m = 163
+  a=164 PW-true: no class
+  a=165 8 mod 660 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=166 998 mod 7984 (type A): t_min formula 83, least killing t 83, 166 levels t <= 166, killing <=> t_min | t: true; M0flat/m = 83
+  a=167 44094 mod 58792 (type A): t_min formula 167, least killing t 167, 334 levels t <= 334, killing <=> t_min | t: true; M0flat/m = 167
+  a=168 754 mod 1392 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=169 PW-true: no class
+  a=170 22 mod 2992 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=171 458 mod 1832 (type A): t_min formula 19, least killing t 19, 38 levels t <= 38, killing <=> t_min | t: true; M0flat/m = 57
+  a=172 3442 mod 13768 (type A): t_min formula 43, least killing t 43, 86 levels t <= 86, killing <=> t_min | t: true; M0flat/m = 43
+  a=173 8 mod 692 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=174 62 mod 14384 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=175 250 mod 1400 (type B): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=176 794 mod 3176 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=177 14 mod 826 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 48
+  a=178 16026 mod 42736 (type A): t_min formula 89, least killing t 89, 178 levels t <= 178, killing <=> t_min | t: true; M0flat/m = 89
+  a=179 7162 mod 28648 (type A): t_min formula 179, least killing t 179, 358 levels t <= 358, killing <=> t_min | t: true; M0flat/m = 179
+  a=180 8 mod 60 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=181 8 mod 724 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=182 946 mod 8944 (type A): t_min formula 7, least killing t 7, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 7
+  a=183 62 mod 15128 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=184 1390 mod 2224 (type A): t_min formula 23, least killing t 23, 46 levels t <= 46, killing <=> t_min | t: true; M0flat/m = 23
+  a=185 22 mod 814 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 40
+  a=186 14 mod 3472 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=187 46 mod 3128 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 11
+  a=188 6774 mod 9032 (type A): t_min formula 47, least killing t 47, 94 levels t <= 94, killing <=> t_min | t: true; M0flat/m = 47
+  a=189 8 mod 84 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=190 22 mod 3344 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=191 22926 mod 30568 (type A): t_min formula 191, least killing t 191, 382 levels t <= 382, killing <=> t_min | t: true; M0flat/m = 191
+  a=192 74 mod 296 (type A): t_min formula 3, least killing t 3, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 3
+  a=193 PW-true: no class
+  a=194 9318 mod 24848 (type A): t_min formula 97, least killing t 97, 194 levels t <= 194, killing <=> t_min | t: true; M0flat/m = 97
+  a=195 310 mod 9672 (type A): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+  a=196 PW-true: no class
+  a=197 8 mod 788 (type B): t_min formula 2, least killing t 2, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 2
+  a=198 134 mod 1072 (type A): t_min formula 11, least killing t 11, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 297
+  a=199 4782 mod 6376 (type A): t_min formula 199, least killing t 199, 398 levels t <= 398, killing <=> t_min | t: true; M0flat/m = 199
+  a=200 150 mod 400 (type B): t_min formula 5, least killing t 5, 30 levels t <= 30, killing <=> t_min | t: true; M0flat/m = 5
+killfam: 199 of 199 bases agree
+ALL CHECKS PASSED

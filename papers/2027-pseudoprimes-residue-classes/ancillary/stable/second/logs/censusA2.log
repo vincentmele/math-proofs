@@ -1,0 +1,50 @@
+census a=6 m<=200: 20100 classes (5050 g even, 15050 g odd); (3) holds for 18263
+  (2) at M0=lcm(m,2a^2(a-1)) vs (3): 20100 classes (m<=200, M0/m<=600000, shortcut=false): 0 disagreements
+  (2) at M0flat vs (3): 20100 classes: 0 disagreements
+  CONTROL (2) at M=m vs (3): 0 disagreements (all of kind PW at m, not (3)) []
+  (3) classes: good lift at t*m, t=2..6: 0 of 91315 levels missing; at 2*M0flat: 0 of 18263 missing
+  killed classes (PW at m, not (3)): 0; least killing t = M0flat/m in 0; t | M0flat/m in 0; killed at 2*M0flat: 0; first with t != M0flat/m: []
+  killed classes, (class, t) pairs with t <= min(3 M0flat/m, 300): 0; killing differs from 'M0flat/m | t' in 0, from 'tmin | t' in 0
+  CONTROL killed classes with a good lift at M0flat without rad(gcd(a,l)): 0; without the E powers: 0 (of 0)
+census a=10 m<=200: 20100 classes (5050 g even, 15050 g odd); (3) holds for 18433
+  (2) at M0=lcm(m,2a^2(a-1)) vs (3): 20100 classes (m<=200, M0/m<=600000, shortcut=false): 0 disagreements
+  (2) at M0flat vs (3): 20100 classes: 0 disagreements
+  CONTROL (2) at M=m vs (3): 0 disagreements (all of kind PW at m, not (3)) []
+  (3) classes: good lift at t*m, t=2..6: 0 of 92165 levels missing; at 2*M0flat: 0 of 18433 missing
+  killed classes (PW at m, not (3)): 0; least killing t = M0flat/m in 0; t | M0flat/m in 0; killed at 2*M0flat: 0; first with t != M0flat/m: []
+  killed classes, (class, t) pairs with t <= min(3 M0flat/m, 300): 0; killing differs from 'M0flat/m | t' in 0, from 'tmin | t' in 0
+  CONTROL killed classes with a good lift at M0flat without rad(gcd(a,l)): 0; without the E powers: 0 (of 0)
+census a=11 m<=200: 20100 classes (5050 g even, 15050 g odd); (3) holds for 17958
+  (2) at M0=lcm(m,2a^2(a-1)) vs (3): 20100 classes (m<=200, M0/m<=600000, shortcut=false): 0 disagreements
+  (2) at M0flat vs (3): 20100 classes: 0 disagreements
+  CONTROL (2) at M=m vs (3): 0 disagreements (all of kind PW at m, not (3)) []
+  (3) classes: good lift at t*m, t=2..6: 0 of 89790 levels missing; at 2*M0flat: 0 of 17958 missing
+  killed classes (PW at m, not (3)): 0; least killing t = M0flat/m in 0; t | M0flat/m in 0; killed at 2*M0flat: 0; first with t != M0flat/m: []
+  killed classes, (class, t) pairs with t <= min(3 M0flat/m, 300): 0; killing differs from 'M0flat/m | t' in 0, from 'tmin | t' in 0
+  CONTROL killed classes with a good lift at M0flat without rad(gcd(a,l)): 0; without the E powers: 0 (of 0)
+census a=15 m<=200: 20100 classes (5050 g even, 15050 g odd); (3) holds for 18382
+  (2) at M0=lcm(m,2a^2(a-1)) vs (3): 20100 classes (m<=200, M0/m<=600000, shortcut=false): 0 disagreements
+  (2) at M0flat vs (3): 20100 classes: 0 disagreements
+  CONTROL (2) at M=m vs (3): 0 disagreements (all of kind PW at m, not (3)) []
+  (3) classes: good lift at t*m, t=2..6: 0 of 91910 levels missing; at 2*M0flat: 0 of 18382 missing
+  killed classes (PW at m, not (3)): 0; least killing t = M0flat/m in 0; t | M0flat/m in 0; killed at 2*M0flat: 0; first with t != M0flat/m: []
+  killed classes, (class, t) pairs with t <= min(3 M0flat/m, 300): 0; killing differs from 'M0flat/m | t' in 0, from 'tmin | t' in 0
+  CONTROL killed classes with a good lift at M0flat without rad(gcd(a,l)): 0; without the E powers: 0 (of 0)
+census a=29 m<=200: 20100 classes (5050 g even, 15050 g odd); (3) holds for 18667
+  (2) at M0=lcm(m,2a^2(a-1)) vs (3): 20100 classes (m<=200, M0/m<=600000, shortcut=false): 0 disagreements
+  (2) at M0flat vs (3): 20100 classes: 0 disagreements
+  CONTROL (2) at M=m vs (3): 14 disagreements (all of kind PW at m, not (3)) [8 mod 116 12 mod 116 32 mod 116 40 mod 116 44 mod 116 48 mod 116]
+  (3) classes: good lift at t*m, t=2..6: 0 of 93335 levels missing; at 2*M0flat: 0 of 18667 missing
+  killed classes (PW at m, not (3)): 14; least killing t = M0flat/m in 14; t | M0flat/m in 14; killed at 2*M0flat: 14; first with t != M0flat/m: []
+  killed classes, (class, t) pairs with t <= min(3 M0flat/m, 300): 84; killing differs from 'M0flat/m | t' in 0, from 'tmin | t' in 0
+  CONTROL killed classes with a good lift at M0flat without rad(gcd(a,l)): 0; without the E powers: 14 (of 14)
+census a=45 m<=200: 20100 classes (5050 g even, 15050 g odd); (3) holds for 19354
+  (2) at M0=lcm(m,2a^2(a-1)) vs (3): 20100 classes (m<=200, M0/m<=600000, shortcut=false): 0 disagreements
+  (2) at M0flat vs (3): 20100 classes: 0 disagreements
+  CONTROL (2) at M=m vs (3): 25 disagreements (all of kind PW at m, not (3)) [8 mod 60 28 mod 60 32 mod 60 52 mod 60 62 mod 124 8 mod 180]
+  (3) classes: good lift at t*m, t=2..6: 0 of 96770 levels missing; at 2*M0flat: 0 of 19354 missing
+  killed classes (PW at m, not (3)): 25; least killing t = M0flat/m in 25; t | M0flat/m in 25; killed at 2*M0flat: 25; first with t != M0flat/m: []
+  killed classes, (class, t) pairs with t <= min(3 M0flat/m, 300): 219; killing differs from 'M0flat/m | t' in 0, from 'tmin | t' in 0
+  CONTROL killed classes with a good lift at M0flat without rad(gcd(a,l)): 1; without the E powers: 24 (of 25)
+elapsed 3.3s; failures 0
+ALL CHECKS PASSED

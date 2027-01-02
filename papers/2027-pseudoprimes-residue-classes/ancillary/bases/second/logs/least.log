@@ -1,0 +1,100 @@
+a=2 none up to 25000 (note: PW-true=true)
+a=3 least failing 26 mod 104 (scan to 104): EQUAL to note
+a=4 none up to 25000 (note: PW-true=true)
+a=5 least failing 8 mod 20 (scan to 20): EQUAL to note
+a=6 least failing 38 mod 304 (scan to 304): EQUAL to note
+a=7 least failing 174 mod 232 (scan to 232): EQUAL to note
+a=8 none up to 25000 (note: PW-true=true)
+a=9 none up to 25000 (note: PW-true=true)
+a=10 least failing 62 mod 496 (scan to 496): EQUAL to note
+a=11 least failing 794 mod 3176 (scan to 3176): EQUAL to note
+a=12 least failing 74 mod 296 (scan to 296): EQUAL to note
+a=13 least failing 8 mod 52 (scan to 52): EQUAL to note
+a=14 least failing 430 mod 688 (scan to 688): EQUAL to note
+a=15 least failing 22 mod 264 (scan to 264): EQUAL to note
+a=16 none up to 25000 (note: PW-true=true)
+a=17 none up to 25000 (note: PW-true=true)
+a=18 least failing 42 mod 112 (scan to 112): EQUAL to note
+a=19 least failing 458 mod 1832 (scan to 1832): EQUAL to note
+a=20 least failing 8 mod 20 (scan to 20): EQUAL to note
+a=21 least failing 8 mod 84 (scan to 84): EQUAL to note
+a=22 least failing 134 mod 1072 (scan to 1072): EQUAL to note
+a=23 least failing 1662 mod 2216 (scan to 2216): EQUAL to note
+a=24 least failing 38 mod 304 (scan to 304): EQUAL to note
+a=25 none up to 25000 (note: PW-true=true)
+a=26 least failing 158 mod 1264 (scan to 1264): EQUAL to note
+a=27 least failing 218 mod 872 (scan to 872): EQUAL to note
+a=28 least failing 678 mod 904 (scan to 904): EQUAL to note
+a=29 least failing 8 mod 116 (scan to 116): EQUAL to note
+a=30 least failing 14 mod 560 (scan to 560): EQUAL to note
+a=31 least failing 6702 mod 8936 (scan to 8936): EQUAL to note
+a=32 none up to 25000 (note: PW-true=true)
+a=33 least failing 74 mod 814 (scan to 814): EQUAL to note
+a=34 least failing 618 mod 1648 (scan to 1648): EQUAL to note
+a=35 least failing 946 mod 1720 (scan to 1720): EQUAL to note
+a=36 none up to 25000 (note: PW-true=true)
+a=37 least failing 8 mod 148 (scan to 148): EQUAL to note
+a=38 least failing 838 mod 6704 (scan to 6704): EQUAL to note
+a=39 least failing 14 mod 728 (scan to 728): EQUAL to note
+a=40 least failing 62 mod 496 (scan to 496): EQUAL to note
+a=41 none up to 25000 (note: PW-true=true)
+a=42 least failing 26 mod 1456 (scan to 1456): EQUAL to note
+a=43 least failing 346 mod 1384 (scan to 1384): EQUAL to note
+a=44 least failing 4666 mod 18664 (scan to 18664): EQUAL to note
+a=45 least failing 8 mod 60 (scan to 60): EQUAL to note
+a=46 least failing 1390 mod 2224 (scan to 2224): EQUAL to note
+a=47 least failing 5646 mod 7528 (scan to 7528): EQUAL to note
+a=48 least failing 26 mod 104 (scan to 104): EQUAL to note
+a=49 none up to 25000 (note: PW-true=true)
+a=50 least failing 150 mod 400 (scan to 400): EQUAL to note
+a=51 least failing 14 mod 952 (scan to 952): EQUAL to note
+a=52 least failing 8 mod 52 (scan to 52): EQUAL to note
+a=53 least failing 8 mod 212 (scan to 212): EQUAL to note
+a=54 least failing 38 mod 304 (scan to 304): EQUAL to note
+a=55 least failing 46 mod 920 (scan to 920): EQUAL to note
+a=56 least failing 430 mod 688 (scan to 688): EQUAL to note
+a=57 least failing 458 mod 1374 (scan to 1374): EQUAL to note
+a=58 least failing 2206 mod 17648 (scan to 17648): EQUAL to note
+a=59 least failing 1418 mod 5672 (scan to 5672): EQUAL to note
+a=60 least failing 22 mod 264 (scan to 264): EQUAL to note
+a=61 least failing 8 mod 244 (scan to 244): EQUAL to note
+a=62 least failing 6830 mod 10928 (scan to 10928): EQUAL to note
+a=63 least failing 1182 mod 1576 (scan to 1576): EQUAL to note
+a=64 none up to 25000 (note: PW-true=true)
+a=65 least failing 158 mod 790 (scan to 790): EQUAL to note
+a=66 least failing 1194 mod 3184 (scan to 3184): EQUAL to note
+a=67 least failing 538 mod 2152 (scan to 2152): EQUAL to note
+a=68 none up to 25000 (note: PW-true=true)
+a=69 least failing 8 mod 276 (scan to 276): EQUAL to note
+a=70 least failing 22 mod 1232 (scan to 1232): EQUAL to note
+a=71 least failing 15342 mod 20456 (scan to 20456): EQUAL to note
+a=72 least failing 42 mod 112 (scan to 112): EQUAL to note
+a=73 none up to 25000 (note: PW-true=true)
+a=74 least failing 446 mod 3568 (scan to 3568): EQUAL to note
+a=75 least failing 110 mod 264 (scan to 264): EQUAL to note
+a=76 least failing 914 mod 3656 (scan to 3656): EQUAL to note
+a=77 least failing 8 mod 308 (scan to 308): EQUAL to note
+a=78 least failing 3130 mod 5008 (scan to 5008): EQUAL to note
+a=79 least failing 1902 mod 2536 (scan to 2536): EQUAL to note
+a=80 least failing 22 mod 44 (scan to 44): EQUAL to note
+a=81 none up to 25000 (note: PW-true=true)
+a=82 least failing 7386 mod 19696 (scan to 19696): EQUAL to note
+a=83 least failing 5314 mod 21256 (scan to 21256): EQUAL to note
+a=84 least failing 8 mod 84 (scan to 84): EQUAL to note
+a=85 least failing 8 mod 340 (scan to 340): EQUAL to note
+a=86 least failing 1894 mod 15152 (scan to 15152): EQUAL to note
+a=87 least failing 118 mod 1416 (scan to 1416): EQUAL to note
+a=88 least failing 134 mod 1072 (scan to 1072): EQUAL to note
+a=89 none up to 25000 (note: PW-true=true)
+a=90 least failing 62 mod 496 (scan to 496): EQUAL to note
+a=91 least failing 262 mod 7336 (scan to 7336): EQUAL to note
+a=92 least failing 6078 mod 8104 (scan to 8104): EQUAL to note
+a=93 least failing 8 mod 372 (scan to 372): EQUAL to note
+a=94 least failing 2830 mod 4528 (scan to 4528): EQUAL to note
+a=95 least failing 62 mod 4712 (scan to 4712): EQUAL to note
+a=96 least failing 86 mod 688 (scan to 688): EQUAL to note
+a=97 none up to 25000 (note: PW-true=true)
+a=98 none up to 25000 (note: PW-true=true)
+a=99 least failing 54 mod 792 (scan to 792): EQUAL to note
+a=100 none up to 25000 (note: PW-true=true)
+LEAST: 99 bases, 0 mismatches with the note

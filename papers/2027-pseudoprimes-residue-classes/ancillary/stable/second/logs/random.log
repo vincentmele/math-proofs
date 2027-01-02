@@ -1,0 +1,5 @@
+  killed (control M=m disagrees): a=77 916 mod 2156, M0flat/m=2
+  killed (control M=m disagrees): a=20 28 mod 60, M0flat/m=2
+random: 19761 classes (a <= 120, m <= 5000; 7503 drawn with g even) with M0flat/m <= 300000: M0flat 0 disagreements; M0 (13293 classes with M0/m <= 300000): 0; CONTROL M=m: 2 disagreements
+elapsed 5.8s; failures 0
+ALL CHECKS PASSED

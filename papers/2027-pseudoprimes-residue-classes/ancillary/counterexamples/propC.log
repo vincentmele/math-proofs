@@ -1,0 +1,41 @@
+== (A) PW conditions as printed: [g, g_a, l_a(g_a), h, h|r-1, g/g_a|a, Jacobi witness exists, witness k]
+a=3 r=26 m=104: [26, 26, 3, 1, 1, 1, 1, 26]
+a=5 r=8 m=20: [4, 4, 1, 1, 1, 1, 1, 8]
+a=5 r=12 m=20: [4, 4, 1, 1, 1, 1, 1, 32]
+a=13 r=8 m=52: [4, 4, 1, 1, 1, 1, 1, 8]
+control a=3 r=26 m=52: [26, 26, 3, 1, 1, 1, 1, 26]
+control a=5 r=4 m=20: [4, 4, 1, 1, 1, 1, 1, 4]
+control a=13 r=4 m=52: [4, 4, 1, 1, 1, 1, 1, 4]
+control a=5 r=16 m=20: [4, 4, 1, 1, 1, 1, 1, 16]
+== (B) primes p<10^6, p !| 2a: ord_p(a) odd => (a/p)=1; must-fail control: ord odd => p == 1 mod 4a
+a=3: primes=78496 with odd order=26199 violations=0 (must be 0); control violations=19654 (must be >0)
+a=5: primes=78496 with odd order=26205 violations=0 (must be 0); control violations=22973 (must be >0)
+a=13: primes=78496 with odd order=26233 violations=0 (must be 0); control violations=25157 (must be >0)
+== (C) 2-adic: ord_8(a), ord_4(a), and ord_13(3)
+a=5: ord_4=1 ord_8=2
+a=13: ord_4=1 ord_8=2
+ord_13(3)=3  ord_26(3)=3
+== (D) reachable (D, M mod L) in the local model; Proposition C classes must give [], controls must not
+a=3 r=26 m=104: List([])
+a=5 r=8 m=20: List([])
+a=5 r=12 m=20: List([])
+a=13 r=8 m=52: List([])
+control a=3 r=26 m=52: List([[2, 143, 156]])
+control a=5 r=4 m=20: List([[4, 1, 20]])
+control a=13 r=4 m=52: List([[4, 1, 52]])
+control a=5 r=16 m=20: List([[4, 9, 20]])
+note-listed a=3 r=26 m=208: [26, 26, 3, 1, 1, 1, 1, 26] reach=List([])
+note-listed a=3 r=130 m=208: [26, 26, 3, 1, 1, 1, 1, 338] reach=List([])
+== (D') must-fail control: same model without the character condition (must be > 0 for every class)
+a=3 r=26 m=104: D-values reachable without chi = 1
+a=5 r=8 m=20: D-values reachable without chi = 1
+a=5 r=12 m=20: D-values reachable without chi = 1
+a=13 r=8 m=52: D-values reachable without chi = 1
+== (E) named pseudoprimes in neighbouring classes (positive controls)
+a=3 n=286 factor=[2, 11, 13; 1, 1, 1] a^n==a mod n: 1  n mod 104,52,20: [78, 26, 6]
+a=5 n=4 factor=[2; 2] a^n==a mod n: 1  n mod 104,52,20: [4, 4, 4]
+a=5 n=124 factor=[2, 31; 2, 1] a^n==a mod n: 1  n mod 104,52,20: [20, 20, 4]
+a=5 n=5662 factor=[2, 19, 149; 1, 1, 1] a^n==a mod n: 1  n mod 104,52,20: [46, 46, 2]
+a=13 n=4 factor=[2; 2] a^n==a mod n: 1  n mod 104,52,20: [4, 4, 4]
+a=3 n=6 factor=[2, 3; 1, 1] a^n==a mod n: 1  n mod 104,52,20: [6, 6, 6]
+130: 3^130 mod 130 = 29

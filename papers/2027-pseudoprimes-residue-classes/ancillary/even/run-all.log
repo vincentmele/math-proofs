@@ -1,0 +1,110 @@
+[1] Jacobi symbol (a/n) for odd n>0: periodic mod 4a, and (a/n)=1 for n = -1 mod 4a
+  a<=200: 195744 comparisons, 0 failures (must be 0)
+  control (period 2a instead of 4a): 8112 mismatches (must be > 0)
+[2] tau_N for m even: Y = tau_N (mod N) iff mY = 1 (mod N/(N,2)) for odd Y; compatibility N1|N2
+  m even <= 60, N <= 600, 4 not | N: 1653224 residue tests, 50672 compatibility tests, 0 failures (must be 0)
+  control (even lift): 0 odd Y match (must be 0, i.e. the even lift is never hit by an odd product)
+[3] Lemma 3.2*: every prime q = -1 (mod 8m) has (m/q) = 1; m <= 400, q < 4*10^6
+  567455 pairs (m,q), 0 with (m/q) != 1 (must be 0)
+  control (m = 2 mod 4, primes q = -1 mod 4(m/2) only): 284206 of 568013 have (m/q) = -1 (must be > 0)
+[4] Lemma R*: for 4a | q, a unit alpha with chi(alpha)=1 and (1),(2) is a product of k in {2,3} units
+    a_i = 3 mod 4, a_i != 1 mod every odd prime of q, chi(a_i) = 1; violators of (1) or (2) are
+    products of no k <= 4 such units (control that must fail). a = 2..40, q <= 1440.
+  1168 pairs (a,q); 138794 classes alpha meeting chi=1,(1),(2): 138794 decomposed with the predicted k (69397 with k=3) (must be all)
+  control: 36824 classes with chi=1 violating (1) or (2); 0 are products of k<=4 such units (must be 0)
+  control 2 (a in {5,15,20}, q=12a, factors without chi(a_i)=1): 16 violators of (2) decompose (must be > 0)
+[5] identities and symbols for the class 26 mod 104, base 3
+  ord_13(3) = 3, ord_26(3) = 3, (3/13) = 1
+  (3/p) = 1 iff p = +-1 (mod 12): 78496 primes 5 <= p < 10^6, 0 exceptions (must be 0)
+  primes p < 10^5 with l_3(p) odd: 3196, of which 0 have (3/p) != 1 (must be 0)
+  n = 286: 3^n mod n = 3 (pseudoprime iff 3, n composite); n mod 52 = 26, n mod 104 = 78, n mod 312 = 286
+  n = 130: 3^n mod n = 29 (pseudoprime iff 3, n composite); n mod 52 = 26, n mod 104 = 26, n mod 312 = 130
+  n = 26: 3^n mod n = 9 (pseudoprime iff 3, n composite); n mod 52 = 26, n mod 104 = 26, n mod 312 = 26
+  n = 338: 3^n mod n = 191 (pseudoprime iff 3, n composite); n mod 52 = 26, n mod 104 = 26, n mod 312 = 26
+  n = 182: 3^n mod n = 9 (pseudoprime iff 3, n composite); n mod 52 = 26, n mod 104 = 78, n mod 312 = 182
+  factorisation 286 = map[2:1 11:1 13:1]
+[6] census of even classes r mod m (m <= M): PW (i)-(iii) [(iii) by search j < 4096] vs (i)+(iii*)
+  a= 2 m<=300: even classes 11325; PW-admissible 6724; (iii*)-admissible 6724; PW but not (iii*) 0; (iii*) but not PW 0 (must be 0)
+  a= 3 m<=300: even classes 11325; PW-admissible 7588; (iii*)-admissible 7585; PW but not (iii*) 3; (iii*) but not PW 0 (must be 0)
+        first PW-admissible classes failing (iii*): [26 mod 104 26 mod 208 130 mod 208]
+  a= 5 m<=200: even classes 5050; PW-admissible 3896; (iii*)-admissible 3845; PW but not (iii*) 51; (iii*) but not PW 0 (must be 0)
+        first PW-admissible classes failing (iii*): [8 mod 20 12 mod 20 22 mod 44 8 mod 60 28 mod 60 32 mod 60]
+  a= 6 m<=200: even classes 5050; PW-admissible 3507; (iii*)-admissible 3507; PW but not (iii*) 0; (iii*) but not PW 0 (must be 0)
+  a= 7 m<=300: even classes 11325; PW-admissible 7756; (iii*)-admissible 7755; PW but not (iii*) 1; (iii*) but not PW 0 (must be 0)
+        first PW-admissible classes failing (iii*): [174 mod 232]
+  a=10 m<=150: even classes 2850; PW-admissible 2042; (iii*)-admissible 2042; PW but not (iii*) 0; (iii*) but not PW 0 (must be 0)
+  a=11 m<=150: even classes 2850; PW-admissible 1844; (iii*)-admissible 1844; PW but not (iii*) 0; (iii*) but not PW 0 (must be 0)
+  a=13 m<=150: even classes 2850; PW-admissible 2412; (iii*)-admissible 2406; PW but not (iii*) 6; (iii*) but not PW 0 (must be 0)
+        first PW-admissible classes failing (iii*): [8 mod 52 20 mod 52 24 mod 52 28 mod 52 32 mod 52 44 mod 52]
+  a=15 m<=150: even classes 2850; PW-admissible 2065; (iii*)-admissible 2065; PW but not (iii*) 0; (iii*) but not PW 0 (must be 0)
+  a=18 m<=200: even classes 5050; PW-admissible 3472; (iii*)-admissible 3468; PW but not (iii*) 4; (iii*) but not PW 0 (must be 0)
+        first PW-admissible classes failing (iii*): [42 mod 112 70 mod 112 54 mod 144 90 mod 144]
+  a=21 m<=200: even classes 5050; PW-admissible 4497; (iii*)-admissible 4491; PW but not (iii*) 6; (iii*) but not PW 0 (must be 0)
+        first PW-admissible classes failing (iii*): [8 mod 84 32 mod 84 40 mod 84 44 mod 84 52 mod 84 76 mod 84]
+  a=29 m<=150: even classes 2850; PW-admissible 2218; (iii*)-admissible 2204; PW but not (iii*) 14; (iii*) but not PW 0 (must be 0)
+        first PW-admissible classes failing (iii*): [8 mod 116 12 mod 116 32 mod 116 40 mod 116 44 mod 116 48 mod 116]
+  a=45 m<=150: even classes 2850; PW-admissible 2561; (iii*)-admissible 2556; PW but not (iii*) 5; (iii*) but not PW 0 (must be 0)
+        first PW-admissible classes failing (iii*): [8 mod 60 28 mod 60 32 mod 60 52 mod 60 62 mod 124]
+  286 (base-3 pseudoprime): classes mod even m <= 1000 failing (i)+(iii*): 0 (must be 0)
+  130 mod 104 (= 26 mod 104): (iii*) holds? false (must be false)
+[7] least auxiliary primes p > 100: T7 (p=7 mod 12, p!=1 mod 9, p!=1 mod 5, chi(p)=1, l_a(p) odd, prime to 15)
+    and, for sqf(a) in {5,15}, T11-1 (p=11 mod 12, p=1 mod 5, p!=1 mod 25, chi(p)=1, l_a(p) odd, prime to 15)
+  a= 2 sqf= 2 T7=223
+  a= 3 sqf= 3 T7=0  (sqf(a)=3: none expected below 2*10^6; control that must fail)
+  a= 4 sqf= 1 T7=223
+  a= 5 sqf= 5 T7=1039 T11-1=191
+  a= 6 sqf= 6 T7=139
+  a= 7 sqf= 7 T7=223
+  a= 8 sqf= 2 T7=103
+  a= 9 sqf= 1 T7=103
+  a=10 sqf=10 T7=547
+  a=11 sqf=11 T7=967
+  a=12 sqf= 3 T7=0  (sqf(a)=3: none expected below 2*10^6; control that must fail)
+  a=13 sqf=13 T7=103
+  a=14 sqf=14 T7=103
+  a=15 sqf=15 T7=223 T11-1=311
+  a=16 sqf= 1 T7=223
+  a=17 sqf=17 T7=223
+  a=18 sqf= 2 T7=439
+  a=19 sqf=19 T7=907
+  a=20 sqf= 5 T7=619 T11-1=311
+  a=21 sqf=21 T7=907
+  a=22 sqf=22 T7=1399
+  a=23 sqf=23 T7=103
+  a=24 sqf= 6 T7=499
+  a=25 sqf= 1 T7=367
+  a=26 sqf=26 T7=499
+  a=27 sqf= 3 T7=0  (sqf(a)=3: none expected below 2*10^6; control that must fail)
+  a=28 sqf= 7 T7=223
+  a=29 sqf=29 T7=283
+  a=30 sqf=30 T7=103
+  a=31 sqf=31 T7=499
+  a=32 sqf= 2 T7=223
+  a=33 sqf=33 T7=223
+  a=34 sqf=34 T7=103
+  a=35 sqf=35 T7=547
+  a=36 sqf= 1 T7=139
+  a=37 sqf=37 T7=1039
+  a=38 sqf=38 T7=283
+  a=39 sqf=39 T7=499
+  a=40 sqf=10 T7=643
+  a=41 sqf=41 T7=223
+  a=42 sqf=42 T7=283
+  a=43 sqf=43 T7=1123
+  a=44 sqf=11 T7=139
+  a=45 sqf= 5 T7=139 T11-1=131
+  a=46 sqf=46 T7=367
+  a=47 sqf=47 T7=367
+  a=48 sqf= 3 T7=0  (sqf(a)=3: none expected below 2*10^6; control that must fail)
+  a=49 sqf= 1 T7=223
+  a=50 sqf= 2 T7=1543
+  a=51 sqf=51 T7=283
+  a=52 sqf=13 T7=139
+  a=53 sqf=53 T7=727
+  a=54 sqf= 6 T7=283
+  a=55 sqf=55 T7=139
+  a=56 sqf=14 T7=223
+  a=57 sqf=57 T7=139
+  a=58 sqf=58 T7=463
+  a=59 sqf=59 T7=367
+  a=60 sqf=15 T7=223 T11-1=131

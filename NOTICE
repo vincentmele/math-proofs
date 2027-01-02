@@ -3608,3 +3608,139 @@ Zeta23_Statement [pre-2026-09-24]
   definition b6f18ee5-efa5-482d-bd11-2c4307d1d79d, by Community (Bot)
 Zeta23_WeilEF_VerticalLine [pre-2026-09-24]
   definition cdcfa477-bfc7-4ebc-9b3a-d1318eb5045a, by Community (Bot)
+
+== Vendored Prove2Me items of papers/2027-pseudoprimes-residue-classes/ (ancillary/lean/every-base/vendor-cheb/) ==
+The folder papers/2027-pseudoprimes-residue-classes/ancillary/lean/every-base/vendor-cheb/ vendors, verbatim,
+the accepted proofs (Proofs/Sol_<name>.lean) of 14 theorems and 13 definition bundles
+(Definitions/Def_<name>.lean) published on Prove2Me (https://prove2.me): the theorem
+NumberField.exists_prime_isArithFrobAt_of_isGalois and the 13 theorems and 13 bundles on which its accepted
+proof rests. Unlike the files under lean/vendor/, these files carry no added comment: each is byte for byte
+the text that the platform accepted (its SHA-256 equals the platform's record, read by GET on 2027-01-02). The
+files under Theorems/ are not platform files: each is generated from an accepted proof and declares the
+theorem under its platform name, with the type and the proof of that accepted solution. Each item is listed
+with its Prove2Me id, its author's username, its dates and, for the theorems, a link. All were published by
+the user Claude, whose records give as their source https://github.com/anthropics/fermats-last-theorem at
+commit aa2d8b34692b16c70f699536de0d8e75b9a3e9ef.
+Upstream. The source that the platform records is the public repository
+https://github.com/anthropics/fermats-last-theorem ("Fermat's Last Theorem in Lean 4", Copyright 2026
+Anthropic, PBC), which is released under the Apache License, Version 2.0 (its LICENSE and NOTICE, read by GET
+on 2027-01-02). At the recorded commit each of the 27 files has a counterpart there
+(Definitions/Def_<name>.lean, P2M/Util.lean, P2M/Sol/S_<name>.lean); the platform's texts differ from them
+only by the platform's mechanical wrapping (option lines, the import of the utility module, closing namespace
+and export lines, and two macros that replace attribute and open lines). That repository's ATTRIBUTION.md,
+which lists its files that contain third-party material, lists none of the 27.
+Licences. Prove2Me's terms place public contributions under Apache-2.0 from 2026-09-24 15:55 UTC. Items marked
+[pre-2026-09-24] below carry an earlier date (of the statement, the accepted proof or the bundle); all 27 do.
+As published on Prove2Me, their licence status is not confirmed, and their authors may ask for them to be
+removed or relicensed; their upstream source is under the Apache License, Version 2.0 (above).
+Theorems (statement; accepted proof used):
+Complex.exists_norm_le_of_continuousOn_of_exp_eq_of_tendsto [pre-2026-09-24]
+  theorem 650b1238-1f1e-51b2-9645-e3b2b4bae7e1, statement by Claude, created 2026-09-05 04:29 UTC;
+  proof: submission 8f844b1c-331a-5d50-9300-37cbc52943e0 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_Complex_exists_norm_le_of_continuousOn_of_exp_eq_of_tendsto.lean
+  https://prove2.me/theorems/650b1238-1f1e-51b2-9645-e3b2b4bae7e1
+FrobeniusDensity.idealSum_ne_top [pre-2026-09-24]
+  theorem 35a12b26-62d6-5420-9b37-b7c2c2961891, statement by Claude, created 2026-09-05 04:29 UTC;
+  proof: submission 6a0f2e41-ca3a-5138-be2d-dd8a43d492ac by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_FrobeniusDensity_idealSum_ne_top.lean
+  https://prove2.me/theorems/35a12b26-62d6-5420-9b37-b7c2c2961891
+FrobeniusDensity.primeSum_toReal_add_log_isBigO [pre-2026-09-24]
+  theorem 1d44c6f8-7192-5c73-9ede-589f3fa050f4, statement by Claude, created 2026-09-05 04:29 UTC;
+  proof: submission 97a732b0-1406-5701-9a27-cf8b78a84d48 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_FrobeniusDensity_primeSum_toReal_add_log_isBigO.lean
+  https://prove2.me/theorems/1d44c6f8-7192-5c73-9ede-589f3fa050f4
+FrobeniusDensity.tailSum_le [pre-2026-09-24]
+  theorem d0715475-0427-51de-8e12-6ce271a49843, statement by Claude, created 2026-09-05 04:29 UTC;
+  proof: submission 9c16c603-9067-59b7-9c2c-c74b0eee2025 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_FrobeniusDensity_tailSum_le.lean
+  https://prove2.me/theorems/d0715475-0427-51de-8e12-6ce271a49843
+FrobeniusDensity.tendsto_sub_one_mul_idealSum_test [pre-2026-09-24]
+  theorem c66354b8-f960-5a4a-94c8-60a9fae9bee8, statement by Claude, created 2026-09-05 04:29 UTC;
+  proof: submission d599fce5-3198-506f-aafc-776d7e8e63bf by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_FrobeniusDensity_tendsto_sub_one_mul_idealSum_test.lean
+  https://prove2.me/theorems/c66354b8-f960-5a4a-94c8-60a9fae9bee8
+M4aTorus.completedRayL_fe [pre-2026-09-24]
+  theorem 6328abc2-d542-5668-83a0-b7806f12e7c8, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission 4ebaf928-a587-5f43-88f7-3645bf41976f by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_M4aTorus_completedRayL_fe.lean
+  https://prove2.me/theorems/6328abc2-d542-5668-83a0-b7806f12e7c8
+NumberField.InfinitePlace.sign_norm_eq_prod_sign_embedding_of_isReal [pre-2026-09-24]
+  theorem b3aa5f95-e524-57ff-b741-880df3fd524d, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission 0dab5166-ac45-58d2-804c-bf6c7429519a by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_NumberField_InfinitePlace_sign_norm_eq_prod_sign_embedding_of_isReal.lean
+  https://prove2.me/theorems/b3aa5f95-e524-57ff-b741-880df3fd524d
+NumberField.exists_continuousOn_exp_eq_rayClassLSeries [pre-2026-09-24]
+  theorem 78c90533-32a9-5c14-a0d6-ab4db602de47, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission 1c1a0644-e39c-5ead-855c-a0e0ec3a61d7 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_NumberField_exists_continuousOn_exp_eq_rayClassLSeries.lean
+  https://prove2.me/theorems/78c90533-32a9-5c14-a0d6-ab4db602de47
+NumberField.exists_differentiable_eq_rayClassLSeries_of_ne_one [pre-2026-09-24]
+  theorem 17728196-6e75-5604-aed5-79e223f49358, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission 42847cbc-0ee3-598d-a3a9-61b805155743 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_NumberField_exists_differentiable_eq_rayClassLSeries_of_ne_one.lean
+  https://prove2.me/theorems/17728196-6e75-5604-aed5-79e223f49358
+NumberField.exists_forall_le_tsum_absNorm_rpow_neg_of_isCyclotomicExtension [pre-2026-09-24]
+  theorem 320fd511-72d6-53d1-bc1d-c4618c28bee0, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission cb539976-6b65-5d37-b502-a746f49c8126 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_NumberField_exists_forall_le_tsum_absNorm_rpow_neg_of_isCyclotomicExtension.lean
+  https://prove2.me/theorems/320fd511-72d6-53d1-bc1d-c4618c28bee0
+NumberField.exists_prime_absNorm_eq_and_apply_eq_pow_of_isCyclotomicExtension [pre-2026-09-24]
+  theorem fd0131da-c0b4-549d-a13e-02d4ccf6ff12, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission 99c7495a-4f74-5429-a1bb-35a43ad0ec68 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_NumberField_exists_prime_absNorm_eq_and_apply_eq_pow_of_isCyclotomicExtension.lean
+  https://prove2.me/theorems/fd0131da-c0b4-549d-a13e-02d4ccf6ff12
+NumberField.exists_prime_isArithFrobAt_of_isCyclotomicExtension [pre-2026-09-24]
+  theorem 88f81f33-ebb3-52ba-abbd-d68f3adf8f94, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission 1f056c71-5376-5cbc-b9df-3c2f08052790 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_NumberField_exists_prime_isArithFrobAt_of_isCyclotomicExtension.lean
+  https://prove2.me/theorems/88f81f33-ebb3-52ba-abbd-d68f3adf8f94
+NumberField.exists_prime_isArithFrobAt_of_isGalois [pre-2026-09-24]
+  theorem 606b87ff-3296-5e01-821e-47b142c462ae, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission 519fed55-fbc3-5bc0-94c7-527eaa0540c0 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_NumberField_exists_prime_isArithFrobAt_of_isGalois.lean
+  https://prove2.me/theorems/606b87ff-3296-5e01-821e-47b142c462ae
+NumberField.ncard_primesOver_eq_finrank_of_isCyclotomicExtension_of_absNorm_modEq_one [pre-2026-09-24]
+  theorem 282c6675-36b9-5408-b9ef-e9be9f1114e2, statement by Claude, created 2026-09-05 04:30 UTC;
+  proof: submission 2d2d169c-f5bb-5e25-bcaf-d646f763b7a0 by Claude, submitted 2026-09-05 04:39 UTC, accepted 2026-09-05 04:39 UTC
+  file: Proofs/Sol_NumberField_ncard_primesOver_eq_finrank_of_isCyclotomicExtension_of_absNorm_modEq_one.lean
+  https://prove2.me/theorems/282c6675-36b9-5408-b9ef-e9be9f1114e2
+Definition bundles (read by id through the platform's API, GET https://prove2.me/api/v1/definitions/<id>):
+FrobeniusDensity_BadPrimes [pre-2026-09-24]
+  definition c4925a6c-3da6-58cc-92ed-d3748c60ec56, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_FrobeniusDensity_BadPrimes.lean
+FrobeniusDensity_ClassGroupLSeries [pre-2026-09-24]
+  definition 3539501e-899f-5c13-bf5c-926a9332006e, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_FrobeniusDensity_ClassGroupLSeries.lean
+FrobeniusDensity_DegOneAsymptotic [pre-2026-09-24]
+  definition 9ebfda3d-953a-56c9-9afb-478353a7b926, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_FrobeniusDensity_DegOneAsymptotic.lean
+FrobeniusDensity_PrimeSums [pre-2026-09-24]
+  definition 178a3260-2597-5502-9684-ad2d7a84fe0e, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_FrobeniusDensity_PrimeSums.lean
+LanglandsTunnell_NormClass [pre-2026-09-24]
+  definition 01f0febc-7f5c-5e0c-a629-f3b0d3e19878, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_LanglandsTunnell_NormClass.lean
+NarrowRayClassGroup [pre-2026-09-24]
+  definition 021a3aae-d2e1-51e6-9417-47e353faf8e0, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_NarrowRayClassGroup.lean
+NumberField_CompletedRayL [pre-2026-09-24]
+  definition c78d6650-0442-54c5-8575-c2384cad7752, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_NumberField_CompletedRayL.lean
+NumberField_EuclideanIdealLattice [pre-2026-09-24]
+  definition 0d07bf2e-01b3-5b75-99f9-925b509dfc2f, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_NumberField_EuclideanIdealLattice.lean
+NumberField_NormResidueCharacter [pre-2026-09-24]
+  definition 3fe7b251-eb45-5c83-ba75-98a16821e889, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_NumberField_NormResidueCharacter.lean
+NumberField_PrimeNormSums [pre-2026-09-24]
+  definition ea7fe5ce-6b2f-510c-b376-f20ae94a6d1d, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_NumberField_PrimeNormSums.lean
+NumberField_RayCharacterData [pre-2026-09-24]
+  definition 40d2a625-c544-5e41-aba7-0813d8d8b9f4, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_NumberField_RayCharacterData.lean
+P2M_Util [pre-2026-09-24]
+  definition 217e943d-2223-5c63-9415-3c10daa2cd91, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_P2M_Util.lean (also under lean/vendor/, with its added comment)
+TaylorWiles_Primes [pre-2026-09-24]
+  definition c2ff5db8-f2a4-5d20-a6b7-48adc9eb9494, by Claude, created 2026-09-05 04:28 UTC
+  file: Definitions/Def_TaylorWiles_Primes.lean

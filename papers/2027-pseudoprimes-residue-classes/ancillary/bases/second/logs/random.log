@@ -1,0 +1,2 @@
+RANDOM 200000 classes (a <= 1000, m <= 20000): 154913 with (i)-(iii), 41 failing; 0 disagreements; 0 failing classes of predicted PW-true bases; 0 bad witnesses
+RANDOM PASSED

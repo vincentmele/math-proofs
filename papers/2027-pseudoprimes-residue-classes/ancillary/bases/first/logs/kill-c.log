@@ -1,0 +1,24 @@
+kill: failing classes (direct) with m <= 1000; for each, every t <= max(30, 2 t_min): killed (no lift mod tm with (i)-(iii), direct) vs t_min | t
+  a=33: 5 failing classes, 150 (class, t) pairs, formula agrees in 150; t_min squarefree in 5; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 100 pairs
+    a=33 74 mod 814: type A, t_min formula 3, least killing t 3, M0flat/m 96, killing <=> M0flat/m | t: false
+    a=33 222 mod 814: type A, t_min formula 3, least killing t 3, M0flat/m 96, killing <=> M0flat/m | t: false
+    a=33 296 mod 814: type A, t_min formula 3, least killing t 3, M0flat/m 96, killing <=> M0flat/m | t: false
+    a=33 370 mod 814: type A, t_min formula 3, least killing t 3, M0flat/m 96, killing <=> M0flat/m | t: false
+    a=33 666 mod 814: type A, t_min formula 3, least killing t 3, M0flat/m 96, killing <=> M0flat/m | t: false
+  a=65: 2 failing classes, 60 (class, t) pairs, formula agrees in 60; t_min squarefree in 2; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 56 pairs
+    a=65 158 mod 790: type A, t_min formula 13, least killing t 13, M0flat/m 832, killing <=> M0flat/m | t: false
+    a=65 632 mod 790: type A, t_min formula 13, least killing t 13, M0flat/m 832, killing <=> M0flat/m | t: false
+  a=99: 10 failing classes, 300 (class, t) pairs, formula agrees in 300; t_min squarefree in 10; t_min = M0flat/m in 10; killing <=> M0flat/m | t in 300 pairs
+    a=99 54 mod 792: type B, t_min formula 3, least killing t 3, M0flat/m 3, killing <=> M0flat/m | t: true
+    a=99 234 mod 792: type B, t_min formula 3, least killing t 3, M0flat/m 3, killing <=> M0flat/m | t: true
+    a=99 270 mod 792: type B, t_min formula 3, least killing t 3, M0flat/m 3, killing <=> M0flat/m | t: true
+  a=117: 565 failing classes, 16950 (class, t) pairs, formula agrees in 16950; t_min squarefree in 565; t_min = M0flat/m in 110; killing <=> M0flat/m | t in 10250 pairs
+    a=117 8 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 20 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 24 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 28 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 32 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 44 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+kill totals: 582 failing classes, 17460 (class, t) pairs, Theorem 3 formula agrees in 17460; control M0flat/m in place of t_min agrees in 10706 pairs (t_min = M0flat/m in 120 classes)
+kill: distribution of t_min (value:classes): 2:558 3:15 13:9
+ALL CHECKS PASSED

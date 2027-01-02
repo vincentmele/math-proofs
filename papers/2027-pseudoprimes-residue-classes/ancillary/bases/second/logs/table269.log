@@ -1,0 +1,13 @@
+a=2 pred=true classes=11325 (i)-(iii)=6724 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=3 pred=false classes=11325 (i)-(iii)=7588 failing=3 disIII=0 disIIIs=0 ctrlNoRoom=0 least 26 mod 104
+a=5 pred=false classes=5050 (i)-(iii)=3896 failing=51 disIII=0 disIIIs=0 ctrlNoRoom=42 least 8 mod 20
+a=6 pred=false classes=5050 (i)-(iii)=3507 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=7 pred=false classes=11325 (i)-(iii)=7756 failing=1 disIII=0 disIIIs=0 ctrlNoRoom=0 least 174 mod 232
+a=10 pred=false classes=2850 (i)-(iii)=2042 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=11 pred=false classes=2850 (i)-(iii)=1844 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=13 pred=false classes=2850 (i)-(iii)=2412 failing=6 disIII=0 disIIIs=0 ctrlNoRoom=6 least 8 mod 52
+a=15 pred=false classes=2850 (i)-(iii)=2065 failing=0 disIII=0 disIIIs=0 ctrlNoRoom=0
+a=18 pred=false classes=5050 (i)-(iii)=3472 failing=4 disIII=0 disIIIs=0 ctrlNoRoom=2 least 42 mod 112
+a=21 pred=false classes=5050 (i)-(iii)=4497 failing=6 disIII=0 disIIIs=0 ctrlNoRoom=6 least 8 mod 84
+a=29 pred=false classes=2850 (i)-(iii)=2218 failing=14 disIII=0 disIIIs=0 ctrlNoRoom=14 least 8 mod 116
+a=45 pred=false classes=2850 (i)-(iii)=2561 failing=5 disIII=0 disIIIs=0 ctrlNoRoom=4 least 8 mod 60

@@ -1,0 +1,10 @@
+census a=175 m<=150: 11325 classes (2850 g even, 8475 g odd); (3) holds for 10413
+  (2) at M0=lcm(m,2a^2(a-1)) vs (3): 11325 classes (m<=150, M0/m<=11000000, shortcut=true): 0 disagreements
+  (2) at M0flat vs (3): 11325 classes: 0 disagreements
+  CONTROL (2) at M=m vs (3): 0 disagreements (all of kind PW at m, not (3)) []
+  (3) classes: good lift at t*m, t=2..6: 0 of 52065 levels missing; at 2*M0flat: 0 of 10413 missing
+  killed classes (PW at m, not (3)): 0; least killing t = M0flat/m in 0; t | M0flat/m in 0; killed at 2*M0flat: 0; first with t != M0flat/m: []
+  killed classes, (class, t) pairs with t <= min(3 M0flat/m, 300): 0; killing differs from 'M0flat/m | t' in 0, from 'tmin | t' in 0
+  CONTROL killed classes with a good lift at M0flat without rad(gcd(a,l)): 0; without the E powers: 0 (of 0)
+elapsed 0.2s; failures 0
+ALL CHECKS PASSED

@@ -1,0 +1,8 @@
+selftest mulmod: 200000 triples (102923 with product >= 2^64): ok
+selftest jacobi/kronecker (odd n): 200000 + 200000 pairs: ok
+selftest orderMod: 22560 (a, n) pairs: ok
+selftest orderMod at primes q <= 300000: 311939 (a, q) pairs certified: ok
+selftest crt: 100000 systems: ok
+selftest Lemma 2.2 + chi_D + conductor, a = 2..200, odd n <= 20000: ok; control period 2a: mismatches for 100 bases (e.g. a=2: 5000, a=3: 3333, a=6: 3332)
+predicted PW-true bases 2..200 (28): 2 4 8 9 16 17 25 32 36 41 49 64 68 73 81 89 97 98 100 113 121 128 137 144 164 169 193 196
+ALL CHECKS PASSED

@@ -1,0 +1,14 @@
+census: all even classes r mod m (m even <= 1500, r even in [0, m)), bases [113 121 128 137 144 164 169 193 196]
+  a | pred | classes | (i)-(iii) | (iii*) | failing (A/B) | min m | first failing | dis iii | dis star | ctl noRoom | ctl noL | bounded miss/tested
+  113 | PW-true | 281625 | 234199 | 234199 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1520
+  121 | PW-true | 281625 | 268314 | 268314 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1749
+  128 | PW-true | 281625 | 223636 | 223636 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1509
+  137 | PW-true | 281625 | 231237 | 231237 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1500
+  144 | PW-true | 281625 | 265326 | 265326 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1723
+  164 | PW-true | 281625 | 212450 | 212450 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1388
+  169 | PW-true | 281625 | 260386 | 260386 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1691
+  193 | PW-true | 281625 | 258118 | 258118 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1682
+  196 | PW-true | 281625 | 257678 | 257678 | 0 (0/0) | 0 |  | 0 | 0 | 0 | 0 | 0/1669
+census totals: 2534625 classes, 2211344 with (i)-(iii), 0 failing; disagreements criterion/direct: (iii) 0, (iii*) 0; controls (disagreements with direct (iii*)): no-room 0, L->Q 0, character ignored 14648; bounded search (j<1024) missed 0 of 14431 exact positives
+  (no base here has S_- nonempty, so the no-room control cannot differ; not applicable)
+ALL CHECKS PASSED

@@ -1,0 +1,15 @@
+iiicross a=2: 7260 classes (g even, even M <= 240); exact positive 6950 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=3: 7260 classes (g even, even M <= 240); exact positive 7096 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=5: 7260 classes (g even, even M <= 240); exact positive 7040 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 400
+iiicross a=7: 7260 classes (g even, even M <= 240); exact positive 7176 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=12: 7260 classes (g even, even M <= 240); exact positive 7096 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=13: 7260 classes (g even, even M <= 240); exact positive 7176 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 186
+iiicross a=19: 7260 classes (g even, even M <= 240); exact positive 7242 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=20: 7260 classes (g even, even M <= 240); exact positive 7040 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 400
+iiicross a=24: 7260 classes (g even, even M <= 240); exact positive 7180 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=27: 7260 classes (g even, even M <= 240); exact positive 7096 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=33: 7260 classes (g even, even M <= 240); exact positive 7190 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=44: 7260 classes (g even, even M <= 240); exact positive 7220 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 0
+iiicross a=117: 7260 classes (g even, even M <= 240); exact positive 7176 (each with a verified witness); bounded(j<256) positive & exact negative: 0; exact positive & bounded negative: 0; CONTROL no-closure differs from exact: 186
+elapsed 0.4s; failures 0
+ALL CHECKS PASSED

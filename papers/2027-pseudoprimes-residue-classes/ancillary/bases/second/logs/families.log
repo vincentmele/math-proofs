@@ -1,0 +1,12 @@
+bases 2..1000: predicted PW-true 89
+PW-true <= 200 (28): [2 4 8 9 16 17 25 32 36 41 49 64 68 73 81 89 97 98 100 113 121 128 137 144 164 169 193 196]
+(B) classes (T1 false): 225 built, 225 failing by the definitions; control chi(R)=+1 not failing: 225 of 225
+T2 false: 803 bases
+(A1) Zsigmondy (q primitive prime divisor of a^p-1, q < 20000000): 690 bases, 690 with every form failing by the definitions (1274 classes); control with chi(alpha1)=+1 not failing (must be all): 1274 of 1274
+     no Zsigmondy prime below the bound for 113 bases (first: [19 26 31 56 62 74 82 85 86 107 126 134 158 172 176 178 179 188 223 232 236 248 260 263 266 268 274 279 296 304])
+     sample: [3:p=3,q=13 6:p=3,q=43 7:p=7,q=29 10:p=5,q=41 11:p=11,q=15797 12:p=3,q=157 14:p=7,q=8108731 15:p=3,q=241 21:p=3,q=463 22:p=11,q=67 23:p=23,q=461 24:p=3,q=601 27:p=3,q=757 28:p=7,q=113 30:p=3,q=7 33:p=3,q=1123 34:p=17,q=103 35:p=5,q=31 38:p=19,q=946961 39:p=3,q=7 40:p=5,q=2625641 42:p=3,q=13 43:p=43,q=173 44:p=11,q=6337 46:p=23,q=224251 47:p=47,q=1693 48:p=3,q=13 51:p=3,q=7 54:p=3,q=2971 55:p=5,q=211 57:p=3,q=3307 58:p=29,q=57073 59:p=59,q=709 60:p=3,q=7 63:p=7,q=6637 65:p=5,q=971 66:p=3,q=4423 67:p=67,q=269 69:p=3,q=4831 70:p=5,q=11]
+     largest Zsigmondy prime used: 17694497 (a=251)
+(A2) note-type q (l odd, odd p | gcd(l,s), f not dividing l), least q < 20000000: 803 bases with all forms failing; none found for []; largest q 202973 (a=659)
+     bases with T2 false covered by neither: [] (must be empty)
+control (A) with q of odd order prime to s: 685 of 685 not failing (all must be)
+FAMILIES PASSED

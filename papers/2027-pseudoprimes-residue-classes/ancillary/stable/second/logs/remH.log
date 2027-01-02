@@ -1,0 +1,5 @@
+remH a=2 6 mod 16 without condition (3): family lift satisfies the other two at 24 of 24 levels t*m; (3) holds: false
+remH a=3 26 mod 104 without condition (1): family lift satisfies the other two at 24 of 24 levels t*m; (3) holds: false
+remH a=2 0 mod 4 without condition (2): family lift satisfies the other two at 24 of 24 levels t*m; (3) holds: false
+elapsed 0.0s; failures 0
+ALL CHECKS PASSED

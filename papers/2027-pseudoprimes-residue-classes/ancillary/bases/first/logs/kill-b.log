@@ -1,0 +1,131 @@
+kill: failing classes (direct) with m <= 300; for each, every t <= max(30, 2 t_min): killed (no lift mod tm with (i)-(iii), direct) vs t_min | t
+  a=101: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=102: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=103: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=104: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=105: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=106: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=107: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=108: 1 failing classes, 30 (class, t) pairs, formula agrees in 30; t_min squarefree in 1; t_min = M0flat/m in 1; killing <=> M0flat/m | t in 30 pairs
+    a=108 74 mod 296: type A, t_min formula 3, least killing t 3, M0flat/m 3, killing <=> M0flat/m | t: true
+  a=109: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=110: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=111: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=112: 1 failing classes, 30 (class, t) pairs, formula agrees in 30; t_min squarefree in 1; t_min = M0flat/m in 1; killing <=> M0flat/m | t in 30 pairs
+    a=112 174 mod 232: type A, t_min formula 7, least killing t 7, M0flat/m 7, killing <=> M0flat/m | t: true
+  a=113: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=114: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=115: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=116: 15 failing classes, 478 (class, t) pairs, formula agrees in 478; t_min squarefree in 15; t_min = M0flat/m in 15; killing <=> M0flat/m | t in 478 pairs
+    a=116 8 mod 116: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=116 12 mod 116: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=116 32 mod 116: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+  a=117: 48 failing classes, 1440 (class, t) pairs, formula agrees in 1440; t_min squarefree in 48; t_min = M0flat/m in 12; killing <=> M0flat/m | t in 906 pairs
+    a=117 8 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 20 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 24 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 28 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 32 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+    a=117 44 mod 52: type B, t_min formula 2, least killing t 2, M0flat/m 54, killing <=> M0flat/m | t: false
+  a=118: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=119: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=120: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=121: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=122: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=123: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=124: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=125: 124 failing classes, 3720 (class, t) pairs, formula agrees in 3720; t_min squarefree in 124; t_min = M0flat/m in 124; killing <=> M0flat/m | t in 3720 pairs
+    a=125 8 mod 20: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=125 12 mod 20: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=125 22 mod 44: type A, t_min formula 5, least killing t 5, M0flat/m 5, killing <=> M0flat/m | t: true
+  a=126: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=127: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=128: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=129: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=130: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=131: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=132: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=133: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=134: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=135: 6 failing classes, 180 (class, t) pairs, formula agrees in 180; t_min squarefree in 6; t_min = M0flat/m in 6; killing <=> M0flat/m | t in 180 pairs
+    a=135 22 mod 264: type A, t_min formula 5, least killing t 5, M0flat/m 5, killing <=> M0flat/m | t: true
+    a=135 242 mod 264: type A, t_min formula 5, least killing t 5, M0flat/m 5, killing <=> M0flat/m | t: true
+    a=135 14 mod 280: type A, t_min formula 3, least killing t 3, M0flat/m 3, killing <=> M0flat/m | t: true
+  a=136: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=137: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=138: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=139: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=140: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=141: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=142: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=143: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=144: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=145: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=146: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=147: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=148: 18 failing classes, 540 (class, t) pairs, formula agrees in 540; t_min squarefree in 18; t_min = M0flat/m in 18; killing <=> M0flat/m | t in 540 pairs
+    a=148 8 mod 148: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=148 20 mod 148: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=148 24 mod 148: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+  a=149: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=150: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=151: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=152: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=153: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=154: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=155: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=156: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=157: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=158: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=159: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=160: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=161: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=162: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=163: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=164: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=165: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=166: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=167: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=168: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=169: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=170: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=171: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=172: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=173: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=174: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=175: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=176: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=177: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=178: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=179: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=180: 54 failing classes, 1620 (class, t) pairs, formula agrees in 1620; t_min squarefree in 54; t_min = M0flat/m in 54; killing <=> M0flat/m | t in 1620 pairs
+    a=180 8 mod 60: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=180 28 mod 60: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=180 32 mod 60: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+  a=181: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=182: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=183: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=184: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=185: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=186: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=187: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=188: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=189: 31 failing classes, 942 (class, t) pairs, formula agrees in 942; t_min squarefree in 31; t_min = M0flat/m in 31; killing <=> M0flat/m | t in 942 pairs
+    a=189 8 mod 84: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=189 32 mod 84: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+    a=189 40 mod 84: type B, t_min formula 2, least killing t 2, M0flat/m 2, killing <=> M0flat/m | t: true
+  a=190: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=191: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=192: 1 failing classes, 30 (class, t) pairs, formula agrees in 30; t_min squarefree in 1; t_min = M0flat/m in 1; killing <=> M0flat/m | t in 30 pairs
+    a=192 74 mod 296: type A, t_min formula 3, least killing t 3, M0flat/m 3, killing <=> M0flat/m | t: true
+  a=193: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=194: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=195: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=196: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=197: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=198: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=199: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+  a=200: 0 failing classes, 0 (class, t) pairs, formula agrees in 0; t_min squarefree in 0; t_min = M0flat/m in 0; killing <=> M0flat/m | t in 0 pairs
+kill totals: 299 failing classes, 9010 (class, t) pairs, Theorem 3 formula agrees in 9010; control M0flat/m in place of t_min agrees in 8476 pairs (t_min = M0flat/m in 263 classes)
+kill: distribution of t_min (value:classes): 2:264 3:8 5:22 6:2 7:1 21:1 29:1
+ALL CHECKS PASSED

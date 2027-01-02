@@ -1,0 +1,16 @@
+table 4.5  a=2 M=300: even classes 11325; (i)-(iii) exact 6724, with the bounded search 6724; (i)-(iii) and not (iii*) 0; (i),(iii*) and not (i)-(iii) 0; first: 
+table 4.5  a=3 M=300: even classes 11325; (i)-(iii) exact 7588, with the bounded search 7588; (i)-(iii) and not (iii*) 3; (i),(iii*) and not (i)-(iii) 0; first: 26 mod 104, 26 mod 208, 130 mod 208
+table 4.5  a=5 M=200: even classes 5050; (i)-(iii) exact 3896, with the bounded search 3896; (i)-(iii) and not (iii*) 51; (i),(iii*) and not (i)-(iii) 0; first: 8 mod 20, 12 mod 20, 22 mod 44, 8 mod 60, ...
+table 4.5  a=6 M=200: even classes 5050; (i)-(iii) exact 3507, with the bounded search 3507; (i)-(iii) and not (iii*) 0; (i),(iii*) and not (i)-(iii) 0; first: 
+table 4.5  a=7 M=300: even classes 11325; (i)-(iii) exact 7756, with the bounded search 7756; (i)-(iii) and not (iii*) 1; (i),(iii*) and not (i)-(iii) 0; first: 174 mod 232
+table 4.5  a=10 M=150: even classes 2850; (i)-(iii) exact 2042, with the bounded search 2042; (i)-(iii) and not (iii*) 0; (i),(iii*) and not (i)-(iii) 0; first: 
+table 4.5  a=11 M=150: even classes 2850; (i)-(iii) exact 1844, with the bounded search 1844; (i)-(iii) and not (iii*) 0; (i),(iii*) and not (i)-(iii) 0; first: 
+table 4.5  a=13 M=150: even classes 2850; (i)-(iii) exact 2412, with the bounded search 2412; (i)-(iii) and not (iii*) 6; (i),(iii*) and not (i)-(iii) 0; first: 8 mod 52, 20 mod 52, 24 mod 52, 28 mod 52, ...
+table 4.5  a=15 M=150: even classes 2850; (i)-(iii) exact 2065, with the bounded search 2065; (i)-(iii) and not (iii*) 0; (i),(iii*) and not (i)-(iii) 0; first: 
+table 4.5  a=18 M=200: even classes 5050; (i)-(iii) exact 3472, with the bounded search 3472; (i)-(iii) and not (iii*) 4; (i),(iii*) and not (i)-(iii) 0; first: 42 mod 112, 70 mod 112, 54 mod 144, 90 mod 144
+table 4.5  a=21 M=200: even classes 5050; (i)-(iii) exact 4497, with the bounded search 4497; (i)-(iii) and not (iii*) 6; (i),(iii*) and not (i)-(iii) 0; first: 8 mod 84, 32 mod 84, 40 mod 84, 44 mod 84, ...
+table 4.5  a=29 M=150: even classes 2850; (i)-(iii) exact 2218, with the bounded search 2218; (i)-(iii) and not (iii*) 14; (i),(iii*) and not (i)-(iii) 0; first: 8 mod 116, 12 mod 116, 32 mod 116, 40 mod 116, ...
+table 4.5  a=45 M=150: even classes 2850; (i)-(iii) exact 2561, with the bounded search 2561; (i)-(iii) and not (iii*) 5; (i),(iii*) and not (i)-(iii) 0; first: 8 mod 60, 28 mod 60, 32 mod 60, 52 mod 60, ...
+
+failures: 0 (0.2s)
+ALL CHECKS PASSED

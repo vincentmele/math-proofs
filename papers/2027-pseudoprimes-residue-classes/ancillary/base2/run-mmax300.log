@@ -1,0 +1,20 @@
+[1] a=2, 2<=m<=1000: 500499 classes, 439493 admissible (as printed), disagreements printed-vs-closed: 0
+[2] PW Table 6 (m<=26) reproduced from the conditions: true
+[3] table psps.txt: 1801533 entries (increasing: true), even: 0, failing 2^(n-1)=1 mod n: 0, divisible by 1093^2 or 3511^2: 300
+[3] entries lying in a class r mod m (2<=m<=300) that violates PW's conditions: 0 (must be 0)
+[3] control (must be > 0): (entry, m) pairs in Carmichael-incompatible classes: 74011, in 49 distinct classes
+[3] control (must be > 0): (entry, m) pairs violating the lambda form of (i): 71611, in 15 distinct classes
+[3] control (must be 5): fake entries in excluded classes flagged: 5
+[4] admissible classes r mod m (m<=300) with g=(r,m) odd: 32885; containing a squarefree table entry: 32885; not: 0
+[5] named even numbers: 31; base-2 pseudoprimes: 31; in admissible classes for every m<=300: 31; control n+2 fails: 31
+[6] a=2, 2<=m<=300: excluded 5540; admissible: coprime 27397, g>1 and Carmichael compatible 5439, g odd >1 and incompatible 49, g even 6724
+[6] admissible classes with g odd > 1 whose class a' mod q has no integer = 1 or 11 mod 12 (need the auxiliary prime): 294
+[7] witness 2139 = 3*31*23: l_2(3,31,23) = 2,5,11; lcm 110; gcd(M, lcm) = 1; M mod 36 = 15
+[7] target: t = 9 mod 110 (square: true), t = 1 mod 12 (square mod 4 and mod 3: true)
+[7] least p = 7 mod 12, p != 1 mod 9, 3 not dividing l_a(p): a=2:p=31(l=5) a=3:p=67(l=22) a=4:p=31(l=5) a=5:p=67(l=22) a=6:p=7(l=2) a=7:p=223(l=37) a=8:p=7(l=1) a=9:p=67(l=11) a=10:p=79(l=13) a=11:p=43(l=7) a=12:p=79(l=26) a=13:p=7(l=2) a=14:p=67(l=11) a=15:p=7(l=1) a=16:p=31(l=5) a=17:p=79(l=26) a=18:p=79(l=13) a=19:p=151(l=5) a=20:p=7(l=2) a=21:p=43(l=7) a=22:p=7(l=1) a=23:p=31(l=10) a=24:p=67(l=11) a=25:p=67(l=11) a=26:p=151(l=50) a=27:p=7(l=2) a=28:p=151(l=50) a=29:p=7(l=1) a=30:p=31(l=2) a=31:p=103(l=34) a=32:p=31(l=1) a=33:p=31(l=5) a=34:p=7(l=2) a=35:p=31(l=5) a=36:p=7(l=1) a=37:p=103(l=34) a=38:p=79(l=13) a=39:p=31(l=5) a=40:p=67(l=11)
+[7] a=3: primes p = 7 mod 12 below 1e5: 2410; with l_3(p) odd: 0 (must be 0)
+[7] l_2(89) = 11, 89 mod 12 = 5; l_2(31) = 5
+[7] control: M = 93 for 15 mod 36: t = 11 mod 12, square: false (must be false); 93 mod 36 = 21
+[8] a=2, m<=300: odd classes g>1 needing the auxiliary prime: 294 (two primes: 191); after Step 1' admissible and mod-12 condition met: 294
+[8] of these, Carmichael-incompatible: 35; fixed by Step 1': 35
+[8] control: the same primes used as Korselt-type primes (p-1 | n-1) fix 205 of all, and 0 of the incompatible ones (must be 0)

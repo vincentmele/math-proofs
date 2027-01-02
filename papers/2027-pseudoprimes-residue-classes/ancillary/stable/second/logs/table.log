@@ -1,0 +1,15 @@
+table a=2 M=300: even 11325 (269: 11325), (i)-(iii) 6724 (6724), not iii* 0 (0) []; exact (iii) vs bounded j<4096: 0 differ
+table a=3 M=300: even 11325 (269: 11325), (i)-(iii) 7588 (7588), not iii* 3 (3) [26 mod 104 26 mod 208 130 mod 208]; exact (iii) vs bounded j<4096: 0 differ
+table a=5 M=200: even 5050 (269: 5050), (i)-(iii) 3896 (3896), not iii* 51 (51) [8 mod 20 12 mod 20 22 mod 44 8 mod 60]; exact (iii) vs bounded j<4096: 0 differ
+table a=7 M=300: even 11325 (269: 11325), (i)-(iii) 7756 (7756), not iii* 1 (1) [174 mod 232]; exact (iii) vs bounded j<4096: 0 differ
+table a=13 M=150: even 2850 (269: 2850), (i)-(iii) 2412 (2412), not iii* 6 (6) [8 mod 52 20 mod 52 24 mod 52 28 mod 52]; exact (iii) vs bounded j<4096: 0 differ
+table a=18 M=200: even 5050 (269: 5050), (i)-(iii) 3472 (3472), not iii* 4 (4) [42 mod 112 70 mod 112 54 mod 144 90 mod 144]; exact (iii) vs bounded j<4096: 0 differ
+table a=21 M=200: even 5050 (269: 5050), (i)-(iii) 4497 (4497), not iii* 6 (6) [8 mod 84 32 mod 84 40 mod 84 44 mod 84]; exact (iii) vs bounded j<4096: 0 differ
+table a=29 M=150: even 2850 (269: 2850), (i)-(iii) 2218 (2218), not iii* 14 (14) [8 mod 116 12 mod 116 32 mod 116 40 mod 116]; exact (iii) vs bounded j<4096: 0 differ
+table a=45 M=150: even 2850 (269: 2850), (i)-(iii) 2561 (2561), not iii* 5 (5) [8 mod 60 28 mod 60 32 mod 60 52 mod 60]; exact (iii) vs bounded j<4096: 0 differ
+table a=6 M=200: even 5050 (269: 5050), (i)-(iii) 3507 (3507), not iii* 0 (0) []; exact (iii) vs bounded j<4096: 0 differ
+table a=10 M=150: even 2850 (269: 2850), (i)-(iii) 2042 (2042), not iii* 0 (0) []; exact (iii) vs bounded j<4096: 0 differ
+table a=11 M=150: even 2850 (269: 2850), (i)-(iii) 1844 (1844), not iii* 0 (0) []; exact (iii) vs bounded j<4096: 0 differ
+table a=15 M=150: even 2850 (269: 2850), (i)-(iii) 2065 (2065), not iii* 0 (0) []; exact (iii) vs bounded j<4096: 0 differ
+elapsed 0.3s; failures 0
+ALL CHECKS PASSED

@@ -1,0 +1,6 @@
+mulmod: 200000 triples, 98894 with product >= 2^64: ok
+order vs naive: 106811 pairs
+crt vs brute: 20000 systems
+Lemma 2.2 period 4a: a<=200, odd n<=20000: ok; control period 2a fails for 100 of 199 bases
+chi(own) = Jacobi for a<=1000, odd n<=4000; conductor exactly f for a<=1000
+SELFTEST PASSED

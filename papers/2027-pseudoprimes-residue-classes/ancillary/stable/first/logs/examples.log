@@ -1,0 +1,49 @@
+example a=3 26 mod 104: (iii*) false; M0# = 312 = 3 m; M0flat = 3 m; lcm(m, 2a^2(a-1)) = 9 m; least killing t = 3
+    26 mod 312: (i)=false (ii)=true (iii)=true
+    130 mod 312: (i)=true (ii)=true (iii)=false
+    234 mod 312: (i)=false (ii)=true (iii)=true
+example a=5 8 mod 20: (iii*) false; M0# = 40 = 2 m; M0flat = 2 m; lcm(m, 2a^2(a-1)) = 10 m; least killing t = 2
+    8 mod 40: (i)=false (ii)=true (iii)=true
+    28 mod 40: (i)=true (ii)=true (iii)=false
+example a=5 12 mod 20: (iii*) false; M0# = 40 = 2 m; M0flat = 2 m; lcm(m, 2a^2(a-1)) = 10 m; least killing t = 2
+    12 mod 40: (i)=true (ii)=true (iii)=false
+    32 mod 40: (i)=false (ii)=true (iii)=true
+example a=13 8 mod 52: (iii*) false; M0# = 104 = 2 m; M0flat = 2 m; lcm(m, 2a^2(a-1)) = 78 m; least killing t = 2
+    8 mod 104: (i)=false (ii)=true (iii)=true
+    60 mod 104: (i)=true (ii)=true (iii)=false
+example a=7 174 mod 232: (iii*) false; M0# = 1624 = 7 m; M0flat = 7 m; lcm(m, 2a^2(a-1)) = 147 m; least killing t = 7
+    174 mod 1624: (i)=false (ii)=true (iii)=true
+    406 mod 1624: (i)=false (ii)=true (iii)=true
+    638 mod 1624: (i)=true (ii)=true (iii)=false
+    870 mod 1624: (i)=false (ii)=true (iii)=false
+    1102 mod 1624: (i)=false (ii)=true (iii)=true
+    1334 mod 1624: (i)=false (ii)=true (iii)=false
+    1566 mod 1624: (i)=false (ii)=true (iii)=true
+example a=18 54 mod 144: (iii*) false; M0# = 432 = 3 m; M0flat = 3 m; lcm(m, 2a^2(a-1)) = 153 m; least killing t = 3
+    54 mod 432: (i)=true (ii)=false (iii)=true
+    198 mod 432: (i)=true (ii)=true (iii)=false
+    342 mod 432: (i)=true (ii)=true (iii)=false
+example a=18 42 mod 112: (iii*) false; M0# = 336 = 3 m; M0flat = 3 m; lcm(m, 2a^2(a-1)) = 1377 m; least killing t = 3
+    42 mod 336: (i)=false (ii)=true (iii)=true
+    154 mod 336: (i)=true (ii)=true (iii)=false
+    266 mod 336: (i)=false (ii)=true (iii)=false
+example a=21 8 mod 84: (iii*) false; M0# = 168 = 2 m; M0flat = 2 m; lcm(m, 2a^2(a-1)) = 210 m; least killing t = 2
+    8 mod 168: (i)=false (ii)=true (iii)=true
+    92 mod 168: (i)=true (ii)=true (iii)=false
+example a=5 248 mod 620: (iii*) false; M0# = 3720 = 6 m; M0flat = 2 m; lcm(m, 2a^2(a-1)) = 10 m; least killing t = 2
+    248 mod 1240: (i)=false (ii)=true (iii)=true
+    868 mod 1240: (i)=true (ii)=true (iii)=false
+example a=117 8 mod 52: (iii*) false; M0# = 2808 = 54 m; M0flat = 54 m; lcm(m, 2a^2(a-1)) = 61074 m; least killing t = 2
+    8 mod 104: (i)=false (ii)=true (iii)=true
+    60 mod 104: (i)=true (ii)=true (iii)=false
+example a=33 74 mod 814: (iii*) false; M0# = 234432 = 288 m; M0flat = 96 m; lcm(m, 2a^2(a-1)) = 3168 m; least killing t = 3
+    74 mod 2442: (i)=false (ii)=true (iii)=true
+    888 mod 2442: (i)=false (ii)=true (iii)=true
+    1702 mod 2442: (i)=true (ii)=true (iii)=false
+positive control a=3 26 mod 52: (iii*) true; good lift mod M0# = 156: true (130)
+positive control a=5 4 mod 20: (iii*) true; good lift mod M0# = 40: true (4)
+positive control a=13 4 mod 52: (iii*) true; good lift mod M0# = 104: true (4)
+positive control a=2 0 mod 2: (iii*) true; good lift mod M0# = 4: true (2)
+
+failures: 0 (0.0s)
+ALL CHECKS PASSED

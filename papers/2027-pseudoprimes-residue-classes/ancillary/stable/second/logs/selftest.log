@@ -1,0 +1,20 @@
+mulmod: 200000 triples, 190031 with (a mod m)(b mod m) > 2^64
+jacobi: 200000 pairs vs big.Jacobi
+ord: 17106 (a, n) vs naive
+crt: 100000 systems
+Lemma 2.2 a=2: period 4a and sqf: 0 mismatches; control period 2a: 7500 mismatches
+Lemma 2.2 a=3: period 4a and sqf: 0 mismatches; control period 2a: 5000 mismatches
+Lemma 2.2 a=5: period 4a and sqf: 0 mismatches; control period 2a: 0 mismatches
+Lemma 2.2 a=6: period 4a and sqf: 0 mismatches; control period 2a: 5000 mismatches
+Lemma 2.2 a=7: period 4a and sqf: 0 mismatches; control period 2a: 6426 mismatches
+Lemma 2.2 a=10: period 4a and sqf: 0 mismatches; control period 2a: 6000 mismatches
+Lemma 2.2 a=12: period 4a and sqf: 0 mismatches; control period 2a: 0 mismatches
+Lemma 2.2 a=13: period 4a and sqf: 0 mismatches; control period 2a: 0 mismatches
+Lemma 2.2 a=18: period 4a and sqf: 0 mismatches; control period 2a: 4996 mismatches
+Lemma 2.2 a=19: period 4a and sqf: 0 mismatches; control period 2a: 7101 mismatches
+Lemma 2.2 a=20: period 4a and sqf: 0 mismatches; control period 2a: 0 mismatches
+Lemma 2.2 a=27: period 4a and sqf: 0 mismatches; control period 2a: 4996 mismatches
+Lemma 2.2 a=33: period 4a and sqf: 0 mismatches; control period 2a: 0 mismatches
+Lemma 2.2 a=117: period 4a and sqf: 0 mismatches; control period 2a: 0 mismatches
+elapsed 0.3s; failures 0
+ALL CHECKS PASSED

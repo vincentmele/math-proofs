@@ -1,0 +1,17 @@
+a=2 (iii) control: the procedure with w = 1 only disagrees with the bounded search on 0 classes [must be > 0 where a free prime matters]
+a=2 (iii) cross-check, classes r mod M with gcd even, M <= 400: 20100 classes; exact true 19238 (witness built and verified: 19238); bounded search (j < 256) true 19238; bounded true & exact false: 0; exact true & bounded false: 0
+a=3 (iii) control: the procedure with w = 1 only disagrees with the bounded search on 0 classes [must be > 0 where a free prime matters]
+a=3 (iii) cross-check, classes r mod M with gcd even, M <= 400: 20100 classes; exact true 19688 (witness built and verified: 19688); bounded search (j < 256) true 19688; bounded true & exact false: 0; exact true & bounded false: 0
+a=5 (iii) control: the procedure with w = 1 only disagrees with the bounded search on 1118 classes [must be > 0 where a free prime matters]
+a=5 (iii) cross-check, classes r mod M with gcd even, M <= 400: 20100 classes; exact true 19504 (witness built and verified: 19504); bounded search (j < 256) true 19504; bounded true & exact false: 0; exact true & bounded false: 0
+a=7 (iii) control: the procedure with w = 1 only disagrees with the bounded search on 0 classes [must be > 0 where a free prime matters]
+a=7 (iii) cross-check, classes r mod M with gcd even, M <= 400: 20100 classes; exact true 19884 (witness built and verified: 19884); bounded search (j < 256) true 19884; bounded true & exact false: 0; exact true & bounded false: 0
+a=13 (iii) control: the procedure with w = 1 only disagrees with the bounded search on 516 classes [must be > 0 where a free prime matters]
+a=13 (iii) cross-check, classes r mod M with gcd even, M <= 400: 20100 classes; exact true 19890 (witness built and verified: 19890); bounded search (j < 256) true 19890; bounded true & exact false: 0; exact true & bounded false: 0
+a=18 (iii) control: the procedure with w = 1 only disagrees with the bounded search on 646 classes [must be > 0 where a free prime matters]
+a=18 (iii) cross-check, classes r mod M with gcd even, M <= 400: 20100 classes; exact true 19884 (witness built and verified: 19884); bounded search (j < 256) true 19884; bounded true & exact false: 0; exact true & bounded false: 0
+a=21 (iii) control: the procedure with w = 1 only disagrees with the bounded search on 228 classes [must be > 0 where a free prime matters]
+a=21 (iii) cross-check, classes r mod M with gcd even, M <= 400: 20100 classes; exact true 20010 (witness built and verified: 20010); bounded search (j < 256) true 20010; bounded true & exact false: 0; exact true & bounded false: 0
+
+failures: 0 (0.2s)
+ALL CHECKS PASSED

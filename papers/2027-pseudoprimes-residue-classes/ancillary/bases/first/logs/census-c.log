@@ -1,0 +1,15 @@
+census: all even classes r mod m (m even <= 3200, r even in [0, m)), bases [6 10 11 15 19 22 23 26 34 35]
+  a | pred | classes | (i)-(iii) | (iii*) | failing (A/B) | min m | first failing | dis iii | dis star | ctl noRoom | ctl noL | bounded miss/tested
+  6 | PW-false | 1280800 | 895016 | 894922 | 94 (94/0) | 304 | 38 mod 304, 114 mod 304, 38 mod 608, 114 mod 608 | 0 | 0 | 0 | 94 | 0/1289
+  10 | PW-false | 1280800 | 906094 | 906044 | 50 (50/0) | 496 | 62 mod 496, 434 mod 496, 82 mod 656, 574 mod 656 | 0 | 0 | 0 | 50 | 0/1300
+  11 | PW-false | 1280800 | 827991 | 827990 | 1 (1/0) | 3176 | 794 mod 3176 | 0 | 0 | 0 | 1 | 0/1184
+  15 | PW-false | 1280800 | 922898 | 922732 | 166 (166/0) | 264 | 22 mod 264, 242 mod 264, 366 mod 488, 22 mod 528 | 0 | 0 | 0 | 166 | 0/1318
+  19 | PW-false | 1280800 | 874829 | 874828 | 1 (1/0) | 1832 | 458 mod 1832 | 0 | 0 | 0 | 1 | 0/1249
+  22 | PW-false | 1280800 | 891832 | 891826 | 6 (6/0) | 1072 | 134 mod 1072, 402 mod 1072, 134 mod 2144, 402 mod 2144 | 0 | 0 | 0 | 6 | 0/1271
+  23 | PW-false | 1280800 | 801154 | 801153 | 1 (1/0) | 2216 | 1662 mod 2216 | 0 | 0 | 0 | 1 | 0/1140
+  26 | PW-false | 1280800 | 823699 | 823693 | 6 (6/0) | 1264 | 158 mod 1264, 1106 mod 1264, 158 mod 2528, 1106 mod 2528 | 0 | 0 | 0 | 6 | 0/1170
+  34 | PW-false | 1280800 | 874795 | 874791 | 4 (4/0) | 1648 | 618 mod 1648, 1030 mod 1648, 822 mod 2192, 1370 mod 2192 | 0 | 0 | 0 | 4 | 0/1248
+  35 | PW-false | 1280800 | 837050 | 837039 | 11 (11/0) | 1720 | 946 mod 1720, 1118 mod 1720, 1462 mod 1720, 1634 mod 1720 | 0 | 0 | 0 | 11 | 0/1188
+census totals: 12808000 classes, 8655358 with (i)-(iii), 340 failing; disagreements criterion/direct: (iii) 0, (iii*) 0; controls (disagreements with direct (iii*)): no-room 0, L->Q 340, character ignored 41142; bounded search (j<1024) missed 0 of 12357 exact positives
+  (no base here has S_- nonempty, so the no-room control cannot differ; not applicable)
+ALL CHECKS PASSED

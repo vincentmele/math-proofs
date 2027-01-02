@@ -1,0 +1,35 @@
+survey a=3, even m <= 1000 (0.2s): 125250 classes with g even; disagreements of (iii*) with 'some lift mod M satisfies (i)-(iii)': M = M0#: 0, M = M0flat: 0, M = lcm(m, 2a^2(a-1)) (m <= 500, 31375 classes): 0
+    26 classes with (i)-(iii) and not (iii*): least killing t = M0#/m for 25, t | M0#/m for 26; t < M0#/m: 218 mod 872 (t=3, M0#/m=27)
+    least killing t = M0flat/m for 26 of 26, t | M0flat/m for 26; t < M0flat/m: 
+    killing moduli t m (t <= min(3 M0flat/m, 300)) vs multiples of M0flat: 234 (class, t) pairs, 0 where they differ
+survey a=5, even m <= 1000 (0.2s): 125250 classes with g even; disagreements of (iii*) with 'some lift mod M satisfies (i)-(iii)': M = M0#: 0, M = M0flat: 0, M = lcm(m, 2a^2(a-1)) (m <= 500, 31375 classes): 0
+    1288 classes with (i)-(iii) and not (iii*): least killing t = M0#/m for 1276, t | M0#/m for 1288; t < M0#/m: 152 mod 380 (t=2, M0#/m=18); 228 mod 380 (t=2, M0#/m=18); 202 mod 404 (t=5, M0#/m=25); 262 mod 524 (t=5, M0#/m=65); 302 mod 604 (t=5, M0#/m=75); 248 mod 620 (t=2, M0#/m=6); ... (12 in all)
+    least killing t = M0flat/m for 1288 of 1288, t | M0flat/m for 1288; t < M0flat/m: 
+    killing moduli t m (t <= min(3 M0flat/m, 300)) vs multiples of M0flat: 9366 (class, t) pairs, 0 where they differ
+survey a=7, even m <= 1000 (0.2s): 125250 classes with g even; disagreements of (iii*) with 'some lift mod M satisfies (i)-(iii)': M = M0#: 0, M = M0flat: 0, M = lcm(m, 2a^2(a-1)) (m <= 500, 31375 classes): 0
+    10 classes with (i)-(iii) and not (iii*): least killing t = M0#/m for 10, t | M0#/m for 10; t < M0#/m: 
+    least killing t = M0flat/m for 10 of 10, t | M0flat/m for 10; t < M0flat/m: 
+    killing moduli t m (t <= min(3 M0flat/m, 300)) vs multiples of M0flat: 210 (class, t) pairs, 0 where they differ
+survey a=13, even m <= 1000 (0.4s): 125250 classes with g even; disagreements of (iii*) with 'some lift mod M satisfies (i)-(iii)': M = M0#: 0, M = M0flat: 0, M = lcm(m, 2a^2(a-1)) (m <= 500, 31375 classes): 0
+    567 classes with (i)-(iii) and not (iii*): least killing t = M0#/m for 563, t | M0#/m for 567; t < M0#/m: 158 mod 316 (t=13, M0#/m=39); 262 mod 524 (t=13, M0#/m=65); 158 mod 632 (t=13, M0#/m=39); 474 mod 632 (t=13, M0#/m=39)
+    least killing t = M0flat/m for 567 of 567, t | M0flat/m for 567; t < M0flat/m: 
+    killing moduli t m (t <= min(3 M0flat/m, 300)) vs multiples of M0flat: 3897 (class, t) pairs, 0 where they differ
+survey a=18, even m <= 700 (0.1s): 61425 classes with g even; disagreements of (iii*) with 'some lift mod M satisfies (i)-(iii)': M = M0#: 0, M = M0flat: 0, M = lcm(m, 2a^2(a-1)) (m <= 350, 15400 classes): 0
+    38 classes with (i)-(iii) and not (iii*): least killing t = M0#/m for 36, t | M0#/m for 38; t < M0#/m: 186 mod 496 (t=3, M0#/m=15); 310 mod 496 (t=3, M0#/m=15)
+    least killing t = M0flat/m for 38 of 38, t | M0flat/m for 38; t < M0flat/m: 
+    killing moduli t m (t <= min(3 M0flat/m, 300)) vs multiples of M0flat: 342 (class, t) pairs, 0 where they differ
+survey a=21, even m <= 700 (0.3s): 61425 classes with g even; disagreements of (iii*) with 'some lift mod M satisfies (i)-(iii)': M = M0#: 0, M = M0flat: 0, M = lcm(m, 2a^2(a-1)) (m <= 350, 15400 classes): 0
+    111 classes with (i)-(iii) and not (iii*): least killing t = M0#/m for 110, t | M0#/m for 111; t < M0#/m: 254 mod 508 (t=21, M0#/m=63)
+    least killing t = M0flat/m for 111 of 111, t | M0flat/m for 111; t < M0flat/m: 
+    killing moduli t m (t <= min(3 M0flat/m, 300)) vs multiples of M0flat: 774 (class, t) pairs, 0 where they differ
+survey a=29, even m <= 600 (0.2s): 45150 classes with g even; disagreements of (iii*) with 'some lift mod M satisfies (i)-(iii)': M = M0#: 0, M = M0flat: 0, M = lcm(m, 2a^2(a-1)) (m <= 300, 11325 classes): 0
+    101 classes with (i)-(iii) and not (iii*): least killing t = M0#/m for 101, t | M0#/m for 101; t < M0#/m: 
+    least killing t = M0flat/m for 101 of 101, t | M0flat/m for 101; t < M0flat/m: 
+    killing moduli t m (t <= min(3 M0flat/m, 300)) vs multiples of M0flat: 849 (class, t) pairs, 0 where they differ
+survey a=45, even m <= 600 (0.3s): 45150 classes with g even; disagreements of (iii*) with 'some lift mod M satisfies (i)-(iii)': M = M0#: 0, M = M0flat: 0, M = lcm(m, 2a^2(a-1)) (m <= 300, 11325 classes): 0
+    142 classes with (i)-(iii) and not (iii*): least killing t = M0#/m for 142, t | M0#/m for 142; t < M0#/m: 
+    least killing t = M0flat/m for 142 of 142, t | M0flat/m for 142; t < M0flat/m: 
+    killing moduli t m (t <= min(3 M0flat/m, 300)) vs multiples of M0flat: 1212 (class, t) pairs, 0 where they differ
+
+failures: 0 (1.8s)
+ALL CHECKS PASSED

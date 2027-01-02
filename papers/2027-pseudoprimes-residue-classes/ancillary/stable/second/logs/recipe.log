@@ -1,0 +1,15 @@
+recipe a=2: 1078 even classes with (3), m <= 120; 1078 (lift, witness) pairs at M0flat: Def. 4.1 holds for 1078; CONTROL Step 5 skipped: 17 fail
+recipe a=3: 1216 even classes with (3), m <= 120; 6540 (lift, witness) pairs at M0flat: Def. 4.1 holds for 6540; CONTROL Step 5 skipped: 45 fail
+recipe a=5: 1384 even classes with (3), m <= 120; 28866 (lift, witness) pairs at M0flat: Def. 4.1 holds for 28866; CONTROL Step 5 skipped: 134 fail
+recipe a=7: 1245 even classes with (3), m <= 120; 48086 (lift, witness) pairs at M0flat: Def. 4.1 holds for 48086; CONTROL Step 5 skipped: 252 fail
+recipe a=12: 1523 even classes with (3), m <= 120; 12974 (lift, witness) pairs at M0flat: Def. 4.1 holds for 12974; CONTROL Step 5 skipped: 59 fail
+recipe a=13: 1524 even classes with (3), m <= 120; 92109 (lift, witness) pairs at M0flat: Def. 4.1 holds for 92109; CONTROL Step 5 skipped: 228 fail
+recipe a=18: 1259 even classes with (3), m <= 120; 21642 (lift, witness) pairs at M0flat: Def. 4.1 holds for 21642; CONTROL Step 5 skipped: 96 fail
+recipe a=20: 1388 even classes with (3), m <= 120; 28927 (lift, witness) pairs at M0flat: Def. 4.1 holds for 28927; CONTROL Step 5 skipped: 86 fail
+recipe a=21: 1629 even classes with (3), m <= 120; 84164 (lift, witness) pairs at M0flat: Def. 4.1 holds for 84164; CONTROL Step 5 skipped: 122 fail
+recipe a=27: 1233 even classes with (3), m <= 120; 52588 (lift, witness) pairs at M0flat: Def. 4.1 holds for 52588; CONTROL Step 5 skipped: 428 fail
+recipe a=33: 1653 even classes with (3), m <= 120; 101620 (lift, witness) pairs at M0flat: Def. 4.1 holds for 101620; CONTROL Step 5 skipped: 92 fail
+recipe a=45: 1626 even classes with (3), m <= 120; 76537 (lift, witness) pairs at M0flat: Def. 4.1 holds for 76537; CONTROL Step 5 skipped: 229 fail
+recipe a=117: 1542 even classes with (3), m <= 120; 95032 (lift, witness) pairs at M0flat: Def. 4.1 holds for 95032; CONTROL Step 5 skipped: 228 fail
+elapsed 4.7s; failures 0
+ALL CHECKS PASSED

@@ -1,0 +1,125 @@
+# check.sh: Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+## 1. files compiled on their own (the build uses derived modules of the same names, build/)
+== PWStable.lean: exit 0, errors 0, sorry warnings 0 (expected: ok)
+   'PW.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_lift_3_26_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_target_3_26_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_stable_3_26_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_not_stable_2_15_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_not_stable_2_0_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_stable_2_0_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_pw_3_26_104' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.not_target_3_26_104' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_not_stable_3_26_104' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.theoremA_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_stable_2_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PWBases.lean: exit 0, errors 0, sorry warnings 0 (expected: ok)
+   'PW.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.printedFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.sqfPartSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.lemmaN' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.onlyIf' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.ifDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.exists_prime_ell_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_BaseCondition_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_BaseCondition_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_failing_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_failing_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_pwTrue_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_not_pwTrue_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_BaseCondition_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.printedFailsBothForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+== exist/PWExistR1.lean: exit 0, errors 0, sorry warnings 0 (expected: ok)
+   'PW.lemma78Trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_RStar_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_not_RStar_12_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+== exist/PWExist2a.lean: exit 0, errors 0, sorry warnings 0 (expected: ok)
+   'PW2a.theorem17Covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.corollaryOddCovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.lemmaZPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.lemmaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.lemma79Prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.control_341' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.control_OddCovered_2' depends on axioms: [propext]
+   'PW2a.control_not_OddCovered_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.control_not_OddCovered_144' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.control_hyp_2_15_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.control_fail_15_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.control_ZPlus_k_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW2a.control_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+== exist/PWExist2bProp74.lean: exit 0, errors 0, sorry warnings 0 (expected: ok)
+   'PW.prop74' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.prop74Even' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_seed_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_not_seed_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_even_obstruction' depends on axioms: [propext]
+   'PW.control_hyp_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+== exist/PWExist2b78.lean: exit 0, errors 0, sorry warnings 0 (expected: ok)
+   'PW.lemma78' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.lemma78_fwd' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.lemma78_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_RStarChi_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_not_RStarChi_chi4' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'PW.control_chi4_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+## 2. must-fail controls
+== every-base/checks/Check5b_MUSTFAIL.lean: exit 1, errors 1, sorry warnings 0 (expected: reject)
+   every-base/checks/Check5b_MUSTFAIL.lean:15:0: error: SAME_TYPE_FAILED PomeranceWagstaffBases.power_residue_primes PomeranceWagstaffBases.kummer_cyclotomic_automorphism
+== every-base/checks/Control5b_MUSTFAIL.lean: exit 1, errors 3, sorry warnings 0 (expected: reject)
+   every-base/checks/Control5b_MUSTFAIL.lean:15:2: error: Type mismatch
+   every-base/checks/Control5b_MUSTFAIL.lean:25:74: error: Tactic `assumption` failed
+== every-base/checks/MustFail_residues_no_R2.lean: exit 1, errors 1, sorry warnings 0 (expected: reject)
+   every-base/checks/MustFail_residues_no_R2.lean:27:95: error: Function expected at
+== every-base/checks/MustFail_odd_no_parity.lean: exit 1, errors 1, sorry warnings 0 (expected: reject)
+   every-base/checks/MustFail_odd_no_parity.lean:16:31: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+== every-base/checks/MustFail_even_no_IIIstar.lean: exit 1, errors 1, sorry warnings 0 (expected: reject)
+   every-base/checks/MustFail_even_no_IIIstar.lean:16:34: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+## 3. the sixteen statement files (sorry in place of the proof)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_bases_criterion.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_characterization.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_counts_of_inputs.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_even_classes_count.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_kummer_cyclotomic_automorphism.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_kummer_cyclotomic_degree.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_multipliers_with_character.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_necessity.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_odd_classes_count.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_power_residue_primes.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_power_residue_primes_of_frobenius.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_pw_conjecture_bases.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_residues_with_character.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_seeds_every_modulus.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_stable_conditions.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+== every-base/statements/Theorems/Thm_PomeranceWagstaffBases_stable_form.lean: exit 0, errors 0, sorry warnings 1 (expected: sorry)
+## 4. copy checks
+OK      PWDisproof.lean: its first 167 lines are PWStatement.lean
+OK      PWStable.lean: its first 116 lines are PWStableStatement.lean
+OK      PWBases.lean: its first 187 lines are PWBasesStatement.lean
+OK      exist/PWExist2a.lean: repeats the 143 lines of exist/PWExist2aStatement.lean after its imports
+OK      exist/PWExist2bProp74.lean: repeats the 55 lines of exist/PWExist2bStatement.lean after its imports
+OK      exist/PWExist2b78.lean: repeats the 53 lines of exist/PWExist2bStatement78.lean after its imports
+OK      exist/PWExist3.lean: repeats the 203 lines of exist/PWExist3Statement.lean after its imports
+OK      exist/PWExist4.lean: repeats the 136 lines of exist/PWExist4Statement.lean after its imports
+OK      every-base/Head_bases_criterion.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_bases_criterion.lean
+OK      every-base/Head_characterization.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_characterization.lean
+OK      every-base/Head_counts_of_inputs.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_counts_of_inputs.lean
+OK      every-base/Head_even_classes_count.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_even_classes_count.lean
+OK      every-base/Head_multipliers_with_character.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_multipliers_with_character.lean
+OK      every-base/Head_necessity.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_necessity.lean
+OK      every-base/Head_odd_classes_count.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_odd_classes_count.lean
+OK      every-base/Head_pw_conjecture_bases.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_pw_conjecture_bases.lean
+OK      every-base/Head_residues_with_character.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_residues_with_character.lean
+OK      every-base/Head_seeds_every_modulus.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_seeds_every_modulus.lean
+OK      every-base/Head_stable_conditions.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_stable_conditions.lean
+OK      every-base/Head_stable_form.lean: the statement of every-base/statements/Theorems/Thm_PomeranceWagstaffBases_stable_form.lean
+OK      every-base/PWChebDegree.lean: the statement of kummer_cyclotomic_degree
+OK      every-base/PWChebAuto.lean: the statement of kummer_cyclotomic_automorphism
+OK      every-base/PWChebFrob.lean: the statement of power_residue_primes_of_frobenius
+OK      every-base/PWChebMain.lean: the statement of power_residue_primes
+## 5. derived modules
+OK      build/PWExist2bProp74.lean = derive.py output
+OK      build/PWExist2b78.lean = derive.py output
+OK      build/PWExist2a.lean = derive.py output
+OK      build/PWBases.lean = derive.py output
+OK      build/PWStable.lean = derive.py output
+OK      build/PWExistR1.lean = derive.py output
+ALL LEAN CHECKS PASSED

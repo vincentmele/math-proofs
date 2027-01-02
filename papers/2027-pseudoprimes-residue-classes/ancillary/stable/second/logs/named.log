@@ -1,0 +1,22 @@
+named a=3 26 mod 104: PW(r mod m)=true (3)=false M0flat/m=3 M0/m=9 least killing t<=60: 3 (killing t: [3 6 9 12 15 18 21 24]...) good lift at M0flat: false (-1)
+    26 mod 312: (i)=false (ii)=true (iii)=true; 130 mod 312: (i)=true (ii)=true (iii)=false; 234 mod 312: (i)=false (ii)=true (iii)=true
+named a=5 8 mod 20: PW(r mod m)=true (3)=false M0flat/m=2 M0/m=10 least killing t<=60: 2 (killing t: [2 4 6 8 10 12 14 16]...) good lift at M0flat: false (-1)
+    8 mod 40: (i)=false (ii)=true (iii)=true; 28 mod 40: (i)=true (ii)=true (iii)=false
+named a=5 12 mod 20: PW(r mod m)=true (3)=false M0flat/m=2 M0/m=10 least killing t<=60: 2 (killing t: [2 4 6 8 10 12 14 16]...) good lift at M0flat: false (-1)
+    12 mod 40: (i)=true (ii)=true (iii)=false; 32 mod 40: (i)=false (ii)=true (iii)=true
+named a=13 8 mod 52: PW(r mod m)=true (3)=false M0flat/m=2 M0/m=78 least killing t<=60: 2 (killing t: [2 4 6 8 10 12 14 16]...) good lift at M0flat: false (-1)
+    8 mod 104: (i)=false (ii)=true (iii)=true; 60 mod 104: (i)=true (ii)=true (iii)=false
+named a=7 174 mod 232: PW(r mod m)=true (3)=false M0flat/m=7 M0/m=147 least killing t<=60: 7 (killing t: [7 14 21 28 35 42 49 56]...) good lift at M0flat: false (-1)
+    174 mod 1624: (i)=false (ii)=true (iii)=true; 406 mod 1624: (i)=false (ii)=true (iii)=true; 638 mod 1624: (i)=true (ii)=true (iii)=false; 870 mod 1624: (i)=false (ii)=true (iii)=false; 1102 mod 1624: (i)=false (ii)=true (iii)=true; 1334 mod 1624: (i)=false (ii)=true (iii)=false; 1566 mod 1624: (i)=false (ii)=true (iii)=true
+named a=117 8 mod 52: PW(r mod m)=true (3)=false M0flat/m=54 M0/m=61074 least killing t<=60: 2 (killing t: [2 4 6 8 10 12 14 16]...) good lift at M0flat: false (-1)
+    8 mod 104: (i)=false (ii)=true (iii)=true; 60 mod 104: (i)=true (ii)=true (iii)=false
+named a=33 74 mod 814: PW(r mod m)=true (3)=false M0flat/m=96 M0/m=3168 least killing t<=96: 3 (killing t: [3 6 9 12 15 18 21 24]...) good lift at M0flat: false (-1)
+    74 mod 2442: (i)=false (ii)=true (iii)=true; 888 mod 2442: (i)=false (ii)=true (iii)=true; 1702 mod 2442: (i)=true (ii)=true (iii)=false
+named a=3 26 mod 52: PW(r mod m)=true (3)=true M0flat/m=3 M0/m=9 least killing t<=60: -1 (killing t: []...) good lift at M0flat: true (130)
+named a=5 4 mod 20: PW(r mod m)=true (3)=true M0flat/m=2 M0/m=10 least killing t<=60: -1 (killing t: []...) good lift at M0flat: true (4)
+named a=13 4 mod 52: PW(r mod m)=true (3)=true M0flat/m=2 M0/m=78 least killing t<=60: -1 (killing t: []...) good lift at M0flat: true (4)
+named a=2 0 mod 2: PW(r mod m)=true (3)=true M0flat/m=2 M0/m=4 least killing t<=60: -1 (killing t: []...) good lift at M0flat: true (2)
+named a=2 6 mod 16: PW(r mod m)=false (3)=false M0flat/m=1 M0/m=1 least killing t<=60: 1 (killing t: [1 2 3 4 5 6 7 8]...) good lift at M0flat: false (-1)
+named a=2 0 mod 4: PW(r mod m)=false (3)=false M0flat/m=1 M0/m=2 least killing t<=60: 1 (killing t: [1 2 3 4 5 6 7 8]...) good lift at M0flat: false (-1)
+elapsed 0.0s; failures 0
+ALL CHECKS PASSED

@@ -1,0 +1,2 @@
+random: 200000 random even classes (a in [2, 1000], m even <= 20000, seeds 2710..2717): 154766 with (i)-(iii), 24 failing; criterion/direct disagreements: (iii) 0, (iii*) 0
+ALL CHECKS PASSED

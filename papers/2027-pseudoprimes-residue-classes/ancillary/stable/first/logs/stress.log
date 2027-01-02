@@ -1,0 +1,10 @@
+stress a=2, g even, m <= 60 (0.0s): 465 classes, 510 lifts mod lcm(m, 2a^2(a-1)) with (i)-(iii), 2040 (lift, witness) pairs, recipe of Prop. B gives (iii*) for 2040; control (Step 5 skipped, beta = beta0) fails for 25
+stress a=3, g even, m <= 60 (0.0s): 465 classes, 1718 lifts mod lcm(m, 2a^2(a-1)) with (i)-(iii), 6872 (lift, witness) pairs, recipe of Prop. B gives (iii*) for 6872; control (Step 5 skipped, beta = beta0) fails for 72
+stress a=5, g even, m <= 40 (0.0s): 210 classes, 3641 lifts mod lcm(m, 2a^2(a-1)) with (i)-(iii), 14564 (lift, witness) pairs, recipe of Prop. B gives (iii*) for 14564; control (Step 5 skipped, beta = beta0) fails for 129
+stress a=7, g even, m <= 40 (0.1s): 210 classes, 13200 lifts mod lcm(m, 2a^2(a-1)) with (i)-(iii), 52800 (lift, witness) pairs, recipe of Prop. B gives (iii*) for 52800; control (Step 5 skipped, beta = beta0) fails for 0
+stress a=13, g even, m <= 30 (0.3s): 120 classes, 34524 lifts mod lcm(m, 2a^2(a-1)) with (i)-(iii), 138096 (lift, witness) pairs, recipe of Prop. B gives (iii*) for 138096; control (Step 5 skipped, beta = beta0) fails for 0
+stress a=18, g even, m <= 20 (0.4s): 55 classes, 56610 lifts mod lcm(m, 2a^2(a-1)) with (i)-(iii), 226440 (lift, witness) pairs, recipe of Prop. B gives (iii*) for 226440; control (Step 5 skipped, beta = beta0) fails for 0
+stress a=21, g even, m <= 20 (0.2s): 55 classes, 31680 lifts mod lcm(m, 2a^2(a-1)) with (i)-(iii), 126720 (lift, witness) pairs, recipe of Prop. B gives (iii*) for 126720; control (Step 5 skipped, beta = beta0) fails for 0
+
+failures: 0 (1.0s)
+ALL CHECKS PASSED

@@ -1,0 +1,19 @@
+bases 2..100000: 99999
+OddCovered: 91699   (12 | a: 8333, of which OddCovered: 33; 12 ∤ a: 91666)
+R1Good (literal): 66709; first disjunct only: 66709; bases where they differ: 0
+control (must differ): R1Good with 11 dropped from the bad set: 75042
+sqf(a) = 3 (a = 3c²): 182; sqf(a) in {5,15}: 222; rest: 99595; R1-bad among the rest: 32957; R1-good among the rest: 66638
+EvenCovered: 66820
+OddCovered ∧ EvenCovered: 66729   (EvenCovered but not OddCovered: 91; first: [12 48 108 192 300 432 588 768 972 1200 1452 1728])
+BaseCondition: 4115; BaseCondition ∧ R1Good: 3477
+positive control: BaseCondition up to 200 (28): [2 4 8 9 16 17 25 32 36 41 49 64 68 73 81 89 97 98 100 113 121 128 137 144 164 169 193 196]
+must-fail control: BaseCondition without its Jacobi clause up to 200: 34
+Legendre (Euler) vs Jacobi (reciprocity) mismatches: 0
+a=2: OddCovered true, R1Good true, EvenCovered true, BaseCondition true
+a=3: OddCovered true, R1Good false, EvenCovered true, BaseCondition false
+a=5: OddCovered true, R1Good true, EvenCovered false, BaseCondition false
+a=11: OddCovered true, R1Good false, EvenCovered false, BaseCondition false
+a=12: OddCovered false, R1Good false, EvenCovered true, BaseCondition false
+a=15: OddCovered true, R1Good false, EvenCovered false, BaseCondition false
+a=16: OddCovered true, R1Good true, EvenCovered true, BaseCondition true
+a=144: OddCovered false, R1Good false, EvenCovered false, BaseCondition true

@@ -1,0 +1,33 @@
+a=6 38 mod 304: g=38 l=9 f=24 S-=[] -> failing; t0=3
+a=10 62 mod 496: g=62 l=15 f=40 S-=[] -> failing; t0=5
+a=11 794 mod 3176: g=794 l=99 f=44 S-=[] -> failing; t0=11
+a=15 22 mod 264: g=22 l=5 f=60 S-=[] -> failing; t0=5
+a=45 72 mod 180: g=36 l=1 f=5 S-=[2 3] -> failing; t0=6
+a=3 26 mod 104: g=26 l=3 f=12 S-=[] -> failing; t0=3
+a=117 8 mod 52: g=4 l=1 f=13 S-=[2] -> failing; t0=2
+a=33 74 mod 814: g=74 l=9 f=33 S-=[] -> failing; t0=3
+a=5 8 mod 20: g=4 l=1 f=5 S-=[2] -> failing; t0=2
+a=13 8 mod 52: g=4 l=1 f=13 S-=[2] -> failing; t0=2
+a=18 42 mod 112: g=14 l=3 f=8 S-=[3] -> failing; t0=3
+a=18 54 mod 144: g=18 l=1 f=8 S-=[3] -> failing; t0=3
+a=27 218 mod 872: g=218 l=9 f=12 S-=[] -> failing; t0=3
+a=99 54 mod 792: g=18 l=1 f=44 S-=[3] -> failing; t0=3
+72 mod 180 (a=45): killed at t in [6 12 18 24] (t <= 24)
+ord_6(19)=9 ord_11(397)=99 ord_27(109)=9 ord_6(43)=3 ord_15(11)=5 ord_10(31)=15
+Zsigmondy a=6 p=3 q=43 (ord 3): true class 86 mod 688: failing; T1=true
+Zsigmondy a=10 p=5 q=41 (ord 5): true class 82 mod 656: failing; T1=true
+Zsigmondy a=11 p=11 q=15797 (ord 11): true class 31594 mod 126376: failing; T1=true
+Zsigmondy a=15 p=3 q=241 (ord 3): true class 482 mod 9640: failing; T1=true
+Zsigmondy a=15 p=5 q=11 (ord 5): true class 22 mod 264: failing; T1=true
+Zsigmondy a=3 p=3 q=13 (ord 3): true class 26 mod 104: failing; T1=true
+Zsigmondy a=7 p=7 q=29 (ord 7): true class 174 mod 232: failing; T1=true
+Zsigmondy a=19 p=19: no primitive prime divisor of a^p-1 below 20000000
+Zsigmondy a=23 p=23 q=461 (ord 23): true class 2766 mod 3688: failing; T1=true
+Zsigmondy a=31 p=31: no primitive prime divisor of a^p-1 below 20000000
+Zsigmondy a=43 p=43 q=173 (ord 43): true class 346 mod 1384: failing; T1=true
+Zsigmondy a=47 p=47 q=1693 (ord 47): true class 10158 mod 13544: failing; T1=true
+Zsigmondy a=59 p=59 q=709 (ord 59): true class 1418 mod 5672: failing; T1=true
+Zsigmondy a=67 p=67 q=269 (ord 67): true class 538 mod 2152: failing; T1=true
+Zsigmondy a=71 p=71 q=105649 (ord 71): true class 633894 mod 845192: failing; T1=true
+Zsigmondy a=79 p=79 q=317 (ord 79): true class 1902 mod 2536: failing; T1=true
+Zsigmondy a=83 p=83 q=2657 (ord 83): true class 5314 mod 21256: failing; T1=true

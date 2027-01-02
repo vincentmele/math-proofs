@@ -1,0 +1,313 @@
+
+== a=2: all classes r mod m, 1 <= m <= 300 (0.1s) ==
+classes: 11325 with g even, 33825 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 39610; (i)-(iii) at r mod m for 39610
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 45150 classes, 0 disagreements (g odd: 32886 classes with A, 0 disagreements)
+FULL  m <= 120, every lift enumerated without the coarsening shortcut: 7260 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 45150 classes, 0 disagreements
+SIMPLE m <= 200, M0 = lcm(m, 2a^2(a-1)): 20100 classes, 0 disagreements
+EXTRACT g even, m <= 200: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 2989 lifts, Definition 4.1 verified for 2989
+ONLY-IF construction (g even, n0 = G N): 40344 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 40344; (iii*) at n0 mod M tested for the 40343 pairs with M <= 20000, true in 40343
+ONLY-IF construction (g odd, r' = g N): 197316 (class, M) pairs, (i)-(iii) in 197316
+CONTROL M = m (PW's conditions on the class itself): 0 disagreements with A [must be > 0 where PW fails]: 
+CONTROL M0# without ell: 0 of 0 classes with (i)-(iii) and not A still have a good lift: 
+CONTROL M0# without the powers of E: 0 of 0: 
+CONTROL lift test without (i), classes without A, m <= 120: 381 of 902 have a lift mod M0# with the other two: 0 mod 6, 0 mod 9, 0 mod 10, 6 mod 12, 0 mod 18, 6 mod 18, ...
+CONTROL lift test without (ii), classes without A, m <= 120: 370 of 902 have a lift mod M0# with the other two: 0 mod 4, 0 mod 8, 4 mod 8, 4 mod 12, 8 mod 12, 0 mod 16, ...
+CONTROL lift test without (iii), classes without A, m <= 120: 48 of 902 have a lift mod M0# with the other two: 6 mod 16, 10 mod 16, 6 mod 32, 10 mod 32, 22 mod 32, 26 mod 32, ...
+KILL  classes with (i)-(iii) and not A: 0; least t with every lift mod t m failing: t = M0#/m for 0, t < M0#/m for 0; t | M0#/m for 0
+KILL  (least t)/(M0#/m) : count  
+
+== a=3: all classes r mod m, 1 <= m <= 300 (0.2s) ==
+classes: 11325 with g even, 33825 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 40482; (i)-(iii) at r mod m for 40485
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 45150 classes, 0 disagreements (g odd: 32897 classes with A, 0 disagreements)
+FULL  m <= 120, every lift enumerated without the coarsening shortcut: 7260 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 45150 classes, 0 disagreements
+SIMPLE m <= 200, M0 = lcm(m, 2a^2(a-1)): 20100 classes, 0 disagreements
+EXTRACT g even, m <= 200: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 3370 lifts, Definition 4.1 verified for 3370
+ONLY-IF construction (g even, n0 = G N): 45510 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 45510; (iii*) at n0 mod M tested for the 45473 pairs with M <= 20000, true in 45473
+ONLY-IF construction (g odd, r' = g N): 197382 (class, M) pairs, (i)-(iii) in 197382
+CONTROL M = m (PW's conditions on the class itself): 3 disagreements with A [must be > 0 where PW fails]: 26 mod 104, 26 mod 208, 130 mod 208
+CONTROL M0# without ell: 3 of 3 classes with (i)-(iii) and not A still have a good lift: 26 mod 104, 26 mod 208, 130 mod 208
+CONTROL M0# without the powers of E: 0 of 3: 
+CONTROL lift test without (i), classes without A, m <= 120: 632 of 763 have a lift mod M0# with the other two: 0 mod 4, 0 mod 8, 4 mod 8, 0 mod 10, 0 mod 12, 4 mod 12, ...
+CONTROL lift test without (ii), classes without A, m <= 120: 82 of 763 have a lift mod M0# with the other two: 0 mod 9, 0 mod 18, 9 mod 18, 0 mod 27, 9 mod 27, 18 mod 27, ...
+CONTROL lift test without (iii), classes without A, m <= 120: 31 of 763 have a lift mod M0# with the other two: 10 mod 24, 14 mod 24, 10 mod 48, 14 mod 48, 34 mod 48, 38 mod 48, ...
+KILL  classes with (i)-(iii) and not A: 3; least t with every lift mod t m failing: t = M0#/m for 3, t < M0#/m for 0; t | M0#/m for 3
+KILL  (least t)/(M0#/m) : count  3/3:3
+      26 mod 104: least t = 3, M0#/m = 3, M0/m = 9
+      26 mod 208: least t = 3, M0#/m = 3, M0/m = 9
+      130 mod 208: least t = 3, M0#/m = 3, M0/m = 9
+
+== a=5: all classes r mod m, 1 <= m <= 300 (0.2s) ==
+classes: 11325 with g even, 33825 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 41689; (i)-(iii) at r mod m for 41813
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 45150 classes, 0 disagreements (g odd: 33030 classes with A, 0 disagreements)
+FULL  m <= 120, every lift enumerated without the coarsening shortcut: 7260 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 45150 classes, 0 disagreements
+SIMPLE m <= 200, M0 = lcm(m, 2a^2(a-1)): 20100 classes, 0 disagreements
+EXTRACT g even, m <= 200: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 3845 lifts, Definition 4.1 verified for 3845
+ONLY-IF construction (g even, n0 = G N): 51954 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 51954; (iii*) at n0 mod M tested for the 49807 pairs with M <= 20000, true in 49807
+ONLY-IF construction (g odd, r' = g N): 198180 (class, M) pairs, (i)-(iii) in 198180
+CONTROL M = m (PW's conditions on the class itself): 124 disagreements with A [must be > 0 where PW fails]: 8 mod 20, 12 mod 20, 22 mod 44, 8 mod 60, 28 mod 60, 32 mod 60, 52 mod 60, 22 mod 88, ...
+CONTROL M0# without ell: 14 of 124 classes with (i)-(iii) and not A still have a good lift: 22 mod 44, 22 mod 88, 66 mod 88, 22 mod 132, 110 mod 132, 22 mod 176, 66 mod 176, 110 mod 176, ...
+CONTROL M0# without the powers of E: 110 of 124: 8 mod 20, 12 mod 20, 8 mod 60, 28 mod 60, 32 mod 60, 52 mod 60, 8 mod 100, 12 mod 100, ...
+CONTROL lift test without (i), classes without A, m <= 120: 500 of 568 have a lift mod M0# with the other two: 0 mod 6, 0 mod 8, 0 mod 9, 0 mod 12, 6 mod 12, 0 mod 14, ...
+CONTROL lift test without (ii), classes without A, m <= 120: 10 of 568 have a lift mod M0# with the other two: 0 mod 25, 0 mod 50, 25 mod 50, 0 mod 75, 25 mod 75, 50 mod 75, ...
+CONTROL lift test without (iii), classes without A, m <= 120: 69 of 568 have a lift mod M0# with the other two: 6 mod 20, 8 mod 20, 12 mod 20, 14 mod 20, 6 mod 40, 12 mod 40, ...
+KILL  classes with (i)-(iii) and not A: 124; least t with every lift mod t m failing: t = M0#/m for 124, t < M0#/m for 0; t | M0#/m for 124
+KILL  (least t)/(M0#/m) : count  2/2:110  5/5:14
+      8 mod 20: least t = 2, M0#/m = 2, M0/m = 10
+      12 mod 20: least t = 2, M0#/m = 2, M0/m = 10
+      22 mod 44: least t = 5, M0#/m = 5, M0/m = 50
+      8 mod 60: least t = 2, M0#/m = 2, M0/m = 10
+      28 mod 60: least t = 2, M0#/m = 2, M0/m = 10
+      32 mod 60: least t = 2, M0#/m = 2, M0/m = 10
+      52 mod 60: least t = 2, M0#/m = 2, M0/m = 10
+      22 mod 88: least t = 5, M0#/m = 5, M0/m = 25
+      66 mod 88: least t = 5, M0#/m = 5, M0/m = 25
+      8 mod 100: least t = 2, M0#/m = 2, M0/m = 2
+      12 mod 100: least t = 2, M0#/m = 2, M0/m = 2
+      28 mod 100: least t = 2, M0#/m = 2, M0/m = 2
+
+== a=7: all classes r mod m, 1 <= m <= 300 (0.2s) ==
+classes: 11325 with g even, 33825 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 40823; (i)-(iii) at r mod m for 40824
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 45150 classes, 0 disagreements (g odd: 33068 classes with A, 0 disagreements)
+FULL  m <= 120, every lift enumerated without the coarsening shortcut: 7260 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 45150 classes, 0 disagreements
+SIMPLE m <= 200, M0 = lcm(m, 2a^2(a-1)): 20100 classes, 0 disagreements
+EXTRACT g even, m <= 200: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 3445 lifts, Definition 4.1 verified for 3445
+ONLY-IF construction (g even, n0 = G N): 46530 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 46530; (iii*) at n0 mod M tested for the 44182 pairs with M <= 20000, true in 44182
+ONLY-IF construction (g odd, r' = g N): 198408 (class, M) pairs, (i)-(iii) in 198408
+CONTROL M = m (PW's conditions on the class itself): 1 disagreements with A [must be > 0 where PW fails]: 174 mod 232
+CONTROL M0# without ell: 1 of 1 classes with (i)-(iii) and not A still have a good lift: 174 mod 232
+CONTROL M0# without the powers of E: 0 of 1: 
+CONTROL lift test without (i), classes without A, m <= 120: 680 of 707 have a lift mod M0# with the other two: 0 mod 4, 0 mod 8, 4 mod 8, 0 mod 9, 0 mod 10, 0 mod 12, ...
+CONTROL lift test without (ii), classes without A, m <= 120: 3 of 707 have a lift mod M0# with the other two: 0 mod 49, 0 mod 98, 49 mod 98
+CONTROL lift test without (iii), classes without A, m <= 120: 18 of 707 have a lift mod M0# with the other two: 10 mod 56, 22 mod 56, 26 mod 56, 30 mod 56, 34 mod 56, 46 mod 56, ...
+KILL  classes with (i)-(iii) and not A: 1; least t with every lift mod t m failing: t = M0#/m for 1, t < M0#/m for 0; t | M0#/m for 1
+KILL  (least t)/(M0#/m) : count  7/7:1
+      174 mod 232: least t = 7, M0#/m = 7, M0/m = 147
+
+== a=13: all classes r mod m, 1 <= m <= 300 (0.4s) ==
+classes: 11325 with g even, 33825 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 42584; (i)-(iii) at r mod m for 42633
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 45150 classes, 0 disagreements (g odd: 33075 classes with A, 0 disagreements)
+FULL  m <= 120, every lift enumerated without the coarsening shortcut: 7260 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 45150 classes, 0 disagreements
+SIMPLE m <= 200, M0 = lcm(m, 2a^2(a-1)): 20100 classes, 0 disagreements
+EXTRACT g even, m <= 200: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 4216 lifts, Definition 4.1 verified for 4216
+ONLY-IF construction (g even, n0 = G N): 57054 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 57054; (iii*) at n0 mod M tested for the 48644 pairs with M <= 20000, true in 48644
+ONLY-IF construction (g odd, r' = g N): 198450 (class, M) pairs, (i)-(iii) in 198450
+CONTROL M = m (PW's conditions on the class itself): 49 disagreements with A [must be > 0 where PW fails]: 8 mod 52, 20 mod 52, 24 mod 52, 28 mod 52, 32 mod 52, 44 mod 52, 8 mod 156, 20 mod 156, ...
+CONTROL M0# without ell: 1 of 49 classes with (i)-(iii) and not A still have a good lift: 106 mod 212
+CONTROL M0# without the powers of E: 48 of 49: 8 mod 52, 20 mod 52, 24 mod 52, 28 mod 52, 32 mod 52, 44 mod 52, 8 mod 156, 20 mod 156, ...
+CONTROL lift test without (i), classes without A, m <= 120: 398 of 422 have a lift mod M0# with the other two: 0 mod 8, 0 mod 9, 0 mod 10, 0 mod 14, 0 mod 16, 8 mod 16, ...
+CONTROL lift test without (ii), classes without A, m <= 120: 0 of 422 have a lift mod M0# with the other two: 
+CONTROL lift test without (iii), classes without A, m <= 120: 30 of 422 have a lift mod M0# with the other two: 8 mod 52, 10 mod 52, 14 mod 52, 20 mod 52, 22 mod 52, 24 mod 52, ...
+KILL  classes with (i)-(iii) and not A: 49; least t with every lift mod t m failing: t = M0#/m for 49, t < M0#/m for 0; t | M0#/m for 49
+KILL  (least t)/(M0#/m) : count  13/13:1  2/2:48
+      8 mod 52: least t = 2, M0#/m = 2, M0/m = 78
+      20 mod 52: least t = 2, M0#/m = 2, M0/m = 78
+      24 mod 52: least t = 2, M0#/m = 2, M0/m = 78
+      28 mod 52: least t = 2, M0#/m = 2, M0/m = 78
+      32 mod 52: least t = 2, M0#/m = 2, M0/m = 78
+      44 mod 52: least t = 2, M0#/m = 2, M0/m = 78
+      8 mod 156: least t = 2, M0#/m = 2, M0/m = 26
+      20 mod 156: least t = 2, M0#/m = 2, M0/m = 26
+      24 mod 156: least t = 2, M0#/m = 2, M0/m = 26
+      28 mod 156: least t = 2, M0#/m = 2, M0/m = 26
+      32 mod 156: least t = 2, M0#/m = 2, M0/m = 26
+      44 mod 156: least t = 2, M0#/m = 2, M0/m = 26
+
+== a=18: all classes r mod m, 1 <= m <= 300 (0.2s) ==
+classes: 11325 with g even, 33825 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 41168; (i)-(iii) at r mod m for 41180
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 45150 classes, 0 disagreements (g odd: 33378 classes with A, 0 disagreements)
+FULL  m <= 120, every lift enumerated without the coarsening shortcut: 7260 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 45150 classes, 0 disagreements
+SIMPLE m <= 200, M0 = lcm(m, 2a^2(a-1)): 20100 classes, 0 disagreements
+EXTRACT g even, m <= 200: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 3468 lifts, Definition 4.1 verified for 3468
+ONLY-IF construction (g even, n0 = G N): 46740 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 46740; (iii*) at n0 mod M tested for the 46719 pairs with M <= 20000, true in 46719
+ONLY-IF construction (g odd, r' = g N): 200268 (class, M) pairs, (i)-(iii) in 200268
+CONTROL M = m (PW's conditions on the class itself): 12 disagreements with A [must be > 0 where PW fails]: 42 mod 112, 70 mod 112, 54 mod 144, 90 mod 144, 42 mod 224, 70 mod 224, 154 mod 224, 182 mod 224, ...
+CONTROL M0# without ell: 6 of 12 classes with (i)-(iii) and not A still have a good lift: 42 mod 112, 70 mod 112, 42 mod 224, 70 mod 224, 154 mod 224, 182 mod 224
+CONTROL M0# without the powers of E: 6 of 12: 54 mod 144, 90 mod 144, 54 mod 288, 90 mod 288, 198 mod 288, 234 mod 288
+CONTROL lift test without (i), classes without A, m <= 120: 153 of 639 have a lift mod M0# with the other two: 0 mod 10, 10 mod 20, 15 mod 20, 0 mod 21, 14 mod 21, 0 mod 22, ...
+CONTROL lift test without (ii), classes without A, m <= 120: 439 of 639 have a lift mod M0# with the other two: 0 mod 4, 0 mod 8, 4 mod 8, 0 mod 12, 4 mod 12, 8 mod 12, ...
+CONTROL lift test without (iii), classes without A, m <= 120: 14 of 639 have a lift mod M0# with the other two: 10 mod 48, 22 mod 48, 26 mod 48, 38 mod 48, 10 mod 96, 22 mod 96, ...
+KILL  classes with (i)-(iii) and not A: 12; least t with every lift mod t m failing: t = M0#/m for 12, t < M0#/m for 0; t | M0#/m for 12
+KILL  (least t)/(M0#/m) : count  3/3:12
+      42 mod 112: least t = 3, M0#/m = 3, M0/m = 1377
+      70 mod 112: least t = 3, M0#/m = 3, M0/m = 1377
+      54 mod 144: least t = 3, M0#/m = 3, M0/m = 153
+      90 mod 144: least t = 3, M0#/m = 3, M0/m = 153
+      42 mod 224: least t = 3, M0#/m = 3, M0/m = 1377
+      70 mod 224: least t = 3, M0#/m = 3, M0/m = 1377
+      154 mod 224: least t = 3, M0#/m = 3, M0/m = 1377
+      182 mod 224: least t = 3, M0#/m = 3, M0/m = 1377
+      54 mod 288: least t = 3, M0#/m = 3, M0/m = 153
+      90 mod 288: least t = 3, M0#/m = 3, M0/m = 153
+      198 mod 288: least t = 3, M0#/m = 3, M0/m = 153
+      234 mod 288: least t = 3, M0#/m = 3, M0/m = 153
+
+== a=21: all classes r mod m, 1 <= m <= 300 (0.4s) ==
+classes: 11325 with g even, 33825 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 43331; (i)-(iii) at r mod m for 43361
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 45150 classes, 0 disagreements (g odd: 33223 classes with A, 0 disagreements)
+FULL  m <= 120, every lift enumerated without the coarsening shortcut: 7260 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 45150 classes, 0 disagreements
+SIMPLE m <= 200, M0 = lcm(m, 2a^2(a-1)): 20100 classes, 0 disagreements
+EXTRACT g even, m <= 200: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 4491 lifts, Definition 4.1 verified for 4491
+ONLY-IF construction (g even, n0 = G N): 60648 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 60648; (iii*) at n0 mod M tested for the 53082 pairs with M <= 20000, true in 53082
+ONLY-IF construction (g odd, r' = g N): 199338 (class, M) pairs, (i)-(iii) in 199338
+CONTROL M = m (PW's conditions on the class itself): 30 disagreements with A [must be > 0 where PW fails]: 8 mod 84, 32 mod 84, 40 mod 84, 44 mod 84, 52 mod 84, 76 mod 84, 8 mod 252, 24 mod 252, ...
+CONTROL M0# without ell: 0 of 30 classes with (i)-(iii) and not A still have a good lift: 
+CONTROL M0# without the powers of E: 30 of 30: 8 mod 84, 32 mod 84, 40 mod 84, 44 mod 84, 52 mod 84, 76 mod 84, 8 mod 252, 24 mod 252, ...
+CONTROL lift test without (i), classes without A, m <= 120: 193 of 293 have a lift mod M0# with the other two: 0 mod 8, 0 mod 16, 8 mod 16, 0 mod 22, 0 mod 24, 8 mod 24, ...
+CONTROL lift test without (ii), classes without A, m <= 120: 93 of 293 have a lift mod M0# with the other two: 0 mod 9, 0 mod 18, 9 mod 18, 0 mod 27, 9 mod 27, 18 mod 27, ...
+CONTROL lift test without (iii), classes without A, m <= 120: 12 of 293 have a lift mod M0# with the other two: 8 mod 84, 22 mod 84, 26 mod 84, 32 mod 84, 38 mod 84, 40 mod 84, ...
+KILL  classes with (i)-(iii) and not A: 30; least t with every lift mod t m failing: t = M0#/m for 30, t < M0#/m for 0; t | M0#/m for 30
+KILL  (least t)/(M0#/m) : count  2/2:30
+      8 mod 84: least t = 2, M0#/m = 2, M0/m = 210
+      32 mod 84: least t = 2, M0#/m = 2, M0/m = 210
+      40 mod 84: least t = 2, M0#/m = 2, M0/m = 210
+      44 mod 84: least t = 2, M0#/m = 2, M0/m = 210
+      52 mod 84: least t = 2, M0#/m = 2, M0/m = 210
+      76 mod 84: least t = 2, M0#/m = 2, M0/m = 210
+      8 mod 252: least t = 2, M0#/m = 2, M0/m = 70
+      24 mod 252: least t = 2, M0#/m = 2, M0/m = 70
+      32 mod 252: least t = 2, M0#/m = 2, M0/m = 70
+      40 mod 252: least t = 2, M0#/m = 2, M0/m = 70
+      44 mod 252: least t = 2, M0#/m = 2, M0/m = 70
+      52 mod 252: least t = 2, M0#/m = 2, M0/m = 70
+
+== a=6: all classes r mod m, 1 <= m <= 200 (0.1s) ==
+classes: 5050 with g even, 15050 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 18263; (i)-(iii) at r mod m for 18263
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 20100 classes, 0 disagreements (g odd: 14756 classes with A, 0 disagreements)
+FULL  m <= 80, every lift enumerated without the coarsening shortcut: 3240 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 20100 classes, 0 disagreements
+SIMPLE m <= 120, M0 = lcm(m, 2a^2(a-1)): 7260 classes, 0 disagreements
+EXTRACT g even, m <= 120: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 1277 lifts, Definition 4.1 verified for 1277
+ONLY-IF construction (g even, n0 = G N): 14028 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 14028; (iii*) at n0 mod M tested for the 14025 pairs with M <= 20000, true in 14025
+ONLY-IF construction (g odd, r' = g N): 59024 (class, M) pairs, (i)-(iii) in 59024
+CONTROL M = m (PW's conditions on the class itself): 0 disagreements with A [must be > 0 where PW fails]: 
+CONTROL M0# without ell: 0 of 0 classes with (i)-(iii) and not A still have a good lift: 
+CONTROL M0# without the powers of E: 0 of 0: 
+CONTROL lift test without (i), classes without A, m <= 80: 46 of 293 have a lift mod M0# with the other two: 0 mod 14, 0 mod 22, 0 mod 25, 0 mod 26, 14 mod 28, 0 mod 34, ...
+CONTROL lift test without (ii), classes without A, m <= 80: 237 of 293 have a lift mod M0# with the other two: 0 mod 4, 0 mod 8, 4 mod 8, 0 mod 9, 0 mod 12, 4 mod 12, ...
+CONTROL lift test without (iii), classes without A, m <= 80: 4 of 293 have a lift mod M0# with the other two: 14 mod 48, 22 mod 48, 26 mod 48, 34 mod 48
+KILL  classes with (i)-(iii) and not A: 0; least t with every lift mod t m failing: t = M0#/m for 0, t < M0#/m for 0; t | M0#/m for 0
+KILL  (least t)/(M0#/m) : count  
+
+== a=10: all classes r mod m, 1 <= m <= 200 (0.1s) ==
+classes: 5050 with g even, 15050 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 18433; (i)-(iii) at r mod m for 18433
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 20100 classes, 0 disagreements (g odd: 14871 classes with A, 0 disagreements)
+FULL  m <= 80, every lift enumerated without the coarsening shortcut: 3240 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 20100 classes, 0 disagreements
+SIMPLE m <= 120, M0 = lcm(m, 2a^2(a-1)): 7260 classes, 0 disagreements
+EXTRACT g even, m <= 120: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 1292 lifts, Definition 4.1 verified for 1292
+ONLY-IF construction (g even, n0 = G N): 14248 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 14248; (iii*) at n0 mod M tested for the 14242 pairs with M <= 20000, true in 14242
+ONLY-IF construction (g odd, r' = g N): 59484 (class, M) pairs, (i)-(iii) in 59484
+CONTROL M = m (PW's conditions on the class itself): 0 disagreements with A [must be > 0 where PW fails]: 
+CONTROL M0# without ell: 0 of 0 classes with (i)-(iii) and not A still have a good lift: 
+CONTROL M0# without the powers of E: 0 of 0: 
+CONTROL lift test without (i), classes without A, m <= 80: 49 of 273 have a lift mod M0# with the other two: 0 mod 14, 0 mod 21, 14 mod 21, 0 mod 22, 0 mod 26, 0 mod 27, ...
+CONTROL lift test without (ii), classes without A, m <= 80: 209 of 273 have a lift mod M0# with the other two: 0 mod 4, 0 mod 8, 4 mod 8, 0 mod 12, 4 mod 12, 8 mod 12, ...
+CONTROL lift test without (iii), classes without A, m <= 80: 8 of 273 have a lift mod M0# with the other two: 14 mod 80, 22 mod 80, 34 mod 80, 38 mod 80, 42 mod 80, 46 mod 80, ...
+KILL  classes with (i)-(iii) and not A: 0; least t with every lift mod t m failing: t = M0#/m for 0, t < M0#/m for 0; t | M0#/m for 0
+KILL  (least t)/(M0#/m) : count  
+
+== a=11: all classes r mod m, 1 <= m <= 200 (0.1s) ==
+classes: 5050 with g even, 15050 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 17958; (i)-(iii) at r mod m for 17958
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 20100 classes, 0 disagreements (g odd: 14713 classes with A, 0 disagreements)
+FULL  m <= 80, every lift enumerated without the coarsening shortcut: 3240 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 20100 classes, 0 disagreements
+SIMPLE m <= 120, M0 = lcm(m, 2a^2(a-1)): 7260 classes, 0 disagreements
+EXTRACT g even, m <= 120: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 1174 lifts, Definition 4.1 verified for 1174
+ONLY-IF construction (g even, n0 = G N): 12980 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 12980; (iii*) at n0 mod M tested for the 11063 pairs with M <= 20000, true in 11063
+ONLY-IF construction (g odd, r' = g N): 58852 (class, M) pairs, (i)-(iii) in 58852
+CONTROL M = m (PW's conditions on the class itself): 0 disagreements with A [must be > 0 where PW fails]: 
+CONTROL M0# without ell: 0 of 0 classes with (i)-(iii) and not A still have a good lift: 
+CONTROL M0# without the powers of E: 0 of 0: 
+CONTROL lift test without (i), classes without A, m <= 80: 341 of 341 have a lift mod M0# with the other two: 0 mod 4, 0 mod 6, 0 mod 8, 4 mod 8, 0 mod 9, 0 mod 12, ...
+CONTROL lift test without (ii), classes without A, m <= 80: 0 of 341 have a lift mod M0# with the other two: 
+CONTROL lift test without (iii), classes without A, m <= 80: 0 of 341 have a lift mod M0# with the other two: 
+KILL  classes with (i)-(iii) and not A: 0; least t with every lift mod t m failing: t = M0#/m for 0, t < M0#/m for 0; t | M0#/m for 0
+KILL  (least t)/(M0#/m) : count  
+
+== a=15: all classes r mod m, 1 <= m <= 200 (0.1s) ==
+classes: 5050 with g even, 15050 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 18382; (i)-(iii) at r mod m for 18382
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 20100 classes, 0 disagreements (g odd: 14753 classes with A, 0 disagreements)
+FULL  m <= 80, every lift enumerated without the coarsening shortcut: 3240 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 20100 classes, 0 disagreements
+SIMPLE m <= 120, M0 = lcm(m, 2a^2(a-1)): 7260 classes, 0 disagreements
+EXTRACT g even, m <= 120: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 1310 lifts, Definition 4.1 verified for 1310
+ONLY-IF construction (g even, n0 = G N): 14516 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 14516; (iii*) at n0 mod M tested for the 12734 pairs with M <= 20000, true in 12734
+ONLY-IF construction (g odd, r' = g N): 59012 (class, M) pairs, (i)-(iii) in 59012
+CONTROL M = m (PW's conditions on the class itself): 0 disagreements with A [must be > 0 where PW fails]: 
+CONTROL M0# without ell: 0 of 0 classes with (i)-(iii) and not A still have a good lift: 
+CONTROL M0# without the powers of E: 0 of 0: 
+CONTROL lift test without (i), classes without A, m <= 80: 233 of 275 have a lift mod M0# with the other two: 0 mod 4, 0 mod 8, 4 mod 8, 0 mod 12, 4 mod 12, 8 mod 12, ...
+CONTROL lift test without (ii), classes without A, m <= 80: 39 of 275 have a lift mod M0# with the other two: 0 mod 9, 0 mod 18, 9 mod 18, 0 mod 25, 0 mod 27, 9 mod 27, ...
+CONTROL lift test without (iii), classes without A, m <= 80: 0 of 275 have a lift mod M0# with the other two: 
+KILL  classes with (i)-(iii) and not A: 0; least t with every lift mod t m failing: t = M0#/m for 0, t < M0#/m for 0; t | M0#/m for 0
+KILL  (least t)/(M0#/m) : count  
+
+== a=29: all classes r mod m, 1 <= m <= 200 (1.1s) ==
+classes: 5050 with g even, 15050 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 18667; (i)-(iii) at r mod m for 18681
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 20100 classes, 0 disagreements (g odd: 14758 classes with A, 0 disagreements)
+FULL  m <= 80, every lift enumerated without the coarsening shortcut: 3240 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 20100 classes, 0 disagreements
+SIMPLE m <= 120, M0 = lcm(m, 2a^2(a-1)): 7260 classes, 0 disagreements
+EXTRACT g even, m <= 120: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 1394 lifts, Definition 4.1 verified for 1394
+ONLY-IF construction (g even, n0 = G N): 15636 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 15636; (iii*) at n0 mod M tested for the 11861 pairs with M <= 20000, true in 11861
+ONLY-IF construction (g odd, r' = g N): 59032 (class, M) pairs, (i)-(iii) in 59032
+CONTROL M = m (PW's conditions on the class itself): 14 disagreements with A [must be > 0 where PW fails]: 8 mod 116, 12 mod 116, 32 mod 116, 40 mod 116, 44 mod 116, 48 mod 116, 56 mod 116, 60 mod 116, ...
+CONTROL M0# without ell: 0 of 14 classes with (i)-(iii) and not A still have a good lift: 
+CONTROL M0# without the powers of E: 14 of 14: 8 mod 116, 12 mod 116, 32 mod 116, 40 mod 116, 44 mod 116, 48 mod 116, 56 mod 116, 60 mod 116, ...
+CONTROL lift test without (i), classes without A, m <= 80: 227 of 227 have a lift mod M0# with the other two: 0 mod 6, 0 mod 8, 0 mod 9, 0 mod 10, 0 mod 12, 6 mod 12, ...
+CONTROL lift test without (ii), classes without A, m <= 80: 0 of 227 have a lift mod M0# with the other two: 
+CONTROL lift test without (iii), classes without A, m <= 80: 0 of 227 have a lift mod M0# with the other two: 
+KILL  classes with (i)-(iii) and not A: 14; least t with every lift mod t m failing: t = M0#/m for 14, t < M0#/m for 0; t | M0#/m for 14
+KILL  (least t)/(M0#/m) : count  2/2:14
+      8 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      12 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      32 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      40 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      44 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      48 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      56 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      60 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      68 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      72 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      76 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+      84 mod 116: least t = 2, M0#/m = 2, M0/m = 406
+
+== a=45: all classes r mod m, 1 <= m <= 200 (0.2s) ==
+classes: 5050 with g even, 15050 with g odd; condition A ((iii*) for g even, (i)&(ii) for g odd) holds for 19354; (i)-(iii) at r mod m for 19379
+MAIN  A <=> some lift mod M0# satisfies (i)-(iii): 20100 classes, 0 disagreements (g odd: 14871 classes with A, 0 disagreements)
+FULL  m <= 80, every lift enumerated without the coarsening shortcut: 3240 classes, 0 disagreements with the shortcut
+FLAT  A <=> some lift mod M0flat satisfies (i)-(iii): 20100 classes, 0 disagreements
+SIMPLE m <= 120, M0 = lcm(m, 2a^2(a-1)): 7260 classes, 0 disagreements
+EXTRACT g even, m <= 120: recipe of Proposition B (u, beta0 = k/G, beta by CRT) applied to the first good lift mod M0 and a witness: 1626 lifts, Definition 4.1 verified for 1626
+ONLY-IF construction (g even, n0 = G N): 17932 (class, M) pairs, (i)-(iii) at n0 mod M with witness n0 in 17932; (iii*) at n0 mod M tested for the 15161 pairs with M <= 20000, true in 15161
+ONLY-IF construction (g odd, r' = g N): 59484 (class, M) pairs, (i)-(iii) in 59484
+CONTROL M = m (PW's conditions on the class itself): 25 disagreements with A [must be > 0 where PW fails]: 8 mod 60, 28 mod 60, 32 mod 60, 52 mod 60, 62 mod 124, 8 mod 180, 24 mod 180, 28 mod 180, ...
+CONTROL M0# without ell: 1 of 25 classes with (i)-(iii) and not A still have a good lift: 62 mod 124
+CONTROL M0# without the powers of E: 24 of 25: 8 mod 60, 28 mod 60, 32 mod 60, 52 mod 60, 8 mod 180, 24 mod 180, 28 mod 180, 32 mod 180, ...
+CONTROL lift test without (i), classes without A, m <= 80: 103 of 116 have a lift mod M0# with the other two: 0 mod 8, 0 mod 14, 0 mod 16, 8 mod 16, 0 mod 21, 14 mod 21, ...
+CONTROL lift test without (ii), classes without A, m <= 80: 9 of 116 have a lift mod M0# with the other two: 0 mod 25, 0 mod 27, 0 mod 50, 25 mod 50, 0 mod 54, 27 mod 54, ...
+CONTROL lift test without (iii), classes without A, m <= 80: 8 of 116 have a lift mod M0# with the other two: 8 mod 60, 14 mod 60, 26 mod 60, 28 mod 60, 32 mod 60, 34 mod 60, ...
+KILL  classes with (i)-(iii) and not A: 25; least t with every lift mod t m failing: t = M0#/m for 25, t < M0#/m for 0; t | M0#/m for 25
+KILL  (least t)/(M0#/m) : count  15/15:1  2/2:20  3/3:2  6/6:2
+      8 mod 60: least t = 2, M0#/m = 2, M0/m = 2970
+      28 mod 60: least t = 2, M0#/m = 2, M0/m = 2970
+      32 mod 60: least t = 2, M0#/m = 2, M0/m = 2970
+      52 mod 60: least t = 2, M0#/m = 2, M0/m = 2970
+      62 mod 124: least t = 15, M0#/m = 15, M0/m = 44550
+      8 mod 180: least t = 2, M0#/m = 2, M0/m = 990
+      24 mod 180: least t = 2, M0#/m = 2, M0/m = 990
+      28 mod 180: least t = 2, M0#/m = 2, M0/m = 990
+      32 mod 180: least t = 2, M0#/m = 2, M0/m = 990
+      52 mod 180: least t = 2, M0#/m = 2, M0/m = 990
+      54 mod 180: least t = 3, M0#/m = 3, M0/m = 990
+      68 mod 180: least t = 2, M0#/m = 2, M0/m = 990
+
+failures: 0 (3.4s)
+ALL CHECKS PASSED

@@ -90,3 +90,11 @@ references:
         orcid: "https://orcid.org/0009-0003-1099-9225"
     year: 2026
     notes: "Manuscript, papers/2026-larsen-method/. The text is licensed CC BY 4.0. DOI 10.5281/zenodo.25760189. Prove2Me mission b288e535-cea8-409d-83de-eaedfe5dfb53."
+  - type: unpublished
+    title: "Pseudoprimes in residue classes: the bases for which the conjecture of Pomerance and Wagstaff holds, and a form of it for every base"
+    authors:
+      - family-names: Mele
+        given-names: Vincent
+        orcid: "https://orcid.org/0009-0003-1099-9225"
+    year: 2027
+    notes: "Manuscript, papers/2027-pseudoprimes-residue-classes/. The text is licensed CC BY 4.0. DOI 10.5281/zenodo.25886477. Lean in papers/2027-pseudoprimes-residue-classes/ancillary/lean/."

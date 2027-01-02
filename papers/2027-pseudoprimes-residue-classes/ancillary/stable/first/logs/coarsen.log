@@ -1,0 +1,4 @@
+coarsening: 200000 random (base, r'' mod M2, M1 | M2), 167441 of them with (i)-(iii) at M2; each of (i), (ii), (iii) passes from M2 to M1 in every case
+
+failures: 0 (1.5s)
+ALL CHECKS PASSED

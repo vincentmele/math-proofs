@@ -1,0 +1,2231 @@
+\documentclass[11pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\emergencystretch=2em
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\sqf}{\operatorname{sqf}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\tn}[1]{\texttt{#1}}
+\newcommand{\jac}[2]{\left(\frac{#1}{#2}\right)}
+\newcommand{\iiis}{\textup{(iii$^\star$)}}
+\newcommand{\chip}{\chi_a^{\natural}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\leanloc}{in the folder \nolinkurl{papers/2027-pseudoprimes-residue-classes/ancillary/lean/} of the public repository
+\url{https://github.com/vincentmele/math-proofs}}
+\newcommand{\ancloc}{in the folder \nolinkurl{papers/2027-pseudoprimes-residue-classes/ancillary/} of the public repository
+\url{https://github.com/vincentmele/math-proofs}}
+
+\begin{document}
+
+\title[Pseudoprimes in residue classes]{Pseudoprimes in residue classes: the bases for which the conjecture of
+Pomerance and Wagstaff holds, and a form of it for every base}
+
+\author{Vincent Mele}
+\email{math@mele.law}
+\thanks{E-mail: \href{mailto:math@mele.law}{math@mele.law}. ORCID: \url{https://orcid.org/0009-0003-1099-9225}.}
+\date{Preprint, version of 2 January 2027; not peer reviewed. DOI: \href{https://doi.org/10.5281/zenodo.25886477}{10.5281/zenodo.25886477}}
+
+\subjclass[2020]{Primary 11A51; Secondary 11N25, 11N13}
+\keywords{Pseudoprimes, even pseudoprimes, residue classes, Carmichael numbers, Jacobi symbol, quadratic characters}
+
+\begin{abstract}
+For an integer $a\ge2$, a base-$a$ pseudoprime is a composite $n$ with $a^n\equiv a\pmod n$. Pomerance and Wagstaff
+gave three conditions that a residue class $r\bmod m$ must satisfy if it contains a base-$a$ pseudoprime, and they
+conjectured that the conditions are sufficient for the class to contain infinitely many. Write $a=sb^2$ with $s$
+squarefree. We show that the conjecture, as printed, holds for the base $a$ if and only if $s$ is $1$, $2$ or a prime
+$\equiv1\pmod8$ and $s$ is a quadratic residue modulo every odd prime factor of $a$ that does not divide $s$. For these
+bases, among them $2$, $4$, $8$, $9$, $17$ and $98$, every class that satisfies the three conditions contains more than
+$x^{1/108-\eps}$ base-$a$ pseudoprimes up to $x$, for every $\eps>0$ and all large $x$. For every other base, and so for
+almost all bases, among them $3$, $5$, $6$, $7$, $10$, $11$, $13$ and $15$, some class satisfies the three conditions
+and contains no base-$a$ pseudoprime: for instance $26\bmod104$ for base~$3$ and $8\bmod20$ for base~$5$. For every
+base, a class $r\bmod m$ contains a base-$a$ pseudoprime if and only if, for every multiple $M$ of $m$, some class
+$r'\bmod M$ with $r'\equiv r\pmod m$ satisfies the three conditions, and this needs to be checked only for
+$M=\lcm(m,2a^2(a-1))$; the class then contains more than $x^{1/108-\eps}$ base-$a$ pseudoprimes up to $x$. For classes
+with $\gcd(r,m)$ even the condition at $\lcm(m,2a^2(a-1))$ is equivalent to a finite condition on $r\bmod m$ that we
+give. The elementary parts of these results, namely the counterexamples, the failure of the conjecture for every base
+outside the set above, the determination of that set through our condition, and the reduction to the single modulus,
+are proved in Lean. The results on the existence of pseudoprimes use Larsen's construction of Carmichael numbers in
+arithmetic progressions, in the form with the exponent $1/108$ of an earlier paper of the author, with auxiliary primes
+that need not satisfy Korselt's condition, and an extension of a seed proposition of that paper to all moduli, which we
+prove by listing the changes to its proof; the auxiliary primes come from Chebotarev's density theorem, or, for most
+bases, from an elementary argument of Bang--Zsigmondy type. These existence results and the seed proposition for all
+moduli are also proved in Lean, for every base, on formal theorems accepted by a proof platform and not refereed: those
+of that paper, and a theorem written by others on the platform that gives, for an automorphism of a Galois extension
+of number fields, infinitely many primes at which it is a Frobenius element. From that theorem the formal proofs obtain
+the auxiliary primes in a weaker form, which suffices. No form of the Riemann hypothesis is assumed.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{ss:question}
+
+Following Pomerance and Wagstaff \cite[p.~54]{PW}, for an integer $a\ge2$ a \emph{base-$a$ pseudoprime} is a composite
+number $n$ with $a^n\equiv a\pmod n$; no condition $\gcd(a,n)=1$ is imposed, and $n$ may be even. For positive coprime
+$a,n$ let $\ell_a(n)$ be the order of $a$ in $(\Z/n\Z)^{\times}$, and for positive $a,n$ let $n_a$ be the largest divisor
+of $n$ coprime to $a$. Pomerance and Wagstaff note that $n$ is a base-$a$ pseudoprime if and only if $n$ is composite,
+$\ell_a(n_a)\mid n-1$ and $n/n_a\mid a$ \cite[p.~54]{PW}, and they write down necessary conditions for a residue class
+$r\bmod m$ ($m\ge1$) to contain one. With
+\[
+g:=\gcd(r,m),\qquad h:=\gcd(\ell_a(g_a),m),
+\]
+they state \cite[(1.1), p.~54, and p.~55]{PW}:
+\begin{quote}
+``Then if $n$ is a base-$a$ pseudoprime in the residue class $r\pmod m$, we must have
+\[
+h\mid r-1\quad\text{and}\quad g/g_a\mid a.\qquad(1.1)
+\]
+Further, if $g$ is even, the residue class $r\pmod m$ must contain some integer $k$ with the Jacobi symbol
+$(a/k_{2a})=1$. These facts are proved in Lemma~4.1. We conjecture that these conditions are sufficient for there to be
+infinitely many base-$a$ pseudoprimes $n\equiv r\pmod m$. In fact, a heuristic argument based on that of Erd\H os [11]
+suggests that if these conditions hold for $a,r,m$, then the number $P_{a,r,m}(x)$ of base-$a$ pseudoprimes $n\equiv
+r\pmod m$ with $n\le x$ is $x^{1-o(1)}$ as $x\to\infty$.''
+\end{quote}
+(Their [11] is \cite{Erd}.) Their Lemma~4.1 \cite[p.~64]{PW} is stated for integers $a,r,m$ with $a\ge2$ and $m>0$,
+and after its proof they repeat the conjecture \cite[pp.~64--65]{PW}: ``we conjecture that the conditions of Lemma~4.1
+are not only sufficient for there to be a pseudoprime base $a$ in the residue class $r\pmod m$, but sufficient for there
+to be infinitely many.'' We refer to the three conditions as
+\begin{enumerate}[label=(\roman*)]
+\item $h\mid r-1$;
+\item $g/g_a\mid a$;
+\item if $g$ is even, there is an integer $k\ge1$ with $k\equiv r\pmod m$ and $\jac{a}{k_{2a}}=1$.
+\end{enumerate}
+In (i) the divisibility is in $\Z$, so that the condition depends only on the class (for $r=0$ it says $h=1$); this is
+the reading of Pomerance and Wagstaff's own tables, which mark $0\bmod6$ and $0\bmod10$ as empty for $a=2$
+\cite[Tables~2 and~3, pp.~66--67]{PW}. In (iii) the integer $k$ is \emph{some} element of the class: their example
+$6\bmod16$ for $a=2$ \cite[p.~55]{PW} shows that the condition fails by showing that every $k$ in the class has
+$(2/k_{2a})=-1$, and the reading ``every $k$'' would make their Lemma~4.1 false ($286=2\cdot11\cdot13$ is a base-$3$
+pseudoprime with $286\equiv2\pmod4$, while $k=10\equiv2\pmod4$ has $(3/5)=-1$). We take $k\ge1$ because $k_{2a}$ is
+defined for positive $k$; a wider range of $k$ would only weaken (iii), and the witnesses we use are positive, so the
+counterexamples below do not depend on the range of $k$. For $k_{2a}=1$ the symbol is $1$. This is also the reading of
+Pomerance and Wagstaff: their proof of Lemma~4.1 takes $k=n$ \cite[p.~64]{PW}, and $n_{2a}=1$ occurs, for instance for
+the base-$5$ pseudoprime $n=4$, which lies in the class $4\bmod20$ with $g=4$ even; a reading that excluded $k_{2a}=1$
+would make their Lemma~4.1 false. The classes of Theorem~\ref{thm:counter} below also have witnesses with $k_{2a}$ an
+odd prime (Section~\ref{sec:counter}), so they satisfy (iii) also in the stronger form ``$a$ is a square modulo
+$k_{2a}$'' that the proof of Lemma~4.1 gives.
+
+The conditions are the analogue for pseudoprimes of Larsen's ``Carmichael compatibility'' \cite[p.~5]{L}, and they hold
+for every $a$ when $\gcd(r,m)=1$. Pomerance and Wagstaff write, after recalling Beeger's proof that there are infinitely
+many even base-$2$ pseudoprimes, that ``a similar argument can be found for other choices of $r,m$, but we know no general
+proof'' \cite[p.~56]{PW}; and their computations, for base~$2$, found no empty class modulo $m\le300$ up to $10^{16}$
+other than those predicted by Lemma~4.1 \cite[p.~66]{PW}.
+
+\subsection{What was known}\label{ss:known}
+Every Carmichael number is a base-$a$ pseudoprime for every $a$ \cite[p.~54]{PW}, so results on Carmichael numbers in
+progressions apply. Alford, Granville and Pomerance proved that there are infinitely many Carmichael numbers
+\cite{AGP}. In a class $r\bmod m$ with $\gcd(r,m)=1$, Rotkiewicz proved that there are infinitely many base-$2$
+pseudoprimes \cite{Rot}; Matom\"aki proved that there are more than $x^{1/5}$ Carmichael numbers up to $x$ if $r$ is a
+square modulo $m$ \cite{Mat}; Wright proved that there are infinitely many Carmichael numbers \cite{W13}, and Pomerance
+that there are more than $x^{1/(6\log\log\log x)}$ of them \cite{Pom} (the results of Rotkiewicz, Matom\"aki and
+Pomerance are listed in \cite[p.~55]{PW}, which describes Wright's as a weaker bound). Banks and Pomerance proved, under a hypothesis on the least prime in a progression, that there are
+infinitely many Carmichael numbers in every class with $\gcd(r,m)=1$ \cite{BP}. Larsen \cite[Theorem~1]{L} proved that
+every Carmichael compatible class contains more than $x^{1/168-\eps}$ Carmichael numbers up to $x$, and the author's
+earlier paper \cite[Theorem~1.8]{Mel} gives $x^{1/108-\eps}$. So every Carmichael compatible class contains more than
+$x^{1/108-\eps}$ base-$a$ pseudoprimes, for every $a$.
+
+Pseudoprimes, however, are found in many classes that contain no Carmichael number. For $a=2$ and $m\le1000$, of the
+$439{,}493$ classes that satisfy (i)--(iii), $478$ with $g$ odd and $74{,}541$ with $g$ even are Carmichael
+incompatible (Section~\ref{sec:checks}). Larsen anticipated this: ``these methods should also be applicable to Fermat
+pseudoprimes, which can be found in arithmetic progressions which do not contain any Carmichael numbers''
+\cite[p.~6]{L}. For even pseudoprimes, the first example, $161038=2\cdot73\cdot1103$, was found by Lehmer, and Beeger
+proved that there are infinitely many \cite{Bee} (both as recorded in \cite[pp.~55--56]{PW}); Li and Pomerance record
+Beeger's argument in the general form ``if there is one Fermat pseudoprime $n$ base $a$ with $\gcd(n,a)=d$, then there
+are infinitely many such numbers $n$'' \cite[p.~2]{LP}, using a prime $p$ with $\ell_a(p)=n-1$. Rotkiewicz proved that
+for every prime $p$ there are infinitely many base-$2$ pseudoprimes divisible by $p$ \cite{Rot62}, and, answering a
+question of Duparc for $p>3$, that for every prime $p>3$ and all positive $a$, $b$ not divisible by $p$ there are
+infinitely many $n$ with $p\mid n$ and $n\mid a^{n-1}-b^{n-1}$ \cite{Rot72}, so, for $b=1$, $a\ge2$ and $p\nmid a$,
+infinitely many base-$a$ pseudoprimes divisible by $p$; Paszkiewicz and Rotkiewicz treat $p=2$ and $3$, with possible exceptions that they list (all as stated in
+\cite[pp.~15--16]{PR}). These arguments give
+infinitely many pseudoprimes, but no count that is a power of $x$, and none of them reaches an arbitrary class.
+
+\subsection{Results}\label{ss:results}
+
+Write $a=sb^2$ with $s$ squarefree, and let $\cB$ be the set of the integers $a\ge2$ such that
+\begin{equation}\label{eq:B}
+\begin{gathered}
+s=1,\ \text{or }s=2,\ \text{or $s$ is a prime $\equiv1\pmod8$};\\
+\text{and}\quad\jac sq=1\ \text{for every odd prime $q\mid a$ with $q\nmid s$}.
+\end{gathered}\tag{$\mathcal B$}
+\end{equation}
+So $\cB$ consists of the squares, the numbers $2b^2$ all of whose odd prime factors are $\equiv\pm1\pmod8$, and the numbers
+$pb^2$ with $p$ a prime $\equiv1\pmod8$ and every odd prime factor of $b$ other than $p$ a quadratic residue modulo $p$.
+Up to $200$ its elements are the $28$ numbers $2$, $4$, $8$, $9$, $16$, $17$, $25$, $32$, $36$, $41$, $49$, $64$, $68$,
+$73$, $81$, $89$, $97$, $98$, $100$, $113$, $121$, $128$, $137$, $144$, $164$, $169$, $193$ and $196$.
+
+\begin{theorem}\label{thm:main}
+Let $a\ge2$.
+\begin{enumerate}[label=(\alph*)]
+\item If $a\in\cB$, then every residue class $r\bmod m$ that satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)}
+contains, for every $\eps>0$ and every $x\ge x_0(\eps,a,r,m)$, more than $x^{1/108-\eps}$ base-$a$ pseudoprimes $n\le x$.
+The number $x_0$ is ineffective.
+\item If $a\notin\cB$, then there is a residue class $r\bmod m$ that satisfies \textup{(i)}, \textup{(ii)} and
+\textup{(iii)} and contains no base-$a$ pseudoprime.
+\end{enumerate}
+So the conjecture of Pomerance and Wagstaff, as printed, holds for the base $a$ if and only if $a\in\cB$; for the other
+bases it fails in the form ``infinitely many'' and in the form ``at least one''.
+\end{theorem}
+
+The number of elements of $\cB$ up to $x$ is of order $x/\log x$ (Remark~\ref{rem:count}), so the conjecture fails for
+almost all bases. Classes as in (b) are $26\bmod104$ for $a=3$, $8\bmod20$ and $12\bmod20$ for $a=5$ and $8\bmod52$ for
+$a=13$ (Theorem~\ref{thm:counter}), $174\bmod232$ for $a=7$ (Remark~\ref{rem:mech}), and $38\bmod304$, $62\bmod496$,
+$794\bmod3176$ and $22\bmod264$ for $a=6$, $10$, $11$ and $15$ (Remark~\ref{rem:least}); in all of them $\gcd(r,m)$ is
+even.
+
+A class $r\bmod m$ is the union of its \emph{refinements} $r'\bmod M$, for a multiple $M$ of $m$ and $r'\equiv r\pmod m$,
+and Lemma~4.1 of \cite{PW} applies to each of them. The conjecture holds for every base once its conditions are
+required, for every multiple $M$ of $m$, of some refinement of the class modulo $M$.
+
+\begin{theorem}\label{thm:stablemain}
+Let $a\ge2$, let $r\bmod m$ be a residue class, and put $M_0:=\lcm(m,2a^2(a-1))$. The following are equivalent:
+\begin{enumerate}[label=(\alph*)]
+\item $r\bmod m$ contains a base-$a$ pseudoprime;
+\item for every positive multiple $M$ of $m$ there is an integer $r'\equiv r\pmod m$ such that the class $r'\bmod M$
+satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)};
+\item there is an integer $r'\equiv r\pmod m$ such that the class $r'\bmod M_0$ satisfies \textup{(i)}, \textup{(ii)}
+and \textup{(iii)};
+\item for every $\eps>0$ and every $x\ge x_0(\eps,a,r,m)$, $r\bmod m$ contains more than $x^{1/108-\eps}$ base-$a$
+pseudoprimes $n\le x$.
+\end{enumerate}
+\end{theorem}
+
+In (b) the conditions are asked, for each $M$, of \emph{some} refinement modulo $M$; they cannot be asked of every
+refinement: $0\bmod2$ contains base-$2$ pseudoprimes, while its refinement $0\bmod4$ violates (ii) \cite[p.~55]{PW}. The
+implication (a)$\Rightarrow$(b) is Lemma~4.1 of \cite{PW} and its proof, applied to $n\bmod M$ for a pseudoprime $n$ in
+the class; the content of the theorem is that (c) implies (d).
+
+\begin{theorem}\label{thm:counter}
+Each of the classes
+\[
+26\bmod104\ \ (a=3),\qquad 8\bmod20\ \text{and}\ 12\bmod20\ \ (a=5),\qquad 8\bmod52\ \ (a=13)
+\]
+satisfies conditions \textup{(i)}, \textup{(ii)} and \textup{(iii)}, and no positive integer $n$ in it satisfies
+$a^n\equiv a\pmod n$. In particular none of them contains a base-$a$ pseudoprime, and the conjecture of Pomerance and
+Wagstaff, as printed, is false for $a=3$, $5$ and $13$, in the form ``infinitely many'' and in the form ``at least
+one''.
+\end{theorem}
+
+Each of these classes is the union of its refinements modulo $2m$ (modulo $3m$ for $26\bmod104$), and each of those
+violates (i) or (iii) (Remark~\ref{rem:refine}). By Theorem~\ref{thm:stable} below, every class with $\gcd(r,m)$ even that
+satisfies (i)--(iii) but not the condition \iiis{} introduced below is, for some multiple $M$ of $m$, the union of its
+refinements modulo $M$, each of which violates (i), (ii) or (iii) (condition (ii) is needed: for $a=18$ the refinement
+$54\bmod432$ of $54\bmod144$ satisfies (i) and (iii)), and by Theorem~\ref{thm:stablemain} so is every class that
+satisfies (i)--(iii) and contains no base-$a$ pseudoprime.
+
+The obstruction is a quadratic one that (iii) does not see at the modulus $m$; it is seen in the classes modulo a
+multiple of $m$ ($2m$ or $3m$ for these classes). If $n$ is even and $a^n\equiv a\pmod n$, then every odd
+prime $p\mid n$ with $p\nmid a$ has $\ell_a(p)\mid n-1$, which is odd, so $a$ is a quadratic residue modulo $p$ (for
+$a=2$ this is Lemma~2 of Cheng, Kinlaw and Nguyen \cite{CKN}, who deduce that every even base-$2$ pseudoprime is
+$\equiv2$ or $14\pmod{16}$). For
+$26\bmod104$ this fixes $n/26$ modulo $12$, and then $n\bmod3$, against the condition $\ell_3(13)=3\mid n-1$; for the
+other classes it forces $8\nmid n$, and then $n/4$ is a quadratic residue modulo $5$ or $13$, which the class forbids.
+Condition (iii) asks only that some $k$ in the class have $(a/k_{2a})=1$. Such a $k$ may contain powers of the primes of
+$2a$, and primes modulo which $a$ is a non-residue or has even order, that no pseudoprime in the class can contain; and
+(iii) does not take into account that every pseudoprime in the class is $\equiv1$ modulo $\ell_a(g_a)$.
+
+For classes with $g$ even, we replace (iii) by a condition \iiis{} (Definition~\ref{def:iiis}): it asks for a
+factorisation $n=guN$ of a candidate with $u$ composed of primes of $2a$, compatible with (ii) and with the order of $a$,
+and for a residue class of $N$ compatible with $r\bmod m$, with $n\equiv1$ modulo $\ell_a((gu)_a)$, and with $\jac aN=1$.
+It is a finite check. By Theorem~\ref{thm:stable}, \iiis{} is exactly the condition that, for every multiple $M$ of $m$,
+some refinement $r'\bmod M$ of the class satisfies (i)--(iii), and $M=\lcm(m,2a^2(a-1))$ suffices.
+
+\begin{theorem}\label{thm:necessity}
+Let $a\ge2$ and let $r\bmod m$ be a class with $g$ even.
+\begin{enumerate}[label=(\alph*)]
+\item If $r\bmod m$ contains a base-$a$ pseudoprime, then \textup{(i)} and \iiis{} hold.
+\item If \textup{(i)} and \iiis{} hold, then \textup{(ii)} and \textup{(iii)} hold.
+\item For $a=2$, conditions \textup{(i)}, \textup{(ii)} and \textup{(iii)} imply \iiis.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}\label{thm:stable}
+Let $a\ge2$, let $r\bmod m$ be a residue class, $g=\gcd(r,m)$, and $M_0:=\lcm(m,2a^2(a-1))$. The following are
+equivalent:
+\begin{enumerate}[label=(\alph*)]
+\item for every positive multiple $M$ of $m$ there is an integer $r'\equiv r\pmod m$ such that the class $r'\bmod M$
+satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)};
+\item there is an integer $r'\equiv r\pmod m$ such that the class $r'\bmod M_0$ satisfies \textup{(i)}, \textup{(ii)}
+and \textup{(iii)};
+\item \textup{(i)} and \textup{(ii)} hold if $g$ is odd, and \iiis{} holds if $g$ is even.
+\end{enumerate}
+If $g$ is odd, they are also equivalent to \textup{(i)}--\textup{(iii)} for $r\bmod m$ itself.
+\end{theorem}
+
+\begin{theorem}\label{thm:bases}
+Let $a\ge2$. Conditions \textup{(i)}, \textup{(ii)} and \textup{(iii)} imply \iiis{} in every residue class $r\bmod m$
+with $\gcd(r,m)$ even if and only if $a\in\cB$.
+\end{theorem}
+
+In Section~\ref{sec:bases}, $\cB$ is also described through the conductor of the character $\chi_a$
+(Proposition~\ref{prop:Bcond}), and (iii) and \iiis{} are decided, for a class with $\gcd(r,m)$ even that satisfies (i) and (ii), by three
+explicit tests (Proposition~\ref{prop:crit}). So the bases for which, among the classes with $\gcd(r,m)$ even that
+satisfy (i) and (ii), \iiis{} is stronger than (iii) are exactly the $a\ge2$ not in $\cB$.
+
+\begin{theorem}\label{thm:odd}
+Let $a\ge2$ and let $r\bmod m$ be a class with $g$ odd that satisfies \textup{(i)} and \textup{(ii)}. Then for every
+$\eps>0$ and every $x\ge x_0(\eps,a,r,m)$ there are more than $x^{1/108-\eps}$ base-$a$ pseudoprimes $n\le x$ with
+$n\equiv r\pmod m$, all of them odd. The number $x_0$ is ineffective.
+\end{theorem}
+
+For $g$ odd, (iii) is empty, so Theorem~\ref{thm:odd} proves the conjecture of Pomerance and Wagstaff, with
+$x^{1/108-\eps}$, for every class with $g$ odd and every base.
+
+\begin{theorem}\label{thm:even}
+Let $a\ge2$ and let $r\bmod m$ be a class with $g$ even that satisfies \textup{(i)} and \iiis. Then for every $\eps>0$
+and every $x\ge x_0(\eps,a,r,m)$ there are more than $x^{1/108-\eps}$ base-$a$ pseudoprimes $n\le x$ with $n\equiv r\pmod
+m$. The number $x_0$ is ineffective.
+\end{theorem}
+
+\begin{corollary}\label{cor:char}
+Let $a\ge2$ and let $r\bmod m$ be a residue class. The following are equivalent:
+\begin{enumerate}[label=(\alph*)]
+\item $r\bmod m$ contains a base-$a$ pseudoprime;
+\item \textup{(i)} and \textup{(ii)} hold if $g$ is odd, and \textup{(i)} and \iiis{} hold if $g$ is even;
+\item for every $\eps>0$ and every $x\ge x_0(\eps,a,r,m)$, $r\bmod m$ contains more than $x^{1/108-\eps}$ base-$a$
+pseudoprimes $n\le x$.
+\end{enumerate}
+For $a=2$, condition \textup{(b)} is equivalent to \textup{(i)}, \textup{(ii)} and \textup{(iii)}. In particular the
+conjecture of Pomerance and Wagstaff holds for $a=2$ in every residue class, in the form $P_{2,r,m}(x)>x^{1/108-\eps}$,
+and there are more than $x^{1/108-\eps}$ even base-$2$ pseudoprimes up to $x$.
+\end{corollary}
+
+The implication (a)$\Rightarrow$(c) has a direct form (Proposition~\ref{prop:onemany}): if a class contains one
+base-$a$ pseudoprime $n_1$, it contains more than $x^{1/108-\eps}$ base-$a$ pseudoprimes up to $x$, all divisible by
+$n_1$. This is the power-count form of Beeger's argument in the version of Li and Pomerance. For $n_1$ odd and
+squarefree it rests on \cite[Theorem~1.5]{Mel} alone. It covers, for instance, every class with $g$ odd and $m\le1000$
+that satisfies (i) and (ii) for $a=2$, since each of them contains an odd squarefree base-$2$ pseudoprime below $2^{64}$
+(Section~\ref{sec:checks}).
+
+Theorem~\ref{thm:stablemain} follows from Corollary~\ref{cor:char} and Theorem~\ref{thm:stable}, and
+Theorem~\ref{thm:main} from Theorems~\ref{thm:bases}, \ref{thm:odd} and~\ref{thm:even} and Lemma~\ref{lem:N}
+(Section~\ref{sec:proofs}). The multiples of $m$ modulo which no refinement of a class satisfies (i)--(iii) are
+determined in Proposition~\ref{prop:kill}.
+
+\subsection{What is proved, and what is not}\label{ss:notproved}
+
+\begin{enumerate}[label=(\arabic*)]
+\item Theorem~\ref{thm:counter} and Theorem~\ref{thm:necessity}(a) are elementary (Sections~\ref{sec:counter}
+and~\ref{sec:iiis}). Both have formal proofs in Lean~4 (version~4.33.1, with Mathlib): a statement file that imports
+only Mathlib defines base-$a$ pseudoprimes, the conditions (i)--(iii) as printed, the three forms of the conjecture
+(``infinitely many'', ``at least one'', and the count $x^{1-\eps}$) and \iiis, and a separate file proves the
+statements; Lean's \tn{\#print axioms} lists only \tn{propext}, \tn{Classical.choice} and \tn{Quot.sound}. An independent
+review compared every formal definition with the printed text of \cite{PW} and found that refuting the formal
+conjecture refutes the printed one. Part of this is also proved on the Prove2Me platform (Remark~\ref{rem:lean}). The
+Lean files are \leanloc. Theorem~\ref{thm:necessity}(b) is elementary and is not formalised; Theorem~\ref{thm:necessity}(c)
+is the case $a=2$ of Theorem~\ref{thm:bases}.
+\item Theorems~\ref{thm:stable} and~\ref{thm:bases} and part~(b) of Theorem~\ref{thm:main} are elementary
+(Sections~\ref{sec:stable} and~\ref{sec:bases}), and they too have formal proofs in Lean~4, version~4.33.1, in two
+further pairs of a statement file that imports only Mathlib and a proof file, with the definitions of the first pair
+copied verbatim and the same three axioms; an independent review of each pair compared the formal statements with the
+written statements from which Sections~\ref{sec:stable} and~\ref{sec:bases} were taken and with the printed text of
+\cite{PW}, and found them faithful. Formalised are: Theorem~\ref{thm:stable}, with its last sentence;
+Theorem~\ref{thm:bases}, with $\cB$ defined by~\eqref{eq:B} (and so Theorem~\ref{thm:necessity}(c)); and
+Theorem~\ref{thm:main}(b) in the form ``for every $a\ge2$ not in $\cB$ there are $r$ and $m\ge1$ such that $r\bmod m$
+satisfies (i)--(iii) and contains no base-$a$ pseudoprime''. The two forms ``infinitely many'' and ``at least one'' of
+the conjecture for one base $a$, and the statement that both fail for every $a\ge2$ not in $\cB$, were added to the
+last statement file after its review, the forms being those of the first statement file with the base fixed, together
+with a control (that $657$ lies in $\cB$ and $33$, $65$ and $153$ do not, Remark~\ref{rem:lean3}); they are proved with
+the same three axioms, and the form ``infinitely many'' for one base was compared, in the review of the formal
+statements of item~(4), with the form of the conjecture that the review of item~(1) had compared with the printed text
+of \cite{PW}, and found to agree. The formal proofs use, for Theorem~\ref{thm:main}(b), other classes than those of
+Proposition~\ref{prop:classes}, and Jacobi symbols and the reciprocity laws in place of the character $\chip$ of
+Section~\ref{sec:bases}; Lemma~\ref{lem:Z} is a lemma of the proof file. The elementary statements of
+Sections~\ref{sec:stable} and~\ref{sec:bases} that are not formalised are: the description of $\cB$ through the
+conductor (Proposition~\ref{prop:Bcond}), Lemmas~\ref{lem:prim} and~\ref{lem:S}, the criterion
+(Proposition~\ref{prop:crit}), the classes of Proposition~\ref{prop:classes}, the least modulus at which a class is
+killed (Proposition~\ref{prop:kill}), the least classes and the count of $\cB$ (Remarks~\ref{rem:least}
+and~\ref{rem:count}), Remark~\ref{rem:dropped}, the stronger reading of (iii) (Remark~\ref{rem:stronger}), and, for $g$
+even, the reading of (c) of Theorem~\ref{thm:stable} as ``(i) and \iiis''.
+\item Theorems~\ref{thm:odd} and~\ref{thm:even} rest on results of the earlier paper \cite{Mel}: its Theorems~1.5
+and~1.7 (Larsen's seed proposition with the exponent $1/108$, for every $\ell_0$), its Lemma~9.5 (primes in a residue
+class all of whose shifted prime factors split in a quadratic field) and its Lemma~9.6 (a form of Larsen's Lemma~18 with a
+square target in place of odd order). That paper rests in turn on Larsen's paper \cite{L}, an arXiv preprint. The
+results listed have formal proofs, accepted by the verifier of the Prove2Me platform, as described in
+\cite[Appendix~A]{Mel}. Besides them, the proofs use Dirichlet's theorem on primes in progressions and, for the auxiliary
+primes of Sections~\ref{sec:odd} and~\ref{sec:even}, either Lemma~\ref{lem:auxelem}, which is elementary, for the bases
+of Remark~\ref{rem:elem}, or Lemma~\ref{lem:aux}, which rests on Chebotarev's density theorem, for the others. For classes with $g$
+odd and squarefree, Theorem~\ref{thm:odd} rests on these inputs alone (Theorem~\ref{thm:oddsqf}). For classes with $g$
+odd and not squarefree, and for Theorem~\ref{thm:even}, the proofs rest also on Proposition~\ref{prop:seedsstar}, the
+seed proposition \cite[Proposition~4.1]{Mel} for every positive modulus, which we prove in Section~\ref{sec:inputs} by
+listing the changes to the proof in \cite{Mel}, and on \cite[Lemma~9.5]{Mel} for an even squarefree parameter $v$; its
+formal counterpart \tn{lemma\_9\_5\_split}, and its existence form \tn{p246y\_lastprime}, are stated for every
+squarefree integer $v\ne1$, even $v$ included, with the character $\chi_F$ of Lemma~\ref{lem:split} written as the
+Jacobi symbol $(v/\cdot)$ on the odd arguments that occur, so the case used here is an instance of them.
+\item The results on the existence of pseudoprimes are formalised for every base $a\ge2$, with no hypothesis on the
+base. The following have formal proofs in Lean~4 (version~4.33.1, with Mathlib), with the same three axioms:
+\begin{itemize}[leftmargin=*]
+\item Theorem~\ref{thm:main}, (a) and (b) in one formal theorem, with the count $x^{1/108-\eps}$ in (a);
+Theorem~\ref{thm:stablemain}, with its four items; Theorem~\ref{thm:odd}, with ``all of them odd'';
+Theorem~\ref{thm:even}; and the equivalence of (a), (b) and (c) of Corollary~\ref{cor:char}, with (b) as printed;
+\item Lemma~4.1 of \cite{PW}, the necessity of (i)--(iii), with the witness $k=n$ for (iii);
+\item Proposition~\ref{prop:seedsstar}, for every positive $m$; Lemma~\ref{lem:residuesstar} as stated, with (R1) and
+(R2), the choice of $k\in\{2,3\}$ and the converse for every $k'\ge2$, so also for $\sqf(a)\in\{5,15\}$;
+Lemma~\ref{lem:18star}, in both directions, for every real character $\chi$ modulo $q$ with $4\mid q$ and every $G>0$;
+Lemma~\ref{lem:aux} in the weaker form given after its proof, for every odd prime $\ell$; and the degree
+$[\Q(\zeta_n,a^{1/\ell}):\Q]=\ell\varphi(n)$ for an odd prime $\ell\mid n$ and $a$ not an $\ell$-th power (for $n=\ell$
+a step of the proof of Lemma~\ref{lem:aux}; the formal proof of the weaker form does not use it);
+\item Proposition~\ref{prop:onemany}, as stated, for every $a\ge2$ and every base-$a$ pseudoprime $n_1$;
+Lemmas~\ref{lem:Zplus} and~\ref{lem:auxelem}, and the first sentence of Lemma~\ref{lem:C}; and, in earlier formal files
+that do not use the platform theorem named below, the conjecture of Pomerance and Wagstaff for $a=2$ in every class
+that satisfies (i)--(iii), as printed and in the form $P_{2,r,m}(x)>x^{1/108-\eps}$ (Corollary~\ref{cor:char}), and the
+last clause of Corollary~\ref{cor:char}: for every $\eps>0$ and all large $x$ there are more than $x^{1/108-\eps}$ even
+base-$2$ pseudoprimes up to $x$.
+\end{itemize}
+The statements of the first three items are among sixteen formal theorems (Remark~\ref{rem:lean4}), in statement files that
+import Mathlib and, where needed, two files of definitions: the file of definitions of the Prove2Me mission of Remark~\ref{rem:lean},
+unchanged, and a second file, whose definitions are copies of those of item~(2) and of the earlier formal files of this
+item, equal to them by definition, as the kernel checks, except one new definition, of the admissible units of
+Section~\ref{sec:inputs}. An independent review checked the sixteen statements for truth, compared them with this
+paper, and found them faithful; it asked for no change to them. A further independent session found that the proved
+theorems have exactly these statements, identical as terms or equal up to the names of automatically generated instance
+arguments; it built the files again, checked the three axioms with Lean's command and with a walk of its own through
+the constants, and replayed every declaration of $89$ modules through Lean's kernel checker (\tn{leanchecker}): the
+modules written for items~(2) and~(4) that the new proofs import, the new ones, the two files of definitions, and the
+copied platform theorem on Frobenius elements with the theorems and definitions on which it rests. The built Lean files of \cite{Mel} and Mathlib were not replayed. The
+statements of the last item were compared with this paper in the reviews described in the disclosure at the end, and
+found faithful.
+
+The formal proofs rest on formal theorems of \cite{Mel} (Remark~\ref{rem:lean4}) and, through them, on the platform
+theorems that those use: the import closure has $404$ theorem modules, $221$ of the Prove2Me mission of \cite{Mel} and
+$183$ others, all accepted by the verifier of the platform and none refereed, and none of them a form of the Riemann
+hypothesis. For the auxiliary primes they rest also on the platform theorem
+\tn{NumberField.exists\_prime\_}\allowbreak\tn{isArithFrobAt\_of\_isGalois}: for a Galois extension $L/K$ of number
+fields, every $\sigma\in\Gal(L/K)$ and every finite set $S$ of natural numbers, there are a prime $p\notin S$ and a
+maximal ideal $\mathfrak P$ of the ring of integers of $L$ with $p\in\mathfrak P$ and $\sigma(x)\equiv x^p\pmod{\mathfrak
+P}$ for every integer $x$ of $L$. This theorem and the $13$ platform theorems on which it rests were written by other
+accounts of the platform, are accepted by its verifier and have not been refereed; a search of their sources found no
+form of the Riemann hypothesis. No other hypothesis is assumed. Chebotarev's density theorem is not formalised here: the
+platform theorem gives primes with a given Frobenius element, and no density. The proofs are checked by Lean's kernel and
+have not been reviewed otherwise.
+
+Not formalised are: Lemma~\ref{lem:aux} as stated, with $p\equiv c\pmod W$ (Remark~\ref{rem:lean4}); the second
+sentence of Lemma~\ref{lem:C}; Lemmas~\ref{lem:tau} and~\ref{lem:moduli} as stated (what the proof of
+Proposition~\ref{prop:seedsstar} uses of them is formalised in another form, Remark~\ref{rem:lean4});
+Theorems~\ref{thm:oddsqf}, \ref{thm:oddgen} and~\ref{thm:evenproof} as separate statements (they are parts of the formal
+proofs of Theorems~\ref{thm:odd} and~\ref{thm:even}), and the deduction of Theorems~\ref{thm:odd} and~\ref{thm:even}
+from the inputs as a formal theorem of its own (Remark~\ref{rem:lean4}); the statement that the conjecture as
+printed holds, in the form ``infinitely many'', for every $a\in\cB$, as a formal theorem (it follows at once from the
+count in (a); that it fails in both forms for every $a\notin\cB$ is a formal theorem of item~(2)); the sentence of Corollary~\ref{cor:char} that, for
+$a=2$, condition (b) is equivalent to (i), (ii) and (iii); the statement that $x_0$ is ineffective; and the counts of
+bases of Remark~\ref{rem:elem}, which are computed (Section~\ref{sec:checks}).
+\item The exponent is $1/108-\eps$ and the thresholds are ineffective; nothing is claimed towards the heuristic count
+$x^{1-o(1)}$.
+\end{enumerate}
+
+\subsection{Credit, and what is new}\label{ss:credit}
+The question, the conditions (i)--(iii) and their necessity are Pomerance and Wagstaff's \cite{PW}. The construction is
+Larsen's \cite{L}: two pools of primes, a fixed multiplier, and control of the product of the primes rather than of the
+primes themselves; it goes back to the framework of Alford, Granville and Pomerance \cite{AGP}. The exponent $1/108$, the
+form of Larsen's proposition for every $\ell_0$ and the multiplier lemma with a square target are from the author's
+earlier paper \cite{Mel}. Lemma~\ref{lem:Z} is the case of odd prime exponent of the theorem of Bang \cite{Bang} and
+Zsigmondy \cite{Zs} on primitive prime divisors; Lemma~\ref{lem:Zplus} is the same elementary argument for $b^k-1$ and
+$b^k+1$, and Lemma~\ref{lem:auxelem} uses it to choose the auxiliary primes without Chebotarev's theorem for most bases.
+Pomerance and Wagstaff apply Lemma~4.1 to refinements of a class in
+their own computation, without comment: they computed the even base-$2$ pseudoprimes below $10^{16}$ by testing
+$2^n\equiv2\pmod n$ ``for every $n\equiv2$ or $14\pmod{16}$, except for multiples of $9$'', and note that the condition
+$\gcd(n,2145)=1$ could replace the one on multiples of $9$ \cite[p.~66]{PW}; every refinement of $0\bmod2$ so excluded
+violates (i), (ii) or (iii) ($0$, $4$, $8$ and $12\bmod16$ violate (ii), $6$ and $10\bmod16$ violate (iii), and
+$0\bmod18$, and $0\bmod6$, $10$, $22$, $26$ for $2145=3\cdot5\cdot11\cdot13$, violate (i)). They do not state the
+conjecture for refinements, and for base~$2$ a class that satisfies (i)--(iii) has, modulo every multiple of $m$, a
+refinement that satisfies them (Theorems~\ref{thm:necessity}(c) and~\ref{thm:stable}). That the classes of Theorem~\ref{thm:counter} are unions of refinements that violate
+(i) or (iii) was observed in a review of an earlier version of this paper (see the disclosure at the end). New here: the
+determination of the bases (Theorems~\ref{thm:main} and~\ref{thm:bases}) and the form of the conjecture for every base
+(Theorems~\ref{thm:stablemain} and~\ref{thm:stable}), with the criterion of Proposition~\ref{prop:crit} and the least
+killing modulus of Proposition~\ref{prop:kill}; the counterexamples (Theorem~\ref{thm:counter}); the condition \iiis{} and
+Theorem~\ref{thm:necessity}; the use of auxiliary primes $p_0\equiv7\pmod{12}$ that are not Korselt primes, which removes
+the obstruction modulo~$12$ that Carmichael numbers have (Section~\ref{sec:odd}); the seed proposition for even and
+non-squarefree moduli (Proposition~\ref{prop:seedsstar}); the residue lemma with a character
+(Lemma~\ref{lem:residuesstar}), including a new obstruction modulo $20$ for $\sqf(a)\in\{5,15\}$; and the assembly of
+Theorems~\ref{thm:odd} and~\ref{thm:even}. In December 2026 we searched arXiv (its API, by several combinations of
+``pseudoprime'', ``residue class'', ``arithmetic progression'', ``even pseudoprimes''), the four works that OpenAlex
+lists as citing \cite{PW}, and the open web, and found no earlier counterexample to or correction of the conjecture, and
+no power lower bound for even pseudoprimes; in January 2027 we searched zbMATH Open (its record Zbl~1484.11188 of
+\cite{PW}, the two documents it lists as citing it, and its entries on pseudoprimes in progressions and residue classes)
+with the same result; MathSciNet was not searched. A version of
+\cite{PW} dated 7 November 2023 on the second author's web page states the conjecture with its condition (1), the analogue of (1.1), alone \cite{PWv}; that
+form is already refuted by the example $6\bmod16$ of the published version, and the classes of Theorem~\ref{thm:counter} refute it as well.
+For Theorems~\ref{thm:stable} and~\ref{thm:bases} we searched the published and the arXiv version of \cite{PW} (for
+``refine'', ``subclass'', ``multiple'', ``modulus'', ``lift'', ``base 3'', ``base 5'', ``other bases'', ``every
+base'') and the paper of Li and Pomerance \cite{LP}: Pomerance and Wagstaff compute only for base~$2$ and make no
+remark on refinements beyond the computation quoted above, and Li and Pomerance do not discuss residue classes; a
+generic search of the open web found nothing beyond \cite{PW} and its versions.
+
+\section{Preliminaries}\label{sec:prelim}
+
+Throughout, $a\ge2$; $v_p$ is the $p$-adic valuation, $\lambda$ is Carmichael's function, $\omega(n)$ is the number of
+prime factors of $n$, and $\sqf(t)$ is the squarefree part of a positive integer $t$ (the squarefree $t'$ with $t=s^2t'$).
+
+\begin{lemma}\label{lem:local}
+Let $n\ge2$. Then $a^n\equiv a\pmod n$ if and only if, for every prime power $p^e\parallel n$, either $p\nmid a$ and
+$\ell_a(p^e)\mid n-1$, or $p\mid a$ and $e\le v_p(a)$. In particular $n$ is a base-$a$ pseudoprime if and only if $n$ is
+composite, $\ell_a(n_a)\mid n-1$ and $n/n_a\mid a$.
+\end{lemma}
+
+\begin{proof}
+By the Chinese remainder theorem it suffices to consider one $p^e\parallel n$. If $p\nmid a$, then $a^n\equiv a\pmod{p^e}$
+if and only if $a^{n-1}\equiv1\pmod{p^e}$, that is, $\ell_a(p^e)\mid n-1$. If $p\mid a$, then $a^{n-1}-1$ is prime to
+$p$ (as $n\ge2$), so $p^e\mid a(a^{n-1}-1)$ if and only if $p^e\mid a$. The last sentence follows, since
+$\ell_a(n_a)=\lcm\{\ell_a(p^e):p^e\parallel n,\ p\nmid a\}$ and $n/n_a=\prod_{p\mid a}p^{v_p(n)}$.
+\end{proof}
+
+For an odd positive integer $n$ prime to $a$ we write $\chi_a(n):=\jac an$, the Jacobi symbol.
+
+\begin{lemma}\label{lem:chi}
+The function $\chi_a$ extends to a real Dirichlet character modulo $4a$ with $\chi_a(-1)=1$; it is principal if and
+only if $a$ is a square, and $\chi_a(n)=\jac{\sqf(a)}n$.
+\end{lemma}
+
+\begin{proof}
+Write $a=2^ea'$ with $a'$ odd. For odd $n>0$ prime to $a$, $\jac an=\jac2n^e\jac{a'}n$, and by the reciprocity law for
+the Jacobi symbol $\jac{a'}n=\jac n{a'}(-1)^{\frac{a'-1}2\cdot\frac{n-1}2}$. Here $\jac2n$ depends on $n\bmod 8$, and it
+enters only if $e$ is odd, in which case $8\mid4a$; $\jac n{a'}$ depends on $n\bmod a'$, and the sign on $n\bmod4$. So
+$\chi_a$ is periodic modulo $4a$ and multiplicative, hence a character modulo $4a$, and it is real. At $n=4a-1$:
+$\jac2n=1$ when $8\mid4a$, $\jac n{a'}=\jac{-1}{a'}=(-1)^{(a'-1)/2}$, and the sign is $(-1)^{(a'-1)/2}$, as
+$\frac{n-1}2$ is odd; so $\chi_a(-1)=1$. Finally $\jac an=\jac{\sqf(a)}n$ because $\jac{s^2}n=1$ for $n$ prime to $s$;
+the characters $n\mapsto\jac sn$ for distinct positive squarefree $s$ are distinct, and only $s=1$ gives the principal
+character.
+\end{proof}
+
+\begin{lemma}\label{lem:oddorder}
+Let $p$ be an odd prime with $p\nmid a$.
+\begin{enumerate}[label=(\alph*)]
+\item If $\ell_a(p)$ is odd, then $\jac ap=1$.
+\item If $p\equiv3\pmod4$, then $\ell_a(p)$ is odd if and only if $\jac ap=1$, and then $\ell_a(p)\mid\frac{p-1}2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) In the cyclic group $(\Z/p\Z)^{\times}$ an element of odd order $o$ is the square of its $\frac{o+1}2$-th power.
+(b) $\jac ap\equiv a^{(p-1)/2}\pmod p$, and $\frac{p-1}2$ is odd; so $\jac ap=1$ if and only if $\ell_a(p)\mid\frac{p-1}2$,
+which holds if and only if $\ell_a(p)$ is odd.
+\end{proof}
+
+\begin{corollary}\label{cor:key}
+Let $n$ be even with $a^n\equiv a\pmod n$. Then every prime $p\mid n$ with $p\nmid2a$ has $\jac ap=1$, and $\chi_a(N)=1$
+for every odd positive divisor $N$ of $n$ that is prime to $a$.
+\end{corollary}
+
+\begin{proof}
+For $p\mid n$, $p\nmid 2a$, Lemma~\ref{lem:local} gives $\ell_a(p)\mid\ell_a(p^{v_p(n)})\mid n-1$, which is odd; apply
+Lemma~\ref{lem:oddorder}(a) and multiplicativity.
+\end{proof}
+
+\begin{lemma}\label{lem:unit}
+Let $r\bmod m$ be a class and $g=\gcd(r,m)$. Then $r/g$ is a unit modulo $m/g$. If \textup{(i)} holds, then no prime of
+$g$ divides $\ell_a(g_a)$.
+\end{lemma}
+
+\begin{proof}
+Let $\ell$ be a prime dividing $m/g$. If $\ell\nmid g$, then $\ell\nmid r$, as $\ell\mid m$. If $\ell\mid g$, then
+$v_\ell(m)>v_\ell(g)=\min(v_\ell(r),v_\ell(m))$, so $v_\ell(r)=v_\ell(g)$ and $\ell\nmid r/g$. For the second statement,
+a prime of $g$ dividing $\ell_a(g_a)$ divides $m$, hence $h$, hence $r-1$; but it divides $r$.
+\end{proof}
+
+\section{The counterexamples}\label{sec:counter}
+
+\begin{proof}[Proof of Theorem~\ref{thm:counter}]
+\emph{The conditions.} The following table gives $g$, $g_a$, $\ell_a(g_a)$, $h$ and a witness $k$ for (iii).
+\begin{center}
+\begin{tabular}{@{}cccccccl@{}}
+\toprule
+$a$ & class & $g$ & $g_a$ & $\ell_a(g_a)$ & $h$ & $g/g_a$ & witness $k$, with $k_{2a}$\\
+\midrule
+$3$ & $26\bmod104$ & $26$ & $26$ & $3$ & $1$ & $1$ & $26$, $k_6=13$, $\jac3{13}=1$\\
+$5$ & $8\bmod20$ & $4$ & $4$ & $1$ & $1$ & $1$ & $8$, $k_{10}=1$\\
+$5$ & $12\bmod20$ & $4$ & $4$ & $1$ & $1$ & $1$ & $32$, $k_{10}=1$\\
+$13$ & $8\bmod52$ & $4$ & $4$ & $1$ & $1$ & $1$ & $8$, $k_{26}=1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $\ell_3(26)=3$ as $3^3=27\equiv1\pmod{26}$; $\ell_5(4)=\ell_{13}(4)=1$; and $\jac3{13}=\jac{13}3=\jac13=1$. So
+$h=1$ divides $r-1$, $g/g_a=1$ divides $a$, and (iii) holds with the witness shown. Three of these witnesses have
+$k_{2a}=1$; witnesses with $k_{2a}$ an odd prime are $26$, $88$, $152$ and $424$, with $k_{2a}=13$, $11$, $19$ and $53$:
+$\jac5{11}=\jac{11}5=1$, $\jac5{19}=\jac{19}5=1$ and $\jac{13}{53}=\jac{53}{13}=1$.
+
+\emph{(a) $a=3$, $26\bmod104$.} Let $n>0$, $n\equiv26\pmod{104}$, with $3^n\equiv3\pmod n$. As $13\mid n$ and $\ell_3(13)=3$,
+Lemma~\ref{lem:local} gives $3\mid n-1$; so $3\nmid n$. Write $n=2M$; then $M\equiv13\pmod{52}$, so $M$ is odd,
+$M\equiv1\pmod4$ and $3\nmid M$. By Corollary~\ref{cor:key} every prime $p\mid M$ has $\jac3p=1$, that is,
+$p\equiv\pm1\pmod{12}$ (by reciprocity, $\jac3p=\jac p3(-1)^{(p-1)/2}$). So $M\equiv\pm1\pmod{12}$, and as
+$M\equiv1\pmod4$, $M\equiv1\pmod{12}$. Then $n=2M\equiv2\pmod3$, against $n\equiv1\pmod3$.
+
+\emph{(b) $a=5$, $8\bmod20$ and $12\bmod20$.} Let $n>0$ be in one of these classes, with $5^n\equiv5\pmod n$. Then
+$n\equiv3$, respectively $2\pmod5$, so $5\nmid n$, and $4\mid n$. If $8\mid n$, Lemma~\ref{lem:local} gives
+$\ell_5(8)=2\mid n-1$, which is odd; so $n=4K$ with $K$ odd and prime to $5$. By Corollary~\ref{cor:key} every prime
+$p\mid K$ has $\jac p5=\jac5p=1$; so $K\equiv\pm1\pmod5$ and $n\equiv\pm4\pmod5$, which is neither $3$ nor $2$.
+
+\emph{(c) $a=13$, $8\bmod52$.} Let $n>0$, $n\equiv8\pmod{52}$, with $13^n\equiv13\pmod n$. Then $n\equiv8\pmod{13}$, so
+$13\nmid n$, and $4\mid n$. As $13\equiv5\pmod8$, $\ell_{13}(8)=2$, so $8\nmid n$ as in (b), and $n=4K$ with $K$ odd and
+prime to $13$. Every prime $p\mid K$ has $\jac p{13}=\jac{13}p=1$, so $K$, and with it $n=4K$, is a quadratic residue
+modulo $13$. But $\jac8{13}=\jac2{13}=-1$, as $13\equiv5\pmod8$.
+
+So no positive integer in these classes satisfies $a^n\equiv a\pmod n$. As (i)--(iii) hold for them, the conjecture fails in
+both forms.
+\end{proof}
+
+The neighbouring classes behave as the conjecture predicts: $286=2\cdot11\cdot13$ is a base-$3$ pseudoprime in
+$26\bmod52$ (it lies in $78\bmod104$), and $4$ and $124=4\cdot31$ are base-$5$ pseudoprimes in $4\bmod20$
+(Section~\ref{sec:checks}).
+
+\begin{remark}[Formal verification]\label{rem:lean}
+The formalisation consists of a statement file \tn{PWStatement.lean} and a proof file \tn{PWDisproof.lean}, which begins
+with a verbatim copy of the statement file (namespace \tn{PW}). In the statement file a base-$a$ pseudoprime is a natural number $n$ with $1<n$, $n$ not prime and $a^n\equiv
+a\pmod n$; $n_a$ is the largest divisor of $n$ coprime to $a$; $\ell_a(n)$ is the order of $a$ in $\Z/n\Z$; condition (i)
+is read in $\Z$; and (iii) asks for a positive $k$. The theorem \tn{propositionC} states that each of the four classes
+satisfies (i)--(iii) and contains no base-$a$ pseudoprime, and \tn{headline} that the three forms of the conjecture
+(infinitely many, at least one, and at least $x^{1-\eps}$ up to $x$ for large $x$) are false. The proofs of the
+non-existence statements prove more, that no $n$ in the classes has $a^n\equiv a\pmod n$, by the argument above:
+$a\equiv(a^{n/2})^2\pmod n$ for even $n$, and reciprocity for the Jacobi symbol. Controls in the same file prove
+that $286$ is a base-$3$ pseudoprime, that $161038$ and $341$ are base-$2$ pseudoprimes, that $4$ is a base-$5$
+pseudoprime, that $26\bmod52$ satisfies (i)--(iii) and contains $286$, and that (i) fails for $15\bmod20$ and $a=2$
+(Pomerance and Wagstaff's example \cite[p.~55]{PW}).
+
+Eight statements of this formalisation, with the same definitions in a namespace of another name, form the mission
+``PomeranceWagstaff'' of the Prove2Me platform,
+\url{https://prove2.me/missions/b8b202b6-323e-429e-9b9d-f869b2cf0faa}, together with a file of the definitions: one
+theorem for each of the four classes (\tn{class\_3\_26\_104}, \tn{class\_5\_8\_20}, \tn{class\_5\_12\_20},
+\tn{class\_13\_8\_52}), the statement that a class with these properties refutes the conjecture in the form
+``infinitely many'' (\tn{counterexample\_refutes}), the statement that this form, the printed one, is false
+(\tn{pw\_conjecture\_false}), Lemma~\ref{lem:N} (\tn{lemma\_n}), and the statement that $286$ and $161038$ are
+pseudoprimes to the bases $3$ and $2$ (\tn{pseudoprime\_examples}). All eight were proved on the platform, that is,
+accepted by its verifier. The forms ``at least one'' and ``at least $x^{1-\eps}$'', the theorem \tn{headline} and the
+other controls are in the local files only.
+\end{remark}
+
+\begin{remark}[Refinement]\label{rem:refine}
+Lemma~4.1 of \cite{PW} applies to every class, hence to the classes $r+jm\bmod tm$ ($0\le j<t$) that make up $r\bmod m$.
+For $a=5$, the class $8\bmod20$ is the union of $8\bmod40$, which violates (i) ($g=8$, $\ell_5(8)=2$, $h=2\nmid7$), and
+$28\bmod40$, which violates (iii) (every $k$ in it is $4K$ with $K\equiv7\pmod{10}$, and $\jac5K=\jac K5=-1$); likewise
+$12\bmod20$ is the union of $12\bmod40$, which violates (iii) ($K\equiv3\pmod{10}$), and $32\bmod40$, which violates (i)
+($h=2\nmid31$). For $a=13$, $8\bmod52$ is the union of $8\bmod104$, which violates (i) ($h=2\nmid7$), and $60\bmod104$,
+which violates (iii) ($K\equiv15\pmod{26}$, $\jac{13}K=\jac2{13}=-1$). For $a=3$, $26\bmod104$ is the union of $26$,
+$130$ and $234\bmod312$; the first and the last violate (i) ($g=26$, resp.\ $78$, and $h=3$, which divides neither $25$
+nor $233$), and $130\bmod312$ violates (iii) ($K\equiv5\pmod{12}$, $\jac3{13K}=\jac3K=-1$). For the class $174\bmod232$
+of Remark~\ref{rem:mech} ($a=7$) each of its seven refinements modulo $7m$ violates (i) or (iii). So
+Theorem~\ref{thm:counter} also follows from Lemma~4.1 of \cite{PW} itself: conditions (i)--(iii) are necessary for every
+refinement, but a class may satisfy them while none of its refinements to a suitable multiple of the modulus does. By
+Theorem~\ref{thm:stable} this happens exactly for the classes that satisfy (i)--(iii) but not \iiis{} (for $g$ even), and
+by Proposition~\ref{prop:kill} the least such multiple is $3m$, $2m$, $2m$ and $2m$ for the four classes and $7m$ for
+$174\bmod232$, and the others are its multiples.
+\end{remark}
+
+\section{The condition for classes with \texorpdfstring{$g$}{g} even}\label{sec:iiis}
+
+\begin{definition}\label{def:iiis}
+Let $r\bmod m$ be a class with $g=\gcd(r,m)$ even. A \emph{$2a$-cofactor} of $r\bmod m$ is an integer $u\ge1$, all of
+whose prime factors divide $2a$, with $\gcd(u,m/g)=1$, such that $G:=gu$ satisfies
+\begin{enumerate}[label=(G\arabic*)]
+\item $v_p(G)\le v_p(a)$ for every prime $p\mid a$;
+\item $\ell:=\ell_a(G_a)$ is odd;
+\item $\gcd(G,\ell)=1$.
+\end{enumerate}
+Condition \iiis{} asks that there be a $2a$-cofactor $u$ and an integer $\beta\ge1$ prime to $2a$ with
+\[
+\beta u\equiv r/g\pmod{m/g},\qquad \beta\,gu\equiv1\pmod{\ell_a((gu)_a)},\qquad \jac a\beta=1 .
+\]
+\end{definition}
+
+The conditions on $\beta$ depend only on $\beta\bmod\lcm(m/g,\ell,4a)$ (Lemma~\ref{lem:chi}), and the $2a$-cofactors form
+a finite set: by (G1), $v_p(u)\le v_p(a)$ for $p\mid a$, and if $a$ is odd, $\ell_a(2^{v_2(G)})$ is a power of $2$, so
+(G2) forces $a\equiv1\pmod{2^{v_2(G)}}$. So \iiis{} is a finite check. It also follows that $\ell=\ell_a(g_a)$ for every
+$2a$-cofactor: the primes of $u$ divide $2a$, so $G_a=g_a$ if $a$ is even, and $G_a=g_a2^{v_2(u)}$ with
+$\ell_a(2^{v_2(G)})=1$ if $a$ is odd. By (G3), $\gcd(m/g,\ell)=\gcd(m,\ell)=h$. Hence, if (i) holds, the two congruences
+$N\equiv(r/g)u^{-1}\pmod{m/g}$ and $N\equiv G^{-1}\pmod\ell$ agree modulo $h$ (they ask $r\equiv1\pmod h$) and define a
+reduced class $\alpha_u$ modulo $q_u:=\lcm(m/g,\ell)$ (Lemma~\ref{lem:unit}); and \iiis{} says that some $\alpha_u$ has a
+lift $\beta$ to a unit modulo $\lcm(q_u,4a)$ with $\chi_a(\beta)=1$. Conversely, \iiis{} implies (i): modulo $h$, which
+divides $m/g$ and $\ell$, the congruences for $\beta$ give $r/g\equiv\beta u\equiv g^{-1}$, so $r\equiv1\pmod h$. So for $g$
+even, ``(i) and \iiis'' is equivalent to \iiis; we keep (i) in the statements to make the comparison with (i)--(iii)
+visible. The formal statement \tn{CondIIIstar} of Remark~\ref{rem:lean} is Definition~\ref{def:iiis} as written.
+
+\begin{lemma}[Theorem~\ref{thm:necessity}(a)]\label{lem:N}
+If a class $r\bmod m$ with $g$ even contains a base-$a$ pseudoprime $n$, then \textup{(i)} and \iiis{} hold.
+\end{lemma}
+
+\begin{proof}
+Condition (i) is \cite[Lemma~4.1]{PW}. Put $K:=n/g$; then $K\equiv r/g\pmod{m/g}$, a unit by Lemma~\ref{lem:unit}. Let
+$u$ be the largest divisor of $K$ whose prime factors divide $2a$, and $N':=K/u$; so $\gcd(u,m/g)=1$, and $N'$ is odd
+and prime to $a$. As $G:=gu$ divides $n$, Lemma~\ref{lem:local} gives (G1), and $\ell_a(G_a)\mid\ell_a(n_a)\mid n-1$, which
+is odd, gives (G2); a prime dividing $G$ and $\ell_a(G_a)$ would divide $n$ and $n-1$, so (G3) holds. Now $N'u=K\equiv
+r/g\pmod{m/g}$, and $GN'=n\equiv1\pmod{\ell_a(G_a)}$. Finally $\jac a{N'}=1$ by Corollary~\ref{cor:key}. So $\beta:=N'$
+works.
+\end{proof}
+
+The formal counterpart is the theorem \tn{lemmaN} of the Lean files of Remark~\ref{rem:lean}.
+
+\begin{lemma}[Theorem~\ref{thm:necessity}(b)]\label{lem:Nprime}
+Let $r\bmod m$ be a class with $g$ even that satisfies \textup{(i)} and \iiis. Then it satisfies \textup{(ii)} and
+\textup{(iii)}.
+\end{lemma}
+
+\begin{proof}
+Let $u$ and $\beta$ be as in \iiis, $G=gu$ and $\ell=\ell_a(G_a)$. (ii): for $p\mid a$, $v_p(g)\le v_p(G)\le v_p(a)$ by
+(G1), and $g/g_a=\prod_{p\mid a}p^{v_p(g)}$. (iii): by Dirichlet's theorem there is a prime $N\equiv\beta\pmod{\lcm(m/g,
+\ell,4a)}$, $N>2a$. Put $k:=GN$. Then $k=g\cdot uN$ with $uN\equiv r/g\pmod{m/g}$, so $k\equiv r\pmod m$, and $k_{2a}=
+g_{2a}N$, since the primes of $u$ divide $2a$. Every prime $p\mid g_{2a}$ divides $G_a$, so $\ell_a(p)\mid\ell$ is odd and
+$\jac ap=1$ (Lemma~\ref{lem:oddorder}(a)). Hence $\jac a{k_{2a}}=\jac aN=\chi_a(\beta)=1$.
+\end{proof}
+
+\begin{lemma}[Theorem~\ref{thm:necessity}(c)]\label{lem:N2}
+Let $a=2$, and let $r\bmod m$ be a class with $g$ even that satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)}. Then
+$u=1$ is a $4$-cofactor, and \iiis{} holds with it.
+\end{lemma}
+
+\begin{proof}
+By (ii), $v_2(g)=1$; a $4$-cofactor is a power of $2$, and (G1) forces $u=1$. Then $G=g$ and $\ell=\ell_2(g_2)$, where $g_2$ is
+the odd part of $g$. If $\ell$ were even, then $2\mid\gcd(\ell,m)=h\mid r-1$, while $r$ is even; so (G2) holds. A prime of
+$g$ dividing $\ell$ would divide $h$, hence $r-1$ and $r$; so (G3) holds. It remains to find $\beta$ with $\beta\equiv
+r/g\pmod{m/g}$, $\beta g\equiv1\pmod\ell$ and $\jac2\beta=1$. As $\ell$ is odd and $\jac2\beta$ depends on $\beta\bmod8$,
+such a $\beta$ exists (with the residue $1$ or $7$ modulo $8$, according to the residue of $r/g$ modulo $\gcd(m/g,8)\mid4$)
+unless $8\mid m/g$ and $\jac2{r/g}=-1$. In that case every $k\equiv r\pmod m$ is $k=gK$ with $K\equiv r/g\pmod8$, so $K$
+is odd, $k_4=g_2K$, and $\jac2{k_4}=\jac2{g_2}\jac2K=\jac2{r/g}=-1$, because every prime $p\mid g_2$ has $\ell_2(p)\mid\ell$
+odd and so $\jac2p=1$; then (iii) fails.
+\end{proof}
+
+The class $6\bmod16$ of Pomerance and Wagstaff's example \cite[p.~55]{PW} is of the last kind. Lemma~\ref{lem:N2} is
+also the case $a=2$ of Theorem~\ref{thm:bases}, as $2\in\cB$.
+
+\begin{remark}[Where \textup{(iii)} and \iiis{} differ]\label{rem:mech}
+For the classes of Theorem~\ref{thm:counter}, \iiis{} fails as follows. For $26\bmod104$ and $a=3$, the $6$-cofactors
+prime to $m/g=4$ are $1$ and $3$; $u=3$ violates (G3), as $\ell_3(13)=3$; for $u=1$, $\beta\equiv1\pmod4$ and
+$26\beta\equiv1\pmod3$ give $\beta\equiv5\pmod{12}$, and $\jac35=-1$. For $8$ and $12\bmod20$ and $a=5$, $u=2^e$, and
+$e\ge1$ violates (G2), as $v_2(G)\ge3$ and $\ell_5(8)=2$; for $u=1$, $\beta\equiv2$, respectively $3\pmod5$, and
+$\jac5\beta=\jac\beta5=-1$. For $8\bmod52$ and $a=13$, likewise $\beta\equiv2\pmod{13}$ and $\jac2{13}=-1$. Three
+mechanisms make (iii) weaker than \iiis: (M1) the condition $n\equiv1\pmod{\ell_a(g_a)}$ fixes $n$ modulo a prime that
+divides the conductor of $\chi_a$ but not $m$ (the prime $3$ for $a=3$); (M2) the witness $k$ may contain a power of $2$
+that no pseudoprime in the class contains ($8\nmid n$ when $a\equiv5\pmod8$); (M3) it may contain a prime of $a$ to a
+higher power than $a$ does.
+
+The same happens for other bases. For $a=7$ and $174\bmod232$ (mechanism (M1)): $g=58$, $\ell_7(58)=\ell_7(29)=7$, $h=1$,
+and $k=174$ has $k_{14}=87$ and $\jac7{87}=\jac73\jac7{29}=1$, so (i)--(iii) hold. But a base-$7$ pseudoprime $n=58K$ in
+the class has $K\equiv3\pmod4$ and $7\mid n-1$, so $K\equiv4\pmod7$, while $\chi_7(K)=\jac K7\chi_{-4}(K)=1$
+(Corollary~\ref{cor:key}) forces $\jac K7=-1$; and $\jac47=1$. A computation of \iiis{} for all even classes modulo $m\le
+M$ (Section~\ref{sec:checks}) gives the following counts of classes that satisfy (i)--(iii) (with the witness $k$ searched
+among $r+jm$, $0\le j<4096$) but not \iiis, and so contain no base-$a$ pseudoprime by Lemma~\ref{lem:N}:
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+$a$ & $M$ & even classes & (i)--(iii) & (i)--(iii), not \iiis & first such classes\\
+\midrule
+$2$ & $300$ & $11{,}325$ & $6{,}724$ & $0$ & \\
+$3$ & $300$ & $11{,}325$ & $7{,}588$ & $3$ & $26\bmod104$, $26\bmod208$, $130\bmod208$\\
+$5$ & $200$ & $5{,}050$ & $3{,}896$ & $51$ & $8\bmod20$, $12\bmod20$, $22\bmod44$, $8\bmod60$\\
+$6$ & $200$ & $5{,}050$ & $3{,}507$ & $0$ & \\
+$7$ & $300$ & $11{,}325$ & $7{,}756$ & $1$ & $174\bmod232$\\
+$10$ & $150$ & $2{,}850$ & $2{,}042$ & $0$ & \\
+$11$ & $150$ & $2{,}850$ & $1{,}844$ & $0$ & \\
+$13$ & $150$ & $2{,}850$ & $2{,}412$ & $6$ & $8\bmod52$, $20\bmod52$, $24\bmod52$\\
+$15$ & $150$ & $2{,}850$ & $2{,}065$ & $0$ & \\
+$18$ & $200$ & $5{,}050$ & $3{,}472$ & $4$ & $42\bmod112$, $70\bmod112$, $54\bmod144$, $90\bmod144$\\
+$21$ & $200$ & $5{,}050$ & $4{,}497$ & $6$ & $8\bmod84$, $32\bmod84$\\
+$29$ & $150$ & $2{,}850$ & $2{,}218$ & $14$ & $8\bmod116$, $12\bmod116$\\
+$45$ & $150$ & $2{,}850$ & $2{,}561$ & $5$ & $8\bmod60$, $28\bmod60$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In every row, no class satisfies (i) and \iiis{} without satisfying (i)--(iii), as Lemma~\ref{lem:Nprime} requires. For
+$a=18$ the classes modulo $144$ are of kind (M3) (the witness $k=54$ for $54\bmod144$ has $v_3(54)>v_3(18)$), and those
+modulo $112$ fail (G3) for every cofactor divisible by $3$, as $\ell_{18}(7)=3$.
+
+Section~\ref{sec:bases} explains these mechanisms (Proposition~\ref{prop:crit}). In (M1), the conductor $f$ of $\chi_a$
+does not divide $m/g$ but divides $\lcm(m/g,\ell_a(g_a))$; (M2), (M3) and the classes modulo $112$ for $a=18$ use a prime
+$p\mid2a$ with $p\nmid f$ and $\chip(p)=-1$ that (iii) may use and \iiis{} may not, because the exponent of $p$ allowed
+by (ii) or by the order of $a$ is used up, or because $p\mid\ell_a(g_a)$. The table does not reach the bases $6$, $10$,
+$11$ and $15$, whose least classes of this kind have larger moduli (Remark~\ref{rem:least}).
+\end{remark}
+
+\section{The conditions at every multiple of the modulus}\label{sec:stable}
+
+For a class $\rho\bmod M$ ($M\ge1$) we put $g':=\gcd(\rho,M)$, with $\gcd(0,M)=M$, and we say that $\rho\bmod M$
+satisfies (i), (ii) or (iii) if it does with $\rho$, $M$ and $g'$ in place of $r$, $m$ and $g$. A \emph{refinement} of
+$r\bmod m$ to a positive multiple $M$ of $m$ is a class $r'\bmod M$ with $r'\equiv r\pmod m$. For odd $a$ we put
+$t:=v_2(a-1)$; for $e\ge1$, $\ell_a(2^e)$ is a power of $2$, and it is $1$ if and only if $2^e\mid a-1$, that is,
+$e\le t$.
+
+\begin{lemma}[coarsening]\label{lem:coarsen}
+Let $M_1\mid M_2$ and $\rho\in\Z$. If $\rho\bmod M_2$ satisfies \textup{(i)}, \textup{(ii)} or \textup{(iii)}, then
+$\rho\bmod M_1$ satisfies the same condition.
+\end{lemma}
+
+\begin{proof}
+Let $g_j:=\gcd(\rho,M_j)$; then $g_1\mid g_2$, so $(g_1)_a\mid(g_2)_a$ and $\ell_a((g_1)_a)\mid\ell_a((g_2)_a)$. (i):
+$\gcd(\ell_a((g_1)_a),M_1)$ divides $\gcd(\ell_a((g_2)_a),M_2)$, which divides $\rho-1$. (ii): $g_1/(g_1)_a=\prod_{p\mid
+a}p^{v_p(g_1)}$ divides $g_2/(g_2)_a$, which divides $a$. (iii): if $g_1$ is even, so is $g_2$, and a witness
+$k\equiv\rho\pmod{M_2}$ is $\equiv\rho\pmod{M_1}$.
+\end{proof}
+
+We say that a positive multiple $M$ of $m$ \emph{kills} $r\bmod m$ if no refinement of $r\bmod m$ to $M$ satisfies
+(i)--(iii). By Lemma~\ref{lem:coarsen}, every multiple of a modulus that kills $r\bmod m$ kills it too; and the
+refinement of $r\bmod m$ to $M=m$ is $r\bmod m$ itself.
+
+\begin{lemma}[pinning]\label{lem:pin}
+Let $\rho\bmod M$ be a class, $g'=\gcd(\rho,M)$, and $p$ a prime with $v_p(g')<v_p(M)$. Then every $k\equiv\rho\pmod
+M$ has $v_p(k)=v_p(g')$.
+\end{lemma}
+
+\begin{proof}
+$g'$ divides $\rho$ and $M$, hence $k$. If $p^{v+1}\mid k$ with $v:=v_p(g')$, then, as $p^{v+1}\mid M$, also
+$p^{v+1}\mid\rho$, so $p^{v+1}\mid\gcd(\rho,M)=g'$, which is false.
+\end{proof}
+
+\begin{proposition}\label{prop:C}
+Let $r\bmod m$ be a class with $g$ even that satisfies \iiis, with $u$ and $\beta$ as in Definition~\ref{def:iiis},
+$G:=gu$ and $\ell:=\ell_a(G_a)$, and let $M$ be a positive multiple of $m$. There are integers $N\ge1$ with
+$N\equiv\beta\pmod{\lcm(m/g,\ell,4a)}$ and $\gcd(N,M)=1$. For each of them, $n_0:=GN$ is $\equiv r\pmod m$, and the
+class $n_0\bmod M$ satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)}, with the witness $k=n_0$.
+\end{proposition}
+
+\begin{proof}
+The integer $\beta$ is prime to $2a$, to $\ell$ (as $\beta G\equiv1\pmod\ell$) and to $m/g$ (as $\beta u\equiv
+r/g\pmod{m/g}$, and $r/g$ is a unit modulo $m/g$ by Lemma~\ref{lem:unit}); so it is a unit modulo $L:=\lcm(m/g,\ell,4a)$.
+By the Chinese remainder theorem there are $N\ge1$ with $N\equiv\beta\pmod L$ and $N\equiv1$ modulo every prime of $M$
+that does not divide $L$, and they are prime to $M$. Let $N$ be such an integer. Then $n_0=g\cdot uN$ with $uN\equiv
+u\beta\equiv r/g\pmod{m/g}$, so $n_0\equiv r\pmod m$; and $g':=\gcd(n_0,M)=\gcd(G,M)$, so $g\mid g'\mid G$. (ii): for
+$p\mid a$, $v_p(g')\le v_p(G)\le v_p(a)$ by (G1). (i): $g'_a\mid G_a$, so $\ell_a(g'_a)\mid\ell$, and $n_0=GN\equiv
+G\beta\equiv1\pmod\ell$; so $\gcd(\ell_a(g'_a),M)$ divides $n_0-1$. (iii): as $N$ is prime to $2a$ and the primes of $u$
+divide $2a$, $(n_0)_{2a}=g_{2a}N$. Every prime $q\mid g_{2a}$ divides $G_a$, so $\ell_a(q)\mid\ell$ is odd by (G2), and
+$\jac aq=1$ (Lemma~\ref{lem:oddorder}(a)); and $\jac aN=\chi_a(N)=\chi_a(\beta)=1$, as $N\equiv\beta\pmod{4a}$
+(Lemma~\ref{lem:chi}). So $\jac a{(n_0)_{2a}}=1$.
+\end{proof}
+
+\begin{proposition}\label{prop:D}
+Let $r\bmod m$ be a class with $g$ odd that satisfies \textup{(i)} and \textup{(ii)}, and let $M$ be a positive multiple
+of $m$. There is an integer $r'\equiv r\pmod m$ with $\gcd(r',M)=g$ such that $r'\bmod M$ satisfies \textup{(i)},
+\textup{(ii)} and \textup{(iii)}.
+\end{proposition}
+
+\begin{proof}
+Let $\ell:=\ell_a(g_a)$. By Lemma~\ref{lem:unit} no prime of $g$ divides $\ell$, so $\gcd(m/g,\ell)=\gcd(m,\ell)=h$. The
+congruences $N\equiv r/g\pmod{m/g}$ and $N\equiv g^{-1}\pmod\ell$ agree modulo $h$, as $r\equiv1\pmod h$ by (i), and
+they define a reduced class modulo $\lcm(m/g,\ell)$ (Lemma~\ref{lem:unit}). Choose $N\ge1$ in it with $\gcd(N,M)=1$, as
+in the proof of Proposition~\ref{prop:C}, and put $r':=gN$. Then $r'\equiv r\pmod m$, and $\gcd(r',M)=g\gcd(N,M/g)=g$ is
+odd, so (iii) is empty for $r'\bmod M$; (ii) for $r'\bmod M$ is (ii) for $r\bmod m$; and $\gcd(\ell,M)$ divides $\ell$,
+which divides $gN-1$, so (i) holds.
+\end{proof}
+
+\begin{proposition}\label{prop:B}
+Let $r\bmod m$ be a class with $g$ even, and let $M$ be a positive multiple of $M_0=\lcm(m,2a^2(a-1))$. If some
+refinement of $r\bmod m$ to $M$ satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)}, then $r\bmod m$ satisfies
+\iiis.
+\end{proposition}
+
+\begin{proof}
+Let $r'\bmod M$ be such a refinement, $g':=\gcd(r',M)$, which is even as $g\mid g'$, and $k\ge1$ a witness of (iii) for
+$r'\bmod M$.
+
+\emph{Step 1.} By Lemma~\ref{lem:coarsen} with $M_1=m$, the class $r\bmod m$ satisfies (i)--(iii). So
+$\ell:=\ell_a(g_a)$ is odd (otherwise $2\mid\gcd(\ell,m)=h\mid r-1$, while $r$ is even), and no prime of $g$ divides
+$\ell$ (Lemma~\ref{lem:unit}). For $r'\bmod M$ let $\ell':=\ell_a(g'_a)$; then $\ell\mid\ell'$, as $g_a\mid g'_a$; no prime of
+$g'$ divides $\ell'$ (Lemma~\ref{lem:unit}); by (ii), $v_p(g')\le v_p(a)$ for every prime $p\mid a$; and, if $a$ is odd,
+$v_2(g')\le t$, since otherwise $\ell_a(2^{v_2(g')})$ is even and divides $\ell'$, so that $2$ divides $\gcd(\ell',M)$,
+which divides $r'-1$, while $r'$ is even.
+
+\emph{Step 2 (pinning).} For every prime $p\mid2a$, $v_p(g')<v_p(M)$: for $p\mid a$, $v_p(g')\le v_p(a)<2v_p(a)\le
+v_p(M)$, as $a^2\mid M$; for $p=2\nmid a$, $v_2(g')\le t<t+1=v_2(2(a-1))\le v_2(M)$. By Lemma~\ref{lem:pin},
+$v_p(k)=v_p(g')$ for every prime $p\mid2a$.
+
+\emph{Step 3 (the cofactor).} Put $u:=\prod_{p\mid2a}p^{v_p(g')-v_p(g)}$, $G:=gu$ and $\beta_0:=k/G$. For $p\mid2a$,
+$v_p(G)=v_p(g')=v_p(k)$, and for $p\nmid2a$, $v_p(G)=v_p(g)\le v_p(g')\le v_p(k)$; so $G\mid g'$, $G\mid k$, and
+$\beta_0$ is a positive integer prime to $2a$. As $k\equiv r'\equiv r\pmod m$, $u\beta_0=k/g\equiv r/g\pmod{m/g}$, and
+as $r/g$ is a unit modulo $m/g$, $\gcd(u,m/g)=1$. Now $u$ is a $2a$-cofactor: its primes divide $2a$; (G1) holds, as
+$v_p(G)=v_p(g')\le v_p(a)$ for $p\mid a$; $\ell_a(G_a)=\ell$, because $G_a=g_a$ if $a$ is even, and if $a$ is odd,
+$G_a=2^{v_2(g')}g_{2a}$ and $g_a=2^{v_2(g)}g_{2a}$ with $v_2(g)\le v_2(g')\le t$, so that both orders are
+$\ell_a(g_{2a})$; so (G2) holds; and (G3) holds, since a prime dividing $G$ and $\ell$ would divide $g'$ and $\ell'$.
+
+\emph{Step 4 (what the witness gives).} As $\beta_0$ is prime to $2a$ and the primes of $u$ divide $2a$,
+$k_{2a}=g_{2a}\beta_0$. Every prime $q\mid g_{2a}$ has $\ell_a(q)\mid\ell$ odd, so $\jac a{g_{2a}}=1$
+(Lemma~\ref{lem:oddorder}(a)), and (iii) gives $\jac a{\beta_0}=\jac a{k_{2a}}=1$. The integer $D:=\gcd(\ell,M)$ divides
+$\gcd(\ell',M)$, which divides $r'-1$; as $D\mid M$ and $k\equiv r'\pmod M$, $G\beta_0=k\equiv1\pmod D$.
+
+\emph{Step 5 (the part of $\ell$ that $M$ does not see).} As $G$ is a unit modulo $\ell$, we look for $\beta\ge1$ with
+$\beta\equiv\beta_0\pmod{\lcm(m/g,4a)}$ and $\beta\equiv G^{-1}\pmod\ell$. This system is solvable if and only if
+$\beta_0G\equiv1$ modulo $\gcd(\lcm(m/g,4a),\ell)=\lcm(\gcd(m/g,\ell),\gcd(4a,\ell))$; both $m/g$ and $4a$ divide $M$
+(as $4a\mid2a^2(a-1)$), so this modulus divides $D$, and the system is solvable by Step~4. Then $\beta$ is prime to $2a$,
+$\jac a\beta=\jac a{\beta_0}=1$ (Lemma~\ref{lem:chi}), $\beta u\equiv\beta_0u\equiv r/g\pmod{m/g}$ and $\beta gu=\beta
+G\equiv1\pmod{\ell_a(G_a)}$. So $u$ and $\beta$ satisfy \iiis.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:stable}]
+(c)$\Rightarrow$(a): Proposition~\ref{prop:C} if $g$ is even (the class $n_0\bmod M$ is a refinement of $r\bmod m$), and
+Proposition~\ref{prop:D} if $g$ is odd. (a)$\Rightarrow$(b): $M_0$ is a positive multiple of $m$. (b)$\Rightarrow$(c): if
+$g$ is odd, Lemma~\ref{lem:coarsen} with $M_1=m$ and $M_2=M_0$ gives (i)--(iii) for $r\bmod m$, in particular (i) and
+(ii); if $g$ is even, Proposition~\ref{prop:B} with $M=M_0$ applies. If $g$ is odd, (iii) is empty for $r\bmod m$, so (c)
+is then (i)--(iii) for $r\bmod m$.
+\end{proof}
+
+No Dirichlet theorem is used: the integers $N$ of Propositions~\ref{prop:C} and~\ref{prop:D} come from the Chinese
+remainder theorem. The modulus $M_0$ is not the least one that works for a given class; Proposition~\ref{prop:kill}
+gives, for a class that satisfies (i)--(iii) but not \iiis, the multiples of $m$ modulo which no refinement satisfies
+(i)--(iii).
+
+\begin{remark}[No condition can be left out]\label{rem:dropped}
+None of (i), (ii) and (iii) can be omitted from (a) of Theorem~\ref{thm:stable}. For $a=2$, the refinements $2N\bmod M$
+of $6\bmod16$ with $N\equiv3\pmod8$ and $\gcd(N,M)=1$ have $g'=2$ and $h'=1$, so they satisfy (i) and (ii) for every $M$,
+while the class contains no base-$2$ pseudoprime \cite[p.~55]{PW}. For $a=3$, the refinements $26N\bmod M$ of $26\bmod104$
+with $N\equiv1\pmod{12}$ and $\gcd(N,M)=1$ satisfy (ii), and (iii) with the witness $26N$, for every $M$
+(Theorem~\ref{thm:counter}). For $a=2$, the refinements $4N\bmod M$ of $0\bmod4$ with $N\equiv1\pmod8$ and $\gcd(N,M)=1$
+satisfy (i), and (iii) with the witness $4N$, for every $M$, while $0\bmod4$ contains no base-$2$ pseudoprime
+\cite[p.~55]{PW}.
+\end{remark}
+
+\begin{remark}[Formal verification]\label{rem:lean2}
+Theorem~\ref{thm:stable} is the theorem \tn{theoremA} of a second pair of Lean files, and its last sentence the theorem
+\tn{theoremA\_odd}; the statement file copies the definitions of Remark~\ref{rem:lean} verbatim and defines the
+refinements, (a), $M_0$ and (c). The formal proof follows Propositions~\ref{prop:C}, \ref{prop:D} and~\ref{prop:B},
+with the Chinese remainder theorem in place of Dirichlet's theorem. Controls in the same files prove that $26\bmod52$
+($a=3$) and $0\bmod2$ and $1\bmod2$ ($a=2$) satisfy (a), and that $26\bmod104$ ($a=3$), $0\bmod4$ and $15\bmod20$
+($a=2$) do not, while $26\bmod104$ satisfies (i)--(iii).
+\end{remark}
+
+\section{The bases}\label{sec:bases}
+
+Throughout this section $a\ge2$, $a=sb^2$ with $s$ squarefree, and $f:=1$ if $s=1$, $f:=s$ if $s\equiv1\pmod4$ and
+$s\ne1$, and $f:=4s$ otherwise. For $s\ne1$, $f$ is the absolute value of the discriminant of $\Q(\sqrt a)$.
+
+\begin{lemma}\label{lem:prim}
+There is a real character $\chip$ modulo $f$ with conductor $f$, such that $\jac an=\chip(n)$ for every odd $n>0$ prime
+to $a$. It is principal if and only if $a$ is a square; $\chip(p)=\jac sp$ for every odd prime $p\nmid s$; and if $f$ is
+odd, then $\chip(2)=1$ if and only if $s\equiv1\pmod8$.
+\end{lemma}
+
+So the character $\chi_a$ modulo $4a$ of Lemma~\ref{lem:chi} is induced by $\chip$, and $f$ is its conductor; unlike
+$\chi_a$, $\chip$ can take the value $\pm1$ at a prime of $2a$.
+
+\begin{proof}
+By Lemma~\ref{lem:chi}, $\jac an=\jac sn$, and $\jac sn=\jac fn$, as $\jac4n=1$. If $s=1$, take $\chip:=1$. Otherwise
+$f$ is a product of pairwise coprime factors: $p^*:=(-1)^{(p-1)/2}p$
+for each odd prime $p\mid s$, and, if $s\not\equiv1\pmod4$, one more factor, which is $-4$ if $s\equiv3\pmod4$ and $8$ or
+$-8$ if $s$ is even (the sign is the one that makes the product equal to $4s$). By the reciprocity law for the Jacobi
+symbol, for odd $n>0$: $\jac{p^*}n=\jac np$, $\jac{-4}n=\jac{-1}n=\chi_{-4}(n)$ and $\jac{\pm8}n=\jac{\pm2}n=\chi_{\pm8}(n)$,
+where $\chi_{-4}$ is the non-principal character modulo $4$ and $\chi_8$, $\chi_{-8}$ are the real characters modulo $8$
+with kernels $\{\pm1\}$ and $\{1,3\}$. So $\jac fn$ is, for odd $n>0$ prime to $f$, the product of these characters at
+$n$; let $\chip$ be this product, a character modulo $f$. Each factor is primitive: $\jac\cdot p$ is a non-principal
+character modulo a prime, $\chi_{-4}$ is the non-principal character modulo $4$, and $\chi_{\pm8}(5)=-1$ while
+$5\equiv1\pmod4$. So $\chip$ has conductor $f$: if it were periodic modulo $f/p$ on the units for a prime $p\mid f$, then,
+evaluating it at units that are $\equiv1$ modulo the other factors, the factor at $p$ would be periodic modulo its modulus
+divided by $p$. It is principal only if $s=1$. For an odd prime $p\nmid s$, $\chip(p)=\jac fp=\jac sp$ (the product
+formula holds for every odd $n>0$ prime to $f$, also for the primes of $b$). If $f$ is odd and $s\ne1$, then
+$s\equiv1\pmod4$, and $\chip(2)=\chip(s+2)=\jac s{s+2}=\jac{s+2}s=\jac2s$ by reciprocity, which is $1$ if and only if
+$s\equiv\pm1\pmod8$, that is, $s\equiv1\pmod8$; if $s=1$, $\chip(2)=1$.
+\end{proof}
+
+\begin{lemma}\label{lem:S}
+Let $N\ge1$, let $\rho$ be a unit modulo $N$, and $C:=\{n\ge1:\gcd(n,2a)=1,\ n\equiv\rho\pmod N\}$. If $f\mid N$, then
+$\chip(n)=\chip(\rho)$ for every $n\in C$. If $f\nmid N$, then $\chip$ takes both values $1$ and $-1$ on $C$.
+\end{lemma}
+
+\begin{proof}
+If $f\mid N$, every $n\in C$ is $\equiv\rho\pmod f$. Let $f\nmid N$ and $d:=\gcd(N,f)$, a proper divisor of $f$. The units
+$x$ modulo $f$ with $x\equiv\rho\pmod d$ form a coset of the kernel of the reduction $(\Z/f\Z)^\times\to(\Z/d\Z)^\times$,
+and $\chip$ is not trivial on that kernel, since otherwise it would be periodic modulo $d$ on the units, against
+Lemma~\ref{lem:prim}; so it takes both values on the coset. For such an $x$, the congruences $n\equiv\rho\pmod N$ and
+$n\equiv x\pmod f$, which agree modulo $d$, and $n\equiv1$ modulo each prime of $2a$ that divides neither $N$ nor $f$, have
+a solution $n\ge1$, and $n\in C$, as $\rho$ and $x$ are units.
+\end{proof}
+
+\emph{Notation.} Let $r\bmod m$ be a class with $g$ even that satisfies (i). Put $Q:=m/g$ and $R:=r/g$, a unit modulo $Q$
+(Lemma~\ref{lem:unit}), and $\ell:=\ell_a(g_a)$, which is prime to $g$ (Lemma~\ref{lem:unit}) and odd (if $\ell$ were
+even, then $2\mid\gcd(\ell,m)=h\mid r-1$, while $r$ is even). Let $L:=\lcm(Q,\ell)$, and let $\alpha_1$ be the class modulo $L$ with $\alpha_1\equiv
+R\pmod Q$ and $\alpha_1\equiv g^{-1}\pmod\ell$; it exists, as $\gcd(Q,\ell)=h$ and $R\equiv g^{-1}\pmod h$ by (i), and it
+is the class $\alpha_u$ of Section~\ref{sec:iiis} for $u=1$. For a prime $p\mid2a$ the \emph{room} at $p$ is
+$\rho_p:=v_p(a)-v_p(g)$ if $p\mid a$, and $\rho_2:=v_2(a-1)-v_2(g)$ if $p=2\nmid a$. Finally
+\[
+S_-:=\{p\text{ prime}:\ p\mid2a,\ p\nmid f,\ \chip(p)=-1\}.
+\]
+
+\begin{proposition}[A criterion]\label{prop:crit}
+Let $r\bmod m$ be a class with $g$ even that satisfies \textup{(i)} and \textup{(ii)}. Then
+\begin{enumerate}[label=(\alph*)]
+\item \textup{(iii)} holds if and only if $f\nmid Q$, or $\chip(R)=1$, or some $p\in S_-$ has $p\nmid Q$;
+\item \iiis{} holds if and only if $f\nmid L$, or $\chip(\alpha_1)=1$, or some $p\in S_-$ has $p\nmid L$ and
+$\rho_p\ge1$.
+\end{enumerate}
+\end{proposition}
+
+(The value $\chip(R)$ is used only when $f\mid Q$, and $\chip(\alpha_1)$ only when $f\mid L$; then $R$, resp.\
+$\alpha_1$, is a unit modulo $f$.)
+
+\begin{proof}
+(a) The integers $k\ge1$ with $k\equiv r\pmod m$ are the $k=gK$ with $K\ge1$, $K\equiv R\pmod Q$. Write $K=wK'$ with $w$
+the largest divisor of $K$ whose prime factors divide $2a$. As $R$ is a unit modulo $Q$, $w$ is prime to $Q$ and
+$K'\equiv Rw^{-1}\pmod Q$; and $k_{2a}=g_{2a}K'$, so $\jac a{k_{2a}}=\jac a{g_{2a}}\jac a{K'}=\chip(K')$, since every prime
+$q\mid g_{2a}$ has $\ell_a(q)\mid\ell$ odd and so $\jac aq=1$ (Lemma~\ref{lem:oddorder}(a)). Conversely, every $w\ge1$
+composed of primes of $2a$ and prime to $Q$, and every $K'\ge1$ prime to $2a$ with $K'\equiv Rw^{-1}\pmod Q$, give an
+integer $k=gwK'$ of the class. So (iii) holds if and only if $\chip(K')=1$ for some such $w$ and $K'$. If $f\nmid Q$,
+Lemma~\ref{lem:S} (with $N=Q$ and $w=1$) gives such a $K'$. If $f\mid Q$, then $\chip(K')=\chip(R)\chip(w)$ for all such
+$w$, $K'$ (Lemma~\ref{lem:S}; $w$ is a unit modulo $f$), and $\chip(w)=\prod_{p\mid w}\chip(p)^{v_p(w)}$; so (iii) holds
+if and only if $\chip(R)=1$ or some prime $p\mid2a$ with $p\nmid Q$ has $\chip(p)=-1$ (take $w=p$), and such a $p$ does
+not divide $f$, so it lies in $S_-$.
+
+(b) The $2a$-cofactors of $r\bmod m$ are the integers $u\ge1$ composed of primes $p\mid2a$ with $p\nmid L$, with
+$v_p(u)\le\rho_p$ for $p\mid a$, and $v_2(u)\le\rho_2$ if $a$ is odd; and $\ell_a((gu)_a)=\ell$ for each of them. Indeed
+(G1) says $v_p(u)\le\rho_p$ for $p\mid a$. If $a$ is odd, $(gu)_a$ contains $2^{v_2(gu)}$, and $\ell_a(2^e)$ is a power
+of $2$, equal to $1$ if and only if $e\le v_2(a-1)$; so (G2) forces $v_2(u)\le\rho_2$. Under these bounds
+$\ell_a((gu)_a)=\ell$ (for $a$ even, $(gu)_a=g_a$; for $a$ odd, $(gu)_a$ and $g_a$ differ only in their powers of $2$,
+at which $a$ has order $1$), so (G2) holds, and (G3) says $\gcd(u,\ell)=1$, as $\gcd(g,\ell)=1$; with $\gcd(u,Q)=1$, $u$ is
+prime to $L$. Call this set of cofactors $U$; it contains $1$ by (i) and (ii). For $u\in U$ the conditions on $\beta$ in
+Definition~\ref{def:iiis} say that $\beta\ge1$ is prime to $2a$, $\beta\equiv\alpha_1u^{-1}\pmod L$ and $\chip(\beta)=1$.
+If $f\nmid L$, Lemma~\ref{lem:S} with $N=L$ and $u=1$ gives such a $\beta$. If $f\mid L$, then $\chip(\beta)=
+\chip(\alpha_1)\chip(u)$ for all such $\beta$ (Lemma~\ref{lem:S}), and $\chip(u)=\prod_{p\mid u}\chip(p)^{v_p(u)}$. Some
+$u\in U$ has $\chip(u)=-1$ if and only if some prime $p\mid2a$ with $p\nmid L$, $\chip(p)=-1$ and $\rho_p\ge1$ exists
+(then $u=p\in U$); such a $p$ does not divide $f$, so it lies in $S_-$.
+\end{proof}
+
+\begin{lemma}[Bang, Zsigmondy]\label{lem:Z}
+Let $A\ge2$ be an integer and $p$ an odd prime. There is a prime $q$ with $\ell_A(q)=p$.
+\end{lemma}
+
+\begin{proof}
+Let $\Phi:=(A^p-1)/(A-1)=1+A+\dots+A^{p-1}\ge2^p-1>p$. Let $q$ be a prime factor of $\Phi$; then $A^p\equiv1\pmod q$, so
+$\ell_A(q)\in\{1,p\}$, and if $\ell_A(q)=1$ then $\Phi\equiv p\pmod q$, so $q=p$. If $p\mid\Phi$, then $A\equiv A^p\equiv1
+\pmod p$; with $A=1+pk$, $A^i\equiv1+ipk\pmod{p^2}$, so $\Phi\equiv p+p^2k(p-1)/2\equiv p\pmod{p^2}$ and $p\parallel\Phi$.
+So $\Phi/p^{v_p(\Phi)}\ge\Phi/p>1$ has a prime factor $q\ne p$, and $\ell_A(q)=p$.
+\end{proof}
+
+This is the case of odd prime exponent of the theorem of Bang \cite{Bang} (for $B=1$) and Zsigmondy \cite{Zs} that $A^n-B^n$
+has a prime factor that divides no $A^j-B^j$ with $j<n$, apart from listed exceptions (the statement and the references
+as in \cite[p.~1]{FW}); the proof above is self-contained.
+
+\begin{proposition}\label{prop:Bcond}
+Let $a\ge2$. Then $a\in\cB$ if and only if $f$ is $1$ or a prime power and $\chip(p)=1$ for every prime $p\mid2a$ with
+$p\nmid f$, that is, if and only if $S_-$ is empty and $f$ is $1$ or a prime power.
+\end{proposition}
+
+\begin{proof}
+$f=1$ if and only if $s=1$; for $s\equiv1\pmod4$ and $s\ne1$, $f=s$ is a prime power if and only if $s$ is prime; and
+otherwise $f=4s$ is a prime power if and only if $s=2$, as $s$ is squarefree. So $f$ is $1$ or a prime power if and only
+if $s=1$, $s=2$, or $s$ is a prime $\equiv1\pmod4$. In these cases the primes $p\mid2a$ with $p\nmid f$ are the odd primes
+$q\mid a$ with $q\nmid s$, where $\chip(q)=\jac sq$, and, if $f$ is odd (that is, $s=1$ or $s$ a prime $\equiv1\pmod4$),
+the prime $2$, where $\chip(2)=1$ if and only if $s\equiv1\pmod8$ (Lemma~\ref{lem:prim}); for $s=2$, $2\mid f=8$. So the
+condition of the proposition is \eqref{eq:B}.
+\end{proof}
+
+\begin{proposition}\label{prop:classes}
+\textup{(B)} Suppose that $S_-$ is not empty, and let $p\in S_-$. Put $g:=2p^{v_p(a)}$ if $p$ is odd, $g:=2^{v_2(a)}$ if
+$p=2\mid a$, and $g:=4$ if $p=2\nmid a$; put $Q:=\lcm(f,\rad(2a)/p)$, and let $R$ be a unit modulo $Q$ with
+$\chip(R)=-1$. Then the class $gR\bmod gQ$ satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)}, and not \iiis.
+
+\textup{(A)} Suppose that $S_-$ is empty and that $f$ is neither $1$ nor a prime power. Let $p$ be an odd prime dividing
+$s$, and $q$ a prime with $q\nmid2a$ such that $\ell_a(q)$ is odd, divisible by $p$ and not divisible by $f$; by
+Lemma~\ref{lem:Z} a prime $q$ with $\ell_a(q)=p$ is one. Put $g:=2q$, $\ell:=\ell_a(q)$ and $Q:=f/p$. There is a unit $R$
+modulo $Q$ with $R\equiv g^{-1}\pmod{\gcd(\ell,Q)}$ such that the class $\alpha_1$ modulo $\lcm(Q,\ell)$ with
+$\alpha_1\equiv R\pmod Q$ and $\alpha_1\equiv g^{-1}\pmod\ell$ has $\chip(\alpha_1)=-1$; for such an $R$ the class
+$gR\bmod gQ$ satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)}, and not \iiis.
+\end{proposition}
+
+\begin{proof}
+In both cases $\gcd(gR,gQ)=g\gcd(R,Q)=g$, which is even.
+
+(B) Here $\chip(p)=-1$, so $\chip$ is not principal and $f\ne1$; as $f\mid Q$, $R$ exists. And $p\nmid Q$, as $p\nmid f$
+and $p\nmid\rad(2a)/p$. (ii): $g/g_a$ is $p^{v_p(a)}$ or $2p^{v_p(a)}$ (as $a$ is odd or even) if $p$ is odd, $2^{v_2(a)}$ if $p=2\mid a$, and
+$1$ if $p=2\nmid a$; it divides $a$. (i): $g_a$ is $1$ or $2$ if $p$ is odd, $1$ if $p=2\mid a$; if $p=2\nmid a$, then
+$f$ is odd, so $s\equiv1\pmod4$, and $\chip(2)=-1$ gives $s\equiv5\pmod8$, so $a\equiv5\pmod8$ ($b$ is odd) and
+$\ell_a(4)=1$. So $\ell_a(g_a)=1$, $h=1$, and (i) holds. (iii): $f\mid Q$, and $p\in S_-$ does not divide $Q$, so
+Proposition~\ref{prop:crit}(a) applies. Not \iiis: here $L=Q$, $\alpha_1=R$, $f\mid L$ and $\chip(\alpha_1)=-1$; the only
+prime of $2a$ that does not divide $L$ is $p$, and $\rho_p=0$ (for $p\mid a$, $v_p(g)=v_p(a)$; for $p=2\nmid a$,
+$v_2(a-1)=2=v_2(g)$); so Proposition~\ref{prop:crit}(b) shows that \iiis{} fails.
+
+(A) As $\ell\mid q-1$ is odd and $q\nmid2a$, $\gcd(g,\ell)=1$, and $\ell_a(g_a)=\ell$ ($g_a$ is $2q$ or $q$, and
+$\ell_a(2)=1$). (ii): $g/g_a\in\{1,2\}$, and it is $2$ only if $a$ is even. Since $p$ divides $s$ once, $v_p(f)=1$, so $p\nmid
+Q$, and $Q>1$ as $f\ne p$. The class $\alpha_1$ modulo $\lcm(Q,\ell)$ is a unit, and $f\mid\lcm(Q,\ell)$, as $p\mid\ell$; as
+$R$ runs over the units modulo $Q$ with $R\equiv g^{-1}\pmod{\gcd(\ell,Q)}$, the residue of $\alpha_1$ modulo $f$ runs
+over the units $x$ modulo $f$ with $x\equiv g^{-1}\pmod{\gcd(\ell,f)}$, a coset of the kernel of the reduction modulo
+$\gcd(\ell,f)$, which is a proper divisor of $f$ as $f\nmid\ell$; so, as in the proof of Lemma~\ref{lem:S}, $\chip$ takes
+the value $-1$ on it, and $R$ exists. (i): $h=\gcd(\ell,gQ)=\gcd(\ell,Q)$ divides $gR-1$. (iii): $f\nmid Q$, so
+Proposition~\ref{prop:crit}(a) applies. Not \iiis: $L=\lcm(Q,\ell)$, $f\mid L$, $\chip(\alpha_1)=-1$ and $S_-$ is empty,
+so Proposition~\ref{prop:crit}(b) shows that \iiis{} fails.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:bases}]
+Let $a\in\cB$, so that $S_-$ is empty and $f$ is $1$ or a prime power (Proposition~\ref{prop:Bcond}), and let $r\bmod m$,
+with $g$ even, satisfy (i)--(iii). Suppose that \iiis{} fails. By Proposition~\ref{prop:crit}(b), $f\mid L$ and
+$\chip(\alpha_1)=-1$. If $f\mid Q$, then $\chip(\alpha_1)=\chip(R)$, and Proposition~\ref{prop:crit}(a), with $S_-$
+empty, gives $\chip(R)=1$, a contradiction. If $f\nmid Q$, then $f\ne1$, and as $f\mid\lcm(Q,\ell)$ with $\ell$ odd, some
+odd prime $p\mid f$ divides $\ell$ and not $Q$ (if $f=8$, then $8\mid Q$). As $f$ is a prime power, $f=p$. Then
+$\alpha_1\equiv g^{-1}\pmod p$, so $\chip(\alpha_1)=\chip(g)$ ($g$ is prime to $p$, as $\gcd(g,\ell)=1$). A prime $q\mid g$
+with $q\nmid2a$ divides $g_a$, so $\ell_a(q)\mid\ell$ is odd and $\chip(q)=\jac aq=1$ (Lemma~\ref{lem:oddorder}(a)); a prime
+$q\mid g$ with $q\mid2a$ is not $p$, so $q\nmid f$, and $\chip(q)=1$ as $S_-$ is empty. So $\chip(\alpha_1)=1$, a
+contradiction.
+
+Let $a\notin\cB$. By Proposition~\ref{prop:Bcond}, either $S_-$ is not empty, or $S_-$ is empty and $f$ is neither $1$ nor
+a prime power; in the second case $s\ne1,2$, so $s$ has an odd prime factor. Proposition~\ref{prop:classes}, (B) or (A),
+gives a class with $g$ even that satisfies (i)--(iii) and not \iiis.
+\end{proof}
+
+For $a=5$ the classes (B) (with $p=2$) are $8$ and $12\bmod20$, for $a=13$ they include $8\bmod52$, and for $a=18$
+(with $p=3$) they are $54$ and $90\bmod144$ (Remark~\ref{rem:mech}). The classes (A) include $26\bmod104$ for $a=3$ ($q=13$),
+$174\bmod232$ for $a=7$ ($q=29$), $22\bmod264$ for $a=15$ ($p=5$, $q=11$), all with $\ell_a(q)=p$, and $38\bmod304$ for
+$a=6$ ($p=3$, $q=19$, $\ell_6(19)=9$).
+
+\begin{remark}[Formal verification]\label{rem:lean3}
+Theorem~\ref{thm:bases} is the theorem \tn{theorem2} of a third pair of Lean files, in which $s$ is the product of the
+primes that divide $a$ to an odd power and $\cB$ is defined by~\eqref{eq:B}; Theorem~\ref{thm:main}(b), in the form of
+Section~\ref{ss:notproved}~(2), is the theorem \tn{printedFails}, and the statement that both forms of the conjecture fail
+for every $a\ge2$ not in $\cB$ is the theorem \tn{printedFailsBothForms}. The formal proof of the ``only if'' part
+constructs other classes than those of Proposition~\ref{prop:classes}, of the same two kinds, and uses Jacobi symbols and
+the reciprocity laws in place of $\chip$ and Lemmas~\ref{lem:prim} and~\ref{lem:S}; Lemma~\ref{lem:Z} is a lemma of the
+proof file. Controls prove that $38\bmod304$ ($a=6$) and $22\bmod264$ ($a=15$) satisfy (i)--(iii) and not \iiis, and
+that $2$, $4$, $8$, $9$, $17$, $98$ and $657$ lie in $\cB$ and $3$, $5$, $6$, $11$, $15$, $18$, $33$, $65$ and $153$
+do not.
+\end{remark}
+
+\begin{proposition}[The least killing modulus]\label{prop:kill}
+Let $r\bmod m$ be a class with $g$ even that satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)} but not \iiis,
+and put
+\[
+t_0:=\prod_{p\mid f,\ p\nmid Q}p\cdot\prod_{p\in S_-,\ p\nmid Q}p .
+\]
+For a positive multiple $M$ of $m$, no refinement of $r\bmod m$ to $M$ satisfies \textup{(i)}--\textup{(iii)} if and
+only if $mt_0\mid M$.
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{prop:crit}(b), $f\mid L$ and $\chip(\alpha_1)=-1$, and $\rho_p=0$ for every $p\in S_-$ with $p\nmid
+L$. A prime $p\mid f$ with $p\nmid Q$ divides $\ell$, so it is odd; and for $p\mid f$ with $p\mid Q$, $v_p(f)\le v_p(Q)$
+($\ell$ is odd, and odd primes divide $f$ once). Let $M=tm$ and $r'\equiv r\pmod m$, and $g':=\gcd(r',M)$. For $p\mid Q$,
+$v_p(r)=v_p(g)<v_p(m)$, so $v_p(r')=v_p(g)$; hence $g'=gu'$ with $u'$ prime to $Q$. Put $Q':=M/g'=tQ/u'$ and
+$R':=r'/g'$; then $u'R'\equiv R\pmod Q$.
+
+Let $mt_0\mid M$, and suppose that $r'\bmod M$ satisfies (i) and (ii). Then $\ell':=\ell_a(g'_a)$ is odd (as in the
+Notation: otherwise $2\mid\gcd(\ell',M)\mid r'-1$, while $r'$ is even), $\ell\mid\ell'$,
+and no prime of $g'$ divides $\ell'$ (Lemma~\ref{lem:unit}); by Proposition~\ref{prop:crit}(a), applied to $r'\bmod M$,
+it suffices to show that $f\mid Q'$, $\chip(R')=-1$ and every $p\in S_-$ divides $Q'$. A prime $p\mid f$ with $p\mid Q$
+has $v_p(Q')\ge v_p(Q)\ge v_p(f)$; a prime $p\mid f$ with $p\nmid Q$ divides $\ell\mid\ell'$, so $p\nmid u'$ and
+$v_p(Q')=v_p(t)\ge1$; so $f\mid Q'$. Next, modulo the prime powers of $f$ that divide $Q$, $R'\equiv Ru'^{-1}\equiv
+\alpha_1u'^{-1}$; at a prime $p\mid f$ with $p\nmid Q$, $p$ divides $\ell'$ and $M$, so (i) gives $g'R'\equiv1\pmod p$,
+and $R'\equiv g^{-1}u'^{-1}\equiv\alpha_1u'^{-1}\pmod p$. So $\chip(R')=\chip(\alpha_1)\chip(u')=-\chip(u')$. A prime
+$p\mid u'$ with $p\nmid2a$ divides $g'_a$, so $\ell_a(p)\mid\ell'$ is odd and $\chip(p)=\jac ap=1$; a prime $p\mid u'$ with $p\mid2a$ divides neither $Q$
+nor $\ell'$, so $p\nmid L$, and $v_p(g')>v_p(g)$ requires $\rho_p\ge1$ (by (ii) for $r'\bmod M$ if $p\mid a$, and, if
+$p=2\nmid a$, because $\ell'$ is odd, so that $v_2(g')\le v_2(a-1)$); so $p\notin S_-$, $p\nmid f$ and $\chip(p)=1$.
+Hence $\chip(u')=1$ and $\chip(R')=-1$. Finally let $p\in S_-$. If $p\mid Q$, then $p\mid Q'$. If $p\nmid Q$, then $p\mid
+t_0\mid t$, and $p\nmid u'$ (if $p\mid\ell$, because $p\mid\ell'$; otherwise $p\nmid L$, $\rho_p=0$, and $p\mid u'$ would
+need $\rho_p\ge1$), so $v_p(Q')=v_p(t)\ge1$.
+
+Let $mt_0\nmid M$, so that some prime $p_0\mid t_0$ does not divide $t$. Take $R'$ a unit modulo $tQ$ with $R'\equiv
+R\pmod Q$ and $R'\equiv g^{-1}\pmod{\gcd(\ell,tQ)}$ (the two agree modulo $\gcd(\ell,Q)=h$), and $r':=gR'$. Then
+$r'\equiv r\pmod m$, $\gcd(r',M)=g$, $\gcd(\ell,M)$ divides $gR'-1$, (ii) is that of $r\bmod m$, and (iii) holds by
+Proposition~\ref{prop:crit}(a) for $r'\bmod M$, whose $Q'=tQ$: if $p_0\mid f$, then $p_0\nmid Q$ and $f\nmid tQ$; if
+$p_0\in S_-$, then $p_0\nmid tQ$.
+\end{proof}
+
+Proposition~\ref{prop:kill} gives $t_0=3$ for $26\bmod104$ ($a=3$), $t_0=2$ for $8$ and $12\bmod20$ ($a=5$) and for
+$8\bmod52$ ($a=13$), and $t_0=7$ for $174\bmod232$ ($a=7$) (Remark~\ref{rem:refine}). It need not be a prime: for $a=45$
+the class $72\bmod180$ has $f=5$, $S_-=\{2,3\}$ and $t_0=6$, and its refinements modulo $2m$ and modulo $3m$ include
+classes that satisfy (i)--(iii).
+
+\begin{remark}[Least classes]\label{rem:least}
+For each $a\le100$ not in $\cB$ (there are $80$ of them) the least class (least modulus, and least residue for it) that
+satisfies (i)--(iii) but not \iiis, and so contains no base-$a$ pseudoprime by Lemma~\ref{lem:N}, was found by two
+programs (Section~\ref{sec:checks}). For $a=6$, $10$, $11$ and $15$ it is $38\bmod304$, $62\bmod496$, $794\bmod3176$
+and $22\bmod264$; the largest modulus for $a\le100$ is $21256$ ($5314\bmod21256$, $a=83$). We do not have a formula for
+the least modulus.
+\end{remark}
+
+\begin{remark}[The number of bases in $\cB$]\label{rem:count}
+The number of $a\le x$ in $\cB$ is of order $x/\log x$. It is at least the number of primes $p\le x$ with
+$p\equiv1\pmod8$, which lie in $\cB$. An element $a=sb^2$ of $\cB$ has $s\le2$ or $s$ prime, so there are at most
+$2\sqrt x+\sum_{b\le x^{1/4}}\pi(x/b^2)+\sum_{b>x^{1/4}}x/b^2\ll x/\log x$ of them up to $x$.
+\end{remark}
+
+\begin{remark}[The stronger reading of \textup{(iii)}]\label{rem:stronger}
+Theorems~\ref{thm:stable} and~\ref{thm:bases} also hold when (iii) is read in the stronger form ``$a$ is a square
+modulo $k_{2a}$ for some $k\ge1$ in the class''. Propositions~\ref{prop:B} and~\ref{prop:crit}(a) use (iii) only in the
+weaker form. In Proposition~\ref{prop:C} one may take $N$ prime, by Dirichlet's theorem; then $a$ is a square modulo $N$,
+as $\jac aN=1$, and modulo every prime power $q^e\parallel g_{2a}$, where $a$ has odd order, so the witness $n_0$ has the
+stronger property. The classes of Proposition~\ref{prop:classes} have witnesses $k=gwK'$ as in the proof of
+Proposition~\ref{prop:crit}(a), and one may take $K'$ prime.
+\end{remark}
+
+\section{Inputs from the earlier paper, and their extensions}\label{sec:inputs}
+
+\subsection{The statements we use}
+We use the following results of \cite{Mel}; there $(a,b)$ denotes a pair of integers, and we need only $(a,b)=(1,1)$.
+
+\begin{theorem}[{\cite[Theorems~1.5 and~1.7]{Mel}}]\label{thm:B}
+Let $m_0$ be a positive odd squarefree integer, $\ell_0$ a positive integer, $q_0$ a positive even integer and $a_0$ an
+integer prime to $q_0$ with $(a_0-1,q_0)=2$. For every $\eps>0$ and every $x\ge x_0(\eps,m_0,\ell_0,a_0,q_0)$
+(ineffectively) there are more than $x^{1/108-\eps}$ squarefree $\Pi\le x$, prime to $2m_0$, with
+$\omega(\Pi)\equiv2\pmod{\ell_0}$, such that every prime $p\mid\Pi$ satisfies $p\equiv a_0\pmod{q_0}$ and $p-1\mid
+m_0\Pi-1$.
+\end{theorem}
+
+The case $4\nmid\ell_0$ is \cite[Theorem~1.5]{Mel}, Larsen's Proposition~1 \cite[p.~6]{L} with the exponent $1/108$ in
+place of $1/168$; \cite[Theorem~1.7]{Mel} removes the condition on $\ell_0$. Theorem~\ref{thm:B} is also
+\cite[Proposition~4.1]{Mel} for $(a,b)=(1,1)$ and $m=m_0$, with the second pair of parameters of \cite[(2.1)]{Mel}.
+
+\begin{lemma}[{\cite[Lemma~9.5]{Mel}, the case $\sigma=1$}]\label{lem:split}
+Let $v\ne1$ be a squarefree integer, $F:=\Q(\sqrt v)$ and $\chi_F$ its quadratic character (so $\chi_F(n)=\jac vn$ for odd
+$n>0$), and let $W$ be a positive integer divisible by $8v$. Let $c$ be an integer with $(c,W)=1$, $c\equiv3\pmod4$,
+$(\frac{c-1}2,\frac W2)=1$ and $\chi_F(\frac{c-1}2)=1$. Then there are primes $p\equiv c\pmod W$, as large as we please,
+such that $\chi_F(\ell)=1$ for every prime $\ell\mid\frac{p-1}2$.
+\end{lemma}
+
+\cite[Lemma~9.5]{Mel} gives more than $\eta_0x/(\log x)^{3/2}$ such primes up to $x$; we use only their existence.
+
+\begin{lemma}[{\cite[Lemma~9.6]{Mel}}]\label{lem:18plus}
+Let $\alpha\bmod q$ be a reduced residue class containing integers $\equiv1$ or $11\pmod{12}$, and let $G$ be a positive
+odd squarefree integer. There is a squarefree odd $P$ with at least two prime factors, all $\equiv3\pmod4$ and none
+dividing $G$, such that $\lambda(P)/2$ is odd and prime to $q$ and to $GP$, $\alpha^{-1}P\equiv1\pmod q$, and $GP$ is a
+square modulo $\lambda(P)/2$.
+\end{lemma}
+
+These statements are proved in \cite{Mel}, on the basis of Larsen's paper \cite{L}, an arXiv preprint, and, for
+Lemmas~\ref{lem:split} and~\ref{lem:18plus}, of Iwaniec's half-dimensional sieve \cite[Section~1.4]{Mel}. Their formal
+counterparts \tn{thm\_1\_5}, \tn{thm\_1\_7}, \tn{lemma\_9\_5\_split} and \tn{lemma\_9\_6\_square\_multiplier}, and
+\tn{p246f\_general} for \cite[Proposition~4.1]{Mel} with $m$ odd and squarefree, are accepted by the verifier of the
+Prove2Me platform \cite[Appendix~A, Tables~2 and~3]{Mel}.
+
+\subsection{Seeds for every modulus}
+
+\begin{proposition}\label{prop:seedsstar}
+Let $m$ be a positive integer and $e_m:=\gcd(m,2)$. Let $q_0$ be a positive even integer, $a_0$ an integer prime to $q_0$
+with $(a_0-1,q_0)=2$, and $\ell_0$ a positive integer. For every $\eps>0$ and every $x\ge x_0(\eps,m,q_0,a_0,\ell_0)$
+(ineffectively) there are more than $x^{1/108-\eps}$ squarefree $\Pi\le x$, prime to $2mq_0$, with
+$\omega(\Pi)\equiv2\pmod{\ell_0}$, such that every prime $p\mid\Pi$ satisfies
+\[
+p\equiv a_0\pmod{q_0}\qquad\text{and}\qquad\frac{p-1}{e_m}\ \Big|\ m\Pi-1 .
+\]
+\end{proposition}
+
+For odd squarefree $m$ this is Theorem~\ref{thm:B}. What is new is $m$ even, where only $\frac{p-1}2\mid m\Pi-1$ is
+possible because $m\Pi-1$ is odd, and $m$ not squarefree. The proof is that of \cite[Proposition~4.1]{Mel} at
+$(a,b)=(1,1)$, with the changes listed below. There $\tau:=bm^{-1}$ is the target, read as a residue modulo any integer
+prime to $m$; for even $m$ it must be read modulo even integers as well, and we use the following residue.
+
+\begin{lemma}\label{lem:tau}
+Write $m=2^jm'$ with $m'$ odd. Call a positive integer $N$ \emph{$m$-admissible} if $\gcd(N,m')=1$ and, when $j\ge1$,
+$4\nmid N$. For such $N$ let $\tau_N:=m^{-1}\bmod N$ if $N$ or $m$ is odd, and, if $N=2N'$ and $m$ are even, let $\tau_N$ be
+the odd residue modulo $N$ with $\tau_N\equiv m^{-1}\pmod{N'}$. Then:
+\begin{enumerate}[label=($\tau$\arabic*)]
+\item $\tau_N$ is a unit modulo $N$;
+\item if $N_1\mid N_2$ are $m$-admissible, then $\tau_{N_2}\equiv\tau_{N_1}\pmod{N_1}$;
+\item if $N_1,N_2$ are coprime and $m$-admissible, then so is $N_1N_2$, and $\tau_{N_1N_2}\equiv\tau_{N_i}\pmod{N_i}$
+for $i=1,2$;
+\item for odd $Y$, $Y\equiv\tau_N\pmod N$ if and only if $mY\equiv1\pmod{N/\gcd(N,m,2)}$;
+\item for a prime $q\equiv3\pmod4$ not dividing $m$, $\tau_q$ has odd order modulo $q$ if and only if $\jac mq=1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+If $N$ is odd, or $m$ is odd, then $\gcd(N,m)=1$ and $\tau_N=m^{-1}$, and ($\tau$1)--($\tau$4) are clear. Let $N=2N'$
+and $m$ be even. Then $\tau_N$ is odd and a unit modulo $N'$, which is ($\tau$1); and for odd $Y$, $Y\equiv\tau_N\pmod N$
+if and only if $Y\equiv m^{-1}\pmod{N'}$, which is ($\tau$4). For ($\tau$2), if $N_1$ is odd, both residues are
+$\equiv m^{-1}$ modulo $N_1$; if $N_1$ is even, both are odd and $\equiv m^{-1}$ modulo $N_1/2$. For ($\tau$3), at most one
+of $N_1,N_2$ is even, so $N_1N_2$ is $m$-admissible, and ($\tau$2) applies. For ($\tau$5), $(\Z/q\Z)^{\times}$ is cyclic
+of order $2\cdot\frac{q-1}2$ with $\frac{q-1}2$ odd, so a unit has odd order if and only if it is a quadratic residue, and
+$\jac{m^{-1}}q=\jac mq$.
+\end{proof}
+
+\begin{lemma}\label{lem:moduli}
+Let $m\ge1$. For large $y$ there are $\gg_my/\log^3y$ primes $q\le y$ with $q\equiv-1\pmod{8m}$ such that $(q-1)/2$ is
+odd, squarefree, with two or more prime factors, each at least $y^{1/6-\iota}$. Every such $q$ satisfies $q\nmid m$ and
+$\jac mq=1$, so $\tau_q$ has odd order modulo $q$.
+\end{lemma}
+
+\begin{proof}
+This is the proof of \cite[Lemma~3.2]{Mel}, with $r:=4m$ and $\beta\equiv-\bar p\pmod{4m}$, where $p\bar p\equiv1\pmod{4m}$,
+in place of $r=2K$ and $\beta\equiv\bar p\frac{c-1}2$; the choices of $d=2p$, $x_p=y/(2p)$, $\delta$ and $\eps$ are those
+of \cite{Mel}. The hypotheses of \cite[Fact~F1]{Mel} (Larsen's Lemma~2 \cite[p.~10]{L}) hold: $(\beta,r)=1$, and as
+$p\bar p\equiv1\pmod{4m}$ gives $2p\bar p\equiv2\pmod{8m}$, $\beta d+1=2p\beta+1\equiv1-2p\bar p\equiv-1\pmod{8m}$, so
+$(\beta d+1,r)=1$. Every $k\equiv\beta\pmod{4m}$ is odd, so $(q-1)/2=pk$ is odd, and $q=2pk+1\equiv2p\beta+1\equiv-1\pmod
+{8m}$; this replaces the sentence of \cite{Mel} that derives $q\equiv c\pmod{4K}$. The rest of that proof (the
+Bombieri--Vinogradov theorem on average over $p$, the discarded $k$, and the bound of six pairs $(p,k)$ for each $q$)
+does not involve $r$ or $c$. For large $y$, $q>y^{1/6-\iota}>m$. Write $m=2^jm'$ with $m'$ odd. Then $\jac2q=1$ as
+$q\equiv7\pmod8$, and by reciprocity $\jac{m'}q=\jac q{m'}(-1)^{\frac{m'-1}2\cdot\frac{q-1}2}=\jac{-1}{m'}
+(-1)^{\frac{m'-1}2}=1$, because $q\equiv-1\pmod{m'}$ and $\frac{q-1}2$ is odd. The last assertion is ($\tau$5).
+\end{proof}
+
+The class $q\equiv-1\pmod{8m}$ is Larsen's own \cite[Lemma~7, p.~19]{L}, with $8m$ for his $4m_0$; \cite{Mel} replaces
+Larsen's lemma because of the shift $b$, and at $b=1$ the class $-1$ is available again.
+
+\begin{proof}[Proof of Proposition~\ref{prop:seedsstar}]
+We run the proof of \cite[Proposition~4.1]{Mel} for $(a,b)=(1,1)$, with the second pair of parameters, for every
+$\ell_0$ as in \cite[Section~9.1]{Mel}, and with the following changes; every modulus to which that proof applies $\tau$
+is $m$-admissible (the moduli $q\in\cQ$, $L_j$ and $L_2(p)$ are odd with prime factors above $y^{1/2}>m$; the cofactors
+$k_j$ are $\equiv2\pmod4$ with the prime factors of $k_j/2$ above $x^{\iota}>m$; and $k_jL_j$, $L$ are products of
+these), and there we read $\tau$ as $\tau_N$. For odd $m$ we have $\tau_N=m^{-1}$, items (3)--(6) change nothing, and
+the changes are item~(1) and that $m$ need not be squarefree.
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item \emph{The moduli} \cite[Section~4.1]{Mel}. Run \cite[Fact~F5]{Mel} (Larsen's Proposition~3) with the primes of
+Lemma~\ref{lem:moduli} in step (P1), in place of \cite[Lemma~3.2]{Mel} for $t_0=bm$. Property~(2$'$) there becomes
+(2$^\star$): $\jac mq=1$, equivalently $\tau_q$ has odd order, for every $q\in\cQ$. As recorded in \cite[Section~4.1]{Mel},
+in Larsen's Section~4 the number $m_0$ enters only through his Lemma~7 and his Property~2; Lemma~\ref{lem:moduli} has the
+same conclusion as \cite[Lemma~3.2]{Mel} apart from the class of $q$, so Facts~F6 and~F7 and Property~$7^*$ of \cite{Mel}
+hold as stated there, and (2$^\star$) passes to $\cQ_1,\cQ_2\subset\cQ$. The same holds in \cite[Sections~7 and~8]{Mel},
+which use the moduli through Properties~(2$'$), (3)--(6) and~8, through the factorisation of $(q-1)/2$ and through the
+number of primes of step~(P1), which Lemma~\ref{lem:moduli} supplies as \cite[Lemma~3.2]{Mel} does.
+\item \emph{The pools} \cite[Section~4.2]{Mel}. For $a=1$ the pools are Larsen's, of primes $dk+1$; Lemma~4.5 of
+\cite{Mel} is not used, and Lemma~4.4 there (at $\sigma=1$) does not involve $\tau$.
+\item \emph{The pieces} \cite[Section~4.3]{Mel}. Apply \cite[Fact~F10]{Mel} with $\square=\tau_{L_2}$, which is a square
+modulo $L_2$ by (2$^\star$), and with the indices exchanged with $\tau_{L_1}$. The pieces $B_\Pi$ do not involve $\tau$.
+\item \emph{Lemma~4.6 of \cite{Mel}} \cite[Section~4.4]{Mel}. Its statement reads: $\tau_{k_2}^{-1}AB_{\Pi_1}\cdots
+B_{\Pi_s}$ has odd order modulo $k_2$. In its proof, ``$k_2$ is prime to $bm$ and $\tau$ is a unit modulo $k_2$'' becomes
+``$k_2$ is $m$-admissible, so $\tau_{k_2}$ is a unit'' (($\tau$1)); the rest of the proof uses $\tau$ only through its
+component in the $2$-Sylow subgroup of $(\Z/k_2\Z)^{\times}$ and is unchanged. As $(\Z/k_2\Z)^{\times}\to(\Z/\frac{k_2}2
+\Z)^{\times}$ is an isomorphism, the statement says that $mAB_{\Pi_1}\cdots B_{\Pi_s}$ has odd order modulo $k_2/2$:
+Larsen's ``$m_0A$ has odd order'' read modulo $k_2/2$.
+\item \emph{The assembly} \cite[Section~4.5]{Mel}. The target is $(1\bmod L,\ \tau_{k_2}(A^{(1)})^{-1}\bmod k_2,\ w_0)$
+(with $0$ for $w_0$ in \cite[Section~9.1]{Mel}), trivial in $G_1$ and $H$ by (4). For the residues: modulo $k_1$,
+$A^{(1)}\Pi^{(1)}\equiv1$ and $A^{(2)}\Pi^{(2)}\equiv\tau_{k_1}$; modulo $L_1$, $A^{(2)}\equiv\tau_{L_1}$ and the other
+factors are $\equiv1$. So $\Pi_0\equiv\tau_{k_1L_1}\pmod{k_1L_1}$ by ($\tau$3), and as $\Pi_0$ is odd, ($\tau$4) gives
+$m\Pi_0\equiv1\pmod{k_1L_1/e_m}$ ($k_1L_1$ is even); likewise for the index $2$. For the divisibility: a prime $p\mid\Pi_0$
+of the pool of index $j$ has $p-1=dk_j$ with $d\mid L_j$ and $(k_j,L_j)=1$, so $\frac{p-1}{e_m}=d\cdot\frac{k_j}{e_m}$
+divides $\frac{k_jL_j}{e_m}$, which divides $m\Pi_0-1$. The pool primes exceed the parameter $x$ of \cite[(2.2)]{Mel}
+(by \cite[(4.1)]{Mel}), hence $m$, and are $\equiv a_0\pmod{q_0}$; so they are prime to $2mq_0$. The
+count \cite[Sections~4.5--4.7 and~8]{Mel} does not involve the target.
+\item \emph{Every $\ell_0$} \cite[Section~9.1]{Mel}. In the proof of \cite[Theorem~1.7]{Mel} and the paragraph
+``Proposition~4.1 for every $\ell_0$'' after it, step~(i) uses that $\tau\bmod L_2$ is a quadratic residue, which is
+(2$^\star$); steps~(ii) and~(iii) use $\tau$ only as a unit modulo $L$ and $k_2$, which is ($\tau$1); step~(iv) is (5).
+\end{enumerate}
+We have read the rest of \cite[Sections~4, 6--8 and~9.1]{Mel} for other occurrences of $m$, $\tau$ and the target, and
+found none. In Larsen's own text the same holds: $m_0$ occurs in his Proposition~1, in Property~2 of his
+Proposition~3, in his Lemma~7, in the odd-order claim of his Section~7 (which \cite{Mel} replaces by its Lemma~4.6) and
+in his assembly, which ends with ``$\Pi_0\equiv\frac1{m_0}\pmod{k_1L_1}$'' \cite[p.~48]{L}; for even $m_0$, $1/m_0$ is not
+a residue modulo the even number $k_1$, and the line becomes $\Pi_0\equiv\tau_{k_1L_1}\pmod{k_1L_1}$ with $\frac{p-1}2
+\mid\frac{k_1L_1}2\mid m_0\Pi_0-1$, the divisibility $\frac{p-1}2\mid m_0\Pi-1$ that his Proposition~1 states.
+\end{proof}
+
+\subsection{Multipliers with a character}
+
+For a multiple $q$ of $4a$, $\chi_a$ is a character modulo $q$, and by the Chinese remainder theorem it is a product of
+real characters $\chi^{(\ell)}$ of the groups $(\Z/\ell^f\Z)^{\times}$, $\ell^f\parallel q$. For odd $\ell$,
+$\chi^{(\ell)}$ is trivial or $u\mapsto\jac u\ell$; for $\ell=2$ it is one of $1,\chi_{-4},\chi_8,\chi_{-8}$, the real
+characters modulo $8$. Call a prime $\ell$ \emph{free} if $\ell\ge5$ and $\chi^{(\ell)}\ne1$, or $\ell=2$ and
+$\chi^{(2)}\in\{\chi_8,\chi_{-8}\}$, and let $\mathcal F$ be the set of free primes. Put $\eps_2:=-1$ if
+$\chi^{(2)}=\chi_{-4}$ and $\eps_2:=1$ otherwise, $\eps_3:=-1$ if $3\mid q$ and $\chi^{(3)}\ne1$ and $\eps_3:=1$ otherwise,
+and $\eps:=\eps_2\eps_3$. A unit $u$ modulo $q$ is \emph{admissible} if $u\equiv3\pmod4$ and $u\not\equiv1$ modulo every
+odd prime of $q$. Then $u\equiv2\pmod3$ if $3\mid q$, so $\chi^{(3)}(u)=\eps_3$, and $\chi^{(2)}(u)=\eps_2$ if
+$2\notin\mathcal F$; hence
+\begin{equation}\label{eq:chiadm}
+\chi_a(u)=\eps\prod_{\ell\in\mathcal F}\chi^{(\ell)}(u)\qquad\text{for every admissible }u.
+\end{equation}
+As $-1$ is admissible and $\chi_a(-1)=1$, two cases are special.
+\begin{enumerate}[label=(F\arabic*),start=0]
+\item If $\mathcal F=\emptyset$, then $\eps=1$ and every admissible $u$ has $\chi_a(u)=1$. This happens if and only if
+$\chi_a\in\{1,\chi_{-4}\jac{\cdot}3\}$ (the characters with $\chi(-1)=1$ and no free component), that is, if and only if
+$\sqf(a)\in\{1,3\}$, as $\jac3n=\chi_{-4}(n)\jac n3$.
+\item If $\mathcal F=\{5\}$, then $1=\chi_a(-1)=\eps\jac{-1}5=\eps$, and an admissible $u$ (so $u\not\equiv0,1\pmod5$)
+has $\chi_a(u)=1$ if and only if $u\equiv4\pmod5$. This happens if and only if $\chi_a\in\{\jac{\cdot}5,\chi_{-4}\jac
+{\cdot}3\jac{\cdot}5\}$, that is, if and only if $\sqf(a)\in\{5,15\}$.
+\end{enumerate}
+
+\begin{lemma}\label{lem:residuesstar}
+Let $a\ge1$ (with $\chi_1:=1$), let $q$ be a multiple of $4a$, and let $\alpha$ be a unit modulo $q$ with $\chi_a(\alpha)=1$.
+Suppose that
+\begin{enumerate}[label=(R\arabic*)]
+\item if $3\mid q$, then $\alpha\equiv1\pmod3$ if and only if $\alpha\equiv1\pmod4$;
+\item if $\sqf(a)\in\{5,15\}$, then $\alpha\equiv1\pmod5$ if and only if $\alpha\equiv1\pmod4$.
+\end{enumerate}
+Let $k:=2$ if $\alpha\equiv1\pmod4$ and $k:=3$ otherwise. Then there are admissible units $a_1,\dots,a_k$ modulo $q$ with
+$\chi_a(a_i)=1$ for every $i$ and $a_1\cdots a_k\equiv\alpha\pmod q$. Conversely, if \textup{(R1)} or \textup{(R2)}
+fails, then there are no $k'\ge2$ and admissible $a_1,\dots,a_{k'}$ with $\chi_a(a_i)=1$ and product $\alpha$.
+\end{lemma}
+
+\begin{proof}
+We choose the components $a_{i,\ell}$ modulo each $\ell^f\parallel q$ and combine them by the Chinese remainder theorem.
+\emph{Primes $\ell\notin\mathcal F$.} At $\ell=2$: $a_{i,2}\equiv-1$ for $i<k$ and $a_{k,2}\equiv(-1)^{k-1}\alpha$, which is
+$\equiv3\pmod4$ by the choice of $k$. At $\ell=3\mid q$: the same, and $a_{k,3}\equiv(-1)^{k-1}\alpha\equiv2\pmod3$ by
+(R1). At $\ell\ge5$: as in \cite[Lemma~9.4]{Mel}: for $k=3$ take $a_{3,\ell}\equiv2$ and $\alpha':=\alpha a_{3,\ell}^{-1}$,
+for $k=2$ take $\alpha':=\alpha$; choose $a_{1,\ell}\not\equiv0,1,\alpha'\pmod\ell$ and $a_{2,\ell}:=\alpha'a_{1,\ell}^{-1}$.
+All these are $\not\equiv0,1\pmod\ell$.
+
+\emph{$\mathcal F=\emptyset$.} Nothing more is needed: $\chi_a(a_i)=1$ by (F0).
+
+\emph{$\mathcal F=\{5\}$.} By $\chi_a(\alpha)=1$ and (R1) (if $\sqf(a)=15$, then $3\mid q$ and (R1) gives
+$\chi_{-4}(\alpha)\jac\alpha3=1$), $\jac\alpha5=1$, so $\alpha\equiv\pm1\pmod5$, and by (R2) $\alpha\equiv(-1)^k\pmod5$.
+Take $a_{i,5}\equiv4\pmod5$ for $i<k$ and $a_{k,5}:=\alpha\prod_{i<k}a_{i,5}^{-1}\equiv(-1)^{k-1}\alpha\equiv4\pmod5$. By
+(F1), $\chi_a(a_i)=1$ for every $i$.
+
+\emph{Otherwise} $\mathcal F$ contains $p^*=2$ or a prime $p^*\ge7$. At the primes of $\mathcal F\setminus\{p^*\}$ choose the
+components as for $\ell\notin\mathcal F$. For $i<k$ the value $o_i:=\eps\prod_{\ell\in\mathcal F\setminus\{p^*\}}
+\chi^{(\ell)}(a_{i,\ell})$ is then fixed, and we choose $a_{i,p^*}$ with $\chi^{(p^*)}(a_{i,p^*})=o_i$, so that
+$\chi_a(a_i)=1$ by \eqref{eq:chiadm}. If $p^*=2$ (so $8\mid q$): $a_{i,2}\equiv3$ or $7\pmod8$ as needed ($\chi_8$ and
+$\chi_{-8}$ take both values on $\{3,7\}$), and $a_{k,2}:=\alpha\prod_{i<k}a_{i,2}^{-1}\equiv3\pmod4$ by the choice of $k$.
+If $p^*\ge7$: choose $a_{1,p^*},\dots,a_{k-1,p^*}$ in turn among the residues $\not\equiv0,1$ with the prescribed symbol,
+the last also $\not\equiv\alpha\prod_{i<k-1}a_{i,p^*}^{-1}$; there are $\frac{p^*-3}2\ge2$ quadratic residues and
+$\frac{p^*-1}2\ge3$ non-residues other than $0,1$, so this is possible, and $a_{k,p^*}:=\alpha\prod_{i<k}a_{i,p^*}^{-1}
+\not\equiv0,1$. Finally $\chi_a(a_k)=\chi_a(\alpha)\prod_{i<k}\chi_a(a_i)^{-1}=1$.
+
+Each $a_i$ is admissible, with $\chi_a(a_i)=1$ and $\prod a_i\equiv\alpha$. Conversely, admissible $a_i$ give
+$\prod_{i\le k'}a_i\equiv(-1)^{k'}$ modulo $4$ and (if $3\mid q$) modulo $3$, which is (R1); and if $\sqf(a)\in\{5,15\}$,
+(F1) gives $a_i\equiv4\pmod5$, so $\prod a_i\equiv(-1)^{k'}\pmod5$, which is (R2).
+\end{proof}
+
+For $\chi=1$ and a class containing integers $\equiv\pm1\pmod{12}$, Lemma~\ref{lem:residuesstar} with $a=1$ is
+\cite[Lemma~9.4]{Mel}. Condition (R2) is new: for $a=5s^2$ the primes $r\equiv3\pmod4$ with $\chi_a(r)=1$ and
+$r\not\equiv1\pmod5$ are those with $r\equiv19\pmod{20}$, and their products stay in $\pm1\pmod{20}$.
+
+\begin{lemma}\label{lem:18star}
+Let $q$ be a positive integer with $4\mid q$, $\chi$ a real character modulo $q$, $\alpha$ a reduced class modulo $q$ and
+$G$ a positive integer. Suppose that
+\begin{enumerate}[label=(R$^\star$)]
+\item there are $k\ge2$ and units $a_1,\dots,a_k$ modulo $q$ with $a_i\equiv3\pmod4$, $a_i\not\equiv1$ modulo every odd
+prime of $q$, $\chi(a_i)=1$ and $a_1\cdots a_k\equiv\alpha\pmod q$.
+\end{enumerate}
+Then there is a squarefree odd $P$, prime to $q$, with at least two prime factors, all $\equiv3\pmod4$, none dividing
+$G$, and with $\chi(r)=1$ for every prime $r\mid P$, such that $\lambda(P)/2$ is odd and prime to $q$ and to $GP$,
+$\alpha^{-1}P\equiv1\pmod q$, and $GP$ is a square modulo $\lambda(P)/2$. Conversely, the existence of such a $P$
+implies \textup{(R$^\star$)}.
+\end{lemma}
+
+\begin{proof}
+This is the proof of \cite[Lemma~9.6]{Mel} (Lemma~\ref{lem:18plus}), Steps~1--5, with $g$ replaced by $G$ and these
+changes.
+\emph{Step 1.} Take the $a_i$ of (R$^\star$), and $Q:=q$. (\cite{Mel} takes them from its Lemma~9.4, with $k\in\{2,3\}$;
+nothing later uses $k\le3$.)
+\emph{Step 2.} The primes satisfy $p_i>\max(3,q,G,p_{i-1})$, $p_i\equiv a_i\pmod q$, and the conditions at the primes of
+$g$ are imposed at the odd primes of $G$. Then $M_i=\frac{p_i-1}2$ is odd and prime to $q$, to $3$ and to the odd primes
+of $G$, hence to $G$, as there; and $\chi(p_i)=\chi(a_i)=1$, as $\chi$ is a character modulo $q$.
+\emph{Step 3.} Put $v:=\sqf(G)\,p_1\cdots p_{k-1}$, which is squarefree (no $p_i$ divides $G$) and $\ne1$ (as $k\ge2$), and
+may be even, and $W:=\lcm(48,q,8v,\prod_{p\mid G}p,\prod_{\ell\in\cL}\ell)$, so that $8v\mid W$, $16\mid W$ and every
+prime of $G$ divides $W$ (a prime of even exponent in $G$ need not divide $v$). In (c1), ask $c\equiv a_k
+\pmod q$ and fix $c\bmod16$ (any residue compatible with $a_k$ modulo $\gcd(q,16)$); in (c3) read ``odd primes $\ell\mid
+G$''. The class $c$ is prime to $W$, $\equiv3\pmod4$ and $\not\equiv1$ modulo every odd prime of $W$, as there (at the odd
+primes of $G$ by (c1)--(c3)). For the
+choice of $c_1$: with $n:=\frac{c-1}2$ (odd, and prime to $v$) and $v=2^iv'$, $v'$ odd,
+$\chi_F(n)=\jac2n^i(-1)^{\frac{v'-1}2\cdot\frac{n-1}2}\prod_{\ell\mid v'}\jac n\ell$; here $n\bmod8$ is fixed by $c\bmod16$
+and $n\bmod\ell$ for the primes $\ell\ne p_1$ of $v'$ by (c1)--(c3), while $n\bmod p_1$ runs over all residues except $0$
+and $-\frac12$; as $p_1\ge5$, $c_1$ can be chosen with $\chi_F(n)=1$.
+\emph{Step 4.} Lemma~\ref{lem:split} applies to $(v,W,c)$: it is stated for every squarefree $v\ne1$ with $8v\mid W$,
+even $v$ included. It gives $p_k\equiv c\pmod W$, $p_k>W$, with $\jac v\ell=1$ for every prime $\ell\mid M_k$.
+\emph{Step 5.} Put $P:=p_1\cdots p_k$; $\chi(p_k)=\chi(a_k)=1$ as $c\equiv a_k\pmod q$. As there, $\lambda(P)/2=\lcm(M_1,
+\dots,M_k)$ is odd and prime to $q$, $G$ and $P$ (for $M_k$: $p_k\equiv c\not\equiv1$ modulo every odd prime of $G$ and every
+$p_i$, $i<k$), and $\alpha^{-1}P\equiv1\pmod q$. For a prime $\ell\mid\lambda(P)/2$, write $G=s^2\sqf(G)$; then $\ell\nmid
+GP$ and $\jac{GP}\ell=\jac{vp_k}\ell$, which is $1$ in both cases of \cite{Mel} ($\ell\mid M_k$, or $\ell\in\cL$). So $GP$ is
+a square modulo $\lambda(P)/2$. Also $P$ is prime to $q$, as $p_i>q$ and $p_k>W$; and no $p_i$ divides $G$, as every
+prime of $G$ divides $W$ and $p_k\equiv c$ is prime to $W$.
+
+\emph{Converse.} Let $r_1,\dots,r_k$ ($k\ge2$) be the primes of such a $P$. Each is a unit modulo $q$ and $\equiv3\pmod4$; for
+an odd prime $\ell\mid q$, $\ell\nmid\frac{r_i-1}2$ because $\frac{r_i-1}2$ divides $\lambda(P)/2$, which is prime to $q$, so
+$r_i\not\equiv1\pmod\ell$; $\chi(r_i)=1$; and $\prod r_i=P\equiv\alpha$. That is (R$^\star$).
+\end{proof}
+
+For $\chi=1$, $G$ odd squarefree and (R$^\star$) from \cite[Lemma~9.4]{Mel}, Lemma~\ref{lem:18star} is
+Lemma~\ref{lem:18plus}. With $\chi=\chi_a$, $4a\mid q$, a prime $r\mid P$ has $r\nmid2a$ and, as $r\equiv3\pmod4$ and
+$\chi_a(r)=1$, $\ell_a(r)\mid\frac{r-1}2$ (Lemma~\ref{lem:oddorder}(b)).
+
+\subsection{Auxiliary primes}
+
+\begin{lemma}\label{lem:aux}
+Let $a\ge2$, let $\ell$ be an odd prime, let $W$ be a multiple of $4a\ell^2$, and let $c$ be a unit modulo $W$ with
+$c\equiv1\pmod\ell$ and $c\not\equiv1\pmod{\ell^2}$. Then there are infinitely many primes $p\equiv c\pmod W$ such that
+$a$ is an $\ell$-th power modulo $p$; for them $v_\ell(p-1)=1$ and $\ell\nmid\ell_a(p)$. If moreover $c\equiv3\pmod4$ and
+$\chi_a(c)=1$, then $\ell_a(p)$ is odd and divides $\frac{p-1}2$.
+\end{lemma}
+
+\begin{proof}
+If $a=s^\ell$ for an integer $s$, every prime $p\equiv c\pmod W$ works, and Dirichlet's theorem applies. Otherwise let
+$\alpha:=a^{1/\ell}>0$, $\zeta$ a primitive $\ell$-th root of unity and $K:=\Q(\zeta,\alpha)$. The polynomial $X^\ell-a$
+is irreducible over $\Q$: if $f$ is a monic factor of degree $d$ with $0<d<\ell$, its constant term is $\pm\zeta^s\alpha^d$
+for some $s$, and its $\ell$-th power $\pm a^d$ is the $\ell$-th power of a rational number; as $\ell$ is odd, $a^d$ is
+then an $\ell$-th power in $\Q$, and with $ud+v\ell=1$ so is $a=(a^d)^u(a^v)^\ell$; as a positive integer that is an
+$\ell$-th power in $\Q$ is the $\ell$-th power of an integer, this is a contradiction. So
+$[\Q(\alpha):\Q]=\ell$, and as $[\Q(\zeta):\Q]=\ell-1$ is prime to $\ell$, $[K:\Q]=\ell(\ell-1)$. An automorphism
+$\sigma$ of $K$ has $\sigma(\zeta)=\zeta^{u_\sigma}$ and $\sigma(\alpha)=\zeta^{b_\sigma}\alpha$, and $\sigma\mapsto(x\mapsto
+u_\sigma x+b_\sigma)$ is an injective homomorphism into the affine group of $\F_\ell$, which has order $\ell(\ell-1)$; so it is
+an isomorphism. The translations form a normal subgroup with abelian quotient, and they are commutators (for $u\ne1$, the commutator $\sigma\tau\sigma^{-1}\tau^{-1}$ of
+$\sigma:x\mapsto ux$ and $\tau:x\mapsto x+b$ is the translation by $(u-1)b$), so they form the commutator subgroup. Hence the
+largest abelian subextension of $K/\Q$ has degree $\ell-1$, and it is $\Q(\zeta)$. As $K\cap\Q(\zeta_W)$ is abelian and
+contains $\Q(\zeta)$ ($\ell\mid W$), it equals $\Q(\zeta)$.
+
+Let $\sigma_c$ be the automorphism $\zeta_W\mapsto\zeta_W^c$ of $\Q(\zeta_W)$; it is trivial on $\Q(\zeta)$, since
+$c\equiv1\pmod\ell$. So there is an automorphism $\rho$ of the compositum $K\Q(\zeta_W)$ that is trivial on $K$ and equal
+to $\sigma_c$ on $\Q(\zeta_W)$, and $\rho$ is central (its restrictions to the normal subfields $K$ and the abelian
+$\Q(\zeta_W)$ are unchanged by conjugation). By Chebotarev's density theorem \cite[Chapter~VII, Theorem~(13.4)]{Neu} the
+primes $p$ unramified in $K\Q(\zeta_W)$ with Frobenius $\rho$ have positive density. Such a $p$ satisfies $p\equiv c
+\pmod W$ and splits completely in $K$; for a prime $\mathfrak P$ of $K$ above $p$ the residue field is $\F_p$, and the
+reduction of the algebraic integer $\alpha$ is an $\ell$-th root of $a$ modulo $p$.
+
+For such $p$ (and also when $a=s^\ell$), $p\nmid a$ as $c$ is a unit modulo $W$; $p\equiv c$ gives $v_\ell(p-1)=1$; and
+$a^{(p-1)/\ell}\equiv1\pmod p$, so $\ell_a(p)\mid\frac{p-1}\ell$, which is prime to $\ell$. If $c\equiv3\pmod4$ and
+$\chi_a(c)=1$, then $p\equiv3\pmod4$ and $\jac ap=\chi_a(c)=1$ (as $4a\mid W$), and Lemma~\ref{lem:oddorder}(b) applies.
+\end{proof}
+
+Chebotarev's theorem is used only here, with $\ell=3$ and $\ell=5$. The proof uses $W$ only through $\lcm(4a,\ell^2)\mid W$
+($4a\mid W$ for $p\nmid a$, $p\equiv3\pmod4$ and $\jac ap=\chi_a(c)$; $\ell^2\mid W$ for $\ell\mid W$ and
+$v_\ell(p-1)=1$); the moduli $W$ of
+Sections~\ref{sec:odd} and~\ref{sec:even} are multiples of $4a\ell^2$.
+
+The proofs of Theorems~\ref{thm:oddsqf} and~\ref{thm:evenproof} use Lemma~\ref{lem:aux} only through a weaker form, in
+which the class of $p$ is known only up to a generator of the group generated by $c$: \emph{let $a\ge2$, let $\ell$ be
+an odd prime, $W$ a positive multiple of $\ell$, $c$ a unit modulo $W$ with $c\equiv1\pmod\ell$, and $f$ the order of
+$c$ modulo $W$; then there are infinitely many primes $p$ such that $p\equiv c^j\pmod W$ for some $j$ prime to $f$ and
+$a$ is an $\ell$-th power modulo $p$.} The first two paragraphs of the proof above use only $\ell\mid W$ and
+$c\equiv1\pmod\ell$, and give this with $j=1$. It suffices for the uses: in each, $3\mid W$, $4a\ell^2\mid W$ and
+$c\equiv3\pmod4$, so $f$ is even and $j$ is odd; then $c^j\equiv c\pmod4$, $\chi_a(c^j)=\chi_a(c)^j=\chi_a(c)$, and, for
+every prime power $t\mid W$, $c^j\equiv1\pmod t$ if and only if $c\equiv1\pmod t$, as the order of $c$ modulo $t$
+divides $f$ and so is prime to $j$. So $p\equiv c\pmod{12}$, $\chi_a(p)=\chi_a(c)$, and $p\equiv1$ modulo a prime power
+$t\mid W$ exactly when $c\equiv1\pmod t$; with $t=\ell$ and $t=\ell^2$ this gives, when $c\not\equiv1\pmod{\ell^2}$, the
+conclusions of Lemma~\ref{lem:aux} other than $p\equiv c\pmod W$, and these properties, with $p\nmid a$ and $p$ large, are all that Steps~1 of those proofs
+use of $p$. The formal proofs use this form (Section~\ref{ss:notproved}~(4) and Remark~\ref{rem:lean4}).
+
+For most bases the auxiliary primes can be found without Chebotarev's theorem, among the prime factors of $b^k-1$ and
+$b^k+1$ for a root $b$ of $a$, by the argument of Lemma~\ref{lem:Z} (after Bang \cite{Bang} and Zsigmondy \cite{Zs}).
+For $n\ge1$ let $\Phi_n$ be the $n$-th cyclotomic polynomial; for a prime $k$, $\Phi_k(X)=1+X+\dots+X^{k-1}$, and for an
+odd prime $k$, $\Phi_{2k}(X)=\Phi_k(-X)$.
+
+\begin{lemma}\label{lem:Zplus}
+Let $b\ge2$ be an integer and $k\ge5$ a prime.
+\begin{enumerate}[label=(\alph*)]
+\item If $k\nmid b-1$, every prime $p\mid\Phi_k(b)=(b^k-1)/(b-1)$ has $\ell_b(p)=k$ and $p\equiv1\pmod k$; so
+$p\ge2k+1\ge11$ and $p\nmid6b$.
+\item If $k\nmid b+1$, every prime $p\mid\Phi_{2k}(b)=\Phi_k(-b)=(b^k+1)/(b+1)$ has $\ell_b(p)=2k$ and
+$p\equiv1\pmod{2k}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) As $p\mid b^k-1$, $p\nmid b$ and $\ell_b(p)\in\{1,k\}$. If $\ell_b(p)=1$, then $b\equiv1\pmod p$ and
+$\Phi_k(b)\equiv k\pmod p$, so $p=k\mid b-1$, which is excluded. So $\ell_b(p)=k\mid p-1$; as $k+1$ is even and $p$ is
+prime, $p\ge2k+1$.
+(b) $\Phi_k(-b)=\sum_{i<k}(-b)^i$ is odd (for $b$ even its terms after the first are even; for $b$ odd it is a sum of
+$k$ odd terms, and $k$ is odd), so $p$ is odd. As $p\mid(-b)^k-1$, $b^k\equiv-1\not\equiv1\pmod p$, so $\ell_b(p)\mid2k$
+and $\ell_b(p)\nmid k$, that is, $\ell_b(p)\in\{2,2k\}$. If $\ell_b(p)=2$, then $b\equiv-1\pmod p$ and
+$\Phi_k(-b)\equiv\Phi_k(1)=k\pmod p$, so $p=k\mid b+1$, which is excluded. So $\ell_b(p)=2k\mid p-1$.
+\end{proof}
+
+\begin{lemma}\label{lem:C}
+Let $k\ge5$ be a prime and $b$ an integer. Then $\Phi_k(b)\equiv1$, $k$, $3$, $1\pmod4$ for $b\equiv0$, $1$, $2$,
+$3\pmod4$, and $\Phi_k(b)\equiv1$, $k$, $1\pmod3$ for $b\equiv0$, $1$, $2\pmod3$. If $b\equiv0$, $3$, $8$ or
+$11\pmod{12}$, then $\Phi_d(b)\equiv1\pmod{12}$ for every odd $d\ge3$.
+\end{lemma}
+
+\begin{proof}
+$\Phi_k(b)=1+b+\dots+b^{k-1}$: for $b\equiv0$ it is $\equiv1$; for $b\equiv1$ it is $\equiv k$; for $b\equiv-1$ it is an
+alternating sum of $k$ terms, $\equiv1$; and for $b\equiv2\pmod4$ it is $\equiv1+2+0=3\pmod4$. For the last sentence,
+$\Phi_d(b)$ modulo $4$ and modulo $3$ depends only on $b$ modulo $4$, respectively $3$, and $b\equiv0$ or $-1$ modulo
+each; $\Phi_d(0)=1$ for $d\ge2$, and $\Phi_d(-1)=\Phi_{2d}(1)=1$ for odd $d\ge3$, as $2d$ is not a prime power.
+\end{proof}
+
+Let $\chi_{12}$ be the real character modulo $12$ with kernel $\{1,11\}$, so that $\chi_{12}(n)=-1$ if and only if
+$n\equiv5$ or $7\pmod{12}$. By Lemma~\ref{lem:C}, $\chi_{12}(\Phi_k(b))=-1$ exactly when one and only one of
+$\Phi_k(b)\equiv3\pmod4$ and $\Phi_k(b)\equiv2\pmod3$ holds. Call an integer $b$ \emph{good} if $b\not\equiv0,3,8,11
+\pmod{12}$; so $-b$ is good if and only if $b\not\equiv0,1,4,9\pmod{12}$. For good $b$, the primes $k\ge5$ in the
+following classes have $\chi_{12}(\Phi_k(b))=-1$:
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$b\bmod4$ & $b\bmod3$ & $k$ & $\Phi_k(b)\bmod12$\\
+\midrule
+$2$ & $0$, $2$ & any & $7$\\
+$2$ & $1$ & $k\equiv1\pmod3$ & $7$\\
+$1$ & $0$, $2$ & $k\equiv3\pmod4$ & $7$\\
+$1$ & $1$ & $k\equiv5$ or $7\pmod{12}$ & $k$\\
+$0$, $3$ & $1$ & $k\equiv2\pmod3$ & $5$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{lemma}\label{lem:auxelem}
+Let $a=b^e$ with $b\ge2$, $e\ge1$ and $b\not\equiv0\pmod{12}$, and let $F$ be a finite set of primes. There are primes
+$k\ge5$ and $p$, both larger than every element of $F$, with $p\equiv5$ or $7\pmod{12}$, $p\equiv1\pmod k$, $p\nmid6a$
+and $\ell_a(p)\in\{k,2k\}$. If $b$ is good, or if $e$ is even and $-b$ is good, then $\ell_a(p)=k$.
+\end{lemma}
+
+\begin{proof}
+As $\{0,3,8,11\}\cap\{0,1,4,9\}=\{0\}$, $b$ or $-b$ is good; put $s:=1$ if $b$ is good and $s:=2$ otherwise. By
+Dirichlet's theorem take a prime $k>\max(F\cup\{b+1,e\})$ in the class of the table for $b$ if $s=1$, and for $-b$ if $s=2$. Then
+$k\nmid b-1$, $k\nmid b+1$ and $k\nmid e$. The integer $V:=\Phi_{sk}(b)$, which is $\Phi_k(b)$ or $\Phi_k(-b)$, has
+$\chi_{12}(V)=-1$ by the table, so some prime $p\mid V$ has $\chi_{12}(p)=-1$. By Lemma~\ref{lem:Zplus}, $\ell_b(p)=sk$
+and $p\equiv1\pmod k$, so $p>k$; and $p\nmid6b$, as $p\mid b^{sk}-1$ and $\chi_{12}(p)=-1$; hence $p\nmid6a$. Finally $\ell_a(p)=\ell_{b^e}(p)=sk/\gcd(sk,e)$, which
+is $k$ if $s=1$ (as $k\nmid e$), $2k$ if $s=2$ and $e$ is odd, and $k$ if $s=2$ and $e$ is even; and $s=1$ if $b$ is
+good.
+\end{proof}
+
+\begin{remark}[Auxiliary primes without Chebotarev's theorem]\label{rem:elem}
+Call $a$ \emph{(R1)-good} if $a=b^e$ ($b\ge2$, $e\ge1$) with $b$ good, or with $e$ even and $-b$ good; equivalently, $a$
+has a good root, since for $b\equiv3$, $8$ or $11\pmod{12}$ the square $b^2$ is good. Lemma~\ref{lem:auxelem} can replace
+Lemma~\ref{lem:aux} in Step~1 of the proofs of Theorems~\ref{thm:oddsqf} and~\ref{thm:oddgen} when $a$ has a root
+$b\not\equiv0\pmod{12}$, and in Step~1 of the proof of Theorem~\ref{thm:evenproof} when $\sqf(a)\notin\{3,5,15\}$ and $a$
+is (R1)-good.
+
+\emph{Classes with $g$ odd.} Apply Lemma~\ref{lem:auxelem} to a root $b\not\equiv0\pmod{12}$ of $a$, with $F$ the set of
+the primes $\le mg\ell$ and of the primes of $6mga$. The prime $p_0:=p$ has $\ell_a(p_0)\in\{k,2k\}$ with $k\nmid6mg$, so
+$\gcd(\ell_a(p_0),mg)\mid2$ and $3\nmid\ell_a(p_0)$; and $p_0>mg\ell$, $p_0\nmid a$ and $p_0\equiv5$ or $7\pmod{12}$. Let
+$D:=p_0$ if $p_0\equiv\alpha\pmod{12}$, and $D:=p_0p_0'$ otherwise, with $p_0'\equiv11\pmod{12}$ from Dirichlet's theorem
+as in Step~1 ($5\cdot11\equiv7$ and $7\cdot11\equiv5\pmod{12}$). The rest of Step~1 is unchanged: $\ell^*$ is prime to
+$g^*=gD$ ($k\nmid g$, $k\notin\{p_0,p_0'\}$, $p_0>\ell$), $h^*\mid\lcm(h,2)\mid r^*-1$, $\gcd(\ell_a(D),12)\mid2$, and
+$\alpha^*\equiv\alpha D^{-1}\equiv1\pmod{12}$. What changes is that $v_2(p_0-1)=1$ (used there for $v_2(\ell_a(p_0))\le1$)
+and $p_0\not\equiv1$ modulo every $\ell'\in S$ (used for $\gcd(\ell_a(p_0),mg)\mid2$) are replaced by
+$\ell_a(p_0)\in\{k,2k\}$ with $k\nmid6mg$, and that $D=p_0$ may now also occur for $\alpha\equiv5\pmod{12}$. In the example
+after the proof of Theorem~\ref{thm:oddsqf} ($a=2$, $15\bmod36$, $\alpha\equiv5\pmod{12}$, $mg\ell=216$), $b=2$ and $k=13$
+give $V=2^{13}-1=8191$, a prime $\equiv7\pmod{12}$ with $\ell_2(8191)=13$, and $D=8191p_0'$ (Step~1 needs only $k\nmid6mg$
+and $p_0>mg\ell$, not $k>\max F$: here $13\nmid648$ and $8191>216$).
+
+\emph{Classes with $g$ even.} Let $\sqf(a)\notin\{3,5,15\}$, and let $a=b^e$ be (R1)-good as in the definition. Apply
+Lemma~\ref{lem:auxelem} with $F$ the set of the primes $\le mG\ell$ and of the primes of $30amG\prod_{\ell'\in S}\ell'$.
+Then $p_0:=p$ has $\ell_a(p_0)=k$, which is odd and prime to $30$ and to $S$, so $\chi_a(p_0)=1$
+(Lemma~\ref{lem:oddorder}(a)); and $p_0\nmid amG$ and $p_0>mG\ell$. As $p_0\equiv5$ or $7\pmod{12}$, multiplying $\alpha$
+by $p_0^{-1}$ changes exactly one of $\alpha\bmod3$ and $\alpha\bmod4$, so it changes whether (R1) holds; (R2) is void.
+So one such prime replaces the primes of type T7, and the data change as in Step~1 ($G\mapsto Gp_0$, $\ell\mapsto\ell k$,
+$q\mapsto qk$; (G1)--(G3) hold, as $\lcm(\ell,k)$ is odd, $k\nmid G$, $p_0\nmid\ell$ and $p_0\ne k$). In Step~1,
+$p_0\equiv3\pmod4$ is used only to obtain that $\ell_a(p_0)$ is odd from $\chi_a(p_0)=1$ (Lemma~\ref{lem:oddorder}(b));
+here $\ell_a(p_0)=k$ directly, so $p_0\equiv5\pmod{12}$ is allowed. For $\sqf(a)=3$ no auxiliary prime is needed.
+
+\emph{The bases reached.} An (R1)-good base has a root $\not\equiv0\pmod{12}$, and no element of $\cB$ has
+$\sqf(a)\in\{3,5,15\}$; so for the (R1)-good elements of $\cB$ both Steps~1 are elementary. Of the $99{,}999$ bases
+$2\le a\le10^5$ (Section~\ref{sec:checks}, item~(10)): for classes with $g$ odd, $91{,}699$ have a root
+$\not\equiv0\pmod{12}$ (among them every $a$ with $12\nmid a$), and the other $8{,}300$ begin with $12$, $24$, $48$ and
+$60$; for classes with $g$ even, the $182$ bases with $\sqf(a)=3$ need no auxiliary prime and $66{,}638$ others are
+(R1)-good with $\sqf(a)\notin\{5,15\}$, while the $222$ bases with $\sqf(a)\in\{5,15\}$ and the $32{,}957$ bases with
+$\sqf(a)\notin\{3,5,15\}$ that are not (R1)-good (the first are $11$, $23$, $24$, $35$, $39$ and $44$) are not reached; $66{,}729$ bases are reached for both
+parities of $g$; and of the $4{,}115$ elements of $\cB$ up to $10^5$, $3{,}477$ are (R1)-good (the first of the other
+$638$ are $68$, $144$ and $164$). These are lower bounds for the bases on which Chebotarev's theorem is not needed: for a
+perfect cube, Lemma~\ref{lem:aux} with $\ell=3$ needs only Dirichlet's theorem (its first sentence), which adds $1728$ and $13824$ for $g$
+odd, and six of the bases that are not (R1)-good, for $g$ even. The second sentence of Lemma~\ref{lem:C} shows where the
+construction stops. For classes with $g$ even and $\sqf(a)\notin\{3,5,15\}$ it needs primes $p\equiv5$ or $7\pmod{12}$
+with $\ell_a(p)$ odd. If $a$ is not (R1)-good, as for $a=11$, every root $b$ of $a$ is $\equiv0$, $3$, $8$ or
+$11\pmod{12}$. Then every $\Phi_d(b)$ with $d\ge3$ odd is $\equiv1\pmod{12}$; its prime factors $p\nmid d$ have
+$\ell_b(p)=d$, as $X^d-1$ has no repeated root modulo a prime $p\nmid d$. If moreover $a=b^e$ with $e$ even, then
+$b\equiv0\pmod{12}$, as neither $b$ nor $-b$ is good, and every $\Phi_n(b)$ with $n\ge2$ is $\equiv1\pmod{12}$. So is
+every product of such values. For classes with $g$ odd it needs only $\ell_a(p)\in\{k,2k\}$, and it uses
+$\Phi_{2k}(b)=\Phi_k(-b)$ as well (for $a=11$, for instance, $\Phi_{10}(11)=13421$ is a prime $\equiv5\pmod{12}$). So it
+stops only when every root of $a$ is $\equiv0\pmod{12}$, as for $a=12$; then $\Phi_n(b)\equiv\Phi_n(0)=1\pmod{12}$ for
+every $n\ge2$. This is a limit of the method, not of the theorems.
+
+Lemma~\ref{lem:Zplus}, the first sentence of Lemma~\ref{lem:C} and Lemma~\ref{lem:auxelem} are formal theorems, and
+earlier formal proofs of Theorems~\ref{thm:odd} and~\ref{thm:even}, for the bases that this remark reaches, use its
+construction. The formal proofs for every base take the auxiliary primes from the weaker form of Lemma~\ref{lem:aux}
+instead, so the bases that the formal results cover no longer depend on this remark (Section~\ref{ss:notproved}~(4),
+Remark~\ref{rem:lean4}).
+\end{remark}
+
+\section{Classes with \texorpdfstring{$g$}{g} odd}\label{sec:odd}
+
+\begin{theorem}\label{thm:oddsqf}
+Let $a\ge2$ and let $r\bmod m$ be a class with $g$ odd and squarefree and $h\mid r-1$. Then for every $\eps>0$ and every
+$x\ge x_0(\eps,a,r,m)$ there are more than $x^{1/108-\eps}$ base-$a$ pseudoprimes $n\le x$ with $n\equiv r\pmod m$, all
+odd and squarefree. The proof uses Theorem~\ref{thm:B}, Lemma~\ref{lem:18plus} and Lemma~\ref{lem:aux}, and no other
+result of Section~\ref{sec:inputs}.
+\end{theorem}
+
+For squarefree $g$, (ii) holds automatically, so Theorem~\ref{thm:oddsqf} covers every class with $g$ odd and squarefree
+that satisfies (i)--(iii).
+
+\begin{proof}
+\emph{Step~0 (the data).} If $m$ is odd, replace $r\bmod m$ by the class $r'\bmod2m$ with $r'\equiv r\pmod m$ and $r'$
+odd; it has the same $g$, and its $h'=\gcd(\ell_a(g_a),2m)$ divides $\lcm(h,2)$, which divides $r'-1$. So we may assume
+that $m$ is even; then $m/g$ is even and $r$ is odd. Put $\ell:=\ell_a(g_a)$; by Lemma~\ref{lem:unit}, $\gcd(g,\ell)=1$.
+Let $q:=\lcm(m/g,\ell)$ and let $\alpha\bmod q$ be the class with
+\[
+\alpha\equiv r/g\pmod{m/g},\qquad\alpha\equiv g^{-1}\pmod\ell ;
+\]
+the two conditions agree modulo $\gcd(m/g,\ell)$, which divides $h$, because $r\equiv1\pmod h$; and $\alpha$ is a unit by
+Lemma~\ref{lem:unit}.
+
+\emph{Step~1 (an auxiliary prime).} Let $d:=\gcd(q,12)$, which is even. The class $\alpha\bmod q$ contains an integer
+$\equiv t\pmod{12}$ if and only if $t\equiv\alpha\pmod d$; so it contains integers $\equiv1$ or $11\pmod{12}$ unless
+$d=12$ and $\alpha\equiv5$ or $7\pmod{12}$. In that case let $S$ be the set of primes $\ge5$ dividing $mg$, and take by
+Lemma~\ref{lem:aux} (with $\ell=3$, $W:=\lcm(36a,\prod_{\ell'\in S}\ell')$, and $c$ a unit modulo $W$ with $c\equiv7\pmod{36}$ and
+$c\equiv2$ modulo every $\ell'\in S$) a prime $p_0\equiv c\pmod W$ with $p_0>mg\ell$ and $3\nmid\ell_a(p_0)$. Then $p_0\nmid a$,
+$p_0\equiv7\pmod{12}$, $v_2(p_0-1)=1$ and $p_0\not\equiv1$ modulo every $\ell'\in S$, so $\gcd(\ell_a(p_0),mg)\mid2$. If
+$\alpha\equiv5\pmod{12}$, take also, by Dirichlet's theorem, a prime $p_0'\equiv11\pmod{12}$ with $p_0'>p_0$, $p_0'\nmid a$,
+and $p_0'\not\equiv1$ modulo $p_0$ and modulo every $\ell'\in S$; then $\gcd(\ell_a(p_0'),mgp_0)\mid2$. Let $D:=p_0$ if
+$\alpha\equiv7$ and $D:=p_0p_0'$ if $\alpha\equiv5\pmod{12}$, so that $D\equiv\alpha\pmod{12}$, and replace $r\bmod m$ by the
+class $r^*\bmod mD$ with $r^*\equiv r\pmod m$ and $D\mid r^*$. Its pseudoprimes lie in $r\bmod m$. For it,
+$g^*=gD$ is odd and squarefree, $m^*/g^*=m/g$, and $\ell^*:=\ell_a(g^*_a)=\lcm(\ell,\ell_a(D))$ is prime to $g^*$
+(the primes of $D$ exceed $\ell$ and $\ell_a(D)$ is prime to $g$ and to $D$). Its $h^*=\gcd(\ell^*,mD)=\gcd(\ell^*,m)$
+divides $\lcm(h,\gcd(\ell_a(D),m))$, hence $\lcm(h,2)$, hence $r^*-1$, as $r^*$ is odd. Its class $\alpha^*$ is
+$\equiv(r/g)D^{-1}\pmod{m/g}$ and $\equiv g^{-1}D^{-1}\pmod\ell$, that is, $\equiv\alpha D^{-1}$ modulo $q$; and
+$\gcd(\ell_a(D),12)\mid2$, so $\gcd(q^*,12)=12$ and $\alpha^*\equiv\alpha D^{-1}\equiv1\pmod{12}$. So we may assume that
+$\alpha\bmod q$ contains integers $\equiv1$ or $11\pmod{12}$. (When $a$ has a root $\not\equiv0\pmod{12}$,
+Lemma~\ref{lem:auxelem} can replace Lemma~\ref{lem:aux} here; Remark~\ref{rem:elem}.)
+
+\emph{Step~2 (the multiplier).} Lemma~\ref{lem:18plus}, applied to $\alpha\bmod q$ and $G:=g$, gives $P$: odd, squarefree,
+with all prime factors $\equiv3\pmod4$ and prime to $g$, such that $\lambda(P)/2$ is odd and prime to $q$ and to $gP$,
+$P\equiv\alpha\pmod q$, and $gP$ is a square modulo $\lambda(P)/2$.
+
+\emph{Step~3 (the seeds).} As $\lambda(P)/2$ is prime to $q$, there is $a''$ with $a''\equiv\alpha P^{-1}\equiv1\pmod q$ and
+$a''\equiv(gP)^{-1}\pmod{\lambda(P)/2}$, and $a''$ is a square modulo $q':=\lcm(q,\lambda(P)/2)$. Let $q_0:=\lcm(q',4)$, and
+let $a_0\bmod q_0$ be $\equiv-1$ modulo the odd part of $q$ and modulo $2^{\max(2,v_2(q))}$, and, modulo each prime power
+$\ell'^f\parallel\lambda(P)/2$, a square root of $a''$ that is $\not\equiv1\pmod{\ell'}$ (of two roots $\pm s$, at most one is
+$\equiv1$). Then $a_0^2\equiv a''\pmod{q'}$, $a_0\equiv3\pmod4$ and $(a_0-1,q_0)=2$. Let $\ell_0:=\ord_{q_0}(a_0)$.
+Theorem~\ref{thm:B} with $m_0:=gP$, which is positive, odd and squarefree, and with $a_0\bmod q_0$ and $\ell_0$, applied at
+$x/(gP)$, gives more than $(x/gP)^{1/108-\eps}$ squarefree $\Pi\le x/(gP)$, prime to $2gP$, with $\omega(\Pi)\equiv2
+\pmod{\ell_0}$, such that every prime $p\mid\Pi$ has $p\equiv a_0\pmod{q_0}$ and $p-1\mid gP\Pi-1$. Discard $\Pi=1$. Then
+$\Pi\equiv a_0^{\omega(\Pi)}\equiv a_0^2\equiv a''\pmod{q'}$.
+
+\emph{Step~4 (the pseudoprimes).} Put $n:=gP\Pi\le x$; it is odd, squarefree and composite. As $P\Pi\equiv\alpha\pmod q$,
+$n\equiv g\cdot r/g=r\pmod m$ and $n\equiv gg^{-1}=1\pmod\ell$; and $n\equiv gP(gP)^{-1}=1\pmod{\lambda(P)/2}$. We check
+Lemma~\ref{lem:local} at every prime $p\mid n$ with $p\nmid a$ (the primes of $n$ that divide $a$ occur once, and
+$1\le v_p(a)$). For $p\mid g$, $\ell_a(p)\mid\ell\mid n-1$. For $p\mid P$, $\frac{p-1}2$ is odd and divides
+$\lambda(P)/2$, hence $n-1$, which is even; so $\ell_a(p)\mid p-1\mid n-1$. For $p\mid\Pi$, $\ell_a(p)\mid p-1\mid n-1$. So
+$n$ is a base-$a$ pseudoprime. Distinct $\Pi$ give distinct $n$, and $(x/gP)^{1/108-\eps}-1>x^{1/108-2\eps}$ for large $x$.
+\end{proof}
+
+In the Carmichael case the auxiliary primes would have to satisfy $p_0-1\mid n-1$, and as $3\mid n$ is possible this
+excludes $p_0\equiv1\pmod3$; the products of the admissible primes then stay in $\{\pm1\}\pmod{12}$, which is the source of
+Larsen's third condition ($36\mid m$, $r\equiv3\pmod{12}$, $r/g\equiv5$ or $7\pmod{12}$) and of the reductions of
+\cite[Lemmas~16 and~17]{L} and \cite[Lemma~9.7]{Mel}. A pseudoprime needs only $3\nmid\ell_a(p_0)$, which a prime
+$p_0\equiv7\pmod{12}$ can have although $3\mid p_0-1$. For instance, for $a=2$ the class $15\bmod36$ satisfies (i)
+($g=3$, $\ell_2(3)=2$, $h=2$) and is Carmichael incompatible, and its class $\alpha$ is $\equiv5\pmod{12}$. Here $S$ is
+empty and $W=72$, and the primes $p_0=223\equiv7\pmod{72}$ and $p_0'=227\equiv11\pmod{12}$, with $\ell_2(223)=37$ and
+$\ell_2(227)=226$, meet every condition of Step~1: $223>mg\ell=216$, $3\nmid37$, $227\not\equiv1\pmod{223}$ and
+$\gcd(226,mg\cdot223)=2$. For $g^*=3\cdot223\cdot227=151863$ the new class is $\equiv1\pmod{12}$, and
+$h^*=\gcd(8362,36)=2$. As a Korselt prime, $223$ could not be used, since $3\mid n$ and $223-1\mid n-1$ are
+incompatible.
+
+\begin{theorem}\label{thm:oddgen}
+Let $a\ge2$ and let $r\bmod m$ be a class with $g$ odd that satisfies \textup{(i)} and \textup{(ii)}. Then the conclusion
+of Theorem~\ref{thm:oddsqf} holds, with all the pseudoprimes odd. The proof uses Proposition~\ref{prop:seedsstar} for an
+odd modulus and Lemma~\ref{lem:18star} with $\chi=1$.
+\end{theorem}
+
+\begin{proof}
+We follow the proof of Theorem~\ref{thm:oddsqf}. In Step~0, $g$ need not be squarefree; $\gcd(g,\ell)=1$ still follows
+from (i) (Lemma~\ref{lem:unit}). Step~1 is unchanged, with ``$g^*$ odd'' for ``$g^*$ odd and squarefree''. In Step~2, let
+$\tilde q:=\lcm(q,4)$ and let $\tilde\alpha\bmod\tilde q$ be the class of an integer $t\equiv\pm1\pmod{12}$ in $\alpha\bmod
+q$. Then $\tilde\alpha\equiv\pm1$ modulo $4$ and (if $3\mid\tilde q$) modulo $3$ with the same sign, which is (R1) for $a=1$,
+so Lemma~\ref{lem:residuesstar} with $a=1$ gives (R$^\star$) with $\chi=1$, and Lemma~\ref{lem:18star}, with $G:=g$, gives
+$P$ with $P\equiv\tilde\alpha\pmod{\tilde q}$, hence $P\equiv\alpha\pmod q$, and the other properties of Step~2. In
+Step~3, Proposition~\ref{prop:seedsstar} with the odd $m:=gP$ ($e_m=1$) and every $\ell_0$ replaces Theorem~\ref{thm:B}, and
+gives $p-1\mid gP\Pi-1$. In Step~4, for $p^f\parallel g$ with $p\nmid a$, $\ell_a(p^f)\mid\ell_a(g_a)\mid n-1$; for $p\mid
+g$ with $p\mid a$, $v_p(n)=v_p(g)\le v_p(a)$ by (ii), as $P$ and $\Pi$ are prime to $g$ and the auxiliary primes do not
+divide $a$; the primes of $P$ and $\Pi$ that divide $a$ occur once. The rest is unchanged.
+\end{proof}
+
+For $a=2$, a class with $g$ odd and not squarefree can satisfy (i) only if every prime whose square divides $g$ is a
+Wieferich prime ($1093$ or $3511$, for example): if $p^2\mid g$ and $p$ is not a Wieferich prime, then
+$p\mid\ell_2(p^2)\mid\ell_2(g_2)$, so $p\mid h$ and (i) fails. So for base~$2$ the classes that
+Theorem~\ref{thm:oddgen} covers and Theorem~\ref{thm:oddsqf} does not all have $g$ divisible by the square of a Wieferich
+prime.
+
+\section{Classes with \texorpdfstring{$g$}{g} even}\label{sec:even}
+
+\begin{theorem}\label{thm:evenproof}
+Theorem~\ref{thm:even} holds.
+\end{theorem}
+
+\begin{proof}
+\emph{Step~0 (the data).} Let $u$ and $\beta$ be as in \iiis, $G:=gu$, $\ell:=\ell_a(G_a)$ (odd and prime to $G$),
+$q:=\lcm(m/g,\ell,4a)$, and let $\alpha$ be the class of $\beta$ modulo $q$: a unit with $\alpha\equiv(r/g)u^{-1}\pmod{m/g}$,
+$\alpha\equiv G^{-1}\pmod\ell$ and $\chi_a(\alpha)=1$. For an integer $N$ in $\alpha$, $GN=g\cdot uN\equiv r\pmod m$ and
+$GN\equiv1\pmod\ell$.
+
+\emph{Step~1 (auxiliary primes).} We make (R1) and (R2) of Lemma~\ref{lem:residuesstar} hold for $\alpha\bmod q$ by
+multiplying $G$ by at most two primes $p_0$, each with $p_0\nmid amG$, $p_0>mG\ell$, $\ell_a(p_0)$ odd and prime to $30$
+and to the set $S$ of primes $\ge7$ dividing $qG$ (computed from the current data), and $\chi_a(p_0)=1$. Such a prime changes the data to $G\mapsto Gp_0$,
+$\ell\mapsto\ell\,\ell_a(p_0)$, $q\mapsto q\,\ell_a(p_0)$, and $\alpha\mapsto$ the class $\equiv\alpha p_0^{-1}\pmod q$ and
+$\equiv(Gp_0)^{-1}\pmod{\ell_a(p_0)}$. Then (G1)--(G3) hold with $Gp_0$ in place of $G$: $p_0\nmid a$, and $\ell_a((Gp_0)_a)=\ell\,\ell_a(p_0)$ is odd and
+prime to $Gp_0$, because $\ell_a(p_0)$ is prime to $30$ and to $S$, which contains the primes $\ge7$ of $\ell$ and $G$,
+and $p_0$ exceeds $\ell$ and $\ell_a(p_0)$. Also $\chi_a$ of the new class is
+$\chi_a(\alpha)\chi_a(p_0)=1$, $\gcd(q,60)$ does not change, and for $N$ in the new class, $Gp_0N\equiv r\pmod m$ and
+$Gp_0N\equiv1\pmod{\ell\,\ell_a(p_0)}$. Modulo $3$, $4$ and $5$ the class is multiplied by $p_0^{-1}$. We use two kinds of
+primes, given by Lemma~\ref{lem:aux} (with $W:=\lcm(900a,\prod_{\ell'\in S}\ell')$, $c\not\equiv0,1$ modulo every $\ell'\in S$,
+and the conditions below; the class $c$ exists by the Chinese remainder theorem, its components at the primes of $4a$
+being chosen so that $\chi_a(c)=1$ where this is possible):
+\begin{itemize}[leftmargin=*]
+\item \emph{T7}: $p_0\equiv7\pmod{12}$, $p_0\not\equiv1\pmod9$, $p_0\not\equiv0,1\pmod5$, $\chi_a(p_0)=1$, by
+Lemma~\ref{lem:aux} with $\ell=3$. A class $c$ with these properties and $\chi_a(c)=1$ exists unless $\sqf(a)=3$: at $2$ the
+component of $\chi_a$ is $\chi_{-4}$ (value $-1$) or $1$, or $\chi_{\pm8}$, which takes both values on $c\equiv3,7\pmod8$; at
+$3$ it is trivial or $\jac\cdot3$, which is $1$ at $c\equiv1\pmod3$; at a prime $\ell'\ge5$ of $a$ the residues
+$\not\equiv0,1\pmod{\ell'}$ include residues and non-residues; so $\chi_a(c)=-1$ is forced only if $\chi_a=\chi_{-4}\jac\cdot3$,
+that is, $\sqf(a)=3$. A T7 prime flips the residue modulo $4$ and not modulo $3$; if $\sqf(a)=5$ it has $p_0\equiv4\pmod5$
+(as $\chi_a=\jac\cdot5$), and if $\sqf(a)=15$ it has $\jac{p_0}5=-1$.
+\item \emph{T11}: only for $\sqf(a)\in\{5,15\}$; $p_0\equiv11\pmod{12}$, $p_0\equiv1\pmod5$, $p_0\not\equiv1\pmod{25}$, by
+Lemma~\ref{lem:aux} with $\ell=5$. Here $\chi_a(c)=\jac c5=1$, respectively $\chi_{-4}(c)\jac c3\jac c5=(-1)(-1)\cdot1=1$,
+automatically. A T11 prime flips the residues modulo $4$ and modulo $3$, and not modulo $5$.
+\end{itemize}
+In both cases $p_0\equiv3\pmod4$ and $\chi_a(p_0)=1$, so $\ell_a(p_0)$ is odd (Lemma~\ref{lem:oddorder}(b)); it is prime
+to $3$ and $5$ by Lemma~\ref{lem:aux} or by $p_0\not\equiv1\pmod3$, respectively $\pmod5$; and it is prime to $S$. The cases:
+\begin{itemize}[leftmargin=*]
+\item $\sqf(a)=3$: then $3\mid q$, $\chi_a=\chi_{-4}\jac\cdot3$, and $\chi_a(\alpha)=1$ says $\alpha\equiv\pm1\pmod{12}$,
+which is (R1); (R2) is void. Nothing is needed.
+\item $\sqf(a)\notin\{3,5,15\}$: (R2) is void. If $3\mid q$ and (R1) fails, one T7 prime flips $\alpha\bmod4$ and not
+$\alpha\bmod3$, and (R1) holds.
+\item $\sqf(a)=5$: if $3\mid q$ and (R1) fails, a T7 prime flips $\alpha$ modulo $4$ and modulo $5$, which gives (R1) and
+does not change whether (R2) holds. Then, if (R2) fails, a T11 prime flips $\alpha$ modulo $4$ and $3$, not modulo $5$; this
+gives (R2) and keeps (R1).
+\item $\sqf(a)=15$: here $3\mid a\mid q$ and $\chi_a(\alpha)=\chi_{12}(\alpha)\jac\alpha5=1$, with
+$\chi_{12}:=\chi_{-4}\jac\cdot3$; and (R1) says $\chi_{12}(\alpha)=1$. If (R1) fails, then $\jac\alpha5=-1$; a T7 prime has
+$\chi_{12}(p_0)=-1$ and $\jac{p_0}5=-1$, so afterwards $\chi_{12}(\alpha)=\jac\alpha5=1$ and (R1) holds. Then, if (R2) fails,
+a T11 prime ($\chi_{12}(p_0)=1$) gives (R2) and keeps (R1).
+\end{itemize}
+We keep the names $G$, $\ell$, $q$, $\alpha$ for the data after Step~1. (When $\sqf(a)\notin\{3,5,15\}$ and $a$ is
+(R1)-good, one prime from Lemma~\ref{lem:auxelem} can replace the prime of type T7; Remark~\ref{rem:elem}.)
+
+\emph{Step~2 (the multiplier).} By Lemma~\ref{lem:residuesstar}, (R$^\star$) holds for $\alpha\bmod q$ with $\chi=\chi_a$
+($4a\mid q$). Lemma~\ref{lem:18star}, with this $G$, gives $P$: odd, squarefree, prime to $qG$, with all prime factors
+$r\equiv3\pmod4$ and $\chi_a(r)=1$, such that $\lambda(P)/2$ is odd and prime to $qGP$, $P\equiv\alpha\pmod q$, and $GP$ is a
+square modulo $\lambda(P)/2$.
+
+\emph{Step~3 (the seeds).} Let $a''\equiv\alpha P^{-1}\equiv1\pmod q$ and $a''\equiv(GP)^{-1}\pmod{\lambda(P)/2}$, a square
+modulo $q_0:=\lcm(q,\lambda(P)/2)$. Let $a_0\equiv-1\pmod q$ and, modulo each $\ell'^f\parallel\lambda(P)/2$, a square root of
+$a''$ that is $\not\equiv1\pmod{\ell'}$. Then $a_0^2\equiv a''\pmod{q_0}$, $a_0\equiv3\pmod4$, $(a_0-1,q_0)=2$ (as $4\mid q$),
+and $\chi_a(a_0)=\chi_a(-1)=1$. Let $\ell_0:=\ord_{q_0}(a_0)$. Proposition~\ref{prop:seedsstar} with the even $m:=GP$, with
+$a_0\bmod q_0$ and $\ell_0$, at $x/(GP)$, gives more than $(x/GP)^{1/108-\eps}$ squarefree $\Pi\le x/(GP)$, prime to
+$2GPq_0$, with $\omega(\Pi)\equiv2\pmod{\ell_0}$, every prime $p\mid\Pi$ having $p\equiv a_0\pmod{q_0}$ and $\frac{p-1}2\mid
+GP\Pi-1$. Discard $\Pi=1$; then $\Pi\equiv a_0^2\equiv a''\pmod{q_0}$.
+
+\emph{Step~4 (the pseudoprimes).} Put $n:=GP\Pi\le x$. As $P\Pi\equiv\alpha\pmod q$, $n\equiv r\pmod m$ and $n\equiv1
+\pmod\ell$ (Step~0, and Step~1 for the auxiliary primes); and $n\equiv GP(GP)^{-1}=1\pmod{\lambda(P)/2}$. The factors $G$,
+$P$, $\Pi$ are pairwise coprime, and $P$, $\Pi$ are odd and squarefree. We check Lemma~\ref{lem:local}. For $p^f\parallel G$
+with $p\nmid a$: $\ell_a(p^f)\mid\ell\mid n-1$. For $p\mid G$ with $p\mid a$: $v_p(n)=v_p(G)\le v_p(a)$ by (G1) (the
+auxiliary primes do not divide $a$). For $r\mid P$: $r\nmid2a$ and $\ell_a(r)\mid\frac{r-1}2\mid\frac{\lambda(P)}2\mid n-1$.
+For $p\mid\Pi$: $p\equiv-1\pmod{4a}$, as $4a\mid q$, so $p\nmid2a$, $\chi_a(p)=\chi_a(-1)=1$ and $\ell_a(p)\mid\frac{p-1}2
+\mid n-1$ (Lemma~\ref{lem:oddorder}(b)). So $n$ is a base-$a$ pseudoprime, even and composite. Distinct $\Pi$ give distinct
+$n$, and the count is as before.
+\end{proof}
+
+\section{One pseudoprime gives many, and the proofs of the main results}\label{sec:proofs}
+
+\begin{proposition}\label{prop:onemany}
+Let $a\ge2$ and let $n_1\equiv r\pmod m$ be a base-$a$ pseudoprime. For every $\eps>0$ and every $x\ge
+x_0(\eps,a,m,n_1)$ there are more than $x^{1/108-\eps}$ base-$a$ pseudoprimes $n\le x$ with $n\equiv r\pmod m$ and $n_1\mid
+n$. If $n_1$ is odd and squarefree, the proof uses Theorem~\ref{thm:B} with $\ell_0=2$, that is, \cite[Theorem~1.5]{Mel}
+alone; otherwise it uses Proposition~\ref{prop:seedsstar}.
+\end{proposition}
+
+\begin{proof}
+Put $q_0:=\lcm(4a,m,\ell_a((n_1)_a))$, $a_0:=-1$ and $\ell_0:=2$; then $(a_0-1,q_0)=2$. Proposition~\ref{prop:seedsstar} with
+$n_1$ in place of its $m$ (for odd squarefree $n_1$, Theorem~\ref{thm:B} with $m_0:=n_1$), at $x/n_1$, gives more than
+$(x/n_1)^{1/108-\eps}$ squarefree $\Pi$, prime to $2n_1q_0$, with $\omega(\Pi)$ even, every prime $p\mid\Pi$ having
+$p\equiv-1\pmod{q_0}$ and $\frac{p-1}{e}\mid n_1\Pi-1$, where $e=\gcd(n_1,2)$. Discard $\Pi=1$. Then $\Pi\equiv1\pmod{q_0}$,
+so $n:=n_1\Pi\equiv n_1\pmod{q_0}$; hence $n\equiv r\pmod m$ and $n-1\equiv n_1-1\pmod{q_0}$. For $p^f\parallel n_1$ with
+$p\nmid a$, $\ell_a(p^f)$ divides $\ell_a((n_1)_a)$, which divides $n_1-1$ and $q_0$, so it divides $n-1$; for $p\mid n_1$
+with $p\mid a$, $v_p(n)=v_p(n_1)\le v_p(a)$. For $p\mid\Pi$: $p\equiv-1\pmod{4a}$, so $p\nmid2a$, $\chi_a(p)=1$ and
+$\ell_a(p)\mid\frac{p-1}2\mid n-1$. By Lemma~\ref{lem:local} $n$ is a base-$a$ pseudoprime; it is composite, and
+distinct $\Pi$ give distinct $n$.
+\end{proof}
+
+\begin{proof}[Proofs of Theorems~\ref{thm:necessity}, \ref{thm:odd} and~\ref{thm:even} and Corollary~\ref{cor:char}]
+Theorem~\ref{thm:necessity} is Lemmas~\ref{lem:N}, \ref{lem:Nprime} and~\ref{lem:N2}. Theorem~\ref{thm:odd} is
+Theorem~\ref{thm:oddgen} (and Theorem~\ref{thm:oddsqf} for squarefree $g$), and Theorem~\ref{thm:even} is
+Theorem~\ref{thm:evenproof}. In Corollary~\ref{cor:char}, (c)$\Rightarrow$(a) is clear; (a)$\Rightarrow$(b) is
+\cite[Lemma~4.1]{PW} for $g$ odd and Lemma~\ref{lem:N} for $g$ even; and (b)$\Rightarrow$(c) is Theorem~\ref{thm:odd},
+respectively Theorem~\ref{thm:even}. For $a=2$ and $g$ even, (i)--(iii) imply (i) and \iiis{} by Lemma~\ref{lem:N2}, and
+(i) and \iiis{} imply (i)--(iii) by Lemma~\ref{lem:Nprime}. The class $0\bmod2$ satisfies (i)--(iii) for $a=2$ (it contains
+$161038$), which gives the last statement.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:stablemain}]
+(a)$\Rightarrow$(b): if $n\equiv r\pmod m$ is a base-$a$ pseudoprime and $M$ is a multiple of $m$, then $n\bmod M$ is a
+refinement of $r\bmod m$ that contains $n$, so it satisfies (i)--(iii) by Lemma~4.1 of \cite{PW} and its proof, which
+gives the witness $k=n\ge1$ for (iii). (b)$\Rightarrow$(c): $M_0$ is a multiple of $m$. (c)$\Rightarrow$(d): by
+Theorem~\ref{thm:stable}, (c) gives (i) and (ii) if $g$ is odd and \iiis{} if $g$ is even, and \iiis{} implies (i)
+(Section~\ref{sec:iiis}); so (b) of Corollary~\ref{cor:char} holds, and with it (c) of Corollary~\ref{cor:char}.
+(d)$\Rightarrow$(a) is clear.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+(a) Let $a\in\cB$ and let $r\bmod m$ satisfy (i)--(iii). If $g$ is odd, Theorem~\ref{thm:odd} applies. If $g$ is even,
+Theorem~\ref{thm:bases} gives \iiis, and Theorem~\ref{thm:even} applies. (b) Let $a\notin\cB$. By
+Theorem~\ref{thm:bases} there is a class with $g$ even that satisfies (i)--(iii) and not \iiis; by Lemma~\ref{lem:N} it
+contains no base-$a$ pseudoprime. The last sentence follows from (a) and (b).
+\end{proof}
+
+\begin{remark}[Formal verification]\label{rem:lean4}
+The sixteen formal theorems of Section~\ref{ss:notproved}~(4) are: \tn{pw\_conjecture\_bases}
+(Theorem~\ref{thm:main}, (a) and (b)); \tn{stable\_form} (Theorem~\ref{thm:stablemain}, the four items written out,
+with $M_0=\lcm(m,2a^2(a-1))$ and $r'$ a natural number, which loses nothing); \tn{characterization} (items (a), (b) and
+(c) of Corollary~\ref{cor:char}, with (b) as printed, so with (i) in the case $g$ even); \tn{odd\_classes\_count} and
+\tn{even\_classes\_count} (Theorems~\ref{thm:odd} and~\ref{thm:even}, the latter with (i) among the hypotheses, as
+stated); \tn{necessity} (Lemma~4.1 of \cite{PW}); \tn{stable\_conditions} and \tn{bases\_criterion}
+(Theorems~\ref{thm:stable} and~\ref{thm:bases} again, proved from the theorems of Remarks~\ref{rem:lean2}
+and~\ref{rem:lean3}); \tn{seeds\_every\_modulus}, \tn{residues\_with\_character} and
+\tn{multipliers\_with\_character} (Proposition~\ref{prop:seedsstar} and Lemmas~\ref{lem:residuesstar}
+and~\ref{lem:18star}; in Lemma~\ref{lem:residuesstar}, $\chi_a(u)$ is the Jacobi symbol $(a/u)$ of a positive
+representative $u$); \tn{power\_residue\_primes} (the weaker form of Lemma~\ref{lem:aux});
+\tn{kummer\_cyclotomic\_degree} (the degree of Section~\ref{ss:notproved}~(4)); \tn{kummer\_cyclotomic\_automorphism}
+(for an odd prime $\ell\mid W$, a unit $c\equiv1\pmod\ell$ modulo $W$ and the splitting field $L$ of
+$(X^W-1)(X^\ell-a)$ over $\Q$: for every root $\alpha$ of $X^\ell-a$ and every primitive $W$-th root of unity $\zeta$ in
+$L$ there is an automorphism $\sigma$ of $L$ with $\sigma(\alpha)=\alpha$ and $\sigma(\zeta)=\zeta^c$);
+\tn{power\_residue\_primes\_of\_frobenius} (the weaker form of Lemma~\ref{lem:aux}, with the statement of the platform
+theorem of Section~\ref{ss:notproved}~(4) as a hypothesis); and \tn{counts\_of\_inputs} (Proposition~\ref{prop:seedsstar},
+Lemmas~\ref{lem:residuesstar} and~\ref{lem:18star} and the weaker form of Lemma~\ref{lem:aux}, as hypotheses, imply
+Theorems~\ref{thm:odd} and~\ref{thm:even}; its proof derives the conclusion from those two theorems without using the
+hypotheses, so it is not a formal check of that deduction, which is carried out inside the formal proofs of the two
+theorems). In each count, the set counted is that of the $n\le x$ ($x$ real) with the stated properties,
+$x^{1/108-\eps}$ is the real power and the inequality is strict.
+
+The proof files are compiled against the built Lean files of \cite{Mel} (Lean~4.33.1, with the Mathlib revision of the
+Prove2Me platform) and against the platform theorem on Frobenius elements of Section~\ref{ss:notproved}~(4) and the
+theorems on which it rests, copied byte for byte from the sources that the platform accepted. The weaker form of
+Lemma~\ref{lem:aux} is proved by applying the platform theorem to the automorphism $\sigma$ above: at a maximal ideal
+$\mathfrak P$ above $p$ with $\sigma(x)\equiv x^p\pmod{\mathfrak P}$, the case $x=\zeta$ gives $p\equiv c\pmod W$ (no
+formal theorem states this class) and the case $x=\alpha$ shows that $a$ is an $\ell$-th power modulo $p$. The
+automorphism is obtained from $\zeta\mapsto\zeta^c$ on $\Q(\zeta)$, extended to $L$ and corrected by an element of
+$\Gal(L/\Q(\zeta))$, as $X^\ell-a$ is irreducible over $\Q(\zeta)$ unless $a$ is the $\ell$-th power of an integer. The
+other formal proofs use the formal proofs of the seed proposition \cite[Proposition~4.1]{Mel} and of
+\cite[Lemma~9.6]{Mel}, copied and changed as in Section~\ref{sec:inputs}, the formal \cite[Lemma~9.4]{Mel} and the
+existence form of the formal \cite[Lemma~9.5]{Mel} unchanged, and Dirichlet's theorem from Mathlib; and they differ
+from the proofs above in these points.
+\begin{itemize}[leftmargin=*]
+\item Proposition~\ref{prop:seedsstar}. The target is an odd $\tau$ with $m\tau\equiv1$ modulo the odd number
+$(k_1/2)(k_2/2)\prod q$, the product over the moduli $q$ in $\cQ_1\cup\cQ_2$; the formal proof uses of it only that
+$\tau$ is prime to $k_1$ and $k_2$ and the congruences modulo $L_j$ and $k_j/2$, and Lemma~\ref{lem:tau} is not stated.
+The moduli are primes $q\equiv c\pmod{8K}$ with $c\equiv7\pmod8$, where $4K$ is the modulus of the formal
+\cite[Lemma~3.2]{Mel} for the odd part $m'$ of $m$, by a generalisation of the formal proof of that lemma; so
+$q\equiv7\pmod8$, $\jac2q=1$ and $m$ has odd order modulo $q$. Lemma~\ref{lem:moduli}, with $q\equiv-1\pmod{8m}$, is
+not formalised as stated; what the proof of Proposition~\ref{prop:seedsstar} uses of it is.
+\item Lemma~\ref{lem:18star}. The hypothesis that $\chi$ is real is not used (nor is it in the proof above).
+\item Lemma~\ref{lem:residuesstar}. For $\sqf(a)\notin\{5,15\}$ the formal proof takes the factors of
+\cite[Lemma~9.4]{Mel} (Lemma~\ref{lem:residuesstar} for $a=1$), whose product is $\alpha$; if $a$ is neither a square
+nor $3c^2$, it changes the values of $\chi_a$ on two of them at once, multiplying one by a unit $c$ and the other by
+$c^{-1}$, where $c$ is found by the Chinese remainder theorem at a prime $p\notin\{3,5\}$ with $v_p(a)$ odd; this is
+another argument than the one in Section~\ref{sec:inputs}. For $\sqf(a)\in\{5,15\}$ it follows the case $\mathcal
+F=\{5\}$ of the proof above, with \cite[Lemma~9.4]{Mel} applied at the part of $q$ prime to $5$. The converse is proved
+as above.
+\item Theorem~\ref{thm:odd}. The formal proof follows the proof of Theorem~\ref{thm:oddgen} for every odd $g$ (so
+Theorem~\ref{thm:oddsqf} is not formalised separately), without Step~0. In Step~1 the prime $p_0\equiv7\pmod{12}$ comes
+from the weaker form of Lemma~\ref{lem:aux} with $\ell=3$ and a class $c\equiv7\pmod{36}$ that is $\equiv-1$ modulo the
+primes $\ge5$ of $mg\ell$, in place of $c\equiv2$ modulo the primes of $S$. The proof takes $p_0'\equiv-1\pmod{12mg\ell
+p_0}$ and asks that $n$ be odd and $\equiv1$ modulo $L_0(p_0'-1)/2$ (or $L_0$), where $L_0:=(p_0-1)/6$ is odd and
+$\ell_a(p_0)$ divides $2L_0$, which gives $n\equiv1$ modulo the orders that the proof above computes; and it takes
+$\ell_0:=\varphi(q_0)$ in place of $\ord_{q_0}(a_0)$.
+\item Theorem~\ref{thm:even}. Step~1 uses primes of types T7 and T11 from the weaker form of Lemma~\ref{lem:aux}, with
+$\ell=3$, respectively $\ell=5$, and uses the odd multiple $(p_0-1)/6$, respectively $(p_0-1)/10$, of $\ell_a(p_0)$ in
+place of $\ell_a(p_0)$ in the new data. For T7 the condition $\chi_a(c)=1$ is met, if $\sqf(a)\ne1$, by the choice of
+the component of $c$ at one prime $p^*\ne3$ of $\sqf(a)$ (modulo $8$ if $p^*=2$), the other components being fixed.
+(R$^\star$) in Step~2 comes from the formal Lemma~\ref{lem:residuesstar}.
+\end{itemize}
+Controls in the same files prove that the weaker form of Lemma~\ref{lem:aux} is false for $\ell=2$ ($a=2$, $W=8$,
+$c=3$), that the hypotheses of Lemma~\ref{lem:residuesstar} can be met ($a=5$, $q=20$, $\alpha=1$) and that (R2) cannot
+be left out of it ($a=5$, $q=20$, $\alpha=11$), that Theorem~\ref{thm:odd} without ``$g$ odd'' and
+Lemma~\ref{lem:residuesstar} without $q>0$ are false, and that the count fails for the class $0\bmod4$ and $a=2$ (no
+base-$2$ pseudoprime is divisible by $4$).
+
+Earlier formal files, in which the bases that Lemma~\ref{lem:auxelem} reaches are hypotheses, prove \tn{lemmaZPlus},
+\tn{lemmaC} and \tn{lemma79Prime} (Lemma~\ref{lem:Zplus}, without the last clause of (a), which follows from the rest;
+the first sentence of Lemma~\ref{lem:C}; and Lemma~\ref{lem:auxelem}, with $F$ replaced by a bound on its elements),
+\tn{prop101} (Proposition~\ref{prop:onemany}), and the existence results for those bases, among them
+\tn{corollary\_base2} (the base-$2$ statement of Corollary~\ref{cor:char}) and \tn{evenBase2Count} (its last clause).
+Controls in those files prove that Lemma~\ref{lem:Zplus}(a) fails without $k\nmid b-1$ ($5\mid\Phi_5(11)$ and
+$\ell_{11}(5)=1$) and that no class modulo $4$ satisfies (R$^\star$) for the character $\chi_{-4}$. The Lean files are
+\leanloc.
+\end{remark}
+
+\section{Numerical checks}\label{sec:checks}
+
+The computations below support the statements of the paper; none of the proofs depends on them, except where a remark
+states a count (Remarks~\ref{rem:mech}, \ref{rem:least} and~\ref{rem:elem}, and the coverage statement after
+Corollary~\ref{cor:char}).
+No pseudoprime was enumerated for this paper: the computations use residue classes, Jacobi symbols, orders of a fixed
+base modulo integers and primes below $2\cdot10^7$, named integers, and existing tables. The programs (in Go, and in PARI/GP~2.19.1 \cite{PARI}), their logs and
+the Lean files are \ancloc.
+\begin{enumerate}[leftmargin=*,label=(\arabic*)]
+\item \emph{Theorem~\ref{thm:counter}.} Two programs written separately recompute $g$, $g_a$, $\ell_a(g_a)$, $h$ and the
+witnesses of the table in Section~\ref{sec:counter}, and \iiis{} for the four classes (it fails) and for $26\bmod52$ (it
+holds, with $u=1$ and $\beta=11$). A local model, with $n=DM$ for every $2a$-smooth $D$ allowed by (ii) with $v_2(D)\le6$
+and every residue $M$ modulo $\lcm(4a,m,\ell_a(D_a),\ell_a(g_{2a}))$ with $\chi_a(M)=1$, finds no admissible pair for the
+four classes and for $26$ and $130\bmod208$ ($a=3$), and finds one for $26\bmod52$ (the pattern of $286$), $4\bmod20$ and
+$16\bmod20$ ($a=5$) and $4\bmod52$ ($a=13$). Without the condition $\chi_a(M)=1$ every class of Theorem~\ref{thm:counter}
+has admissible pairs (a control that must fail). Of the $78{,}496$ primes $p<10^6$ with $p\nmid2a$, those with $\ell_a(p)$ odd
+($26{,}199$, $26{,}205$ and $26{,}233$ for $a=3,5,13$) all have $\jac ap=1$, while the stronger claim $p\equiv1\pmod{4a}$
+fails $19{,}654$, $22{,}973$ and $25{,}157$ times.
+\item \emph{Existing tables.} The OEIS lists A130433 and A090082 \cite{OEIS} of the even composite $n$ below $10^{12}$
+with $a^{n-1}\equiv1\pmod n$ for $a=3$ and $a=5$, that is, of the even base-$a$ pseudoprimes prime to $a$ (they do not
+contain $6$ for base~$3$, for instance; $215$ and $910$ terms; every term was re-checked), put $0$ terms in $26\bmod104$, in
+$26\bmod208$ and $130\bmod208$, and $68$ in $26\bmod52$ (all in $78\bmod104$); and $0$ terms in $8\bmod20$, $12\bmod20$ and
+$22\bmod44$, against $18$, $21$, $856$ and $15$ in $2$, $4$, $16$ and $18\bmod20$. Every element of the classes modulo $20$
+named here is prime to $5$, so for them the lists cover every pseudoprime below $10^{12}$; for the classes modulo $44$,
+$52$, $104$ and $208$ they cover those prime to the base. The same check with two planted
+non-pseudoprimes in the excluded classes for each base reports them (a control that must fail).
+\item \emph{Remark~\ref{rem:mech}.} The census of the table there was computed by a Go program and recomputed for
+$a\in\{2,3,5,7,13,18,21,29\}$ by a separate PARI/GP program, with the same counts and the same first classes. The base-$3$
+pseudoprime $286$ lies in a class satisfying (i) and \iiis{} for every even modulus $m\le1000$; and for each of the
+pseudoprimes $286$ and $6$ (base~$3$), $4$, $124$ and $5662$ (base~$5$), $4$ (base~$13$) and $161038$ (base~$2$), its class
+modulo every even $m\le400$ with $\gcd(n\bmod m,m)$ even satisfies (i), (ii), (iii) and \iiis{} ($1{,}400$ classes; no
+exception), as Lemma~\ref{lem:N} requires.
+\item \emph{Base $2$, $m\le1000$.} For the $500{,}499$ classes $r\bmod m$ with $2\le m\le1000$, conditions (i)--(iii) as
+printed (with the witness $k$ searched among $r+jm$, $j<4096$) agree with the closed form: $h\mid r-1$, and, if $g$ is even,
+$v_2(g)=1$ and, when $16\mid m$, $(r/2)\bmod8\in\{1,7\}$. $439{,}493$ classes satisfy them; Table~6 of \cite{PW} is
+reproduced. Of these, $304{,}191$ are reduced, $60{,}283$ have $g>1$ and are Carmichael compatible, $478$ have $g$ odd and
+are Carmichael incompatible, and $74{,}541$ have $g$ even. None of the $1{,}801{,}533$ odd base-$2$ pseudoprimes below
+$10^{15}$ \cite{Jac} (each re-checked) lies in a class modulo $m\le1000$ that violates (i)--(iii), while Larsen's
+compatibility in place of (i)--(iii) flags $376{,}444$ pairs (entry, $m$) in $478$ classes, and $\lambda(g_a)$ in place of
+$\ell_2(g_a)$ in (i) flags $368{,}344$ pairs in $126$ classes (controls that must fail). The $32$ even pseudoprimes that
+Rotkiewicz and Ziemak \cite{RZ} list as products of primes (Lehmer's, Beeger's three, Maci\k{a}g's two, McDaniel's two, and
+their own $24$) pass $2^n\equiv2\pmod n$ and lie in classes satisfying (i)--(iii) for every $m\le1000$.
+\item \emph{Coverage.} Each of the $364{,}952$ classes with $g$ odd and $m\le1000$ that satisfy (i) and (ii) for $a=2$
+contains an odd base-$2$ pseudoprime below $2^{64}$ not divisible by $1093^2$ or $3511^2$: $364{,}853$ below $10^{15}$
+\cite{Jac}, and the other $99$ in the list of Feitsma and Galway \cite{FG} (each re-checked). Such a pseudoprime is
+squarefree, since $p^2\mid n$ forces $2^{p-1}\equiv1\pmod{p^2}$ and the only such primes below $2^{32}$ are $1093$ and $3511$
+\cite{DK}. So Proposition~\ref{prop:onemany}, on \cite[Theorem~1.5]{Mel} alone, gives more than $x^{1/108-\eps}$ base-$2$
+pseudoprimes in each of these classes.
+\item \emph{Step~1 of Theorem~\ref{thm:oddsqf}.} For $a=2$ and $m\le1000$, the $3{,}220$ classes with $g$ odd, $g>1$, that
+satisfy (i) and whose class $\alpha\bmod q$ contains no integer $\equiv\pm1\pmod{12}$ were each given actual primes $p_0$
+(and $p_0'$ for $2{,}068$ of them) by the rules of Step~1; afterwards all $3{,}220$ satisfy (i), with $g^*$ squarefree and
+prime to $\ell_2(g^*)$, and contain integers $\equiv\pm1\pmod{12}$. Of them, $367$ are Carmichael incompatible. The same
+primes used as Korselt primes ($p_0-1\mid n-1$, and $\lambda$ for $\ell_2$) repair $2{,}280$ of the $3{,}220$ classes and
+none of the $367$ (a control that must fail).
+\item \emph{Lemmas~\ref{lem:chi}, \ref{lem:tau}, \ref{lem:moduli}, \ref{lem:residuesstar} and~\ref{lem:aux}.} The periodicity
+of $\chi_a$ modulo $4a$ and $\chi_a(4a-1)=1$ for $a\le200$ ($195{,}744$ comparisons; with period $2a$, $8{,}112$
+mismatches). ($\tau$2)--($\tau$4) for even $m\le60$ and $N\le600$ with $4\nmid N$ ($1{,}653{,}224$ and $50{,}672$ tests); the
+even lift of $m^{-1}$ in place of $\tau_N$ is never reached by an odd $Y$. $\jac mq=1$ for all $567{,}455$ pairs with $m\le400$
+and primes $q<4\cdot10^6$, $q\equiv-1\pmod{8m}$; with $q\equiv-1\pmod{2m}$ only and $m\equiv2\pmod4$, $284{,}206$ of $568{,}013$
+pairs have $\jac mq=-1$. For $2\le a\le40$ and every $q\le1440$ with $4a\mid q$ ($1{,}168$ pairs), all $138{,}794$ classes with
+$\chi_a(\alpha)=1$, (R1) and (R2) are products of $k$ admissible units with $\chi_a=1$, $k$ as stated, and none of the
+$36{,}824$ classes with $\chi_a(\alpha)=1$ that violate (R1) or (R2) is such a product for any $k\le4$; for $a\in\{5,15,20\}$
+and $q=12a$, dropping $\chi_a(a_i)=1$ lets $16$ violators of (R2) decompose. The least primes of types T7 and T11 above $100$
+exist for every $a\le60$ with $\sqf(a)\ne3$ (for example $223$ of type T7 for $a=2$, and $1039$ and $191$ for $a=5$), and for
+$a\in\{3,12,27,48\}$ there is no prime of type T7 below $2\cdot10^6$, as Step~1 of Theorem~\ref{thm:evenproof} predicts.
+\item \emph{Theorem~\ref{thm:stable}.} Two further programs, written separately from each other and from those above,
+decide (i)--(iii) and \iiis{} from the definitions, and (iii) exactly, by a reduction to residues modulo $4a$ with every
+positive answer certified by an explicit witness $k$. The second compares (b) of Theorem~\ref{thm:stable} with (c) on
+all $1{,}336{,}600$ classes $r\bmod m$ of its ranges ($30$ bases up to $175$, with $m\le150$ to $m\le850$ according to
+the base) and finds no disagreement; the first finds none on $184{,}260$ classes ($13$ bases). With $M=m$ in place of
+$M_0$, that is, with (i)--(iii) for the class itself, $258$ of the $436{,}650$ classes of the first $13$ bases of the
+second program disagree (a control that must fail). The construction of $u$ and $\beta$ in the proof of
+Proposition~\ref{prop:B}, with $\lcm(4\sqf(a),\rad(2a))$ in place of $4a$ in Step~5, gives \iiis{} in all $567{,}532$
+cases (a refinement modulo $M_0$ that satisfies (i)--(iii), with up to four witnesses each) tested by the first program,
+and with Step~5 left out it fails in $226$ of them. The least multiple of $m$ modulo which no refinement satisfies (i)--(iii) is $3m$, $2m$, $2m$
+and $2m$ for the classes of Theorem~\ref{thm:counter} and $7m$ for $174\bmod232$, and there is none up to $60m$ for
+$26\bmod52$ ($a=3$), $4\bmod20$ ($a=5$), $4\bmod52$ ($a=13$) and $0\bmod2$ ($a=2$).
+\item \emph{Theorem~\ref{thm:bases} and Propositions~\ref{prop:crit}, \ref{prop:classes} and~\ref{prop:kill}.} Two
+programs written separately decide (i)--(iii) and \iiis{} from the definitions and compare them with
+Proposition~\ref{prop:crit}. The second does so on $169{,}834{,}050$ distinct classes with $g$ even (all classes modulo
+$m\le1600$ for $2\le a\le200$, modulo $m\le400$ for $201\le a\le1000$, and modulo $m\le3000$ for the $89$ elements of
+$\cB$ up to $1000$; $180{,}031{,}350$ evaluations, as these ranges overlap), the first on $49{,}608{,}025$ classes ($a\le200$, $m\le600$ to $m\le3200$), and each on $200{,}000$
+random classes ($a\le1000$, $m\le20{,}000$). There is no disagreement, and no class that satisfies (i)--(iii) but not
+\iiis{} for a base in $\cB$, while the ranges of the second program contain $26{,}066$ such classes for the other bases.
+Proposition~\ref{prop:crit} without the condition $\rho_p\ge1$ disagrees with the definitions on $20{,}866$ classes with
+$a\le200$, and the set defined as $\cB$ but with ``prime $\equiv1\pmod4$'' in place of ``prime $\equiv1\pmod8$'' contains
+$20$ bases up to $200$ that have such classes (controls that must fail). For each of the $910$ bases $a\le1000$ not in
+$\cB$ the first program constructed a class of Proposition~\ref{prop:classes} ($225$ of kind (B), $685$ of kind (A), with
+the least suitable $q$, at most $202{,}973$) and checked it from the definitions; with $\chip(R)=1$, resp.\
+$\chip(\alpha_1)=1$, in place of $-1$, \iiis{} holds in all of them. The second checked the classes (B), and the classes
+(A) with $\ell_a(q)=p$ for the $690$ bases for which it found such a prime $q<2\cdot10^7$. Proposition~\ref{prop:kill}
+was compared with the definitions, testing every refinement, on $57{,}488$ pairs (class, $t$) with $t\le\max(30,2t_0)$
+in $1{,}914$ classes by the second program (in two runs that share some classes) and on $45{,}728$ pairs by the first, with no disagreement; $t_0$ replaced by
+its first factor, or by its second, gives between $616$ and $14{,}506$ disagreements in each of the two runs of the second
+program. The least classes of Remark~\ref{rem:least} were found by both programs and agree; for the
+$19$ elements of $\cB$ up to $100$ neither finds a class that satisfies (i)--(iii) but not \iiis{} with modulus at most
+$25{,}000$.
+\item \emph{Lemmas~\ref{lem:Zplus}--\ref{lem:auxelem} and Remark~\ref{rem:elem}.} Two programs written separately
+enumerate, for $2\le a\le10^5$, every representation $a=b^e$ with $b\ge2$, and decide from it whether $a$ has a root
+$\not\equiv0\pmod{12}$ and whether it is (R1)-good, together with $\sqf(a)$ and membership in $\cB$. Both give the counts
+of Remark~\ref{rem:elem} ($91{,}699$; $182$, $66{,}638$, $222$ and $32{,}957$; $3{,}477$ of $4{,}115$), the second also
+the $66{,}729$ bases reached for both parities, and the first also the perfect cubes among the bases not reached. As
+controls, both find the $28$ elements of $\cB$ up to $200$ listed in Section~\ref{ss:results}, and $34$ when the
+condition $\jac sq=1$ is left out, and with $11$ left out of the set $\{0,3,8,11\}$ the first declares $8{,}333$ bases
+(R1)-good that are not, and the second counts $75{,}042$ (R1)-good bases in place of $66{,}709$ (controls that must
+fail). The first program also checks the first sentence of Lemma~\ref{lem:C} on $27{,}623$ pairs $(b,k)$ with
+$|b|\le600$ and primes $5\le k\le97$ (with $k=2$ it fails $300$ times), the second sentence on $39{,}699$ pairs $(b,d)$
+with $d\le199$ odd (for good $b$ it fails $14{,}600$ times), and Lemma~\ref{lem:Zplus} on the $512$ prime factors of
+$265$ values $\Phi_{sk}(b)<10^{12}$, $s\in\{1,2\}$ (without $k\nmid b-1$ it fails $4$ times).
+\end{enumerate}
+
+\section{Remarks}\label{sec:remarks}
+
+\begin{enumerate}[leftmargin=*,label=(\arabic*)]
+\item Two slips in \cite{PW}, with no effect on its results. On p.~56, Beeger's argument takes a prime $p$ with
+$\ell_2(p)=n$; it needs $\ell_2(p)=n-1$, as in \cite[p.~2]{LP} (with $\ell_2(p)=n$ the condition $\ell_2(p)\mid pn-1$ fails,
+as $pn-1\equiv-1\pmod n$). On
+p.~64, in the proof of Lemma~4.1, ``$u=g/g_a$ is the largest divisor of $a$ all of whose prime factors also divide $a$''
+should read ``the largest divisor of $g$''.
+\item Banks and Pomerance note that $\gcd(g,2\varphi(g))=1$ is necessary for a class to contain a Carmichael number and
+write that it is reasonable to conjecture that it is also sufficient for infinitely many \cite[p.~314]{BP}. The class
+$15\bmod20$ has $\gcd(5,8)=1$ and, by Pomerance and Wagstaff's own example \cite[p.~55]{PW}, contains no base-$2$
+pseudoprime, hence no Carmichael number. Larsen's compatibility \cite[p.~5]{L} is the condition that is both necessary
+and sufficient (\cite[Section~9]{L} and \cite[Theorem~1.8]{Mel}); Larsen calls his theorem ``a definitive solution to a
+suitably modified version of a conjecture of Banks and Pomerance'' \cite[p.~5]{L}.
+\item Theorem~\ref{thm:bases} and Proposition~\ref{prop:crit} answer the question which bases have \iiis{} equivalent to
+(iii), given (i) and (ii): exactly those in $\cB$. We do not have a formula for the least modulus of a class that
+satisfies (i)--(iii) but not \iiis{} (Remark~\ref{rem:least}). For $a\notin\cB$ with $S_-$ empty, Lemma~\ref{lem:Z} gives
+a class of Proposition~\ref{prop:classes}(A) with $q\mid(a^p-1)/(a-1)$, hence of modulus at most $2f(a^p-1)/(p(a-1))$,
+which is far from the least modulus in general.
+\item The exponent $1/108$ is that of the seeds of \cite{Mel}. We do not know whether every class that satisfies (i)
+and \iiis{} contains $x^{1-o(1)}$ base-$a$ pseudoprimes up to $x$, as the heuristic of Pomerance and Wagstaff suggests for
+the classes they consider.
+\item Let $X_a$ be the set of the profinite integers $\xi\in\widehat\Z$ such that $\xi\bmod M$ satisfies (i)--(iii) for
+every $M\ge1$; it is closed, and it contains every base-$a$ pseudoprime, by Lemma~4.1 of \cite{PW}. An open set
+$r+m\widehat\Z$ meets $X_a$ if and only if (b) of Theorem~\ref{thm:stablemain} holds: if it does, the sets of refinements
+of $r\bmod m$ to the moduli $m\cdot j!$ ($j\ge1$) that satisfy (i)--(iii) are finite, non-empty and mapped into each
+other by reduction (Lemma~\ref{lem:coarsen}), so their inverse limit is not empty, and the reduction of one of its
+points modulo any $M\ge1$ (which divides some $m\cdot j!$) satisfies (i)--(iii), by Lemma~\ref{lem:coarsen} again; the converse is clear. So, by Theorem~\ref{thm:stablemain}, $X_a$ is the closure
+in $\widehat\Z$ of the set of base-$a$ pseudoprimes. This rests on Theorems~\ref{thm:odd} and~\ref{thm:even}, as
+Theorem~\ref{thm:stablemain} does; the inclusion of the closure in $X_a$ is elementary.
+\end{enumerate}
+
+%===========================================================================================
+\section*{AI assistance disclosure}
+
+This work was carried out with Anthropic's Claude models, working as research agents under the author's direction. One
+model session examined the conjecture for classes with $\gcd(r,m)$ odd (and, in a first sketch, asserted it for classes with
+$\gcd(r,m)$ even); a second wrote out the construction for classes with $\gcd(r,m)$ even and, in doing so, refuted that
+assertion and found the counterexamples of Theorem~\ref{thm:counter} and the condition \iiis; a
+third, independent session reviewed both parts, proved Theorem~\ref{thm:counter} again by its own argument, checked it
+against existing tables, checked every changed step of Proposition~\ref{prop:seedsstar} against \cite{Mel} and \cite{L},
+and made wording repairs. A fourth session wrote the Lean formalisation of Theorem~\ref{thm:counter} and
+Lemma~\ref{lem:N}, and a fifth, independent session compared its definitions and statements with the published text of
+\cite{PW} and found them faithful. A sixth session wrote the first version of this paper. The reviews of the third and
+fifth sessions were of the research notes and the Lean files from which this paper was written, not of this text; the
+sixth session rewrote the argument for Proposition~\ref{prop:seedsstar} against the text of \cite{Mel} of that time,
+which had changed since the third session read it. That version was then read by two further independent sessions, one
+checking the proofs against the quoted sources and the other the framing, the credit, the quotations and the
+bibliography. They found a gap in one proof (the modulus $W$ in Step~3 of the proof of Lemma~\ref{lem:18star} did not
+contain the primes of even exponent in $G$), a wrong cross-reference, an overstatement in the abstract, an inexact
+description of a lemma of \cite{Mel} as a correction of one of Larsen's and an inexact account of what the earlier
+reviews had read, an example whose primes did not meet the conditions it illustrates, and points of wording; these
+were repaired by those two sessions and by a further one, and no theorem, proposition or lemma changed. A third
+independent review of that version found no error in a statement or a proof; it found that each class of
+Theorem~\ref{thm:counter} is a union of refinements that violate (i) or (iii), that three of the witnesses for (iii) in
+Section~\ref{sec:counter} have $k_{2a}=1$, and that two integer tables were described inexactly, which it repaired
+together with points of wording, and it asked whether \iiis{} is equivalent to the conditions required of some refinement modulo every multiple of $m$. A
+further session then proved Theorem~\ref{thm:stable}, and another Theorem~\ref{thm:bases} and
+Proposition~\ref{prop:kill}. Each of these two results was reviewed by an independent session, which found no false
+statement; the first review corrected the wording of the form of the conjecture for every base and of the credit to
+Pomerance and Wagstaff, and the second, at the suggestion of the session that coordinated the work, replaced an appeal
+to Chebotarev's density theorem and to Kummer theory by Lemma~\ref{lem:Z}, which it checked and proved, replaced the imprimitive character $\chi_a$ by $\chip$ in the statements proposed for this paper, and
+corrected a claim that certain classes were the least without pseudoprimes. The formal statements and proofs of the
+Prove2Me mission of Remark~\ref{rem:lean} were prepared from the Lean files of the fourth session by model sessions.
+Further sessions wrote the Lean formalisations of
+Theorems~\ref{thm:stable} and~\ref{thm:bases} and of Theorem~\ref{thm:main}(b), and two further independent sessions
+compared their statements with the written statements and with the printed text of \cite{PW} and found them faithful;
+the forms of the conjecture for one base in the last of these files were added after that comparison. A session then
+wrote the second version of this paper, with those results and the repairs of the three reviews of the first version.
+An independent session reviewed the second version: it proved the statements new in it again, checked them and the
+figures it could test with a program of its own, and found no error in them; it found one expository
+sentence that was false as written (it omitted condition (ii)), an abstract that under-stated what is not formally
+verified and a count of evaluations described as a count of classes, and it repaired the last two and points of
+wording. A further session confirmed that the changes of the second version were as listed. A third version made
+the remaining repairs of that review, corrected a sum in the same count and added citations found in a search of
+zbMATH Open, and a further session confirmed that these changes were as listed; it found that one sentence on a
+theorem of Rotkiewicz had dropped a hypothesis. Meanwhile a session prepared the formalisation of the existence
+results: it compared the formal statements of \cite{Mel} with their uses here, and found the elementary auxiliary
+primes of Lemmas~\ref{lem:Zplus}--\ref{lem:auxelem} for most bases. An independent session reviewed that work: it
+checked the new lemmas line by line and their residue claims and counts with a program of its own, confirmed the
+comparison, found no error in a statement or a number, and asked for two repairs that change no statement used here.
+Four sessions of Claude Sonnet then wrote a Lean formalisation of the inputs and of the existence results for the bases
+that Lemma~\ref{lem:auxelem} reaches, and an independent session compared its statements with this paper, compiled the files
+again, recomputed the counts of bases with a program of its own, and found the statements faithful; a further session
+of Claude Sonnet then added, on that review's recommendations, the formal statements of Theorem~\ref{thm:stablemain},
+of Corollary~\ref{cor:char} and of its last clause. A fourth version stated what is formalised, added
+Lemmas~\ref{lem:Zplus}--\ref{lem:auxelem} and Remarks~\ref{rem:elem} and~\ref{rem:lean4}, and restored the dropped
+hypothesis. A further session confirmed that these changes were as listed; it found that one sentence attributed to a
+review of the formal statements a comparison that an earlier review had made. An independent session reviewed the new
+material of that version and the three formal statements just named: it found no error in a statement, a proof or a
+number, compared the three formal statements with this paper and found them faithful, repaired an overstatement in the
+abstract of what is formally verified and points of wording, and found that each example of where the construction of
+Remark~\ref{rem:elem} stops was wrong for one parity of $g$. A fifth version made the repairs that these two reviews
+required, and a further session confirmed that these changes were as listed. A session then wrote sixteen formal
+statements, of the existence results for every base, of their inputs, among them the weaker form of
+Lemma~\ref{lem:aux}, and of some of the elementary results, and an independent session checked them for truth, compared them with this paper, found them
+faithful and asked for no change to them. Two sessions of Claude Sonnet then wrote their formal proofs, on the formal
+theorems of \cite{Mel} and the platform theorem on Frobenius elements of Section~\ref{ss:notproved}~(4), and an
+independent session found that the proved theorems have exactly these statements, built the files again, checked their
+axioms, replayed them through Lean's kernel, and found no statement, status or number that needed a change. The present
+version states what is now formalised. An independent session reviewed these changes: it found one sentence of
+Remark~\ref{rem:lean4} inexact, which was repaired with the wording it gave, and it repaired points of wording; a further
+session confirmed that these changes were as listed. All the sessions were of Anthropic's Claude models, of more than one model line. The
+author chose the question, directed the work and is responsible for the content. The formal proofs of the results of
+\cite{Mel} cited here were also written by models, as described there. Pomerance and Wagstaff have not been contacted.
+The paper has not been refereed.
+
+\begin{thebibliography}{99}
+
+\bibitem{AGP} W.~R. Alford, A.~Granville and C.~Pomerance, \emph{There are infinitely many Carmichael numbers}, Ann. of
+Math. (2) \textbf{139} (1994), 703--722.
+
+\bibitem{Bang} A.~S. Bang, \emph{Taltheoretiske Unders{\o}gelser}, Tidsskrift for Mathematik (5) \textbf{4} (1886),
+70--80 and 130--137 (series, volume and pages as in the record JFM~19.0168.02 of the Jahrbuch \"uber die Fortschritte der
+Mathematik; not seen).
+
+\bibitem{BP} W.~D. Banks and C.~Pomerance, \emph{On Carmichael numbers in arithmetic progressions}, J. Aust. Math. Soc.
+\textbf{88} (2010), 313--321, \href{https://doi.org/10.1017/S1446788710000169}{doi:10.1017/S1446788710000169}.
+
+\bibitem{Bee} N.~G.~W.~H. Beeger, \emph{On even numbers $m$ dividing $2^m-2$}, Amer. Math. Monthly \textbf{58} (1951),
+553--555.
+
+\bibitem{CKN} X.~Cheng, P.~Kinlaw and D.~Nguyen, \emph{The reciprocal sum of even pseudoprimes}, J. Integer Seq.
+\textbf{29} (2026), Article~26.1.3.
+
+\bibitem{DK} F.~G. Dorais and D.~Klyve, \emph{A Wieferich prime search up to $6.7\times10^{15}$}, J. Integer Seq.
+\textbf{14} (2011), Article~11.9.2.
+
+\bibitem{Erd} P.~Erd\H os, \emph{On pseudoprimes and Carmichael numbers}, Publ. Math. Debrecen \textbf{4} (1956),
+201--206.
+
+\bibitem{FG} J.~Feitsma, \emph{Tables of pseudoprimes and related data}, the base-$2$ Fermat pseudoprimes below
+$2^{64}$, arranged and edited by W.~Galway, \url{https://www.cecm.sfu.ca/Pseudoprimes/} (2013; the origin is offline, and
+an archived copy was used).
+
+\bibitem{FW} A.~Flatters and T.~Ward, \emph{Polynomial Zsigmondy theorems}, preprint, arXiv:1002.4829v1 (2010).
+
+\bibitem{Jac} D.~Jacobsen, \emph{Pseudoprime statistics, tables, and data}, \url{https://ntheory.org/pseudoprimes.html}
+(2020); the table of base-$2$ Fermat pseudoprimes below $10^{15}$.
+
+\bibitem{L} D.~Larsen, \emph{Carmichael numbers in all possible arithmetic progressions}, preprint, arXiv:2504.09056v2,
+15 October 2025 (the page numbers cited are those of this version).
+
+\bibitem{LP} S.~Li and C.~Pomerance, \emph{Fermat pseudoprimes}, Acta Arith. \textbf{222} (2026), 191--196,
+\href{https://doi.org/10.4064/aa250411-9-10}{doi:10.4064/aa250411-9-10}; the page cited is that of the authors' version
+of 27 September 2025.
+
+\bibitem{Mat} K.~Matom\"aki, \emph{Carmichael numbers in arithmetic progressions}, J. Aust. Math. Soc. \textbf{94} (2013),
+268--275.
+
+\bibitem{Mel} V.~Mele, \emph{Larsen's method for $(\pm1,b)$-Carmichael numbers, Carmichael numbers in every compatible
+progression, and the exponent~$1/108$}, preprint, version of 31 December 2026,
+\href{https://doi.org/10.5281/zenodo.25760189}{doi:10.5281/zenodo.25760189} (the numbers of theorems, lemmas, facts and
+sections cited are those of this version).
+
+\bibitem{Neu} J.~Neukirch, \emph{Algebraic Number Theory}, Grundlehren der mathematischen Wissenschaften
+\textbf{322}, Springer, Berlin, 1999.
+
+\bibitem{OEIS} The On-Line Encyclopedia of Integer Sequences, sequences A130433 (even pseudoprimes to base $3$) and
+A090082 (even pseudoprimes to base $5$), with their b-files by A.~Eldar, \url{https://oeis.org}.
+
+\bibitem{PARI} The PARI Group, \emph{PARI/GP}, version 2.19.1, Univ. Bordeaux, \url{https://pari.math.u-bordeaux.fr/}.
+
+\bibitem{PR} A.~Paszkiewicz and A.~Rotkiewicz, \emph{On a problem of H.~J.~A. Duparc}, Tatra Mt. Math. Publ.
+\textbf{32} (2005), 15--32.
+
+\bibitem{Pom} C.~Pomerance, \emph{A note on Carmichael numbers in residue classes}, Integers \textbf{21A} (2021), Paper
+No.~A19; arXiv:2101.09906.
+
+\bibitem{PW} C.~Pomerance and S.~S. Wagstaff,~Jr., \emph{Some thoughts on pseudoprimes}, Bull. Cl. Sci. Math. Nat. Sci.
+Math. \textbf{46} (= Bull. T.~CLIV Acad. Serbe Sci. Arts) (2021), 53--72; also arXiv:2103.00679 (in that version the
+conditions are (1) on p.~2, the necessity lemma is Lemma~2 on p.~12, and the restatement of the conjecture is on p.~13).
+The page numbers cited are those of the published version.
+
+\bibitem{PWv} C.~Pomerance and S.~S. Wagstaff,~Jr., \emph{Some thoughts on pseudoprimes}, version dated 7 November 2023,
+\url{https://homes.cerias.purdue.edu/~ssw/thought.pdf}.
+
+\bibitem{Rot62} A.~Rotkiewicz, \emph{Sur les nombres premiers $p$ et $q$ tels que $pq\mid2^{pq}-2$}, Rend. Circ. Mat.
+Palermo \textbf{11} (1962), 280--282 (as cited in \cite{PR}; not seen).
+
+\bibitem{Rot} A.~Rotkiewicz, \emph{On the pseudoprimes of the form $ax+b$}, Proc. Cambridge Philos. Soc. \textbf{63}
+(1967), 389--392.
+
+\bibitem{Rot72} A.~Rotkiewicz, \emph{Un probl\`eme sur les nombres pseudo-premiers}, Indag. Math. \textbf{34} (1972),
+86--91 (as cited in \cite{PR}; not seen).
+
+\bibitem{RZ} A.~Rotkiewicz and K.~Ziemak, \emph{On even pseudoprimes}, Fibonacci Quart. \textbf{33} (1995),
+123--125.
+
+\bibitem{W13} T.~Wright, \emph{Infinitely many Carmichael numbers in arithmetic progressions}, Bull. Lond. Math. Soc.
+\textbf{45} (2013), 943--952.
+
+\bibitem{Zs} K.~Zsigmondy, \emph{Zur Theorie der Potenzreste}, Monatsh. Math. \textbf{3} (1892), 265--284 (as cited
+in \cite{FW}; not seen).
+
+\end{thebibliography}
+
+\end{document}
